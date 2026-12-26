@@ -18,8 +18,8 @@ max_items_per_run = 20
 
 [dubbing]
 asr_model = "small"
-translator = "ollama"     # hoặc gemini, deepseek, openai: nhập khoá ở trang Khoá AI của dashboard
-# model = "..."           # bỏ trống thì dùng model mặc định của dịch vụ
+translator = "auto"       # DeepSeek, rồi OpenAI, rồi Gemini, tuỳ khoá đã lưu ở trang Khoá AI; hoặc ghi tên một dịch vụ, hoặc ollama
+# model = "..."           # chỉ khi translator là một dịch vụ cụ thể
 tts = "edge"
 extra_languages = ["en", "ja"]   # tự làm thêm bản Anh, Nhật sau bản Việt; mỗi bản tính riêng vào daily_minutes
 separate = true

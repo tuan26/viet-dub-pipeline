@@ -3,10 +3,13 @@
 {% block content %}
 <h1>Khoá AI</h1>
 <p class="muted">AI dùng để dịch, viết kịch bản, đặt tiêu đề và chọn đoạn Short. Chỉ cần khoá của dịch vụ bạn dùng.
-Đang dùng: <b>{{ LABELS.get(current, current) }}</b>. Đổi dịch vụ: sửa <code>translator</code> trong <code>pipeline.toml</code> rồi khởi động lại.</p>
+{% if auto %}Máy tự chọn theo thứ tự {% for s in services %}{{ s.label }}{{ ', ' if not loop.last }}{% endfor %}; dịch vụ đang dùng bị lỗi thì chuyển sang dịch vụ kế tiếp có khoá.
+{% else %}Đang dùng: <b>{{ LABELS.get(current, current) }}</b>. Muốn máy tự chọn theo khoá đã lưu: đặt <code>translator = "auto"</code> trong <code>pipeline.toml</code> rồi khởi động lại.{% endif %}</p>
+{% if auto and not ready %}<div class="flash error">Chưa có khoá nào. Nhập ít nhất một khoá bên dưới.</div>
+{% elif not auto and current in services|map(attribute='name') and current not in ready %}<div class="flash error">{{ LABELS[current] }} đang được chọn nhưng chưa có khoá.</div>{% endif %}
 {% for s in services %}
 <form method="post" action="/keys" class="card stack" autocomplete="off">
-  <h2>{{ s.label }}{% if s.name == current %} <span class="muted">(đang dùng)</span>{% endif %}</h2>
+  <h2>{{ s.label }}{% if s.name == current %} <span class="muted">(đang dùng)</span>{% elif auto and s.name in ready %} <span class="muted">(dự phòng)</span>{% endif %}</h2>
   <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="service" value="{{ s.name }}">
   <p>{% if s.origin %}Đã có khoá{% if s.tail %} <code>…{{ s.tail }}</code>{% endif %}{{ ', lấy từ biến môi trường ' ~ s.env if s.origin == 'env' else ', lưu trên máy này' }}.
     {% else %}Chưa có khoá.{% endif %} Model: <code>{{ s.model }}</code>.

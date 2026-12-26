@@ -14,7 +14,7 @@ def _engine_options() -> argparse.ArgumentParser:
     e.add_argument("--lang", help="Ngôn ngữ gốc, ví dụ zh, ko, ja, en (mặc định: tự nhận)")
     e.add_argument("--asr-model", default="small", help="Model faster-whisper (mặc định: small)")
     e.add_argument("--translator", default="ollama",
-                   help="ollama, gemini, deepseek, openai, hoặc none nếu phụ đề đã là tiếng Việt (mặc định: ollama)")
+                   help="auto (dịch vụ đầu tiên có khoá), ollama, gemini, deepseek, openai, hoặc none nếu phụ đề đã là tiếng Việt (mặc định: ollama)")
     e.add_argument("--model", help="Tên model dịch")
     e.add_argument("--base-url", help="Endpoint OpenAI-compatible khác cho bộ dịch")
     e.add_argument("--glossary", type=Path, help="File text: tên riêng và xưng hô cần giữ")
@@ -137,7 +137,7 @@ def build_parser() -> argparse.ArgumentParser:
     sh.add_argument("--max", type=float, default=60.0, dest="max_seconds", metavar="GIÂY")
     sh.add_argument("--layout", choices=["blur", "crop"], default="blur", help="blur: nền mờ; crop: cắt giữa khung")
     sh.add_argument("--no-captions", action="store_true")
-    sh.add_argument("--ai", choices=["ollama", "gemini", "deepseek", "openai"], help="Để AI chọn đoạn và đặt tiêu đề")
+    sh.add_argument("--ai", choices=["auto", "ollama", "gemini", "deepseek", "openai"], help="Để AI chọn đoạn và đặt tiêu đề")
     sh.add_argument("--model", help="Tên model AI")
 
     ing = sub.add_parser("ingest", help="Tìm và tải video từ nguồn được phép")

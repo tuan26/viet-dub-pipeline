@@ -8,7 +8,7 @@ from pathlib import Path
 from .. import languages
 from .. import keys
 from .. import shorts as shorts_module
-from ..engines.translate import PRESETS
+from ..engines.translate import NAMES
 from ..models import VietdubError
 
 SEARCH_TYPES = ("archive", "commons", "youtube_cc")  # licences there are self-declared by uploaders
@@ -98,8 +98,10 @@ def load(path: Path) -> Config:
     dubbing = _section(data, "dubbing", DUBBING, path)
     if dubbing["review"]:
         raise VietdubError(f"{path}: [dubbing] review không dùng trong luồng tự động; video được duyệt sau bước kiểm tra chất lượng.")
-    if dubbing["translator"] not in (*PRESETS, "none"):
-        raise VietdubError(f"{path}: [dubbing] translator phải thuộc: {', '.join(PRESETS)}, none.")
+    if dubbing["translator"] not in (*NAMES, "none"):
+        raise VietdubError(f"{path}: [dubbing] translator phải thuộc: {', '.join(NAMES)}, none.")
+    if dubbing["translator"] == "auto" and (dubbing["model"] or dubbing["base_url"]):
+        raise VietdubError(f"{path}: [dubbing] model và base_url chỉ dùng khi translator là một dịch vụ cụ thể, không dùng với auto.")
     extra = dubbing["extra_languages"]
     if not isinstance(extra, list) or any(x not in languages.LANGUAGES or x == languages.MAIN for x in extra) or len(set(extra)) != len(extra):
         raise VietdubError(f"{path}: [dubbing] extra_languages là danh sách, chọn trong: "
