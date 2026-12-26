@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "_macros.html" import badge, action %}
 {% block title %}{{ v.title or v.id }}{% endblock %}
-{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
+{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') or (v.state == 'READY' and v.shorts in ('QUEUED', 'RUNNING')) %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
 {% block content %}
 <p><a href="/videos">← Danh sách video</a></p>
 <div class="row between">
@@ -34,7 +34,7 @@
     <h2>Thông tin</h2>
     <dl class="kv">
       <dt>Mã</dt><dd><code>{{ v.id }}</code></dd>
-      <dt>Nguồn</dt><dd><a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a></dd>
+      <dt>Nguồn</dt><dd>{% if v.source == 'youtube_trends' %}<a href="/trends">Xu hướng</a>{% else %}<a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a>{% endif %}</dd>
       <dt>Trang gốc</dt><dd>{% if v.page_url and v.page_url.startswith('http') %}<a href="{{ v.page_url }}" target="_blank" rel="noopener">{{ v.page_url }}</a>{% else %}{{ v.page_url }}{% endif %}</dd>
       <dt>Giấy phép</dt><dd>{{ v.license }}</dd>
       <dt>Tác giả</dt><dd>{{ v.attribution }}</dd>
@@ -86,6 +86,32 @@
     <button class="danger">Từ chối</button>
   </form>
   </div>
+</section>
+{% endif %}
+
+{% if v.state == 'READY' %}
+<section class="card" id="shorts">
+  <h2>Short 9:16</h2>
+  {% if v.shorts == 'QUEUED' %}<p class="muted">Đang chờ worker cắt.</p>
+  {% elif v.shorts == 'RUNNING' %}<p class="muted">Đang cắt{% if v.progress %}: {{ v.progress }}{% endif %}</p>
+  {% else %}
+  {% if v.shorts == 'FAILED' %}<div class="flash error">{{ v.shorts_error }}</div>{% endif %}
+  {% if shorts and shorts.stale %}<div class="flash error">Video đã được xuất lại sau khi cắt. Hãy cắt lại để Short khớp bản mới.</div>{% endif %}
+  {% if allowed(user.role, 'reviewer') %}
+  <form method="post" action="/video/shorts" class="stack">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
+    {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="cut_permitted" value="1" required> Văn bản cho phép bao gồm cả việc cắt thành video ngắn</label>{% endif %}
+    <button class="primary">{{ 'Cắt lại' if shorts else 'Cắt Short' }}</button>
+  </form>{% endif %}
+  {% endif %}
+  {% if shorts %}
+  <p class="muted small">Đoạn do {{ 'AI' if shorts.chosen_by == 'ai' else 'máy chấm điểm' }} chọn. Xem lại từng Short trước khi đăng.</p>
+  <table><tr><th>Tiêu đề gợi ý</th><th>Đoạn</th><th></th></tr>
+  {% for s in shorts.shorts %}{% set link = '/media?id=' ~ (v.id|urlencode) ~ '&kind=short&name=' ~ s.file %}<tr>
+    <td>{{ s.title }}</td><td>{{ '%d:%02d' % (s.start // 60, s.start % 60) }} · {{ s.seconds }}s</td>
+    <td class="actions"><a class="button" href="{{ link }}" target="_blank">Xem</a> <a class="button" href="{{ link }}&download=1">Tải MP4</a>
+      <a class="button" href="{{ link|replace('.mp4', '.txt') }}&download=1">Mô tả</a></td></tr>{% endfor %}
+  </table>{% endif %}
 </section>
 {% endif %}
 

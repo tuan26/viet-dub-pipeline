@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import os
 import shutil
 import signal
@@ -21,10 +22,11 @@ from pathlib import Path
 from typing import Callable
 
 from .. import media
+from .. import shorts as shorts_module
 from ..ingest import fetch as ingest_fetch
 from ..ingest import net
 from ..ingest.catalog import Item
-from ..models import TransientError, VietdubError
+from ..models import Segment, TransientError, VietdubError
 from ..rights import check_rights
 from . import qc as qc_module
 from . import sources as sources_module
@@ -139,12 +141,40 @@ def check(cfg: Config, store: Store, video: dict) -> dict:
                                                "critical": result["critical"], "warnings": result["warnings"]}}
 
 
+def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
+    """Shorts of an approved video, from its final dubbed version."""
+    from ..engines.translate import ChatConfig
+
+    out = Path(video["out_dir"] or "")
+    if not video["out_dir"] or not (out / "report.json").is_file():
+        raise VietdubError("Video này chưa có bản lồng tiếng để cắt.")
+    report = json.loads((out / "report.json").read_text(encoding="utf-8"))
+    lines = [Segment.from_dict(d) for d in json.loads((out / "work" / "segments.json").read_text(encoding="utf-8"))]
+    lines = [s for s in lines if any(c.isalnum() for c in s.translation)]  # the others are silent in the dub
+    d, chat = cfg.dubbing, None
+    if d["translator"] != "none":
+        chat = ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat
+    source = (video["page_url"] or "") + (f" — {video['permission']}" if video["permission"] else "")
+
+    def progress(message: str) -> None:
+        try:
+            store.update(video["id"], progress=message[:200])
+        except Exception:
+            pass
+
+    # the confirmation for a written permission was required when the job was queued
+    return len(shorts_module.make(out / report["output"], lines, out / "shorts",
+                                  check_rights(video["license"], source, video["attribution"]), cfg.shorts, chat,
+                                  cut_confirmed=True, log=progress))
+
+
 @dataclass
 class Steps:
     discover: Callable = sources_module.discover
     download: Callable = download
     dub: Callable = dub
     check: Callable = check
+    shorts: Callable = cut_shorts
 
 
 def import_sources(cfg: Config, store: Store) -> int:
@@ -240,6 +270,35 @@ def _attempt(cfg: Config, store: Store, video: dict, waiting_state: str, stage: 
         return waiting_state
 
 
+def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: "Heartbeat | None" = None) -> bool:
+    """Make the shorts of one queued video. A failure is shown on the video and leaves its
+    approved dub alone. False when nothing is waiting."""
+    video = store.claim_shorts(worker)
+    if not video:
+        return False
+    if beat:
+        beat.status, beat.video_id, beat.stage = "busy", video["id"], "shorts"
+        store.worker_beat(worker, os.getpid(), socket.gethostname(), "busy", video["id"], "shorts")
+    log(f"shorts: {video['id']}")
+    started = time.time()
+    try:
+        made = steps.shorts(cfg, store, video)
+        store.finish_shorts(video["id"], "DONE")
+        store.log(video["id"], "shorts", "info", f"Đã cắt {made} Short [{worker}]", time.time() - started)
+    except (KeyboardInterrupt, SystemExit):
+        store.finish_shorts(video["id"], "QUEUED")
+        raise
+    except Exception as exc:
+        detail = str(exc) if isinstance(exc, VietdubError) else f"{type(exc).__name__}: {exc}"
+        store.finish_shorts(video["id"], "FAILED", detail)
+        store.log(video["id"], "shorts", "error", f"Không cắt được Short: {detail}", time.time() - started)
+        log(f"  {video['id']}: cắt Short lỗi — {detail}")
+    finally:
+        if beat:
+            beat.status, beat.video_id, beat.stage = "idle", None, None
+    return True
+
+
 def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool = False,
              steps: Steps | None = None, log: Callable[[str], None] = print) -> dict:
     steps = steps or Steps()
@@ -258,6 +317,9 @@ def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool 
             summary["states"][state] = summary["states"].get(state, 0) + 1
             summary["processed"] += 1
             done += 1
+    summary["shorts"] = 0
+    while summary["shorts"] < budget and run_shorts(cfg, store, worker, steps, log):
+        summary["shorts"] += 1
     return summary
 
 
@@ -332,6 +394,8 @@ def work(cfg: Config, store: Store, name: str, steps: Steps | None = None, max_c
                     video = store.claim(waiting, name)
                     if video:
                         break
+                if not video and run_shorts(cfg, store, name, steps, log, beat):
+                    continue
                 if not video:
                     beat.status, beat.video_id, beat.stage = "idle", None, None
                     store.worker_beat(name, os.getpid(), socket.gethostname(), "idle")

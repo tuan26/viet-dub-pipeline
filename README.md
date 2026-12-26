@@ -124,6 +124,30 @@ vietdub batch --lang zh
 
 Không có trình tải cho trang phim bất kỳ: video chỉ vào thư viện qua hai hướng trên.
 
+## Quét kênh thịnh hành và cắt Short
+
+Tạo khoá miễn phí (Google Cloud Console → bật YouTube Data API v3 → Credentials → Create API key), rồi đặt biến môi
+trường `YOUTUBE_API_KEY`.
+
+```bash
+vietdub trends "nấu ăn" --days 30
+```
+
+Bảng xếp kênh theo lượt xem mỗi ngày của video mới, kèm nhịp đăng, độ dài và từ khoá hay gặp. Hệ thống chỉ đọc số liệu
+công khai, không tải video của các kênh đó. YouTube không công khai kênh nào đang bật kiếm tiền.
+
+Cắt Short từ video bạn có quyền dùng:
+
+```bash
+vietdub shorts phim.mp4 --srt phim.vi.srt --license owned --source "video của tôi" --count 5
+```
+
+Kết quả gồm `short_01.mp4` (1080×1920, có phụ đề) và `short_01.txt` (tiêu đề gợi ý, ghi công). Thêm `--ai ollama` để AI
+chọn đoạn và đặt tiêu đề. Trên dashboard: trang **Xu hướng**, và nút **Cắt Short** ở video đã duyệt.
+
+Đăng lại video của người khác, hoặc cắt hàng loạt mà không thêm gì, dễ bị gậy bản quyền và bị tắt kiếm tiền. Nên thêm
+bình luận, lồng tiếng hoặc biên tập của riêng bạn.
+
 ## Quyền sử dụng nội dung
 
 Công cụ chỉ chạy khi bạn khai báo `--license` và `--source`. Giấy phép được nhận:

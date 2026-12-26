@@ -145,3 +145,11 @@ docker compose -f docker/compose.yml up -d --build
 | Video đứng ở "Chờ lồng tiếng" | Hết hạn mức phút trong ngày, RAM/ổ đĩa dưới ngưỡng, hoặc video đang tạm dừng (xem ghi chú lỗi) |
 | Không dịch được | Ollama có đang chạy không, `[dubbing] base_url` và `model` |
 | Trang báo "Phiên làm việc hết hạn" | Tải lại trang; phiên đăng nhập kéo dài 12 giờ |
+
+## Bật trang Xu hướng
+
+1. Mở Google Cloud Console, tạo dự án, bật **YouTube Data API v3**.
+2. Vào Credentials → Create API key, giới hạn khoá chỉ dùng cho YouTube Data API v3.
+3. Đặt biến môi trường `YOUTUBE_API_KEY` trên máy chạy `vietdub serve`, rồi khởi động lại.
+
+Mỗi lần quét theo chủ đề dùng 2 lệnh tìm kiếm và khoảng 2 lệnh đọc cho mỗi kênh, tính vào hạn mức miễn phí mỗi ngày.

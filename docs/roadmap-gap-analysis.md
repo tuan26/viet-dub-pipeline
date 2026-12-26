@@ -34,10 +34,10 @@ Cột "Kiểm chứng": **thật** = đã chạy với dữ liệu và dịch v�
 | 5. Lịch sử chỉnh sửa | Bảng `edits`: ai, lúc nào, câu nào, trước/sau; quyết định ghi trong nhật ký | Thật |
 | 6. Không tự đăng khi chưa duyệt | Chưa có chức năng đăng; `READY` chỉ qua người duyệt | Thật |
 
-## Phase 3 — Content Production: chưa làm
+## Phase 3 — Content Production: một phần (`specs/008-trends-shorts/`)
 
-Chưa có: bản 9:16, trailer, tiêu đề/mô tả/hashtag, thumbnail, kiểm tra "giấy phép có cho phép cắt không"
-(hiện cổng quyền chỉ phân biệt được/không được phái sinh).
+Đã có: quét kênh thịnh hành, cắt Short 9:16 có phụ đề, tiêu đề gợi ý, ghi công, xác nhận văn bản cho phép có bao gồm cắt
+ngắn. Chưa thử với video thật và API key thật. Chưa có: trailer, hashtag, thumbnail.
 
 ## Phase 4 — Multi-platform Publishing: chưa làm
 

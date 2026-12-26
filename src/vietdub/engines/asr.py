@@ -3,7 +3,7 @@ from __future__ import annotations
 import subprocess
 from pathlib import Path
 
-from ..models import Segment, VietdubError
+from ..models import NoSpeech, Segment, VietdubError
 
 
 def split_on_pauses(words: list[tuple[float, float, str]], max_pause: float = 0.7) -> list[tuple[float, float, str]]:
@@ -53,5 +53,5 @@ def transcribe(audio: Path, language: str | None, model: str = "small", vad: boo
             lines.append((float(s.start), float(s.end), s.text.strip()))
     segments = [Segment(i, a, b, text) for i, (a, b, text) in enumerate((l for l in lines if l[2]), 1)]
     if not segments:
-        raise VietdubError("Không nhận dạng được lời thoại nào trong video.")
+        raise NoSpeech("Không nhận dạng được lời thoại nào trong video.")
     return segments

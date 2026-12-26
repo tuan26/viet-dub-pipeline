@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from . import __version__
-from .models import ReviewNeeded, VietdubError
+from .models import NoSpeech, ReviewNeeded, VietdubError
 from .rights import ALLOWED, Rights, check_rights
 
 
@@ -65,6 +65,9 @@ def build_parser() -> argparse.ArgumentParser:
     aw = asub.add_parser("worker", parents=[cfg], help="Chạy một worker liên tục (thường do 'vietdub serve' khởi động)")
     aw.add_argument("--name", default="worker-1")
     asub.add_parser("status", parents=[cfg], help="Xem trạng thái mọi video")
+    ash = asub.add_parser("shorts", parents=[cfg], help="Đưa video đã duyệt vào hàng đợi cắt Short")
+    ash.add_argument("ids", nargs="+")
+    ash.add_argument("--cut-permitted", action="store_true", help="Văn bản cho phép bao gồm cắt ngắn (giấy phép licensed)")
     for name, text in (("allow", "Xác nhận quyền sử dụng cho video đang chờ duyệt quyền"),
                        ("deny", "Từ chối video đang chờ duyệt quyền"),
                        ("approve", "Duyệt bản lồng tiếng (QC_PASS hoặc NEEDS_REVIEW) → READY"),
@@ -89,6 +92,30 @@ def build_parser() -> argparse.ArgumentParser:
     us.add_argument("--role", choices=["viewer", "reviewer", "admin"], default="reviewer")
     us.add_argument("--config", type=Path, default=Path("pipeline.toml"))
     us.add_argument("--password-stdin", action="store_true", help="Đọc mật khẩu từ stdin thay vì hỏi")
+
+    tr = sub.add_parser("trends", parents=[lib], help="Quét kênh YouTube đang được xem nhiều theo chủ đề (cần YOUTUBE_API_KEY)")
+    tr.add_argument("query", nargs="?", default="", help="Chủ đề; để trống thì lấy bảng phổ biến của quốc gia")
+    tr.add_argument("--region", default="VN"); tr.add_argument("--lang", default="vi")
+    tr.add_argument("--days", type=int, default=30, help="Chỉ tính video đăng trong số ngày này (mặc định 30)")
+    tr.add_argument("--channels", type=int, default=15)
+    tr.add_argument("--all-lengths", action="store_true", help="Tính cả video dài hơn 3 phút")
+
+    sh = sub.add_parser("shorts", help="Cắt đoạn nổi bật của một video thành Short dọc 9:16 có phụ đề")
+    sh.add_argument("video", type=Path)
+    sh.add_argument("-o", "--out", type=Path, default=Path("shorts"), help="Thư mục kết quả (mặc định: shorts)")
+    sh.add_argument("--license", help="Quyền sử dụng video: " + ", ".join(sorted(ALLOWED)))
+    sh.add_argument("--source", help="URL hoặc mô tả nguồn gốc video")
+    sh.add_argument("--attribution", help="Tên tác giả gốc (bắt buộc với cc-by, cc-by-sa)")
+    sh.add_argument("--cut-permitted", action="store_true", help="Với --license licensed: văn bản cho phép bao gồm cắt ngắn")
+    sh.add_argument("--srt", type=Path, help="Phụ đề có sẵn; bỏ qua bước nhận dạng giọng nói")
+    sh.add_argument("--lang"); sh.add_argument("--asr-model", default="small")
+    sh.add_argument("--count", type=int, default=5)
+    sh.add_argument("--min", type=float, default=20.0, dest="min_seconds", metavar="GIÂY")
+    sh.add_argument("--max", type=float, default=60.0, dest="max_seconds", metavar="GIÂY")
+    sh.add_argument("--layout", choices=["blur", "crop"], default="blur", help="blur: nền mờ; crop: cắt giữa khung")
+    sh.add_argument("--no-captions", action="store_true")
+    sh.add_argument("--ai", choices=["ollama", "gemini"], help="Để AI chọn đoạn và đặt tiêu đề")
+    sh.add_argument("--model", help="Tên model AI")
 
     ing = sub.add_parser("ingest", help="Tìm và tải video từ nguồn được phép")
     isub = ing.add_subparsers(dest="action", required=True)
@@ -333,11 +360,24 @@ def _auto(args: argparse.Namespace) -> int:
             took = f" ({ev['seconds']:.0f}s)" if ev["seconds"] and ev["level"] != "done" else ""
             print(f"{time.strftime('%m-%d %H:%M:%S', time.localtime(ev['ts']))} {ev['stage']:9s} {ev['level']:7s} {ev['message']}{took}")
         return 0
+    if args.action == "shorts":
+        from .shorts import check_cut_rights
+
+        for video_id in args.ids:
+            video = store.get(video_id)
+            check_cut_rights(video["license"], args.cut_permitted)
+            if not store.queue_shorts(video_id):
+                raise VietdubError(f"{video_id}: chỉ cắt được video đã duyệt (READY) và chưa nằm trong hàng đợi cắt Short.")
+            store.log(video_id, "human", "info", "Yêu cầu cắt Short" + (" (xác nhận được phép cắt)" if args.cut_permitted else ""))
+            print(f"{video_id} → chờ cắt Short")
+        return 0
     allowed, target = _MOVES[args.action]
     for video_id in args.ids:
         video = store.get(video_id)
         if video["state"] not in allowed:
             raise VietdubError(f"{video_id} đang ở trạng thái {video['state']}; lệnh '{args.action}' chỉ dùng cho: {', '.join(allowed)}.")
+        if args.action == "redo" and video["shorts"] == "RUNNING":
+            raise VietdubError(f"{video_id} đang được cắt Short; hãy chờ xong rồi làm lại.")
         if args.action == "retry":
             target_state = "DOWNLOADED" if video["path"] and Path(video["path"]).exists() else "APPROVED"
             store.release(video_id, target_state, attempts=0, next_attempt_at=0, error=None)
@@ -347,6 +387,56 @@ def _auto(args: argparse.Namespace) -> int:
             store.release(video_id, target)
         store.log(video_id, "human", "info", f"{args.action}: {getattr(args, 'note', '') or ''}".strip())
         print(f"{video_id} → {store.get(video_id)['state']}")
+    return 0
+
+
+def _trends(args: argparse.Namespace) -> int:
+    from .ingest import trends
+
+    report = trends.scan(trends.api_client(), args.query, args.region, args.lang, args.days, args.channels, not args.all_lengths)
+    path = trends.save(args.library, report)
+    print(f"{len(report['channels'])} kênh, video đăng trong {args.days} ngày qua, xếp theo lượt xem mỗi ngày:")
+    for n, c in enumerate(report["channels"], 1):
+        subs = "ẩn" if c["subscribers"] is None else f"{c['subscribers']:,}"
+        print(f"{n:2}. {c['name']}{'  [kênh nhỏ bật nhanh]' if c['breakout'] else ''}\n"
+              f"    {c['views_per_day']:,} lượt xem/ngày · {subs} đăng ký · {c['uploads_per_week']} video/tuần · "
+              f"thường dài {c['median_seconds']}s · {c['url']}")
+    if report["keywords"]:
+        print("Từ hay gặp trong tiêu đề:", ", ".join(report["keywords"]))
+    print(f"{len(report['reusable'])} video Creative Commons cùng chủ đề. Tìm để tải: vietdub ingest search youtube \"...\"")
+    print(f"Đã lưu {path} (tự xoá sau {trends.KEEP_DAYS} ngày)")
+    return 0
+
+
+def _shorts(args: argparse.Namespace) -> int:
+    import tempfile
+
+    from . import media, shorts, srt
+    from .engines.translate import ChatConfig
+
+    rights = check_rights(args.license, args.source, args.attribution)
+    shorts.check_cut_rights(rights.license, args.cut_permitted)
+    options = shorts.check_options({"count": args.count, "min_seconds": args.min_seconds, "max_seconds": args.max_seconds,
+                                    "layout": args.layout, "captions": not args.no_captions})
+    if not args.video.is_file():
+        raise VietdubError(f"Không tìm thấy video: {args.video}")
+    chat = ChatConfig.from_preset(args.ai, args.model, None).chat if args.ai else None
+    lines = []
+    if args.srt:
+        if not args.srt.is_file():
+            raise VietdubError(f"Không tìm thấy phụ đề: {args.srt}")
+        lines = srt.parse_srt(args.srt.read_text(encoding="utf-8"))
+    elif media.has_audio(args.video):
+        from .engines import asr
+
+        with tempfile.TemporaryDirectory() as tmp:
+            media.extract_audio(args.video, Path(tmp) / "audio.wav")
+            try:
+                lines = asr.transcribe(Path(tmp) / "audio.wav", args.lang, args.asr_model)
+            except NoSpeech:
+                print("Video không có lời thoại; chọn đoạn theo âm lượng.")
+    for row in shorts.make(args.video, lines, args.out, rights, options, chat, args.cut_permitted):
+        print(f"  {args.out / row['file']}  {row['start']:.0f}–{row['end']:.0f}s  {row['title']}")
     return 0
 
 
@@ -386,7 +476,8 @@ def _user(args: argparse.Namespace) -> int:
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
-        return {"run": _run, "batch": _batch, "ingest": _ingest, "auto": _auto, "serve": _serve, "user": _user}[args.command](args)
+        return {"run": _run, "batch": _batch, "ingest": _ingest, "auto": _auto, "serve": _serve, "user": _user,
+                "trends": _trends, "shorts": _shorts}[args.command](args)
     except ReviewNeeded as stop:
         print(f"\nĐã dừng để bạn duyệt vai. Mở thư mục: {stop}\n"
               "  1. Nghe các file .wav của từng người nói.\n"

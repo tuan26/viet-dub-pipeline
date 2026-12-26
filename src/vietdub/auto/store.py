@@ -22,7 +22,7 @@ STATES = ("AWAITING_RIGHTS", "APPROVED", "DOWNLOADING", "DOWNLOADED", "DUBBING",
 FIELDS = ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language", "permission",
           "rights_basis", "state", "content_hash", "path", "out_dir", "duration", "attempts", "next_attempt_at",
           "error", "qc", "locked_by", "locked_at", "created_at", "updated_at")
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 
 
 class Store:
@@ -120,6 +120,8 @@ class Store:
                 self._v1()
             if version < 2:
                 self._v2()
+            if version < 3:
+                self._v3()
             self.set_setting("schema_version", str(SCHEMA_VERSION))
             if not self.setting("secret_key"):
                 self.set_setting("secret_key", secrets.token_hex(32))
@@ -166,6 +168,13 @@ class Store:
             line_index INTEGER, field TEXT, old_value TEXT, new_value TEXT)""")
         self.sql("CREATE INDEX IF NOT EXISTS events_video ON events (video_id, id)")
         self.sql("CREATE INDEX IF NOT EXISTS edits_video ON edits (video_id, id)")
+
+    def _v3(self) -> None:
+        """Cutting shorts is a queue of its own next to the video's state: an approved video
+        stays approved while, and after, its shorts are made."""
+        real = "DOUBLE PRECISION" if self.pg else "REAL"
+        for column, decl in (("shorts", "TEXT"), ("shorts_by", "TEXT"), ("shorts_at", real), ("shorts_error", "TEXT")):
+            self._add_column("videos", column, decl)
 
     # --- settings
     def setting(self, key: str, default: str | None = None) -> str | None:
@@ -222,6 +231,23 @@ class Store:
     def touch(self, video_id: str, worker: str) -> None:
         """Heartbeat for a video being worked on, so it is not mistaken for abandoned work."""
         self.sql("UPDATE videos SET locked_at = ? WHERE id = ? AND locked_by = ?", (time.time(), video_id, worker))
+        self.sql("UPDATE videos SET shorts_at = ? WHERE id = ? AND shorts_by = ? AND shorts = 'RUNNING'", (time.time(), video_id, worker))
+
+    # --- shorts queue: NULL -> QUEUED -> RUNNING -> DONE or FAILED
+    def queue_shorts(self, video_id: str) -> bool:
+        """False when the video is not approved, or its shorts are already waiting or being made."""
+        return bool(self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_error = NULL, updated_at = ? WHERE id = ? AND state = 'READY'
+                                AND (shorts IS NULL OR shorts NOT IN ('QUEUED', 'RUNNING')) RETURNING id""", (time.time(), video_id)))
+
+    def claim_shorts(self, worker: str) -> dict | None:
+        skip = " FOR UPDATE SKIP LOCKED" if self.pg else ""
+        rows = self.sql(f"""UPDATE videos SET shorts = 'RUNNING', shorts_by = ?, shorts_at = ? WHERE id = (
+                            SELECT id FROM videos WHERE shorts = 'QUEUED' AND state = 'READY' AND paused = 0
+                            ORDER BY updated_at, id LIMIT 1{skip}) RETURNING *""", (worker, time.time()))
+        return rows[0] if rows else None
+
+    def finish_shorts(self, video_id: str, result: str, error: str | None = None) -> None:
+        self.update(video_id, shorts=result, shorts_error=error, shorts_by=None, shorts_at=None, progress=None)
 
     def release(self, video_id: str, state: str, **fields) -> None:
         self.update(video_id, state=state, locked_by=None, locked_at=None, **fields)
@@ -231,6 +257,10 @@ class Store:
         folder is kept, so the dubbing step resumes instead of starting over."""
         cutoff = time.time() - older_than_seconds
         recovered = []
+        for row in self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_by = NULL, shorts_at = NULL
+                               WHERE shorts = 'RUNNING' AND shorts_at < ? RETURNING id""", (cutoff,)):
+            self.log(row["id"], "recover", "warning", "Trả việc cắt Short lại hàng đợi: worker ngừng báo hoạt động")
+            recovered.append(row["id"])
         for row in self.sql("SELECT id, state, locked_by FROM videos WHERE locked_at IS NOT NULL AND locked_at < ?", (cutoff,)):
             if row["state"] in BACK:
                 # only if nobody touched it in between

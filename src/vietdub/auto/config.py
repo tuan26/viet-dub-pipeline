@@ -5,6 +5,7 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .. import shorts as shorts_module
 from ..models import VietdubError
 
 SEARCH_TYPES = ("archive", "commons", "youtube_cc")  # licences there are self-declared by uploaders
@@ -43,6 +44,7 @@ class Config:
     qc: dict = field(default_factory=lambda: dict(QC))
     server: dict = field(default_factory=lambda: dict(SERVER))
     path: Path | None = None
+    shorts: dict = field(default_factory=lambda: dict(shorts_module.LIMITS))
 
     @property
     def evidence_dir(self) -> Path:
@@ -93,7 +95,8 @@ def load(path: Path) -> Config:
             dubbing[key] = str((base / dubbing[key]).resolve())
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
-                  _section(data, "server", SERVER, path), path.resolve())
+                  _section(data, "server", SERVER, path), path.resolve(),
+                  shorts_module.check_options(_section(data, "shorts", shorts_module.LIMITS, path)))
 
 
 def validate_source(name, kind, options: dict, rights: str, evidence: Path | None,
