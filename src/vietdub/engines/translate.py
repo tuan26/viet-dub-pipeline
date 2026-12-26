@@ -5,17 +5,23 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass
 from typing import Callable
 
+from .. import languages
 from ..models import Segment, TransientError, VietdubError
 
 PRESETS = {
     # name: (base_url, default model, env var holding the API key or None)
     "ollama": ("http://localhost:11434/v1", "gemma3:12b", None),
-    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash", "GEMINI_API_KEY"),
+    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-3.5-flash-lite", "GEMINI_API_KEY"),
+    "deepseek": ("https://api.deepseek.com", "deepseek-flash", "DEEPSEEK_API_KEY"),
+    "openai": ("https://api.openai.com/v1", "gpt-6-luna", "OPENAI_API_KEY"),
 }
+# These think before answering unless told not to, which is slow and billed; dubbing lines do not need it.
+_NO_THINKING = ("deepseek", "openai")
 
 SYSTEM = (
     "Bạn là biên dịch viên lồng tiếng phim. Dịch từng câu thoại sang tiếng Việt tự nhiên, "
@@ -36,6 +42,27 @@ SYSTEM_STRICT = (
 )
 PROMPTS = {"basic": SYSTEM, "strict": SYSTEM_STRICT}
 
+# Other target languages. The Vietnamese prompts above stay as they were measured.
+_TARGET_NOTES = {
+    "en": "4. Write natural spoken American English with contractions; keep each character's tone consistent.\n",
+    "ja": "4. Write natural spoken Japanese in kanji and kana, with the politeness level that fits the characters' "
+          "relationship, used consistently. Write foreign names in katakana.\n",
+}
+_TARGET_NAMES = {"en": "English", "ja": "Japanese"}
+
+
+def system_for(target: str) -> str:
+    if target == "vi":
+        return SYSTEM_STRICT
+    name = _TARGET_NAMES[target]
+    return (f"You are a film dubbing translator. Translate dialogue into {name}.\nRules:\n"
+            "1. Keep negation, comparisons, numbers, times and dates exactly.\n"
+            "2. Translate idioms and slang by meaning, not word for word.\n"
+            f"3. Leave no words in any language other than {name}, except proper names.\n" + _TARGET_NOTES[target] +
+            "5. Keep lines short and easy to say within the length of the original line.\n"
+            "Return only a JSON array of strings, the same number of lines in the same order, with no explanation.")
+
+
 ChatFn = Callable[[str, str], str]
 
 
@@ -45,6 +72,7 @@ class ChatConfig:
     model: str
     api_key: str | None = None
     temperature: float = 0.0
+    reasoning_effort: str | None = None
 
     @classmethod
     def from_preset(cls, name: str, model: str | None, base_url: str | None) -> "ChatConfig":
@@ -54,24 +82,56 @@ class ChatConfig:
         key = os.environ.get(key_env) if key_env else None
         if key_env and not key:
             raise VietdubError(f"Thiếu biến môi trường {key_env} cho bộ dịch '{name}'.")
-        return cls(base_url or url, model or default_model, key)
+        return cls(base_url or url, model or default_model, key, reasoning_effort="none" if name in _NO_THINKING else None)
 
     def chat(self, system: str, user: str) -> str:
-        body = json.dumps({
-            "model": self.model,
-            "temperature": self.temperature,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-        }).encode()
+        body = {"model": self.model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if self.temperature is not None:
+            body["temperature"] = self.temperature
+        if self.reasoning_effort:
+            body["reasoning_effort"] = self.reasoning_effort
         headers = {"Content-Type": "application/json"}
         if self.api_key:
             headers["Authorization"] = f"Bearer {self.api_key}"
-        req = urllib.request.Request(self.base_url.rstrip("/") + "/chat/completions", body, headers)
+        req = urllib.request.Request(self.base_url.rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
         try:
             with urllib.request.urlopen(req, timeout=300) as resp:
                 data = json.load(resp)
-            return data["choices"][0]["message"]["content"]
+            return data["choices"][0]["message"]["content"] or ""
+        except urllib.error.HTTPError as exc:
+            message, code = _error(exc)
+            # not every model takes these two settings: drop the one it names and ask again
+            for name in ("temperature", "reasoning_effort"):
+                if exc.code == 400 and name in body and name in message:
+                    setattr(self, name, None)
+                    return self.chat(system, user)
+            raise self._explain(exc.code, message, code)
         except (urllib.error.URLError, KeyError, IndexError, ValueError) as exc:
             raise TransientError(f"Gọi bộ dịch tại {self.base_url} thất bại: {exc}")
+
+    def _explain(self, status: int, message: str, code: str) -> VietdubError:
+        """What a person can do about it. Only problems that pass by themselves are retried."""
+        host = urllib.parse.urlsplit(self.base_url).netloc
+        if status == 401 or status == 403 or re.search(r"api key not valid|valid api key", message, re.I):
+            # the answer may quote part of the key, so it is not repeated
+            return VietdubError(f"{host} từ chối khoá API (HTTP {status}). Kiểm tra lại khoá và quyền của khoá.")
+        if status == 402 or code == "insufficient_quota":
+            return VietdubError(f"Tài khoản tại {host} đã hết tiền hoặc chưa nạp tiền.")
+        if status == 404:
+            return VietdubError(f"{host} không có model '{self.model}'. Đặt tên model khác trong [dubbing] model. {message}".strip())
+        kind = TransientError if status in (408, 409, 425, 429) or status >= 500 else VietdubError
+        return kind(f"Gọi AI tại {host} thất bại: HTTP {status} {message}".strip())
+
+
+def _error(exc: urllib.error.HTTPError) -> tuple[str, str]:
+    """(message, code) from an OpenAI-style error answer."""
+    try:
+        data = json.loads(exc.read())
+        data = data[0] if isinstance(data, list) else data  # Gemini wraps it in a list
+        error = data.get("error") or {}
+        return (str(error.get("message") or "")[:300], str(error.get("code") or "")) if isinstance(error, dict) else (str(error)[:300], "")
+    except (ValueError, AttributeError, IndexError, OSError):
+        return "", ""
 
 
 def _parse_list(reply: str, expected: int) -> list[str] | None:
@@ -91,9 +151,11 @@ _FOREIGN = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")  # Chinese, 
 REMINDER = "\nLưu ý: chỉ viết bằng tiếng Việt, không để lại chữ Trung, Nhật, Hàn hay nguyên văn câu gốc."
 
 
-def _suspect(source: str, translation: str) -> bool:
+def _suspect(source: str, translation: str, target: str = "vi") -> bool:
     """A line the model failed to translate: foreign script left in, or the source echoed back."""
-    return bool(_FOREIGN.search(translation)) or (
+    if target != "vi" and languages.foreign(translation, target):
+        return True
+    return (target != "ja" and bool(_FOREIGN.search(translation))) or (
         len(source.split()) > 2 and translation.strip().lower() == source.strip().lower())
 
 
@@ -111,18 +173,25 @@ def _plain_line(reply: str) -> str:
     return body.strip().strip('"“”').strip()
 
 
-def shorten(seg: Segment, chat: ChatFn, max_words: int) -> str | None:
+def shorten(seg: Segment, chat: ChatFn, max_words: int, target: str = "vi") -> str | None:
     """Ask for a tighter wording of a line that does not fit its time slot.
-    Returns None when the model does not produce a shorter Vietnamese line."""
-    reply = chat(
-        "Bạn biên tập lời thoại lồng tiếng. Viết lại câu tiếng Việt cho ngắn hơn, giữ ý chính, "
-        "giữ nguyên xưng hô, con số và phủ định. Chỉ trả về đúng câu đã viết lại, không giải thích.",
-        f"Câu gốc: {seg.text}\nBản dịch hiện tại: {seg.translation}\nViết lại trong tối đa {max_words} tiếng.",
-    )
+    Returns None when the model does not produce a shorter line in the target language."""
+    if target != "vi":
+        name, unit = _TARGET_NAMES[target], "characters" if target == "ja" else "words"
+        reply = chat(
+            f"You edit dubbing dialogue. Rewrite the {name} line to be shorter. Keep the main meaning, numbers and "
+            "negation. Return only the rewritten line, with no explanation.",
+            f"Original: {seg.text}\nCurrent {name} line: {seg.translation}\nRewrite in at most {max_words} {unit}.")
+    else:
+        reply = chat(
+            "Bạn biên tập lời thoại lồng tiếng. Viết lại câu tiếng Việt cho ngắn hơn, giữ ý chính, "
+            "giữ nguyên xưng hô, con số và phủ định. Chỉ trả về đúng câu đã viết lại, không giải thích.",
+            f"Câu gốc: {seg.text}\nBản dịch hiện tại: {seg.translation}\nViết lại trong tối đa {max_words} tiếng.",
+        )
     text = _plain_line(reply)
-    if not text or _suspect(seg.text, text):
+    if not text or _suspect(seg.text, text, target):
         return None
-    return text if len(text.split()) < len(seg.translation.split()) else None
+    return text if languages.size(text, target) < languages.size(seg.translation, target) else None
 
 
 def translate(
@@ -131,28 +200,37 @@ def translate(
     source_language: str | None = None,
     glossary: str = "",
     batch_size: int = 40,
-    system: str = SYSTEM_STRICT,
+    system: str | None = None,
     retries: int = 2,
+    target: str = "vi",
 ) -> list[int]:
     """Fill ``translation`` on every segment and return the indexes of lines that are
-    still not Vietnamese after retrying. Batches keep context between lines; a malformed
+    still not in the target language after retrying. Batches keep context between lines; a malformed
     batch reply, or a line left untranslated, is retried one line at a time."""
+    system = system or system_for(target)
     unresolved: list[int] = []
+
+    def ask(count: int) -> str:
+        if target == "vi":
+            return f"Dịch {count} câu thoại sau{lang}.{notes}"
+        return f"Translate the following {count} line(s) of dialogue into {_TARGET_NAMES[target]}{lang}.{notes}"
 
     def one(seg: Segment, extra: str = "") -> str | None:
         for _ in range(retries + 1):
             single = _parse_list(
-                chat(system, f"Dịch 1 câu thoại sau{lang}.{notes}{extra}\n" + json.dumps([seg.text], ensure_ascii=False)), 1)
-            if single is not None and not _suspect(seg.text, single[0]):
+                chat(system, f"{ask(1)}{extra}\n" + json.dumps([seg.text], ensure_ascii=False)), 1)
+            if single is not None and not _suspect(seg.text, single[0], target):
                 return single[0]
         return single[0] if single is not None else None
 
-    lang = f" (ngôn ngữ gốc: {source_language})" if source_language else ""
+    origin = "ngôn ngữ gốc" if target == "vi" else "source language"
+    lang = f" ({origin}: {source_language})" if source_language else ""
+    reminder = REMINDER if target == "vi" else f"\nNote: write only in {_TARGET_NAMES[target]}; do not repeat the original line."
     notes = f"\nBảng tên riêng và xưng hô cần tuân theo:\n{glossary}\n" if glossary.strip() else ""
     for start in range(0, len(segments), batch_size):
         batch = segments[start : start + batch_size]
         prompt = (
-            f"Dịch {len(batch)} câu thoại sau{lang}.{notes}\n"
+            f"{ask(len(batch))}\n"
             + json.dumps([s.text for s in batch], ensure_ascii=False)
         )
         result = _parse_list(chat(system, prompt), len(batch))
@@ -164,9 +242,9 @@ def translate(
                     raise VietdubError(f"Bộ dịch trả về sai định dạng ở câu {seg.index}: {seg.text!r}")
                 result.append(text)
         for seg, text in zip(batch, result):
-            if _suspect(seg.text, text):
-                text = one(seg, REMINDER) or text
-                if _suspect(seg.text, text):
+            if _suspect(seg.text, text, target):
+                text = one(seg, reminder) or text
+                if _suspect(seg.text, text, target):
                     unresolved.append(seg.index)
             seg.translation = text
     return unresolved

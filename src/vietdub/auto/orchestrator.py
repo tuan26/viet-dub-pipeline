@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+import json
 import os
 import shutil
 import signal
@@ -21,13 +22,15 @@ from pathlib import Path
 from typing import Callable
 
 from .. import media
+from .. import shorts as shorts_module
 from ..ingest import fetch as ingest_fetch
 from ..ingest import net
 from ..ingest.catalog import Item
-from ..models import TransientError, VietdubError
-from ..rights import check_rights
+from ..models import Segment, TransientError, VietdubError
+from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
 from . import sources as sources_module
+from . import creating, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -70,6 +73,13 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
     free = shutil.disk_usage(cfg.library).free / 1e9
     if free < limits["min_free_gb"]:
         raise TransientError(f"Đĩa chỉ còn {free:.1f} GB, dưới mức tối thiểu {limits['min_free_gb']} GB.")
+    made: dict = {}
+    if video["source"] == CREATED:
+        def progress(message: str) -> None:
+            store.update(video["id"], progress=message[:200])
+
+        made = creating.build(cfg, store, video, progress)
+        video = {**video, "path": str(made.pop("path"))}
     item = _item(video)
     local = bool(item.path) and Path(item.path).is_file()
     if local:
@@ -95,12 +105,13 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
         if not local:
             path.unlink(missing_ok=True)
         raise
-    twin = store.by_hash(digest, video["id"])
+    # a version in another language has the same picture as its main video on purpose
+    twin = None if video["parent"] else store.by_hash(digest, video["id"])
     if twin:
         if not local:
             path.unlink(missing_ok=True)
         return {"state": "DUPLICATE", "content_hash": digest, "duration": seconds, "error": f"Trùng nội dung với {twin['id']}"}
-    return {"state": "DOWNLOADED", "content_hash": digest, "duration": seconds, "path": str(path), "download_url": item.download_url}
+    return {"state": "DOWNLOADED", "content_hash": digest, "duration": seconds, "path": str(path), "download_url": item.download_url} | made
 
 
 def dub(cfg: Config, store: Store, video: dict) -> dict:
@@ -115,10 +126,17 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
     minutes = (video["duration"] or 0) / 60
     if used + minutes > limits["daily_minutes"]:
         raise Defer(midnight + 86400, f"Hết hạn mức hôm nay ({used:.0f}/{limits['daily_minutes']:.0f} phút); chờ sang ngày mai.")
-    source = (video["page_url"] or "") + (f" — {video['permission']}" if video["permission"] else "")
-    rights = check_rights(video["license"], source, video["attribution"])
+    rights = rights_of(video)
     args = argparse.Namespace(**{k: (Path(v) if k in ("glossary", "speaker_model") and v else v) for k, v in cfg.dubbing.items()})
+    if rights.created:  # the narration is ready: nothing to recognise, separate or tell apart
+        args.separate, args.speakers, args.force = False, None, False
     out_dir = cfg.library / "dubbed" / _item(video).slug()
+    args.to = video["target"] or "vi"
+    if video["parent"]:
+        main = store.get(video["parent"])
+        out_dir = out_dir.with_name(f"{_item(main).slug()}.{args.to}")  # slugs are cut short, so name it after the main one
+        if main["out_dir"]:
+            versions.seed(Path(main["out_dir"]), out_dir, args.to)
     job = cli._job(args, Path(video["path"]), out_dir, rights, None, args.lang or cli._language(video["language"] or ""))
     def progress(message: str) -> None:
         try:
@@ -135,8 +153,38 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
 
 def check(cfg: Config, store: Store, video: dict) -> dict:
     result = qc_module.check(Path(video["out_dir"]), cfg.qc)
-    return {"state": result["status"], "qc": {"status": result["status"], "reasons": result["reasons"],
+    publishing.write_title(cfg, store, video)
+    fields, notes = versions.chain(cfg, store, video)
+    for text in notes:
+        store.log(video["id"], "chain", "info", text)
+    return fields | {"state": result["status"], "qc": {"status": result["status"], "reasons": result["reasons"],
                                                "critical": result["critical"], "warnings": result["warnings"]}}
+
+
+def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
+    """Shorts of a dubbed video, in the language of that dub."""
+    from ..engines.translate import ChatConfig
+
+    out = Path(video["out_dir"] or "")
+    if not video["out_dir"] or not (out / "report.json").is_file():
+        raise VietdubError("Video này chưa có bản lồng tiếng để cắt.")
+    report = json.loads((out / "report.json").read_text(encoding="utf-8"))
+    lines = [Segment.from_dict(d) for d in json.loads((out / "work" / "segments.json").read_text(encoding="utf-8"))]
+    lines = [s for s in lines if any(c.isalnum() for c in s.translation)]  # the others are silent in the dub
+    d, chat = cfg.dubbing, None
+    if d["translator"] != "none":
+        chat = ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat
+
+    def progress(message: str) -> None:
+        try:
+            store.update(video["id"], progress=message[:200])
+        except Exception:
+            pass
+
+    # the confirmation for a written permission was required when the job was queued
+    return len(shorts_module.make(out / report["output"], lines, out / "shorts",
+                                  rights_of(video), cfg.shorts, chat,
+                                  cut_confirmed=True, log=progress, target=video["target"] or "vi"))
 
 
 @dataclass
@@ -145,6 +193,8 @@ class Steps:
     download: Callable = download
     dub: Callable = dub
     check: Callable = check
+    shorts: Callable = cut_shorts
+    publish: Callable = publishing.send
 
 
 def import_sources(cfg: Config, store: Store) -> int:
@@ -240,6 +290,46 @@ def _attempt(cfg: Config, store: Store, video: dict, waiting_state: str, stage: 
         return waiting_state
 
 
+def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: "Heartbeat | None" = None) -> bool:
+    """Make the shorts of one queued video. A failure is shown on the video and leaves its
+    dub alone. False when nothing is waiting."""
+    video = store.claim_shorts(worker)
+    if not video:
+        return False
+    if beat:
+        beat.status, beat.video_id, beat.stage = "busy", video["id"], "shorts"
+        store.worker_beat(worker, os.getpid(), socket.gethostname(), "busy", video["id"], "shorts")
+    log(f"shorts: {video['id']}")
+    started = time.time()
+    try:
+        made = steps.shorts(cfg, store, video)
+        store.finish_shorts(video["id"], "DONE")
+        store.log(video["id"], "shorts", "info", f"Đã cắt {made} Short [{worker}]", time.time() - started)
+    except (KeyboardInterrupt, SystemExit):
+        store.finish_shorts(video["id"], "QUEUED")
+        raise
+    except Exception as exc:
+        detail = str(exc) if isinstance(exc, VietdubError) else f"{type(exc).__name__}: {exc}"
+        store.finish_shorts(video["id"], "FAILED", detail)
+        store.log(video["id"], "shorts", "error", f"Không cắt được Short: {detail}", time.time() - started)
+        log(f"  {video['id']}: cắt Short lỗi — {detail}")
+    finally:
+        if beat:
+            beat.status, beat.video_id, beat.stage = "idle", None, None
+    return True
+
+
+def run_upload(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: "Heartbeat") -> bool:
+    def started(row: dict) -> None:
+        beat.status, beat.video_id, beat.stage = "busy", row["video_id"], "publish"
+        store.worker_beat(worker, os.getpid(), socket.gethostname(), "busy", row["video_id"], "publish")
+
+    try:
+        return publishing.run_next(cfg, store, worker, steps.publish, log, started)
+    finally:
+        beat.status, beat.video_id, beat.stage = "idle", None, None
+
+
 def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool = False,
              steps: Steps | None = None, log: Callable[[str], None] = print) -> dict:
     steps = steps or Steps()
@@ -249,15 +339,24 @@ def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool 
     summary["discover"] = discover(cfg, store, steps, dry_run, log)
     if dry_run:
         return summary
+    creating.when_idle(cfg, store)
     budget = cfg.limits["max_items_per_run"]
-    for waiting, stage, fn in (("APPROVED", "download", steps.download), ("DOWNLOADED", "dub", steps.dub), ("DUBBED", "check", steps.check)):
-        done = 0
-        while done < budget and (video := store.claim(waiting, worker)):
+    stages = (("APPROVED", "download", steps.download), ("DOWNLOADED", "dub", steps.dub), ("DUBBED", "check", steps.check))
+    done = dict.fromkeys(("download", "dub", "check"), 0)
+    # twice: checking a video may queue its other languages, which are finished in the same round
+    for waiting, stage, fn in stages * 2:
+        while done[stage] < budget and (video := store.claim(waiting, worker)):
             log(f"{stage}: {video['id']}")
             state = _attempt(cfg, store, video, waiting, stage, fn, log)
             summary["states"][state] = summary["states"].get(state, 0) + 1
             summary["processed"] += 1
-            done += 1
+            done[stage] += 1
+    summary["shorts"] = 0
+    while summary["shorts"] < budget and run_shorts(cfg, store, worker, steps, log):
+        summary["shorts"] += 1
+    summary["published"] = 0
+    while summary["published"] < budget and publishing.run_next(cfg, store, worker, steps.publish, log):
+        summary["published"] += 1
     return summary
 
 
@@ -327,11 +426,14 @@ def work(cfg: Config, store: Store, name: str, steps: Steps | None = None, max_c
                 for vid in store.recover_stale(cfg.limits["stale_minutes"] * 60):
                     log(f"Khôi phục {vid}")
                 discover(cfg, store, steps, False, log)
+                creating.when_idle(cfg, store)
                 video = None
                 for waiting, stage, fn_name in STAGES:
                     video = store.claim(waiting, name)
                     if video:
                         break
+                if not video and (run_shorts(cfg, store, name, steps, log, beat) or run_upload(cfg, store, name, steps, log, beat)):
+                    continue
                 if not video:
                     beat.status, beat.video_id, beat.stage = "idle", None, None
                     store.worker_beat(name, os.getpid(), socket.gethostname(), "idle")

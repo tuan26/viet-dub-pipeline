@@ -45,3 +45,7 @@ class TransientError(VietdubError):
 
 class ReviewNeeded(VietdubError):
     """The run stopped on purpose so a person can check speakers and voices."""
+
+
+class NoSpeech(VietdubError):
+    """Speech recognition ran and found nobody speaking."""

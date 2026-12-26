@@ -2,6 +2,26 @@
 
 Hướng dẫn cho một máy Linux hoặc macOS (Windows: dùng WSL2). Không cần GPU, không cần API trả phí.
 
+## Cài trên Windows
+
+Phần mềm cần Linux, nên trên Windows hãy chạy trong WSL2. Mở PowerShell bằng quyền quản trị:
+
+```powershell
+wsl --install -d Ubuntu-24.04
+```
+
+Khởi động lại máy, mở **Ubuntu** từ menu Start, tạo tên và mật khẩu, rồi cài các gói cần thiết:
+
+```bash
+sudo apt update && sudo apt install -y git ffmpeg python3-venv fonts-liberation fonts-noto-cjk
+```
+
+Bản tối thiểu, không tách nhạc nền và không nhận diện người nói: `pip install -e '.[asr,tts,web]'`. Mở thư mục hiện tại trong
+File Explorer bằng `explorer.exe .`. Mở dashboard bằng trình duyệt của Windows tại http://127.0.0.1:8800.
+
+Máy dưới 24 GB RAM nên dịch bằng Gemini (`translator = "gemini"`, biến môi trường `GEMINI_API_KEY`), vì WSL mặc định chỉ dùng
+được khoảng một nửa RAM của máy.
+
 ## 1. Yêu cầu
 
 | Thành phần | Ghi chú |
@@ -59,6 +79,23 @@ cp docs/pipeline.example.toml pipeline.toml
 
 Các mục cần xem: `[storage] database`, `[dubbing]` (model dịch, giọng), `[limits]` (dung lượng, RAM, số phút mỗi ngày),
 `[server] workers` và `cpu_threads`. Nguồn video có thể để trống trong file và thêm sau trên Dashboard.
+
+### Chọn AI để dịch và viết kịch bản
+
+| `translator` | Biến môi trường | Model mặc định | Chi phí |
+|---|---|---|---|
+| `ollama` | không cần | `gemma3:12b` | miễn phí, chạy trên máy bạn |
+| `gemini` | `GEMINI_API_KEY` | `gemini-3.5-flash-lite` | theo Google |
+| `deepseek` | `DEEPSEEK_API_KEY` | `deepseek-flash` | trả trước |
+| `openai` | `OPENAI_API_KEY` | `gpt-6-luna` | trả trước; gói ChatGPT không bao gồm API |
+
+Có thể đặt nhiều khoá cùng lúc rồi đổi `translator` khi cần. Khoá chỉ đọc từ biến môi trường, không ghi vào `pipeline.toml`.
+Trừ Ollama, lời thoại được gửi tới dịch vụ bạn chọn. Tên model tra ngày 2026-12-26; dịch vụ đổi model thì đặt `model` trong
+`[dubbing]`. Kiểm tra mọi khoá đã đặt:
+
+```bash
+vietdub ai
+```
 
 ## 4. Khởi động
 
@@ -145,3 +182,27 @@ docker compose -f docker/compose.yml up -d --build
 | Video đứng ở "Chờ lồng tiếng" | Hết hạn mức phút trong ngày, RAM/ổ đĩa dưới ngưỡng, hoặc video đang tạm dừng (xem ghi chú lỗi) |
 | Không dịch được | Ollama có đang chạy không, `[dubbing] base_url` và `model` |
 | Trang báo "Phiên làm việc hết hạn" | Tải lại trang; phiên đăng nhập kéo dài 12 giờ |
+
+## Bật trang Xu hướng
+
+1. Mở Google Cloud Console, tạo dự án, bật **YouTube Data API v3**.
+2. Vào Credentials → Create API key, giới hạn khoá chỉ dùng cho YouTube Data API v3.
+3. Đặt biến môi trường `YOUTUBE_API_KEY` trên máy chạy `vietdub serve`, rồi khởi động lại.
+
+Mỗi lần quét theo chủ đề dùng 2 lệnh tìm kiếm và khoảng 2 lệnh đọc cho mỗi kênh, tính vào hạn mức miễn phí mỗi ngày.
+
+## Đăng lên YouTube
+
+1. Trong cùng dự án Google Cloud, bật **YouTube Data API v3**.
+2. Mở Google Auth Platform: điền tên ứng dụng, chọn đối tượng **External**.
+3. Vào Clients → Create client, loại **Desktop app**. Lưu Client ID và Client secret.
+4. Đặt hai biến môi trường `YOUTUBE_CLIENT_ID` và `YOUTUBE_CLIENT_SECRET` trên máy chạy `vietdub serve`, rồi khởi động lại.
+5. Mở dashboard bằng địa chỉ `http://127.0.0.1:8800` trên chính máy đó, vào **Phát hành → Kết nối kênh YouTube**. Google có thể
+   cảnh báo ứng dụng chưa được xác minh; đây là ứng dụng của chính bạn.
+6. Chọn kênh cho từng ngôn ngữ, rồi đăng thử một video ở chế độ riêng tư.
+
+- Ở chế độ **Testing**, tài khoản phải nằm trong danh sách người dùng thử và kết nối hết hạn sau 7 ngày. Chuyển sang
+  **In production** (mục Audience) rồi kết nối lại để không phải làm lại mỗi tuần.
+- Mở dashboard qua tên miền thì cần loại **Web application** và khai báo `https://<tên miền>/youtube/callback`.
+- Hạn mức mặc định là 100 lượt tải lên mỗi ngày cho một dự án (tra ngày 2026-12-26). Hết hạn mức thì worker chờ 6 giờ rồi thử lại.
+- Mã truy cập kênh nằm trong `library/youtube/`. Đừng chia sẻ thư mục đó.

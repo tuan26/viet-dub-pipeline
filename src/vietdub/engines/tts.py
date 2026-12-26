@@ -6,6 +6,7 @@ import time
 from pathlib import Path
 from typing import Callable
 
+from .. import languages
 from ..models import TransientError, VietdubError
 
 SynthFn = Callable[[str, Path], Path]  # (text, path without suffix) -> written audio file
@@ -86,9 +87,13 @@ def beep() -> SynthFn:
     return synth
 
 
-def get(name: str, voice: str | None) -> SynthFn:
+def get(name: str, voice: str | None, target: str = "vi") -> SynthFn:
+    if target != "vi":
+        voice = None  # the configured voice is a Vietnamese one
+        if name == "piper":
+            raise VietdubError("Piper ở đây chỉ dùng cho giọng tiếng Việt; dùng --tts edge cho ngôn ngữ khác.")
     if name == "edge":
-        return edge(voice or "vi-VN-HoaiMyNeural")
+        return edge(voice or languages.get(target).female)
     if name == "piper":
         return piper(voice)
     if name == "beep":

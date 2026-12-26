@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+{% block title %}Xu hướng{% endblock %}
+{% block content %}
+<h1>Kênh đang được xem nhiều</h1>
+<p class="muted">Số liệu công khai từ YouTube Data API, xếp theo lượt xem mỗi ngày của video mới đăng. Dùng để chọn chủ đề và cách làm, không tải video của các kênh này.
+YouTube không công khai kênh nào đang bật kiếm tiền, nên bảng không có thông tin đó. Báo cáo tự xoá sau {{ keep_days }} ngày.</p>
+{% if not has_key %}<div class="flash error">Máy chủ chưa có biến môi trường <code>YOUTUBE_API_KEY</code>. Xem cách tạo khoá miễn phí trong docs/INSTALL.md.</div>
+{% elif allowed(user.role, 'reviewer') %}
+<form method="post" action="/trends/scan" class="card stack">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label>Chủ đề <input name="query" maxlength="100" placeholder="Ví dụ: nấu ăn, khoa học. Để trống: bảng phổ biến của quốc gia"></label>
+  <label>Quốc gia (2 chữ cái) <input name="region" value="VN" maxlength="2" required></label>
+  <label>Video đăng trong số ngày <input name="days" type="number" min="1" max="365" value="30" required></label>
+  <label>Số kênh <input name="channels" type="number" min="1" max="50" value="15" required></label>
+  <label class="check"><input type="checkbox" name="shorts_only" value="1" checked> Chỉ tính video dài tối đa 3 phút</label>
+  <button class="primary">Quét</button>
+</form>{% endif %}
+{% if reports|length > 1 %}<p>Lần quét: {% for r in reports[:10] %}<a href="/trends?key={{ r.key }}">{% if report and r.key == report.key %}<b>{% endif %}{{ r.query or 'bảng phổ biến ' ~ r.region }} ({{ r.scanned_at|ts }}){% if report and r.key == report.key %}</b>{% endif %}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+{% if report %}
+<h2>{{ report.query or 'Bảng phổ biến' }} · {{ report.region }} · {{ report.days }} ngày</h2>
+{% if report.keywords %}<p>Từ hay gặp trong tiêu đề: {{ report.keywords|join(', ') }}</p>{% endif %}
+<table>
+  <tr><th>Kênh</th><th>Lượt xem/ngày</th><th>Đăng ký</th><th>Video/tuần</th><th>Độ dài thường gặp</th><th>Video được xem nhiều</th></tr>
+  {% for c in report.channels %}<tr>
+    <td><a href="{{ c.url }}" target="_blank" rel="noopener"><b>{{ c.name }}</b></a>{% if c.breakout %}<br><span class="badge g-done">kênh nhỏ bật nhanh</span>{% endif %}
+      {% if c.keywords %}<br><small class="muted">{{ c.keywords|join(', ') }}</small>{% endif %}</td>
+    <td>{{ '{:,}'.format(c.views_per_day) }}</td><td>{{ 'ẩn' if c.subscribers is none else '{:,}'.format(c.subscribers) }}</td>
+    <td>{{ c.uploads_per_week }}</td><td>{{ c.median_seconds }}s<br><small class="muted">{{ '%.0f' % (c.shorts_share * 100) }}% dưới 3 phút</small></td>
+    <td>{% for b in c.best[:3] %}<a href="{{ b.url }}" target="_blank" rel="noopener">{{ b.title }}</a> <small class="muted">{{ '{:,}'.format(b.views) }}</small><br>{% endfor %}</td>
+  </tr>{% else %}<tr><td colspan="6" class="muted">Không thấy kênh nào.</td></tr>{% endfor %}
+</table>
+<h2>Video Creative Commons dùng lại được</h2>
+<p class="muted">Người đăng tự khai giấy phép, nên hãy kiểm tra họ có đúng là chủ video không. Khi dùng phải ghi công tác giả.</p>
+<table><tr><th>Video</th><th>Kênh</th><th>Lượt xem</th><th>Dài</th><th></th></tr>
+  {% for r in report.reusable %}<tr><td><a href="{{ r.url }}" target="_blank" rel="noopener">{{ r.title }}</a></td><td>{{ r.channel }}</td>
+    <td>{{ '{:,}'.format(r.views) }}</td><td>{{ r.seconds|minutes }} phút</td>
+    <td class="actions">{% if ('youtube:' ~ r.id) in known %}<a href="/video?id={{ ('youtube:' ~ r.id)|urlencode }}">đã thêm</a>{% elif allowed(user.role, 'admin') %}
+      <form method="post" action="/trends/add" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="key" value="{{ report.key }}"><input type="hidden" name="video" value="{{ r.id }}"><button>Thêm vào danh sách</button></form>{% endif %}</td></tr>
+  {% else %}<tr><td colspan="5" class="muted">Không thấy video nào.</td></tr>{% endfor %}
+</table>
+{% else %}<p class="muted">Chưa có lần quét nào.</p>{% endif %}
+{% endblock %}

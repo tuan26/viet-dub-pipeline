@@ -11,6 +11,10 @@
     {% for s in sources %}<option {{ 'selected' if s == source }}>{{ s }}</option>{% endfor %}</select>
   <button>Lọc</button> {% if q or state or source or group %}<a href="/videos">Bỏ lọc</a>{% endif %}
 </form>
+{% if allowed(user.role, 'reviewer') %}<form class="filters" method="post" action="/video/create">
+  <input type="hidden" name="csrf" value="{{ csrf }}"><input name="topic" maxlength="100" placeholder="Chủ đề (trống: AI tự chọn)" aria-label="Chủ đề video tự tạo">
+  <button>Tự tạo video</button>
+</form>{% endif %}
 <table>
   <tr><th>Video</th><th>Nguồn</th><th>Trạng thái</th><th>Phút</th><th>Ghi chú</th><th>Cập nhật</th><th></th></tr>
   {% for v in videos %}

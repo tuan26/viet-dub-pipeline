@@ -238,15 +238,15 @@ def test_reviewer_confirms_speakers_and_cast(project, monkeypatch):
     store.update(vid, state="NEEDS_REVIEW")
     c = client(project)
     token = setup_admin(c)
-    male = review_edit.voice_id(casting.EDGE_VOICES["male"])
-    female = review_edit.voice_id(casting.EDGE_VOICES["female"])
+    male = review_edit.voice_id(casting.voices()["male"])
+    female = review_edit.voice_id(casting.voices()["female"])
     r = c.post("/review/save", headers={"X-CSRF": token}, json={
         "id": vid, "lines": [{"index": 3, "speaker": "HERO"}], "cast": {"S1": male, "S2": female, "HERO": female},
         "confirm_speakers": True})
     assert r.status_code == 200, r.text
     spk = json.loads((out / "work" / "speakers.json").read_text())
     assert set(spk) == {"S1", "S2", "HERO"} and all(v["confirmed_by"] == "admin" for v in spk.values())
-    assert spk["S1"]["voice"] == casting.EDGE_VOICES["male"] and spk["S1"]["gender"] == "male"
+    assert spk["S1"]["voice"] == casting.voices()["male"] and spk["S1"]["gender"] == "male"
     assert not any(s["uncertain"] for s in json.loads((out / "work" / "segments.json").read_text()))
     assert {"speaker", "voice", "confirm_speakers"} <= {e["kind"] for e in store.edits(vid)}
     r = c.post("/review/save", headers={"X-CSRF": token}, json={"id": vid, "lines": [{"index": 1, "speaker": "bad/name"}], "cast": {}})

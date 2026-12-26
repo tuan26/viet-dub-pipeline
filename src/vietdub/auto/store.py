@@ -21,8 +21,9 @@ STATES = ("AWAITING_RIGHTS", "APPROVED", "DOWNLOADING", "DOWNLOADED", "DUBBING",
           "QC_PASS", "NEEDS_REVIEW", "READY", "REJECTED", "DUPLICATE", "FAILED", "DELETED")
 FIELDS = ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language", "permission",
           "rights_basis", "state", "content_hash", "path", "out_dir", "duration", "attempts", "next_attempt_at",
-          "error", "qc", "locked_by", "locked_at", "created_at", "updated_at")
-SCHEMA_VERSION = 2
+          "error", "qc", "locked_by", "locked_at", "created_at", "updated_at", "target", "parent")
+SCHEMA_VERSION = 5
+CHECKED = ("QC_PASS", "NEEDS_REVIEW", "READY")  # states with a finished dub that nobody rejected
 
 
 class Store:
@@ -120,6 +121,12 @@ class Store:
                 self._v1()
             if version < 2:
                 self._v2()
+            if version < 3:
+                self._v3()
+            if version < 4:
+                self._v4()
+            if version < 5:
+                self._v5()
             self.set_setting("schema_version", str(SCHEMA_VERSION))
             if not self.setting("secret_key"):
                 self.set_setting("secret_key", secrets.token_hex(32))
@@ -166,6 +173,29 @@ class Store:
             line_index INTEGER, field TEXT, old_value TEXT, new_value TEXT)""")
         self.sql("CREATE INDEX IF NOT EXISTS events_video ON events (video_id, id)")
         self.sql("CREATE INDEX IF NOT EXISTS edits_video ON edits (video_id, id)")
+
+    def _v3(self) -> None:
+        """Cutting shorts is a queue of its own next to the video's state: an approved video
+        stays approved while, and after, its shorts are made."""
+        real = "DOUBLE PRECISION" if self.pg else "REAL"
+        for column, decl in (("shorts", "TEXT"), ("shorts_by", "TEXT"), ("shorts_at", real), ("shorts_error", "TEXT")):
+            self._add_column("videos", column, decl)
+
+    def _v4(self) -> None:
+        """Versions in other languages: ``target`` is empty for the main, Vietnamese one."""
+        for column in ("target", "parent"):
+            self._add_column("videos", column, "TEXT")
+
+    def _v5(self) -> None:
+        """Uploads to YouTube. The index makes it impossible to queue the same file twice."""
+        serial = "BIGSERIAL PRIMARY KEY" if self.pg else "INTEGER PRIMARY KEY AUTOINCREMENT"
+        real = "DOUBLE PRECISION" if self.pg else "REAL"
+        self.sql(f"""CREATE TABLE IF NOT EXISTS uploads (
+            id {serial}, video_id TEXT NOT NULL, kind TEXT NOT NULL, channel TEXT NOT NULL, file TEXT NOT NULL, file_mtime {real},
+            file_bytes BIGINT, body TEXT NOT NULL, username TEXT, state TEXT NOT NULL, session TEXT, sent BIGINT NOT NULL DEFAULT 0,
+            youtube_id TEXT, error TEXT, attempts INTEGER NOT NULL DEFAULT 0, next_attempt_at {real} NOT NULL DEFAULT 0,
+            locked_by TEXT, locked_at {real}, created_at {real} NOT NULL, updated_at {real} NOT NULL)""")
+        self.sql("CREATE UNIQUE INDEX IF NOT EXISTS uploads_active ON uploads (video_id, kind) WHERE state IN ('QUEUED', 'RUNNING')")
 
     # --- settings
     def setting(self, key: str, default: str | None = None) -> str | None:
@@ -222,6 +252,61 @@ class Store:
     def touch(self, video_id: str, worker: str) -> None:
         """Heartbeat for a video being worked on, so it is not mistaken for abandoned work."""
         self.sql("UPDATE videos SET locked_at = ? WHERE id = ? AND locked_by = ?", (time.time(), video_id, worker))
+        self.sql("UPDATE videos SET shorts_at = ? WHERE id = ? AND shorts_by = ? AND shorts = 'RUNNING'", (time.time(), video_id, worker))
+        self.sql("UPDATE uploads SET locked_at = ? WHERE video_id = ? AND locked_by = ? AND state = 'RUNNING'", (time.time(), video_id, worker))
+
+    # --- upload queue: QUEUED -> RUNNING -> DONE, FAILED or CANCELLED
+    def add_upload(self, row: dict) -> bool:
+        """False when the same file is already waiting or being uploaded."""
+        row = {**row, "state": "QUEUED", "created_at": time.time(), "updated_at": time.time()}
+        return bool(self.sql(f"INSERT INTO uploads ({', '.join(row)}) VALUES ({', '.join('?' for _ in row)}) "
+                             "ON CONFLICT DO NOTHING RETURNING id", tuple(row.values())))
+
+    def uploads(self, video_id: str | None = None, limit: int = 200) -> list[dict]:
+        where, params = ("WHERE u.video_id = ?", (video_id, limit)) if video_id else ("", (limit,))
+        return self.sql(f"""SELECT u.*, v.title AS video_title, v.state AS video_state FROM uploads u JOIN videos v ON v.id = u.video_id
+                            {where} ORDER BY u.id DESC LIMIT ?""", params)
+
+    def claim_upload(self, worker: str) -> dict | None:
+        """Only versions that are approved at this moment are uploaded."""
+        skip, now = " FOR UPDATE OF u SKIP LOCKED" if self.pg else "", time.time()
+        rows = self.sql(f"""UPDATE uploads SET state = 'RUNNING', locked_by = ?, locked_at = ?, updated_at = ? WHERE id = (
+                            SELECT u.id FROM uploads u JOIN videos v ON v.id = u.video_id WHERE u.state = 'QUEUED' AND v.state = 'READY'
+                            AND v.paused = 0 AND u.next_attempt_at <= ? ORDER BY u.id LIMIT 1{skip}) RETURNING *""", (worker, now, now, now))
+        return rows[0] if rows else None
+
+    def set_upload(self, upload_id: int, **fields) -> None:
+        fields["updated_at"] = time.time()
+        self.sql(f"UPDATE uploads SET {', '.join(f'{k} = ?' for k in fields)} WHERE id = ?", (*fields.values(), upload_id))
+
+    def move_upload(self, upload_id: int, state: str) -> dict | None:
+        """A person cancels a waiting upload (CANCELLED) or retries a failed one (QUEUED)."""
+        came_from = {"CANCELLED": "QUEUED", "QUEUED": "FAILED"}[state]
+        rows = self.sql("""UPDATE uploads SET state = ?, attempts = 0, next_attempt_at = 0, error = NULL, updated_at = ?
+                           WHERE id = ? AND state = ? AND NOT EXISTS (SELECT 1 FROM uploads o WHERE o.video_id = uploads.video_id
+                           AND o.kind = uploads.kind AND o.id <> uploads.id AND o.state IN ('QUEUED', 'RUNNING')) RETURNING *""",
+                        (state, time.time(), upload_id, came_from))
+        return rows[0] if rows else None
+
+    def uploading(self, video_id: str) -> bool:
+        return bool(self.sql("SELECT 1 AS x FROM uploads WHERE video_id = ? AND state = 'RUNNING' LIMIT 1", (video_id,)))
+
+    # --- shorts queue: NULL -> QUEUED -> RUNNING -> DONE or FAILED
+    def queue_shorts(self, video_id: str) -> bool:
+        """False when the video has no checked dub, or its shorts are already waiting or being made."""
+        return bool(self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_error = NULL, updated_at = ? WHERE id = ?
+                                AND state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY')
+                                AND (shorts IS NULL OR shorts NOT IN ('QUEUED', 'RUNNING')) RETURNING id""", (time.time(), video_id)))
+
+    def claim_shorts(self, worker: str) -> dict | None:
+        skip = " FOR UPDATE SKIP LOCKED" if self.pg else ""
+        rows = self.sql(f"""UPDATE videos SET shorts = 'RUNNING', shorts_by = ?, shorts_at = ? WHERE id = (
+                            SELECT id FROM videos WHERE shorts = 'QUEUED' AND state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY') AND paused = 0
+                            ORDER BY updated_at, id LIMIT 1{skip}) RETURNING *""", (worker, time.time()))
+        return rows[0] if rows else None
+
+    def finish_shorts(self, video_id: str, result: str, error: str | None = None) -> None:
+        self.update(video_id, shorts=result, shorts_error=error, shorts_by=None, shorts_at=None, progress=None)
 
     def release(self, video_id: str, state: str, **fields) -> None:
         self.update(video_id, state=state, locked_by=None, locked_at=None, **fields)
@@ -231,6 +316,14 @@ class Store:
         folder is kept, so the dubbing step resumes instead of starting over."""
         cutoff = time.time() - older_than_seconds
         recovered = []
+        for row in self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_by = NULL, shorts_at = NULL
+                               WHERE shorts = 'RUNNING' AND shorts_at < ? RETURNING id""", (cutoff,)):
+            self.log(row["id"], "recover", "warning", "Trả việc cắt Short lại hàng đợi: worker ngừng báo hoạt động")
+            recovered.append(row["id"])
+        for row in self.sql("""UPDATE uploads SET state = 'QUEUED', locked_by = NULL, locked_at = NULL
+                               WHERE state = 'RUNNING' AND locked_at < ? RETURNING video_id""", (cutoff,)):
+            self.log(row["video_id"], "recover", "warning", "Trả việc đăng YouTube lại hàng đợi: worker ngừng báo hoạt động")
+            recovered.append(row["video_id"])
         for row in self.sql("SELECT id, state, locked_by FROM videos WHERE locked_at IS NOT NULL AND locked_at < ?", (cutoff,)):
             if row["state"] in BACK:
                 # only if nobody touched it in between
@@ -242,6 +335,29 @@ class Store:
                              f"Trả lại hàng đợi: {row['locked_by']} ngừng báo hoạt động khi đang ở {row['state']}")
                     recovered.append(row["id"])
         return recovered
+
+    def versions(self, video_id: str) -> list[dict]:
+        """The other-language versions made from a video."""
+        return self.sql("SELECT * FROM videos WHERE parent = ? AND state <> 'DELETED' ORDER BY id", (video_id,))
+
+    def count_created(self, since: float = 0.0) -> int:
+        """Videos made by this system, not counting their other languages."""
+        return self.sql("SELECT COUNT(*) AS n FROM videos WHERE source = 'created' AND parent IS NULL AND created_at >= ?", (since,))[0]["n"]
+
+    def created_titles(self) -> list[str]:
+        rows = self.sql("SELECT title FROM videos WHERE source = 'created' AND parent IS NULL AND title <> '' ORDER BY created_at")
+        return [r["title"] for r in rows]
+
+    def busy_or_recent(self, since: float) -> bool:
+        """Is anything being processed, or did a usable video come in after ``since``? One made
+        here counts even when it failed, so a broken setup does not try again at once."""
+        return bool(self.sql("""SELECT 1 AS x FROM videos
+            WHERE (paused = 0 AND state IN ('APPROVED', 'DOWNLOADING', 'DOWNLOADED', 'DUBBING', 'DUBBED', 'CHECKING'))
+            OR (parent IS NULL AND created_at >= ? AND (source = 'created' OR state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY'))) LIMIT 1""",
+                             (since,)))
+
+    def path_shared(self, video_id: str, path: str) -> bool:
+        return bool(self.sql("SELECT id FROM videos WHERE path = ? AND id <> ? AND state <> 'DELETED' LIMIT 1", (path, video_id)))
 
     def by_hash(self, content_hash: str, not_id: str) -> dict | None:
         rows = self.sql("""SELECT * FROM videos WHERE content_hash = ? AND id <> ? AND state NOT IN ('DUPLICATE', 'DELETED')

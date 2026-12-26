@@ -9,7 +9,10 @@ from __future__ import annotations
 import json
 import re
 import subprocess
+import unicodedata
 from pathlib import Path
+
+from .. import languages
 
 DISCLAIMER = ("Kiểm tra tự động chỉ đo các lỗi kỹ thuật (file, thời lượng, âm lượng, câu chưa dịch, câu bị cắt, "
               "tiếng người không có câu thoại, người nói không chắc). QC_PASS không có nghĩa là bản dịch đúng nghĩa, "
@@ -27,7 +30,6 @@ LINE_FLAGS = {
     "doc_nhanh": "Phải đọc nhanh hơn 1,25 lần", "nguoi_noi_khong_chac": "Máy không chắc ai nói câu này",
     "so_khong_khop": "Con số trong câu gốc không có trong bản dịch", "do_dai_la": "Độ dài bản dịch khác thường so với câu gốc",
 }
-_FOREIGN = re.compile(r"[一-鿿぀-ヿ가-힯]")
 _CJK = re.compile(r"[一-鿿぀-ヿ가-힯]")
 
 
@@ -95,10 +97,11 @@ def line_flags(segments: list[dict], report: dict) -> dict[int, list[str]]:
     untranslated = set(report.get("untranslated", []))
     truncated = set(report.get("truncated", []))
     speed = {int(k): v for k, v in (report.get("line_speed") or {}).items()}
+    target = report.get("language") or "vi"
     flags: dict[int, list[str]] = {}
     for s in segments:
         own, text, tr = [], s.get("text", ""), s.get("translation", "")
-        if s["index"] in untranslated or _FOREIGN.search(tr):
+        if s["index"] in untranslated or languages.foreign(tr, target):
             own.append("chua_dich")
         if s["index"] in truncated:
             own.append("bi_cat")
@@ -107,9 +110,9 @@ def line_flags(segments: list[dict], report: dict) -> dict[int, list[str]]:
         if s.get("uncertain"):
             own.append("nguoi_noi_khong_chac")
         digits = set(re.findall(r"\d+", text))
-        if digits and not digits <= set(re.findall(r"\d+", tr)):
+        if digits and not digits <= set(re.findall(r"\d+", unicodedata.normalize("NFKC", tr))):
             own.append("so_khong_khop")
-        if not _CJK.search(text) and any(c.isalnum() for c in tr):
+        if target != "ja" and not _CJK.search(text) and any(c.isalnum() for c in tr):
             src_words, vi_words = len(text.split()), len(tr.split())
             if src_words >= 4 and not 0.5 <= vi_words / src_words <= 3.5:
                 own.append("do_dai_la")

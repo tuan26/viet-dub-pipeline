@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "_macros.html" import badge, action %}
 {% block title %}{{ v.title or v.id }}{% endblock %}
-{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
+{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') or v.shorts in ('QUEUED', 'RUNNING') or versions|selectattr('state', 'in', ('DOWNLOADED', 'DUBBING', 'DUBBED', 'CHECKING'))|list %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
 {% block content %}
 <p><a href="/videos">← Danh sách video</a></p>
 <div class="row between">
@@ -29,15 +29,37 @@
 </form>
 {% endif %}
 
+{% if versions[0].original or versions[0].dubbed %}
+<section class="card" id="outputs">
+  <h2>Kết quả từng bước</h2>
+  <p>{% if versions[0].original %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=original" target="_blank">Video gốc</a>{% endif %}
+    {% if versions[0].source_srt %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=source_srt&download=1">Phụ đề lời gốc</a>{% endif %}</p>
+  <table><tr><th>Bản</th><th>Trạng thái</th><th>Video dài</th><th>Short</th><th></th></tr>
+  {% for code, lang in LANGUAGES.items() %}{% set made = versions|selectattr('target', 'equalto', code)|first %}<tr>
+    <td>{{ lang.label|replace('tiếng', 'Tiếng') }}</td>
+    {% if made %}{% set base = '/media?id=' ~ (made.id|urlencode) ~ '&kind=' %}
+    <td>{{ badge(made.state) }}</td>
+    <td class="actions">{% if made.dubbed %}<a class="button" href="{{ base }}dubbed&download=1">MP4</a> <a class="button" href="{{ base }}srt&download=1">Phụ đề</a> <a class="button" href="{{ base }}credits&download=1">Ghi công</a>{% else %}<span class="muted">chưa xong</span>{% endif %}</td>
+    <td>{% if made.shorts == 'QUEUED' %}đang chờ cắt{% elif made.shorts == 'RUNNING' %}đang cắt{% elif made.shorts == 'FAILED' %}<span class="bad">lỗi</span>{% elif made.clips %}{{ made.clips|length }} Short{% else %}<span class="muted">chưa có</span>{% endif %}</td>
+    <td class="actions">{% if made.id == v.id %}<span class="muted">đang xem</span>{% else %}<a class="button" href="/video?id={{ made.id|urlencode }}">Mở</a>{% endif %}</td>
+    {% else %}<td><span class="muted">chưa có</span></td><td></td><td></td>
+    <td class="actions">{% if not v.parent and v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY') and allowed(user.role, 'reviewer') %}
+      <form method="post" action="/video/version" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}"><input type="hidden" name="target" value="{{ code }}">
+      {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm {{ lang.label }}</label>{% endif %}
+      <button>Tạo bản này</button></form>{% endif %}</td>{% endif %}</tr>{% endfor %}</table>
+  <p class="muted small">Bản chưa duyệt là bản nháp: hãy xem lại trước khi đăng.</p>
+</section>
+{% endif %}
+
 <div class="grid2">
   <section class="card">
     <h2>Thông tin</h2>
     <dl class="kv">
       <dt>Mã</dt><dd><code>{{ v.id }}</code></dd>
-      <dt>Nguồn</dt><dd><a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a></dd>
+      <dt>Nguồn</dt><dd>{% if v.source == 'youtube_trends' %}<a href="/trends">Xu hướng</a>{% elif v.source == 'created' %}Tự tạo{% else %}<a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a>{% endif %}</dd>
       <dt>Trang gốc</dt><dd>{% if v.page_url and v.page_url.startswith('http') %}<a href="{{ v.page_url }}" target="_blank" rel="noopener">{{ v.page_url }}</a>{% else %}{{ v.page_url }}{% endif %}</dd>
       <dt>Giấy phép</dt><dd>{{ v.license }}</dd>
-      <dt>Tác giả</dt><dd>{{ v.attribution }}</dd>
+      <dt>Tác giả</dt><dd style="white-space: pre-line; overflow-wrap: anywhere">{{ v.attribution }}</dd>
       <dt>Căn cứ quyền</dt><dd>{{ v.rights_basis }}{% if v.permission %}<br><span class="muted">{{ v.permission }}</span>{% endif %}</dd>
       <dt>Thời lượng</dt><dd>{{ v.duration|minutes }} phút</dd>
       <dt>Mã nội dung</dt><dd class="muted"><small>{{ v.content_hash or '' }}</small></dd>
@@ -86,6 +108,58 @@
     <button class="danger">Từ chối</button>
   </form>
   </div>
+</section>
+{% endif %}
+
+{% if v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY') %}
+<section class="card" id="shorts">
+  <h2>Short 9:16</h2>
+  {% if v.shorts == 'QUEUED' %}<p class="muted">Đang chờ worker cắt.</p>
+  {% elif v.shorts == 'RUNNING' %}<p class="muted">Đang cắt{% if v.progress %}: {{ v.progress }}{% endif %}</p>
+  {% else %}
+  {% if v.shorts == 'FAILED' %}<div class="flash error">{{ v.shorts_error }}</div>{% endif %}
+  {% if shorts and shorts.stale %}<div class="flash error">Video đã được xuất lại sau khi cắt. Hãy cắt lại để Short khớp bản mới.</div>{% endif %}
+  {% if allowed(user.role, 'reviewer') %}
+  <form method="post" action="/video/shorts" class="stack">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
+    {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="cut_permitted" value="1" required> Văn bản cho phép bao gồm cả việc cắt thành video ngắn</label>{% endif %}
+    <button class="primary">{{ 'Cắt lại' if shorts else 'Cắt Short' }}</button>
+  </form>{% endif %}
+  {% endif %}
+  {% if shorts %}
+  <p class="muted small">Đoạn do {{ 'AI' if shorts.chosen_by == 'ai' else 'máy chấm điểm' }} chọn. Xem lại từng Short trước khi đăng.</p>
+  <table><tr><th>Tiêu đề gợi ý</th><th>Đoạn</th><th></th></tr>
+  {% for s in shorts.shorts %}{% set link = '/media?id=' ~ (v.id|urlencode) ~ '&kind=short&name=' ~ s.file %}<tr>
+    <td>{{ s.title }}</td><td>{{ '%d:%02d' % (s.start // 60, s.start % 60) }} · {{ s.seconds }}s</td>
+    <td class="actions"><a class="button" href="{{ link }}" target="_blank">Xem</a> <a class="button" href="{{ link }}&download=1">Tải MP4</a>
+      <a class="button" href="{{ link|replace('.mp4', '.txt') }}&download=1">Mô tả</a></td></tr>{% endfor %}
+  </table>{% endif %}
+</section>
+{% endif %}
+
+{% if publishable %}
+<section class="card" id="publish">
+  <h2>Đăng lên YouTube</h2>
+  {% if not channels %}<p class="muted">Chưa kết nối kênh nào. Vào trang <a href="/publish">Phát hành</a> để kết nối.</p>
+  {% elif allowed(user.role, 'reviewer') %}
+  <form method="post" action="/video/publish" class="stack">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
+    <table><tr><th>Đăng</th><th>Loại</th><th>Tiêu đề (tối đa 100 ký tự)</th><th></th></tr>
+    {% for p in publishable %}{% set waiting = p.upload and p.upload.state in ('QUEUED', 'RUNNING') %}<tr>
+      <td><input type="checkbox" name="kind" value="{{ p.kind }}" aria-label="Đăng {{ p.title }}" {{ 'checked' if not p.done and not waiting }} {{ 'disabled' if waiting }}></td>
+      <td>{{ 'Video dài' if p.kind == 'long' else 'Short' }}</td><td><input name="title_{{ p.kind }}" value="{{ p.title }}" maxlength="100" aria-label="Tiêu đề"></td>
+      <td class="muted">{{ 'đang chờ đăng' if waiting else 'đã đăng' if p.done }}</td></tr>{% endfor %}</table>
+    <label>Kênh <select name="channel" required><option value="">— chọn kênh —</option>{% for c in channels %}<option value="{{ c.id }}" {{ 'selected' if channel and c.id == channel.id }}>{{ c.title }}</option>{% endfor %}</select></label>
+    <label>Mô tả (phần ghi công được tự thêm ở cuối) <textarea name="intro" rows="3"></textarea></label>
+    <label>Thẻ, cách nhau bằng dấu phẩy <input name="tags" maxlength="500"></label>
+    <label>Hiển thị <select name="privacy">{% for k, label in PRIVACY.items() %}<option value="{{ k }}" {{ 'selected' if k == defaults.privacy }}>{{ label }}</option>{% endfor %}</select></label>
+    <label>Hẹn giờ công khai (không bắt buộc, giờ của máy chủ) <input type="datetime-local" name="publish_at"></label>
+    <label>Dành cho trẻ em? (YouTube bắt buộc khai báo) <select name="kids" required><option value="">— chọn —</option><option value="no">Không dành cho trẻ em</option><option value="yes">Dành cho trẻ em</option></select></label>
+    <label class="check"><input type="checkbox" name="synthetic" value="1" {{ 'checked' if defaults.synthetic }}> Khai báo có nội dung do AI tạo (giọng lồng tiếng)</label>
+    {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm phát hành trên YouTube</label>{% endif %}
+    {% if publishable|selectattr('done')|list %}<label class="check"><input type="checkbox" name="again" value="1"> Đăng lại cả những video đã đăng</label>{% endif %}
+    <button class="primary">Đăng</button>
+  </form>{% endif %}
 </section>
 {% endif %}
 

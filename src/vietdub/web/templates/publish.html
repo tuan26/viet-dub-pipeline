@@ -1,18 +1,40 @@
 {% extends "base.html" %}
 {% block title %}Phát hành{% endblock %}
+{% block head %}{% if uploads|selectattr('state', 'in', ('QUEUED', 'RUNNING'))|list %}<meta http-equiv="refresh" content="15">{% endif %}{% endblock %}
 {% block content %}
-<h1>Phát hành <span class="soon">sắp có</span></h1>
-<div class="banner">Hệ thống <b>chưa đăng video lên bất kỳ nền tảng nào</b>. Phần này là chỗ dành sẵn cho giai đoạn tiếp theo.</div>
-<div class="grid2">
-  <section class="card"><h2>Đã duyệt, sẵn sàng cho phát hành ({{ ready|length }})</h2>
-    <ul>{% for v in ready %}<li><a href="/video?id={{ v.id|urlencode }}">{{ v.title or v.id }}</a> — <a href="/media?id={{ v.id|urlencode }}&kind=dubbed&download=1">tải MP4</a></li>{% else %}<li class="muted">Chưa có video nào được duyệt.</li>{% endfor %}</ul>
-  </section>
-  <section class="card"><h2>Dự kiến</h2>
-    <ul class="muted">
-      <li>Giai đoạn 3 — tạo nội dung: trailer, video ngắn 9:16, thumbnail, tiêu đề, mô tả, hashtag (chỉ khi giấy phép cho phép cắt ghép).</li>
-      <li>Giai đoạn 4 — phát hành: kết nối YouTube, Facebook, TikTok bằng API chính thức; lịch đăng; chống đăng trùng; theo dõi quota; chế độ chạy thử.</li>
-      <li>Mọi lần đăng đều cần người duyệt; không đăng tự động nội dung chưa được duyệt.</li>
-    </ul>
-  </section>
-</div>
+<h1>Phát hành lên YouTube</h1>
+<p class="muted">Chỉ bản đã duyệt mới được đăng. {% if auto.auto %}Đang bật tự đăng khi duyệt, chế độ: <b>{{ PRIVACY[auto.privacy] }}</b>.{% else %}Tự đăng khi duyệt đang tắt; mở trang của video để đăng.{% endif %}</p>
+{% if not configured %}<div class="flash error">Máy chủ chưa có biến môi trường <code>YOUTUBE_CLIENT_ID</code> và <code>YOUTUBE_CLIENT_SECRET</code>. Cách tạo: docs/INSTALL.md.</div>{% endif %}
+<section class="card">
+  <h2>Kênh đã kết nối</h2>
+  {% if channels %}
+  <form method="post" action="/youtube/channels">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <table><tr><th>Ngôn ngữ</th><th>Đăng lên kênh</th></tr>
+    {% for code, lang in LANGUAGES.items() %}<tr><td>{{ lang.label|replace('tiếng', 'Tiếng') }}</td><td><select name="lang_{{ code }}" {{ 'disabled' if not allowed(user.role, 'admin') }}>
+      <option value="">— không đăng —</option>{% for c in channels %}<option value="{{ c.id }}" {{ 'selected' if code in c.languages }}>{{ c.title }}</option>{% endfor %}</select></td></tr>{% endfor %}</table>
+    {% if allowed(user.role, 'admin') %}<p><button class="primary">Lưu</button>
+    {% for c in channels %}<button name="disconnect" value="{{ c.id }}" class="danger">Ngắt kết nối {{ c.title }}</button> {% endfor %}</p>{% endif %}
+  </form>
+  {% else %}<p class="muted">Chưa có kênh nào.</p>{% endif %}
+  {% if configured and allowed(user.role, 'admin') %}<form method="post" action="/youtube/connect"><input type="hidden" name="csrf" value="{{ csrf }}"><button {{ 'class=primary' if not channels }}>Kết nối {{ 'thêm ' if channels }}kênh YouTube</button></form>{% endif %}
+</section>
+<section class="card">
+  <h2>Lượt đăng</h2>
+  {% if uploads %}<table><tr><th>Video</th><th>Hiển thị</th><th>Trạng thái</th><th></th></tr>
+  {% for r in uploads %}<tr>
+    <td><a href="/video?id={{ r.video_id|urlencode }}">{{ r.title }}</a><br><small class="muted">{{ 'Video dài' if r.kind == 'long' else 'Short' }} · {{ r.created_at|ts }}{% if r.username %} · {{ r.username }}{% endif %}</small></td>
+    <td>{% if r.status.publishAt %}Hẹn giờ {{ r.status.publishAt }}{% else %}{{ PRIVACY[r.status.privacyStatus]|replace(' (ai có link đều xem được)', '') }}{% endif %}</td>
+    <td><span class="badge {{ {'DONE': 'g-done', 'FAILED': 'g-error', 'RUNNING': 'g-busy', 'QUEUED': 'g-queue'}.get(r.state, 'g-off') }}">{{ UPLOAD_LABELS[r.state] }}</span>
+      {% if r.state == 'RUNNING' and r.file_bytes %}{{ (100 * r.sent / r.file_bytes)|round|int }}%{% endif %}
+      {% if r.state == 'QUEUED' and r.video_state != 'READY' %}<br><small class="warnc">Chờ video được duyệt lại</small>{% endif %}
+      {% if r.error %}<br><small class="bad">{{ r.error }}</small>{% endif %}</td>
+    <td class="actions">{% if r.youtube_id %}<a class="button" href="https://studio.youtube.com/video/{{ r.youtube_id }}/edit" target="_blank" rel="noopener">Mở YouTube Studio</a>{% endif %}
+      {% if r.state in ('QUEUED', 'FAILED') and allowed(user.role, 'reviewer') %}<form method="post" action="/upload/action" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ r.id }}">
+      <button name="action" value="{{ 'cancel' if r.state == 'QUEUED' else 'retry' }}">{{ 'Huỷ' if r.state == 'QUEUED' else 'Thử lại' }}</button></form>{% endif %}</td></tr>{% endfor %}</table>
+  {% else %}<p class="muted">Chưa đăng video nào.</p>{% endif %}
+</section>
+<section class="card"><h2>Đã duyệt, chưa đăng ({{ ready|length }})</h2>
+  <ul>{% for v in ready %}<li><a href="/video?id={{ v.id|urlencode }}#publish">{{ v.title or v.id }}</a></li>{% else %}<li class="muted">Không có.</li>{% endfor %}</ul>
+</section>
 {% endblock %}

@@ -101,7 +101,7 @@
     const b = r.querySelector(".voice-test");
     if (b) b.addEventListener("click", () => {
       const line = rows.find(x => { const s = x.querySelector("select.speaker"); return s && s.value === r.dataset.speaker && !x.querySelector("input.skip").checked; });
-      preview(line ? line.querySelector("textarea.tr").value : "Xin chào, đây là giọng đọc thử.", r.querySelector("select.voice").value, b);
+      preview(line ? line.querySelector("textarea.tr").value : cfg.sample, r.querySelector("select.voice").value, b);
     });
   }
   castRows().forEach(bindCast);

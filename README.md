@@ -1,6 +1,6 @@
 # vietdub
 
-Tự động lồng tiếng Việt cho video bằng công cụ mã nguồn mở và miễn phí:
+Tự động lồng tiếng Việt (và Anh, Nhật) cho video bằng công cụ mã nguồn mở và miễn phí:
 nhận dạng lời thoại → dịch → tạo giọng đọc → khớp thời lượng → trộn tiếng.
 
 Dự án được xây theo quy trình [spec-kit](https://github.com/github/spec-kit):
@@ -37,7 +37,7 @@ xoá `out/work/clips/` rồi chạy lại để đọc lại theo bản đã s�
 | Bước | Lựa chọn | Tuỳ chọn |
 |---|---|---|
 | Nhận dạng lời thoại | faster-whisper, hoặc phụ đề có sẵn | `--asr-model`, `--srt` |
-| Dịch | Ollama (máy mình), Gemini (`GEMINI_API_KEY`), endpoint OpenAI-compatible bất kỳ | `--translator`, `--model`, `--base-url`, `--glossary` |
+| Dịch | Ollama (máy mình), Gemini (`GEMINI_API_KEY`), DeepSeek (`DEEPSEEK_API_KEY`), OpenAI (`OPENAI_API_KEY`), endpoint OpenAI-compatible bất kỳ | `--translator`, `--model`, `--base-url`, `--glossary` |
 | Giọng đọc | edge-tts (online), Piper (offline), beep (chạy thử) | `--tts`, `--voice` |
 | Nhạc nền | hạ nhỏ tiếng gốc, hoặc Demucs tách giọng | `--separate` |
 
@@ -90,7 +90,7 @@ cuối và tải MP4. Hướng dẫn đầy đủ: `docs/INSTALL.md`.
 | Đã duyệt | Người duyệt đã chấp nhận bản cuối |
 | Lỗi | Không tự khắc phục được, hoặc đã thử lại đủ số lần |
 
-Hệ thống chưa đăng gì lên nền tảng nào. Hiện trạng so với mục tiêu: `docs/roadmap-gap-analysis.md`.
+Chỉ bản đã duyệt mới đăng được lên YouTube (xem bên dưới). Hiện trạng so với mục tiêu: `docs/roadmap-gap-analysis.md`.
 Các lệnh `vietdub auto ...` vẫn dùng được cho máy chủ không có giao diện.
 
 ## Tự tìm và tải video
@@ -123,6 +123,86 @@ vietdub batch --lang zh
 ```
 
 Không có trình tải cho trang phim bất kỳ: video chỉ vào thư viện qua hai hướng trên.
+
+## Quét kênh thịnh hành và cắt Short
+
+Tạo khoá miễn phí (Google Cloud Console → bật YouTube Data API v3 → Credentials → Create API key), rồi đặt biến môi
+trường `YOUTUBE_API_KEY`.
+
+```bash
+vietdub trends "nấu ăn" --days 30
+```
+
+Bảng xếp kênh theo lượt xem mỗi ngày của video mới, kèm nhịp đăng, độ dài và từ khoá hay gặp. Hệ thống chỉ đọc số liệu
+công khai, không tải video của các kênh đó. YouTube không công khai kênh nào đang bật kiếm tiền.
+
+Cắt Short từ video bạn có quyền dùng:
+
+```bash
+vietdub shorts phim.mp4 --srt phim.vi.srt --license owned --source "video của tôi" --count 5
+```
+
+Kết quả gồm `short_01.mp4` (1080×1920, có phụ đề) và `short_01.txt` (tiêu đề gợi ý, ghi công). Thêm `--ai ollama` để AI
+chọn đoạn và đặt tiêu đề. Trên dashboard: trang **Xu hướng**, và nút **Cắt Short** ở video đã lồng tiếng.
+
+Đăng lại video của người khác, hoặc cắt hàng loạt mà không thêm gì, dễ bị gậy bản quyền và bị tắt kiếm tiền. Nên thêm
+bình luận, lồng tiếng hoặc biên tập của riêng bạn.
+
+## Chuỗi tự động: Việt, Anh, Nhật, video dài và Short
+
+Thêm vào `pipeline.toml`:
+
+```toml
+[dubbing]
+extra_languages = ["en", "ja"]
+
+[shorts]
+auto = true
+```
+
+Worker tự làm hết: tải → lồng tiếng Việt → kiểm tra → bản Anh, Nhật → Short cho từng bản. Trang video có bảng **Kết quả từng
+bước** để tải video gốc, phụ đề lời gốc, và với mỗi ngôn ngữ một video dài, phụ đề, ghi công, các Short. Đó là bản nháp: hãy
+xem và duyệt từng bản trước khi đăng. Chuỗi vẫn dừng ở hai chỗ: video chưa xác minh quyền, và video dùng theo văn bản cho
+phép (`licensed`), khi đó bạn xác nhận phạm vi cho phép rồi bấm nút. Video gốc đã là tiếng Anh hoặc Nhật thì bỏ qua bản đó.
+
+Một file riêng lẻ:
+
+```bash
+vietdub run phim.mp4 --license owned --source "video của tôi" --to vi,en,ja --shorts 5
+```
+
+## Tự tạo video khi hết nguồn
+
+```toml
+[create]
+enabled = true
+theme = "khoa học, lịch sử và thiên nhiên"
+```
+
+Khi không có video dùng được trong 24 giờ, worker chọn chủ đề, viết kịch bản dựa trên một bài Wikipedia, lấy ảnh giấy phép mở,
+dựng thành video có giọng đọc, rồi đi tiếp chuỗi ở trên: bản Anh, Nhật, Short, chờ duyệt, đăng. Chủ động tạo bằng nút
+**Tự tạo video** ở trang Video, hoặc:
+
+```bash
+vietdub auto create --topic "Vì sao núi lửa phun trào"
+```
+
+Máy loại câu có con số không nằm trong bài tham khảo, nhưng không kiểm chứng được mọi ý: hãy xem lại nội dung trước khi duyệt.
+
+## Đăng lên YouTube
+
+Tạo ứng dụng Google và kết nối kênh theo `docs/INSTALL.md`, mục "Đăng lên YouTube". Sau đó duyệt video, rồi ở trang video chọn
+video dài và các Short cần đăng. Mặc định đăng ở chế độ riêng tư để bạn xem lại trong YouTube Studio. Mỗi ngôn ngữ gắn được
+với một kênh. Đứt mạng thì tải tiếp phần còn lại, không tạo video trùng.
+
+Muốn tự đăng ngay khi duyệt, thêm vào `pipeline.toml`:
+
+```toml
+[youtube]
+auto = true
+privacy = "private"      # hoặc unlisted, public
+made_for_kids = false    # YouTube bắt buộc khai báo
+```
 
 ## Quyền sử dụng nội dung
 

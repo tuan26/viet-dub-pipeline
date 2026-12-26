@@ -7,11 +7,25 @@ import subprocess
 from pathlib import Path
 from typing import Callable
 
-from ..models import VietdubError
+from ..models import TransientError, VietdubError
 from .catalog import Item
 from .licenses import normalize
 
 Runner = Callable[[list[str]], str]
+
+
+# yt-dlp reports everything as text. These answers will not change by asking again;
+# anything else (timeouts, HTTP 5xx, throttling, a dropped connection) is worth a retry.
+_PERMANENT = ("video unavailable", "private video", "has been removed", "no longer available", "not available in your country",
+              "not made this video available", "account associated with this video", "sign in", "members-only", "join this channel",
+              "unsupported url", "is not a valid url", "copyright", "requires payment", "no space left", "ffmpeg is not installed",
+              "requested format is not available", "http error 404", "http error 410")
+
+
+def _failure(stderr: str) -> VietdubError:
+    text = stderr.lower()
+    kind = VietdubError if any(mark in text for mark in _PERMANENT) else TransientError
+    return kind("yt-dlp lỗi:\n" + "\n".join(stderr.strip().splitlines()[-3:]))
 
 
 def run_ytdlp(args: list[str]) -> str:
@@ -19,7 +33,7 @@ def run_ytdlp(args: list[str]) -> str:
         raise VietdubError("Chưa cài yt-dlp. Chạy: pip install 'vietdub[ingest]'")
     proc = subprocess.run(["yt-dlp", "--no-warnings", *args], capture_output=True, text=True)
     if proc.returncode != 0 and not proc.stdout.strip():
-        raise VietdubError("yt-dlp lỗi:\n" + "\n".join(proc.stderr.strip().splitlines()[-3:]))
+        raise _failure(proc.stderr)
     return proc.stdout
 
 

@@ -13,10 +13,10 @@ from .timing import Placement
 DUB_RATE = 24000
 
 
-def _run(cmd: list[str]) -> str:
+def _run(cmd: list[str], cwd: Path | None = None) -> str:
     if shutil.which(cmd[0]) is None:
         raise VietdubError(f"Không tìm thấy '{cmd[0]}'. Hãy cài FFmpeg trước.")
-    proc = subprocess.run(cmd, capture_output=True, text=True)
+    proc = subprocess.run(cmd, capture_output=True, text=True, cwd=cwd)
     if proc.returncode != 0:
         tail = "\n".join(proc.stderr.strip().splitlines()[-5:])
         raise VietdubError(f"{cmd[0]} lỗi:\n{tail}")

@@ -18,11 +18,35 @@ max_items_per_run = 20
 
 [dubbing]
 asr_model = "small"
-translator = "ollama"
+translator = "ollama"     # hoặc gemini, deepseek, openai: đặt khoá bằng biến môi trường, xem docs/INSTALL.md
+# model = "..."           # bỏ trống thì dùng model mặc định của dịch vụ
 tts = "edge"
+extra_languages = ["en", "ja"]   # tự làm thêm bản Anh, Nhật sau bản Việt; mỗi bản tính riêng vào daily_minutes
 separate = true
 speakers = "auto"
 speaker_model = "models/3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx"
+
+[shorts]
+auto = true               # tự cắt Short cho từng ngôn ngữ sau bước kiểm tra
+count = 5                 # số Short mỗi video
+min_seconds = 20
+max_seconds = 60          # tối đa 180
+layout = "blur"           # blur: giữ cả khung hình trên nền mờ; crop: cắt giữa khung
+captions = true
+
+[create]
+enabled = false           # true: hết video phù hợp thì tự chọn chủ đề và tự làm video
+theme = "khoa học, lịch sử và thiên nhiên"   # lĩnh vực của kênh
+minutes = 4               # độ dài mong muốn
+after_hours = 24          # chờ bao lâu không có video dùng được thì tự làm
+per_week = 3              # tối đa trong 7 ngày
+
+[youtube]
+auto = false              # true: duyệt xong là tự xếp hàng đăng video dài và các Short đang có
+privacy = "private"       # private, unlisted hoặc public
+made_for_kids = false     # bắt buộc khai báo khi auto = true
+synthetic = true          # khai báo có nội dung do AI tạo
+category = 22             # mã thể loại của YouTube
 
 [qc]
 max_missed_speech_ratio = 0.15   # phần tiếng người không thuộc câu thoại nào
