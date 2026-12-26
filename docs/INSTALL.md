@@ -89,7 +89,8 @@ Các mục cần xem: `[storage] database`, `[dubbing]` (model dịch, giọng),
 | `deepseek` | `DEEPSEEK_API_KEY` | `deepseek-flash` | trả trước |
 | `openai` | `OPENAI_API_KEY` | `gpt-6-luna` | trả trước; gói ChatGPT không bao gồm API |
 
-Có thể đặt nhiều khoá cùng lúc rồi đổi `translator` khi cần. Khoá chỉ đọc từ biến môi trường, không ghi vào `pipeline.toml`.
+Có thể đặt nhiều khoá cùng lúc rồi đổi `translator` khi cần. Nhập khoá ở trang **Khoá AI** của
+dashboard (quản trị viên), hoặc đặt biến môi trường; khoá nhập trên trang được ưu tiên. Không ghi khoá vào `pipeline.toml`.
 Trừ Ollama, lời thoại được gửi tới dịch vụ bạn chọn. Tên model tra ngày 2026-12-26; dịch vụ đổi model thì đặt `model` trong
 `[dubbing]`. Kiểm tra mọi khoá đã đặt:
 

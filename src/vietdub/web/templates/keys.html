@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Khoá AI{% endblock %}
+{% block content %}
+<h1>Khoá AI</h1>
+<p class="muted">AI dùng để dịch, viết kịch bản, đặt tiêu đề và chọn đoạn Short. Chỉ cần khoá của dịch vụ bạn dùng.
+Đang dùng: <b>{{ LABELS.get(current, current) }}</b>. Đổi dịch vụ: sửa <code>translator</code> trong <code>pipeline.toml</code> rồi khởi động lại.</p>
+{% for s in services %}
+<form method="post" action="/keys" class="card stack" autocomplete="off">
+  <h2>{{ s.label }}{% if s.name == current %} <span class="muted">(đang dùng)</span>{% endif %}</h2>
+  <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="service" value="{{ s.name }}">
+  <p>{% if s.origin %}Đã có khoá{% if s.tail %} <code>…{{ s.tail }}</code>{% endif %}{{ ', lấy từ biến môi trường ' ~ s.env if s.origin == 'env' else ', lưu trên máy này' }}.
+    {% else %}Chưa có khoá.{% endif %} Model: <code>{{ s.model }}</code>.
+    <a href="{{ s.page }}" target="_blank" rel="noopener noreferrer">Trang tạo khoá</a></p>
+  <label>{{ 'Thay bằng khoá mới' if s.origin else 'Khoá' }} <input name="key" type="password" autocomplete="new-password" spellcheck="false" maxlength="420"></label>
+  <div class="actions"><button class="primary" name="action" value="save">Kiểm tra và lưu</button>
+    {% if s.origin %}<button name="action" value="check">Kiểm tra khoá đang có</button>{% endif %}
+    {% if s.origin == 'saved' %}<button name="action" value="remove" onclick="return confirm('Xoá khoá {{ s.label }} khỏi máy này?')">Xoá khoá</button>{% endif %}</div>
+</form>
+{% endfor %}
+<p class="muted">Mỗi lần kiểm tra gửi một câu ngắn để dịch thử. Khoá lưu trong thư viện trên máy chạy vietdub, chỉ tài khoản máy đó đọc được.</p>
+{% endblock %}

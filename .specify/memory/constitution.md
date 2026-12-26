@@ -25,7 +25,8 @@ tích hợp chạy ffmpeg thật trên clip tổng hợp, với bộ dịch gi�
 
 ## Ràng buộc kỹ thuật
 Python ≥ 3.10, FFmpeg cài sẵn. Giao diện là CLI; lỗi người dùng in bằng tiếng Việt, mã thoát 2,
-không traceback. Không lưu khoá API trong repo; khoá đọc từ biến môi trường.
+không traceback. Không lưu khoá API trong repo, cơ sở dữ liệu hay nhật ký; khoá đọc từ biến môi
+trường, hoặc từ file riêng trong thư viện (quyền 600) do quản trị viên nhập trên dashboard.
 
 ## Quy trình
 Tính năng mới đi qua spec → plan → tasks trong `specs/NNN-ten/` trước khi code. Một tính năng chỉ
@@ -34,4 +35,6 @@ xong khi test qua và quickstart chạy được.
 ## Governance
 Constitution này đứng trên mọi quy ước khác. Sửa đổi cần ghi lý do và tăng phiên bản.
 
-**Version**: 1.0.0 | **Ratified**: 2026-11-11 | **Last Amended**: 2026-11-11
+Sửa đổi 1.1.0: cho phép nhập khoá trên dashboard, vì người dùng Windows khó đặt biến môi trường.
+
+**Version**: 1.1.0 | **Ratified**: 2026-11-11 | **Last Amended**: 2026-12-26

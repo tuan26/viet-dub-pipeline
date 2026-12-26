@@ -33,6 +33,7 @@ def service(monkeypatch):
     threading.Thread(target=server.serve_forever, daemon=True).start()
     url = f"http://127.0.0.1:{server.server_port}"
     monkeypatch.setattr(translate, "PRESETS", {n: (url, m, k) for n, (_, m, k) in translate.PRESETS.items()})
+    monkeypatch.setattr(translate.keys, "_file", None)
     for _, _, key in translate.PRESETS.values():
         if key:
             monkeypatch.delenv(key, raising=False)
@@ -77,14 +78,15 @@ def test_errors_say_what_to_do(service, monkeypatch, status, error, text, retry)
     assert isinstance(e.value, TransientError) is retry and "sk-abcd" not in str(e.value)
 
 
-def test_check_command(service, monkeypatch, capsys):
+def test_check_command(service, monkeypatch, capsys, tmp_path):
+    monkeypatch.chdir(tmp_path)
     assert cli.main(["ai"]) == 2
     monkeypatch.setenv("DEEPSEEK_API_KEY", "sk-one")
     monkeypatch.setenv("OPENAI_API_KEY", "sk-two")
     assert cli.main(["ai"]) == 0
     out = capsys.readouterr().out
     assert "deepseek (deepseek-flash): dùng được" in out and "openai (gpt-6-luna): dùng được" in out
-    assert "chưa đặt GEMINI_API_KEY" in out and "sk-" not in out
+    assert "chưa có khoá (GEMINI_API_KEY)" in out and "sk-" not in out
     service[1].append((401, {"error": {"message": "bad"}}))
     assert cli.main(["ai", "openai"]) == 2
 

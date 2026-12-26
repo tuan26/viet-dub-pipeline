@@ -61,6 +61,7 @@ def build_parser() -> argparse.ArgumentParser:
     ai = sub.add_parser("ai", help="Kiểm tra khoá và model AI bằng một câu dịch thử")
     ai.add_argument("name", nargs="?", choices=["ollama", "gemini", "deepseek", "openai"], help="Bỏ trống: thử mọi dịch vụ đã đặt khoá")
     ai.add_argument("--model", help="Model muốn thử (mặc định: model mặc định của dịch vụ)")
+    ai.add_argument("--config", type=Path, default=Path("pipeline.toml"))
 
     auto = sub.add_parser("auto", help="Luồng tự động: nguồn → tải → lồng tiếng → kiểm tra → chờ duyệt")
     asub = auto.add_subparsers(dest="action", required=True)
@@ -369,25 +370,28 @@ _MOVES = {"allow": (("AWAITING_RIGHTS",), "APPROVED"), "deny": (("AWAITING_RIGHT
 
 
 def _ai(args: argparse.Namespace) -> int:
-    import os
     import time
 
-    from .engines.translate import PRESETS, ChatConfig, translate
+    from . import keys
+    from .auto import config as auto_config
+    from .engines.translate import PRESETS, ChatConfig, try_out
 
+    if args.config.exists():
+        auto_config.load(args.config)  # so that keys saved on the dashboard are found
     if args.model and not args.name:
         raise VietdubError("--model cần kèm tên dịch vụ, ví dụ: vietdub ai openai --model ...")
-    names = [args.name] if args.name else [n for n, (_, _, env) in PRESETS.items() if env and os.environ.get(env)]
+    names = [args.name] if args.name else [n for n, (_, _, env) in PRESETS.items() if env and keys.get(env)]
     for name, (_, _, env) in PRESETS.items():
         if not args.name and env and name not in names:
-            print(f"{name}: chưa đặt {env}")
+            print(f"{name}: chưa có khoá ({env})")
     if not names:
-        raise VietdubError("Chưa đặt khoá của dịch vụ nào.")
+        raise VietdubError("Chưa có khoá của dịch vụ nào. Nhập ở trang Khoá AI trên dashboard.")
     failed = 0
     for name in names:
         try:
-            chat, line, started = ChatConfig.from_preset(name, args.model, None), Segment(1, 0, 3, "Good morning, how are you today?"), time.time()
-            translate([line], chat.chat, "en")
-            print(f"{name} ({chat.model}): dùng được, {time.time() - started:.1f}s — “{line.translation}”")
+            chat, started = ChatConfig.from_preset(name, args.model, None), time.time()
+            text = try_out(chat)
+            print(f"{name} ({chat.model}): dùng được, {time.time() - started:.1f}s — “{text}”")
         except VietdubError as exc:
             failed += 1
             print(f"{name}: LỖI — {exc}")
