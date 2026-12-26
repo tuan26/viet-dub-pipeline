@@ -28,9 +28,10 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import review_edit
+from ..auto import review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
+from .. import languages
 from .. import shorts as shorts_module
 from ..ingest import trends as trends_module
 from ..models import VietdubError
@@ -100,7 +101,7 @@ def create_app(config_path: Path) -> Starlette:
                                  secs=lambda s: f"{s:.0f}s" if s is not None else "")
     templates.env.globals.update(STATE_LABELS=STATE_LABELS, STATE_GROUP=STATE_GROUP, ROLE_LABELS=ROLE_LABELS,
                                  SOURCE_TYPES=SOURCE_TYPES, QC_LABELS=qc_module.LABELS, LINE_FLAGS=qc_module.LINE_FLAGS,
-                                 version=__version__, allowed=allowed, ACTIONS=ACTIONS)
+                                 version=__version__, allowed=allowed, LANGUAGES=languages.LANGUAGES, ACTIONS=ACTIONS)
 
     def cutting(video_id: str) -> bool:
         return db().get(video_id)["shorts"] == "RUNNING"
@@ -256,6 +257,24 @@ def create_app(config_path: Path) -> Starlette:
         return render(request, "videos.html", videos=rows, state=state, q=q, source=source, group=group,
                       sources=[s["name"] for s in db().source_rows()])
 
+    def family(v: dict) -> list[dict]:
+        """The main video and its versions in other languages, from any one of them."""
+        store = db()
+        main = store.get(v["parent"]) if v["parent"] else v
+        return [main, *store.versions(main["id"])]
+
+    def outputs(v: dict) -> dict:
+        """What can be downloaded for one version right now."""
+        out = Path(v["out_dir"] or "")
+        files = {"id": v["id"], "target": v["target"] or languages.MAIN, "state": v["state"], "shorts": v["shorts"], "clips": [],
+                 "dubbed": False, "original": bool(v["path"]) and Path(v["path"]).is_file(), "source_srt": False}
+        if v["out_dir"] and (out / "report.json").exists():
+            output = out / json.loads((out / "report.json").read_text(encoding="utf-8"))["output"]
+            files["dubbed"] = output.exists()
+            files["source_srt"] = (out / "source.srt").exists()
+            files["clips"] = (shorts_module.load(out / "shorts", output) or {}).get("shorts", [])
+        return files
+
     @guard("viewer")
     async def video(request: Request):
         v = video_or_404(request.query_params.get("id", ""))
@@ -265,7 +284,7 @@ def create_app(config_path: Path) -> Starlette:
         qc = json.loads((out / "qc.json").read_text(encoding="utf-8")) if out and (out / "qc.json").exists() else None
         report = json.loads((out / "report.json").read_text(encoding="utf-8")) if out and (out / "report.json").exists() else None
         made = shorts_module.load(out / "shorts", out / report["output"]) if report else None
-        return render(request, "video.html", v=v, qc=qc, report=report, events=db().events(v["id"], 200),
+        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
 
     @guard("viewer")
@@ -315,8 +334,8 @@ def create_app(config_path: Path) -> Starlette:
             elif action == "delete":
                 removed = []
                 for target in (v["out_dir"], v["path"]):
-                    if not target:
-                        continue
+                    if not target or (target == v["path"] and store.path_shared(v["id"], target)):
+                        continue  # nothing to remove, or another language version still needs the file
                     p = Path(target).resolve()
                     if cfg.library in p.parents and p.exists():  # only files the system made itself
                         shutil.rmtree(p) if p.is_dir() else p.unlink()
@@ -402,8 +421,9 @@ def create_app(config_path: Path) -> Starlette:
         path, download = None, None
         if kind == "original" and v["path"]:
             path = Path(v["path"])
-        elif kind in ("dubbed", "srt", "credits") and report:
-            name = {"dubbed": report["output"], "srt": Path(report["output"]).with_suffix(".srt").name, "credits": "CREDITS.txt"}[kind]
+        elif kind in ("dubbed", "srt", "credits", "source_srt") and report:
+            name = {"dubbed": report["output"], "srt": Path(report["output"]).with_suffix(".srt").name, "credits": "CREDITS.txt",
+                    "source_srt": "source.srt"}[kind]
             path = out / name
             download = name if request.query_params.get("download") else None
         elif kind == "short" and out:
@@ -541,7 +561,7 @@ def create_app(config_path: Path) -> Starlette:
         try:
             shorts_module.check_cut_rights(v["license"], confirmed)
             if not store.queue_shorts(v["id"]):
-                raise VietdubError("Chỉ cắt được video đã duyệt và chưa nằm trong hàng đợi cắt Short.")
+                raise VietdubError("Chỉ cắt được video đã lồng tiếng, kiểm tra xong và chưa nằm trong hàng đợi cắt Short.")
         except VietdubError as exc:
             flash(request, str(exc), "error")
         else:
@@ -549,6 +569,24 @@ def create_app(config_path: Path) -> Starlette:
                       username=request.state.user["username"])
             flash(request, "Đã đưa vào hàng đợi. Worker sẽ cắt Short khi rảnh.")
         return RedirectResponse(f"/video?id={quote(v['id'], safe='')}", status_code=303)
+
+    @guard("reviewer")
+    async def video_version(request: Request):
+        form = await request.form()
+        v = video_or_404(str(form.get("id", "")))
+        if v is None:
+            flash(request, "Không có video này.", "error")
+            return RedirectResponse("/videos", status_code=303)
+        store, confirmed = db(), form.get("permitted") == "1"
+        try:
+            new = versions.create(cfg, store, v, str(form.get("target", "")), confirmed)
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse(f"/video?id={quote(v['id'], safe='')}", status_code=303)
+        store.log(new, "human", "info", f"Tạo từ {v['id']}" + (" (xác nhận được phép)" if confirmed else ""),
+                  username=request.state.user["username"])
+        flash(request, "Đã đưa vào hàng đợi lồng tiếng.")
+        return RedirectResponse(f"/video?id={quote(new, safe='')}", status_code=303)
 
     @guard("viewer")
     async def trends(request: Request):
@@ -692,6 +730,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
         Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
+        Route("/video/version", video_version, methods=["POST"]),
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),
         Route("/trends/scan", trends_scan, methods=["POST"]), Route("/trends/add", trends_add, methods=["POST"]),
         Route("/history", history), Route("/publish", publish),

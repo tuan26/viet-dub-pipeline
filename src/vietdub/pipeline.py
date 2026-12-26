@@ -8,7 +8,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable
 
-from . import media, review, srt, timing
+from . import languages, media, review, srt, timing
 from .engines.translate import ChatFn, shorten, translate
 from .engines.tts import SynthFn
 from .models import ReviewNeeded, Segment, VietdubError
@@ -35,6 +35,7 @@ class Job:
     max_speed: float = 1.4
     original_volume: float = 0.12  # original audio level under the dub when not separated
     force: bool = False
+    target: str = "vi"  # language of the dub
     log: Callable[[str], None] = print
     report: dict = field(default_factory=dict)
 
@@ -54,7 +55,14 @@ def run(job: Job) -> Path:
         raise VietdubError(f"Không tìm thấy video: {job.video}")
     work = job.out_dir / "work"
     clips_dir = work / "clips"
+    # A finished folder is reused on a rerun, so it must never mix two languages.
+    marker = work / "language.txt"
+    if (work / "segments.json").exists():
+        made_for = marker.read_text(encoding="utf-8").strip() if marker.exists() else "vi"
+        if made_for != job.target:
+            raise VietdubError(f"Thư mục {job.out_dir} đang chứa bản {languages.get(made_for).label}; hãy chọn thư mục khác.")
     clips_dir.mkdir(parents=True, exist_ok=True)
+    marker.write_text(job.target, encoding="utf-8")
     started = time.time()
     # Kept on disk so a run that stops for review and resumes still reports every stage.
     stages_file = work / "stages.json"
@@ -115,9 +123,10 @@ def run(job: Job) -> Path:
             for s in segments:
                 s.translation = s.text
         else:
-            job.log(f"[3/6] Dịch {len(segments)} câu sang tiếng Việt")
+            job.log(f"[3/6] Dịch {len(segments)} câu sang {languages.get(job.target).label}")
             t = time.time()
-            untranslated = translate(segments, job.chat, job.source_language, job.glossary)
+            untranslated = translate([s for s in segments if not s.translation], job.chat, job.source_language, job.glossary,
+                                     target=job.target)
             (work / "untranslated.json").write_text(json.dumps(untranslated), encoding="utf-8")
             timed("translate", t)
         _save(seg_file, segments)
@@ -185,8 +194,8 @@ def run(job: Job) -> Path:
             if not placement.truncated:
                 continue
             needed = media.duration(spoken[i]) / job.max_speed
-            words = len(seg.translation.split())
-            tighter = shorten(seg, job.chat, max(2, int(words * placement.length / needed * 0.95)))
+            words = languages.size(seg.translation, job.target)
+            tighter = shorten(seg, job.chat, max(2, int(words * placement.length / needed * 0.95)), job.target)
             if tighter:
                 seg.translation = tighter
                 raw[i].unlink()
@@ -218,19 +227,21 @@ def run(job: Job) -> Path:
             bed = background
         else:
             bed, bed_volume = audio, job.original_volume
-    output = job.out_dir / f"{job.video.stem}.vi.mp4"
+    output = job.out_dir / f"{job.video.stem}.{job.target}.mp4"
     t = time.time()
     media.mux(job.video, bed, dub, output, bed_volume)
     timed("mix_and_export", t)
 
-    (job.out_dir / f"{job.video.stem}.vi.srt").write_text(
+    (job.out_dir / f"{job.video.stem}.{job.target}.srt").write_text(
         srt.write_srt(segments, translated=True), encoding="utf-8"
     )
-    (job.out_dir / "CREDITS.txt").write_text(job.rights.credits(), encoding="utf-8")
+    (job.out_dir / "source.srt").write_text(srt.write_srt(segments), encoding="utf-8")  # the original dialogue
+    (job.out_dir / "CREDITS.txt").write_text(job.rights.credits(job.target), encoding="utf-8")
     sped = [p for p in placements if p.speed > 1.0]
     job.report = {
         "video": job.video.name,
         "output": output.name,
+        "language": job.target,
         "rights": job.rights.to_dict(),
         "duration_seconds": round(total, 2),
         "video_stream_seconds": round(media.video_duration(job.video), 2),

@@ -14,6 +14,7 @@ import subprocess
 import time
 from pathlib import Path
 
+from .. import languages
 from ..engines import casting, tts
 from ..engines.translate import _suspect
 from ..models import VietdubError
@@ -23,10 +24,15 @@ MAX_TEXT = 500
 _SPEAKER = re.compile(r"^[\w .\-]{1,30}$")
 
 
-def voice_catalog() -> list[dict]:
-    """The voices a reviewer can choose: each edge-tts Vietnamese voice and its pitch/pace variants."""
+def target_of(out_dir: Path) -> str:
+    marker = out_dir / "work" / "language.txt"
+    return marker.read_text(encoding="utf-8").strip() if marker.exists() else languages.MAIN
+
+
+def voice_catalog(target: str = "vi") -> list[dict]:
+    """The voices a reviewer can choose: each edge-tts voice of the language and its pitch/pace variants."""
     out = []
-    for gender, name in casting.EDGE_VOICES.items():
+    for gender, name in casting.voices(target).items():
         for n, (pitch, rate) in enumerate(casting.VARIANTS):
             label = ("Nữ" if gender == "female" else "Nam") + f" — {name.split('-')[2].replace('Neural', '')}"
             label += " (gốc)" if n == 0 else f" biến thể {n} ({pitch}, {rate})"
@@ -39,8 +45,8 @@ def voice_id(name: str, pitch: str = "+0Hz", rate: str = "+0%") -> str:
     return f"{name}|{pitch or '+0Hz'}|{rate or '+0%'}"
 
 
-def _voice(vid: str) -> dict:
-    for v in voice_catalog():
+def _voice(vid: str, target: str = "vi") -> dict:
+    for v in voice_catalog(target):
         if v["id"] == vid:
             return v
     raise VietdubError(f"Giọng '{vid}' không có trong danh sách.")
@@ -62,7 +68,8 @@ def load(out_dir: Path) -> dict:
     speakers = _read(work / "speakers.json", {})
     qc = _read(out_dir / "qc.json", {})
     report = _read(out_dir / "report.json", {})
-    current = casting.cast(speakers) if speakers else {}
+    target = target_of(out_dir)
+    current = casting.cast(speakers, target) if speakers else {}
     flags = qc.get("lines", {})
     lines = [{"index": s["index"], "start": s["start"], "end": s["end"], "text": s["text"],
               "translation": s.get("translation", ""), "speaker": s.get("speaker", ""), "uncertain": bool(s.get("uncertain")),
@@ -76,7 +83,7 @@ def load(out_dir: Path) -> dict:
                        "voice": voice_id(v.name, v.pitch, v.rate) if v else "",
                        "confirmed_by": info.get("confirmed_by", ""), "confirmed_at": info.get("confirmed_at")})
     return {"lines": lines, "speakers": people, "speakers_enabled": bool(speakers), "qc": qc, "report": report,
-            "voices": voice_catalog()}
+            "voices": voice_catalog(target), "language": languages.get(target)}
 
 
 def _invalidate(clips: Path, index: int) -> int:
@@ -94,6 +101,7 @@ def apply(store, video_id: str, out_dir: Path, username: str, lines: list[dict],
     ``cast``: {speaker: voice id}. Speakers given a voice here count as confirmed by ``username``."""
     work = out_dir / "work"
     seg_file, spk_file = work / "segments.json", work / "speakers.json"
+    target = target_of(out_dir)
     segments = _read(seg_file, None)
     if segments is None:
         raise VietdubError("Video này chưa có danh sách câu thoại để sửa.")
@@ -142,11 +150,11 @@ def apply(store, video_id: str, out_dir: Path, username: str, lines: list[dict],
     voice_changes = 0
     if speakers:
         now = time.time()
-        current = casting.cast(speakers)
+        current = casting.cast(speakers, target)
         for name, vid in cast.items():
             if name not in speakers:
                 continue
-            v = _voice(vid)
+            v = _voice(vid, target)
             old = current.get(name)
             old_id = voice_id(old.name, old.pitch, old.rate) if old else ""
             info = speakers[name]
@@ -168,7 +176,7 @@ def apply(store, video_id: str, out_dir: Path, username: str, lines: list[dict],
             raise VietdubError("Chưa có giọng cho người nói: " + ", ".join(missing))
     untranslated_file = work / "untranslated.json"
     if untranslated_file.exists():
-        still = [i for i in _read(untranslated_file, []) if i in by_index and _suspect(by_index[i]["text"], by_index[i].get("translation", ""))
+        still = [i for i in _read(untranslated_file, []) if i in by_index and _suspect(by_index[i]["text"], by_index[i].get("translation", ""), target)
                  and i not in stale]
         _write(untranslated_file, still)
     removed = sum(_invalidate(work / "clips", i) for i in stale)
@@ -190,10 +198,10 @@ def preview(out_dir: Path, dubbing: dict, text: str, vid: str | None) -> Path:
     if found:
         return found[0]
     if dubbing.get("tts") == "edge" and vid:
-        v = _voice(vid)
+        v = _voice(vid, target_of(out_dir))
         synth = tts.edge(v["name"], pitch=v["pitch"], rate=v["rate"])
     else:
-        synth = tts.get(dubbing.get("tts") or "edge", dubbing.get("voice"))
+        synth = tts.get(dubbing.get("tts") or "edge", dubbing.get("voice"), target_of(out_dir))
     return synth(text, folder / key)
 
 

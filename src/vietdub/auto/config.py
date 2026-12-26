@@ -5,6 +5,7 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from .. import languages
 from .. import shorts as shorts_module
 from ..models import VietdubError
 
@@ -15,9 +16,10 @@ LIMITS = {"max_attempts": 3, "retry_minutes": 10, "stale_minutes": 180, "min_fre
 DUBBING = {"lang": None, "asr_model": "small", "translator": "ollama", "model": None, "base_url": None, "glossary": None,
            "tts": "edge", "voice": None, "speakers": None, "cast": None, "review": False,
            "speaker_model": "models/3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx", "separate": False,
-           "max_speed": 1.4, "force": False}
+           "max_speed": 1.4, "force": False, "extra_languages": []}
 SERVER = {"host": "127.0.0.1", "port": 8800, "workers": 1, "cpu_threads": 0, "nice": 10, "poll_seconds": 10.0,
           "heartbeat_seconds": 20.0, "max_upload_mb": 20.0}
+SHORTS = {**shorts_module.LIMITS, "auto": False}  # auto: cut every video as soon as its dub was checked
 QC = {"max_missed_speech_ratio": 0.15, "max_untranslated": 0, "max_truncated_ratio": 0.05, "max_uncertain_ratio": 0.2,
       "require_speaker_review": True, "min_mean_volume_db": -40.0, "max_duration_diff": 0.5}
 
@@ -44,7 +46,7 @@ class Config:
     qc: dict = field(default_factory=lambda: dict(QC))
     server: dict = field(default_factory=lambda: dict(SERVER))
     path: Path | None = None
-    shorts: dict = field(default_factory=lambda: dict(shorts_module.LIMITS))
+    shorts: dict = field(default_factory=lambda: dict(SHORTS))
 
     @property
     def evidence_dir(self) -> Path:
@@ -90,13 +92,17 @@ def load(path: Path) -> Config:
     dubbing = _section(data, "dubbing", DUBBING, path)
     if dubbing["review"]:
         raise VietdubError(f"{path}: [dubbing] review không dùng trong luồng tự động; video được duyệt sau bước kiểm tra chất lượng.")
+    extra = dubbing["extra_languages"]
+    if not isinstance(extra, list) or any(x not in languages.LANGUAGES or x == languages.MAIN for x in extra) or len(set(extra)) != len(extra):
+        raise VietdubError(f"{path}: [dubbing] extra_languages là danh sách, chọn trong: "
+                           + ", ".join(x for x in languages.LANGUAGES if x != languages.MAIN) + ".")
     for key in ("glossary", "speaker_model"):
         if dubbing[key]:
             dubbing[key] = str((base / dubbing[key]).resolve())
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
                   _section(data, "server", SERVER, path), path.resolve(),
-                  shorts_module.check_options(_section(data, "shorts", shorts_module.LIMITS, path)))
+                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)))
 
 
 def validate_source(name, kind, options: dict, rights: str, evidence: Path | None,

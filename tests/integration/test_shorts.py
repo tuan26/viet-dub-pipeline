@@ -78,6 +78,13 @@ def test_captions_are_relative_to_the_clip_and_escape_ass_commands():
     assert "{" not in "".join(rows) and "\\" not in "".join(rows)
 
 
+@pytest.mark.parametrize("count", range(1, 40))
+def test_captions_show_every_word_once_in_order(count):
+    said = " ".join(f"từ{n}" for n in range(count))
+    rows = [r.split("Main,")[1] for r in shorts.captions([Segment(1, 0.0, 30.0, said)], 0.0, 30.0).splitlines() if r.startswith("Dialogue")]
+    assert " ".join(rows) == said
+
+
 def test_written_permission_must_cover_cutting(clip, tmp_path):
     base = ["shorts", str(clip), "-o", str(tmp_path / "o"), "--source", "Studio A", "--license"]
     assert cli.main(base + ["licensed"]) == 2
@@ -92,13 +99,14 @@ def test_dashboard_queue_worker_and_download(project):  # noqa: F811
     c = client(project)
     token = setup_admin(c)
     post = lambda **d: c.post("/video/shorts", data={"csrf": token, "id": vid, **d})  # noqa: E731
-    assert "Chỉ cắt được video đã duyệt" in post().text and store.get(vid)["shorts"] is None
-    store.release(vid, "READY")
+    store.release(vid, "REJECTED")
+    assert "Chỉ cắt được video đã lồng tiếng" in post().text and store.get(vid)["shorts"] is None
+    store.release(vid, "NEEDS_REVIEW")  # a draft can be cut; approving comes later
     post()
     assert store.get(vid)["shorts"] == "QUEUED" and not store.queue_shorts(vid)
     orchestrator.run_once(cfg, store, log=lambda m: None)
     v = store.get(vid)
-    assert (v["state"], v["shorts"], v["shorts_error"]) == ("READY", "DONE", None)
+    assert (v["state"], v["shorts"], v["shorts_error"]) == ("NEEDS_REVIEW", "DONE", None)
     page = c.get("/video", params={"id": vid}).text
     assert "short_01.mp4" in page
     assert c.get("/media", params={"id": vid, "kind": "short", "name": "short_01.mp4"}).status_code == 200

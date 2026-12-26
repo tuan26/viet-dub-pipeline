@@ -39,6 +39,8 @@ Cột "Kiểm chứng": **thật** = đã chạy với dữ liệu và dịch v�
 Đã có: quét kênh thịnh hành, cắt Short 9:16 có phụ đề, tiêu đề gợi ý, ghi công, xác nhận văn bản cho phép có bao gồm cắt
 ngắn. Chưa thử với video thật và API key thật. Chưa có: trailer, hashtag, thumbnail.
 
+Lồng tiếng Việt, Anh, Nhật và cắt Short nối tiếp tự động: `specs/009-multi-language/`. Chưa thử với bộ dịch và giọng đọc thật.
+
 ## Phase 4 — Multi-platform Publishing: chưa làm
 
 Chưa có: YouTube Data API, Facebook Graph API, TikTok Content Posting API, OAuth, lịch đăng, quota.

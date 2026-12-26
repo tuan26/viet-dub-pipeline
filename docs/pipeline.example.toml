@@ -20,11 +20,13 @@ max_items_per_run = 20
 asr_model = "small"
 translator = "ollama"
 tts = "edge"
+extra_languages = ["en", "ja"]   # tự làm thêm bản Anh, Nhật sau bản Việt; mỗi bản tính riêng vào daily_minutes
 separate = true
 speakers = "auto"
 speaker_model = "models/3dspeaker_speech_eres2net_sv_en_voxceleb_16k.onnx"
 
 [shorts]
+auto = true               # tự cắt Short cho từng ngôn ngữ sau bước kiểm tra
 count = 5                 # số Short mỗi video
 min_seconds = 20
 max_seconds = 60          # tối đa 180

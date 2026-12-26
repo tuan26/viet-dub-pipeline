@@ -21,8 +21,9 @@ STATES = ("AWAITING_RIGHTS", "APPROVED", "DOWNLOADING", "DOWNLOADED", "DUBBING",
           "QC_PASS", "NEEDS_REVIEW", "READY", "REJECTED", "DUPLICATE", "FAILED", "DELETED")
 FIELDS = ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language", "permission",
           "rights_basis", "state", "content_hash", "path", "out_dir", "duration", "attempts", "next_attempt_at",
-          "error", "qc", "locked_by", "locked_at", "created_at", "updated_at")
-SCHEMA_VERSION = 3
+          "error", "qc", "locked_by", "locked_at", "created_at", "updated_at", "target", "parent")
+SCHEMA_VERSION = 4
+CHECKED = ("QC_PASS", "NEEDS_REVIEW", "READY")  # states with a finished dub that nobody rejected
 
 
 class Store:
@@ -122,6 +123,8 @@ class Store:
                 self._v2()
             if version < 3:
                 self._v3()
+            if version < 4:
+                self._v4()
             self.set_setting("schema_version", str(SCHEMA_VERSION))
             if not self.setting("secret_key"):
                 self.set_setting("secret_key", secrets.token_hex(32))
@@ -175,6 +178,11 @@ class Store:
         real = "DOUBLE PRECISION" if self.pg else "REAL"
         for column, decl in (("shorts", "TEXT"), ("shorts_by", "TEXT"), ("shorts_at", real), ("shorts_error", "TEXT")):
             self._add_column("videos", column, decl)
+
+    def _v4(self) -> None:
+        """Versions in other languages: ``target`` is empty for the main, Vietnamese one."""
+        for column in ("target", "parent"):
+            self._add_column("videos", column, "TEXT")
 
     # --- settings
     def setting(self, key: str, default: str | None = None) -> str | None:
@@ -235,14 +243,15 @@ class Store:
 
     # --- shorts queue: NULL -> QUEUED -> RUNNING -> DONE or FAILED
     def queue_shorts(self, video_id: str) -> bool:
-        """False when the video is not approved, or its shorts are already waiting or being made."""
-        return bool(self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_error = NULL, updated_at = ? WHERE id = ? AND state = 'READY'
+        """False when the video has no checked dub, or its shorts are already waiting or being made."""
+        return bool(self.sql("""UPDATE videos SET shorts = 'QUEUED', shorts_error = NULL, updated_at = ? WHERE id = ?
+                                AND state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY')
                                 AND (shorts IS NULL OR shorts NOT IN ('QUEUED', 'RUNNING')) RETURNING id""", (time.time(), video_id)))
 
     def claim_shorts(self, worker: str) -> dict | None:
         skip = " FOR UPDATE SKIP LOCKED" if self.pg else ""
         rows = self.sql(f"""UPDATE videos SET shorts = 'RUNNING', shorts_by = ?, shorts_at = ? WHERE id = (
-                            SELECT id FROM videos WHERE shorts = 'QUEUED' AND state = 'READY' AND paused = 0
+                            SELECT id FROM videos WHERE shorts = 'QUEUED' AND state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY') AND paused = 0
                             ORDER BY updated_at, id LIMIT 1{skip}) RETURNING *""", (worker, time.time()))
         return rows[0] if rows else None
 
@@ -272,6 +281,13 @@ class Store:
                              f"Trả lại hàng đợi: {row['locked_by']} ngừng báo hoạt động khi đang ở {row['state']}")
                     recovered.append(row["id"])
         return recovered
+
+    def versions(self, video_id: str) -> list[dict]:
+        """The other-language versions made from a video."""
+        return self.sql("SELECT * FROM videos WHERE parent = ? AND state <> 'DELETED' ORDER BY id", (video_id,))
+
+    def path_shared(self, video_id: str, path: str) -> bool:
+        return bool(self.sql("SELECT id FROM videos WHERE path = ? AND id <> ? AND state <> 'DELETED' LIMIT 1", (path, video_id)))
 
     def by_hash(self, content_hash: str, not_id: str) -> dict | None:
         rows = self.sql("""SELECT * FROM videos WHERE content_hash = ? AND id <> ? AND state NOT IN ('DUPLICATE', 'DELETED')

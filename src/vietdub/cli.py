@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 from . import __version__
-from .models import NoSpeech, ReviewNeeded, VietdubError
+from .models import NoSpeech, ReviewNeeded, Segment, VietdubError
 from .rights import ALLOWED, Rights, check_rights
 
 
@@ -46,6 +46,10 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument("--license", help="Quyền sử dụng video: " + ", ".join(sorted(ALLOWED)))
     r.add_argument("--source", help="URL hoặc mô tả nguồn gốc video")
     r.add_argument("--attribution", help="Tên tác giả gốc (bắt buộc với cc-by, cc-by-sa)")
+    r.add_argument("--to", default="vi", metavar="vi,en,ja",
+                   help="Ngôn ngữ lồng tiếng, cách nhau bằng dấu phẩy (mặc định: vi). Bản khác tiếng Việt nằm trong thư mục con")
+    r.add_argument("--shorts", type=int, default=0, metavar="N", help="Cắt thêm N Short 9:16 cho mỗi ngôn ngữ, vào thư mục con shorts")
+    r.add_argument("--cut-permitted", action="store_true", help="Văn bản cho phép bao gồm cắt ngắn (giấy phép licensed)")
     r.add_argument("--srt", type=Path, help="Phụ đề có sẵn; bỏ qua bước nhận dạng giọng nói")
 
     lib = argparse.ArgumentParser(add_help=False)
@@ -65,9 +69,13 @@ def build_parser() -> argparse.ArgumentParser:
     aw = asub.add_parser("worker", parents=[cfg], help="Chạy một worker liên tục (thường do 'vietdub serve' khởi động)")
     aw.add_argument("--name", default="worker-1")
     asub.add_parser("status", parents=[cfg], help="Xem trạng thái mọi video")
-    ash = asub.add_parser("shorts", parents=[cfg], help="Đưa video đã duyệt vào hàng đợi cắt Short")
+    ash = asub.add_parser("shorts", parents=[cfg], help="Đưa video đã lồng tiếng vào hàng đợi cắt Short")
     ash.add_argument("ids", nargs="+")
     ash.add_argument("--cut-permitted", action="store_true", help="Văn bản cho phép bao gồm cắt ngắn (giấy phép licensed)")
+    avr = asub.add_parser("version", parents=[cfg], help="Tạo bản ngôn ngữ khác từ video đã lồng tiếng Việt")
+    avr.add_argument("id")
+    avr.add_argument("targets", nargs="+", choices=["en", "ja"])
+    avr.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm ngôn ngữ này (giấy phép licensed)")
     for name, text in (("allow", "Xác nhận quyền sử dụng cho video đang chờ duyệt quyền"),
                        ("deny", "Từ chối video đang chờ duyệt quyền"),
                        ("approve", "Duyệt bản lồng tiếng (QC_PASS hoặc NEEDS_REVIEW) → READY"),
@@ -151,6 +159,7 @@ def _language(code: str) -> str | None:
 
 def _job(args: argparse.Namespace, video: Path, out: Path, rights: Rights, srt: Path | None,
          language: str | None):
+    target = getattr(args, "to", "vi")
     from . import pipeline
     from .engines import tts
     from .engines.translate import ChatConfig
@@ -198,13 +207,13 @@ def _job(args: argparse.Namespace, video: Path, out: Path, rights: Rights, srt: 
                     speakers[name]["gender"] = gender
             for info in speakers.values():
                 info["voice_basis"] = "người duyệt" if info.get("gender") or info.get("voice") else "máy gợi ý"
-            return {s: tts.edge(v.name, pitch=v.pitch, rate=v.rate) for s, v in casting.cast(speakers).items()}
+            return {s: tts.edge(v.name, pitch=v.pitch, rate=v.rate) for s, v in casting.cast(speakers, target).items()}
 
     return pipeline.Job(
         diarize=diarize, cast=cast, review=bool(args.review and args.speakers),
-        video=video, out_dir=out, rights=rights, synth=tts.get(args.tts, args.voice), chat=chat,
+        video=video, out_dir=out, rights=rights, target=target, synth=tts.get(args.tts, args.voice, target), chat=chat,
         transcribe=transcribe, separate=separate, subtitles=srt, source_language=language,
-        glossary=args.glossary.read_text(encoding="utf-8") if args.glossary else "",
+        glossary=args.glossary.read_text(encoding="utf-8") if args.glossary and target == "vi" else "",  # Vietnamese forms of address
         max_speed=args.max_speed, force=args.force,
     )
 
@@ -223,11 +232,41 @@ def _summary(job, output: Path) -> None:
 
 
 def _run(args: argparse.Namespace) -> int:
-    from . import pipeline
+    import json
+
+    from . import languages, pipeline, shorts
+    from .auto import versions
 
     rights = check_rights(args.license, args.source, args.attribution)
-    job = _job(args, args.video, args.out, rights, args.srt, args.lang)
-    _summary(job, pipeline.run(job))
+    targets = [t.strip() for t in args.to.split(",") if t.strip()]
+    if not targets or len(set(targets)) != len(targets):
+        raise VietdubError("--to nhận danh sách ngôn ngữ không trùng nhau, ví dụ: vi,en,ja")
+    for t in targets:
+        languages.get(t)
+    if len(targets) > 1 and args.translator == "none":
+        raise VietdubError("Cần bộ dịch để tạo nhiều ngôn ngữ; bỏ --translator none.")
+    if args.shorts:
+        shorts.check_options({"count": args.shorts})
+        shorts.check_cut_rights(rights.license, args.cut_permitted)
+    first = None
+    for t in targets:
+        args.to, out = t, args.out if t == "vi" else args.out / t
+        if first:
+            versions.seed(first, out, t)
+            args.review = False  # the speakers were settled in the first version
+        print(f"== Bản {languages.get(t).label}")
+        job = _job(args, args.video, out, rights, args.srt, args.lang)
+        output = pipeline.run(job)
+        _summary(job, output)
+        if args.shorts:
+            lines = [Segment.from_dict(d) for d in json.loads((out / "work" / "segments.json").read_text(encoding="utf-8"))]
+            try:
+                made = shorts.make(output, [s for s in lines if any(c.isalnum() for c in s.translation)], out / "shorts", rights,
+                                   {"count": args.shorts}, job.chat, args.cut_permitted, target=t)
+                print(f"  {len(made)} Short trong {out / 'shorts'}")
+            except VietdubError as exc:  # the long video is done either way
+                print(f"  Không cắt được Short: {exc}")
+        first = first or out
     return 0
 
 
@@ -320,7 +359,7 @@ def _auto(args: argparse.Namespace) -> int:
     import time
 
     from .auto import config as auto_config
-    from .auto import dashboard, orchestrator
+    from .auto import dashboard, orchestrator, versions
     from .auto.store import Store
 
     cfg = auto_config.load(args.config)
@@ -360,6 +399,12 @@ def _auto(args: argparse.Namespace) -> int:
             took = f" ({ev['seconds']:.0f}s)" if ev["seconds"] and ev["level"] != "done" else ""
             print(f"{time.strftime('%m-%d %H:%M:%S', time.localtime(ev['ts']))} {ev['stage']:9s} {ev['level']:7s} {ev['message']}{took}")
         return 0
+    if args.action == "version":
+        for t in args.targets:
+            new = versions.create(cfg, store, store.get(args.id), t, args.permitted)
+            store.log(new, "human", "info", f"Tạo từ {args.id}" + (" (xác nhận được phép)" if args.permitted else ""))
+            print(f"{new} → chờ lồng tiếng")
+        return 0
     if args.action == "shorts":
         from .shorts import check_cut_rights
 
@@ -367,7 +412,7 @@ def _auto(args: argparse.Namespace) -> int:
             video = store.get(video_id)
             check_cut_rights(video["license"], args.cut_permitted)
             if not store.queue_shorts(video_id):
-                raise VietdubError(f"{video_id}: chỉ cắt được video đã duyệt (READY) và chưa nằm trong hàng đợi cắt Short.")
+                raise VietdubError(f"{video_id}: chỉ cắt được video đã lồng tiếng, kiểm tra xong và chưa nằm trong hàng đợi cắt Short.")
             store.log(video_id, "human", "info", "Yêu cầu cắt Short" + (" (xác nhận được phép cắt)" if args.cut_permitted else ""))
             print(f"{video_id} → chờ cắt Short")
         return 0

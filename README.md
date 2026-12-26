@@ -1,6 +1,6 @@
 # vietdub
 
-Tự động lồng tiếng Việt cho video bằng công cụ mã nguồn mở và miễn phí:
+Tự động lồng tiếng Việt (và Anh, Nhật) cho video bằng công cụ mã nguồn mở và miễn phí:
 nhận dạng lời thoại → dịch → tạo giọng đọc → khớp thời lượng → trộn tiếng.
 
 Dự án được xây theo quy trình [spec-kit](https://github.com/github/spec-kit):
@@ -143,10 +143,33 @@ vietdub shorts phim.mp4 --srt phim.vi.srt --license owned --source "video của 
 ```
 
 Kết quả gồm `short_01.mp4` (1080×1920, có phụ đề) và `short_01.txt` (tiêu đề gợi ý, ghi công). Thêm `--ai ollama` để AI
-chọn đoạn và đặt tiêu đề. Trên dashboard: trang **Xu hướng**, và nút **Cắt Short** ở video đã duyệt.
+chọn đoạn và đặt tiêu đề. Trên dashboard: trang **Xu hướng**, và nút **Cắt Short** ở video đã lồng tiếng.
 
 Đăng lại video của người khác, hoặc cắt hàng loạt mà không thêm gì, dễ bị gậy bản quyền và bị tắt kiếm tiền. Nên thêm
 bình luận, lồng tiếng hoặc biên tập của riêng bạn.
+
+## Chuỗi tự động: Việt, Anh, Nhật, video dài và Short
+
+Thêm vào `pipeline.toml`:
+
+```toml
+[dubbing]
+extra_languages = ["en", "ja"]
+
+[shorts]
+auto = true
+```
+
+Worker tự làm hết: tải → lồng tiếng Việt → kiểm tra → bản Anh, Nhật → Short cho từng bản. Trang video có bảng **Kết quả từng
+bước** để tải video gốc, phụ đề lời gốc, và với mỗi ngôn ngữ một video dài, phụ đề, ghi công, các Short. Đó là bản nháp: hãy
+xem và duyệt từng bản trước khi đăng. Chuỗi vẫn dừng ở hai chỗ: video chưa xác minh quyền, và video dùng theo văn bản cho
+phép (`licensed`), khi đó bạn xác nhận phạm vi cho phép rồi bấm nút. Video gốc đã là tiếng Anh hoặc Nhật thì bỏ qua bản đó.
+
+Một file riêng lẻ:
+
+```bash
+vietdub run phim.mp4 --license owned --source "video của tôi" --to vi,en,ja --shorts 5
+```
 
 ## Quyền sử dụng nội dung
 

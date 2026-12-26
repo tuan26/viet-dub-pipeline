@@ -30,6 +30,7 @@ from ..models import Segment, TransientError, VietdubError
 from ..rights import check_rights
 from . import qc as qc_module
 from . import sources as sources_module
+from . import versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -97,7 +98,8 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
         if not local:
             path.unlink(missing_ok=True)
         raise
-    twin = store.by_hash(digest, video["id"])
+    # a version in another language has the same picture as its main video on purpose
+    twin = None if video["parent"] else store.by_hash(digest, video["id"])
     if twin:
         if not local:
             path.unlink(missing_ok=True)
@@ -121,6 +123,12 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
     rights = check_rights(video["license"], source, video["attribution"])
     args = argparse.Namespace(**{k: (Path(v) if k in ("glossary", "speaker_model") and v else v) for k, v in cfg.dubbing.items()})
     out_dir = cfg.library / "dubbed" / _item(video).slug()
+    args.to = video["target"] or "vi"
+    if video["parent"]:
+        main = store.get(video["parent"])
+        out_dir = out_dir.with_name(f"{_item(main).slug()}.{args.to}")  # slugs are cut short, so name it after the main one
+        if main["out_dir"]:
+            versions.seed(Path(main["out_dir"]), out_dir, args.to)
     job = cli._job(args, Path(video["path"]), out_dir, rights, None, args.lang or cli._language(video["language"] or ""))
     def progress(message: str) -> None:
         try:
@@ -137,12 +145,15 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
 
 def check(cfg: Config, store: Store, video: dict) -> dict:
     result = qc_module.check(Path(video["out_dir"]), cfg.qc)
-    return {"state": result["status"], "qc": {"status": result["status"], "reasons": result["reasons"],
+    fields, notes = versions.chain(cfg, store, video)
+    for text in notes:
+        store.log(video["id"], "chain", "info", text)
+    return fields | {"state": result["status"], "qc": {"status": result["status"], "reasons": result["reasons"],
                                                "critical": result["critical"], "warnings": result["warnings"]}}
 
 
 def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
-    """Shorts of an approved video, from its final dubbed version."""
+    """Shorts of a dubbed video, in the language of that dub."""
     from ..engines.translate import ChatConfig
 
     out = Path(video["out_dir"] or "")
@@ -165,7 +176,7 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
     # the confirmation for a written permission was required when the job was queued
     return len(shorts_module.make(out / report["output"], lines, out / "shorts",
                                   check_rights(video["license"], source, video["attribution"]), cfg.shorts, chat,
-                                  cut_confirmed=True, log=progress))
+                                  cut_confirmed=True, log=progress, target=video["target"] or "vi"))
 
 
 @dataclass
@@ -272,7 +283,7 @@ def _attempt(cfg: Config, store: Store, video: dict, waiting_state: str, stage: 
 
 def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: "Heartbeat | None" = None) -> bool:
     """Make the shorts of one queued video. A failure is shown on the video and leaves its
-    approved dub alone. False when nothing is waiting."""
+    dub alone. False when nothing is waiting."""
     video = store.claim_shorts(worker)
     if not video:
         return False
@@ -309,14 +320,16 @@ def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool 
     if dry_run:
         return summary
     budget = cfg.limits["max_items_per_run"]
-    for waiting, stage, fn in (("APPROVED", "download", steps.download), ("DOWNLOADED", "dub", steps.dub), ("DUBBED", "check", steps.check)):
-        done = 0
-        while done < budget and (video := store.claim(waiting, worker)):
+    stages = (("APPROVED", "download", steps.download), ("DOWNLOADED", "dub", steps.dub), ("DUBBED", "check", steps.check))
+    done = dict.fromkeys(("download", "dub", "check"), 0)
+    # twice: checking a video may queue its other languages, which are finished in the same round
+    for waiting, stage, fn in stages * 2:
+        while done[stage] < budget and (video := store.claim(waiting, worker)):
             log(f"{stage}: {video['id']}")
             state = _attempt(cfg, store, video, waiting, stage, fn, log)
             summary["states"][state] = summary["states"].get(state, 0) + 1
             summary["processed"] += 1
-            done += 1
+            done[stage] += 1
     summary["shorts"] = 0
     while summary["shorts"] < budget and run_shorts(cfg, store, worker, steps, log):
         summary["shorts"] += 1

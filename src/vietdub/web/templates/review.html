@@ -42,7 +42,7 @@
 <section class="card">
   <h2>Nhân vật và giọng đọc</h2>
   <p class="muted small">Giới tính máy gợi ý chỉ dựa vào cao độ giọng và thường sai với giọng diễn xuất — hãy nghe mẫu rồi chọn giọng. Khi bấm Lưu, mọi nhân vật trong bảng được ghi là đã duyệt bởi bạn.</p>
-  <table id="cast"><tr><th>Nhân vật</th><th>Số câu</th><th>Nghe giọng gốc</th><th>Máy gợi ý</th><th>Giọng tiếng Việt</th><th></th><th>Đã duyệt</th></tr>
+  <table id="cast"><tr><th>Nhân vật</th><th>Số câu</th><th>Nghe giọng gốc</th><th>Máy gợi ý</th><th>Giọng {{ data.language.label }}</th><th></th><th>Đã duyệt</th></tr>
   {% for p in data.speakers %}
   <tr data-speaker="{{ p.name }}">
     <td><b>{{ p.name }}</b></td><td class="lines">{{ p.lines }}</td>
@@ -61,7 +61,7 @@
   <div class="row between"><h2>Câu thoại ({{ data.lines|length }})</h2>
     <label class="check"><input type="checkbox" id="only-flagged"> Chỉ hiện câu có cảnh báo</label></div>
   <table id="lines" class="lines">
-    <tr><th>#</th><th>Thời gian</th><th>Cảnh báo</th>{% if data.speakers_enabled %}<th>Người nói</th>{% endif %}<th>Câu gốc</th><th>Bản dịch tiếng Việt</th><th>Nghe</th></tr>
+    <tr><th>#</th><th>Thời gian</th><th>Cảnh báo</th>{% if data.speakers_enabled %}<th>Người nói</th>{% endif %}<th>Câu gốc</th><th>Bản dịch {{ data.language.label }}</th><th>Nghe</th></tr>
     {% for l in data.lines %}
     <tr data-index="{{ l.index }}" data-start="{{ l.start }}" data-end="{{ l.end }}" class="{{ 'flagged' if l.flags }} {{ 'skipped' if l.skipped }}">
       <td>{{ l.index }}</td>
@@ -88,6 +88,6 @@
 </section>
 {% endif %}
 <p><a class="button" href="/video?id={{ v.id|urlencode }}#decide">Đi tới duyệt / từ chối bản cuối →</a></p>
-<script type="application/json" id="review-data">{{ {"id": v.id, "csrf": csrf, "canEdit": can_edit, "voices": data.voices, "speakersEnabled": data.speakers_enabled}|tojson }}</script>
+<script type="application/json" id="review-data">{{ {"id": v.id, "csrf": csrf, "canEdit": can_edit, "voices": data.voices, "sample": data.language.sample, "speakersEnabled": data.speakers_enabled}|tojson }}</script>
 {% endblock %}
 {% block scripts %}<script src="/static/review.js?v={{ version }}"></script>{% endblock %}

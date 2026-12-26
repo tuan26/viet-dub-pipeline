@@ -9,6 +9,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Callable
 
+from .. import languages
 from ..models import Segment, TransientError, VietdubError
 
 PRESETS = {
@@ -35,6 +36,27 @@ SYSTEM_STRICT = (
     "Chỉ trả về một mảng JSON các chuỗi, đúng số lượng và thứ tự câu được đưa vào, không giải thích."
 )
 PROMPTS = {"basic": SYSTEM, "strict": SYSTEM_STRICT}
+
+# Other target languages. The Vietnamese prompts above stay as they were measured.
+_TARGET_NOTES = {
+    "en": "4. Write natural spoken American English with contractions; keep each character's tone consistent.\n",
+    "ja": "4. Write natural spoken Japanese in kanji and kana, with the politeness level that fits the characters' "
+          "relationship, used consistently. Write foreign names in katakana.\n",
+}
+_TARGET_NAMES = {"en": "English", "ja": "Japanese"}
+
+
+def system_for(target: str) -> str:
+    if target == "vi":
+        return SYSTEM_STRICT
+    name = _TARGET_NAMES[target]
+    return (f"You are a film dubbing translator. Translate dialogue into {name}.\nRules:\n"
+            "1. Keep negation, comparisons, numbers, times and dates exactly.\n"
+            "2. Translate idioms and slang by meaning, not word for word.\n"
+            f"3. Leave no words in any language other than {name}, except proper names.\n" + _TARGET_NOTES[target] +
+            "5. Keep lines short and easy to say within the length of the original line.\n"
+            "Return only a JSON array of strings, the same number of lines in the same order, with no explanation.")
+
 
 ChatFn = Callable[[str, str], str]
 
@@ -91,9 +113,11 @@ _FOREIGN = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")  # Chinese, 
 REMINDER = "\nLưu ý: chỉ viết bằng tiếng Việt, không để lại chữ Trung, Nhật, Hàn hay nguyên văn câu gốc."
 
 
-def _suspect(source: str, translation: str) -> bool:
+def _suspect(source: str, translation: str, target: str = "vi") -> bool:
     """A line the model failed to translate: foreign script left in, or the source echoed back."""
-    return bool(_FOREIGN.search(translation)) or (
+    if target != "vi" and languages.foreign(translation, target):
+        return True
+    return (target != "ja" and bool(_FOREIGN.search(translation))) or (
         len(source.split()) > 2 and translation.strip().lower() == source.strip().lower())
 
 
@@ -111,18 +135,25 @@ def _plain_line(reply: str) -> str:
     return body.strip().strip('"“”').strip()
 
 
-def shorten(seg: Segment, chat: ChatFn, max_words: int) -> str | None:
+def shorten(seg: Segment, chat: ChatFn, max_words: int, target: str = "vi") -> str | None:
     """Ask for a tighter wording of a line that does not fit its time slot.
-    Returns None when the model does not produce a shorter Vietnamese line."""
-    reply = chat(
-        "Bạn biên tập lời thoại lồng tiếng. Viết lại câu tiếng Việt cho ngắn hơn, giữ ý chính, "
-        "giữ nguyên xưng hô, con số và phủ định. Chỉ trả về đúng câu đã viết lại, không giải thích.",
-        f"Câu gốc: {seg.text}\nBản dịch hiện tại: {seg.translation}\nViết lại trong tối đa {max_words} tiếng.",
-    )
+    Returns None when the model does not produce a shorter line in the target language."""
+    if target != "vi":
+        name, unit = _TARGET_NAMES[target], "characters" if target == "ja" else "words"
+        reply = chat(
+            f"You edit dubbing dialogue. Rewrite the {name} line to be shorter. Keep the main meaning, numbers and "
+            "negation. Return only the rewritten line, with no explanation.",
+            f"Original: {seg.text}\nCurrent {name} line: {seg.translation}\nRewrite in at most {max_words} {unit}.")
+    else:
+        reply = chat(
+            "Bạn biên tập lời thoại lồng tiếng. Viết lại câu tiếng Việt cho ngắn hơn, giữ ý chính, "
+            "giữ nguyên xưng hô, con số và phủ định. Chỉ trả về đúng câu đã viết lại, không giải thích.",
+            f"Câu gốc: {seg.text}\nBản dịch hiện tại: {seg.translation}\nViết lại trong tối đa {max_words} tiếng.",
+        )
     text = _plain_line(reply)
-    if not text or _suspect(seg.text, text):
+    if not text or _suspect(seg.text, text, target):
         return None
-    return text if len(text.split()) < len(seg.translation.split()) else None
+    return text if languages.size(text, target) < languages.size(seg.translation, target) else None
 
 
 def translate(
@@ -131,28 +162,37 @@ def translate(
     source_language: str | None = None,
     glossary: str = "",
     batch_size: int = 40,
-    system: str = SYSTEM_STRICT,
+    system: str | None = None,
     retries: int = 2,
+    target: str = "vi",
 ) -> list[int]:
     """Fill ``translation`` on every segment and return the indexes of lines that are
-    still not Vietnamese after retrying. Batches keep context between lines; a malformed
+    still not in the target language after retrying. Batches keep context between lines; a malformed
     batch reply, or a line left untranslated, is retried one line at a time."""
+    system = system or system_for(target)
     unresolved: list[int] = []
+
+    def ask(count: int) -> str:
+        if target == "vi":
+            return f"Dịch {count} câu thoại sau{lang}.{notes}"
+        return f"Translate the following {count} line(s) of dialogue into {_TARGET_NAMES[target]}{lang}.{notes}"
 
     def one(seg: Segment, extra: str = "") -> str | None:
         for _ in range(retries + 1):
             single = _parse_list(
-                chat(system, f"Dịch 1 câu thoại sau{lang}.{notes}{extra}\n" + json.dumps([seg.text], ensure_ascii=False)), 1)
-            if single is not None and not _suspect(seg.text, single[0]):
+                chat(system, f"{ask(1)}{extra}\n" + json.dumps([seg.text], ensure_ascii=False)), 1)
+            if single is not None and not _suspect(seg.text, single[0], target):
                 return single[0]
         return single[0] if single is not None else None
 
-    lang = f" (ngôn ngữ gốc: {source_language})" if source_language else ""
+    origin = "ngôn ngữ gốc" if target == "vi" else "source language"
+    lang = f" ({origin}: {source_language})" if source_language else ""
+    reminder = REMINDER if target == "vi" else f"\nNote: write only in {_TARGET_NAMES[target]}; do not repeat the original line."
     notes = f"\nBảng tên riêng và xưng hô cần tuân theo:\n{glossary}\n" if glossary.strip() else ""
     for start in range(0, len(segments), batch_size):
         batch = segments[start : start + batch_size]
         prompt = (
-            f"Dịch {len(batch)} câu thoại sau{lang}.{notes}\n"
+            f"{ask(len(batch))}\n"
             + json.dumps([s.text for s in batch], ensure_ascii=False)
         )
         result = _parse_list(chat(system, prompt), len(batch))
@@ -164,9 +204,9 @@ def translate(
                     raise VietdubError(f"Bộ dịch trả về sai định dạng ở câu {seg.index}: {seg.text!r}")
                 result.append(text)
         for seg, text in zip(batch, result):
-            if _suspect(seg.text, text):
-                text = one(seg, REMINDER) or text
-                if _suspect(seg.text, text):
+            if _suspect(seg.text, text, target):
+                text = one(seg, reminder) or text
+                if _suspect(seg.text, text, target):
                     unresolved.append(seg.index)
             seg.translation = text
     return unresolved

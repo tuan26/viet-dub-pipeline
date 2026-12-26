@@ -1,6 +1,6 @@
 {% extends "base.html" %}{% from "_macros.html" import badge, action %}
 {% block title %}{{ v.title or v.id }}{% endblock %}
-{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') or (v.state == 'READY' and v.shorts in ('QUEUED', 'RUNNING')) %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
+{% block head %}{% if STATE_GROUP[v.state] in ('busy', 'queue') or v.shorts in ('QUEUED', 'RUNNING') or versions|selectattr('state', 'in', ('DOWNLOADED', 'DUBBING', 'DUBBED', 'CHECKING'))|list %}<meta http-equiv="refresh" content="10">{% endif %}{% endblock %}
 {% block content %}
 <p><a href="/videos">← Danh sách video</a></p>
 <div class="row between">
@@ -27,6 +27,28 @@
   <label>Căn cứ (bắt buộc, được lưu lại) <input name="note" required placeholder="Ví dụ: đã xem trang gốc, giấy phép CC-BY, tác giả ..."></label>
   <button class="primary">Xác nhận quyền và cho tải</button>
 </form>
+{% endif %}
+
+{% if versions[0].original or versions[0].dubbed %}
+<section class="card" id="outputs">
+  <h2>Kết quả từng bước</h2>
+  <p>{% if versions[0].original %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=original" target="_blank">Video gốc</a>{% endif %}
+    {% if versions[0].source_srt %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=source_srt&download=1">Phụ đề lời gốc</a>{% endif %}</p>
+  <table><tr><th>Bản</th><th>Trạng thái</th><th>Video dài</th><th>Short</th><th></th></tr>
+  {% for code, lang in LANGUAGES.items() %}{% set made = versions|selectattr('target', 'equalto', code)|first %}<tr>
+    <td>{{ lang.label|replace('tiếng', 'Tiếng') }}</td>
+    {% if made %}{% set base = '/media?id=' ~ (made.id|urlencode) ~ '&kind=' %}
+    <td>{{ badge(made.state) }}</td>
+    <td class="actions">{% if made.dubbed %}<a class="button" href="{{ base }}dubbed&download=1">MP4</a> <a class="button" href="{{ base }}srt&download=1">Phụ đề</a> <a class="button" href="{{ base }}credits&download=1">Ghi công</a>{% else %}<span class="muted">chưa xong</span>{% endif %}</td>
+    <td>{% if made.shorts == 'QUEUED' %}đang chờ cắt{% elif made.shorts == 'RUNNING' %}đang cắt{% elif made.shorts == 'FAILED' %}<span class="bad">lỗi</span>{% elif made.clips %}{{ made.clips|length }} Short{% else %}<span class="muted">chưa có</span>{% endif %}</td>
+    <td class="actions">{% if made.id == v.id %}<span class="muted">đang xem</span>{% else %}<a class="button" href="/video?id={{ made.id|urlencode }}">Mở</a>{% endif %}</td>
+    {% else %}<td><span class="muted">chưa có</span></td><td></td><td></td>
+    <td class="actions">{% if not v.parent and v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY') and allowed(user.role, 'reviewer') %}
+      <form method="post" action="/video/version" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}"><input type="hidden" name="target" value="{{ code }}">
+      {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm {{ lang.label }}</label>{% endif %}
+      <button>Tạo bản này</button></form>{% endif %}</td>{% endif %}</tr>{% endfor %}</table>
+  <p class="muted small">Bản chưa duyệt là bản nháp: hãy xem lại trước khi đăng.</p>
+</section>
 {% endif %}
 
 <div class="grid2">
@@ -89,7 +111,7 @@
 </section>
 {% endif %}
 
-{% if v.state == 'READY' %}
+{% if v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY') %}
 <section class="card" id="shorts">
   <h2>Short 9:16</h2>
   {% if v.shorts == 'QUEUED' %}<p class="muted">Đang chờ worker cắt.</p>

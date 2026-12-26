@@ -13,6 +13,11 @@ ALLOWED = {
     "cc-by": "Creative Commons Attribution",
     "cc-by-sa": "Creative Commons Attribution-ShareAlike",
 }
+_CREDITS = {
+    "en": ("Source", "License", "Original author", "English dub generated automatically with vietdub; the content was modified from the original.",
+           "This is a clip from the original video and was modified."),
+    "ja": ("出典", "ライセンス", "原作者", "日本語吹き替えはvietdubで自動生成され、元の内容から変更されています。", "元の動画から切り抜き、編集したものです。"),
+}
 NEEDS_ATTRIBUTION = {"cc-by", "cc-by-sa"}
 
 
@@ -25,11 +30,19 @@ class Rights:
     def to_dict(self) -> dict:
         return asdict(self)
 
-    def credits(self) -> str:
+    def credits(self, language: str = "vi", cut: bool = False) -> str:
+        """Text for the description of a published video, in that video's language."""
+        if language in _CREDITS:
+            source, license, author, dubbed, clipped = _CREDITS[language]
+            lines = [f"{source}: {self.source}", f"{license}: {self.license}"]
+            if self.attribution:
+                lines.append(f"{author}: {self.attribution}")
+            return "\n".join(lines + [clipped if cut else dubbed]) + "\n"
         lines = [f"Nguồn: {self.source}", f"Giấy phép: {self.license} ({ALLOWED[self.license]})"]
         if self.attribution:
             lines.append(f"Tác giả gốc: {self.attribution}")
-        lines.append("Bản lồng tiếng Việt được tạo tự động bằng vietdub; nội dung đã được chỉnh sửa so với bản gốc.")
+        lines.append("Đây là đoạn cắt từ video gốc, đã được chỉnh sửa." if cut else
+                     "Bản lồng tiếng Việt được tạo tự động bằng vietdub; nội dung đã được chỉnh sửa so với bản gốc.")
         return "\n".join(lines) + "\n"
 
 
