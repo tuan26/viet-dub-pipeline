@@ -28,7 +28,7 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import publishing, review_edit, versions
+from ..auto import creating, publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import languages
@@ -595,6 +595,21 @@ def create_app(config_path: Path) -> Starlette:
         flash(request, "Đã đưa vào hàng đợi lồng tiếng.")
         return RedirectResponse(f"/video?id={quote(new, safe='')}", status_code=303)
 
+    @guard("reviewer")
+    async def video_create(request: Request):
+        form = await request.form()
+        topic = str(form.get("topic", "")).strip()
+        try:
+            vid = creating.add(cfg, db(), topic)
+            if not vid:
+                raise VietdubError("Có người khác vừa tạo video; hãy bấm lại.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/videos", status_code=303)
+        db().log(vid, "human", "info", f"Yêu cầu tạo video: {topic or 'AI tự chọn chủ đề'}", username=request.state.user["username"])
+        flash(request, "Đã xếp hàng. Worker sẽ chọn chủ đề, viết kịch bản và dựng video.")
+        return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
+
     @guard("viewer")
     async def trends(request: Request):
         saved = await run_in_threadpool(trends_module.reports, cfg.library)
@@ -833,7 +848,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
         Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
-        Route("/video/version", video_version, methods=["POST"]),
+        Route("/video/create", video_create, methods=["POST"]), Route("/video/version", video_version, methods=["POST"]),
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),
         Route("/trends/scan", trends_scan, methods=["POST"]), Route("/trends/add", trends_add, methods=["POST"]),
         Route("/history", history), Route("/publish", publish),

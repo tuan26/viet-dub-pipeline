@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .. import languages, shorts, youtube
 from ..models import Segment, TransientError, VietdubError
-from ..rights import check_rights
+from ..rights import CREATED, check_rights
 from .config import Config
 from .store import Store
 
@@ -24,12 +24,15 @@ def write_title(cfg: Config, store: Store, video: dict) -> None:
     if file.exists() or d["translator"] == "none":
         return
     main = store.get(video["parent"]) if video["parent"] else video
+    target = video["target"] or languages.MAIN
+    if (d["lang"] or _language(main["language"] or "")) == target:
+        return  # the original title is in this language already
     line = Segment(1, 0.0, 5.0, main["title"] or "")
     if not line.text:
         return
     try:
         unresolved = translate([line], ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat,
-                               d["lang"] or _language(main["language"] or ""), target=video["target"] or languages.MAIN)
+                               d["lang"] or _language(main["language"] or ""), target=target)
     except VietdubError:
         return
     if not unresolved and line.translation.strip():
@@ -91,6 +94,8 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
         raise VietdubError("Tổng độ dài thẻ (tag) quá 500 ký tự.")
     web = (video["page_url"] or "").startswith("http")  # never publish a path on this computer
     rights = check_rights(video["license"], video["page_url"] if web else video["attribution"] or video["title"] or video["id"], video["attribution"])
+    rights.created = video["source"] == CREATED
+    synthetic = synthetic or rights.created
     language, rows = video["target"] or languages.MAIN, []
     for kind, title in wanted.items():
         row = have[kind]
@@ -102,7 +107,7 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
         if row["done"] and not again:
             raise VietdubError(f"“{title}” đã được đăng. Đánh dấu “Đăng lại” nếu vẫn muốn đăng thêm bản nữa.")
         credits = rights.credits(language, cut=kind != LONG).replace("<", "").replace(">", "")
-        if video["license"] == "owned":
+        if video["license"] == "owned" and not rights.created:
             credits = credits.strip().splitlines()[-1]  # nobody else to credit: only say that it was dubbed or cut
         description = (intro.strip().replace("<", "").replace(">", "") + "\n\n" + credits).strip()
         if len(description.encode()) > 5000:

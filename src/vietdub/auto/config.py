@@ -21,6 +21,7 @@ SERVER = {"host": "127.0.0.1", "port": 8800, "workers": 1, "cpu_threads": 0, "ni
           "heartbeat_seconds": 20.0, "max_upload_mb": 20.0}
 SHORTS = {**shorts_module.LIMITS, "auto": False}  # auto: cut every video as soon as its dub was checked
 YOUTUBE = {"auto": False, "privacy": "private", "made_for_kids": False, "synthetic": True, "category": 22}  # 22: People & Blogs
+CREATE = {"enabled": False, "theme": "khoa học, lịch sử và thiên nhiên", "minutes": 4.0, "after_hours": 24.0, "per_week": 3}
 QC = {"max_missed_speech_ratio": 0.15, "max_untranslated": 0, "max_truncated_ratio": 0.05, "max_uncertain_ratio": 0.2,
       "require_speaker_review": True, "min_mean_volume_db": -40.0, "max_duration_diff": 0.5}
 
@@ -49,6 +50,7 @@ class Config:
     path: Path | None = None
     shorts: dict = field(default_factory=lambda: dict(SHORTS))
     youtube: dict = field(default_factory=lambda: dict(YOUTUBE))
+    create: dict = field(default_factory=lambda: dict(CREATE))
 
     @property
     def evidence_dir(self) -> Path:
@@ -98,6 +100,14 @@ def load(path: Path) -> Config:
     if not isinstance(extra, list) or any(x not in languages.LANGUAGES or x == languages.MAIN for x in extra) or len(set(extra)) != len(extra):
         raise VietdubError(f"{path}: [dubbing] extra_languages là danh sách, chọn trong: "
                            + ", ".join(x for x in languages.LANGUAGES if x != languages.MAIN) + ".")
+    own = _section(data, "create", CREATE, path)
+    if not isinstance(own["enabled"], bool) or not str(own["theme"]).strip():
+        raise VietdubError(f"{path}: [create] enabled phải là true hoặc false, và theme không được trống.")
+    for key, low, high in (("minutes", 1, 15), ("after_hours", 1, 720), ("per_week", 1, 14)):
+        if isinstance(own[key], bool) or not isinstance(own[key], (int, float)) or not low <= own[key] <= high:
+            raise VietdubError(f"{path}: [create] {key} phải từ {low} đến {high}.")
+    if own["enabled"] and dubbing["translator"] == "none":
+        raise VietdubError(f"{path}: [create] cần AI viết kịch bản; đặt translator trong [dubbing].")
     tube = _section(data, "youtube", YOUTUBE, path)
     if tube["privacy"] not in ("private", "unlisted", "public"):
         raise VietdubError(f"{path}: [youtube] privacy phải là private, unlisted hoặc public.")
@@ -111,7 +121,7 @@ def load(path: Path) -> Config:
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
                   _section(data, "server", SERVER, path), path.resolve(),
-                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)), tube)
+                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)), tube, own)
 
 
 def validate_source(name, kind, options: dict, rights: str, evidence: Path | None,

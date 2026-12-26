@@ -56,10 +56,10 @@
     <h2>Thông tin</h2>
     <dl class="kv">
       <dt>Mã</dt><dd><code>{{ v.id }}</code></dd>
-      <dt>Nguồn</dt><dd>{% if v.source == 'youtube_trends' %}<a href="/trends">Xu hướng</a>{% else %}<a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a>{% endif %}</dd>
+      <dt>Nguồn</dt><dd>{% if v.source == 'youtube_trends' %}<a href="/trends">Xu hướng</a>{% elif v.source == 'created' %}Tự tạo{% else %}<a href="/source/edit?name={{ v.source|urlencode }}">{{ v.source }}</a>{% endif %}</dd>
       <dt>Trang gốc</dt><dd>{% if v.page_url and v.page_url.startswith('http') %}<a href="{{ v.page_url }}" target="_blank" rel="noopener">{{ v.page_url }}</a>{% else %}{{ v.page_url }}{% endif %}</dd>
       <dt>Giấy phép</dt><dd>{{ v.license }}</dd>
-      <dt>Tác giả</dt><dd>{{ v.attribution }}</dd>
+      <dt>Tác giả</dt><dd style="white-space: pre-line; overflow-wrap: anywhere">{{ v.attribution }}</dd>
       <dt>Căn cứ quyền</dt><dd>{{ v.rights_basis }}{% if v.permission %}<br><span class="muted">{{ v.permission }}</span>{% endif %}</dd>
       <dt>Thời lượng</dt><dd>{{ v.duration|minutes }} phút</dd>
       <dt>Mã nội dung</dt><dd class="muted"><small>{{ v.content_hash or '' }}</small></dd>

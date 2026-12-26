@@ -171,6 +171,24 @@ Một file riêng lẻ:
 vietdub run phim.mp4 --license owned --source "video của tôi" --to vi,en,ja --shorts 5
 ```
 
+## Tự tạo video khi hết nguồn
+
+```toml
+[create]
+enabled = true
+theme = "khoa học, lịch sử và thiên nhiên"
+```
+
+Khi không có video dùng được trong 24 giờ, worker chọn chủ đề, viết kịch bản dựa trên một bài Wikipedia, lấy ảnh giấy phép mở,
+dựng thành video có giọng đọc, rồi đi tiếp chuỗi ở trên: bản Anh, Nhật, Short, chờ duyệt, đăng. Chủ động tạo bằng nút
+**Tự tạo video** ở trang Video, hoặc:
+
+```bash
+vietdub auto create --topic "Vì sao núi lửa phun trào"
+```
+
+Máy loại câu có con số không nằm trong bài tham khảo, nhưng không kiểm chứng được mọi ý: hãy xem lại nội dung trước khi duyệt.
+
 ## Đăng lên YouTube
 
 Tạo ứng dụng Google và kết nối kênh theo `docs/INSTALL.md`, mục "Đăng lên YouTube". Sau đó duyệt video, rồi ở trang video chọn

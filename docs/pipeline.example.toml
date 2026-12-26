@@ -33,6 +33,13 @@ max_seconds = 60          # tối đa 180
 layout = "blur"           # blur: giữ cả khung hình trên nền mờ; crop: cắt giữa khung
 captions = true
 
+[create]
+enabled = false           # true: hết video phù hợp thì tự chọn chủ đề và tự làm video
+theme = "khoa học, lịch sử và thiên nhiên"   # lĩnh vực của kênh
+minutes = 4               # độ dài mong muốn
+after_hours = 24          # chờ bao lâu không có video dùng được thì tự làm
+per_week = 3              # tối đa trong 7 ngày
+
 [youtube]
 auto = false              # true: duyệt xong là tự xếp hàng đăng video dài và các Short đang có
 privacy = "private"       # private, unlisted hoặc public

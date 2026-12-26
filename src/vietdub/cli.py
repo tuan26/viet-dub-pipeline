@@ -84,6 +84,8 @@ def build_parser() -> argparse.ArgumentParser:
     kids.add_argument("--not-for-kids", dest="kids", action="store_false", help="Nội dung không dành cho trẻ em")
     apu.add_argument("--only", choices=["long", "shorts"], help="Chỉ đăng video dài, hoặc chỉ Short")
     apu.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm phát hành trên YouTube (giấy phép licensed)")
+    acr = asub.add_parser("create", parents=[cfg], help="Tự tạo một video có lời dẫn và ảnh giấy phép mở")
+    acr.add_argument("--topic", default="", help="Chủ đề; bỏ trống thì AI tự chọn")
     for name, text in (("allow", "Xác nhận quyền sử dụng cho video đang chờ duyệt quyền"),
                        ("deny", "Từ chối video đang chờ duyệt quyền"),
                        ("approve", "Duyệt bản lồng tiếng (QC_PASS hoặc NEEDS_REVIEW) → READY"),
@@ -367,7 +369,7 @@ def _auto(args: argparse.Namespace) -> int:
     import time
 
     from .auto import config as auto_config
-    from .auto import dashboard, orchestrator, publishing, versions
+    from .auto import creating, dashboard, orchestrator, publishing, versions
     from .auto.store import Store
 
     cfg = auto_config.load(args.config)
@@ -412,6 +414,13 @@ def _auto(args: argparse.Namespace) -> int:
             new = versions.create(cfg, store, store.get(args.id), t, args.permitted)
             store.log(new, "human", "info", f"Tạo từ {args.id}" + (" (xác nhận được phép)" if args.permitted else ""))
             print(f"{new} → chờ lồng tiếng")
+        return 0
+    if args.action == "create":
+        vid = creating.add(cfg, store, args.topic)
+        if not vid:
+            raise VietdubError("Có tiến trình khác vừa tạo video; hãy chạy lại lệnh.")
+        store.log(vid, "human", "info", f"Yêu cầu tạo video: {args.topic or 'AI tự chọn chủ đề'}")
+        print(f"{vid} → chờ tạo (worker hoặc 'vietdub auto run' sẽ làm)")
         return 0
     if args.action == "publish":
         for video_id in args.ids:

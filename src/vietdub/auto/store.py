@@ -340,6 +340,22 @@ class Store:
         """The other-language versions made from a video."""
         return self.sql("SELECT * FROM videos WHERE parent = ? AND state <> 'DELETED' ORDER BY id", (video_id,))
 
+    def count_created(self, since: float = 0.0) -> int:
+        """Videos made by this system, not counting their other languages."""
+        return self.sql("SELECT COUNT(*) AS n FROM videos WHERE source = 'created' AND parent IS NULL AND created_at >= ?", (since,))[0]["n"]
+
+    def created_titles(self) -> list[str]:
+        rows = self.sql("SELECT title FROM videos WHERE source = 'created' AND parent IS NULL AND title <> '' ORDER BY created_at")
+        return [r["title"] for r in rows]
+
+    def busy_or_recent(self, since: float) -> bool:
+        """Is anything being processed, or did a usable video come in after ``since``? One made
+        here counts even when it failed, so a broken setup does not try again at once."""
+        return bool(self.sql("""SELECT 1 AS x FROM videos
+            WHERE (paused = 0 AND state IN ('APPROVED', 'DOWNLOADING', 'DOWNLOADED', 'DUBBING', 'DUBBED', 'CHECKING'))
+            OR (parent IS NULL AND created_at >= ? AND (source = 'created' OR state IN ('QC_PASS', 'NEEDS_REVIEW', 'READY'))) LIMIT 1""",
+                             (since,)))
+
     def path_shared(self, video_id: str, path: str) -> bool:
         return bool(self.sql("SELECT id FROM videos WHERE path = ? AND id <> ? AND state <> 'DELETED' LIMIT 1", (path, video_id)))
 

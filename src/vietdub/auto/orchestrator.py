@@ -27,10 +27,10 @@ from ..ingest import fetch as ingest_fetch
 from ..ingest import net
 from ..ingest.catalog import Item
 from ..models import Segment, TransientError, VietdubError
-from ..rights import check_rights
+from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
 from . import sources as sources_module
-from . import publishing, versions
+from . import creating, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -73,6 +73,13 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
     free = shutil.disk_usage(cfg.library).free / 1e9
     if free < limits["min_free_gb"]:
         raise TransientError(f"Đĩa chỉ còn {free:.1f} GB, dưới mức tối thiểu {limits['min_free_gb']} GB.")
+    made: dict = {}
+    if video["source"] == CREATED:
+        def progress(message: str) -> None:
+            store.update(video["id"], progress=message[:200])
+
+        made = creating.build(cfg, store, video, progress)
+        video = {**video, "path": str(made.pop("path"))}
     item = _item(video)
     local = bool(item.path) and Path(item.path).is_file()
     if local:
@@ -104,7 +111,7 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
         if not local:
             path.unlink(missing_ok=True)
         return {"state": "DUPLICATE", "content_hash": digest, "duration": seconds, "error": f"Trùng nội dung với {twin['id']}"}
-    return {"state": "DOWNLOADED", "content_hash": digest, "duration": seconds, "path": str(path), "download_url": item.download_url}
+    return {"state": "DOWNLOADED", "content_hash": digest, "duration": seconds, "path": str(path), "download_url": item.download_url} | made
 
 
 def dub(cfg: Config, store: Store, video: dict) -> dict:
@@ -119,9 +126,10 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
     minutes = (video["duration"] or 0) / 60
     if used + minutes > limits["daily_minutes"]:
         raise Defer(midnight + 86400, f"Hết hạn mức hôm nay ({used:.0f}/{limits['daily_minutes']:.0f} phút); chờ sang ngày mai.")
-    source = (video["page_url"] or "") + (f" — {video['permission']}" if video["permission"] else "")
-    rights = check_rights(video["license"], source, video["attribution"])
+    rights = rights_of(video)
     args = argparse.Namespace(**{k: (Path(v) if k in ("glossary", "speaker_model") and v else v) for k, v in cfg.dubbing.items()})
+    if rights.created:  # the narration is ready: nothing to recognise, separate or tell apart
+        args.separate, args.speakers, args.force = False, None, False
     out_dir = cfg.library / "dubbed" / _item(video).slug()
     args.to = video["target"] or "vi"
     if video["parent"]:
@@ -166,7 +174,6 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
     d, chat = cfg.dubbing, None
     if d["translator"] != "none":
         chat = ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat
-    source = (video["page_url"] or "") + (f" — {video['permission']}" if video["permission"] else "")
 
     def progress(message: str) -> None:
         try:
@@ -176,7 +183,7 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
 
     # the confirmation for a written permission was required when the job was queued
     return len(shorts_module.make(out / report["output"], lines, out / "shorts",
-                                  check_rights(video["license"], source, video["attribution"]), cfg.shorts, chat,
+                                  rights_of(video), cfg.shorts, chat,
                                   cut_confirmed=True, log=progress, target=video["target"] or "vi"))
 
 
@@ -332,6 +339,7 @@ def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool 
     summary["discover"] = discover(cfg, store, steps, dry_run, log)
     if dry_run:
         return summary
+    creating.when_idle(cfg, store)
     budget = cfg.limits["max_items_per_run"]
     stages = (("APPROVED", "download", steps.download), ("DOWNLOADED", "dub", steps.dub), ("DUBBED", "check", steps.check))
     done = dict.fromkeys(("download", "dub", "check"), 0)
@@ -418,6 +426,7 @@ def work(cfg: Config, store: Store, name: str, steps: Steps | None = None, max_c
                 for vid in store.recover_stale(cfg.limits["stale_minutes"] * 60):
                     log(f"Khôi phục {vid}")
                 discover(cfg, store, steps, False, log)
+                creating.when_idle(cfg, store)
                 video = None
                 for waiting, stage, fn_name in STAGES:
                     video = store.claim(waiting, name)

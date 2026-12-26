@@ -13,6 +13,12 @@ ALLOWED = {
     "cc-by": "Creative Commons Attribution",
     "cc-by-sa": "Creative Commons Attribution-ShareAlike",
 }
+CREATED = "created"  # the source name of videos this system made itself
+_CREATED = {
+    "vi": "Video dựng tự động bằng vietdub: lời dẫn do AI viết dựa trên bài tham khảo ở trên và do giọng máy đọc.",
+    "en": "Made automatically with vietdub: the narration was written by AI from the reference above and is read by a synthetic voice.",
+    "ja": "vietdubによる自動制作動画です。ナレーションは上記の参考記事をもとにAIが作成し、合成音声で読み上げています。",
+}
 _CREDITS = {
     "en": ("Source", "License", "Original author", "English dub generated automatically with vietdub; the content was modified from the original.",
            "This is a clip from the original video and was modified."),
@@ -26,12 +32,15 @@ class Rights:
     license: str
     source: str
     attribution: str = ""
+    created: bool = False  # made by this system; ``attribution`` lists what it is based on
 
     def to_dict(self) -> dict:
         return asdict(self)
 
     def credits(self, language: str = "vi", cut: bool = False) -> str:
         """Text for the description of a published video, in that video's language."""
+        if self.created:
+            return f"{self.attribution}\n\n{_CREATED[language]}\n"
         if language in _CREDITS:
             source, license, author, dubbed, clipped = _CREDITS[language]
             lines = [f"{source}: {self.source}", f"{license}: {self.license}"]
@@ -65,3 +74,11 @@ def check_rights(license: str | None, source: str | None, attribution: str | Non
     if key in NEEDS_ATTRIBUTION and not (attribution or "").strip():
         raise VietdubError(f"Giấy phép '{key}' yêu cầu ghi công: thêm --attribution \"Tên tác giả\".")
     return Rights(key, source.strip(), (attribution or "").strip())
+
+
+def rights_of(video: dict) -> Rights:
+    """The rights of a video in the database, checked again."""
+    source = (video["page_url"] or "") + (f" — {video['permission']}" if video["permission"] else "")
+    rights = check_rights(video["license"], source, video["attribution"])
+    rights.created = video["source"] == CREATED
+    return rights
