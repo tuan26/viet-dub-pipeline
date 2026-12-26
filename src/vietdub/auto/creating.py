@@ -17,7 +17,7 @@ from .store import Store
 
 def _ready(cfg: Config) -> None:
     if cfg.dubbing["translator"] == "none":
-        raise VietdubError("Cần AI viết kịch bản: đặt translator = \"ollama\" hoặc \"gemini\" trong [dubbing].")
+        raise VietdubError("Cần AI viết kịch bản: đặt translator trong [dubbing] là ollama, gemini, deepseek hoặc openai.")
 
 
 def add(cfg: Config, store: Store, topic: str = "") -> str | None:

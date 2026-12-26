@@ -14,7 +14,7 @@ def _engine_options() -> argparse.ArgumentParser:
     e.add_argument("--lang", help="Ngôn ngữ gốc, ví dụ zh, ko, ja, en (mặc định: tự nhận)")
     e.add_argument("--asr-model", default="small", help="Model faster-whisper (mặc định: small)")
     e.add_argument("--translator", default="ollama",
-                   help="ollama, gemini, hoặc none nếu phụ đề đã là tiếng Việt (mặc định: ollama)")
+                   help="ollama, gemini, deepseek, openai, hoặc none nếu phụ đề đã là tiếng Việt (mặc định: ollama)")
     e.add_argument("--model", help="Tên model dịch")
     e.add_argument("--base-url", help="Endpoint OpenAI-compatible khác cho bộ dịch")
     e.add_argument("--glossary", type=Path, help="File text: tên riêng và xưng hô cần giữ")
@@ -57,6 +57,10 @@ def build_parser() -> argparse.ArgumentParser:
 
     b = sub.add_parser("batch", parents=[engines, lib], help="Lồng tiếng mọi video đã tải trong thư viện")
     b.add_argument("--limit", type=int, default=10)
+
+    ai = sub.add_parser("ai", help="Kiểm tra khoá và model AI bằng một câu dịch thử")
+    ai.add_argument("name", nargs="?", choices=["ollama", "gemini", "deepseek", "openai"], help="Bỏ trống: thử mọi dịch vụ đã đặt khoá")
+    ai.add_argument("--model", help="Model muốn thử (mặc định: model mặc định của dịch vụ)")
 
     auto = sub.add_parser("auto", help="Luồng tự động: nguồn → tải → lồng tiếng → kiểm tra → chờ duyệt")
     asub = auto.add_subparsers(dest="action", required=True)
@@ -132,7 +136,7 @@ def build_parser() -> argparse.ArgumentParser:
     sh.add_argument("--max", type=float, default=60.0, dest="max_seconds", metavar="GIÂY")
     sh.add_argument("--layout", choices=["blur", "crop"], default="blur", help="blur: nền mờ; crop: cắt giữa khung")
     sh.add_argument("--no-captions", action="store_true")
-    sh.add_argument("--ai", choices=["ollama", "gemini"], help="Để AI chọn đoạn và đặt tiêu đề")
+    sh.add_argument("--ai", choices=["ollama", "gemini", "deepseek", "openai"], help="Để AI chọn đoạn và đặt tiêu đề")
     sh.add_argument("--model", help="Tên model AI")
 
     ing = sub.add_parser("ingest", help="Tìm và tải video từ nguồn được phép")
@@ -364,6 +368,32 @@ _MOVES = {"allow": (("AWAITING_RIGHTS",), "APPROVED"), "deny": (("AWAITING_RIGHT
           "retry": (("FAILED",), None)}
 
 
+def _ai(args: argparse.Namespace) -> int:
+    import os
+    import time
+
+    from .engines.translate import PRESETS, ChatConfig, translate
+
+    if args.model and not args.name:
+        raise VietdubError("--model cần kèm tên dịch vụ, ví dụ: vietdub ai openai --model ...")
+    names = [args.name] if args.name else [n for n, (_, _, env) in PRESETS.items() if env and os.environ.get(env)]
+    for name, (_, _, env) in PRESETS.items():
+        if not args.name and env and name not in names:
+            print(f"{name}: chưa đặt {env}")
+    if not names:
+        raise VietdubError("Chưa đặt khoá của dịch vụ nào.")
+    failed = 0
+    for name in names:
+        try:
+            chat, line, started = ChatConfig.from_preset(name, args.model, None), Segment(1, 0, 3, "Good morning, how are you today?"), time.time()
+            translate([line], chat.chat, "en")
+            print(f"{name} ({chat.model}): dùng được, {time.time() - started:.1f}s — “{line.translation}”")
+        except VietdubError as exc:
+            failed += 1
+            print(f"{name}: LỖI — {exc}")
+    return 2 if failed else 0
+
+
 def _auto(args: argparse.Namespace) -> int:
     import json
     import time
@@ -553,7 +583,7 @@ def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
         return {"run": _run, "batch": _batch, "ingest": _ingest, "auto": _auto, "serve": _serve, "user": _user,
-                "trends": _trends, "shorts": _shorts}[args.command](args)
+                "ai": _ai, "trends": _trends, "shorts": _shorts}[args.command](args)
     except ReviewNeeded as stop:
         print(f"\nĐã dừng để bạn duyệt vai. Mở thư mục: {stop}\n"
               "  1. Nghe các file .wav của từng người nói.\n"

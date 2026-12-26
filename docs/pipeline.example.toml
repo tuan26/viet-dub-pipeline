@@ -18,7 +18,8 @@ max_items_per_run = 20
 
 [dubbing]
 asr_model = "small"
-translator = "ollama"
+translator = "ollama"     # hoặc gemini, deepseek, openai: đặt khoá bằng biến môi trường, xem docs/INSTALL.md
+# model = "..."           # bỏ trống thì dùng model mặc định của dịch vụ
 tts = "edge"
 extra_languages = ["en", "ja"]   # tự làm thêm bản Anh, Nhật sau bản Việt; mỗi bản tính riêng vào daily_minutes
 separate = true

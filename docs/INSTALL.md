@@ -80,6 +80,23 @@ cp docs/pipeline.example.toml pipeline.toml
 Các mục cần xem: `[storage] database`, `[dubbing]` (model dịch, giọng), `[limits]` (dung lượng, RAM, số phút mỗi ngày),
 `[server] workers` và `cpu_threads`. Nguồn video có thể để trống trong file và thêm sau trên Dashboard.
 
+### Chọn AI để dịch và viết kịch bản
+
+| `translator` | Biến môi trường | Model mặc định | Chi phí |
+|---|---|---|---|
+| `ollama` | không cần | `gemma3:12b` | miễn phí, chạy trên máy bạn |
+| `gemini` | `GEMINI_API_KEY` | `gemini-3.5-flash-lite` | theo Google |
+| `deepseek` | `DEEPSEEK_API_KEY` | `deepseek-flash` | trả trước |
+| `openai` | `OPENAI_API_KEY` | `gpt-6-luna` | trả trước; gói ChatGPT không bao gồm API |
+
+Có thể đặt nhiều khoá cùng lúc rồi đổi `translator` khi cần. Khoá chỉ đọc từ biến môi trường, không ghi vào `pipeline.toml`.
+Trừ Ollama, lời thoại được gửi tới dịch vụ bạn chọn. Tên model tra ngày 2026-12-26; dịch vụ đổi model thì đặt `model` trong
+`[dubbing]`. Kiểm tra mọi khoá đã đặt:
+
+```bash
+vietdub ai
+```
+
 ## 4. Khởi động
 
 ```bash

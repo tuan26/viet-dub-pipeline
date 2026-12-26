@@ -5,6 +5,7 @@ import json
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from dataclasses import dataclass
 from typing import Callable
@@ -16,7 +17,11 @@ PRESETS = {
     # name: (base_url, default model, env var holding the API key or None)
     "ollama": ("http://localhost:11434/v1", "gemma3:12b", None),
     "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-3.5-flash-lite", "GEMINI_API_KEY"),
+    "deepseek": ("https://api.deepseek.com", "deepseek-flash", "DEEPSEEK_API_KEY"),
+    "openai": ("https://api.openai.com/v1", "gpt-6-luna", "OPENAI_API_KEY"),
 }
+# These think before answering unless told not to, which is slow and billed; dubbing lines do not need it.
+_NO_THINKING = ("deepseek", "openai")
 
 SYSTEM = (
     "Bạn là biên dịch viên lồng tiếng phim. Dịch từng câu thoại sang tiếng Việt tự nhiên, "
@@ -67,6 +72,7 @@ class ChatConfig:
     model: str
     api_key: str | None = None
     temperature: float = 0.0
+    reasoning_effort: str | None = None
 
     @classmethod
     def from_preset(cls, name: str, model: str | None, base_url: str | None) -> "ChatConfig":
@@ -76,24 +82,56 @@ class ChatConfig:
         key = os.environ.get(key_env) if key_env else None
         if key_env and not key:
             raise VietdubError(f"Thiếu biến môi trường {key_env} cho bộ dịch '{name}'.")
-        return cls(base_url or url, model or default_model, key)
+        return cls(base_url or url, model or default_model, key, reasoning_effort="none" if name in _NO_THINKING else None)
 
     def chat(self, system: str, user: str) -> str:
-        body = json.dumps({
-            "model": self.model,
-            "temperature": self.temperature,
-            "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}],
-        }).encode()
+        body = {"model": self.model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+        if self.temperature is not None:
+            body["temperature"] = self.temperature
+        if self.reasoning_effort:
+            body["reasoning_effort"] = self.reasoning_effort
         headers = {"Content-Type": "application/json"}
         if self.api_key:
             headers["Authorization"] = f"Bearer {self.api_key}"
-        req = urllib.request.Request(self.base_url.rstrip("/") + "/chat/completions", body, headers)
+        req = urllib.request.Request(self.base_url.rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
         try:
             with urllib.request.urlopen(req, timeout=300) as resp:
                 data = json.load(resp)
-            return data["choices"][0]["message"]["content"]
+            return data["choices"][0]["message"]["content"] or ""
+        except urllib.error.HTTPError as exc:
+            message, code = _error(exc)
+            # not every model takes these two settings: drop the one it names and ask again
+            for name in ("temperature", "reasoning_effort"):
+                if exc.code == 400 and name in body and name in message:
+                    setattr(self, name, None)
+                    return self.chat(system, user)
+            raise self._explain(exc.code, message, code)
         except (urllib.error.URLError, KeyError, IndexError, ValueError) as exc:
             raise TransientError(f"Gọi bộ dịch tại {self.base_url} thất bại: {exc}")
+
+    def _explain(self, status: int, message: str, code: str) -> VietdubError:
+        """What a person can do about it. Only problems that pass by themselves are retried."""
+        host = urllib.parse.urlsplit(self.base_url).netloc
+        if status == 401 or status == 403 or re.search(r"api key not valid|valid api key", message, re.I):
+            # the answer may quote part of the key, so it is not repeated
+            return VietdubError(f"{host} từ chối khoá API (HTTP {status}). Kiểm tra lại khoá và quyền của khoá.")
+        if status == 402 or code == "insufficient_quota":
+            return VietdubError(f"Tài khoản tại {host} đã hết tiền hoặc chưa nạp tiền.")
+        if status == 404:
+            return VietdubError(f"{host} không có model '{self.model}'. Đặt tên model khác trong [dubbing] model. {message}".strip())
+        kind = TransientError if status in (408, 409, 425, 429) or status >= 500 else VietdubError
+        return kind(f"Gọi AI tại {host} thất bại: HTTP {status} {message}".strip())
+
+
+def _error(exc: urllib.error.HTTPError) -> tuple[str, str]:
+    """(message, code) from an OpenAI-style error answer."""
+    try:
+        data = json.loads(exc.read())
+        data = data[0] if isinstance(data, list) else data  # Gemini wraps it in a list
+        error = data.get("error") or {}
+        return (str(error.get("message") or "")[:300], str(error.get("code") or "")) if isinstance(error, dict) else (str(error)[:300], "")
+    except (ValueError, AttributeError, IndexError, OSError):
+        return "", ""
 
 
 def _parse_list(reply: str, expected: int) -> list[str] | None:

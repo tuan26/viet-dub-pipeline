@@ -37,7 +37,7 @@ xoá `out/work/clips/` rồi chạy lại để đọc lại theo bản đã s�
 | Bước | Lựa chọn | Tuỳ chọn |
 |---|---|---|
 | Nhận dạng lời thoại | faster-whisper, hoặc phụ đề có sẵn | `--asr-model`, `--srt` |
-| Dịch | Ollama (máy mình), Gemini (`GEMINI_API_KEY`), endpoint OpenAI-compatible bất kỳ | `--translator`, `--model`, `--base-url`, `--glossary` |
+| Dịch | Ollama (máy mình), Gemini (`GEMINI_API_KEY`), DeepSeek (`DEEPSEEK_API_KEY`), OpenAI (`OPENAI_API_KEY`), endpoint OpenAI-compatible bất kỳ | `--translator`, `--model`, `--base-url`, `--glossary` |
 | Giọng đọc | edge-tts (online), Piper (offline), beep (chạy thử) | `--tts`, `--voice` |
 | Nhạc nền | hạ nhỏ tiếng gốc, hoặc Demucs tách giọng | `--separate` |
 
