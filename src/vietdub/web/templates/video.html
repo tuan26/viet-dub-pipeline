@@ -51,6 +51,17 @@
 </section>
 {% endif %}
 
+<section class="card" id="cost">
+  <h2>Tiền AI từng công đoạn</h2>
+  {% if spent %}
+  <table><tr><th>Bản</th><th>Công đoạn</th><th>Dịch vụ</th><th>Số lần gọi</th><th>Token vào / ra</th><th>Tiền</th></tr>
+  {% for r in spent %}<tr><td>{{ LANGUAGES[r.target].label|replace('tiếng', 'Tiếng') }}</td><td>{{ r.label }}</td><td>{{ AI.get(r.service, r.service) }} <span class="muted">{{ r.model }}</span></td>
+    <td>{{ r.calls }}</td><td>{{ r.tokens_in }} / {{ r.tokens_out }}</td><td>{{ r.cost|money(r.unpriced) }}</td></tr>{% endfor %}
+  <tr><td colspan="5"><b>Tổng</b></td><td><b>{{ spent|sum(attribute='cost')|money(spent|sum(attribute='unpriced')) }}</b></td></tr></table>
+  {% else %}<p class="muted">Chưa có lần gọi AI nào được ghi lại{% if report %} (phần làm trước khi cập nhật bản này không có số liệu){% endif %}.</p>{% endif %}
+  <p class="muted small">Miễn phí: lấy video, nhận dạng lời thoại, giọng đọc, ghép tiếng, kiểm tra, cắt Short, đăng YouTube.</p>
+</section>
+
 <div class="grid2">
   <section class="card">
     <h2>Thông tin</h2>

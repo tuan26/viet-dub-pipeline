@@ -6,7 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .. import languages
-from .. import keys
+from .. import keys, usage
 from .. import shorts as shorts_module
 from ..engines.translate import NAMES
 from ..models import VietdubError
@@ -24,6 +24,7 @@ SERVER = {"host": "127.0.0.1", "port": 8800, "workers": 1, "cpu_threads": 0, "ni
 SHORTS = {**shorts_module.LIMITS, "auto": False}  # auto: cut every video as soon as its dub was checked
 YOUTUBE = {"auto": False, "privacy": "private", "made_for_kids": False, "synthetic": True, "category": 22}  # 22: People & Blogs
 CREATE = {"enabled": False, "theme": "khoa học, lịch sử và thiên nhiên", "minutes": 4.0, "after_hours": 24.0, "per_week": 3}
+COST = {"usd_vnd": 26000, "prices": {}}  # prices: model = [input, cached input, output], USD per million tokens
 QC = {"max_missed_speech_ratio": 0.15, "max_untranslated": 0, "max_truncated_ratio": 0.05, "max_uncertain_ratio": 0.2,
       "require_speaker_review": True, "min_mean_volume_db": -40.0, "max_duration_diff": 0.5}
 
@@ -53,6 +54,7 @@ class Config:
     shorts: dict = field(default_factory=lambda: dict(SHORTS))
     youtube: dict = field(default_factory=lambda: dict(YOUTUBE))
     create: dict = field(default_factory=lambda: dict(CREATE))
+    cost: dict = field(default_factory=lambda: dict(COST))
 
     @property
     def evidence_dir(self) -> Path:
@@ -124,11 +126,21 @@ def load(path: Path) -> Config:
     for key in ("glossary", "speaker_model"):
         if dubbing[key]:
             dubbing[key] = str((base / dubbing[key]).resolve())
+    cost = _section(data, "cost", COST, path)
+
+    def number(x) -> bool:
+        return isinstance(x, (int, float)) and not isinstance(x, bool) and x >= 0
+
+    if not number(cost["usd_vnd"]) or not cost["usd_vnd"]:
+        raise VietdubError(f"{path}: [cost] usd_vnd phải là số lớn hơn 0.")
+    if not isinstance(cost["prices"], dict) or any(not isinstance(p, list) or len(p) != 3 or not all(map(number, p)) for p in cost["prices"].values()):
+        raise VietdubError(f"{path}: [cost.prices] mỗi model là 3 số USD cho 1 triệu token: [vào, vào đã lưu đệm, ra].")
+    usage.prices = {**usage.PRICES, **{m: tuple(p) for m, p in cost["prices"].items()}}
     keys.use(library)
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
                   _section(data, "server", SERVER, path), path.resolve(),
-                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)), tube, own)
+                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)), tube, own, cost)
 
 
 def validate_source(name, kind, options: dict, rights: str, evidence: Path | None,

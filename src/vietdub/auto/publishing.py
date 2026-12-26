@@ -5,7 +5,7 @@ import json
 import time
 from pathlib import Path
 
-from .. import languages, shorts, youtube
+from .. import languages, shorts, youtube, usage
 from ..models import Segment, TransientError, VietdubError
 from ..rights import CREATED, check_rights
 from .config import Config
@@ -15,6 +15,7 @@ LONG = "long"
 WAIT_WHEN_LIMITED = 6 * 3600
 
 
+@usage.step("title")
 def write_title(cfg: Config, store: Store, video: dict) -> None:
     """Suggest a title in the language of the dub. Only a suggestion: problems are ignored."""
     from ..cli import _language

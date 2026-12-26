@@ -22,7 +22,7 @@ STATES = ("AWAITING_RIGHTS", "APPROVED", "DOWNLOADING", "DOWNLOADED", "DUBBING",
 FIELDS = ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language", "permission",
           "rights_basis", "state", "content_hash", "path", "out_dir", "duration", "attempts", "next_attempt_at",
           "error", "qc", "locked_by", "locked_at", "created_at", "updated_at", "target", "parent")
-SCHEMA_VERSION = 5
+SCHEMA_VERSION = 6
 CHECKED = ("QC_PASS", "NEEDS_REVIEW", "READY")  # states with a finished dub that nobody rejected
 
 
@@ -127,6 +127,8 @@ class Store:
                 self._v4()
             if version < 5:
                 self._v5()
+            if version < 6:
+                self._v6()
             self.set_setting("schema_version", str(SCHEMA_VERSION))
             if not self.setting("secret_key"):
                 self.set_setting("secret_key", secrets.token_hex(32))
@@ -196,6 +198,32 @@ class Store:
             youtube_id TEXT, error TEXT, attempts INTEGER NOT NULL DEFAULT 0, next_attempt_at {real} NOT NULL DEFAULT 0,
             locked_by TEXT, locked_at {real}, created_at {real} NOT NULL, updated_at {real} NOT NULL)""")
         self.sql("CREATE UNIQUE INDEX IF NOT EXISTS uploads_active ON uploads (video_id, kind) WHERE state IN ('QUEUED', 'RUNNING')")
+
+    def _v6(self) -> None:
+        """Every paid call to an AI service. ``cost`` is in USD, empty when the price is not known."""
+        serial = "BIGSERIAL PRIMARY KEY" if self.pg else "INTEGER PRIMARY KEY AUTOINCREMENT"
+        real = "DOUBLE PRECISION" if self.pg else "REAL"
+        self.sql(f"""CREATE TABLE IF NOT EXISTS ai_usage (
+            id {serial}, ts {real} NOT NULL, video_id TEXT, step TEXT NOT NULL, service TEXT, model TEXT,
+            tokens_in BIGINT NOT NULL, tokens_out BIGINT NOT NULL, cost {real})""")
+        self.sql("CREATE INDEX IF NOT EXISTS ai_usage_video ON ai_usage (video_id)")
+
+    # --- what the AI services cost
+    def add_usage(self, video_id: str | None, step: str, service: str, model: str, tokens_in: int, tokens_out: int, cost: float | None) -> None:
+        self.sql("INSERT INTO ai_usage (ts, video_id, step, service, model, tokens_in, tokens_out, cost) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+                 (time.time(), video_id, step, service, model, tokens_in, tokens_out, cost))
+
+    def usage(self, video_id: str) -> list[dict]:
+        return self.sql("""SELECT step, service, model, COUNT(*) AS calls, SUM(tokens_in) AS tokens_in, SUM(tokens_out) AS tokens_out,
+                           COALESCE(SUM(cost), 0) AS cost, COUNT(*) - COUNT(cost) AS unpriced FROM ai_usage WHERE video_id = ?
+                           GROUP BY step, service, model ORDER BY MIN(id)""", (video_id,))
+
+    def usage_by_step(self, since: float) -> list[dict]:
+        """Totals per step; ``version`` is 1 for work on a video's other languages."""
+        return self.sql("""SELECT u.step, CASE WHEN v.parent IS NULL THEN 0 ELSE 1 END AS version, COUNT(*) AS calls,
+                           COALESCE(SUM(u.cost), 0) AS cost, COUNT(*) - COUNT(u.cost) AS unpriced
+                           FROM ai_usage u LEFT JOIN videos v ON v.id = u.video_id WHERE u.ts >= ?
+                           GROUP BY u.step, CASE WHEN v.parent IS NULL THEN 0 ELSE 1 END""", (since,))
 
     # --- settings
     def setting(self, key: str, default: str | None = None) -> str | None:

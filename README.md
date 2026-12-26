@@ -189,6 +189,11 @@ vietdub auto create --topic "Vì sao núi lửa phun trào"
 
 Máy loại câu có con số không nằm trong bài tham khảo, nhưng không kiểm chứng được mọi ý: hãy xem lại nội dung trước khi duyệt.
 
+## Xem quy trình và tiền AI
+
+Trang **Quy trình** trên dashboard cho biết bước nào đã tự động, bước nào chờ bạn, còn thiếu gì, và tiền AI 30 ngày qua của từng bước.
+Trang của mỗi video có bảng tiền AI theo công đoạn. Giá và tỉ giá sửa ở `[cost]` trong `pipeline.toml`.
+
 ## Đăng lên YouTube
 
 Tạo ứng dụng Google và kết nối kênh theo `docs/INSTALL.md`, mục "Đăng lên YouTube". Sau đó duyệt video, rồi ở trang video chọn
