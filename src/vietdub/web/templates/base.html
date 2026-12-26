@@ -19,7 +19,8 @@
     <a href="/trends" class="{{ 'on' if request.url.path == '/trends' }}">Xu hướng</a>
     <a href="/history" class="{{ 'on' if request.url.path == '/history' }}">Lịch sử</a>
     <a href="/publish" class="{{ 'on' if request.url.path == '/publish' }}">Phát hành</a>
-    {% if allowed(user.role, 'admin') %}<a href="/users" class="{{ 'on' if request.url.path == '/users' }}">Tài khoản</a>{% endif %}
+    {% if allowed(user.role, 'admin') %}<a href="/keys" class="{{ 'on' if request.url.path == '/keys' }}">Khoá AI</a>
+    <a href="/users" class="{{ 'on' if request.url.path == '/users' }}">Tài khoản</a>{% endif %}
   </nav>
   <div class="me">
     <span>{{ user.username }} · {{ ROLE_LABELS[user.role] }}</span>

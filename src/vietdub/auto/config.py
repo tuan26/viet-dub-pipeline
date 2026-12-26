@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .. import languages
+from .. import keys
 from .. import shorts as shorts_module
 from ..engines.translate import PRESETS
 from ..models import VietdubError
@@ -121,6 +122,7 @@ def load(path: Path) -> Config:
     for key in ("glossary", "speaker_model"):
         if dubbing[key]:
             dubbing[key] = str((base / dubbing[key]).resolve())
+    keys.use(library)
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
                   _section(data, "server", SERVER, path), path.resolve(),

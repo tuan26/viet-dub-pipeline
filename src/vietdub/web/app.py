@@ -31,9 +31,10 @@ from ..auto import qc as qc_module
 from ..auto import creating, publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
-from .. import languages
+from .. import keys, languages
 from .. import shorts as shorts_module
 from .. import youtube
+from ..engines import translate
 from ..ingest import trends as trends_module
 from ..models import VietdubError
 from .auth import ROLE_LABELS, ROLES, Throttle, allowed, hash_password, validate_password, verify_password
@@ -685,6 +686,50 @@ def create_app(config_path: Path) -> Starlette:
         return render(request, "users.html", users=db().users())
 
     @guard("admin")
+    async def ai_keys(request: Request):
+        d = cfg.dubbing
+        services = {n: env for n, (_, _, env) in translate.PRESETS.items() if env}
+
+        def model(name: str) -> str | None:
+            return d["model"] if name == d["translator"] else None
+
+        if request.method == "GET":
+            return render(request, "keys.html", current=d["translator"], LABELS=translate.LABELS, services=[
+                {"name": n, "env": env, "label": translate.LABELS[n], "page": translate.KEY_PAGES[n],
+                 "model": model(n) or translate.PRESETS[n][1], **keys.describe(env)} for n, env in services.items()])
+        form = await request.form()
+        name, action = str(form.get("service", "")), str(form.get("action", ""))
+        env, who = services.get(name), request.state.user["username"]
+        try:
+            if not env or action not in ("save", "check", "remove"):
+                raise VietdubError("Yêu cầu không hợp lệ.")
+            label = translate.LABELS[name]
+            if action == "remove":
+                keys.save(env, None)
+                db().log(None, "human", "info", f"Xoá khoá {label}", username=who)
+                flash(request, f"Đã xoá khoá {label}.")
+                return RedirectResponse("/keys", status_code=303)
+            key = keys.clean(str(form.get("key", ""))) if action == "save" else None
+            chat = translate.ChatConfig.from_preset(name, model(name), d["base_url"] if name == d["translator"] else None, key)
+            problem = text = ""
+            try:
+                text = await run_in_threadpool(translate.try_out, chat)
+            except translate.KeyRejected as exc:
+                raise VietdubError(f"{exc} Khoá này không được lưu." if key else str(exc))
+            except VietdubError as exc:
+                problem = str(exc)
+            if key:
+                keys.save(env, key)
+                db().log(None, "human", "info", f"Lưu khoá {label}", username=who)
+            if problem:
+                flash(request, f"{'Đã lưu khoá ' + label + ', nhưng chưa dùng được: ' if key else ''}{problem}", "error")
+            else:
+                flash(request, f"{'Đã lưu. ' if key else ''}{label} dùng được, dịch thử: “{text}”")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        return RedirectResponse("/keys", status_code=303)
+
+    @guard("admin")
     async def user_action(request: Request):
         form = await request.form()
         me = request.state.user["username"]
@@ -847,7 +892,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
-        Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
+        Route("/keys", ai_keys, methods=["GET", "POST"]), Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
         Route("/video/create", video_create, methods=["POST"]), Route("/video/version", video_version, methods=["POST"]),
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),
         Route("/trends/scan", trends_scan, methods=["POST"]), Route("/trends/add", trends_add, methods=["POST"]),

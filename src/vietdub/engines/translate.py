@@ -2,7 +2,6 @@
 from __future__ import annotations
 
 import json
-import os
 import re
 import urllib.error
 import urllib.parse
@@ -10,7 +9,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Callable
 
-from .. import languages
+from .. import keys, languages
 from ..models import Segment, TransientError, VietdubError
 
 PRESETS = {
@@ -20,6 +19,9 @@ PRESETS = {
     "deepseek": ("https://api.deepseek.com", "deepseek-flash", "DEEPSEEK_API_KEY"),
     "openai": ("https://api.openai.com/v1", "gpt-6-luna", "OPENAI_API_KEY"),
 }
+KEY_PAGES = {"gemini": "https://aistudio.google.com/apikey", "deepseek": "https://platform.deepseek.com/api_keys",
+             "openai": "https://platform.openai.com/api-keys"}
+LABELS = {"ollama": "Ollama (trên máy này)", "gemini": "Gemini", "deepseek": "DeepSeek", "openai": "OpenAI", "none": "không dùng AI"}
 # These think before answering unless told not to, which is slow and billed; dubbing lines do not need it.
 _NO_THINKING = ("deepseek", "openai")
 
@@ -66,6 +68,10 @@ def system_for(target: str) -> str:
 ChatFn = Callable[[str, str], str]
 
 
+class KeyRejected(VietdubError):
+    """The service does not accept this key."""
+
+
 @dataclass
 class ChatConfig:
     base_url: str
@@ -73,15 +79,16 @@ class ChatConfig:
     api_key: str | None = None
     temperature: float = 0.0
     reasoning_effort: str | None = None
+    timeout: float = 300
 
     @classmethod
-    def from_preset(cls, name: str, model: str | None, base_url: str | None) -> "ChatConfig":
+    def from_preset(cls, name: str, model: str | None, base_url: str | None, key: str | None = None) -> "ChatConfig":
         if name not in PRESETS:
             raise VietdubError(f"Bộ dịch '{name}' không có. Chọn: {', '.join(PRESETS)}, none.")
         url, default_model, key_env = PRESETS[name]
-        key = os.environ.get(key_env) if key_env else None
+        key = key or (keys.get(key_env) if key_env else None)
         if key_env and not key:
-            raise VietdubError(f"Thiếu biến môi trường {key_env} cho bộ dịch '{name}'.")
+            raise VietdubError(f"Thiếu khoá của '{name}'. Nhập ở trang Khoá AI trên dashboard, hoặc đặt biến môi trường {key_env}.")
         return cls(base_url or url, model or default_model, key, reasoning_effort="none" if name in _NO_THINKING else None)
 
     def chat(self, system: str, user: str) -> str:
@@ -95,18 +102,20 @@ class ChatConfig:
             headers["Authorization"] = f"Bearer {self.api_key}"
         req = urllib.request.Request(self.base_url.rstrip("/") + "/chat/completions", json.dumps(body).encode(), headers)
         try:
-            with urllib.request.urlopen(req, timeout=300) as resp:
+            with urllib.request.urlopen(req, timeout=self.timeout) as resp:
                 data = json.load(resp)
             return data["choices"][0]["message"]["content"] or ""
         except urllib.error.HTTPError as exc:
             message, code = _error(exc)
+            if self.api_key and len(self.api_key) >= 8:
+                message = message.replace(self.api_key, "…")
             # not every model takes these two settings: drop the one it names and ask again
             for name in ("temperature", "reasoning_effort"):
                 if exc.code == 400 and name in body and name in message:
                     setattr(self, name, None)
                     return self.chat(system, user)
             raise self._explain(exc.code, message, code)
-        except (urllib.error.URLError, KeyError, IndexError, ValueError) as exc:
+        except (OSError, KeyError, IndexError, ValueError) as exc:
             raise TransientError(f"Gọi bộ dịch tại {self.base_url} thất bại: {exc}")
 
     def _explain(self, status: int, message: str, code: str) -> VietdubError:
@@ -114,7 +123,7 @@ class ChatConfig:
         host = urllib.parse.urlsplit(self.base_url).netloc
         if status == 401 or status == 403 or re.search(r"api key not valid|valid api key", message, re.I):
             # the answer may quote part of the key, so it is not repeated
-            return VietdubError(f"{host} từ chối khoá API (HTTP {status}). Kiểm tra lại khoá và quyền của khoá.")
+            return KeyRejected(f"{host} từ chối khoá API (HTTP {status}). Kiểm tra lại khoá và quyền của khoá.")
         if status == 402 or code == "insufficient_quota":
             return VietdubError(f"Tài khoản tại {host} đã hết tiền hoặc chưa nạp tiền.")
         if status == 404:
@@ -248,3 +257,11 @@ def translate(
                     unresolved.append(seg.index)
             seg.translation = text
     return unresolved
+
+
+def try_out(chat: ChatConfig) -> str:
+    """Translate one short line to see whether the key and the model work. Returns the translation."""
+    line = Segment(1, 0.0, 3.0, "Good morning, how are you today?")
+    chat.timeout = 60
+    translate([line], chat.chat, "en")
+    return line.translation
