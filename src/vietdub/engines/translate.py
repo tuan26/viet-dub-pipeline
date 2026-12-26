@@ -21,7 +21,10 @@ PRESETS = {
 }
 KEY_PAGES = {"gemini": "https://aistudio.google.com/apikey", "deepseek": "https://platform.deepseek.com/api_keys",
              "openai": "https://platform.openai.com/api-keys"}
+PRIORITY = ("deepseek", "openai", "gemini")  # the order in which "auto" tries the services that have a key
+NAMES = ("auto", *PRESETS)
 LABELS = {"ollama": "Ollama (trên máy này)", "gemini": "Gemini", "deepseek": "DeepSeek", "openai": "OpenAI", "none": "không dùng AI"}
+on_switch: Callable[[str], None] = print  # told when "auto" gives up on a service
 # These think before answering unless told not to, which is slow and billed; dubbing lines do not need it.
 _NO_THINKING = ("deepseek", "openai")
 
@@ -82,9 +85,13 @@ class ChatConfig:
     timeout: float = 300
 
     @classmethod
-    def from_preset(cls, name: str, model: str | None, base_url: str | None, key: str | None = None) -> "ChatConfig":
+    def from_preset(cls, name: str, model: str | None, base_url: str | None, key: str | None = None) -> "ChatConfig | AutoChat":
+        if name == "auto":
+            if model or base_url:
+                raise VietdubError("model và base_url chỉ dùng khi chọn một dịch vụ cụ thể, không dùng với auto.")
+            return AutoChat()
         if name not in PRESETS:
-            raise VietdubError(f"Bộ dịch '{name}' không có. Chọn: {', '.join(PRESETS)}, none.")
+            raise VietdubError(f"Bộ dịch '{name}' không có. Chọn: {', '.join(NAMES)}, none.")
         url, default_model, key_env = PRESETS[name]
         key = key or (keys.get(key_env) if key_env else None)
         if key_env and not key:
@@ -130,6 +137,35 @@ class ChatConfig:
             return VietdubError(f"{host} không có model '{self.model}'. Đặt tên model khác trong [dubbing] model. {message}".strip())
         kind = TransientError if status in (408, 409, 425, 429) or status >= 500 else VietdubError
         return kind(f"Gọi AI tại {host} thất bại: HTTP {status} {message}".strip())
+
+
+def available() -> list[str]:
+    """The services that have a key, best first."""
+    return [n for n in PRIORITY if keys.get(PRESETS[n][2])]
+
+
+class AutoChat:
+    """Uses the first service in ``PRIORITY`` that has a key and works. One that fails is left
+    out for the rest of this job; the next job starts from the top again."""
+
+    def __init__(self):
+        self.left = [(n, ChatConfig.from_preset(n, None, None)) for n in available()]
+        if not self.left:
+            raise VietdubError("Chưa có khoá AI nào. Nhập khoá DeepSeek, OpenAI hoặc Gemini ở trang Khoá AI trên dashboard.")
+        self.problems: list[tuple[str, VietdubError]] = []
+
+    def chat(self, system: str, user: str) -> str:
+        while self.left:
+            name, service = self.left[0]
+            try:
+                return service.chat(system, user)
+            except VietdubError as exc:
+                self.problems.append((name, exc))
+                self.left.pop(0)
+                if self.left:
+                    on_switch(f"{LABELS[name]} không dùng được, chuyển sang {LABELS[self.left[0][0]]}. Lý do: {exc}")
+        kind = TransientError if any(isinstance(e, TransientError) for _, e in self.problems) else VietdubError
+        raise kind("Không dịch vụ AI nào dùng được. " + " | ".join(f"{LABELS[n]}: {e}" for n, e in self.problems))
 
 
 def _error(exc: urllib.error.HTTPError) -> tuple[str, str]:

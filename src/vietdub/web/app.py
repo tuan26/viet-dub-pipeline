@@ -688,13 +688,15 @@ def create_app(config_path: Path) -> Starlette:
     @guard("admin")
     async def ai_keys(request: Request):
         d = cfg.dubbing
-        services = {n: env for n, (_, _, env) in translate.PRESETS.items() if env}
+        services = {n: translate.PRESETS[n][2] for n in translate.PRIORITY}
 
         def model(name: str) -> str | None:
             return d["model"] if name == d["translator"] else None
 
         if request.method == "GET":
-            return render(request, "keys.html", current=d["translator"], LABELS=translate.LABELS, services=[
+            ready = translate.available()
+            auto = d["translator"] == "auto"
+            return render(request, "keys.html", auto=auto, current=(ready or [""])[0] if auto else d["translator"], ready=ready, LABELS=translate.LABELS, services=[
                 {"name": n, "env": env, "label": translate.LABELS[n], "page": translate.KEY_PAGES[n],
                  "model": model(n) or translate.PRESETS[n][1], **keys.describe(env)} for n, env in services.items()])
         form = await request.form()

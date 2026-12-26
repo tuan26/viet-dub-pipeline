@@ -19,7 +19,7 @@ sudo apt update && sudo apt install -y git ffmpeg python3-venv fonts-liberation 
 Bản tối thiểu, không tách nhạc nền và không nhận diện người nói: `pip install -e '.[asr,tts,web]'`. Mở thư mục hiện tại trong
 File Explorer bằng `explorer.exe .`. Mở dashboard bằng trình duyệt của Windows tại http://127.0.0.1:8800.
 
-Máy dưới 24 GB RAM nên dịch bằng Gemini (`translator = "gemini"`, biến môi trường `GEMINI_API_KEY`), vì WSL mặc định chỉ dùng
+Máy dưới 24 GB RAM nên dịch bằng dịch vụ trên mạng (`translator = "auto"`, rồi nhập khoá ở trang Khoá AI), vì WSL mặc định chỉ dùng
 được khoảng một nửa RAM của máy.
 
 ## 1. Yêu cầu
@@ -84,12 +84,14 @@ Các mục cần xem: `[storage] database`, `[dubbing]` (model dịch, giọng),
 
 | `translator` | Biến môi trường | Model mặc định | Chi phí |
 |---|---|---|---|
+| `auto` | khoá nào có thì dùng | theo dịch vụ | theo dịch vụ |
 | `ollama` | không cần | `gemma3:12b` | miễn phí, chạy trên máy bạn |
 | `gemini` | `GEMINI_API_KEY` | `gemini-3.5-flash-lite` | theo Google |
 | `deepseek` | `DEEPSEEK_API_KEY` | `deepseek-flash` | trả trước |
 | `openai` | `OPENAI_API_KEY` | `gpt-6-luna` | trả trước; gói ChatGPT không bao gồm API |
 
-Có thể đặt nhiều khoá cùng lúc rồi đổi `translator` khi cần. Nhập khoá ở trang **Khoá AI** của
+`auto` ưu tiên DeepSeek, rồi OpenAI, rồi Gemini; dịch vụ nào lỗi hoặc hết tiền thì chuyển sang dịch vụ kế tiếp có khoá. Ghi tên một dịch vụ
+thì chỉ dùng dịch vụ đó. Nhập khoá ở trang **Khoá AI** của
 dashboard (quản trị viên), hoặc đặt biến môi trường; khoá nhập trên trang được ưu tiên. Không ghi khoá vào `pipeline.toml`.
 Trừ Ollama, lời thoại được gửi tới dịch vụ bạn chọn. Tên model tra ngày 2026-12-26; dịch vụ đổi model thì đặt `model` trong
 `[dubbing]`. Kiểm tra mọi khoá đã đặt:

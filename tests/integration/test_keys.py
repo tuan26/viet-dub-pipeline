@@ -96,3 +96,28 @@ def test_only_admins(page):
     assert other.post("/keys", data={"csrf": theirs, "service": "deepseek", "action": "save", "key": "sk-good-12345678"}).status_code == 403
     assert c.post("/keys", data={"service": "deepseek", "action": "save", "key": "sk-good-12345678"}).status_code == 403
     assert keys.get("DEEPSEEK_API_KEY") is None
+
+
+def test_automatic_choice_through_the_queue(page):
+    from vietdub.auto import config, creating, orchestrator
+    folder, _, _, _, status = page
+    (folder / "pipeline.toml").write_text('[dubbing]\ntranslator = "auto"\ntts = "beep"\n[limits]\nmin_free_gb = 0\n', encoding="utf-8")
+    c = client(folder)
+    token = login(c, "admin")
+    assert "Nhập ít nhất một khoá" in c.get("/keys").text
+
+    def save(service, key):
+        c.post("/keys", data={"csrf": token, "service": service, "action": "save", "key": key})
+        return c.get("/keys").text
+    text = save("gemini", "sk-good-gemini-0001")
+    assert re.search(r"Gemini <span[^>]*>\(đang dùng", text) and "dự phòng" not in text
+    text = save("openai", "sk-good-openai-0002")
+    assert re.search(r"OpenAI <span[^>]*>\(đang dùng", text) and re.search(r"Gemini <span[^>]*>\(dự phòng", text)
+
+    status["good"] = 402
+    cfg = config.load(folder / "pipeline.toml")
+    store = Store(cfg.database)
+    vid = creating.add(cfg, store)
+    orchestrator.run_once(cfg, store, log=lambda m: None)
+    assert "OpenAI: " in store.get(vid)["error"] and "Gemini: " in store.get(vid)["error"]
+    assert [e for e in store.events(None, 100) if e["stage"] == "ai" and "chuyển sang Gemini" in e["message"]]

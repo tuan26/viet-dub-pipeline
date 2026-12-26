@@ -96,3 +96,43 @@ def test_unknown_service_is_reported_when_loading(tmp_path):
     file.write_text('[dubbing]\ntranslator = "chatgpt"\n', encoding="utf-8")
     with pytest.raises(VietdubError, match="deepseek, openai"):
         config.load(file)
+
+
+def test_auto_follows_the_priority_and_moves_on(service, monkeypatch):
+    seen, answers = service
+    told = []
+    monkeypatch.setattr(translate, "on_switch", told.append)
+    with pytest.raises(VietdubError, match="Chưa có khoá AI nào"):
+        translate.ChatConfig.from_preset("auto", None, None)
+    models = {"GEMINI": "gemini-3.5-flash-lite", "OPENAI": "gpt-6-luna", "DEEPSEEK": "deepseek-flash"}
+    for name, model in models.items():  # any single key works, and a better one takes over
+        monkeypatch.setenv(f"{name}_API_KEY", "k")
+        translate.ChatConfig.from_preset("auto", None, None).chat("s", "u")
+        assert seen[-1][2]["model"] == model
+    chat = translate.ChatConfig.from_preset("auto", None, None)
+    answers += [(402, {"error": {"message": "Insufficient Balance"}}), (503, {"error": {"message": "busy"}})]
+    seen.clear()
+    assert chat.chat("s", "u") and chat.chat("s", "u")
+    assert [b["model"] for _, _, b in seen] == ["deepseek-flash", "gpt-6-luna", "gemini-3.5-flash-lite", "gemini-3.5-flash-lite"]
+    assert "DeepSeek" in told[0] and "hết tiền" in told[0] and len(told) == 2
+
+
+@pytest.mark.parametrize("last, retry", [(401, False), (503, True)])
+def test_auto_reports_every_service_when_none_works(service, monkeypatch, last, retry):
+    monkeypatch.setattr(translate, "on_switch", lambda m: None)
+    monkeypatch.setenv("DEEPSEEK_API_KEY", "k")
+    monkeypatch.setenv("OPENAI_API_KEY", "k")
+    service[1].extend([(402, {"error": {"message": "x"}}), (last, {"error": {"message": "x"}})])
+    with pytest.raises(VietdubError, match="DeepSeek: .*OpenAI: ") as e:
+        translate.ChatConfig.from_preset("auto", None, None).chat("s", "u")
+    assert isinstance(e.value, TransientError) is retry
+
+
+def test_a_named_service_is_never_replaced(service, monkeypatch, tmp_path):
+    monkeypatch.setenv("OPENAI_API_KEY", "k")
+    with pytest.raises(VietdubError, match="DEEPSEEK_API_KEY"):
+        translate.ChatConfig.from_preset("deepseek", None, None)
+    file = tmp_path / "pipeline.toml"
+    file.write_text('[dubbing]\ntranslator = "auto"\nmodel = "x"\n', encoding="utf-8")
+    with pytest.raises(VietdubError, match="auto"):
+        config.load(file)
