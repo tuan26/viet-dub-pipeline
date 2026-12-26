@@ -2,6 +2,26 @@
 
 Hướng dẫn cho một máy Linux hoặc macOS (Windows: dùng WSL2). Không cần GPU, không cần API trả phí.
 
+## Cài trên Windows
+
+Phần mềm cần Linux, nên trên Windows hãy chạy trong WSL2. Mở PowerShell bằng quyền quản trị:
+
+```powershell
+wsl --install -d Ubuntu-24.04
+```
+
+Khởi động lại máy, mở **Ubuntu** từ menu Start, tạo tên và mật khẩu, rồi cài các gói cần thiết:
+
+```bash
+sudo apt update && sudo apt install -y git ffmpeg python3-venv fonts-liberation fonts-noto-cjk
+```
+
+Bản tối thiểu, không tách nhạc nền và không nhận diện người nói: `pip install -e '.[asr,tts,web]'`. Mở thư mục hiện tại trong
+File Explorer bằng `explorer.exe .`. Mở dashboard bằng trình duyệt của Windows tại http://127.0.0.1:8800.
+
+Máy dưới 24 GB RAM nên dịch bằng Gemini (`translator = "gemini"`, biến môi trường `GEMINI_API_KEY`), vì WSL mặc định chỉ dùng
+được khoảng một nửa RAM của máy.
+
 ## 1. Yêu cầu
 
 | Thành phần | Ghi chú |

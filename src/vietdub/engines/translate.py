@@ -15,7 +15,7 @@ from ..models import Segment, TransientError, VietdubError
 PRESETS = {
     # name: (base_url, default model, env var holding the API key or None)
     "ollama": ("http://localhost:11434/v1", "gemma3:12b", None),
-    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-2.5-flash", "GEMINI_API_KEY"),
+    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "gemini-3.5-flash-lite", "GEMINI_API_KEY"),
 }
 
 SYSTEM = (
