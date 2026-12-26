@@ -22,7 +22,7 @@ STATES = ("AWAITING_RIGHTS", "APPROVED", "DOWNLOADING", "DOWNLOADED", "DUBBING",
 FIELDS = ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language", "permission",
           "rights_basis", "state", "content_hash", "path", "out_dir", "duration", "attempts", "next_attempt_at",
           "error", "qc", "locked_by", "locked_at", "created_at", "updated_at", "target", "parent")
-SCHEMA_VERSION = 4
+SCHEMA_VERSION = 5
 CHECKED = ("QC_PASS", "NEEDS_REVIEW", "READY")  # states with a finished dub that nobody rejected
 
 
@@ -125,6 +125,8 @@ class Store:
                 self._v3()
             if version < 4:
                 self._v4()
+            if version < 5:
+                self._v5()
             self.set_setting("schema_version", str(SCHEMA_VERSION))
             if not self.setting("secret_key"):
                 self.set_setting("secret_key", secrets.token_hex(32))
@@ -184,6 +186,17 @@ class Store:
         for column in ("target", "parent"):
             self._add_column("videos", column, "TEXT")
 
+    def _v5(self) -> None:
+        """Uploads to YouTube. The index makes it impossible to queue the same file twice."""
+        serial = "BIGSERIAL PRIMARY KEY" if self.pg else "INTEGER PRIMARY KEY AUTOINCREMENT"
+        real = "DOUBLE PRECISION" if self.pg else "REAL"
+        self.sql(f"""CREATE TABLE IF NOT EXISTS uploads (
+            id {serial}, video_id TEXT NOT NULL, kind TEXT NOT NULL, channel TEXT NOT NULL, file TEXT NOT NULL, file_mtime {real},
+            file_bytes BIGINT, body TEXT NOT NULL, username TEXT, state TEXT NOT NULL, session TEXT, sent BIGINT NOT NULL DEFAULT 0,
+            youtube_id TEXT, error TEXT, attempts INTEGER NOT NULL DEFAULT 0, next_attempt_at {real} NOT NULL DEFAULT 0,
+            locked_by TEXT, locked_at {real}, created_at {real} NOT NULL, updated_at {real} NOT NULL)""")
+        self.sql("CREATE UNIQUE INDEX IF NOT EXISTS uploads_active ON uploads (video_id, kind) WHERE state IN ('QUEUED', 'RUNNING')")
+
     # --- settings
     def setting(self, key: str, default: str | None = None) -> str | None:
         rows = self.sql("SELECT value FROM settings WHERE key = ?", (key,))
@@ -240,6 +253,43 @@ class Store:
         """Heartbeat for a video being worked on, so it is not mistaken for abandoned work."""
         self.sql("UPDATE videos SET locked_at = ? WHERE id = ? AND locked_by = ?", (time.time(), video_id, worker))
         self.sql("UPDATE videos SET shorts_at = ? WHERE id = ? AND shorts_by = ? AND shorts = 'RUNNING'", (time.time(), video_id, worker))
+        self.sql("UPDATE uploads SET locked_at = ? WHERE video_id = ? AND locked_by = ? AND state = 'RUNNING'", (time.time(), video_id, worker))
+
+    # --- upload queue: QUEUED -> RUNNING -> DONE, FAILED or CANCELLED
+    def add_upload(self, row: dict) -> bool:
+        """False when the same file is already waiting or being uploaded."""
+        row = {**row, "state": "QUEUED", "created_at": time.time(), "updated_at": time.time()}
+        return bool(self.sql(f"INSERT INTO uploads ({', '.join(row)}) VALUES ({', '.join('?' for _ in row)}) "
+                             "ON CONFLICT DO NOTHING RETURNING id", tuple(row.values())))
+
+    def uploads(self, video_id: str | None = None, limit: int = 200) -> list[dict]:
+        where, params = ("WHERE u.video_id = ?", (video_id, limit)) if video_id else ("", (limit,))
+        return self.sql(f"""SELECT u.*, v.title AS video_title, v.state AS video_state FROM uploads u JOIN videos v ON v.id = u.video_id
+                            {where} ORDER BY u.id DESC LIMIT ?""", params)
+
+    def claim_upload(self, worker: str) -> dict | None:
+        """Only versions that are approved at this moment are uploaded."""
+        skip, now = " FOR UPDATE OF u SKIP LOCKED" if self.pg else "", time.time()
+        rows = self.sql(f"""UPDATE uploads SET state = 'RUNNING', locked_by = ?, locked_at = ?, updated_at = ? WHERE id = (
+                            SELECT u.id FROM uploads u JOIN videos v ON v.id = u.video_id WHERE u.state = 'QUEUED' AND v.state = 'READY'
+                            AND v.paused = 0 AND u.next_attempt_at <= ? ORDER BY u.id LIMIT 1{skip}) RETURNING *""", (worker, now, now, now))
+        return rows[0] if rows else None
+
+    def set_upload(self, upload_id: int, **fields) -> None:
+        fields["updated_at"] = time.time()
+        self.sql(f"UPDATE uploads SET {', '.join(f'{k} = ?' for k in fields)} WHERE id = ?", (*fields.values(), upload_id))
+
+    def move_upload(self, upload_id: int, state: str) -> dict | None:
+        """A person cancels a waiting upload (CANCELLED) or retries a failed one (QUEUED)."""
+        came_from = {"CANCELLED": "QUEUED", "QUEUED": "FAILED"}[state]
+        rows = self.sql("""UPDATE uploads SET state = ?, attempts = 0, next_attempt_at = 0, error = NULL, updated_at = ?
+                           WHERE id = ? AND state = ? AND NOT EXISTS (SELECT 1 FROM uploads o WHERE o.video_id = uploads.video_id
+                           AND o.kind = uploads.kind AND o.id <> uploads.id AND o.state IN ('QUEUED', 'RUNNING')) RETURNING *""",
+                        (state, time.time(), upload_id, came_from))
+        return rows[0] if rows else None
+
+    def uploading(self, video_id: str) -> bool:
+        return bool(self.sql("SELECT 1 AS x FROM uploads WHERE video_id = ? AND state = 'RUNNING' LIMIT 1", (video_id,)))
 
     # --- shorts queue: NULL -> QUEUED -> RUNNING -> DONE or FAILED
     def queue_shorts(self, video_id: str) -> bool:
@@ -270,6 +320,10 @@ class Store:
                                WHERE shorts = 'RUNNING' AND shorts_at < ? RETURNING id""", (cutoff,)):
             self.log(row["id"], "recover", "warning", "Trả việc cắt Short lại hàng đợi: worker ngừng báo hoạt động")
             recovered.append(row["id"])
+        for row in self.sql("""UPDATE uploads SET state = 'QUEUED', locked_by = NULL, locked_at = NULL
+                               WHERE state = 'RUNNING' AND locked_at < ? RETURNING video_id""", (cutoff,)):
+            self.log(row["video_id"], "recover", "warning", "Trả việc đăng YouTube lại hàng đợi: worker ngừng báo hoạt động")
+            recovered.append(row["video_id"])
         for row in self.sql("SELECT id, state, locked_by FROM videos WHERE locked_at IS NOT NULL AND locked_at < ?", (cutoff,)):
             if row["state"] in BACK:
                 # only if nobody touched it in between

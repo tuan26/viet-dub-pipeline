@@ -28,11 +28,12 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import review_edit, versions
+from ..auto import publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import languages
 from .. import shorts as shorts_module
+from .. import youtube
 from ..ingest import trends as trends_module
 from ..models import VietdubError
 from .auth import ROLE_LABELS, ROLES, Throttle, allowed, hash_password, validate_password, verify_password
@@ -44,6 +45,7 @@ STATE_LABELS = {
     "QC_PASS": "Đạt kiểm tra — chờ duyệt", "NEEDS_REVIEW": "Cần duyệt", "READY": "Đã duyệt", "REJECTED": "Đã từ chối",
     "DUPLICATE": "Trùng nội dung", "FAILED": "Lỗi", "DELETED": "Đã xoá",
 }
+UPLOAD_LABELS = {"QUEUED": "Chờ đăng", "RUNNING": "Đang đăng", "DONE": "Đã đăng", "FAILED": "Lỗi", "CANCELLED": "Đã huỷ"}
 STATE_GROUP = {
     "AWAITING_RIGHTS": "wait", "APPROVED": "queue", "DOWNLOADED": "queue", "DUBBED": "queue",
     "DOWNLOADING": "busy", "DUBBING": "busy", "CHECKING": "busy", "QC_PASS": "review", "NEEDS_REVIEW": "review",
@@ -104,7 +106,8 @@ def create_app(config_path: Path) -> Starlette:
                                  version=__version__, allowed=allowed, LANGUAGES=languages.LANGUAGES, ACTIONS=ACTIONS)
 
     def cutting(video_id: str) -> bool:
-        return db().get(video_id)["shorts"] == "RUNNING"
+        """Its files are being read right now, so they must not be replaced or removed."""
+        return db().get(video_id)["shorts"] == "RUNNING" or db().uploading(video_id)
 
     # --- request helpers
     def user_of(request: Request) -> dict | None:
@@ -284,7 +287,9 @@ def create_app(config_path: Path) -> Starlette:
         qc = json.loads((out / "qc.json").read_text(encoding="utf-8")) if out and (out / "qc.json").exists() else None
         report = json.loads((out / "report.json").read_text(encoding="utf-8")) if out and (out / "report.json").exists() else None
         made = shorts_module.load(out / "shorts", out / report["output"]) if report else None
-        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, qc=qc, report=report, events=db().events(v["id"], 200),
+        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v,
+                      publishable=publishing.items(db(), v) if v["state"] == "READY" else [], channels=youtube.channels(cfg.library),
+                      channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults=cfg.youtube, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
 
     @guard("viewer")
@@ -308,7 +313,7 @@ def create_app(config_path: Path) -> Starlette:
         store = db()
         try:
             if action in ("redo", "delete") and cutting(v["id"]):
-                raise VietdubError("Đang cắt Short từ video này; hãy chờ xong rồi làm lại.")
+                raise VietdubError("Đang cắt Short hoặc đăng video này; hãy chờ xong rồi làm lại.")
             if action in ("allow", "approve") and not note:
                 raise VietdubError("Cần ghi chú căn cứ duyệt (ai duyệt, dựa trên gì).")
             if action == "approve":
@@ -347,6 +352,8 @@ def create_app(config_path: Path) -> Starlette:
             return RedirectResponse(back, status_code=303)
         store.log(v["id"], "human", "info", f"{label}" + (f": {note}" if note else ""), username=u["username"])
         flash(request, f"Đã {label.lower()}.")
+        if action == "approve" and (message := publishing.after_approval(cfg, store, v["id"], u["username"])):
+            flash(request, message)
         return RedirectResponse(back, status_code=303)
 
     # --- review
@@ -709,8 +716,104 @@ def create_app(config_path: Path) -> Starlette:
 
     @guard("viewer")
     async def publish(request: Request):
-        ready = db().videos("READY")
-        return render(request, "publish.html", ready=ready)
+        rows = db().uploads()
+        for r in rows:
+            r["title"] = json.loads(r["body"])["snippet"]["title"]
+            r["status"] = json.loads(r["body"])["status"]
+        sent = {r["video_id"] for r in rows if r["state"] != "CANCELLED"}
+        return render(request, "publish.html", ready=[v for v in db().videos("READY") if v["id"] not in sent], uploads=rows,
+                      channels=youtube.channels(cfg.library), configured=youtube.configured(), PRIVACY=youtube.PRIVACY,
+                      UPLOAD_LABELS=UPLOAD_LABELS, auto=cfg.youtube)
+
+    @guard("admin")
+    async def youtube_connect(request: Request):
+        state, verifier = secrets.token_urlsafe(24), secrets.token_urlsafe(48)
+        redirect = str(request.url.replace(path="/youtube/callback", query="", fragment=""))
+        try:
+            url = youtube.auth_url(redirect, state, verifier)
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/publish", status_code=303)
+        # kept in the database: the session cookie is signed but readable
+        db().set_setting("youtube_oauth", json.dumps({"state": state, "verifier": verifier, "redirect": redirect,
+                                                      "user": request.state.user["username"], "at": time.time()}))
+        return RedirectResponse(url, status_code=303)
+
+    @guard("admin")
+    async def youtube_callback(request: Request):
+        store = db()
+        wait = json.loads(store.setting("youtube_oauth") or "{}")
+        given = request.query_params.get("state", "")
+        try:
+            if not wait or not secrets.compare_digest(given.encode(), wait["state"].encode()) or time.time() - wait["at"] > 900 \
+                    or wait["user"] != request.state.user["username"]:
+                raise VietdubError("Yêu cầu kết nối không hợp lệ hoặc đã quá 15 phút. Hãy bấm kết nối lại.")
+            store.set_setting("youtube_oauth", "")  # one use
+            if request.query_params.get("error") or not request.query_params.get("code"):
+                raise VietdubError("Bạn đã huỷ hoặc Google từ chối kết nối.")
+            channel = await run_in_threadpool(youtube.connect, cfg.library, request.query_params["code"], wait["redirect"], wait["verifier"])
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        else:
+            store.log(None, "publish", "info", f"Kết nối kênh YouTube {channel['title']}", username=request.state.user["username"])
+            flash(request, f"Đã kết nối kênh {channel['title']}.")
+        return RedirectResponse("/publish", status_code=303)
+
+    @guard("admin")
+    async def youtube_channels(request: Request):
+        form = await request.form()
+        try:
+            if form.get("disconnect"):
+                await run_in_threadpool(youtube.disconnect, cfg.library, str(form["disconnect"]))
+                flash(request, "Đã ngắt kết nối kênh.")
+            else:
+                youtube.assign(cfg.library, {x: str(form.get(f"lang_{x}", "")) for x in languages.LANGUAGES})
+                flash(request, "Đã lưu kênh cho từng ngôn ngữ.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        return RedirectResponse("/publish", status_code=303)
+
+    @guard("reviewer")
+    async def video_publish(request: Request):
+        form = await request.form()
+        v = video_or_404(str(form.get("id", "")))
+        if v is None:
+            flash(request, "Không có video này.", "error")
+            return RedirectResponse("/videos", status_code=303)
+        try:
+            if form.get("kids") not in ("yes", "no"):
+                raise VietdubError("Hãy khai báo video có dành cho trẻ em hay không.")
+            when = str(form.get("publish_at", ""))
+            try:
+                publish_at = time.mktime(time.strptime(when, "%Y-%m-%dT%H:%M")) if when else None
+            except (ValueError, OverflowError):
+                raise VietdubError("Giờ hẹn không hợp lệ.")
+            wanted = {str(k): str(form.get(f"title_{k}", "")) for k in form.getlist("kind")}
+            n = publishing.queue(cfg, db(), v, wanted, str(form.get("channel", "")), privacy=str(form.get("privacy", "")),
+                                 made_for_kids=form["kids"] == "yes", synthetic=form.get("synthetic") == "1",
+                                 intro=str(form.get("intro", "")), tags=str(form.get("tags", "")), publish_at=publish_at,
+                                 permitted=form.get("permitted") == "1", again=form.get("again") == "1",
+                                 username=request.state.user["username"])
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse(f"/video?id={quote(v['id'], safe='')}#publish", status_code=303)
+        flash(request, f"Đã xếp hàng đăng {n} video. Worker sẽ tải lên khi rảnh.")
+        return RedirectResponse("/publish", status_code=303)
+
+    @guard("reviewer")
+    async def upload_action(request: Request):
+        form = await request.form()
+        cancel = form.get("action") == "cancel"
+        try:
+            row = db().move_upload(int(str(form.get("id", ""))), "CANCELLED" if cancel else "QUEUED")
+        except ValueError:
+            row = None
+        if row:
+            db().log(row["video_id"], "publish", "info", "Huỷ đăng" if cancel else "Thử đăng lại", username=request.state.user["username"])
+            flash(request, "Đã huỷ." if cancel else "Đã đưa lại vào hàng đợi.")
+        else:
+            flash(request, "Không làm được: lượt đăng này đã đổi trạng thái.", "error")
+        return RedirectResponse("/publish", status_code=303)
 
     async def health(request: Request):
         try:
@@ -734,6 +837,9 @@ def create_app(config_path: Path) -> Starlette:
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),
         Route("/trends/scan", trends_scan, methods=["POST"]), Route("/trends/add", trends_add, methods=["POST"]),
         Route("/history", history), Route("/publish", publish),
+        Route("/youtube/connect", youtube_connect, methods=["POST"]), Route("/youtube/callback", youtube_callback),
+        Route("/youtube/channels", youtube_channels, methods=["POST"]), Route("/video/publish", video_publish, methods=["POST"]),
+        Route("/upload/action", upload_action, methods=["POST"]),
         Mount("/static", StaticFiles(directory=str(HERE / "static")), name="static"),
     ]
     middleware = [Middleware(SessionMiddleware, secret_key=secret, session_cookie="vietdub_session", max_age=12 * 3600,

@@ -76,6 +76,14 @@ def build_parser() -> argparse.ArgumentParser:
     avr.add_argument("id")
     avr.add_argument("targets", nargs="+", choices=["en", "ja"])
     avr.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm ngôn ngữ này (giấy phép licensed)")
+    apu = asub.add_parser("publish", parents=[cfg], help="Đăng bản đã duyệt (video dài và Short) lên kênh YouTube đã kết nối")
+    apu.add_argument("ids", nargs="+")
+    apu.add_argument("--privacy", choices=["private", "unlisted", "public"], default="private")
+    kids = apu.add_mutually_exclusive_group(required=True)
+    kids.add_argument("--made-for-kids", dest="kids", action="store_true", help="Nội dung dành cho trẻ em")
+    kids.add_argument("--not-for-kids", dest="kids", action="store_false", help="Nội dung không dành cho trẻ em")
+    apu.add_argument("--only", choices=["long", "shorts"], help="Chỉ đăng video dài, hoặc chỉ Short")
+    apu.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm phát hành trên YouTube (giấy phép licensed)")
     for name, text in (("allow", "Xác nhận quyền sử dụng cho video đang chờ duyệt quyền"),
                        ("deny", "Từ chối video đang chờ duyệt quyền"),
                        ("approve", "Duyệt bản lồng tiếng (QC_PASS hoặc NEEDS_REVIEW) → READY"),
@@ -359,7 +367,7 @@ def _auto(args: argparse.Namespace) -> int:
     import time
 
     from .auto import config as auto_config
-    from .auto import dashboard, orchestrator, versions
+    from .auto import dashboard, orchestrator, publishing, versions
     from .auto.store import Store
 
     cfg = auto_config.load(args.config)
@@ -405,6 +413,18 @@ def _auto(args: argparse.Namespace) -> int:
             store.log(new, "human", "info", f"Tạo từ {args.id}" + (" (xác nhận được phép)" if args.permitted else ""))
             print(f"{new} → chờ lồng tiếng")
         return 0
+    if args.action == "publish":
+        for video_id in args.ids:
+            video = store.get(video_id)
+            channel = publishing.channel_for(cfg.library, video["target"])
+            if not channel:
+                raise VietdubError("Chưa có kênh YouTube cho ngôn ngữ này. Kết nối ở trang Phát hành của dashboard.")
+            wanted = {r["kind"]: r["title"] for r in publishing.items(store, video)
+                      if not r["done"] and (not args.only or (r["kind"] == "long") == (args.only == "long"))}
+            n = publishing.queue(cfg, store, video, wanted, channel["id"], privacy=args.privacy, made_for_kids=args.kids,
+                                 synthetic=cfg.youtube["synthetic"], permitted=args.permitted)
+            print(f"{video_id} → {n} video chờ đăng lên {channel['title']}")
+        return 0
     if args.action == "shorts":
         from .shorts import check_cut_rights
 
@@ -421,8 +441,8 @@ def _auto(args: argparse.Namespace) -> int:
         video = store.get(video_id)
         if video["state"] not in allowed:
             raise VietdubError(f"{video_id} đang ở trạng thái {video['state']}; lệnh '{args.action}' chỉ dùng cho: {', '.join(allowed)}.")
-        if args.action == "redo" and video["shorts"] == "RUNNING":
-            raise VietdubError(f"{video_id} đang được cắt Short; hãy chờ xong rồi làm lại.")
+        if args.action == "redo" and (video["shorts"] == "RUNNING" or store.uploading(video_id)):
+            raise VietdubError(f"{video_id} đang được cắt Short hoặc đăng YouTube; hãy chờ xong rồi làm lại.")
         if args.action == "retry":
             target_state = "DOWNLOADED" if video["path"] and Path(video["path"]).exists() else "APPROVED"
             store.release(video_id, target_state, attempts=0, next_attempt_at=0, error=None)
@@ -432,6 +452,8 @@ def _auto(args: argparse.Namespace) -> int:
             store.release(video_id, target)
         store.log(video_id, "human", "info", f"{args.action}: {getattr(args, 'note', '') or ''}".strip())
         print(f"{video_id} → {store.get(video_id)['state']}")
+        if args.action == "approve" and (message := publishing.after_approval(cfg, store, video_id)):
+            print(f"  {message}")
     return 0
 
 

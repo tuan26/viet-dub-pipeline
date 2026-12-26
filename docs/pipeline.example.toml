@@ -33,6 +33,13 @@ max_seconds = 60          # tối đa 180
 layout = "blur"           # blur: giữ cả khung hình trên nền mờ; crop: cắt giữa khung
 captions = true
 
+[youtube]
+auto = false              # true: duyệt xong là tự xếp hàng đăng video dài và các Short đang có
+privacy = "private"       # private, unlisted hoặc public
+made_for_kids = false     # bắt buộc khai báo khi auto = true
+synthetic = true          # khai báo có nội dung do AI tạo
+category = 22             # mã thể loại của YouTube
+
 [qc]
 max_missed_speech_ratio = 0.15   # phần tiếng người không thuộc câu thoại nào
 max_untranslated = 0

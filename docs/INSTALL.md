@@ -153,3 +153,19 @@ docker compose -f docker/compose.yml up -d --build
 3. Đặt biến môi trường `YOUTUBE_API_KEY` trên máy chạy `vietdub serve`, rồi khởi động lại.
 
 Mỗi lần quét theo chủ đề dùng 2 lệnh tìm kiếm và khoảng 2 lệnh đọc cho mỗi kênh, tính vào hạn mức miễn phí mỗi ngày.
+
+## Đăng lên YouTube
+
+1. Trong cùng dự án Google Cloud, bật **YouTube Data API v3**.
+2. Mở Google Auth Platform: điền tên ứng dụng, chọn đối tượng **External**.
+3. Vào Clients → Create client, loại **Desktop app**. Lưu Client ID và Client secret.
+4. Đặt hai biến môi trường `YOUTUBE_CLIENT_ID` và `YOUTUBE_CLIENT_SECRET` trên máy chạy `vietdub serve`, rồi khởi động lại.
+5. Mở dashboard bằng địa chỉ `http://127.0.0.1:8800` trên chính máy đó, vào **Phát hành → Kết nối kênh YouTube**. Google có thể
+   cảnh báo ứng dụng chưa được xác minh; đây là ứng dụng của chính bạn.
+6. Chọn kênh cho từng ngôn ngữ, rồi đăng thử một video ở chế độ riêng tư.
+
+- Ở chế độ **Testing**, tài khoản phải nằm trong danh sách người dùng thử và kết nối hết hạn sau 7 ngày. Chuyển sang
+  **In production** (mục Audience) rồi kết nối lại để không phải làm lại mỗi tuần.
+- Mở dashboard qua tên miền thì cần loại **Web application** và khai báo `https://<tên miền>/youtube/callback`.
+- Hạn mức mặc định là 100 lượt tải lên mỗi ngày cho một dự án (tra ngày 2026-12-26). Hết hạn mức thì worker chờ 6 giờ rồi thử lại.
+- Mã truy cập kênh nằm trong `library/youtube/`. Đừng chia sẻ thư mục đó.

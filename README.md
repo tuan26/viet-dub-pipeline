@@ -90,7 +90,7 @@ cuối và tải MP4. Hướng dẫn đầy đủ: `docs/INSTALL.md`.
 | Đã duyệt | Người duyệt đã chấp nhận bản cuối |
 | Lỗi | Không tự khắc phục được, hoặc đã thử lại đủ số lần |
 
-Hệ thống chưa đăng gì lên nền tảng nào. Hiện trạng so với mục tiêu: `docs/roadmap-gap-analysis.md`.
+Chỉ bản đã duyệt mới đăng được lên YouTube (xem bên dưới). Hiện trạng so với mục tiêu: `docs/roadmap-gap-analysis.md`.
 Các lệnh `vietdub auto ...` vẫn dùng được cho máy chủ không có giao diện.
 
 ## Tự tìm và tải video
@@ -169,6 +169,21 @@ Một file riêng lẻ:
 
 ```bash
 vietdub run phim.mp4 --license owned --source "video của tôi" --to vi,en,ja --shorts 5
+```
+
+## Đăng lên YouTube
+
+Tạo ứng dụng Google và kết nối kênh theo `docs/INSTALL.md`, mục "Đăng lên YouTube". Sau đó duyệt video, rồi ở trang video chọn
+video dài và các Short cần đăng. Mặc định đăng ở chế độ riêng tư để bạn xem lại trong YouTube Studio. Mỗi ngôn ngữ gắn được
+với một kênh. Đứt mạng thì tải tiếp phần còn lại, không tạo video trùng.
+
+Muốn tự đăng ngay khi duyệt, thêm vào `pipeline.toml`:
+
+```toml
+[youtube]
+auto = true
+privacy = "private"      # hoặc unlisted, public
+made_for_kids = false    # YouTube bắt buộc khai báo
 ```
 
 ## Quyền sử dụng nội dung

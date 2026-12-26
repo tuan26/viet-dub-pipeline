@@ -137,6 +137,32 @@
 </section>
 {% endif %}
 
+{% if publishable %}
+<section class="card" id="publish">
+  <h2>Đăng lên YouTube</h2>
+  {% if not channels %}<p class="muted">Chưa kết nối kênh nào. Vào trang <a href="/publish">Phát hành</a> để kết nối.</p>
+  {% elif allowed(user.role, 'reviewer') %}
+  <form method="post" action="/video/publish" class="stack">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
+    <table><tr><th>Đăng</th><th>Loại</th><th>Tiêu đề (tối đa 100 ký tự)</th><th></th></tr>
+    {% for p in publishable %}{% set waiting = p.upload and p.upload.state in ('QUEUED', 'RUNNING') %}<tr>
+      <td><input type="checkbox" name="kind" value="{{ p.kind }}" aria-label="Đăng {{ p.title }}" {{ 'checked' if not p.done and not waiting }} {{ 'disabled' if waiting }}></td>
+      <td>{{ 'Video dài' if p.kind == 'long' else 'Short' }}</td><td><input name="title_{{ p.kind }}" value="{{ p.title }}" maxlength="100" aria-label="Tiêu đề"></td>
+      <td class="muted">{{ 'đang chờ đăng' if waiting else 'đã đăng' if p.done }}</td></tr>{% endfor %}</table>
+    <label>Kênh <select name="channel" required><option value="">— chọn kênh —</option>{% for c in channels %}<option value="{{ c.id }}" {{ 'selected' if channel and c.id == channel.id }}>{{ c.title }}</option>{% endfor %}</select></label>
+    <label>Mô tả (phần ghi công được tự thêm ở cuối) <textarea name="intro" rows="3"></textarea></label>
+    <label>Thẻ, cách nhau bằng dấu phẩy <input name="tags" maxlength="500"></label>
+    <label>Hiển thị <select name="privacy">{% for k, label in PRIVACY.items() %}<option value="{{ k }}" {{ 'selected' if k == defaults.privacy }}>{{ label }}</option>{% endfor %}</select></label>
+    <label>Hẹn giờ công khai (không bắt buộc, giờ của máy chủ) <input type="datetime-local" name="publish_at"></label>
+    <label>Dành cho trẻ em? (YouTube bắt buộc khai báo) <select name="kids" required><option value="">— chọn —</option><option value="no">Không dành cho trẻ em</option><option value="yes">Dành cho trẻ em</option></select></label>
+    <label class="check"><input type="checkbox" name="synthetic" value="1" {{ 'checked' if defaults.synthetic }}> Khai báo có nội dung do AI tạo (giọng lồng tiếng)</label>
+    {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm phát hành trên YouTube</label>{% endif %}
+    {% if publishable|selectattr('done')|list %}<label class="check"><input type="checkbox" name="again" value="1"> Đăng lại cả những video đã đăng</label>{% endif %}
+    <button class="primary">Đăng</button>
+  </form>{% endif %}
+</section>
+{% endif %}
+
 <div class="grid2">
 <section class="card">
   <h2>Nhật ký</h2>

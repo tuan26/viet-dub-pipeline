@@ -32,7 +32,7 @@ Cột "Kiểm chứng": **thật** = đã chạy với dữ liệu và dịch v�
 | 3. Giao diện local xem video, nghe từng câu, sửa dịch/speaker/giọng | Dashboard web (`vietdub serve`) | Thật, bằng trình duyệt (Playwright) |
 | 4. Xuất lại sau khi sửa | Chỉ làm lại câu bị sửa | Thật |
 | 5. Lịch sử chỉnh sửa | Bảng `edits`: ai, lúc nào, câu nào, trước/sau; quyết định ghi trong nhật ký | Thật |
-| 6. Không tự đăng khi chưa duyệt | Chưa có chức năng đăng; `READY` chỉ qua người duyệt | Thật |
+| 6. Không tự đăng khi chưa duyệt | Hàng đợi đăng chỉ nhận video `READY`; `READY` chỉ qua người duyệt | Thật |
 
 ## Phase 3 — Content Production: một phần (`specs/008-trends-shorts/`)
 
@@ -41,9 +41,9 @@ ngắn. Chưa thử với video thật và API key thật. Chưa có: trailer, h
 
 Lồng tiếng Việt, Anh, Nhật và cắt Short nối tiếp tự động: `specs/009-multi-language/`. Chưa thử với bộ dịch và giọng đọc thật.
 
-## Phase 4 — Multi-platform Publishing: chưa làm
+## Phase 4 — Multi-platform Publishing: một phần (`specs/010-youtube-publish/`)
 
-Chưa có: YouTube Data API, Facebook Graph API, TikTok Content Posting API, OAuth, lịch đăng, quota.
+Đã có YouTube: OAuth, hẹn giờ, chống trùng, chờ hạn mức; chưa thử với tài khoản thật. Chưa có: Facebook Graph API, TikTok Content Posting API.
 Cần bạn tạo ứng dụng và cấp quyền trên từng nền tảng; TikTok yêu cầu ứng dụng được duyệt mới đăng công khai được.
 
 ## Yêu cầu kiến trúc

@@ -20,6 +20,7 @@ DUBBING = {"lang": None, "asr_model": "small", "translator": "ollama", "model": 
 SERVER = {"host": "127.0.0.1", "port": 8800, "workers": 1, "cpu_threads": 0, "nice": 10, "poll_seconds": 10.0,
           "heartbeat_seconds": 20.0, "max_upload_mb": 20.0}
 SHORTS = {**shorts_module.LIMITS, "auto": False}  # auto: cut every video as soon as its dub was checked
+YOUTUBE = {"auto": False, "privacy": "private", "made_for_kids": False, "synthetic": True, "category": 22}  # 22: People & Blogs
 QC = {"max_missed_speech_ratio": 0.15, "max_untranslated": 0, "max_truncated_ratio": 0.05, "max_uncertain_ratio": 0.2,
       "require_speaker_review": True, "min_mean_volume_db": -40.0, "max_duration_diff": 0.5}
 
@@ -47,6 +48,7 @@ class Config:
     server: dict = field(default_factory=lambda: dict(SERVER))
     path: Path | None = None
     shorts: dict = field(default_factory=lambda: dict(SHORTS))
+    youtube: dict = field(default_factory=lambda: dict(YOUTUBE))
 
     @property
     def evidence_dir(self) -> Path:
@@ -96,13 +98,20 @@ def load(path: Path) -> Config:
     if not isinstance(extra, list) or any(x not in languages.LANGUAGES or x == languages.MAIN for x in extra) or len(set(extra)) != len(extra):
         raise VietdubError(f"{path}: [dubbing] extra_languages là danh sách, chọn trong: "
                            + ", ".join(x for x in languages.LANGUAGES if x != languages.MAIN) + ".")
+    tube = _section(data, "youtube", YOUTUBE, path)
+    if tube["privacy"] not in ("private", "unlisted", "public"):
+        raise VietdubError(f"{path}: [youtube] privacy phải là private, unlisted hoặc public.")
+    if any(not isinstance(tube[k], bool) for k in ("auto", "made_for_kids", "synthetic")):
+        raise VietdubError(f"{path}: [youtube] auto, made_for_kids, synthetic phải là true hoặc false.")
+    if tube["auto"] and "made_for_kids" not in data["youtube"]:
+        raise VietdubError(f"{path}: [youtube] auto = true thì phải ghi rõ made_for_kids = true hoặc false (YouTube bắt buộc khai báo).")
     for key in ("glossary", "speaker_model"):
         if dubbing[key]:
             dubbing[key] = str((base / dubbing[key]).resolve())
     return Config(storage.get("database", f"sqlite:///{library / 'vietdub.db'}"), library, sources,
                   _section(data, "limits", LIMITS, path), dubbing, _section(data, "qc", QC, path),
                   _section(data, "server", SERVER, path), path.resolve(),
-                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)))
+                  shorts_module.check_options(_section(data, "shorts", SHORTS, path)), tube)
 
 
 def validate_source(name, kind, options: dict, rights: str, evidence: Path | None,

@@ -30,7 +30,7 @@ from ..models import Segment, TransientError, VietdubError
 from ..rights import check_rights
 from . import qc as qc_module
 from . import sources as sources_module
-from . import versions
+from . import publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -145,6 +145,7 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
 
 def check(cfg: Config, store: Store, video: dict) -> dict:
     result = qc_module.check(Path(video["out_dir"]), cfg.qc)
+    publishing.write_title(cfg, store, video)
     fields, notes = versions.chain(cfg, store, video)
     for text in notes:
         store.log(video["id"], "chain", "info", text)
@@ -186,6 +187,7 @@ class Steps:
     dub: Callable = dub
     check: Callable = check
     shorts: Callable = cut_shorts
+    publish: Callable = publishing.send
 
 
 def import_sources(cfg: Config, store: Store) -> int:
@@ -310,6 +312,17 @@ def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: 
     return True
 
 
+def run_upload(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: "Heartbeat") -> bool:
+    def started(row: dict) -> None:
+        beat.status, beat.video_id, beat.stage = "busy", row["video_id"], "publish"
+        store.worker_beat(worker, os.getpid(), socket.gethostname(), "busy", row["video_id"], "publish")
+
+    try:
+        return publishing.run_next(cfg, store, worker, steps.publish, log, started)
+    finally:
+        beat.status, beat.video_id, beat.stage = "idle", None, None
+
+
 def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool = False,
              steps: Steps | None = None, log: Callable[[str], None] = print) -> dict:
     steps = steps or Steps()
@@ -333,6 +346,9 @@ def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool 
     summary["shorts"] = 0
     while summary["shorts"] < budget and run_shorts(cfg, store, worker, steps, log):
         summary["shorts"] += 1
+    summary["published"] = 0
+    while summary["published"] < budget and publishing.run_next(cfg, store, worker, steps.publish, log):
+        summary["published"] += 1
     return summary
 
 
@@ -407,7 +423,7 @@ def work(cfg: Config, store: Store, name: str, steps: Steps | None = None, max_c
                     video = store.claim(waiting, name)
                     if video:
                         break
-                if not video and run_shorts(cfg, store, name, steps, log, beat):
+                if not video and (run_shorts(cfg, store, name, steps, log, beat) or run_upload(cfg, store, name, steps, log, beat)):
                     continue
                 if not video:
                     beat.status, beat.video_id, beat.stage = "idle", None, None
