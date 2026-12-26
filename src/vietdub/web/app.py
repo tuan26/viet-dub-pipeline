@@ -28,10 +28,10 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import creating, publishing, review_edit, versions
+from ..auto import creating, flow, publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
-from .. import keys, languages
+from .. import keys, languages, usage
 from .. import shorts as shorts_module
 from .. import youtube
 from ..engines import translate
@@ -97,6 +97,7 @@ def create_app(config_path: Path) -> Starlette:
 
     boot = db()
     import_sources(cfg, boot)
+    usage.sink = lambda *row: db().add_usage(*row)
     secret = boot.setting("secret_key")
     throttle = Throttle()
     templates = Jinja2Templates(directory=str(HERE / "templates"))
@@ -109,6 +110,14 @@ def create_app(config_path: Path) -> Starlette:
     def cutting(video_id: str) -> bool:
         """Its files are being read right now, so they must not be replaced or removed."""
         return db().get(video_id)["shorts"] == "RUNNING" or db().uploading(video_id)
+
+    def money(usd: float, unpriced: int = 0) -> str:
+        """An amount for people: dong first, dollars for comparing with the bill."""
+        dong = usd * cfg.cost["usd_vnd"]
+        text = "0đ" if not usd else "dưới 1đ" if dong < 1 else f"{dong:,.0f}đ".replace(",", ".") + f" (${usd:.4f})"
+        return text if not unpriced else f"{text} + {unpriced} lần gọi chưa có giá" if usd else f"{unpriced} lần gọi chưa có giá"
+
+    templates.env.filters["money"] = money
 
     # --- request helpers
     def user_of(request: Request) -> dict | None:
@@ -232,6 +241,17 @@ def create_app(config_path: Path) -> Starlette:
                       sources=store.source_rows(), events=store.events(limit=25), now=time.time())
 
     @guard("viewer")
+    async def flow_page(request: Request):
+        spent = {(r["step"], bool(r["version"])): r for r in db().usage_by_step(time.time() - 30 * 86400)}
+        rows = flow.stages(cfg, db())
+        for r in rows:
+            mine = [spent[k] for k in r["paid"] if k in spent]
+            r["money"], r["unpriced"] = sum(x["cost"] for x in mine), sum(x["unpriced"] for x in mine)
+        return render(request, "flow.html", rows=rows, MODES=flow.MODES, rate=cfg.cost["usd_vnd"],
+                      total=sum(x["cost"] for x in spent.values()), unpriced=sum(x["unpriced"] for x in spent.values()),
+                      check_calls=sum(x["calls"] for k, x in spent.items() if k[0] == "check"))
+
+    @guard("viewer")
     async def api_status(request: Request):
         store = db()
         return JSONResponse({"stats": store.stats(), "workers": worker_rows(), "paused": store.setting("paused") == "1"})
@@ -288,7 +308,9 @@ def create_app(config_path: Path) -> Starlette:
         qc = json.loads((out / "qc.json").read_text(encoding="utf-8")) if out and (out / "qc.json").exists() else None
         report = json.loads((out / "report.json").read_text(encoding="utf-8")) if out and (out / "report.json").exists() else None
         made = shorts_module.load(out / "shorts", out / report["output"]) if report else None
-        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v,
+        spent = [{**r, "label": usage.STEPS.get(r["step"], r["step"]), "target": x["target"] or languages.MAIN}
+                 for x in family(v) for r in db().usage(x["id"])]
+        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
                       publishable=publishing.items(db(), v) if v["state"] == "READY" else [], channels=youtube.channels(cfg.library),
                       channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults=cfg.youtube, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
@@ -887,7 +909,7 @@ def create_app(config_path: Path) -> Starlette:
     routes = [
         Route("/login", login, methods=["GET", "POST"]), Route("/logout", logout, methods=["POST"]),
         Route("/setup", setup, methods=["GET", "POST"]), Route("/healthz", health),
-        Route("/", dashboard), Route("/api/status", api_status), Route("/system", system, methods=["POST"]),
+        Route("/", dashboard), Route("/flow", flow_page), Route("/api/status", api_status), Route("/system", system, methods=["POST"]),
         Route("/videos", videos), Route("/video", video), Route("/video/action", video_action, methods=["POST"]),
         Route("/review", review), Route("/review/save", review_save, methods=["POST"]),
         Route("/review/preview", review_preview, methods=["POST"]), Route("/media", media),

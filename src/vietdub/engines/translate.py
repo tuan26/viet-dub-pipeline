@@ -9,7 +9,7 @@ import urllib.request
 from dataclasses import dataclass
 from typing import Callable
 
-from .. import keys, languages
+from .. import keys, languages, usage
 from ..models import Segment, TransientError, VietdubError
 
 PRESETS = {
@@ -83,6 +83,7 @@ class ChatConfig:
     temperature: float = 0.0
     reasoning_effort: str | None = None
     timeout: float = 300
+    service: str = ""
 
     @classmethod
     def from_preset(cls, name: str, model: str | None, base_url: str | None, key: str | None = None) -> "ChatConfig | AutoChat":
@@ -96,7 +97,7 @@ class ChatConfig:
         key = key or (keys.get(key_env) if key_env else None)
         if key_env and not key:
             raise VietdubError(f"Thiếu khoá của '{name}'. Nhập ở trang Khoá AI trên dashboard, hoặc đặt biến môi trường {key_env}.")
-        return cls(base_url or url, model or default_model, key, reasoning_effort="none" if name in _NO_THINKING else None)
+        return cls(base_url or url, model or default_model, key, reasoning_effort="none" if name in _NO_THINKING else None, service=name)
 
     def chat(self, system: str, user: str) -> str:
         body = {"model": self.model, "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
@@ -111,6 +112,8 @@ class ChatConfig:
         try:
             with urllib.request.urlopen(req, timeout=self.timeout) as resp:
                 data = json.load(resp)
+            host = urllib.parse.urlsplit(self.base_url).hostname
+            usage.record(self.service, self.model, data, local=self.service == "ollama" and host in ("localhost", "127.0.0.1", "ollama"))
             return data["choices"][0]["message"]["content"] or ""
         except urllib.error.HTTPError as exc:
             message, code = _error(exc)
@@ -218,6 +221,7 @@ def _plain_line(reply: str) -> str:
     return body.strip().strip('"“”').strip()
 
 
+@usage.step("shorten")
 def shorten(seg: Segment, chat: ChatFn, max_words: int, target: str = "vi") -> str | None:
     """Ask for a tighter wording of a line that does not fit its time slot.
     Returns None when the model does not produce a shorter line in the target language."""
@@ -239,6 +243,7 @@ def shorten(seg: Segment, chat: ChatFn, max_words: int, target: str = "vi") -> s
     return text if languages.size(text, target) < languages.size(seg.translation, target) else None
 
 
+@usage.step("translate")
 def translate(
     segments: list[Segment],
     chat: ChatFn,
@@ -295,6 +300,7 @@ def translate(
     return unresolved
 
 
+@usage.step("check")
 def try_out(chat: ChatConfig) -> str:
     """Translate one short line to see whether the key and the model work. Returns the translation."""
     line = Segment(1, 0.0, 3.0, "Good morning, how are you today?")

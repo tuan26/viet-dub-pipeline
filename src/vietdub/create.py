@@ -12,7 +12,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Callable
 
-from . import languages, media
+from . import languages, media, usage
 from .engines.tts import SynthFn
 from .ingest import net
 from .ingest.commons import API as COMMONS, _plain
@@ -279,6 +279,7 @@ def render(pictures: list[list[Picture]], spans: list[tuple[float, float]], fold
         (folder / n).unlink(missing_ok=True)
 
 
+@usage.step("script")
 def make(out_dir: Path, film: Path, chat: ChatFn, synth: SynthFn, minutes: float, topic: str = "", theme: str = "",
          used: list[str] | None = None, trending: list[str] | None = None, get_json: GetJson = net.get_json,
          download: Callable[[str, Path], None] = net.download, log: Callable[[str], None] = print) -> dict:

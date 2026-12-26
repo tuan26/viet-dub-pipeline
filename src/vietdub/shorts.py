@@ -10,7 +10,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
-from . import languages, media
+from . import languages, media, usage
 from .models import Segment, VietdubError
 from .rights import Rights
 
@@ -109,6 +109,7 @@ def select(options: list[Clip], count: int) -> list[Clip]:
     return chosen
 
 
+@usage.step("shorts")
 def choose_with_ai(pool: list[Clip], lines: list[Segment], count: int, chat: Callable[[str, str], str],
                    target: str = "vi") -> list[Clip] | None:
     """Let a language model pick from ``pool`` and write titles. None when its answer is unusable."""

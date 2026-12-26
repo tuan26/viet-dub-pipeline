@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Quy trình{% endblock %}
+{% block head %}<meta http-equiv="refresh" content="20">{% endblock %}
+{% block content %}
+{% set icons = {'auto': 'g-done', 'you': 'g-review', 'off': 'g-off', 'missing': 'g-error'} %}
+<h1>Quy trình</h1>
+{% set stuck = rows|rejectattr('mode', 'equalto', 'auto')|list %}
+<div class="banner{{ ' warn' if stuck|selectattr('mode', 'equalto', 'missing')|list }}" style="border-radius: 8px; margin-bottom: 12px">
+  <b>{{ rows|length - stuck|length }}/{{ rows|length }} bước tự động.</b>
+  {% for mode in ('missing', 'off', 'you') %}{% set some = stuck|selectattr('mode', 'equalto', mode)|map(attribute='name')|list %}{% if some %} {{ MODES[mode] }}: {{ some|join(', ') }}.{% endif %}{% endfor %}</div>
+<section class="card">
+  <table><tr><th>#</th><th>Bước</th><th>Trạng thái</th><th>Đang có</th><th>Tiền AI 30 ngày</th></tr>
+  {% for r in rows %}<tr><td>{{ loop.index }}</td>
+    <td><b>{{ r.name }}</b><br><span class="muted">{{ r.text }}</span>{% if r.todo %}<br><span class="{{ 'bad' if r.mode == 'missing' else 'warnc' }}">{{ r.todo }}</span>{% endif %}</td>
+    <td><span class="badge {{ icons[r.mode] }}">{{ MODES[r.mode] }}</span></td>
+    <td>{% if r.count %}{% if r.link %}<a href="{{ r.link }}">{{ r.count }}</a>{% else %}{{ r.count }}{% endif %}{% else %}<span class="muted">0</span>{% endif %}</td>
+    <td>{% if r.paid %}{{ r.money|money(r.unpriced) }}{% else %}<span class="muted">miễn phí</span>{% endif %}</td></tr>{% endfor %}
+  <tr><td></td><td colspan="3"><b>Tổng</b>{% if check_calls %} <span class="muted">(gồm {{ check_calls }} lần thử khoá)</span>{% endif %}</td><td><b>{{ total|money(unpriced) }}</b></td></tr></table>
+  <p class="muted small">Tiền tính từ số token dịch vụ AI trả về nhân bảng giá, tỉ giá {{ '{:,.0f}'.format(rate).replace(',', '.') }}đ/USD, chưa gồm thuế. Hoá đơn của dịch vụ là số chính thức. Chỉ có số liệu từ khi cập nhật bản này.</p>
+</section>
+{% endblock %}

@@ -27,6 +27,7 @@ from ..ingest import fetch as ingest_fetch
 from ..ingest import net
 from ..ingest.catalog import Item
 from ..models import Segment, TransientError, VietdubError
+from .. import usage
 from ..engines import translate
 from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
@@ -261,7 +262,8 @@ def discover(cfg: Config, store: Store, steps: Steps, dry_run: bool, log: Callab
 def _attempt(cfg: Config, store: Store, video: dict, waiting_state: str, stage: str, fn: Callable, log) -> str:
     started = time.time()
     try:
-        fields = fn(cfg, store, video)
+        with usage.video(video["id"]):
+            fields = fn(cfg, store, video)
         state = fields.pop("state")
         store.release(video["id"], state, error=fields.pop("error", None), **fields)
         store.log(video["id"], stage, "info", f"→ {state} [{video.get('locked_by') or ''}]", time.time() - started)
@@ -303,7 +305,8 @@ def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: 
     log(f"shorts: {video['id']}")
     started = time.time()
     try:
-        made = steps.shorts(cfg, store, video)
+        with usage.video(video["id"]):
+            made = steps.shorts(cfg, store, video)
         store.finish_shorts(video["id"], "DONE")
         store.log(video["id"], "shorts", "info", f"Đã cắt {made} Short [{worker}]", time.time() - started)
     except (KeyboardInterrupt, SystemExit):
@@ -334,6 +337,7 @@ def run_upload(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: 
 def run_once(cfg: Config, store: Store, worker: str = "worker-1", dry_run: bool = False,
              steps: Steps | None = None, log: Callable[[str], None] = print) -> dict:
     translate.on_switch = lambda message: store.log(None, "ai", "warning", message)
+    usage.sink = store.add_usage
     steps = steps or Steps()
     summary = {"recovered": 0, "processed": 0, "states": {}}
     if not dry_run:
@@ -398,6 +402,7 @@ def work(cfg: Config, store: Store, name: str, steps: Steps | None = None, max_c
     first: checks, then dubbing, then downloads). SIGTERM finishes cleanly: the current
     video goes back to its queue and is resumed by the next worker."""
     translate.on_switch = lambda message: store.log(None, "ai", "warning", message)
+    usage.sink = store.add_usage
     steps = steps or Steps()
     srv = cfg.server
     beat = Heartbeat(store.url, name, srv["heartbeat_seconds"])

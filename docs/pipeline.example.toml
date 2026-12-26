@@ -41,6 +41,11 @@ minutes = 4               # độ dài mong muốn
 after_hours = 24          # chờ bao lâu không có video dùng được thì tự làm
 per_week = 3              # tối đa trong 7 ngày
 
+[cost]
+usd_vnd = 26000           # tỉ giá để đổi tiền AI ra đồng
+# [cost.prices]           # USD cho 1 triệu token: vào, vào đã lưu đệm, ra; thêm khi dùng model khác hoặc giá đổi
+# "ten-model" = [0.10, 0.01, 0.50]
+
 [youtube]
 auto = false              # true: duyệt xong là tự xếp hàng đăng video dài và các Short đang có
 privacy = "private"       # private, unlisted hoặc public
