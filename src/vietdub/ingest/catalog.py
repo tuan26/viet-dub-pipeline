@@ -25,6 +25,7 @@ class Item:
     status: str = "found"
     path: str = ""
     error: str = ""
+    seconds: float = 0  # 0: not stated by the source
 
     def slug(self) -> str:
         return "".join(c if c.isalnum() or c in "-_" else "_" for c in self.id)[:80]

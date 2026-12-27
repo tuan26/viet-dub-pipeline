@@ -6,11 +6,13 @@ import shutil
 import subprocess
 from pathlib import Path
 from typing import Callable
+from urllib.parse import quote
 
 from ..models import TransientError, VietdubError
 from .catalog import Item
 from .licenses import normalize
 
+_CC_ONLY = "EgIwAQ%3D%3D"  # the value YouTube's search page uses for "Creative Commons"
 Runner = Callable[[list[str]], str]
 
 
@@ -43,8 +45,17 @@ def _entries(output: str) -> list[dict]:
 
 def search_youtube_cc(query: str, limit: int, run: Runner = run_ytdlp) -> list[Item]:
     """YouTube marks reusable videos with the 'Creative Commons Attribution' licence;
-    everything else (the standard YouTube licence) is dropped."""
-    out = run(["--dump-json", "--skip-download", f"ytsearch{limit * 5}:{query}"])
+    everything else (the standard YouTube licence) is dropped. YouTube's own Creative Commons
+    filter is tried first; a plain search finds few such videos."""
+    filtered = f"https://www.youtube.com/results?search_query={quote(query)}&sp={_CC_ONLY}"
+    try:
+        items = _reusable(run(["--dump-json", "--skip-download", "--ignore-errors", "--playlist-end", str(limit * 2), filtered]), limit)
+    except VietdubError:
+        items = []
+    return items or _reusable(run(["--dump-json", "--skip-download", f"ytsearch{limit * 5}:{query}"]), limit)
+
+
+def _reusable(out: str, limit: int) -> list[Item]:
     items = []
     for info in _entries(out):
         license = normalize(info.get("license"))
@@ -59,6 +70,7 @@ def search_youtube_cc(query: str, limit: int, run: Runner = run_ytdlp) -> list[I
             license="cc-by",
             attribution=author,
             language=info.get("language") or "",
+            seconds=float(info.get("duration") or 0),
         ))
         if len(items) == limit:
             break

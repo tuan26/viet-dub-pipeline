@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Chủ đề{% endblock %}
+{% block content %}
+{% set can, admin = allowed(user.role, 'reviewer'), allowed(user.role, 'admin') %}
+<h1>Tìm hoặc tạo video theo chủ đề</h1>
+<div id="find" data-csrf="{{ csrf }}" data-add="{{ 1 if admin else 0 }}" data-places='{{ PLACES|tojson }}'>
+{% if can %}
+<section class="card stack"><h2>Chủ đề của bạn</h2>
+  <form id="bytopic" class="row"><input id="topic" maxlength="100" size="36" placeholder="Ví dụ: Vì sao núi lửa phun trào" aria-label="Chủ đề">
+    <button class="primary">Tìm video</button><button type="button" id="bymake">Tự tạo video</button>
+    <label class="row small">Thời lượng khi tự tạo <select id="minutes">{% for m in lengths %}<option value="{{ m }}" {{ 'selected' if m == auto.minutes }}>Khoảng {{ '%g' % m }} phút</option>{% endfor %}</select></label></form>
+  <p id="status" class="small muted" role="status" style="margin: 0"></p>
+  <p class="muted small" style="margin: 0"><b>Tìm video</b>: tìm video có sẵn mà giấy phép cho dùng lại, rồi lồng tiếng. <b>Tự tạo video</b>: AI viết lời dẫn và ghép ảnh.</p></section>
+<section class="card stack"><h2>AI gợi ý chủ đề</h2>
+  <form id="ask" class="row"><input id="field" maxlength="100" size="36" value="{{ auto.theme }}" aria-label="Lĩnh vực"><button class="primary">AI gợi ý chủ đề</button></form>
+  <p id="ideastatus" class="small muted" role="status" style="margin: 0">Nhập lĩnh vực của kênh, AI đề xuất các chủ đề chưa làm.</p>
+  <div class="scroll"><table id="ideas"></table></div></section>
+<div id="results"></div>{% endif %}
+</div>
+<form method="post" action="/find/auto" class="card stack" id="auto"><h2>Tự làm video khi hết nguồn</h2>
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <fieldset class="stack" style="border: 0; padding: 0; margin: 0; min-width: 0" {{ 'disabled' if not admin }}>
+  <label>Chế độ <select name="enabled"><option value="no">Tắt: chỉ tạo khi tôi bấm</option><option value="yes" {{ 'selected' if auto.enabled }}>Bật: tự tạo khi {{ '%g' % after_hours }} giờ không có video mới</option></select></label>
+  <label>Chủ đề chỉ định, mỗi dòng một chủ đề; làm lần lượt từ trên xuống <textarea name="topics" rows="5" placeholder="Vì sao núi lửa phun trào&#10;Lịch sử Kim tự tháp">{{ auto.topics|join('\n') }}</textarea></label>
+  <label>Hết danh sách thì AI tự chọn trong lĩnh vực <input name="theme" maxlength="100" value="{{ auto.theme }}" required></label>
+  <div class="grid2"><label>Tối đa mỗi tuần <input type="number" name="per_week" min="1" max="14" value="{{ auto.per_week }}" required></label>
+    <label>Thời lượng <select name="minutes">{% for m in lengths %}<option value="{{ m }}" {{ 'selected' if m == auto.minutes }}>Khoảng {{ '%g' % m }} phút</option>{% endfor %}</select></label></div>
+  {% if admin %}<div><button class="primary">Lưu</button></div>{% endif %}</fieldset>
+  <p class="muted small" style="margin: 0">Video tạo xong vẫn dừng ở bước chờ bạn duyệt. Mỗi video tốn tiền AI như khi bấm tạo.</p></form>
+{% endblock %}
+{% block scripts %}{% if allowed(user.role, 'reviewer') %}<script src="/static/find.js?v={{ version }}"></script>{% endif %}{% endblock %}

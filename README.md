@@ -171,7 +171,17 @@ Một file riêng lẻ:
 vietdub run phim.mp4 --license owned --source "video của tôi" --to vi,en,ja --shorts 5
 ```
 
+## Tìm video theo chủ đề
+
+Trang **Chủ đề**: nhập chủ đề, hoặc để AI gợi ý theo lĩnh vực của kênh. Với mỗi chủ đề có hai cách:
+
+- **Tìm video**: tìm trên YouTube (chỉ video Creative Commons), Wikimedia Commons và Internet Archive. Bấm lấy, kiểm tra giấy phép ở
+  trang gốc rồi xác nhận quyền, máy mới tải và lồng tiếng. **Tự tìm chủ đề này mỗi ngày** thêm ba nguồn tìm kiếm chạy mỗi ngày.
+- **Tự tạo video**: AI viết lời dẫn và ghép ảnh.
+
 ## Tự tạo video khi hết nguồn
+
+Bật, đặt chủ đề chỉ định và lĩnh vực ở cuối trang **Chủ đề**. Lựa chọn ở đó thay cho phần này trong `pipeline.toml`:
 
 ```toml
 [create]

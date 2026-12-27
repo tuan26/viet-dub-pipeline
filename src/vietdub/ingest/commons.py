@@ -21,7 +21,7 @@ def search(query: str, limit: int, get_json: GetJson = net.get_json) -> list[Ite
         "action": "query", "format": "json", "maxlag": "5",
         "generator": "search", "gsrsearch": f"filetype:video {query}",
         "gsrnamespace": "6", "gsrlimit": str(min(limit * 2, 50)),
-        "prop": "imageinfo", "iiprop": "url|extmetadata",
+        "prop": "imageinfo", "iiprop": "url|size|extmetadata",
     })
     items = []
     for page in data.get("query", {}).get("pages", {}).values():
@@ -39,6 +39,7 @@ def search(query: str, limit: int, get_json: GetJson = net.get_json) -> list[Ite
             license=license,
             attribution=artist,
             download_url=info["url"],
+            seconds=float(info.get("duration") or 0),
         ))
         if len(items) == limit:
             break

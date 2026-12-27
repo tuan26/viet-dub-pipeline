@@ -6,7 +6,7 @@ from importlib.util import find_spec
 
 from .. import languages, youtube
 from ..engines import translate
-from . import options
+from . import creating, options
 from .config import Config
 from .store import Store
 
@@ -33,21 +33,22 @@ def stages(cfg: Config, store: Store) -> list[dict]:
     def stage(name, text, mode, todo="", number=0, link="", paid=()):
         return {"name": name, "text": text, "mode": mode, "todo": todo, "count": number, "link": link, "paid": list(paid)}
 
+    own = creating.choices(cfg, store)
     ai = d["translator"] == "ollama" or d["translator"] == "none" or (
         bool(translate.available()) if d["translator"] == "auto" else d["translator"] in translate.available())
     ai_todo = "" if ai else "Nhập khoá ở trang Khoá AI."
     if any(s["type"] not in ("folder", "manifest") for s in sources):
-        find = stage("Tìm video", f"Kiểm tra {len(sources)} nguồn theo chu kỳ, bỏ video trùng.", "auto", link="/sources")
+        find = stage("Tìm video", f"Kiểm tra {len(sources)} nguồn theo chu kỳ, bỏ video trùng.", "auto", link="/sources", paid=[("topic", False)])
     elif sources:
         find = stage("Tìm video", "Chỉ lấy video bạn tự chép vào thư mục; chưa tìm trên mạng.", "you",
-                     "Muốn máy tự tìm: thêm nguồn tìm kiếm hoặc kênh được phép ở trang Nguồn.", link="/sources")
+                     "Tìm theo chủ đề bạn nhập hoặc AI gợi ý ở trang Chủ đề; bấm “Tự tìm mỗi ngày” để máy tự làm.", link="/find", paid=[("topic", False)])
     else:
-        find = stage("Tìm video", "Chưa có nguồn nào.", "off", "Thêm nguồn ở trang Nguồn.", link="/sources")
+        find = stage("Tìm video", "Chưa có nguồn nào.", "off", "Tìm theo chủ đề bạn nhập hoặc AI gợi ý ở trang Chủ đề.", link="/find", paid=[("topic", False)])
     rows = [
         find,
-        stage("Tự làm video khi hết nguồn", f"Tối đa {cfg.create['per_week']} video mỗi tuần, chủ đề: {cfg.create['theme']}.",
-              "off" if not cfg.create["enabled"] else "auto" if ai else "missing",
-              ai_todo if cfg.create["enabled"] else "Đặt enabled = true trong [create].",
+        stage("Tự làm video khi hết nguồn", f"Tối đa {own['per_week']} video mỗi tuần, " + (f"{len(own['topics'])} chủ đề chỉ định rồi đến lĩnh vực: " if own["topics"] else "lĩnh vực: ") + f"{own['theme']}.",
+              "off" if not own["enabled"] else "auto" if ai else "missing",
+              ai_todo if own["enabled"] else "Bật ở cuối trang Chủ đề.",
               sum(v["source"] == "created" for v in main), "/videos?source=created", [("script", False)]),
         stage("Xác minh quyền sử dụng", "Chỉ dùng video của bạn, được cho phép hoặc giấy phép mở.",
               "you" if unverified or count(main, "AWAITING_RIGHTS") else "auto",

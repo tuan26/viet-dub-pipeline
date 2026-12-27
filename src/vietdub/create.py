@@ -52,18 +52,18 @@ def _json(reply: str, kind: type):
 
 # --- topic
 def suggest_topics(chat: ChatFn, theme: str, used: list[str], trending: list[str]) -> list[dict]:
-    """[{"title", "wiki"}], best first. Titles of popular videos only show what people like."""
+    """[{"title", "wiki", "search"}], best first. Titles of popular videos only show what people like."""
     user = (f"Lĩnh vực của kênh: {theme}\n"
             + ("Tiêu đề đang được xem nhiều (chỉ để biết người xem quan tâm gì, không được chép lại):\n- "
                + "\n- ".join(trending[:20]) + "\n" if trending else "")
             + ("Đã làm rồi, không được trùng:\n- " + "\n- ".join(used[-40:]) + "\n" if used else "")
             + "Đề xuất 6 chủ đề cho một video giải thích ngắn. Mỗi chủ đề phải có bài riêng trên Wikipedia tiếng Việt.\n"
             "Không chọn: lời khuyên sức khoẻ hoặc tài chính, chính trị, tội phạm, thảm hoạ, người đang sống.\n"
-            'Dạng trả về: [{"title": "tiêu đề hấp dẫn nhưng đúng sự thật, dưới 80 ký tự", "wiki": "tên bài Wikipedia"}]')
+            'Dạng trả về: [{"title": "tiêu đề hấp dẫn nhưng đúng sự thật, dưới 80 ký tự", "wiki": "tên bài Wikipedia", "search": "1-4 English words to find videos about it"}]')
     seen = {t.lower() for t in used}
     for _ in range(2):
         rows = _json(chat(_EDITOR, user), list) or []
-        good = [{"title": str(r["title"]).strip()[:100], "wiki": str(r["wiki"]).strip()[:100]} for r in rows
+        good = [{"title": str(r["title"]).strip()[:100], "wiki": str(r["wiki"]).strip()[:100], "search": str(r.get("search") or "").strip()[:100]} for r in rows
                 if isinstance(r, dict) and str(r.get("title") or "").strip() and str(r.get("wiki") or "").strip()]
         good = [g for g in good if g["title"].lower() not in seen]
         if good:
@@ -282,7 +282,7 @@ def render(pictures: list[list[Picture]], spans: list[tuple[float, float]], fold
 @usage.step("script")
 def make(out_dir: Path, film: Path, chat: ChatFn, synth: SynthFn, minutes: float, topic: str = "", theme: str = "",
          used: list[str] | None = None, trending: list[str] | None = None, get_json: GetJson = net.get_json,
-         download: Callable[[str, Path], None] = net.download, log: Callable[[str], None] = print) -> dict:
+         download: Callable[[str, Path], None] = net.download, log: Callable[[str], None] = print, article: str = "") -> dict:
     """Write ``film`` and the narration in ``out_dir/work``. Returns {"title", "credits", "source"}."""
     work, folder = out_dir / "work", out_dir / "work" / "create"
     folder.mkdir(parents=True, exist_ok=True)
@@ -291,7 +291,7 @@ def make(out_dir: Path, film: Path, chat: ChatFn, synth: SynthFn, minutes: float
         plan = json.loads(plan_file.read_text(encoding="utf-8"))
     else:
         log("Chọn chủ đề")
-        ideas = [{"title": topic, "wiki": topic}] if topic else suggest_topics(chat, theme, used or [], trending or [])
+        ideas = [{"title": topic, "wiki": article or topic}] if topic else suggest_topics(chat, theme, used or [], trending or [])
         plan = None
         for idea in ideas:
             article = reference(idea["wiki"], get_json)
