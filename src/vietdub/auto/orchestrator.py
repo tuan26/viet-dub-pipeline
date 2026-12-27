@@ -32,7 +32,7 @@ from ..engines import translate
 from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
 from . import sources as sources_module
-from . import creating, publishing, versions
+from . import creating, options, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -183,9 +183,11 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
         except Exception:
             pass
 
+    # someone may ask for shorts by hand where none are cut automatically: then the configured number applies
+    count = options.of(cfg, store, video["target"])["shorts"] or cfg.shorts["count"]
     # the confirmation for a written permission was required when the job was queued
     return len(shorts_module.make(out / report["output"], lines, out / "shorts",
-                                  rights_of(video), cfg.shorts, chat,
+                                  rights_of(video), {**cfg.shorts, "count": count}, chat,
                                   cut_confirmed=True, log=progress, target=video["target"] or "vi"))
 
 

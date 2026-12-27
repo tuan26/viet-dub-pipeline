@@ -28,7 +28,7 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import creating, flow, publishing, review_edit, versions
+from ..auto import creating, flow, options, publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
@@ -311,7 +311,7 @@ def create_app(config_path: Path) -> Starlette:
         spent = [{**r, "label": usage.STEPS.get(r["step"], r["step"]), "target": x["target"] or languages.MAIN}
                  for x in family(v) for r in db().usage(x["id"])]
         return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
-                      publishable=publishing.items(db(), v) if v["state"] == "READY" else [], channels=youtube.channels(cfg.library),
+                      publishable=publishing.items(db(), v) if v["state"] == "READY" else [], publish_mode=options.of(cfg, db(), v["target"])["publish"], channels=youtube.channels(cfg.library),
                       channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults=cfg.youtube, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
 
@@ -707,6 +707,41 @@ def create_app(config_path: Path) -> Starlette:
             return RedirectResponse("/users", status_code=303)
         return render(request, "users.html", users=db().users())
 
+    @guard("viewer")
+    async def settings(request: Request):
+        chosen = options.load(cfg, db())
+        rows = []
+        for code, lang in languages.LANGUAGES.items():
+            channel = publishing.channel_for(cfg.library, code)
+            rows.append({"code": code, "label": lang.label.replace("tiếng", "Tiếng"), "main": code == languages.MAIN,
+                         "channel": channel["title"] if channel else None, **chosen["languages"][code]})
+        made = [r for r in rows if r["make"]]
+        if draft := request.session.pop("settings_draft", None):  # refused: show again what was filled in
+            rows = [{**r, **draft["languages"][r["code"]]} for r in rows]
+            chosen = {**chosen, "privacy": draft["privacy"], "kids": draft["kids"]}
+        return render(request, "settings.html", rows=rows, made=made, options=chosen, PUBLISH=options.PUBLISH,
+                      PRIVACY=youtube.PRIVACY, MAX_SHORTS=options.MAX_SHORTS)
+
+    @guard("admin")
+    async def settings_save(request: Request):
+        form = await request.form()
+        reset = form.get("action") == "reset"
+        wanted = {"languages": {x: {"make": form.get(f"make_{x}") == "yes", "shorts": str(form.get(f"shorts_{x}", ""))[:5],
+                                    "publish": str(form.get(f"publish_{x}", ""))[:10]} for x in languages.LANGUAGES},
+                  "privacy": str(form.get("privacy", ""))[:10], "kids": {"yes": True, "no": False}.get(str(form.get("kids", "")))}
+        try:
+            options.save(db(), None if reset else wanted)
+        except VietdubError as exc:
+            request.session["settings_draft"] = wanted
+            flash(request, f"Chưa lưu: {exc}", "error")
+        else:
+            now = "theo pipeline.toml" if reset else "; ".join(
+                f"{languages.get(x).label}: {'tạo' if o['make'] else 'không tạo'}, {o['shorts']} Short, {options.PUBLISH[o['publish']].lower()}"
+                for x, o in options.load(cfg, db())["languages"].items())
+            db().log(None, "human", "info", f"Đổi cài đặt đầu ra: {now}", username=request.state.user["username"])
+            flash(request, "Đã lưu.")
+        return RedirectResponse("/settings", status_code=303)
+
     @guard("admin")
     async def ai_keys(request: Request):
         d = cfg.dubbing
@@ -807,7 +842,7 @@ def create_app(config_path: Path) -> Starlette:
         sent = {r["video_id"] for r in rows if r["state"] != "CANCELLED"}
         return render(request, "publish.html", ready=[v for v in db().videos("READY") if v["id"] not in sent], uploads=rows,
                       channels=youtube.channels(cfg.library), configured=youtube.configured(), PRIVACY=youtube.PRIVACY,
-                      UPLOAD_LABELS=UPLOAD_LABELS, auto=cfg.youtube)
+                      UPLOAD_LABELS=UPLOAD_LABELS, options=options.load(cfg, db()))
 
     @guard("admin")
     async def youtube_connect(request: Request):
@@ -916,6 +951,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
+        Route("/settings", settings, methods=["GET"]), Route("/settings", settings_save, methods=["POST"]),
         Route("/keys", ai_keys, methods=["GET", "POST"]), Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
         Route("/video/create", video_create, methods=["POST"]), Route("/video/version", video_version, methods=["POST"]),
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),

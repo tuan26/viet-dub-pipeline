@@ -189,6 +189,12 @@ vietdub auto create --topic "Vì sao núi lửa phun trào"
 
 Máy loại câu có con số không nằm trong bài tham khảo, nhưng không kiểm chứng được mọi ý: hãy xem lại nội dung trước khi duyệt.
 
+## Chọn tạo gì, đăng gì
+
+Trang **Cài đặt** trên dashboard có một dòng cho mỗi ngôn ngữ: có tạo không, tự cắt mấy Short, và không đăng, đăng khi bấm hay tự đăng
+sau khi duyệt. Lưu là có tác dụng ngay và được dùng thay cho `extra_languages`, `[shorts] auto`, `count` và `[youtube] auto`, `privacy`,
+`made_for_kids` trong `pipeline.toml`.
+
 ## Xem quy trình và tiền AI
 
 Trang **Quy trình** trên dashboard cho biết bước nào đã tự động, bước nào chờ bạn, còn thiếu gì, và tiền AI 30 ngày qua của từng bước.

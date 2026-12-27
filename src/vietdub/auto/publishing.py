@@ -8,6 +8,7 @@ from pathlib import Path
 from .. import languages, shorts, youtube, usage
 from ..models import Segment, TransientError, VietdubError
 from ..rights import CREATED, check_rights
+from . import options
 from .config import Config
 from .store import Store
 
@@ -77,6 +78,8 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
     """Queue uploads of an approved version. ``wanted``: {kind: title}. All or nothing."""
     if video["state"] != "READY":
         raise VietdubError("Chỉ đăng được bản đã duyệt.")
+    if options.of(cfg, store, video["target"])["publish"] == "no":
+        raise VietdubError(f"Bản {languages.get(video['target'] or languages.MAIN).label} đang đặt là không đăng. Đổi ở trang Cài đặt.")
     if video["license"] == "licensed" and not permitted:
         raise VietdubError("Video dùng theo văn bản cho phép: cần xác nhận văn bản đó bao gồm việc phát hành trên YouTube.")
     if privacy not in youtube.PRIVACY:
@@ -129,12 +132,11 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
 
 
 def after_approval(cfg: Config, store: Store, video_id: str, username: str | None = None) -> str | None:
-    """With ``[youtube] auto``: queue the approved version and the shorts it had when it was
-    approved. Returns a message, or None when automatic publishing is off."""
-    y = cfg.youtube
-    if not y["auto"]:
+    """Where automatic publishing is chosen: queue the approved version and the shorts it had when
+    it was approved. Returns a message, or None when it is not chosen for this language."""
+    video, chosen = store.get(video_id), options.load(cfg, store)
+    if chosen["languages"][video["target"] or languages.MAIN]["publish"] != "auto":
         return None
-    video = store.get(video_id)
     try:
         channel = channel_for(cfg.library, video["target"])
         if not channel:
@@ -145,9 +147,9 @@ def after_approval(cfg: Config, store: Store, video_id: str, username: str | Non
                   if not r["done"] and not (r["upload"] and r["upload"]["state"] in ("QUEUED", "RUNNING"))}
         if not wanted:
             raise VietdubError("mọi file đã được đăng hoặc đang chờ đăng")
-        n = queue(cfg, store, video, wanted, channel["id"], privacy=y["privacy"], made_for_kids=y["made_for_kids"],
-                  synthetic=y["synthetic"], username=username)
-        return f"Đã xếp hàng đăng {n} video lên kênh {channel['title']} ({youtube.PRIVACY[y['privacy']].lower()})."
+        n = queue(cfg, store, video, wanted, channel["id"], privacy=chosen["privacy"], made_for_kids=chosen["kids"],
+                  synthetic=cfg.youtube["synthetic"], username=username)
+        return f"Đã xếp hàng đăng {n} video lên kênh {channel['title']} ({youtube.PRIVACY[chosen['privacy']].lower()})."
     except VietdubError as exc:
         message = f"Không tự đăng YouTube: {exc}"
         store.log(video_id, "publish", "warning", message)

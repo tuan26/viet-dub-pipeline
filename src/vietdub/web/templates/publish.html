@@ -3,7 +3,7 @@
 {% block head %}{% if uploads|selectattr('state', 'in', ('QUEUED', 'RUNNING'))|list %}<meta http-equiv="refresh" content="15">{% endif %}{% endblock %}
 {% block content %}
 <h1>Phát hành lên YouTube</h1>
-<p class="muted">Chỉ bản đã duyệt mới được đăng. {% if auto.auto %}Đang bật tự đăng khi duyệt, chế độ: <b>{{ PRIVACY[auto.privacy] }}</b>.{% else %}Tự đăng khi duyệt đang tắt; mở trang của video để đăng.{% endif %}</p>
+<p class="muted">Chỉ bản đã duyệt mới được đăng. {% for code, o in options.languages.items() if o.make %}{{ LANGUAGES[code].label|replace('tiếng', 'Tiếng') }}: <b>{{ {'no': 'không đăng', 'manual': 'đăng khi bạn bấm', 'auto': 'tự đăng sau khi duyệt'}[o.publish] }}</b>. {% endfor %}<a href="/settings">Đổi cài đặt</a></p>
 {% if not configured %}<div class="flash error">Máy chủ chưa có biến môi trường <code>YOUTUBE_CLIENT_ID</code> và <code>YOUTUBE_CLIENT_SECRET</code>. Cách tạo: docs/INSTALL.md.</div>{% endif %}
 <section class="card">
   <h2>Kênh đã kết nối</h2>

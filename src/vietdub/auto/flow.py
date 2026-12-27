@@ -6,6 +6,7 @@ from importlib.util import find_spec
 
 from .. import languages, youtube
 from ..engines import translate
+from . import options
 from .config import Config
 from .store import Store
 
@@ -19,8 +20,10 @@ def stages(cfg: Config, store: Store) -> list[dict]:
     main, other = [v for v in videos if not v["parent"]], [v for v in videos if v["parent"]]
     sources = [s for s in store.source_rows() if s["enabled"]]
     unverified = [s["name"] for s in sources if s["rights"] != "verified"]
-    d, sh, yt = cfg.dubbing, cfg.shorts, cfg.youtube
-    names = [languages.get(x).label for x in d["extra_languages"]]
+    d, sh, chosen = cfg.dubbing, cfg.shorts, options.load(cfg, store)
+    made = {code: o for code, o in chosen["languages"].items() if o["make"]}
+    names = [languages.get(x).label for x in made if x != languages.MAIN]
+    cuts = [f"{languages.get(x).label} {o['shorts']}" for x, o in made.items() if o["shorts"]]
 
     def count(rows: list[dict], *states: str) -> int:
         return sum(v["state"] in states for v in rows)
@@ -56,25 +59,28 @@ def stages(cfg: Config, store: Store) -> list[dict]:
         stage("Kiểm tra chất lượng", "Máy soát câu sót, câu bị cắt, âm lượng.", "auto", "", count(videos, "DUBBED", "CHECKING")),
         stage("Bản ngôn ngữ khác", f"Tạo thêm bản {', '.join(names)}." if names else "Chỉ có bản tiếng Việt.",
               "off" if not names else "auto" if ai else "missing",
-              ai_todo if names else 'Đặt extra_languages = ["en", "ja"] trong [dubbing].', count(other, "DOWNLOADED", "DUBBING"),
+              ai_todo if names else "Chọn ngôn ngữ ở trang Cài đặt.", count(other, "DOWNLOADED", "DUBBING"),
               paid=[("translate", True), ("shorten", True), ("title", True)]),
-        stage("Cắt Short có chọn lọc", f"Từ mỗi video dài, chọn tối đa {sh['count']} đoạn hay nhất, mỗi đoạn {sh['min_seconds']:.0f}–{sh['max_seconds']:.0f} "
-              "giây. Video dài vẫn giữ nguyên.", "auto" if sh["auto"] else "off", "" if sh["auto"] else "Đặt auto = true trong [shorts].",
+        stage("Cắt Short có chọn lọc", f"Từ mỗi video dài, chọn những đoạn hay nhất{' (tối đa: ' + ', '.join(cuts) + ')' if cuts else ''}, mỗi đoạn {sh['min_seconds']:.0f}–{sh['max_seconds']:.0f} "
+              "giây. Video dài vẫn giữ nguyên.", "auto" if cuts else "off", "" if cuts else "Đặt số Short ở trang Cài đặt.",
               sum(v["shorts"] in ("QUEUED", "RUNNING") for v in videos), paid=[("shorts", False), ("shorts", True)]),
         stage("Duyệt bản cuối", "Bạn xem rồi bấm duyệt; chưa duyệt thì không đăng.", "you", "", count(videos, "NEEDS_REVIEW", "QC_PASS"),
               "/videos?group=review")]
     channels = youtube.channels(cfg.library)
-    wanted = [languages.MAIN, *d["extra_languages"]]
+    wanted = [x for x, o in made.items() if o["publish"] == "auto"]
+    by_hand = [languages.get(x).label for x, o in made.items() if o["publish"] == "manual"]
     lacking = [languages.get(x).label for x in wanted if not any(x in c["languages"] for c in channels)]
     if not youtube.configured():
         mode, todo = "missing", "Tạo ứng dụng Google và đặt YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET (docs/INSTALL.md)."
     elif not channels:
         mode, todo = "missing", "Kết nối kênh ở trang Phát hành."
-    elif not yt["auto"]:
-        mode, todo = "off", "Đặt auto = true và made_for_kids trong [youtube]; hoặc bấm đăng ở từng video."
+    elif not wanted and by_hand:
+        mode, todo = "you", "Bấm đăng ở từng video đã duyệt, hoặc chọn tự đăng ở trang Cài đặt."
+    elif not wanted:
+        mode, todo = "off", "Mọi ngôn ngữ đang đặt là không đăng. Đổi ở trang Cài đặt."
     else:
         mode, todo = "auto", f"Chưa có kênh cho {', '.join(lacking)}." if lacking else ""
     rows.append(stage("Đăng YouTube", "Đăng cả video dài và Short của bản đã duyệt" + (
-        f", chế độ {youtube.PRIVACY[yt['privacy']].lower()}." if yt["auto"] else "."), mode, todo,
+        f", chế độ {youtube.PRIVACY[chosen['privacy']].lower()}: {', '.join(languages.get(x).label for x in wanted)}." if wanted else "."), mode, todo,
         sum(u["state"] in ("QUEUED", "RUNNING") for u in store.uploads()), "/publish"))
     return rows

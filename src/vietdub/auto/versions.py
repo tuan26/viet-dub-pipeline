@@ -13,6 +13,7 @@ from pathlib import Path
 
 from .. import languages, shorts
 from ..models import VietdubError
+from . import options
 from .config import Config
 from .store import CHECKED, Store
 
@@ -93,8 +94,10 @@ def chain(cfg: Config, store: Store, video: dict) -> tuple[dict, list[str]]:
     """What follows by itself once a dub was checked: the other languages, then shorts of
     this one. Everything made here is a draft: a person still approves each version.
     Returns fields to save with the video and notes for the log. Safe to repeat."""
-    wanted = [] if video["parent"] else cfg.dubbing["extra_languages"]
-    if not wanted and not cfg.shorts["auto"]:
+    chosen = options.load(cfg, store)["languages"]
+    wanted = [] if video["parent"] else [x for x, o in chosen.items() if o["make"] and x != languages.MAIN]
+    cut = chosen[video["target"] or languages.MAIN]["shorts"] > 0
+    if not wanted and not cut:
         return {}, []
     if video["license"] == "licensed":
         return {}, ["Video dùng theo văn bản cho phép: tự bấm tạo ngôn ngữ khác và Short sau khi kiểm tra phạm vi cho phép."]
@@ -108,7 +111,7 @@ def chain(cfg: Config, store: Store, video: dict) -> tuple[dict, list[str]]:
             notes.append(f"Đã xếp hàng bản {languages.get(target).label}.")
         except VietdubError as exc:
             notes.append(str(exc))
-    if cfg.shorts["auto"] and video["shorts"] not in ("QUEUED", "RUNNING"):
+    if cut and video["shorts"] not in ("QUEUED", "RUNNING"):
         out = Path(video["out_dir"])
         report = json.loads((out / "report.json").read_text(encoding="utf-8")) if (out / "report.json").exists() else None
         made = shorts.load(out / "shorts", out / report["output"]) if report else None
