@@ -75,7 +75,7 @@ def test_every_step_of_a_video_shows_its_cost(tmp_path, paid):
     total = 0.00015 * len(paid.asked) * 26000
     assert "Chọn chủ đề, viết kịch bản" in page and "Tiếng Anh" in page and f"{total:,.0f}đ" in page
     page = c.get("/flow").text
-    assert f"{total:,.0f}đ" in page and "tối đa 2 đoạn hay nhất" in page
+    assert f"{total:,.0f}đ" in page and "tiếng Việt 2, tiếng Anh 2" in page
 
 
 def test_prices(tmp_path, monkeypatch):
@@ -115,7 +115,7 @@ def test_process_says_what_is_missing(tmp_path, paid, monkeypatch):
     monkeypatch.setenv("YOUTUBE_CLIENT_ID", "x")
     monkeypatch.setenv("YOUTUBE_CLIENT_SECRET", "y")
     youtube._save(cfg.library, {"id": "UC1", "title": "K", "refresh_token": "r", "connected_at": 1.0, "languages": ["vi"]})
-    assert modes()["Đăng YouTube"] == "off"
+    assert modes()["Đăng YouTube"] == "you"
     (tmp_path / "videos").mkdir()
     cfg = write(tmp_path, '[youtube]\nauto = true\nmade_for_kids = false\n[[source]]\nname = "a"\ntype = "folder"\npath = "videos"\n'
                           'license = "owned"\nrights = "verified"\n')

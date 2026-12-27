@@ -151,7 +151,8 @@
 {% if publishable %}
 <section class="card" id="publish">
   <h2>Đăng lên YouTube</h2>
-  {% if not channels %}<p class="muted">Chưa kết nối kênh nào. Vào trang <a href="/publish">Phát hành</a> để kết nối.</p>
+  {% if publish_mode == 'no' %}<p class="muted">Ngôn ngữ này đang đặt là không đăng. <a href="/settings">Đổi cài đặt</a></p>
+  {% elif not channels %}<p class="muted">Chưa kết nối kênh nào. Vào trang <a href="/publish">Phát hành</a> để kết nối.</p>
   {% elif allowed(user.role, 'reviewer') %}
   <form method="post" action="/video/publish" class="stack">
     <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
