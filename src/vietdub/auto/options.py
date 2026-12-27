@@ -17,7 +17,7 @@ _KEY = "output_options"
 def defaults(cfg: Config) -> dict:
     y, made = cfg.youtube, (languages.MAIN, *cfg.dubbing["extra_languages"])
     return {"languages": {code: {"make": code in made, "shorts": cfg.shorts["count"] if cfg.shorts["auto"] else 0,
-                                 "publish": "auto" if y["auto"] else "manual"} for code in languages.LANGUAGES},
+                                 "publish": "auto" if y["auto"] else "manual"} for code in languages.VERSIONS},
             "privacy": y["privacy"], "kids": y["made_for_kids"] if y["auto"] else None}
 
 
@@ -40,8 +40,8 @@ def save(store: Store, options: dict | None) -> None:
         store.set_setting(_KEY, "")
         return
     rows = {}
-    for code in languages.LANGUAGES:
-        row, label = options["languages"][code], languages.get(code).label
+    for code, label in languages.VERSIONS.items():
+        row = options["languages"][code]
         if row["publish"] not in PUBLISH:
             raise VietdubError(f"Lựa chọn đăng của {label} không hợp lệ.")
         try:

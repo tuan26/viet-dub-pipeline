@@ -52,7 +52,7 @@ def test_one_run_leaves_every_output_for_three_languages(auto):
     c = client(auto)
     setup_admin(c)
     page = c.get("/video", params={"id": vid}).text
-    assert "Kết quả từng bước" in page and page.count("<td>1 Short</td>") == 3 and "Tạo bản này" not in page
+    assert "Kết quả từng bước" in page and page.count("<td>1 Short</td>") == 3 and page.count("Tạo bản này") == 1  # only the original is left to add
     for v in rows.values():
         for kind in ("original", "dubbed", "srt", "source_srt", "credits"):
             assert c.get("/media", params={"id": v["id"], "kind": kind}).status_code == 200, kind

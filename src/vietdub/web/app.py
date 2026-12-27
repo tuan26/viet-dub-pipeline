@@ -82,6 +82,10 @@ def _ago(value) -> str:
     return f"{s}s trước" if s < 90 else f"{s // 60} phút trước" if s < 5400 else f"{s // 3600} giờ trước" if s < 172800 else _ts(value)
 
 
+def _cap(text: str) -> str:
+    return text[:1].upper() + text[1:]
+
+
 def _slug(text: str) -> str:
     return re.sub(r"[^\w.-]+", "_", text)[:60] or "x"
 
@@ -105,7 +109,7 @@ def create_app(config_path: Path) -> Starlette:
                                  secs=lambda s: f"{s:.0f}s" if s is not None else "")
     templates.env.globals.update(STATE_LABELS=STATE_LABELS, STATE_GROUP=STATE_GROUP, ROLE_LABELS=ROLE_LABELS,
                                  SOURCE_TYPES=SOURCE_TYPES, QC_LABELS=qc_module.LABELS, LINE_FLAGS=qc_module.LINE_FLAGS,
-                                 version=__version__, allowed=allowed, LANGUAGES=languages.LANGUAGES, ACTIONS=ACTIONS)
+                                 version=__version__, allowed=allowed, VERSIONS=languages.VERSIONS, ORIGINAL=languages.ORIGINAL, ACTIONS=ACTIONS)
 
     def cutting(video_id: str) -> bool:
         """Its files are being read right now, so they must not be replaced or removed."""
@@ -118,6 +122,7 @@ def create_app(config_path: Path) -> Starlette:
         return text if not unpriced else f"{text} + {unpriced} lần gọi chưa có giá" if usd else f"{unpriced} lần gọi chưa có giá"
 
     templates.env.filters["money"] = money
+    templates.env.filters["cap"] = _cap
 
     # --- request helpers
     def user_of(request: Request) -> dict | None:
@@ -312,7 +317,7 @@ def create_app(config_path: Path) -> Starlette:
                  for x in family(v) for r in db().usage(x["id"])]
         return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
                       publishable=publishing.items(db(), v) if v["state"] == "READY" else [], publish_mode=options.of(cfg, db(), v["target"])["publish"], channels=youtube.channels(cfg.library),
-                      channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults=cfg.youtube, qc=qc, report=report, events=db().events(v["id"], 200),
+                      channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults={**cfg.youtube, "synthetic": publishing.synthetic_default(cfg, v)}, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
 
     @guard("viewer")
@@ -385,6 +390,8 @@ def create_app(config_path: Path) -> Starlette:
         v = video_or_404(request.query_params.get("id", ""))
         if v is None or not v["out_dir"] or not (Path(v["out_dir"]) / "work" / "segments.json").exists():
             return render(request, "error.html", 404, message="Video này chưa có bản lồng tiếng để duyệt.")
+        if v["target"] == languages.ORIGINAL:  # no translation or voices to correct
+            return RedirectResponse(f"/video?id={quote(v['id'], safe='')}", status_code=303)
         out = Path(v["out_dir"])
         data = await run_in_threadpool(review_edit.load, out)
         report = data["report"]
@@ -399,6 +406,8 @@ def create_app(config_path: Path) -> Starlette:
         v = video_or_404(str(body.get("id", "")))
         if v is None:
             return JSONResponse({"error": "Không có video này."}, status_code=404)
+        if v["target"] == languages.ORIGINAL:
+            return JSONResponse({"error": "Video gốc giữ nguyên, không có bản dịch để sửa."}, status_code=409)
         if v["state"] not in EDITABLE:
             return JSONResponse({"error": f"Không sửa được khi video đang “{STATE_LABELS[v['state']]}”."}, status_code=409)
         if body.get("then") == "rerender" and cutting(v["id"]):
@@ -615,7 +624,7 @@ def create_app(config_path: Path) -> Starlette:
             return RedirectResponse(f"/video?id={quote(v['id'], safe='')}", status_code=303)
         store.log(new, "human", "info", f"Tạo từ {v['id']}" + (" (xác nhận được phép)" if confirmed else ""),
                   username=request.state.user["username"])
-        flash(request, "Đã đưa vào hàng đợi lồng tiếng.")
+        flash(request, "Đã đưa vào hàng đợi.")
         return RedirectResponse(f"/video?id={quote(new, safe='')}", status_code=303)
 
     @guard("reviewer")
@@ -711,9 +720,9 @@ def create_app(config_path: Path) -> Starlette:
     async def settings(request: Request):
         chosen = options.load(cfg, db())
         rows = []
-        for code, lang in languages.LANGUAGES.items():
+        for code, label in languages.VERSIONS.items():
             channel = publishing.channel_for(cfg.library, code)
-            rows.append({"code": code, "label": lang.label.replace("tiếng", "Tiếng"), "main": code == languages.MAIN,
+            rows.append({"code": code, "label": _cap(label), "original": code == languages.ORIGINAL, "main": code == languages.MAIN,
                          "channel": channel["title"] if channel else None, **chosen["languages"][code]})
         made = [r for r in rows if r["make"]]
         if draft := request.session.pop("settings_draft", None):  # refused: show again what was filled in
@@ -727,7 +736,7 @@ def create_app(config_path: Path) -> Starlette:
         form = await request.form()
         reset = form.get("action") == "reset"
         wanted = {"languages": {x: {"make": form.get(f"make_{x}") == "yes", "shorts": str(form.get(f"shorts_{x}", ""))[:5],
-                                    "publish": str(form.get(f"publish_{x}", ""))[:10]} for x in languages.LANGUAGES},
+                                    "publish": str(form.get(f"publish_{x}", ""))[:10]} for x in languages.VERSIONS},
                   "privacy": str(form.get("privacy", ""))[:10], "kids": {"yes": True, "no": False}.get(str(form.get("kids", "")))}
         try:
             options.save(db(), None if reset else wanted)
@@ -736,7 +745,7 @@ def create_app(config_path: Path) -> Starlette:
             flash(request, f"Chưa lưu: {exc}", "error")
         else:
             now = "theo pipeline.toml" if reset else "; ".join(
-                f"{languages.get(x).label}: {'tạo' if o['make'] else 'không tạo'}, {o['shorts']} Short, {options.PUBLISH[o['publish']].lower()}"
+                f"{languages.VERSIONS[x]}: {'tạo' if o['make'] else 'không tạo'}, {o['shorts']} Short, {options.PUBLISH[o['publish']].lower()}"
                 for x, o in options.load(cfg, db())["languages"].items())
             db().log(None, "human", "info", f"Đổi cài đặt đầu ra: {now}", username=request.state.user["username"])
             flash(request, "Đã lưu.")
@@ -886,7 +895,7 @@ def create_app(config_path: Path) -> Starlette:
                 await run_in_threadpool(youtube.disconnect, cfg.library, str(form["disconnect"]))
                 flash(request, "Đã ngắt kết nối kênh.")
             else:
-                youtube.assign(cfg.library, {x: str(form.get(f"lang_{x}", "")) for x in languages.LANGUAGES})
+                youtube.assign(cfg.library, {x: str(form.get(f"lang_{x}", "")) for x in languages.VERSIONS})
                 flash(request, "Đã lưu kênh cho từng ngôn ngữ.")
         except VietdubError as exc:
             flash(request, str(exc), "error")

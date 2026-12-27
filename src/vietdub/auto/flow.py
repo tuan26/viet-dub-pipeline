@@ -22,8 +22,10 @@ def stages(cfg: Config, store: Store) -> list[dict]:
     unverified = [s["name"] for s in sources if s["rights"] != "verified"]
     d, sh, chosen = cfg.dubbing, cfg.shorts, options.load(cfg, store)
     made = {code: o for code, o in chosen["languages"].items() if o["make"]}
-    names = [languages.get(x).label for x in made if x != languages.MAIN]
-    cuts = [f"{languages.get(x).label} {o['shorts']}" for x, o in made.items() if o["shorts"]]
+    label = languages.VERSIONS
+    names = [label[x] for x in made if x not in (languages.MAIN, languages.ORIGINAL)]
+    kept = " Giữ thêm video gốc với giọng thật." if languages.ORIGINAL in made else ""
+    cuts = [f"{label[x]} {o['shorts']}" for x, o in made.items() if o["shorts"]]
 
     def count(rows: list[dict], *states: str) -> int:
         return sum(v["state"] in states for v in rows)
@@ -57,9 +59,9 @@ def stages(cfg: Config, store: Store) -> list[dict]:
         stage("Lồng tiếng Việt", "Nhận dạng lời thoại, dịch, đọc, ghép tiếng. Xong có video dài và phụ đề.", "auto" if ai else "missing", ai_todo,
               count(main, "DOWNLOADED", "DUBBING"), paid=[("translate", False), ("shorten", False), ("title", False)]),
         stage("Kiểm tra chất lượng", "Máy soát câu sót, câu bị cắt, âm lượng.", "auto", "", count(videos, "DUBBED", "CHECKING")),
-        stage("Bản ngôn ngữ khác", f"Tạo thêm bản {', '.join(names)}." if names else "Chỉ có bản tiếng Việt.",
-              "off" if not names else "auto" if ai else "missing",
-              ai_todo if names else "Chọn ngôn ngữ ở trang Cài đặt.", count(other, "DOWNLOADED", "DUBBING"),
+        stage("Bản ngôn ngữ khác", (f"Tạo thêm bản {', '.join(names)}." if names else "Chỉ lồng tiếng Việt.") + kept,
+              ("auto" if kept else "off") if not names else "auto" if ai else "missing",
+              ai_todo if names else "" if kept else "Chọn ngôn ngữ ở trang Cài đặt.", count(other, "DOWNLOADED", "DUBBING"),
               paid=[("translate", True), ("shorten", True), ("title", True)]),
         stage("Cắt Short có chọn lọc", f"Từ mỗi video dài, chọn những đoạn hay nhất{' (tối đa: ' + ', '.join(cuts) + ')' if cuts else ''}, mỗi đoạn {sh['min_seconds']:.0f}–{sh['max_seconds']:.0f} "
               "giây. Video dài vẫn giữ nguyên.", "auto" if cuts else "off", "" if cuts else "Đặt số Short ở trang Cài đặt.",
@@ -68,8 +70,8 @@ def stages(cfg: Config, store: Store) -> list[dict]:
               "/videos?group=review")]
     channels = youtube.channels(cfg.library)
     wanted = [x for x, o in made.items() if o["publish"] == "auto"]
-    by_hand = [languages.get(x).label for x, o in made.items() if o["publish"] == "manual"]
-    lacking = [languages.get(x).label for x in wanted if not any(x in c["languages"] for c in channels)]
+    by_hand = [label[x] for x, o in made.items() if o["publish"] == "manual"]
+    lacking = [label[x] for x in wanted if not any(x in c["languages"] for c in channels)]
     if not youtube.configured():
         mode, todo = "missing", "Tạo ứng dụng Google và đặt YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET (docs/INSTALL.md)."
     elif not channels:
@@ -81,6 +83,6 @@ def stages(cfg: Config, store: Store) -> list[dict]:
     else:
         mode, todo = "auto", f"Chưa có kênh cho {', '.join(lacking)}." if lacking else ""
     rows.append(stage("Đăng YouTube", "Đăng cả video dài và Short của bản đã duyệt" + (
-        f", chế độ {youtube.PRIVACY[chosen['privacy']].lower()}: {', '.join(languages.get(x).label for x in wanted)}." if wanted else "."), mode, todo,
+        f", chế độ {youtube.PRIVACY[chosen['privacy']].lower()}: {', '.join(label[x] for x in wanted)}." if wanted else "."), mode, todo,
         sum(u["state"] in ("QUEUED", "RUNNING") for u in store.uploads()), "/publish"))
     return rows

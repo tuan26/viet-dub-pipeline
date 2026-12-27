@@ -97,6 +97,21 @@ def assemble(clips: list[tuple[Placement, Path]], total_duration: float, out: Pa
         w.writeframes(track.tobytes())
 
 
+def to_mp4(video: Path, out: Path) -> None:
+    """The same picture and sound as an MP4, encoded again only when they cannot be copied."""
+    part = out.with_name(out.stem + ".part.mp4")
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(video), "-map", "0:v:0", "-map", "0:a:0?"]
+    end = ["-movflags", "+faststart", str(part)]
+    try:
+        try:
+            _run([*cmd, "-c", "copy", *end])
+        except VietdubError:
+            _run([*cmd, "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", *end])
+        part.replace(out)
+    finally:
+        part.unlink(missing_ok=True)
+
+
 def mux(video: Path, bed: Path | None, dub: Path, out: Path, bed_volume: float) -> None:
     """Replace the video's audio with bed (background or ducked original) + dub."""
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(video)]

@@ -37,19 +37,22 @@ class Rights:
     def to_dict(self) -> dict:
         return asdict(self)
 
-    def credits(self, language: str = "vi", cut: bool = False) -> str:
-        """Text for the description of a published video, in that video's language."""
+    def credits(self, language: str = "vi", cut: bool = False, kept: bool = False) -> str:
+        """Text for the description of a published video, in that video's language, or English when
+        there is no text for it. ``kept``: published as it was, neither dubbed nor cut."""
         if self.created:
             return f"{self.attribution}\n\n{_CREATED[language]}\n"
-        if language in _CREDITS:
-            source, license, author, dubbed, clipped = _CREDITS[language]
+        if language != "vi":
+            source, license, author, dubbed, clipped = _CREDITS.get(language, _CREDITS["en"])
             lines = [f"{source}: {self.source}", f"{license}: {self.license}"]
             if self.attribution:
                 lines.append(f"{author}: {self.attribution}")
-            return "\n".join(lines + [clipped if cut else dubbed]) + "\n"
+            return "\n".join(lines + ([] if kept else [clipped if cut else dubbed])) + "\n"
         lines = [f"Nguồn: {self.source}", f"Giấy phép: {self.license} ({ALLOWED[self.license]})"]
         if self.attribution:
             lines.append(f"Tác giả gốc: {self.attribution}")
+        if kept:
+            return "\n".join(lines) + "\n"
         lines.append("Đây là đoạn cắt từ video gốc, đã được chỉnh sửa." if cut else
                      "Bản lồng tiếng Việt được tạo tự động bằng vietdub; nội dung đã được chỉnh sửa so với bản gốc.")
         return "\n".join(lines) + "\n"
