@@ -99,6 +99,8 @@ def line_flags(segments: list[dict], report: dict) -> dict[int, list[str]]:
     speed = {int(k): v for k, v in (report.get("line_speed") or {}).items()}
     target = report.get("language") or "vi"
     flags: dict[int, list[str]] = {}
+    if target == languages.ORIGINAL:
+        return flags  # nothing was translated or read
     for s in segments:
         own, text, tr = [], s.get("text", ""), s.get("translation", "")
         if s["index"] in untranslated or languages.foreign(tr, target):
@@ -151,7 +153,8 @@ def check(out_dir: Path, limits: dict) -> dict:
     # audio level
     mean, peak = _volume(video) if video.exists() else (None, None)
     checks.append(_check("am_luong", mean is not None and mean >= limits["min_mean_volume_db"], mean, limits["min_mean_volume_db"], "âm lượng trung bình (dB)"))
-    checks.append(_check("khong_vo_tieng", peak is not None and peak < -0.1, peak, -0.1, "đỉnh âm lượng (dB); sát 0 là vỡ tiếng"))
+    kept = report.get("language") == languages.ORIGINAL  # its sound is the source's own, often loud on purpose
+    checks.append(_check("khong_vo_tieng", kept or peak is not None and peak < -0.1, peak, -0.1, "đỉnh âm lượng (dB); sát 0 là vỡ tiếng"))
 
     # dialogue
     lines = len(spoken)

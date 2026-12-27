@@ -11,10 +11,11 @@
 {% if v.error %}<div class="flash error">{{ v.error }}{% if v.attempts %} (đã thử {{ v.attempts }} lần{% if v.next_attempt_at and v.next_attempt_at > 0 and v.state not in ('FAILED',) %}, lần tới: {{ v.next_attempt_at|ts }}{% endif %}){% endif %}</div>{% endif %}
 
 <div class="toolbar">
-  {% if v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY', 'REJECTED') %}<a class="button primary" href="/review?id={{ v.id|urlencode }}">Mở trang duyệt</a>{% endif %}
+  {% if v.target == ORIGINAL %}{% if has_output %}<a class="button primary" href="/media?id={{ v.id|urlencode }}&kind=dubbed" target="_blank">Xem video</a>{% endif %}
+  {% elif v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY', 'REJECTED') %}<a class="button primary" href="/review?id={{ v.id|urlencode }}">Mở trang duyệt</a>{% endif %}
   {% if has_output %}<a class="button" href="/media?id={{ v.id|urlencode }}&kind=dubbed&download=1">Tải MP4</a>
   <a class="button" href="/media?id={{ v.id|urlencode }}&kind=srt&download=1">Tải phụ đề</a>{% endif %}
-  {{ action(v, 'retry', csrf, user) }} {{ action(v, 'redo', csrf, user) }} {{ action(v, 'recheck', csrf, user) }}
+  {{ action(v, 'retry', csrf, user) }} {% if v.target != ORIGINAL %}{{ action(v, 'redo', csrf, user) }}{% endif %} {{ action(v, 'recheck', csrf, user) }}
   {% if v.paused %}{{ action(v, 'resume', csrf, user) }}{% else %}{{ action(v, 'pause', csrf, user) }}{% endif %}
   {{ action(v, 'deny', csrf, user, 'danger') }}
 </div>
@@ -35,8 +36,8 @@
   <p>{% if versions[0].original %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=original" target="_blank">Video gốc</a>{% endif %}
     {% if versions[0].source_srt %}<a class="button" href="/media?id={{ versions[0].id|urlencode }}&kind=source_srt&download=1">Phụ đề lời gốc</a>{% endif %}</p>
   <table><tr><th>Bản</th><th>Trạng thái</th><th>Video dài</th><th>Short</th><th></th></tr>
-  {% for code, lang in LANGUAGES.items() %}{% set made = versions|selectattr('target', 'equalto', code)|first %}<tr>
-    <td>{{ lang.label|replace('tiếng', 'Tiếng') }}</td>
+  {% for code, label in VERSIONS.items() if code != ORIGINAL or v.source != 'created' %}{% set made = versions|selectattr('target', 'equalto', code)|first %}<tr>
+    <td>{{ label|cap }}</td>
     {% if made %}{% set base = '/media?id=' ~ (made.id|urlencode) ~ '&kind=' %}
     <td>{{ badge(made.state) }}</td>
     <td class="actions">{% if made.dubbed %}<a class="button" href="{{ base }}dubbed&download=1">MP4</a> <a class="button" href="{{ base }}srt&download=1">Phụ đề</a> <a class="button" href="{{ base }}credits&download=1">Ghi công</a>{% else %}<span class="muted">chưa xong</span>{% endif %}</td>
@@ -45,7 +46,7 @@
     {% else %}<td><span class="muted">chưa có</span></td><td></td><td></td>
     <td class="actions">{% if not v.parent and v.state in ('QC_PASS', 'NEEDS_REVIEW', 'READY') and allowed(user.role, 'reviewer') %}
       <form method="post" action="/video/version" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}"><input type="hidden" name="target" value="{{ code }}">
-      {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm {{ lang.label }}</label>{% endif %}
+      {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm {{ label }}</label>{% endif %}
       <button>Tạo bản này</button></form>{% endif %}</td>{% endif %}</tr>{% endfor %}</table>
   <p class="muted small">Bản chưa duyệt là bản nháp: hãy xem lại trước khi đăng.</p>
 </section>
@@ -55,7 +56,7 @@
   <h2>Tiền AI từng công đoạn</h2>
   {% if spent %}
   <table><tr><th>Bản</th><th>Công đoạn</th><th>Dịch vụ</th><th>Số lần gọi</th><th>Token vào / ra</th><th>Tiền</th></tr>
-  {% for r in spent %}<tr><td>{{ LANGUAGES[r.target].label|replace('tiếng', 'Tiếng') }}</td><td>{{ r.label }}</td><td>{{ AI.get(r.service, r.service) }} <span class="muted">{{ r.model }}</span></td>
+  {% for r in spent %}<tr><td>{{ VERSIONS[r.target]|cap }}</td><td>{{ r.label }}</td><td>{{ AI.get(r.service, r.service) }} <span class="muted">{{ r.model }}</span></td>
     <td>{{ r.calls }}</td><td>{{ r.tokens_in }} / {{ r.tokens_out }}</td><td>{{ r.cost|money(r.unpriced) }}</td></tr>{% endfor %}
   <tr><td colspan="5"><b>Tổng</b></td><td><b>{{ spent|sum(attribute='cost')|money(spent|sum(attribute='unpriced')) }}</b></td></tr></table>
   {% else %}<p class="muted">Chưa có lần gọi AI nào được ghi lại{% if report %} (phần làm trước khi cập nhật bản này không có số liệu){% endif %}.</p>{% endif %}
@@ -109,7 +110,7 @@
   {% if v.state in ('QC_PASS', 'NEEDS_REVIEW') %}
   <form method="post" action="/video/action" class="stack">
     <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}"><input type="hidden" name="action" value="approve">
-    <label>Ghi chú duyệt (bắt buộc) <input name="note" required placeholder="Đã xem toàn bộ, bản dịch và giọng ổn"></label>
+    <label>Ghi chú duyệt (bắt buộc) <input name="note" required placeholder="{{ 'Đã xem toàn bộ, video của tôi' if v.target == ORIGINAL else 'Đã xem toàn bộ, bản dịch và giọng ổn' }}"></label>
     {% if qc and qc.critical %}<label class="check"><input type="checkbox" name="override" value="1"> Tôi đã kiểm tra các lỗi nghiêm trọng ở trên và vẫn duyệt</label>{% endif %}
     <button class="primary">Duyệt bản cuối</button>
   </form>{% endif %}

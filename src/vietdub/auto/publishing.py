@@ -8,7 +8,7 @@ from pathlib import Path
 from .. import languages, shorts, youtube, usage
 from ..models import Segment, TransientError, VietdubError
 from ..rights import CREATED, check_rights
-from . import options
+from . import options, versions
 from .config import Config
 from .store import Store
 
@@ -27,6 +27,8 @@ def write_title(cfg: Config, store: Store, video: dict) -> None:
         return
     main = store.get(video["parent"]) if video["parent"] else video
     target = video["target"] or languages.MAIN
+    if target == languages.ORIGINAL:
+        return  # it keeps the title it came with
     if (d["lang"] or _language(main["language"] or "")) == target:
         return  # the original title is in this language already
     line = Segment(1, 0.0, 5.0, main["title"] or "")
@@ -68,6 +70,11 @@ def items(store: Store, video: dict) -> list[dict]:
     return rows
 
 
+def synthetic_default(cfg: Config, video: dict) -> bool:
+    """Whether to declare AI content: an original has no synthetic voice of ours."""
+    return bool(cfg.youtube["synthetic"]) and video["target"] != languages.ORIGINAL
+
+
 def channel_for(library: Path, target: str | None) -> dict | None:
     return next((c for c in youtube.channels(library) if (target or languages.MAIN) in c["languages"]), None)
 
@@ -79,7 +86,7 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
     if video["state"] != "READY":
         raise VietdubError("Chỉ đăng được bản đã duyệt.")
     if options.of(cfg, store, video["target"])["publish"] == "no":
-        raise VietdubError(f"Bản {languages.get(video['target'] or languages.MAIN).label} đang đặt là không đăng. Đổi ở trang Cài đặt.")
+        raise VietdubError(f"Bản {languages.VERSIONS[video['target'] or languages.MAIN]} đang đặt là không đăng. Đổi ở trang Cài đặt.")
     if video["license"] == "licensed" and not permitted:
         raise VietdubError("Video dùng theo văn bản cho phép: cần xác nhận văn bản đó bao gồm việc phát hành trên YouTube.")
     if privacy not in youtube.PRIVACY:
@@ -100,7 +107,7 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
     rights = check_rights(video["license"], video["page_url"] if web else video["attribution"] or video["title"] or video["id"], video["attribution"])
     rights.created = video["source"] == CREATED
     synthetic = synthetic or rights.created
-    language, rows = video["target"] or languages.MAIN, []
+    language, kept, rows = versions.spoken(video), video["target"] == languages.ORIGINAL, []
     for kind, title in wanted.items():
         row = have[kind]
         title = clean_title(title) or row["title"]
@@ -110,9 +117,9 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
             raise VietdubError(f"“{title}” đang nằm trong hàng đợi đăng.")
         if row["done"] and not again:
             raise VietdubError(f"“{title}” đã được đăng. Đánh dấu “Đăng lại” nếu vẫn muốn đăng thêm bản nữa.")
-        credits = rights.credits(language, cut=kind != LONG).replace("<", "").replace(">", "")
+        credits = rights.credits(language, cut=kind != LONG, kept=kept and kind == LONG).replace("<", "").replace(">", "")
         if video["license"] == "owned" and not rights.created:
-            credits = credits.strip().splitlines()[-1]  # nobody else to credit: only say that it was dubbed or cut
+            credits = "" if kept and kind == LONG else credits.strip().splitlines()[-1]  # nobody else to credit: only say that it was dubbed or cut
         description = (intro.strip().replace("<", "").replace(">", "") + "\n\n" + credits).strip()
         if len(description.encode()) > 5000:
             raise VietdubError("Mô tả quá dài (tối đa 5000 byte, tính cả phần ghi công).")
@@ -120,8 +127,9 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
         status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": made_for_kids, "containsSyntheticMedia": synthetic}
         if publish_at is not None:
             status["publishAt"] = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(publish_at))
-        snippet = {"title": title, "description": description, "tags": tag_list, "categoryId": str(cfg.youtube["category"]),
-                   "defaultLanguage": language, "defaultAudioLanguage": language}
+        snippet = {"title": title, "description": description, "tags": tag_list, "categoryId": str(cfg.youtube["category"])}
+        if language:
+            snippet |= {"defaultLanguage": language, "defaultAudioLanguage": language}
         rows.append({"video_id": video["id"], "kind": kind, "channel": channel_id, "file": str(row["file"]), "file_mtime": stat.st_mtime,
                      "file_bytes": stat.st_size, "body": json.dumps({"snippet": snippet, "status": status}, ensure_ascii=False),
                      "username": username})
@@ -140,7 +148,7 @@ def after_approval(cfg: Config, store: Store, video_id: str, username: str | Non
     try:
         channel = channel_for(cfg.library, video["target"])
         if not channel:
-            raise VietdubError(f"chưa có kênh cho {languages.get(video['target'] or languages.MAIN).label}")
+            raise VietdubError(f"chưa có kênh cho {languages.VERSIONS[video['target'] or languages.MAIN]}")
         if video["license"] == "licensed":
             raise VietdubError("video dùng theo văn bản cho phép cần xác nhận bằng tay")
         wanted = {r["kind"]: r["title"] for r in items(store, video)
@@ -148,7 +156,7 @@ def after_approval(cfg: Config, store: Store, video_id: str, username: str | Non
         if not wanted:
             raise VietdubError("mọi file đã được đăng hoặc đang chờ đăng")
         n = queue(cfg, store, video, wanted, channel["id"], privacy=chosen["privacy"], made_for_kids=chosen["kids"],
-                  synthetic=cfg.youtube["synthetic"], username=username)
+                  synthetic=synthetic_default(cfg, video), username=username)
         return f"Đã xếp hàng đăng {n} video lên kênh {channel['title']} ({youtube.PRIVACY[chosen['privacy']].lower()})."
     except VietdubError as exc:
         message = f"Không tự đăng YouTube: {exc}"

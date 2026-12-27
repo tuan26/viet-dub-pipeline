@@ -195,6 +195,10 @@ Trang **Cài đặt** trên dashboard có một dòng cho mỗi ngôn ngữ: có
 sau khi duyệt. Lưu là có tác dụng ngay và được dùng thay cho `extra_languages`, `[shorts] auto`, `count` và `[youtube] auto`, `privacy`,
 `made_for_kids` trong `pipeline.toml`.
 
+Dòng **Video gốc** giữ nguyên video và giọng thật, không lồng tiếng: vẫn cắt được Short có phụ đề, duyệt và đăng như các bản khác.
+Mặc định tắt. Bản này được làm sau khi bản tiếng Việt xong, vì dùng lại lời thoại đã nhận dạng. Muốn đăng thì chọn kênh cho
+"Video gốc" ở trang Phát hành.
+
 ## Xem quy trình và tiền AI
 
 Trang **Quy trình** trên dashboard cho biết bước nào đã tự động, bước nào chờ bạn, còn thiếu gì, và tiền AI 30 ngày qua của từng bước.

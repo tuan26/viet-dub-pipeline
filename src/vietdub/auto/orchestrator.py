@@ -21,7 +21,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
-from .. import media
+from .. import languages, media
 from .. import shorts as shorts_module
 from ..ingest import fetch as ingest_fetch
 from ..ingest import net
@@ -119,6 +119,10 @@ def download(cfg: Config, store: Store, video: dict) -> dict:
 def dub(cfg: Config, store: Store, video: dict) -> dict:
     from .. import cli, pipeline
 
+    if video["target"] == languages.ORIGINAL:  # nothing to dub, so no daily minutes are used
+        out_dir = cfg.library / "dubbed" / f"{_item(store.get(video['parent'])).slug()}.{languages.ORIGINAL}"
+        versions.keep_original(cfg, store, video, out_dir, rights_of(video))
+        return {"state": "DUBBED", "out_dir": str(out_dir)}
     limits = cfg.limits
     ram = _free_ram_gb()
     if ram is not None and ram < limits["min_free_ram_gb"]:
@@ -188,7 +192,7 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
     # the confirmation for a written permission was required when the job was queued
     return len(shorts_module.make(out / report["output"], lines, out / "shorts",
                                   rights_of(video), {**cfg.shorts, "count": count}, chat,
-                                  cut_confirmed=True, log=progress, target=video["target"] or "vi"))
+                                  cut_confirmed=True, log=progress, target=versions.spoken(video)))
 
 
 @dataclass

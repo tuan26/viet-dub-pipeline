@@ -22,6 +22,8 @@ LANGUAGES = {
     "ja": Language("ja", "tiếng Nhật", "ja-JP-NanamiNeural", "ja-JP-KeitaNeural", "こんにちは、これは音声サンプルです。"),
 }
 MAIN = "vi"
+ORIGINAL = "orig"  # a version too, but nothing is dubbed: the source video with its own voices
+VERSIONS = {ORIGINAL: "video gốc", **{code: lang.label for code, lang in LANGUAGES.items()}}
 
 _CJK = re.compile(r"[\u4e00-\u9fff\u3040-\u30ff\uac00-\ud7af]")
 _KANA = re.compile(r"[\u3040-\u30ff]")
@@ -38,8 +40,8 @@ def get(code: str) -> Language:
 
 
 def size(text: str, code: str) -> int:
-    """How long a line is: words, or characters for Japanese, which has no spaces."""
-    return sum(c.isalnum() for c in text) if code == "ja" else len(text.split())
+    """How long a line is: words, or characters for Japanese and Chinese, which have no spaces."""
+    return sum(c.isalnum() for c in text) if code in ("ja", "zh") else len(text.split())
 
 
 def foreign(text: str, code: str) -> bool:

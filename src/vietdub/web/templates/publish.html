@@ -3,15 +3,15 @@
 {% block head %}{% if uploads|selectattr('state', 'in', ('QUEUED', 'RUNNING'))|list %}<meta http-equiv="refresh" content="15">{% endif %}{% endblock %}
 {% block content %}
 <h1>Phát hành lên YouTube</h1>
-<p class="muted">Chỉ bản đã duyệt mới được đăng. {% for code, o in options.languages.items() if o.make %}{{ LANGUAGES[code].label|replace('tiếng', 'Tiếng') }}: <b>{{ {'no': 'không đăng', 'manual': 'đăng khi bạn bấm', 'auto': 'tự đăng sau khi duyệt'}[o.publish] }}</b>. {% endfor %}<a href="/settings">Đổi cài đặt</a></p>
+<p class="muted">Chỉ bản đã duyệt mới được đăng. {% for code, o in options.languages.items() if o.make %}{{ VERSIONS[code]|cap }}: <b>{{ {'no': 'không đăng', 'manual': 'đăng khi bạn bấm', 'auto': 'tự đăng sau khi duyệt'}[o.publish] }}</b>. {% endfor %}<a href="/settings">Đổi cài đặt</a></p>
 {% if not configured %}<div class="flash error">Máy chủ chưa có biến môi trường <code>YOUTUBE_CLIENT_ID</code> và <code>YOUTUBE_CLIENT_SECRET</code>. Cách tạo: docs/INSTALL.md.</div>{% endif %}
 <section class="card">
   <h2>Kênh đã kết nối</h2>
   {% if channels %}
   <form method="post" action="/youtube/channels">
     <input type="hidden" name="csrf" value="{{ csrf }}">
-    <table><tr><th>Ngôn ngữ</th><th>Đăng lên kênh</th></tr>
-    {% for code, lang in LANGUAGES.items() %}<tr><td>{{ lang.label|replace('tiếng', 'Tiếng') }}</td><td><select name="lang_{{ code }}" {{ 'disabled' if not allowed(user.role, 'admin') }}>
+    <table><tr><th>Bản</th><th>Đăng lên kênh</th></tr>
+    {% for code, label in VERSIONS.items() %}<tr><td>{{ label|cap }}</td><td><select name="lang_{{ code }}" {{ 'disabled' if not allowed(user.role, 'admin') }}>
       <option value="">— không đăng —</option>{% for c in channels %}<option value="{{ c.id }}" {{ 'selected' if code in c.languages }}>{{ c.title }}</option>{% endfor %}</select></td></tr>{% endfor %}</table>
     {% if allowed(user.role, 'admin') %}<p><button class="primary">Lưu</button>
     {% for c in channels %}<button name="disconnect" value="{{ c.id }}" class="danger">Ngắt kết nối {{ c.title }}</button> {% endfor %}</p>{% endif %}

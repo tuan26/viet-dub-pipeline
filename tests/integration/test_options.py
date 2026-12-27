@@ -11,7 +11,7 @@ from vietdub.models import VietdubError
 from test_create import setup, world  # noqa: F401
 from test_web import add_user, client, login, pytestmark, setup_admin  # noqa: F401
 
-BASE = {"make_en": "yes", "make_ja": "no", "shorts_vi": "2", "shorts_en": "0", "shorts_ja": "0", "publish_vi": "auto", "publish_en": "no",
+BASE = {"make_orig": "no", "shorts_orig": "0", "publish_orig": "no", "make_en": "yes", "make_ja": "no", "shorts_vi": "2", "shorts_en": "0", "shorts_ja": "0", "publish_vi": "auto", "publish_en": "no",
         "publish_ja": "no", "privacy": "private", "kids": "no", "action": "save"}
 
 

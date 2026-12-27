@@ -77,9 +77,9 @@ def build_parser() -> argparse.ArgumentParser:
     ash = asub.add_parser("shorts", parents=[cfg], help="Đưa video đã lồng tiếng vào hàng đợi cắt Short")
     ash.add_argument("ids", nargs="+")
     ash.add_argument("--cut-permitted", action="store_true", help="Văn bản cho phép bao gồm cắt ngắn (giấy phép licensed)")
-    avr = asub.add_parser("version", parents=[cfg], help="Tạo bản ngôn ngữ khác từ video đã lồng tiếng Việt")
+    avr = asub.add_parser("version", parents=[cfg], help="Tạo bản ngôn ngữ khác hoặc bản gốc từ video đã lồng tiếng Việt")
     avr.add_argument("id")
-    avr.add_argument("targets", nargs="+", choices=["en", "ja"])
+    avr.add_argument("targets", nargs="+", choices=["en", "ja", "orig"], help="orig: giữ nguyên video gốc, không lồng tiếng")
     avr.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm ngôn ngữ này (giấy phép licensed)")
     apu = asub.add_parser("publish", parents=[cfg], help="Đăng bản đã duyệt (video dài và Short) lên kênh YouTube đã kết nối")
     apu.add_argument("ids", nargs="+")
@@ -465,7 +465,7 @@ def _auto(args: argparse.Namespace) -> int:
             wanted = {r["kind"]: r["title"] for r in publishing.items(store, video)
                       if not r["done"] and (not args.only or (r["kind"] == "long") == (args.only == "long"))}
             n = publishing.queue(cfg, store, video, wanted, channel["id"], privacy=args.privacy, made_for_kids=args.kids,
-                                 synthetic=cfg.youtube["synthetic"], permitted=args.permitted)
+                                 synthetic=publishing.synthetic_default(cfg, video), permitted=args.permitted)
             print(f"{video_id} → {n} video chờ đăng lên {channel['title']}")
         return 0
     if args.action == "shorts":
