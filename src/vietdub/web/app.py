@@ -284,6 +284,7 @@ def create_app(config_path: Path) -> Starlette:
         for v in rows:
             v["qc_summary"] = json.loads(v["qc"]) if v["qc"] else {}
         return render(request, "videos.html", videos=rows, state=state, q=q, source=source, group=group,
+                      minutes=cfg.create["minutes"], lengths=sorted({1, 2, 3, 4, 6, 8, 10, 15, cfg.create["minutes"]}),
                       sources=[s["name"] for s in db().source_rows()])
 
     def family(v: dict) -> list[dict]:
@@ -632,13 +633,17 @@ def create_app(config_path: Path) -> Starlette:
         form = await request.form()
         topic = str(form.get("topic", "")).strip()
         try:
-            vid = creating.add(cfg, db(), topic)
+            try:
+                minutes = float(form["minutes"]) if form.get("minutes") else None
+            except ValueError:
+                raise VietdubError("Thời lượng phải là số phút.") from None
+            vid = creating.add(cfg, db(), topic, minutes)
             if not vid:
                 raise VietdubError("Có người khác vừa tạo video; hãy bấm lại.")
         except VietdubError as exc:
             flash(request, str(exc), "error")
             return RedirectResponse("/videos", status_code=303)
-        db().log(vid, "human", "info", f"Yêu cầu tạo video: {topic or 'AI tự chọn chủ đề'}", username=request.state.user["username"])
+        db().log(vid, "human", "info", f"Yêu cầu tạo video khoảng {minutes or cfg.create['minutes']:g} phút: {topic or 'AI tự chọn chủ đề'}", username=request.state.user["username"])
         flash(request, "Đã xếp hàng. Worker sẽ chọn chủ đề, viết kịch bản và dựng video.")
         return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
 

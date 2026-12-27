@@ -13,6 +13,7 @@
 </form>
 {% if allowed(user.role, 'reviewer') %}<form class="filters" method="post" action="/video/create">
   <input type="hidden" name="csrf" value="{{ csrf }}"><input name="topic" maxlength="100" placeholder="Chủ đề (trống: AI tự chọn)" aria-label="Chủ đề video tự tạo">
+  <select name="minutes" aria-label="Thời lượng video tự tạo">{% for m in lengths %}<option value="{{ m }}" {{ 'selected' if m == minutes }}>Khoảng {{ '%g' % m }} phút</option>{% endfor %}</select>
   <button>Tự tạo video</button>
 </form>{% endif %}
 <table>
