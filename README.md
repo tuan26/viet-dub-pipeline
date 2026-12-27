@@ -184,8 +184,10 @@ dựng thành video có giọng đọc, rồi đi tiếp chuỗi ở trên: bả
 **Tự tạo video** ở trang Video, hoặc:
 
 ```bash
-vietdub auto create --topic "Vì sao núi lửa phun trào"
+vietdub auto create --topic "Vì sao núi lửa phun trào" --minutes 6
 ```
+
+Thời lượng chọn cạnh nút, từ 1 đến 15 phút. Video tự tạo theo lịch dùng `minutes` trong `[create]`, mặc định 4 phút.
 
 Máy loại câu có con số không nằm trong bài tham khảo, nhưng không kiểm chứng được mọi ý: hãy xem lại nội dung trước khi duyệt.
 

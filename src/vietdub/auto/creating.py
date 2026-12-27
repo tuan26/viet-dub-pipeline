@@ -20,12 +20,16 @@ def _ready(cfg: Config) -> None:
         raise VietdubError("Cần AI viết kịch bản: đặt translator trong [dubbing] là auto, hoặc tên một dịch vụ.")
 
 
-def add(cfg: Config, store: Store, topic: str = "") -> str | None:
-    """Queue one video to make; without a topic the AI chooses. None when another worker was first."""
+def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None) -> str | None:
+    """Queue one video to make; without a topic the AI chooses, without minutes the configured length is used.
+    None when another worker was first."""
     _ready(cfg)
+    if minutes is not None and not 1 <= minutes <= 15:
+        raise VietdubError("Thời lượng phải từ 1 đến 15 phút.")
     topic = " ".join(topic.split())[:100]
     vid = f"created:{store.count_created() + 1:04d}"
     done = store.add({"id": vid, "source": CREATED, "title": topic, "license": "owned", "language": "vi", "state": "APPROVED",
+                      "duration": minutes and minutes * 60,  # the wanted length, until the film exists
                       "rights_basis": "video tự dựng từ lời dẫn AI và ảnh giấy phép mở"})
     return vid if done else None
 
@@ -67,6 +71,6 @@ def build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) ->
     slug = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug()
     film, topic = cfg.library / "created" / f"{slug}.mp4", video["title"] or ""
     made = create.make(cfg.library / "dubbed" / slug, film, ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat,
-                       tts.get(d["tts"], d["voice"]), cfg.create["minutes"], topic, cfg.create["theme"],
+                       tts.get(d["tts"], d["voice"]), video["duration"] / 60 if video["duration"] else cfg.create["minutes"], topic, cfg.create["theme"],
                        store.created_titles(), [] if topic else _trending(cfg, log), log=log)
     return {"path": film, "title": made["title"], "attribution": made["credits"], "page_url": made["source"]}

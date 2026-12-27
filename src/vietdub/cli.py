@@ -91,6 +91,7 @@ def build_parser() -> argparse.ArgumentParser:
     apu.add_argument("--permitted", action="store_true", help="Văn bản cho phép bao gồm phát hành trên YouTube (giấy phép licensed)")
     acr = asub.add_parser("create", parents=[cfg], help="Tự tạo một video có lời dẫn và ảnh giấy phép mở")
     acr.add_argument("--topic", default="", help="Chủ đề; bỏ trống thì AI tự chọn")
+    acr.add_argument("--minutes", type=float, help="Thời lượng mong muốn, 1–15 phút (mặc định theo [create])")
     for name, text in (("allow", "Xác nhận quyền sử dụng cho video đang chờ duyệt quyền"),
                        ("deny", "Từ chối video đang chờ duyệt quyền"),
                        ("approve", "Duyệt bản lồng tiếng (QC_PASS hoặc NEEDS_REVIEW) → READY"),
@@ -450,7 +451,7 @@ def _auto(args: argparse.Namespace) -> int:
             print(f"{new} → chờ lồng tiếng")
         return 0
     if args.action == "create":
-        vid = creating.add(cfg, store, args.topic)
+        vid = creating.add(cfg, store, args.topic, args.minutes)
         if not vid:
             raise VietdubError("Có tiến trình khác vừa tạo video; hãy chạy lại lệnh.")
         store.log(vid, "human", "info", f"Yêu cầu tạo video: {args.topic or 'AI tự chọn chủ đề'}")

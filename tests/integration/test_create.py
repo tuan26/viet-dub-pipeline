@@ -191,3 +191,21 @@ def test_dashboard_button_and_settings(tmp_path, world):
 def test_lines_are_checked():
     good, bad = create.check_lines(["Có 1.500 người đã tới đây.", "Có 1600 người đã tới đây.", "Ngắn", 5, "这是中文 không phải tiếng Việt"], {"1500"})
     assert good == ["Có 1.500 người đã tới đây."] and len(bad) == 4
+
+
+def test_length_is_chosen_per_video(tmp_path, world, monkeypatch):
+    cfg, store = setup(tmp_path, create_options="enabled = false\nminutes = 5\n")
+    c = client(tmp_path)
+    token = setup_admin(c)
+    assert re.search(r'value="5(\.0)?" selected>Khoảng 5 phút', c.get("/videos").text)
+    for bad in ("0", "16", "nan", "x"):
+        assert "Thời lượng phải" in c.post("/video/create", data={"csrf": token, "topic": "Núi lửa", "minutes": bad}).text, bad
+    assert not store.videos()
+    page = c.post("/video/create", data={"csrf": token, "topic": "Núi lửa", "minutes": "8"}).text
+    assert "khoảng 8 phút" in page
+    c.post("/video/create", data={"csrf": token, "topic": "Núi lửa", "minutes": ""})
+    asked = []
+    monkeypatch.setattr(create, "make", lambda *a, **k: asked.append(a[4]) or {"title": "t", "credits": "", "source": ""})
+    for v in store.videos():
+        creating.build(cfg, store, v, lambda m: None)
+    assert asked == [8, 5]
