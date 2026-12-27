@@ -66,6 +66,10 @@ def stages(cfg: Config, store: Store) -> list[dict]:
         stage("Cắt Short có chọn lọc", f"Từ mỗi video dài, chọn những đoạn hay nhất{' (tối đa: ' + ', '.join(cuts) + ')' if cuts else ''}, mỗi đoạn {sh['min_seconds']:.0f}–{sh['max_seconds']:.0f} "
               "giây. Video dài vẫn giữ nguyên.", "auto" if cuts else "off", "" if cuts else "Đặt số Short ở trang Cài đặt.",
               sum(v["shorts"] in ("QUEUED", "RUNNING") for v in videos), paid=[("shorts", False), ("shorts", True)]),
+        stage("Viết tiêu đề, mô tả, thẻ", "AI viết từ lời thoại của từng video dài và Short sẽ đăng; bạn xem và sửa được trước khi đăng.",
+              "you" if chosen["texts"] == "manual" else "auto" if ai else "missing",
+              ai_todo or ("Bấm nút AI viết ở từng video, hoặc bật tự viết ở trang Cài đặt." if chosen["texts"] == "manual" else ""),
+              paid=[("describe", False), ("describe", True)]),
         stage("Duyệt bản cuối", "Bạn xem rồi bấm duyệt; chưa duyệt thì không đăng.", "you", "", count(videos, "NEEDS_REVIEW", "QC_PASS"),
               "/videos?group=review")]
     channels = youtube.channels(cfg.library)

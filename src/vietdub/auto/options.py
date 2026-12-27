@@ -18,11 +18,11 @@ def defaults(cfg: Config) -> dict:
     y, made = cfg.youtube, (languages.MAIN, *cfg.dubbing["extra_languages"])
     return {"languages": {code: {"make": code in made, "shorts": cfg.shorts["count"] if cfg.shorts["auto"] else 0,
                                  "publish": "auto" if y["auto"] else "manual"} for code in languages.VERSIONS},
-            "privacy": y["privacy"], "kids": y["made_for_kids"] if y["auto"] else None}
+            "privacy": y["privacy"], "kids": y["made_for_kids"] if y["auto"] else None, "texts": "auto"}
 
 
 def load(cfg: Config, store: Store) -> dict:
-    """{"languages": {code: {"make", "shorts", "publish"}}, "privacy", "kids", "saved"}"""
+    """{"languages": {code: {"make", "shorts", "publish"}}, "privacy", "kids", "texts", "saved"}"""
     found, raw = defaults(cfg), store.setting(_KEY)
     if raw:
         saved = json.loads(raw)
@@ -55,4 +55,5 @@ def save(store: Store, options: dict | None) -> None:
         raise VietdubError("Chế độ hiển thị không hợp lệ.")
     if options["kids"] is None and any(r["make"] and r["publish"] == "auto" for r in rows.values()):
         raise VietdubError("Muốn tự đăng thì phải khai báo video có dành cho trẻ em hay không (YouTube bắt buộc).")
-    store.set_setting(_KEY, json.dumps({"languages": rows, "privacy": options["privacy"], "kids": options["kids"]}))
+    store.set_setting(_KEY, json.dumps({"languages": rows, "privacy": options["privacy"], "kids": options["kids"],
+                                       "texts": "manual" if options.get("texts") == "manual" else "auto"}))

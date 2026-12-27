@@ -160,7 +160,7 @@ def test_interrupted_work_continues_from_the_script(tmp_path, world, monkeypatch
     c = client(tmp_path)
     c.post("/video/action", data={"csrf": setup_admin(c), "id": vid, "action": "retry"})
     orchestrator.run_once(cfg, store, log=lambda m: None)
-    assert store.get(vid)["state"] in ("QC_PASS", "NEEDS_REVIEW") and not world.asked and not world.urls
+    assert store.get(vid)["state"] in ("QC_PASS", "NEEDS_REVIEW") and not any("Yêu cầu:\n- titles" not in q for q in world.asked) and not world.urls
 
 
 def test_unusable_answers_stop_with_a_reason(tmp_path, world, monkeypatch):

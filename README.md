@@ -204,6 +204,17 @@ Mặc định tắt. Bản này được làm sau khi bản tiếng Việt xong,
 Trang **Quy trình** trên dashboard cho biết bước nào đã tự động, bước nào chờ bạn, còn thiếu gì, và tiền AI 30 ngày qua của từng bước.
 Trang của mỗi video có bảng tiền AI theo công đoạn. Giá và tỉ giá sửa ở `[cost]` trong `pipeline.toml`.
 
+## Quản lý video trên kênh
+
+Trang **Kênh** liệt kê mọi video trên kênh đã kết nối, kể cả video không đăng từ đây: lượt xem, trạng thái, thẻ. Ở đó sửa được tiêu đề,
+mô tả, thẻ, đổi hiển thị (từng video hoặc nhiều video một lúc) và xoá khỏi YouTube (chỉ quản trị viên, không khôi phục được).
+Kênh kết nối trước bản 0.3.0 cần kết nối lại một lần để cấp quyền sửa và xoá.
+
+## AI viết tiêu đề, mô tả và thẻ
+
+AI viết từ lời thoại của từng video dài và Short, cho mọi bản có đăng. Nội dung hiện ở trang video trước khi duyệt và sửa được trước khi
+đăng. Con số không có trong lời thoại bị từ chối. Tắt tự viết ở trang Cài đặt nếu chỉ muốn viết khi bấm nút.
+
 ## Đăng lên YouTube
 
 Tạo ứng dụng Google và kết nối kênh theo `docs/INSTALL.md`, mục "Đăng lên YouTube". Sau đó duyệt video, rồi ở trang video chọn

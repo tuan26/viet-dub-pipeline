@@ -9,7 +9,7 @@ from contextvars import ContextVar
 from typing import Callable
 
 STEPS = {"script": "Chọn chủ đề, viết kịch bản", "translate": "Dịch lời thoại", "shorten": "Rút gọn câu đọc không kịp",
-         "title": "Dịch tiêu đề", "shorts": "Chọn đoạn hay để cắt Short", "check": "Thử khoá AI", "other": "Khác"}
+         "title": "Dịch tiêu đề", "shorts": "Chọn đoạn hay để cắt Short", "describe": "Viết tiêu đề, mô tả, thẻ", "check": "Thử khoá AI", "other": "Khác"}
 # USD per million tokens: input, input the service had cached, output. From the services' price pages, 2026-12-26.
 PRICES = {"gpt-6-luna": (0.10, 0.01, 0.50), "deepseek-flash": (0.15, 0.003, 0.60), "gemini-3.5-flash-lite": (0.30, 0.03, 2.50)}
 _PEAK_DOUBLE = ("deepseek-flash",)  # twice the price at 01-04 and 06-10 UTC on weekdays

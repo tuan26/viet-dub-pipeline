@@ -7,12 +7,14 @@ from pathlib import Path
 
 from .. import languages, shorts, youtube, usage
 from ..models import Segment, TransientError, VietdubError
-from ..rights import CREATED, check_rights
+from ..rights import CREATED, NEEDS_ATTRIBUTION, check_rights
 from . import options, versions
 from .config import Config
 from .store import Store
 
 LONG = "long"
+TEXTS = "texts.json"  # titles, description and tags written by AI, per file
+REMOVED = "REMOVED"  # deleted on YouTube by a person, so never sent again by itself
 WAIT_WHEN_LIMITED = 6 * 3600
 
 
@@ -43,6 +45,47 @@ def write_title(cfg: Config, store: Store, video: dict) -> None:
         file.write_text(line.translation.strip(), encoding="utf-8")
 
 
+def tag_size(tags: list[str]) -> int:
+    return sum(len(t) + 3 for t in tags)  # YouTube also counts separators and quotes
+
+
+def split_tags(text: str) -> list[str]:
+    tags = list(dict.fromkeys(t.strip().replace("<", "").replace(">", "") for t in text.split(",") if t.strip(" <>")))
+    if tag_size(tags) > 500:
+        raise VietdubError("Tổng độ dài thẻ (tag) quá 500 ký tự.")
+    return tags
+
+
+def _rights(video: dict):
+    web = (video["page_url"] or "").startswith("http")  # never publish a path on this computer
+    rights = check_rights(video["license"], video["page_url"] if web else video["attribution"] or video["title"] or video["id"], video["attribution"])
+    rights.created = video["source"] == CREATED
+    return rights
+
+
+def credit_text(video: dict, kind: str) -> str:
+    """What the description says about where the video comes from."""
+    rights, kept = _rights(video), video["target"] == languages.ORIGINAL and kind == LONG
+    credits = rights.credits(versions.spoken(video), cut=kind != LONG, kept=kept).replace("<", "").replace(">", "").strip()
+    if video["license"] == "owned" and not rights.created:
+        return "" if kept else credits.splitlines()[-1]  # nobody else to credit: only say that it was dubbed or cut
+    return credits
+
+
+def missing_credit(video: dict, description: str) -> bool:
+    """True when a changed description no longer names the authors its licence asks for."""
+    if video["license"] not in NEEDS_ATTRIBUTION and video["source"] != CREATED:
+        return False
+    owed = [" ".join(x.replace("<", "").replace(">", "").split()) for x in (video["attribution"] or "").splitlines()]
+    have = " ".join(description.split())
+    return any(x and x not in have for x in owed)
+
+
+def prepared(rows: list[dict]) -> dict[str, dict]:
+    """The AI's texts of these files in the form ``queue`` takes."""
+    return {r["kind"]: {"intro": r["texts"]["description"], "tags": ", ".join(r["texts"]["tags"])} for r in rows if r["texts"]}
+
+
 def clean_title(text: str) -> str:
     return " ".join(text.replace("<", "").replace(">", "").split())[:100].strip()
 
@@ -64,7 +107,12 @@ def items(store: Store, video: dict) -> list[dict]:
         rows += [{"kind": s["file"].removesuffix(".mp4"), "file": out / "shorts" / s["file"], "title": clean_title(s["title"])}
                  for s in made["shorts"]]
     past = store.uploads(video["id"])  # newest first
+    texts = json.loads((out / TEXTS).read_text(encoding="utf-8")) if (out / TEXTS).exists() else {}
     for r in rows:
+        t = texts.get(r["kind"])
+        r["texts"] = t if t and t["file_mtime"] == r["file"].stat().st_mtime else None  # not for a file exported again since
+        if r["texts"] and r["kind"] == LONG and video["source"] != CREATED:
+            r["title"] = t["titles"][0]  # otherwise often just a file name; shorts and created videos have written titles
         r["upload"] = next((u for u in past if u["kind"] == r["kind"]), None)
         r["done"] = any(u["kind"] == r["kind"] and u["state"] == "DONE" for u in past)
     return rows
@@ -81,8 +129,9 @@ def channel_for(library: Path, target: str | None) -> dict | None:
 
 def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channel_id: str, *, privacy: str, made_for_kids: bool,
           synthetic: bool = True, intro: str = "", tags: str = "", publish_at: float | None = None, permitted: bool = False,
-          again: bool = False, username: str | None = None) -> int:
-    """Queue uploads of an approved version. ``wanted``: {kind: title}. All or nothing."""
+          again: bool = False, texts: dict[str, dict] | None = None, username: str | None = None) -> int:
+    """Queue uploads of an approved version. ``wanted``: {kind: title}. All or nothing. ``texts``:
+    {kind: {"intro", "tags"}} for files with their own; the others use ``intro`` and ``tags``."""
     if video["state"] != "READY":
         raise VietdubError("Chỉ đăng được bản đã duyệt.")
     if options.of(cfg, store, video["target"])["publish"] == "no":
@@ -100,14 +149,8 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
     have = {r["kind"]: r for r in items(store, video)}
     if not wanted or set(wanted) - set(have):
         raise VietdubError("Chưa chọn video nào để đăng, hoặc file đã thay đổi. Hãy tải lại trang.")
-    tag_list = [t.strip().replace("<", "").replace(">", "") for t in tags.split(",") if t.strip()]
-    if sum(len(t) + 3 for t in tag_list) > 500:
-        raise VietdubError("Tổng độ dài thẻ (tag) quá 500 ký tự.")
-    web = (video["page_url"] or "").startswith("http")  # never publish a path on this computer
-    rights = check_rights(video["license"], video["page_url"] if web else video["attribution"] or video["title"] or video["id"], video["attribution"])
-    rights.created = video["source"] == CREATED
-    synthetic = synthetic or rights.created
-    language, kept, rows = versions.spoken(video), video["target"] == languages.ORIGINAL, []
+    synthetic = synthetic or video["source"] == CREATED
+    language, rows = versions.spoken(video), []
     for kind, title in wanted.items():
         row = have[kind]
         title = clean_title(title) or row["title"]
@@ -117,10 +160,9 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
             raise VietdubError(f"“{title}” đang nằm trong hàng đợi đăng.")
         if row["done"] and not again:
             raise VietdubError(f"“{title}” đã được đăng. Đánh dấu “Đăng lại” nếu vẫn muốn đăng thêm bản nữa.")
-        credits = rights.credits(language, cut=kind != LONG, kept=kept and kind == LONG).replace("<", "").replace(">", "")
-        if video["license"] == "owned" and not rights.created:
-            credits = "" if kept and kind == LONG else credits.strip().splitlines()[-1]  # nobody else to credit: only say that it was dubbed or cut
-        description = (intro.strip().replace("<", "").replace(">", "") + "\n\n" + credits).strip()
+        own = (texts or {}).get(kind) or {"intro": intro, "tags": tags}
+        tag_list = split_tags(own["tags"])
+        description = (own["intro"].strip().replace("<", "").replace(">", "") + "\n\n" + credit_text(video, kind)).strip()
         if len(description.encode()) > 5000:
             raise VietdubError("Mô tả quá dài (tối đa 5000 byte, tính cả phần ghi công).")
         stat = row["file"].stat()
@@ -151,12 +193,13 @@ def after_approval(cfg: Config, store: Store, video_id: str, username: str | Non
             raise VietdubError(f"chưa có kênh cho {languages.VERSIONS[video['target'] or languages.MAIN]}")
         if video["license"] == "licensed":
             raise VietdubError("video dùng theo văn bản cho phép cần xác nhận bằng tay")
-        wanted = {r["kind"]: r["title"] for r in items(store, video)
-                  if not r["done"] and not (r["upload"] and r["upload"]["state"] in ("QUEUED", "RUNNING"))}
+        rows = items(store, video)
+        wanted = {r["kind"]: r["title"] for r in rows
+                  if not r["done"] and not (r["upload"] and r["upload"]["state"] in ("QUEUED", "RUNNING", REMOVED))}
         if not wanted:
             raise VietdubError("mọi file đã được đăng hoặc đang chờ đăng")
         n = queue(cfg, store, video, wanted, channel["id"], privacy=chosen["privacy"], made_for_kids=chosen["kids"],
-                  synthetic=synthetic_default(cfg, video), username=username)
+                  synthetic=synthetic_default(cfg, video), texts=prepared(rows), username=username)
         return f"Đã xếp hàng đăng {n} video lên kênh {channel['title']} ({youtube.PRIVACY[chosen['privacy']].lower()})."
     except VietdubError as exc:
         message = f"Không tự đăng YouTube: {exc}"

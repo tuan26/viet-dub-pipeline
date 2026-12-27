@@ -25,7 +25,8 @@ TOKEN = "https://oauth2.googleapis.com/token"
 REVOKE = "https://oauth2.googleapis.com/revoke"
 API = "https://youtube.googleapis.com/youtube/v3"
 UPLOAD = "https://youtube.googleapis.com/resumable/upload/youtube/v3/videos"
-SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+MANAGE = "https://www.googleapis.com/auth/youtube.force-ssl"  # change and delete videos
+SCOPES = f"https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly {MANAGE}"
 CHUNK = 8 * 1024 * 1024  # must be a multiple of 256 KiB
 PRIVACY = {"private": "Riêng tư", "unlisted": "Không công khai (ai có link đều xem được)", "public": "Công khai"}
 _LIMITS = ("quotaExceeded", "dailyLimitExceeded", "uploadLimitExceeded", "rateLimitExceeded", "userRateLimitExceeded")
@@ -128,6 +129,7 @@ def connect(library: Path, code: str, redirect: str, verifier: str) -> dict:
     mine = next((c["languages"] for c in known if c["id"] == items[0]["id"]), None)
     taken = {x for c in known for x in c["languages"]}
     channel = {"id": items[0]["id"], "title": items[0]["snippet"]["title"], "refresh_token": got["refresh_token"], "connected_at": time.time(),
+               "manage": MANAGE in got.get("scope", "").split(),
                "languages": mine if mine is not None else [x for x in languages.LANGUAGES if x not in taken]}
     _save(library, channel)
     return channel
@@ -181,11 +183,9 @@ def disconnect(library: Path, channel_id: str) -> None:
     _file(library, channel_id).unlink(missing_ok=True)
 
 
-# --- uploading
-def upload(library: Path, channel_id: str, file: Path, body: dict, session: str | None,
-           save_session: Callable[[str | None], None], progress: Callable[[int], None] = lambda sent: None) -> str:
-    """Upload ``file`` and return the video id. ``session`` is the address of an interrupted
-    upload: it continues there, so a retry never makes a second video."""
+# --- requests on behalf of a channel
+def _caller(library: Path, channel_id: str) -> Callable[..., tuple[int, dict, bytes]]:
+    """A function that sends one signed request and signs in again when the token has run out."""
     cid, secret = client()
     refresh = _load(library, channel_id)["refresh_token"]
     token = ""
@@ -200,6 +200,148 @@ def upload(library: Path, channel_id: str, file: Path, body: dict, session: str 
             if answer[0] != 401:
                 break
         return answer
+
+    return call
+
+
+# --- managing the videos on a channel
+_SNIPPET = ("title", "description", "tags", "categoryId", "defaultLanguage", "defaultAudioLanguage")
+_STATUS = ("privacyStatus", "publishAt", "license", "embeddable", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia")
+
+
+def _ask(call, method: str, path: str, query: dict, body: dict | None = None) -> dict:
+    headers = {"Content-Type": "application/json; charset=UTF-8"} if body is not None else {}
+    status, _, answer = call(method, f"{API}/{path}?{urllib.parse.urlencode(query)}", headers,
+                             json.dumps(body, ensure_ascii=False).encode() if body is not None else None)
+    if status in (200, 204):
+        return json.loads(answer) if answer else {}
+    try:
+        _fail(status, answer)
+    except LimitReached as exc:
+        raise VietdubError(f"Đã hết hạn mức YouTube hôm nay, hãy thử lại vào ngày mai. ({exc})")
+    except Unauthorized as exc:
+        raise VietdubError(f"{exc}. Vào trang Phát hành và kết nối lại kênh.")
+    raise AssertionError
+
+
+def _plain(v: dict) -> dict:
+    """What the pages show. ``seen`` changes when any of the editable fields does."""
+    sn, st, n = v["snippet"], v["status"], v.get("statistics", {})
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", v.get("contentDetails", {}).get("duration") or "")
+    d, h, mi, s = (int(x or 0) for x in m.groups()) if m else (0, 0, 0, 0)
+    h += d * 24
+    row = {"title": sn["title"], "description": sn.get("description", ""), "tags": sn.get("tags", []), "privacy": st["privacyStatus"],
+           "publish_at": st.get("publishAt"), "kids": st.get("selfDeclaredMadeForKids"), "synthetic": bool(st.get("containsSyntheticMedia"))}
+    seen = hashlib.sha256(json.dumps(row, sort_keys=True).encode()).hexdigest()[:16]
+    return row | {"id": v["id"], "seen": seen, "published": sn.get("publishedAt", "")[:10], "upload": st.get("uploadStatus", ""),
+                  "length": f"{h}:{mi:02d}:{s:02d}" if h else f"{mi}:{s:02d}", "views": n.get("viewCount"), "likes": n.get("likeCount"),
+                  "comments": n.get("commentCount")}
+
+
+def _videos(call, channel_id: str, ids: list[str]) -> list[dict]:
+    """The full resources, only those that belong to this channel."""
+    if not ids or any(not re.fullmatch(r"[\w-]{3,20}", x) for x in ids):
+        raise VietdubError("Chưa chọn video, hoặc mã video không hợp lệ.")
+    rows = _ask(call, "GET", "videos", {"part": "snippet,status,statistics,contentDetails", "id": ",".join(ids), "maxResults": 50}).get("items", [])
+    return [r for r in rows if r["snippet"].get("channelId") == channel_id]
+
+
+def list_videos(library: Path, channel_id: str, page: str = "") -> dict:
+    """{"videos", "next", "previous", "total"}: one page of the channel, newest first."""
+    call = _caller(library, channel_id)
+    mine = _ask(call, "GET", "channels", {"part": "contentDetails", "id": channel_id}).get("items") or []
+    if not mine:
+        raise VietdubError("Không đọc được kênh này. Hãy kết nối lại ở trang Phát hành.")
+    query = {"part": "contentDetails", "playlistId": mine[0]["contentDetails"]["relatedPlaylists"]["uploads"], "maxResults": 50}
+    listing = _ask(call, "GET", "playlistItems", query | ({"pageToken": page} if page else {}))
+    ids = [i["contentDetails"]["videoId"] for i in listing.get("items", [])]
+    found = {v["id"]: _plain(v) for v in _videos(call, channel_id, ids)} if ids else {}
+    return {"videos": [found[i] for i in ids if i in found], "next": listing.get("nextPageToken"), "previous": listing.get("prevPageToken"),
+            "total": listing.get("pageInfo", {}).get("totalResults", len(ids))}
+
+
+def _one(call, channel_id: str, video_id: str) -> dict:
+    rows = _videos(call, channel_id, [video_id])
+    if not rows:
+        raise VietdubError("Không có video này trên kênh. Có thể video đã bị xoá.")
+    return rows[0]
+
+
+def get_video(library: Path, channel_id: str, video_id: str) -> dict:
+    return _plain(_one(_caller(library, channel_id), channel_id, video_id))
+
+
+def _may_manage(library: Path, channel_id: str) -> None:
+    if not _load(library, channel_id).get("manage"):
+        raise VietdubError("Kênh chưa cho phép sửa và xoá video. Vào trang Phát hành, bấm “Kết nối thêm kênh YouTube”, chọn lại kênh này và "
+                           "đánh dấu đủ các quyền.")
+
+
+def _write(call, video: dict, changes: dict) -> dict:
+    """YouTube clears whatever an update leaves out, so everything it has now is sent back."""
+    body, parts = {"id": video["id"]}, ["status"]
+    status = {k: video["status"][k] for k in _STATUS if k in video["status"]}
+    for ours, theirs in (("privacy", "privacyStatus"), ("kids", "selfDeclaredMadeForKids"), ("synthetic", "containsSyntheticMedia")):
+        if changes.get(ours) is not None:
+            status[theirs] = changes[ours]
+    if status["privacyStatus"] != "private" or changes.get("unschedule"):
+        status.pop("publishAt", None)
+    body["status"] = status
+    if any(k in changes for k in ("title", "description", "tags")):
+        parts.append("snippet")
+        body["snippet"] = {k: video["snippet"][k] for k in _SNIPPET if k in video["snippet"]} | {
+            k: changes[k] for k in ("title", "description", "tags") if k in changes}
+    return _ask(call, "PUT", "videos", {"part": ",".join(parts)}, body)
+
+
+def update_video(library: Path, channel_id: str, video_id: str, changes: dict, seen: str) -> None:
+    """``changes``: any of title, description, tags, privacy, kids, synthetic, unschedule. ``seen`` is
+    from the page the person edited: newer changes made elsewhere are not overwritten."""
+    _may_manage(library, channel_id)
+    if changes.get("privacy", "private") not in PRIVACY:
+        raise VietdubError("Chế độ hiển thị không hợp lệ.")
+    call = _caller(library, channel_id)
+    video = _one(call, channel_id, video_id)
+    if _plain(video)["seen"] != seen:
+        raise VietdubError("Video vừa được sửa ở nơi khác (ví dụ YouTube Studio). Hãy xem lại rồi sửa trên bản mới.")
+    now = _write(call, video, changes).get("status", {}).get("privacyStatus")
+    if changes.get("privacy") and now and now != changes["privacy"]:
+        raise VietdubError(f"Đã lưu, nhưng YouTube vẫn để video ở chế độ {PRIVACY.get(now, now).lower()}. Mở YouTube Studio để xem lý do.")
+
+
+def set_privacy(library: Path, channel_id: str, ids: list[str], privacy: str) -> tuple[list[str], list[str]]:
+    """(ids changed, problems) for several videos at once. One failing does not stop the others."""
+    _may_manage(library, channel_id)
+    if privacy not in PRIVACY:
+        raise VietdubError("Chế độ hiển thị không hợp lệ.")
+    call = _caller(library, channel_id)
+    done, problems = [], []
+    for v in _videos(call, channel_id, ids[:50]):
+        try:
+            now = _write(call, v, {"privacy": privacy}).get("status", {}).get("privacyStatus", privacy)
+            if now != privacy:
+                raise VietdubError(f"YouTube vẫn để ở chế độ {PRIVACY.get(now, now).lower()}")
+            done.append(v["id"])
+        except VietdubError as exc:
+            problems.append(f"{v['snippet']['title']}: {exc}")
+    return done, problems
+
+
+def delete_video(library: Path, channel_id: str, video_id: str) -> str:
+    """Delete for good and return the title it had."""
+    _may_manage(library, channel_id)
+    call = _caller(library, channel_id)
+    video = _one(call, channel_id, video_id)
+    _ask(call, "DELETE", "videos", {"id": video_id})
+    return video["snippet"]["title"]
+
+
+# --- uploading
+def upload(library: Path, channel_id: str, file: Path, body: dict, session: str | None,
+           save_session: Callable[[str | None], None], progress: Callable[[int], None] = lambda sent: None) -> str:
+    """Upload ``file`` and return the video id. ``session`` is the address of an interrupted
+    upload: it continues there, so a retry never makes a second video."""
+    call = _caller(library, channel_id)
 
     def finished(status: int, headers: dict, answer: bytes) -> tuple[str | None, int]:
         """(video id, 0) when done, otherwise (None, bytes received so far)."""

@@ -28,7 +28,7 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import creating, flow, options, publishing, review_edit, versions
+from ..auto import creating, describe, flow, options, publishing, review_edit, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
@@ -46,7 +46,7 @@ STATE_LABELS = {
     "QC_PASS": "Đạt kiểm tra — chờ duyệt", "NEEDS_REVIEW": "Cần duyệt", "READY": "Đã duyệt", "REJECTED": "Đã từ chối",
     "DUPLICATE": "Trùng nội dung", "FAILED": "Lỗi", "DELETED": "Đã xoá",
 }
-UPLOAD_LABELS = {"QUEUED": "Chờ đăng", "RUNNING": "Đang đăng", "DONE": "Đã đăng", "FAILED": "Lỗi", "CANCELLED": "Đã huỷ"}
+UPLOAD_LABELS = {"QUEUED": "Chờ đăng", "RUNNING": "Đang đăng", "DONE": "Đã đăng", "FAILED": "Lỗi", "CANCELLED": "Đã huỷ", "REMOVED": "Đã xoá trên YouTube"}
 STATE_GROUP = {
     "AWAITING_RIGHTS": "wait", "APPROVED": "queue", "DOWNLOADED": "queue", "DUBBED": "queue",
     "DOWNLOADING": "busy", "DUBBING": "busy", "CHECKING": "busy", "QC_PASS": "review", "NEEDS_REVIEW": "review",
@@ -133,7 +133,7 @@ def create_app(config_path: Path) -> Starlette:
         return u if u and not u["disabled"] else None
 
     def flash(request: Request, message: str, kind: str = "ok") -> None:
-        request.session.setdefault("flash", []).append([kind, message])
+        request.session["flash"] = [*request.session.get("flash", []), [kind, message]]  # assigned, so the session notices
 
     def render(request: Request, name: str, status: int = 200, **ctx) -> Response:
         u = user_of(request)
@@ -316,7 +316,7 @@ def create_app(config_path: Path) -> Starlette:
         spent = [{**r, "label": usage.STEPS.get(r["step"], r["step"]), "target": x["target"] or languages.MAIN}
                  for x in family(v) for r in db().usage(x["id"])]
         return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
-                      publishable=publishing.items(db(), v) if v["state"] == "READY" else [], publish_mode=options.of(cfg, db(), v["target"])["publish"], channels=youtube.channels(cfg.library),
+                      publishable=publishing.items(db(), v) if v["state"] in ("QC_PASS", "NEEDS_REVIEW", "READY") else [], publish_mode=options.of(cfg, db(), v["target"])["publish"], channels=youtube.channels(cfg.library),
                       channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults={**cfg.youtube, "synthetic": publishing.synthetic_default(cfg, v)}, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
 
@@ -727,7 +727,7 @@ def create_app(config_path: Path) -> Starlette:
         made = [r for r in rows if r["make"]]
         if draft := request.session.pop("settings_draft", None):  # refused: show again what was filled in
             rows = [{**r, **draft["languages"][r["code"]]} for r in rows]
-            chosen = {**chosen, "privacy": draft["privacy"], "kids": draft["kids"]}
+            chosen = {**chosen, "privacy": draft["privacy"], "kids": draft["kids"], "texts": draft["texts"]}
         return render(request, "settings.html", rows=rows, made=made, options=chosen, PUBLISH=options.PUBLISH,
                       PRIVACY=youtube.PRIVACY, MAX_SHORTS=options.MAX_SHORTS)
 
@@ -737,7 +737,8 @@ def create_app(config_path: Path) -> Starlette:
         reset = form.get("action") == "reset"
         wanted = {"languages": {x: {"make": form.get(f"make_{x}") == "yes", "shorts": str(form.get(f"shorts_{x}", ""))[:5],
                                     "publish": str(form.get(f"publish_{x}", ""))[:10]} for x in languages.VERSIONS},
-                  "privacy": str(form.get("privacy", ""))[:10], "kids": {"yes": True, "no": False}.get(str(form.get("kids", "")))}
+                  "privacy": str(form.get("privacy", ""))[:10], "kids": {"yes": True, "no": False}.get(str(form.get("kids", ""))),
+                  "texts": "manual" if form.get("texts") == "manual" else "auto"}
         try:
             options.save(db(), None if reset else wanted)
         except VietdubError as exc:
@@ -848,7 +849,7 @@ def create_app(config_path: Path) -> Starlette:
         for r in rows:
             r["title"] = json.loads(r["body"])["snippet"]["title"]
             r["status"] = json.loads(r["body"])["status"]
-        sent = {r["video_id"] for r in rows if r["state"] != "CANCELLED"}
+        sent = {r["video_id"] for r in rows if r["state"] not in ("CANCELLED", publishing.REMOVED)}
         return render(request, "publish.html", ready=[v for v in db().videos("READY") if v["id"] not in sent], uploads=rows,
                       channels=youtube.channels(cfg.library), configured=youtube.configured(), PRIVACY=youtube.PRIVACY,
                       UPLOAD_LABELS=UPLOAD_LABELS, options=options.load(cfg, db()))
@@ -917,16 +918,155 @@ def create_app(config_path: Path) -> Starlette:
             except (ValueError, OverflowError):
                 raise VietdubError("Giờ hẹn không hợp lệ.")
             wanted = {str(k): str(form.get(f"title_{k}", "")) for k in form.getlist("kind")}
+            texts = {k: {"intro": str(form.get(f"intro_{k}", "")), "tags": str(form.get(f"tags_{k}", ""))} for k in wanted if f"intro_{k}" in form}
             n = publishing.queue(cfg, db(), v, wanted, str(form.get("channel", "")), privacy=str(form.get("privacy", "")),
                                  made_for_kids=form["kids"] == "yes", synthetic=form.get("synthetic") == "1",
                                  intro=str(form.get("intro", "")), tags=str(form.get("tags", "")), publish_at=publish_at,
-                                 permitted=form.get("permitted") == "1", again=form.get("again") == "1",
+                                 permitted=form.get("permitted") == "1", again=form.get("again") == "1", texts=texts,
                                  username=request.state.user["username"])
         except VietdubError as exc:
             flash(request, str(exc), "error")
             return RedirectResponse(f"/video?id={quote(v['id'], safe='')}#publish", status_code=303)
         flash(request, f"Đã xếp hàng đăng {n} video. Worker sẽ tải lên khi rảnh.")
         return RedirectResponse("/publish", status_code=303)
+
+    @guard("reviewer")
+    async def video_describe(request: Request):
+        """AI texts for one file of a version; the page fills them in for a person to check."""
+        body = await request.json()
+        v = video_or_404(str(body.get("id", "")))
+        try:
+            if v is None or v["state"] not in ("QC_PASS", "NEEDS_REVIEW", "READY"):
+                raise VietdubError("Video này chưa làm xong.")
+            return JSONResponse(await run_in_threadpool(describe.suggest, cfg, db(), v, str(body.get("kind", ""))))
+        except VietdubError as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+
+    # --- the videos on a connected channel
+    def _back(channel: str, video_id: str = "", page: str = "") -> RedirectResponse:
+        where = f"/channel/video?channel={quote(channel, safe='')}&id={quote(video_id, safe='')}" if video_id else \
+            f"/channel?channel={quote(channel, safe='')}" + (f"&page={quote(page, safe='')}" if page else "")
+        return RedirectResponse(where, status_code=303)
+
+    @guard("viewer")
+    async def channel_videos(request: Request):
+        known = youtube.channels(cfg.library)
+        chosen = next((c for c in known if c["id"] == request.query_params.get("channel")), known[0] if known else None)
+        found, error, page = {"videos": []}, None, request.query_params.get("page", "")
+        if chosen:
+            try:
+                found = await run_in_threadpool(youtube.list_videos, cfg.library, chosen["id"], page)
+            except VietdubError as exc:
+                error = str(exc)
+        return render(request, "channel.html", channels=known, channel=chosen, found=found, error=error, page=page, PRIVACY=youtube.PRIVACY)
+
+    @guard("viewer")
+    async def channel_video(request: Request):
+        channel, vid = request.query_params.get("channel", ""), request.query_params.get("id", "")
+        try:
+            item = await run_in_threadpool(youtube.get_video, cfg.library, channel, vid)
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return _back(channel)
+        row = db().upload_of(vid)
+        manage = next((c.get("manage") for c in youtube.channels(cfg.library) if c["id"] == channel), False)
+        return render(request, "channel_video.html", item=item, channel=channel, manage=manage, source=db().get(row["video_id"]) if row else None,
+                      PRIVACY=youtube.PRIVACY)
+
+    @guard("reviewer")
+    async def channel_describe(request: Request):
+        body = await request.json()
+
+        def work() -> dict:
+            return describe.suggest_again(cfg, db(), youtube.get_video(cfg.library, str(body.get("channel", "")), str(body.get("id", ""))))
+
+        try:
+            return JSONResponse(await run_in_threadpool(work))
+        except VietdubError as exc:
+            return JSONResponse({"error": str(exc)}, status_code=400)
+
+    def _note(channel: str, video_id: str, message: str, who: str, **changes) -> None:
+        """Log it, and keep our own record of the upload in step with YouTube."""
+        store, row = db(), db().upload_of(video_id)
+        store.log(row["video_id"] if row else None, "channel", "info", f"{message}: https://youtu.be/{video_id}", username=who)
+        if row and changes:
+            body = json.loads(row["body"])
+            if "title" in changes:
+                body["snippet"]["title"] = changes["title"]
+            if "privacy" in changes:
+                body["status"]["privacyStatus"] = changes["privacy"]
+                body["status"].pop("publishAt", None)
+            store.set_upload(row["id"], body=json.dumps(body, ensure_ascii=False))
+
+    @guard("reviewer")
+    async def channel_save(request: Request):
+        form = await request.form()
+        channel, vid, who = str(form.get("channel", "")), str(form.get("id", "")), request.state.user["username"]
+        try:
+            title = publishing.clean_title(str(form.get("title", "")))
+            about = str(form.get("description", "")).replace("\r\n", "\n").replace("<", "").replace(">", "").strip()
+            if not title:
+                raise VietdubError("Tiêu đề không được trống.")
+            if len(about.encode()) > 5000:
+                raise VietdubError("Mô tả quá dài (tối đa 5000 byte).")
+            row = db().upload_of(vid)
+            if row and publishing.missing_credit(db().get(row["video_id"]), about):
+                raise VietdubError("Mô tả thiếu phần ghi công tác giả mà giấy phép bắt buộc phải có.")
+            changes = {"title": title, "description": about, "tags": publishing.split_tags(str(form.get("tags", ""))),
+                       "privacy": str(form.get("privacy", "")), "kids": {"yes": True, "no": False}.get(str(form.get("kids", ""))),
+                       "synthetic": form.get("synthetic") == "1", "unschedule": form.get("unschedule") == "1"}
+            await run_in_threadpool(youtube.update_video, cfg.library, channel, vid, changes, str(form.get("seen", "")))
+        except VietdubError as exc:
+            manage = next((c.get("manage") for c in youtube.channels(cfg.library) if c["id"] == channel), False)
+            try:
+                item = await run_in_threadpool(youtube.get_video, cfg.library, channel, vid)
+            except VietdubError:
+                flash(request, str(exc), "error")
+                return _back(channel)
+            row = db().upload_of(vid)
+            typed = {**item, "title": str(form.get("title", "")), "description": str(form.get("description", "")),
+                     "tags": [t.strip() for t in str(form.get("tags", "")).split(",") if t.strip()], "privacy": str(form.get("privacy", ""))}
+            flash(request, f"Chưa xong: {exc}", "error")
+            return render(request, "channel_video.html", item=typed, channel=channel, manage=manage,
+                          source=db().get(row["video_id"]) if row else None, PRIVACY=youtube.PRIVACY)
+        _note(channel, vid, "Sửa video trên YouTube", who, title=title, **({} if form.get("scheduled") and changes["privacy"] == "private"
+              and not changes["unschedule"] else {"privacy": changes["privacy"]}))
+        flash(request, "Đã lưu lên YouTube.")
+        return _back(channel, vid)
+
+    @guard("reviewer")
+    async def channel_privacy(request: Request):
+        form = await request.form()
+        channel, privacy = str(form.get("channel", "")), str(form.get("privacy", ""))
+        try:
+            done, problems = await run_in_threadpool(youtube.set_privacy, cfg.library, channel, [str(x) for x in form.getlist("id")], privacy)
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        else:
+            for vid in done:
+                _note(channel, vid, f"Đổi hiển thị trên YouTube thành {youtube.PRIVACY[privacy].lower()}", request.state.user["username"], privacy=privacy)
+            if done:
+                flash(request, f"Đã đổi {len(done)} video thành {youtube.PRIVACY[privacy].lower()}.")
+            for p in problems[:10]:
+                flash(request, f"Chưa đổi được “{p}”", "error")
+        return _back(channel, page=str(form.get("page", "")))
+
+    @guard("admin")
+    async def channel_delete(request: Request):
+        form = await request.form()
+        channel, vid = str(form.get("channel", "")), str(form.get("id", ""))
+        try:
+            if form.get("sure") != "1":
+                raise VietdubError("Hãy đánh dấu ô xác nhận trước khi xoá.")
+            title = await run_in_threadpool(youtube.delete_video, cfg.library, channel, vid)
+        except VietdubError as exc:
+            flash(request, f"Chưa xoá: {exc}", "error")
+            return _back(channel, vid)
+        _note(channel, vid, f"Xoá “{title}” khỏi YouTube", request.state.user["username"])
+        if row := db().upload_of(vid):
+            db().set_upload(row["id"], state=publishing.REMOVED)
+        flash(request, f"Đã xoá “{title}” khỏi YouTube. File trên máy vẫn còn.")
+        return _back(channel)
 
     @guard("reviewer")
     async def upload_action(request: Request):
@@ -960,6 +1100,9 @@ def create_app(config_path: Path) -> Starlette:
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
+        Route("/channel", channel_videos), Route("/channel/video", channel_video), Route("/channel/save", channel_save, methods=["POST"]),
+        Route("/channel/privacy", channel_privacy, methods=["POST"]), Route("/channel/delete", channel_delete, methods=["POST"]),
+        Route("/channel/describe", channel_describe, methods=["POST"]), Route("/video/describe", video_describe, methods=["POST"]),
         Route("/settings", settings, methods=["GET"]), Route("/settings", settings_save, methods=["POST"]),
         Route("/keys", ai_keys, methods=["GET", "POST"]), Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
         Route("/video/create", video_create, methods=["POST"]), Route("/video/version", video_version, methods=["POST"]),

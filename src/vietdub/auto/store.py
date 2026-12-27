@@ -295,6 +295,11 @@ class Store:
         return self.sql(f"""SELECT u.*, v.title AS video_title, v.state AS video_state FROM uploads u JOIN videos v ON v.id = u.video_id
                             {where} ORDER BY u.id DESC LIMIT ?""", params)
 
+    def upload_of(self, youtube_id: str) -> dict | None:
+        """The upload that made a video on YouTube, if it came from here."""
+        rows = self.sql("SELECT * FROM uploads WHERE youtube_id = ? ORDER BY id DESC LIMIT 1", (youtube_id,))
+        return rows[0] if rows else None
+
     def claim_upload(self, worker: str) -> dict | None:
         """Only versions that are approved at this moment are uploaded."""
         skip, now = " FOR UPDATE OF u SKIP LOCKED" if self.pg else "", time.time()
