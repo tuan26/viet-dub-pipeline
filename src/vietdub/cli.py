@@ -462,10 +462,11 @@ def _auto(args: argparse.Namespace) -> int:
             channel = publishing.channel_for(cfg.library, video["target"])
             if not channel:
                 raise VietdubError("Chưa có kênh YouTube cho ngôn ngữ này. Kết nối ở trang Phát hành của dashboard.")
-            wanted = {r["kind"]: r["title"] for r in publishing.items(store, video)
+            rows = publishing.items(store, video)
+            wanted = {r["kind"]: r["title"] for r in rows
                       if not r["done"] and (not args.only or (r["kind"] == "long") == (args.only == "long"))}
             n = publishing.queue(cfg, store, video, wanted, channel["id"], privacy=args.privacy, made_for_kids=args.kids,
-                                 synthetic=publishing.synthetic_default(cfg, video), permitted=args.permitted)
+                                 synthetic=publishing.synthetic_default(cfg, video), texts=publishing.prepared(rows), permitted=args.permitted)
             print(f"{video_id} → {n} video chờ đăng lên {channel['title']}")
         return 0
     if args.action == "shorts":

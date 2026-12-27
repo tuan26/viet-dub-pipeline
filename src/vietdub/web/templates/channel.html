@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Kênh YouTube{% endblock %}
+{% block content %}
+{% set can = channel and channel.manage and allowed(user.role, 'reviewer') %}
+<h1>Video trên kênh{% if channel %} {{ channel.title }}{% endif %}</h1>
+{% if channels|length > 1 %}<p class="row">{% for c in channels %}<a class="button {{ 'primary' if c.id == channel.id }}" href="/channel?channel={{ c.id|urlencode }}">{{ c.title }}</a>{% endfor %}</p>{% endif %}
+{% if not channel %}<section class="card"><p class="muted">Chưa kết nối kênh nào. Vào trang <a href="/publish">Phát hành</a> để kết nối.</p></section>{% endif %}
+{% if error %}<div class="flash error">{{ error }}</div>{% endif %}
+{% if channel and not channel.manage %}<div class="flash error">Kênh này mới cho phép xem và đăng. Muốn sửa, đổi hiển thị hoặc xoá: vào <a href="/publish">Phát hành</a>, bấm “Kết nối thêm kênh YouTube”, chọn lại kênh này và đánh dấu đủ các quyền.</div>{% endif %}
+{% if channel and not error %}
+<form method="post" action="/channel/privacy" class="card">
+  <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="channel" value="{{ channel.id }}"><input type="hidden" name="page" value="{{ page }}">
+  <p class="muted">{{ found.total }} video, mới nhất trước. Số liệu lấy trực tiếp từ YouTube.</p>
+  {% if found.videos %}<div class="scroll"><table><tr>{% if can %}<th></th>{% endif %}<th></th><th>Video</th><th>Hiển thị</th><th>Lượt xem</th><th>Thích</th><th>Bình luận</th><th></th></tr>
+  {% for r in found.videos %}{% set link = '/channel/video?channel=' ~ (channel.id|urlencode) ~ '&id=' ~ (r.id|urlencode) %}<tr>
+    {% if can %}<td><input type="checkbox" name="id" value="{{ r.id }}" aria-label="Chọn {{ r.title }}"></td>{% endif %}
+    <td><img class="thumb" src="https://i.ytimg.com/vi/{{ r.id }}/mqdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"></td>
+    <td><a href="{{ link }}">{{ r.title }}</a><br><small class="muted">{{ r.published }} · {{ r.length }}{% if not r.tags %} · chưa có thẻ{% endif %}{% if not r.description %} · chưa có mô tả{% endif %}</small></td>
+    <td><span class="badge {{ {'public': 'g-done', 'private': 'g-off'}.get(r.privacy, 'g-wait') }}">{{ PRIVACY.get(r.privacy, r.privacy)|replace(' (ai có link đều xem được)', '') }}</span>{% if r.publish_at %}<br><small class="muted">hẹn {{ r.publish_at }}</small>{% endif %}
+      {% if r.upload in ('rejected', 'failed') %}<br><small class="bad">YouTube từ chối hoặc xử lý lỗi</small>{% elif r.upload == 'uploaded' %}<br><small class="muted">YouTube đang xử lý</small>{% endif %}</td>
+    <td>{{ r.views or 0 }}</td><td>{{ r.likes or 0 }}</td><td>{{ r.comments or 0 }}</td>
+    <td class="actions"><a class="button" href="{{ link }}">{{ 'Sửa' if can else 'Xem' }}</a></td></tr>{% endfor %}</table></div>
+  {% if can %}<p class="row">Các video đã chọn: {% for k, label in PRIVACY.items() %}<button name="privacy" value="{{ k }}">Đổi thành {{ label|replace(' (ai có link đều xem được)', '')|lower }}</button>{% endfor %}</p>{% endif %}
+  {% else %}<p class="muted">Kênh chưa có video nào. Video vừa đăng có thể cần vài phút mới hiện ở đây.</p>{% endif %}
+  <p class="row">{% if found.previous %}<a class="button" href="/channel?channel={{ channel.id|urlencode }}&page={{ found.previous|urlencode }}">← Mới hơn</a>{% endif %}
+    {% if found.next %}<a class="button" href="/channel?channel={{ channel.id|urlencode }}&page={{ found.next|urlencode }}">Cũ hơn →</a>{% endif %}</p>
+</form>{% endif %}
+{% endblock %}

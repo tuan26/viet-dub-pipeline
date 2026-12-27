@@ -149,7 +149,14 @@
 </section>
 {% endif %}
 
-{% if publishable %}
+{% if publishable and v.state != 'READY' and publishable|selectattr('texts')|list %}
+<section class="card"><h2>Tiêu đề, mô tả và thẻ sẽ dùng khi đăng</h2>
+  <p class="muted small">AI viết từ lời thoại. {{ 'Bản này đang đặt tự đăng: duyệt xong là đăng với đúng nội dung dưới đây.' if publish_mode == 'auto' else 'Duyệt xong bạn sửa được trước khi bấm đăng.' }}</p>
+  {% for p in publishable if p.texts %}<details {{ 'open' if p.kind == 'long' }}><summary><b>{{ 'Video dài' if p.kind == 'long' else 'Short ' ~ p.kind[-2:]|int }}</b>: {{ p.title }}</summary>
+    <p style="white-space: pre-line">{{ p.texts.description }}</p><p class="muted small">Thẻ: {{ p.texts.tags|join(', ') }}</p></details>{% endfor %}
+</section>
+{% endif %}
+{% if publishable and v.state == 'READY' %}
 <section class="card" id="publish">
   <h2>Đăng lên YouTube</h2>
   {% if publish_mode == 'no' %}<p class="muted">Ngôn ngữ này đang đặt là không đăng. <a href="/settings">Đổi cài đặt</a></p>
@@ -157,14 +164,19 @@
   {% elif allowed(user.role, 'reviewer') %}
   <form method="post" action="/video/publish" class="stack">
     <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
-    <table><tr><th>Đăng</th><th>Loại</th><th>Tiêu đề (tối đa 100 ký tự)</th><th></th></tr>
-    {% for p in publishable %}{% set waiting = p.upload and p.upload.state in ('QUEUED', 'RUNNING') %}<tr>
-      <td><input type="checkbox" name="kind" value="{{ p.kind }}" aria-label="Đăng {{ p.title }}" {{ 'checked' if not p.done and not waiting }} {{ 'disabled' if waiting }}></td>
-      <td>{{ 'Video dài' if p.kind == 'long' else 'Short' }}</td><td><input name="title_{{ p.kind }}" value="{{ p.title }}" maxlength="100" aria-label="Tiêu đề"></td>
-      <td class="muted">{{ 'đang chờ đăng' if waiting else 'đã đăng' if p.done }}</td></tr>{% endfor %}</table>
+    <p class="muted small">Tick những video cần đăng. AI viết từ lời thoại của video; hãy đọc lại vì AI có thể viết chưa đúng ý bạn.</p>
+    {% for p in publishable %}{% set waiting = p.upload and p.upload.state in ('QUEUED', 'RUNNING') %}
+    <fieldset class="pubitem" data-texts>
+      <div class="row between"><label class="check"><input type="checkbox" name="kind" value="{{ p.kind }}" aria-label="Đăng {{ p.title }}" {{ 'checked' if not p.done and not waiting and not (p.upload and p.upload.state == 'REMOVED') }} {{ 'disabled' if waiting }}>
+        <b>{{ 'Video dài' if p.kind == 'long' else 'Short ' ~ p.kind[-2:]|int }}</b> <span class="muted">{{ 'đang chờ đăng' if waiting else 'đã đăng' if p.done else 'đã xoá trên YouTube' if p.upload and p.upload.state == 'REMOVED' }}</span></label>
+        <button type="button" data-write="/video/describe" data-body='{{ {"id": v.id, "kind": p.kind}|tojson }}'>{{ 'AI viết lại' if p.texts else 'AI viết tiêu đề, mô tả, thẻ' }}</button></div>
+      <label>Tiêu đề (tối đa 100 ký tự) <input name="title_{{ p.kind }}" data-field="title" value="{{ p.title }}" maxlength="100"></label>
+      <div class="row small" data-titles='{{ (p.texts.titles if p.texts else [])|tojson }}'></div>
+      <label>Mô tả (phần ghi công được tự thêm ở cuối) <textarea name="intro_{{ p.kind }}" data-field="description" rows="{{ 6 if p.kind == 'long' else 3 }}">{{ p.texts.description if p.texts }}</textarea></label>
+      <label>Thẻ, cách nhau bằng dấu phẩy <input name="tags_{{ p.kind }}" data-field="tags" maxlength="500" value="{{ p.texts.tags|join(', ') if p.texts }}"></label>
+      <p class="small" data-status role="status"></p>
+    </fieldset>{% endfor %}
     <label>Kênh <select name="channel" required><option value="">— chọn kênh —</option>{% for c in channels %}<option value="{{ c.id }}" {{ 'selected' if channel and c.id == channel.id }}>{{ c.title }}</option>{% endfor %}</select></label>
-    <label>Mô tả (phần ghi công được tự thêm ở cuối) <textarea name="intro" rows="3"></textarea></label>
-    <label>Thẻ, cách nhau bằng dấu phẩy <input name="tags" maxlength="500"></label>
     <label>Hiển thị <select name="privacy">{% for k, label in PRIVACY.items() %}<option value="{{ k }}" {{ 'selected' if k == defaults.privacy }}>{{ label }}</option>{% endfor %}</select></label>
     <label>Hẹn giờ công khai (không bắt buộc, giờ của máy chủ) <input type="datetime-local" name="publish_at"></label>
     <label>Dành cho trẻ em? (YouTube bắt buộc khai báo) <select name="kids" required><option value="">— chọn —</option><option value="no">Không dành cho trẻ em</option><option value="yes">Dành cho trẻ em</option></select></label>
@@ -196,3 +208,4 @@
   {{ action(v, 'delete', csrf, user, 'danger') }}
 </details>{% endif %}
 {% endblock %}
+{% block scripts %}<script src="/static/texts.js?v={{ version }}" data-csrf="{{ csrf }}"></script>{% endblock %}

@@ -206,6 +206,8 @@ Mỗi lần quét theo chủ đề dùng 2 lệnh tìm kiếm và khoảng 2 l�
 
 - Ở chế độ **Testing**, tài khoản phải nằm trong danh sách người dùng thử và kết nối hết hạn sau 7 ngày. Chuyển sang
   **In production** (mục Audience) rồi kết nối lại để không phải làm lại mỗi tuần.
+- Kết nối trước bản 0.3.0 chỉ có quyền xem và đăng. Muốn sửa, xoá video ở trang **Kênh**: bấm **Kết nối thêm kênh YouTube**, chọn lại
+  đúng kênh đó và đánh dấu đủ các quyền. Kênh giữ nguyên ngôn ngữ đã gán.
 - Mở dashboard qua tên miền thì cần loại **Web application** và khai báo `https://<tên miền>/youtube/callback`.
 - Hạn mức mặc định là 100 lượt tải lên mỗi ngày cho một dự án (tra ngày 2026-12-26). Hết hạn mức thì worker chờ 6 giờ rồi thử lại.
 - Mã truy cập kênh nằm trong `library/youtube/`. Đừng chia sẻ thư mục đó.

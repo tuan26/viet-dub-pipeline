@@ -24,6 +24,8 @@
     <label>Khi tự đăng, dành cho trẻ em? (YouTube bắt buộc khai báo) <select name="kids"><option value="">— chọn —</option>
       <option value="no" {{ 'selected' if options.kids is false }}>Không dành cho trẻ em</option><option value="yes" {{ 'selected' if options.kids }}>Dành cho trẻ em</option></select></label>
   </div>
+  <label>AI viết tiêu đề, mô tả và thẻ <select name="texts"><option value="auto" {{ 'selected' if options.texts != 'manual' }}>Tự viết sẵn cho mọi bản có đăng (tốn thêm ít tiền AI)</option>
+    <option value="manual" {{ 'selected' if options.texts == 'manual' }}>Chỉ viết khi tôi bấm</option></select></label>
   {% if admin %}<div class="actions"><button class="primary" name="action" value="save">Lưu</button>
     {% if options.saved %}<button name="action" value="reset" formnovalidate>Quay về theo pipeline.toml</button>{% endif %}</div>{% endif %}
   </fieldset>
