@@ -1,6 +1,7 @@
 """When to make a video ourselves, and the worker step that does it in place of a download."""
 from __future__ import annotations
 
+import json
 import os
 import time
 from pathlib import Path
@@ -20,8 +21,37 @@ def _ready(cfg: Config) -> None:
         raise VietdubError("Cần AI viết kịch bản: đặt translator trong [dubbing] là auto, hoặc tên một dịch vụ.")
 
 
-def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None) -> str | None:
-    """Queue one video to make; without a topic the AI chooses, without minutes the configured length is used.
+_KEY = "create_options"
+MAX_TOPICS = 50
+
+
+def choices(cfg: Config, store: Store) -> dict:
+    """[create] with what was chosen on the dashboard, plus ``topics``: named ones to make first, in order."""
+    raw = store.setting(_KEY)
+    return {**cfg.create, "topics": [], **(json.loads(raw) if raw else {})}
+
+
+def choose(cfg: Config, store: Store, enabled: bool, theme: str, per_week, minutes, topics: str) -> None:
+    theme = " ".join(theme.split())[:100]
+    names = list(dict.fromkeys(" ".join(line.split()) for line in topics.splitlines() if line.strip()))
+    try:
+        per_week, minutes = int(per_week), float(minutes)
+    except (TypeError, ValueError):
+        raise VietdubError("Số video mỗi tuần và thời lượng phải là số.") from None
+    if not theme:
+        raise VietdubError("Lĩnh vực không được trống.")
+    if not 1 <= per_week <= 14 or not 1 <= minutes <= 15:
+        raise VietdubError("Mỗi tuần từ 1 đến 14 video, mỗi video từ 1 đến 15 phút.")
+    if len(names) > MAX_TOPICS or any(len(x) > 100 for x in names):
+        raise VietdubError(f"Tối đa {MAX_TOPICS} chủ đề, mỗi chủ đề không quá 100 ký tự.")
+    if enabled:
+        _ready(cfg)
+    store.set_setting(_KEY, json.dumps({"enabled": enabled, "theme": theme, "per_week": per_week, "minutes": minutes, "topics": names}, ensure_ascii=False))
+
+
+def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None, article: str = "") -> str | None:
+    """Queue one video to make; without a topic the AI chooses, without minutes the chosen length is used.
+    ``article``: the Wikipedia article to base it on, when it is not named like the topic.
     None when another worker was first."""
     _ready(cfg)
     if minutes is not None and not 1 <= minutes <= 15:
@@ -31,25 +61,29 @@ def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None
     done = store.add({"id": vid, "source": CREATED, "title": topic, "license": "owned", "language": "vi", "state": "APPROVED",
                       "duration": minutes and minutes * 60,  # the wanted length, until the film exists
                       "rights_basis": "video tự dựng từ lời dẫn AI và ảnh giấy phép mở"})
+    if done and article:
+        store.set_setting(f"article:{vid}", " ".join(article.split())[:100])
     return vid if done else None
 
 
 def when_idle(cfg: Config, store: Store) -> str | None:
     """Queue a video when no usable one turned up for a while and nothing is being processed."""
-    c = cfg.create
+    c = choices(cfg, store)
     if not c["enabled"] or store.busy_or_recent(time.time() - c["after_hours"] * 3600) \
             or store.count_created(time.time() - 7 * 86400) >= c["per_week"]:
         return None
-    vid = add(cfg, store)
+    vid = add(cfg, store, c["topics"][0] if c["topics"] else "")
+    if vid and c["topics"]:
+        store.set_setting(_KEY, json.dumps({**json.loads(store.setting(_KEY)), "topics": c["topics"][1:]}, ensure_ascii=False))
     if vid:
         store.log(vid, "create", "info", f"Không có video phù hợp trong {c['after_hours']:g} giờ qua: tự tạo một video")
     return vid
 
 
-def _trending(cfg: Config, log: Callable[[str], None]) -> list[str]:
+def trending(cfg: Config, store: Store, log: Callable[[str], None]) -> list[str]:
     """Titles people watch now in the channel's field. Optional: any problem means none."""
     try:
-        theme = cfg.create["theme"][:100]
+        theme = choices(cfg, store)["theme"][:100]
         saved = next((r for r in trends.reports(cfg.library) if r["query"] == theme), None)
         if os.environ.get("YOUTUBE_API_KEY") and (not saved or saved["scanned_at"] < time.time() - 3 * 86400):
             log("Xem chủ đề đang được quan tâm")
@@ -67,10 +101,11 @@ def build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) ->
     from ..engines.translate import ChatConfig
 
     _ready(cfg)
-    d = cfg.dubbing
+    d, c = cfg.dubbing, choices(cfg, store)
     slug = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug()
     film, topic = cfg.library / "created" / f"{slug}.mp4", video["title"] or ""
     made = create.make(cfg.library / "dubbed" / slug, film, ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat,
-                       tts.get(d["tts"], d["voice"]), video["duration"] / 60 if video["duration"] else cfg.create["minutes"], topic, cfg.create["theme"],
-                       store.created_titles(), [] if topic else _trending(cfg, log), log=log)
+                       tts.get(d["tts"], d["voice"]), video["duration"] / 60 if video["duration"] else c["minutes"], topic, c["theme"],
+                       store.created_titles(), [] if topic else trending(cfg, store, log), log=log,
+                       article=store.setting(f"article:{video['id']}") or "")
     return {"path": film, "title": made["title"], "attribution": made["credits"], "page_url": made["source"]}

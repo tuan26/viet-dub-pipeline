@@ -11,7 +11,7 @@
 <section class="card">
   <table><tr><th>#</th><th>Bước</th><th>Trạng thái</th><th>Đang có</th><th>Tiền AI 30 ngày</th></tr>
   {% for r in rows %}<tr><td>{{ loop.index }}</td>
-    <td><b>{{ r.name }}</b><br><span class="muted">{{ r.text }}</span>{% if r.todo %}<br><span class="{{ 'bad' if r.mode == 'missing' else 'warnc' }}">{{ r.todo }}</span>{% endif %}</td>
+    <td><b>{{ r.name }}</b><br><span class="muted">{{ r.text }}</span>{% if r.todo %}<br><span class="{{ 'bad' if r.mode == 'missing' else 'warnc' }}">{{ r.todo }}</span>{% if 'trang Chủ đề' in r.todo %} <a href="/find">Mở trang Chủ đề</a>{% endif %}{% endif %}</td>
     <td><span class="badge {{ icons[r.mode] }}">{{ MODES[r.mode] }}</span></td>
     <td>{% if r.count %}{% if r.link %}<a href="{{ r.link }}">{{ r.count }}</a>{% else %}{{ r.count }}{% endif %}{% else %}<span class="muted">0</span>{% endif %}</td>
     <td>{% if r.paid %}{{ r.money|money(r.unpriced) }}{% else %}<span class="muted">miễn phí</span>{% endif %}</td></tr>{% endfor %}

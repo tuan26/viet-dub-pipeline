@@ -28,7 +28,7 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import creating, describe, flow, options, publishing, review_edit, versions
+from ..auto import creating, describe, flow, options, publishing, review_edit, topics, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
@@ -284,7 +284,7 @@ def create_app(config_path: Path) -> Starlette:
         for v in rows:
             v["qc_summary"] = json.loads(v["qc"]) if v["qc"] else {}
         return render(request, "videos.html", videos=rows, state=state, q=q, source=source, group=group,
-                      minutes=cfg.create["minutes"], lengths=sorted({1, 2, 3, 4, 6, 8, 10, 15, cfg.create["minutes"]}),
+                      minutes=creating.choices(cfg, db())["minutes"], lengths=lengths(),
                       sources=[s["name"] for s in db().source_rows()])
 
     def family(v: dict) -> list[dict]:
@@ -637,15 +637,93 @@ def create_app(config_path: Path) -> Starlette:
                 minutes = float(form["minutes"]) if form.get("minutes") else None
             except ValueError:
                 raise VietdubError("Thời lượng phải là số phút.") from None
-            vid = creating.add(cfg, db(), topic, minutes)
+            vid = creating.add(cfg, db(), topic, minutes, str(form.get("article", "")))
             if not vid:
                 raise VietdubError("Có người khác vừa tạo video; hãy bấm lại.")
         except VietdubError as exc:
             flash(request, str(exc), "error")
             return RedirectResponse("/videos", status_code=303)
-        db().log(vid, "human", "info", f"Yêu cầu tạo video khoảng {minutes or cfg.create['minutes']:g} phút: {topic or 'AI tự chọn chủ đề'}", username=request.state.user["username"])
+        db().log(vid, "human", "info", f"Yêu cầu tạo video khoảng {minutes or creating.choices(cfg, db())['minutes']:g} phút: {topic or 'AI tự chọn chủ đề'}", username=request.state.user["username"])
         flash(request, "Đã xếp hàng. Worker sẽ chọn chủ đề, viết kịch bản và dựng video.")
         return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
+
+    # --- topics: find a video to reuse, or make one
+    def lengths() -> list[float]:
+        return sorted({1, 2, 3, 4, 6, 8, 10, 15, creating.choices(cfg, db())["minutes"]})
+
+    found_items: dict = {}  # what searches returned; the licence is taken from here, never from the page
+
+    @guard("viewer")
+    async def find(request: Request):
+        return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES)
+
+    def topic_api(work):
+        """A JSON request that may ask the AI or another site."""
+        @guard("reviewer")
+        async def endpoint(request: Request):
+            try:
+                body = await request.json()
+                if not isinstance(body, dict):
+                    raise ValueError
+                return JSONResponse(await run_in_threadpool(work, {k: str(v)[:200] for k, v in body.items()}))
+            except VietdubError as exc:
+                return JSONResponse({"error": str(exc)}, status_code=400)
+            except ValueError:
+                return JSONResponse({"error": "Yêu cầu không hợp lệ."}, status_code=400)
+        return endpoint
+
+    def find_search(body: dict) -> dict:
+        items = topics.search(body.get("place", ""), body.get("query", ""))
+        known = {v["id"] for v in db().videos()}
+        for item in items:
+            found_items.pop(item.id, None)
+            found_items[item.id] = item
+        while len(found_items) > 500:
+            found_items.pop(next(iter(found_items)))
+        return {"videos": [{"id": i.id, "title": i.title, "url": i.page_url, "license": i.license, "author": i.attribution,
+                            "language": i.language, "seconds": i.seconds, "known": i.id in known} for i in items]}
+
+    @guard("admin")
+    async def find_add(request: Request):
+        item = found_items.get(str((await request.form()).get("id", "")))
+        try:
+            if item is None:
+                raise VietdubError("Kết quả tìm đã cũ. Hãy tìm lại.")
+            row = {k: getattr(item, k) for k in ("id", "source", "title", "page_url", "download_url", "license", "attribution", "language")}
+            if not db().add(row | {"state": "AWAITING_RIGHTS", "rights_basis": "chờ duyệt: giấy phép do người đăng tự khai"}):
+                raise VietdubError("Video này đã có trong danh sách.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/find", status_code=303)
+        db().log(item.id, "human", "info", "Thêm từ trang Chủ đề", username=request.state.user["username"])
+        flash(request, "Đã thêm. Kiểm tra giấy phép ở trang gốc rồi xác nhận quyền để tải và lồng tiếng.")
+        return RedirectResponse(f"/video?id={quote(item.id, safe='')}", status_code=303)
+
+    @guard("admin")
+    async def find_watch(request: Request):
+        form = await request.form()
+        try:
+            for source in topics.watch(str(form.get("topic", "")), str(form.get("query", ""))):
+                db().upsert_source(auto_config.source_to_row(source), "web")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/find", status_code=303)
+        db().log(None, "human", "info", f"Tự tìm mỗi ngày: {form.get('topic')}", username=request.state.user["username"])
+        flash(request, "Đã thêm vào Nguồn. Mỗi ngày máy tìm tối đa 3 video ở mỗi nơi; video tìm được chờ bạn xác nhận quyền.")
+        return RedirectResponse("/sources", status_code=303)
+
+    @guard("admin")
+    async def find_auto(request: Request):
+        form = await request.form()
+        try:
+            creating.choose(cfg, db(), form.get("enabled") == "yes", str(form.get("theme", "")), form.get("per_week"), form.get("minutes"), str(form.get("topics", "")))
+        except VietdubError as exc:
+            flash(request, f"Chưa lưu: {exc}", "error")
+        else:
+            c = creating.choices(cfg, db())
+            db().log(None, "human", "info", f"Tự làm video khi hết nguồn: {'bật' if c['enabled'] else 'tắt'}, {len(c['topics'])} chủ đề chỉ định", username=request.state.user["username"])
+            flash(request, "Đã lưu.")
+        return RedirectResponse("/find", status_code=303)
 
     @guard("viewer")
     async def trends(request: Request):
@@ -1102,6 +1180,10 @@ def create_app(config_path: Path) -> Starlette:
         Route("/videos", videos), Route("/video", video), Route("/video/action", video_action, methods=["POST"]),
         Route("/review", review), Route("/review/save", review_save, methods=["POST"]),
         Route("/review/preview", review_preview, methods=["POST"]), Route("/media", media),
+        Route("/find", find), Route("/find/add", find_add, methods=["POST"]), Route("/find/watch", find_watch, methods=["POST"]),
+        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
+        Route("/find/suggest", topic_api(lambda b: {"topics": topics.suggest(cfg, db(), b.get("field", ""))}), methods=["POST"]),
+        Route("/find/keywords", topic_api(lambda b: {"query": topics.keywords(cfg, b.get("topic", ""))}), methods=["POST"]),
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),
         Route("/source/edit", source_edit, methods=["GET", "POST"]), Route("/source/action", source_action, methods=["POST"]),
         Route("/source/evidence", source_evidence),
