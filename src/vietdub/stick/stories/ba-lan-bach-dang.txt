@@ -4,6 +4,10 @@ source: Wikipedia: Trận Bạch Đằng (938) | https://vi.wikipedia.org/wiki/T
 source: Wikipedia: Battle of Bạch Đằng (1288) | https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)
 source: Giáo dục Việt Nam: Bãi cọc Cao Quỳ | https://giaoduc.net.vn/van-hoa/bai-coc-cao-quy--chung-tich-cua-hao-kiet-cong-danh-dat-ay-tung-post206118.gd
 source: Tuổi Trẻ: Bãi cọc Cao Quỳ có phải là nơi chống quân Nguyên? | https://tuoitre.vn/bai-coc-cao-quy-co-phai-la-noi-chong-quan-nguyen-20200929213713913.htm
+tags: trận Bạch Đằng, lịch sử Việt Nam, Ngô Quyền, Trần Hưng Đạo, Lê Hoàn, quân Nguyên Mông
+short: 21-26 | Đồng minh bí mật / của Ngô Quyền | Đồng minh bí mật của Ngô Quyền là... Mặt Trăng
+short: 33-40 | Bạch Đằng 938 / Chiếc bẫy sập xuống | Bạch Đằng 938: khoảnh khắc chiếc bẫy sập xuống
+short: 97-103 | Bạch Đằng 1288 / Cả đoàn thuyền mắc cọc | Bạch Đằng 1288: cả đoàn thuyền Nguyên mắc vào bãi cọc
 == Tiếng gỗ gãy | epic
 @ river grey fog : %junk 60 y62 s1.8 to45 ; %junk 85 y56 s1.0 to72 ; general 15 y80 s0.8 point
 Sáng sớm, trên một dòng sông ở miền Bắc Việt Nam. Hàng trăm chiến thuyền đang rút ra biển.

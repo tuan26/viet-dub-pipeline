@@ -28,7 +28,7 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import clips, creating, describe, flow, options, publishing, review_edit, topics, versions
+from ..auto import clips, creating, describe, flow, options, planned, publishing, review_edit, topics, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
@@ -122,6 +122,7 @@ def create_app(config_path: Path) -> Starlette:
         return text if not unpriced else f"{text} + {unpriced} lần gọi chưa có giá" if usd else f"{unpriced} lần gọi chưa có giá"
 
     templates.env.filters["money"] = money
+    templates.env.filters["when"] = lambda t: time.strftime("%H:%M %d/%m", time.localtime(t))
     templates.env.filters["cap"] = _cap
 
     # --- request helpers
@@ -658,7 +659,7 @@ def create_app(config_path: Path) -> Starlette:
     @guard("viewer")
     async def find(request: Request):
         return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES,
-                      stories=creating.stories(db()))
+                      stories=creating.stories(db()), kids=options.load(cfg, db())["kids"])
 
     def topic_api(work):
         """A JSON request that may ask the AI or another site."""
@@ -714,6 +715,20 @@ def create_app(config_path: Path) -> Starlette:
         db().log(vid, "human", "info", "Làm phim người que từ kịch bản có sẵn", username=request.state.user["username"])
         flash(request, "Đã thêm. Máy đọc lời, vẽ hình rồi làm các bản đã chọn trong Cài đặt.")
         return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
+
+    @guard("admin")
+    async def find_plan(request: Request):
+        form = await request.form()
+        try:
+            made = await run_in_threadpool(planned.start, cfg, db(), [str(x) for x in form.getlist("story")], form.get("films"),
+                                           form.get("first"), form.get("last"), str(form.get("kids", "")))
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/find#stories", status_code=303)
+        for vid in made:
+            db().log(vid, "human", "info", "Làm phim người que và lên lịch đăng", username=request.state.user["username"])
+        flash(request, f"Đã xếp hàng {len(made)} phim. Máy làm lần lượt; phim nào xong thì bạn xem và bấm Duyệt, máy tự hẹn giờ đăng cả phim lẫn Short.")
+        return RedirectResponse("/find#stories", status_code=303)
 
     @guard("admin")
     async def find_watch(request: Request):
@@ -1247,7 +1262,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/review", review), Route("/review/save", review_save, methods=["POST"]),
         Route("/review/preview", review_preview, methods=["POST"]), Route("/media", media),
         Route("/find", find), Route("/find/add", find_add, methods=["POST"]), Route("/find/watch", find_watch, methods=["POST"]),
-        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/story", find_story, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
+        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/story", find_story, methods=["POST"]), Route("/find/plan", find_plan, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
         Route("/find/suggest", topic_api(lambda b: {"topics": topics.suggest(cfg, db(), b.get("field", ""))}), methods=["POST"]),
         Route("/find/keywords", topic_api(lambda b: {"query": topics.keywords(cfg, b.get("topic", ""))}), methods=["POST"]),
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),

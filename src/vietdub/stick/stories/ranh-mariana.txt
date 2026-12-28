@@ -4,6 +4,10 @@ source: Live Science: What are the deepest spots in Earth's oceans? | https://ww
 source: The Conversation: The deepest-dwelling fish in the sea is small, pink and delicate | https://theconversation.com/the-deepest-dwelling-fish-in-the-sea-is-small-pink-and-delicate-88991
 source: NOAA Ocean Exploration | https://oceanexplorer.noaa.gov/
 source: Wikipedia: Trieste (bathyscaphe) | https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)
+tags: rãnh Mariana, đại dương, biển sâu, cá ốc, khoa học
+short: 39-42 | Chuyện tình lạ nhất / đại dương | Chuyện tình kỳ lạ nhất đại dương: cá cần câu
+short: 63-67 | Con cá màu hồng / ở độ sâu 8.000 mét | Con cá màu hồng sống ở độ sâu 8.000 mét
+short: 75-81 | Cửa kính nứt / ở độ sâu 9.000 mét | Năm 1960: cửa kính nứt ở độ sâu 9.000 mét
 == Mặt nước | calm
 @ sea : diver 45 y78 swim ; 🚤 75 y62 s1.1 float ; "0 m" y14 s1.2
 Bạn đang nổi giữa Thái Bình Dương. Nước ấm, trời xanh. Mọi thứ thật yên bình.

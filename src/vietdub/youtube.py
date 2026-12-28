@@ -271,6 +271,13 @@ def get_video(library: Path, channel_id: str, video_id: str) -> dict:
     return _plain(_one(_caller(library, channel_id), channel_id, video_id))
 
 
+def long_uploads(library: Path, channel_id: str) -> str:
+    """"allowed", "eligible" (after verifying a phone number), "disallowed", or "" when unknown."""
+    rows = _ask(_caller(library, channel_id), "GET", "channels", {"part": "status", "id": channel_id}).get("items") or [{}]
+    found = rows[0].get("status", {}).get("longUploadsStatus", "")
+    return found if found in ("allowed", "eligible", "disallowed") else ""
+
+
 def _may_manage(library: Path, channel_id: str) -> None:
     if not _load(library, channel_id).get("manage"):
         raise VietdubError("Kênh chưa cho phép sửa và xoá video. Vào trang Phát hành, bấm “Kết nối thêm kênh YouTube”, chọn lại kênh này và "

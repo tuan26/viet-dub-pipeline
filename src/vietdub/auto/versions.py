@@ -138,12 +138,12 @@ def chain(cfg: Config, store: Store, video: dict) -> tuple[dict, list[str]]:
     """What follows by itself once a dub was checked: the other languages, then shorts of
     this one. Everything made here is a draft: a person still approves each version.
     Returns fields to save with the video and notes for the log. Safe to repeat."""
-    from . import clips
+    from . import clips, planned
 
     chosen = options.load(cfg, store)["languages"]
     wanted = [] if video["parent"] else [x for x, o in chosen.items() if o["make"] and x != languages.MAIN
                                        and not (x == languages.ORIGINAL and video["source"] == CREATED)]
-    folders = ["shorts"] if chosen[video["target"] or languages.MAIN]["shorts"] > 0 else []
+    folders = ["shorts"] if chosen[video["target"] or languages.MAIN]["shorts"] > 0 or planned.load(store, video["id"]) else []
     folders += [clips.FOLDER] if clips.wanted(store, video["target"]) else []
     cut = bool(folders)
     if not wanted and not cut:

@@ -4,6 +4,10 @@ source: Bournemouth University: Ancient humans survived the Ice Age | https://ww
 source: IFLScience: Which humans survived the last ice age | https://www.iflscience.com/study-reveals-which-humans-survived-the-last-ice-age-and-which-didn-t-67753
 source: Wikipedia: Last Glacial Maximum | https://en.wikipedia.org/wiki/Last_Glacial_Maximum
 source: Wikipedia: Sungir | https://en.wikipedia.org/wiki/Sungir
+tags: Kỷ Băng Hà, voi ma mút, người tiền sử, sinh tồn
+short: 17-20 | Ngôi nhà xây bằng / xương voi ma mút | Ngôi nhà xây bằng xương voi ma mút là có thật
+short: 31-36 | Phát minh nhỏ xíu / cứu loài người | Phát minh nhỏ xíu giúp con người qua Kỷ Băng Hà
+short: 61-64 | Sói đã trở thành chó / như thế nào? | Sói đã trở thành chó như thế nào?
 == Đêm đầu tiên | tense
 @ snow storm snowing : you 45 shiver cold ; "-20.000" y14 +1
 Gió. Đó là thứ đầu tiên bạn cảm thấy. Một cơn gió lạnh tới mức nó làm răng bạn đau.

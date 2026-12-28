@@ -3,6 +3,10 @@ about: Bạn thức dậy ở nước Ý năm 1348, giữa trận dịch chết 
 source: Wikipedia: Black Death | https://en.wikipedia.org/wiki/Black_Death
 source: World History Encyclopedia: Black Death | https://www.worldhistory.org/Black_Death/
 source: Wikipedia: Black Death in Italy | https://en.wikipedia.org/wiki/Black_Death_in_Italy
+tags: Cái Chết Đen, dịch hạch, lịch sử thế giới, Trung Cổ, 1348
+short: 28-34 | Con chuột chết / dưới gầm bàn ăn | Năm 1348, con chuột chết dưới gầm bàn đáng sợ thế nào?
+short: 96-99 | Vì sao cách ly / gọi là quarantine? | Vì sao cách ly trong tiếng Anh gọi là quarantine?
+short: 136-139 | Người tìm ra / vi khuẩn dịch hạch | Người tìm ra vi khuẩn dịch hạch từng sống ở Việt Nam
 == Buổi sáng im lặng | mystery
 @ bedroom dawn : you 76 y62 lie sleepy s0.8 ; 🔔 45 y25 shake +1
 Bạn mở mắt. Trời đã sáng, nhưng có gì đó rất lạ.

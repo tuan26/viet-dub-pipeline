@@ -3,6 +3,10 @@ about: Từng phút, từng ngày, từng năm trên một Trái Đất không c
 source: Live Science: What would happen to Earth if the sun suddenly vanished? | https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished
 source: Popular Science: If the sun went out, how long would life on Earth survive? | https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/
 source: Discovery: What would happen if the Sun disappeared? | https://www.discovery.com/science/What-Would-Happen-If-the-Sun-Disappeared
+tags: Mặt Trời, Trái Đất, thiên văn, điều gì xảy ra nếu, khoa học
+short: 1-8 | Mặt Trời biến mất / Bạn biết sau bao lâu? | Nếu Mặt Trời biến mất, sau bao lâu bạn mới biết?
+short: 45-48 | Cây chết hết / ta có ngạt thở không? | Nếu cây chết hết, chúng ta có ngạt thở không?
+short: 95-98 | Khi bầu trời / rơi xuống đất | Khi lạnh tới mức cả bầu trời rơi xuống như tuyết
 == Tám phút cuối cùng | mystery
 @ field clear : you 40 happy ; 🌞 72 y25 s1.1 float ; 🐦 20 y35 s0.5 to60 ; ☕ 52 s0.4
 Một buổi trưa bình thường. Trời xanh, gió nhẹ, và bạn đang uống cà phê ngoài hiên.

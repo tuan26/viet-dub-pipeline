@@ -181,9 +181,13 @@ Trang **Chủ đề**: nhập chủ đề, hoặc để AI gợi ý theo lĩnh v
 
 ## Phim người que từ kịch bản có sẵn
 
-Trang **Chủ đề** có danh sách kịch bản viết sẵn, mỗi bài khoảng 15 phút. Bấm **Làm video**: máy đọc lời, vẽ phim người que, thêm nhạc nền
+Trang **Chủ đề** có danh sách kịch bản viết sẵn, mỗi bài khoảng 15 phút. Bấm **Chỉ làm video**: máy đọc lời, vẽ phim người que, thêm nhạc nền
 tự tạo, rồi đi tiếp chuỗi như mọi video khác. Bước tạo phim không gọi AI nên không tốn tiền; dịch sang ngôn ngữ khác và viết tiêu đề thì có.
 Cần `pip install -e '.[stick]'` (đã nằm trong `all`).
+
+**Làm và lên lịch đăng**: chọn nhiều kịch bản, số phim mỗi ngày và khoảng giờ. Máy dựng từng phim, cắt 3 Short ở những đoạn đã chọn sẵn, viết sẵn mô tả
+có mốc thời gian. Bạn xem và bấm **Duyệt** từng phim; mỗi phim duyệt xong nhận giờ trống kế tiếp, được tải lên kênh tiếng Việt ở chế độ riêng tư và
+YouTube tự công khai đúng giờ. Phim dài hơn 15 phút nên kênh phải xác minh số điện thoại trước (youtube.com/verify). Máy phải bật dashboard để dựng và tải lên.
 
 Kịch bản là file chữ trong `src/vietdub/stick/stories/`, cách viết ghi ở đầu `src/vietdub/stick/film.py`. Biểu tượng: Twemoji (CC BY 4.0).
 Chữ: Baloo 2 (SIL OFL 1.1). Nguồn tham khảo của từng bài tự được ghi vào mô tả video.
