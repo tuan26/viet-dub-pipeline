@@ -3,6 +3,10 @@ about: Súng máy, một thiếu tá, và 20.000 con chim không chịu thua.
 source: Wikipedia: Emu War | https://en.wikipedia.org/wiki/Emu_War
 source: Scientific American: The Great Emu War | https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/
 source: National Geographic: The bizarre story of when Australia went to war with emus | https://www.nationalgeographic.com/history/article/australian-emu-war-history
+tags: Chiến tranh Emu, nước Úc, đà điểu, lịch sử hài hước, 1932
+short: 1-5 | Nước Úc từng đánh nhau / với... đà điểu | Nước Úc từng đưa súng máy đi đánh nhau với chim
+short: 67-72 | Gắn súng máy lên xe tải / để đuổi chim | Gắn súng máy lên xe tải để đuổi chim, và cái kết
+short: 75-78 | Chiến tranh Emu / qua mắt con chim | Chiến tranh Emu, nhìn từ phía con chim
 == Phát súng đầu tiên | epic
 @ wheat dawn : soldier 20 fight hold=🔭 ; %gun 38 s1.1 ; %emu 75 x5 s0.9 ; "2/11/1932" y14
 Ngày 2 tháng 11 năm 1932, ở miền Tây nước Úc. Hai khẩu súng máy đã lên đạn. Mười nghìn viên đạn đã sẵn sàng.

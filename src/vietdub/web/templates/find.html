@@ -18,9 +18,22 @@
 <div id="results"></div>{% endif %}
 </div>
 <section class="card stack" id="stories"><h2>Phim người que: kịch bản có sẵn</h2>
-  <p class="muted small" style="margin: 0">Lời dẫn đã viết xong nên bước tạo phim không tốn tiền AI. Chỉ tốn khi dịch sang ngôn ngữ khác và viết tiêu đề.</p>
-  <div class="scroll"><table>{% for s in stories %}<tr><td><b>{{ s.title }}</b><br><span class="muted small">{{ s.about }}</span></td><td class="small" style="white-space: nowrap">khoảng {{ s.minutes }} phút</td>
-    <td style="white-space: nowrap">{% if s.video %}<a href="/video?id={{ s.video|urlencode }}">Xem video</a>{% elif admin %}<form method="post" action="/find/story"><input type="hidden" name="csrf" value="{{ csrf }}"><button name="story" value="{{ s.key }}">Làm video</button></form>{% endif %}</td></tr>{% endfor %}</table></div></section>
+  <p class="muted small" style="margin: 0">Chọn phim rồi bấm <b>Làm và lên lịch đăng</b>: máy dựng phim, cắt 3 Short, viết sẵn mô tả. Phim xong thì bạn xem và bấm Duyệt; máy tự tải lên kênh và hẹn giờ công khai cả phim lẫn Short. Không tốn tiền AI, trừ khi Cài đặt đang bật thêm ngôn ngữ khác hoặc clip TikTok.</p>
+  {% set left = stories|rejectattr('video')|list|length %}
+  <form method="post" action="/find/story" id="one"><input type="hidden" name="csrf" value="{{ csrf }}"></form>
+  <form method="post" action="/find/plan" id="plan" class="stack"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <div class="scroll"><table>{% for s in stories %}<tr>{% if admin %}<td>{% if not s.video %}<input type="checkbox" name="story" value="{{ s.key }}" aria-label="Chọn {{ s.title }}">{% endif %}</td>{% endif %}<td><b>{{ s.title }}</b><br><span class="muted small">{{ s.about }}</span></td><td class="small" style="white-space: nowrap">khoảng {{ s.minutes }} phút</td>
+    <td class="small" style="white-space: nowrap">{% if s.video %}<a href="/video?id={{ s.video|urlencode }}">{{ 'Xem và duyệt' if s.state in ('NEEDS_REVIEW', 'QC_PASS') else 'Xem video' }}</a>{% if s.at %}<br><span class="muted">công khai {{ s.at|when }}</span>{% elif s.planned and s.state not in ('NEEDS_REVIEW', 'QC_PASS', 'READY') %}<br><span class="muted">đang làm</span>{% endif %}
+      {% elif admin %}<button form="one" name="story" value="{{ s.key }}">Chỉ làm video</button>{% endif %}</td></tr>{% endfor %}</table></div>
+  {% if admin and left %}
+  <label class="check"><input type="checkbox" id="allstories"> Chọn tất cả ({{ left }} phim)</label>
+  <div class="grid2">
+    <label>Số phim đăng mỗi ngày <input type="number" name="films" min="1" max="10" value="2" required></label>
+    <label>Phim dành cho trẻ em? <select name="kids" required><option value="">Chọn…</option><option value="no" {{ 'selected' if kids is sameas false }}>Không</option><option value="yes" {{ 'selected' if kids is sameas true }}>Có</option></select></label>
+    <label>Đăng từ mấy giờ <input type="number" name="first" min="0" max="23" value="17" required></label>
+    <label>Đến mấy giờ <input type="number" name="last" min="1" max="24" value="23" required></label></div>
+  <p class="muted small" style="margin: 0">Theo giờ của máy này. Các phim chia đều trong khoảng giờ đó, Short nằm xen giữa hai phim. Hết chỗ trong ngày thì chuyển sang ngày sau.</p>
+  <div><button class="primary">Làm và lên lịch đăng</button></div>{% endif %}</form></section>
 <form method="post" action="/find/auto" class="card stack" id="auto"><h2>Tự làm video khi hết nguồn</h2>
   <input type="hidden" name="csrf" value="{{ csrf }}">
   <fieldset class="stack" style="border: 0; padding: 0; margin: 0; min-width: 0" {{ 'disabled' if not admin }}>

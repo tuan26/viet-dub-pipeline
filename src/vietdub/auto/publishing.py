@@ -15,6 +15,7 @@ from .store import Store
 LONG = "long"
 TIKTOK = "tiktok"  # the channel of a row that goes to the TikTok inbox
 TEXTS = "texts.json"  # titles, description and tags written by AI, per file
+LINK = "{LINK}"  # in the description of a short: becomes the address of its long video
 REMOVED = "REMOVED"  # deleted on YouTube by a person, so never sent again by itself
 WAIT_WHEN_LIMITED = 6 * 3600
 
@@ -185,6 +186,10 @@ def queue(cfg: Config, store: Store, video: dict, wanted: dict[str, str], channe
 def after_approval(cfg: Config, store: Store, video_id: str, username: str | None = None) -> str | None:
     """Where automatic publishing is chosen: queue the approved version and the shorts it had when
     it was approved. Returns a message, or None when it is not chosen for this language."""
+    from . import planned
+
+    if planned.load(store, video_id):
+        return planned.schedule(cfg, store, video_id, username)
     video, chosen = store.get(video_id), options.load(cfg, store)
     if chosen["languages"][video["target"] or languages.MAIN]["publish"] != "auto":
         return None
@@ -208,6 +213,18 @@ def after_approval(cfg: Config, store: Store, video_id: str, username: str | Non
         return message
 
 
+def _finish(store: Store, row: dict, body: dict) -> None:
+    """What is only known when the upload begins."""
+    status, about = body["status"], body["snippet"]["description"]
+    soon = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + 600))
+    if status.get("publishAt") and status["publishAt"] < soon:  # it waited in the queue past its time
+        status["publishAt"] = soon
+    if LINK in about:
+        long = next((u for u in store.uploads(row["video_id"]) if u["kind"] == LONG and u["state"] == "DONE"), None)
+        lines = [x.replace(LINK, f"https://youtu.be/{long['youtube_id']}") if long else x for x in about.splitlines() if long or LINK not in x]
+        body["snippet"]["description"] = "\n".join(lines).strip()
+
+
 def send(cfg: Config, store: Store, row: dict) -> str:
     file = Path(row["file"])
     stat = file.stat() if file.is_file() else None
@@ -215,7 +232,10 @@ def send(cfg: Config, store: Store, row: dict) -> str:
         raise VietdubError("File đã được xuất lại sau khi xếp hàng nên không đăng. Hãy duyệt và đăng bản mới.")
     if row["channel"] == TIKTOK:
         return tiktok.upload(cfg.library, file, row["session"], lambda s: store.set_upload(row["id"], session=s or None))
-    return youtube.upload(cfg.library, row["channel"], file, json.loads(row["body"]), row["session"],
+    body = json.loads(row["body"])
+    if not row["session"]:
+        _finish(store, row, body)
+    return youtube.upload(cfg.library, row["channel"], file, body, row["session"],
                           lambda s: store.set_upload(row["id"], session=s),
                           lambda sent: store.set_upload(row["id"], sent=sent, locked_at=time.time()))
 

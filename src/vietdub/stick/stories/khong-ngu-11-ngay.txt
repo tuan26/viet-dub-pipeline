@@ -3,6 +3,10 @@ about: Randy Gardner, 17 tuổi, và 264 giờ thức trắng đổi cả ngành
 source: NPR: The 60th anniversary of Randy Gardner's world record | https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record
 source: NPR: The haunting effects of going days without sleep | https://www.npr.org/2017/12/27/573739653/the-haunting-effects-of-going-days-without-sleep
 source: Wikipedia: Randy Gardner sleep deprivation experiment | https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment
+tags: không ngủ, Randy Gardner, giấc ngủ, bộ não, khoa học
+short: 1-4 | Cậu học sinh / 11 ngày không ngủ | Cậu học sinh 17 tuổi thức 11 ngày vì một bài thi khoa học
+short: 31-34 | Vì sao thiếu ngủ / làm bạn cáu gắt? | Vì sao thiếu ngủ làm bạn dễ cáu gắt?
+short: 71-74 | Ngày thứ 11 / 100 trừ 7 bằng mấy? | Không ngủ 11 ngày rồi làm toán: chuyện gì xảy ra?
 == Một ý tưởng rất tệ | happy
 @ bedroom night : student 35 crazy ; 🕐 60 y30 s0.8 spin ; "264 h" y12 +1
 Ba giờ sáng. Bạn thức khuya xem nốt một tập phim, và ngày mai bạn sẽ như xác sống.

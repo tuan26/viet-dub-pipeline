@@ -28,6 +28,7 @@ class Clip:
     title: str
     first: int  # positions in the list of lines, inclusive
     last: int
+    heading: str = ""  # shown above the picture the whole time
 
 
 def check_options(options: dict) -> dict:
@@ -98,6 +99,17 @@ def candidates(lines: list[Segment], total: float, levels: list[float], min_seco
     return out
 
 
+def _marked(mark: dict, lines: list[Segment], total: float) -> Clip | None:
+    """The passage from sentence ``first`` to ``last``; None when they are no longer in the video."""
+    at = [n for n, s in enumerate(lines) if mark["first"] <= s.index <= mark["last"]]
+    if not at:
+        return None
+    i, j = at[0], at[-1]
+    start = min(max(lines[i].start - 0.15, lines[i - 1].end if i else 0.0, 0.0), lines[i].start)
+    end = min(lines[j].end + 0.6, lines[j + 1].start - 0.05 if j + 1 < len(lines) else total)
+    return Clip(start, max(end, lines[j].end), 0.0, _title(mark["title"]), i, j, mark["heading"])
+
+
 def select(options: list[Clip], count: int) -> list[Clip]:
     """The best clips that do not overlap, best first."""
     chosen: list[Clip] = []
@@ -159,14 +171,18 @@ def _ass_time(seconds: float) -> str:
     return f"{cs // 360000}:{cs // 6000 % 60:02d}:{cs // 100 % 60:02d}.{cs % 100:02d}"
 
 
-def captions(lines: list[Segment], start: float, end: float, target: str = "vi") -> str:
+def captions(lines: list[Segment], start: float, end: float, target: str = "vi", heading: str = "") -> str:
     """ASS subtitles for one clip: a few words at a time, large, above the player buttons."""
     head = (f"[Script Info]\nScriptType: v4.00+\nPlayResX: {WIDTH}\nPlayResY: {HEIGHT}\nWrapStyle: 0\n\n"
             "[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, "
             "Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-            "Style: Main,Arial,76,&H00FFFFFF,&H00000000,&H00000000,-1,1,6,0,2,110,110,470\n\n"
+            "Style: Main,Arial,76,&H00FFFFFF,&H00000000,&H00000000,-1,1,6,0,2,110,110,470\n"
+            "Style: Head,Arial,74,&H0000E5FF,&H00000000,&H00000000,-1,1,7,0,8,60,60,330\n\n"
             "[Events]\nFormat: Layer, Start, End, Style, Text\n")
     rows = []
+    if heading:
+        text = re.sub(r"[{}\\]", "", heading).replace("\n", "\\N")
+        rows.append(f"Dialogue: 1,{_ass_time(0)},{_ass_time(end - start)},Head,{text}")
     for line in lines:
         # braces start ASS commands and a backslash starts an escape
         pieces = _pieces(re.sub(r"[{}\\]", "", _text(line)), target)
@@ -195,7 +211,7 @@ def render(video: Path, clip: Clip, lines: list[Segment], out: Path, layout: str
     graph += ",setsar=1"
     subtitle = out.with_suffix(".ass")
     if with_captions:
-        subtitle.write_text(captions(lines, clip.start, clip.end, target), encoding="utf-8")
+        subtitle.write_text(captions(lines, clip.start, clip.end, target, clip.heading), encoding="utf-8")
         graph += f",ass={subtitle.name}"  # relative to cwd: absolute Windows paths need fragile escaping here
     length = clip.end - clip.start
     cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{clip.start:.3f}", "-t", f"{length:.3f}", "-i", str(video.resolve()),
@@ -211,9 +227,9 @@ def render(video: Path, clip: Clip, lines: list[Segment], out: Path, layout: str
 
 def make(video: Path, lines: list[Segment], out_dir: Path, rights: Rights, options: dict | None = None,
          chat: Callable[[str, str], str] | None = None, cut_confirmed: bool = False,
-         log: Callable[[str], None] = print, target: str = "vi") -> list[dict]:
+         log: Callable[[str], None] = print, target: str = "vi", marked: list[dict] | None = None) -> list[dict]:
     """Write short_NN.mp4 and short_NN.txt into ``out_dir``, replacing an earlier set only
-    once the new one is complete."""
+    once the new one is complete. ``marked``: passages an author already chose, used instead of searching."""
     o = check_options(options or {})
     check_cut_rights(rights.license, cut_confirmed)
     if not video.is_file():
@@ -224,12 +240,16 @@ def make(video: Path, lines: list[Segment], out_dir: Path, rights: Rights, optio
     lines = sorted((s for s in lines if _text(s) and s.start < total), key=lambda s: s.start)
     if not lines:  # no dialogue: go by sound alone, in five-second steps
         lines = [Segment(n + 1, n * 5.0, min(n * 5.0 + 5, total), "") for n in range(int(total // 5))]
-    log("Tìm đoạn nổi bật")
-    found = candidates(lines, total, loudness(video), o["min_seconds"], o["max_seconds"])
-    if not found:
+    clips, chosen_by = [_marked(m, lines, total) for m in marked or []], "author"
+    clips = [c for c in clips if c]
+    if not clips:
+        log("Tìm đoạn nổi bật")
+    found = [] if clips else candidates(lines, total, loudness(video), o["min_seconds"], o["max_seconds"])
+    if not found and not clips:
         raise VietdubError(f"Không có đoạn nào dài {o['min_seconds']:.0f}–{o['max_seconds']:.0f} giây để cắt.")
-    clips, chosen_by = None, "rules"
-    if chat is not None:
+    if not clips:
+        clips, chosen_by = None, "rules"
+    if chat is not None and not clips:
         pool = select(found, o["count"] * 3)
         try:
             clips = choose_with_ai(pool, lines, o["count"], chat, target)

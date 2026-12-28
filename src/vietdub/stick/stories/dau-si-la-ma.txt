@@ -4,6 +4,10 @@ source: National Geographic: Two gladiators enter, only one leaves alive, right?
 source: History: 10 things you may not know about Roman gladiators | https://www.history.com/articles/10-things-you-may-not-know-about-roman-gladiators
 source: Live Science: Did Roman gladiators really fight to the death? | https://www.livescience.com/archaeology/romans/did-roman-gladiators-really-fight-to-the-death
 source: Discover: Gladiators get a thumbs-up | https://www.discovermagazine.com/gladiators-get-a-thumbs-up-11924
+tags: đấu sĩ La Mã, Colosseum, La Mã cổ đại, lịch sử thế giới
+short: 35-41 | Đấu sĩ La Mã / ăn gì mỗi ngày? | Đấu sĩ La Mã thật ra ăn gì mỗi ngày?
+short: 73-76 | Ngón cái chúc xuống / nghĩa là chết? | Ngón cái chúc xuống nghĩa là chết? Phim đã lừa bạn
+short: 101-106 | Cuộc nổi dậy bắt đầu / từ nhà bếp | Spartacus: cuộc nổi dậy bắt đầu bằng dao nhà bếp
 == Cánh cổng mở ra | epic
 @ arena : gladiator 45 scared hold=🗡️ ; "50.000" y14 +1
 Cát nóng dưới chân. Ánh nắng làm bạn lóa mắt. Và rồi bạn nghe thấy tiếng gầm.

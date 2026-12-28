@@ -3,6 +3,10 @@ about: Kẻ lừa đảo lịch lãm nhất thế kỷ 20, từ tháp Eiffel t�
 source: Smithsonian Magazine: The Man Who Sold the Eiffel Tower. Twice. | https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/
 source: La tour Eiffel (trang chính thức): Who sold the Eiffel Tower? | https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower
 source: Wikipedia: Victor Lustig | https://en.wikipedia.org/wiki/Victor_Lustig
+tags: Victor Lustig, tháp Eiffel, lừa đảo, Al Capone, lịch sử
+short: 19-24 | Chiếc hộp / biết in tiền | Chiếc hộp biết in tiền: cú lừa kinh điển của Victor Lustig
+short: 79-86 | Người dám lừa / Al Capone | Người dám lừa cả trùm mafia Al Capone
+short: 104-106 | Vượt ngục giữa ban ngày / bằng một cái giẻ | Vượt ngục giữa ban ngày bằng ga trải giường và một cái giẻ
 == Món hàng 7.000 tấn | mystery
 @ paris : conman 28 smug ; "?" 80 y20 s1.4 beat ; "7.300 t" 50 y92 s0.7 +1
 Bạn có một món hàng cần bán. Nó cao 300 mét, nặng hơn 7.000 tấn, và nằm ngay giữa Paris.

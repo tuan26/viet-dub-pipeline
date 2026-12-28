@@ -4,6 +4,10 @@ source: Royal Geographical Society: Shackleton expedition timeline | https://www
 source: PBS NOVA: Shackleton timeline | https://www.pbs.org/wgbh/nova/shackletonexped/1914/timeline.html
 source: Ernest Shackleton, South (Project Gutenberg) | https://gutenberg.org/cache/epub/5199/pg5199-images.html
 source: History: Shackleton's Endurance survival | https://history.com/news/shackleton-endurance-survival
+tags: Shackleton, tàu Endurance, Nam Cực, sinh tồn, thám hiểm
+short: 15-18 | Trốn vé lên tàu / đi Nam Cực | Trốn vé lên tàu đi Nam Cực và câu trả lời để đời
+short: 81-83 | Đám mây trắng / hóa ra là con sóng | Ông tưởng đó là mây. Hóa ra là một con sóng khổng lồ
+short: 110-116 | 28 người ra đi / bao nhiêu người về? | Tàu Endurance: 28 người ra đi, bao nhiêu người trở về?
 == Con tàu trên băng | mystery
 @ ice night snowing : %ship 60 y62 s2.2 shake ; captain 22 sad R ; "1915" y14
 Tháng 10 năm 1915. Giữa Nam Cực, cách nơi có người ở gần nhất hơn một nghìn cây số, một con tàu đang kêu gào.

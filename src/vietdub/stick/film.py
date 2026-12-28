@@ -4,6 +4,8 @@ A story is a text file. ``@`` starts a picture, other lines are read aloud:
 
     title: ...
     source: Name | https://...
+    tags: one, two
+    short: 21-26 | words / on the picture | title      (sentences 21 to 26, counted over the whole story)
     == Part name | tense
     @ street night raining : man 30 scared walk ; 🐀 65 s0.6 ; "1348"
     A sentence.
@@ -54,6 +56,8 @@ class Story:
     title: str = ""
     about: str = ""
     sources: list = field(default_factory=list)
+    tags: list = field(default_factory=list)
+    shorts: list = field(default_factory=list)  # {"first", "last", "heading", "title"}
     parts: list = field(default_factory=list)  # {"name", "mood", "shots"}
 
     def script(self) -> dict:
@@ -131,6 +135,13 @@ def parse(text: str, key: str = "") -> Story:
             k, _, v = line.partition(":")
             if k == "source":
                 story.sources.append(v.strip())
+            elif k == "tags":
+                story.tags = [t.strip() for t in v.split(",") if t.strip()]
+            elif k == "short":
+                m = re.fullmatch(r"\s*(\d+)-(\d+) \| (.+?) \| (.+)", v)
+                if not m or not 1 <= int(m[1]) <= int(m[2]):
+                    raise VietdubError(f"{where}: Short phải viết dạng “21-26 | chữ trên hình | tiêu đề”.")
+                story.shorts.append({"first": int(m[1]), "last": int(m[2]), "heading": m[3].replace(" / ", "\n"), "title": m[4].strip()})
             elif k in ("title", "about"):
                 setattr(story, k, v.strip())
             else:

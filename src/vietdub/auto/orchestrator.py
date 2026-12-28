@@ -32,7 +32,7 @@ from ..engines import translate
 from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
 from . import sources as sources_module
-from . import clips, creating, describe, options, publishing, versions
+from . import clips, creating, describe, options, planned, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -160,6 +160,7 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
 def check(cfg: Config, store: Store, video: dict) -> dict:
     result = qc_module.check(Path(video["out_dir"]), cfg.qc)
     publishing.write_title(cfg, store, video)
+    creating.describe_story(store, video)
     describe.prepare(cfg, store, video, long=True)
     fields, notes = versions.chain(cfg, store, video)
     for text in notes:
@@ -191,15 +192,17 @@ def cut_shorts(cfg: Config, store: Store, video: dict) -> int:
     # someone may ask for shorts by hand where none are cut automatically: then the configured number applies
     count, for_tiktok = options.of(cfg, store, video["target"])["shorts"], clips.wanted(store, video["target"])
     # the confirmation for a written permission was required when the job was queued
-    made = 0
-    if count or not for_tiktok:
+    made, story, plan = 0, creating.story_of(store, video), planned.load(store, video["id"])
+    if count or plan or not for_tiktok:
+        marked = story.shorts[:None if plan else count or cfg.shorts["count"]] if story else None
         made = len(shorts_module.make(out / report["output"], lines, out / "shorts",
                                       rights_of(video), {**cfg.shorts, "count": count or cfg.shorts["count"]}, chat,
-                                      cut_confirmed=True, log=progress, target=versions.spoken(video)))
+                                      cut_confirmed=True, log=progress, target=versions.spoken(video), marked=marked))
     if for_tiktok:
         progress("Cắt clip TikTok")
         made += clips.cut(cfg, store, video, out / report["output"], lines, rights_of(video), chat, progress)
     progress("Viết mô tả và thẻ cho Short")
+    creating.describe_story(store, video)
     describe.prepare(cfg, store, video, long=False)
     return made
 
@@ -324,6 +327,8 @@ def run_shorts(cfg: Config, store: Store, worker: str, steps: Steps, log, beat: 
             made = steps.shorts(cfg, store, video)
         store.finish_shorts(video["id"], "DONE")
         store.log(video["id"], "shorts", "info", f"Đã cắt {made} video ngắn [{worker}]", time.time() - started)
+        if planned.load(store, video["id"]) and store.get(video["id"])["state"] == "READY":  # approved before they were cut
+            planned.schedule(cfg, store, video["id"])
     except (KeyboardInterrupt, SystemExit):
         store.finish_shorts(video["id"], "QUEUED")
         raise

@@ -41,6 +41,10 @@ Câu ba.
 def test_every_story_is_whole(key):
     story = film.load(key)
     assert 2400 < story.words < 4500 and story.sources and all("https://" in s for s in story.sources)
+    assert len(story.shorts) == 3 and story.tags and sum(len(t) + 3 for t in story.tags) < 480
+    lines = [x for s in story.script()["sections"] for x in s["lines"]]
+    for m in story.shorts:  # about 20 to 60 seconds, and a title with room for more
+        assert m["last"] <= len(lines) and 45 < sum(len(x.split()) for x in lines[m["first"] - 1:m["last"]]) < 190 and len(m["title"]) <= 90
     assert all(1 <= len(s.lines) <= 3 for p in story.parts for s in p["shots"])
     for p in story.parts:  # a thing cannot wait for a sentence that never comes
         for s in p["shots"]:
@@ -87,7 +91,7 @@ def test_button_makes_a_checked_video_without_any_ai(tmp_path, monkeypatch):
     cfg.dubbing["translator"] = "none"
     c = client(tmp_path)
     token = setup_admin(c)
-    assert "Làm video" in c.get("/find").text
+    assert "Chỉ làm video" in c.get("/find").text
     assert "Không có kịch bản" in c.post("/find/story", data={"csrf": token, "story": "../x"}).text and not store.videos()
     assert "Đã thêm" in c.post("/find/story", data={"csrf": token, "story": "thu"}).text
     assert "Xem video" in c.get("/find").text

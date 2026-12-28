@@ -70,7 +70,12 @@ def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None
 def stories(store: Store) -> list[dict]:
     """The ready-written stick-figure stories, each with the video already made from it, if any."""
     made = {store.setting(f"story:{v['id']}"): v["id"] for v in store.videos() if v["source"] == CREATED}
-    return [{**s, "video": made.get(s["key"])} for s in stick.library()]
+    rows = []
+    for s in stick.library():
+        vid = made.get(s["key"])
+        plan = json.loads(store.setting(f"plan:{vid}") or "{}") if vid else {}
+        rows.append({**s, "video": vid, "planned": bool(plan), "at": plan.get("at"), "state": store.get(vid)["state"] if vid else None})
+    return rows
 
 
 def add_story(store: Store, key: str) -> str | None:
@@ -81,6 +86,38 @@ def add_story(store: Store, key: str) -> str | None:
     done = store.add({"id": vid, "source": CREATED, "title": story.title, "license": "owned", "language": "vi", "state": "APPROVED",
                       "rights_basis": "phim người que tự vẽ, kịch bản có sẵn của vietdub"})
     return vid if done else None
+
+
+def story_of(store: Store, video: dict) -> stick.Story | None:
+    """The ready story a Vietnamese version was made from."""
+    key = None if video["parent"] else store.setting(f"story:{video['id']}")
+    try:
+        return stick.load(key) if key else None
+    except VietdubError:
+        return None  # the story was taken out of the program since
+
+
+def describe_story(store: Store, video: dict) -> None:
+    """Descriptions and tags of such a film come with the story, so no AI has to write them."""
+    from . import publishing
+
+    story = story_of(store, video)
+    if not story or not story.tags:
+        return
+    out = Path(video["out_dir"])
+    file, starts, n = out / publishing.TEXTS, {}, 0
+    saved = json.loads(file.read_text(encoding="utf-8")) if file.exists() else {}
+    rows = {s["index"]: s["start"] for s in json.loads((out / "work" / "segments.json").read_text(encoding="utf-8"))}
+    for part in story.parts:
+        starts[part["name"]] = int(rows.get(n + 1, 0)) if n else 0  # YouTube wants the first chapter at 0:00
+        n += sum(len(s.lines) for s in part["shots"])
+    chapters = "\n".join(f"{t // 60}:{t % 60:02d} {name}" for name, t in starts.items())
+    for r in publishing.items(store, video):
+        if not r["texts"]:
+            long = r["kind"] == publishing.LONG
+            about = f"{story.about}\n\n{chapters}" if long else f"Xem trọn câu chuyện: {publishing.LINK}\n{story.title}"
+            saved[r["kind"]] = {"titles": [r["title"]], "description": about, "tags": story.tags, "file_mtime": r["file"].stat().st_mtime}
+    file.write_text(json.dumps(saved, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def when_idle(cfg: Config, store: Store) -> str | None:
