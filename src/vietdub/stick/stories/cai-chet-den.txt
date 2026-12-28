@@ -1,0 +1,237 @@
+title: Một ngày sống giữa Cái Chết Đen năm 1348: bạn trụ được bao lâu?
+about: Bạn thức dậy ở nước Ý năm 1348, giữa trận dịch chết chóc nhất lịch sử châu Âu.
+source: Wikipedia: Black Death | https://en.wikipedia.org/wiki/Black_Death
+source: World History Encyclopedia: Black Death | https://www.worldhistory.org/Black_Death/
+source: Wikipedia: Black Death in Italy | https://en.wikipedia.org/wiki/Black_Death_in_Italy
+== Buổi sáng im lặng | mystery
+@ bedroom dawn : you 76 y62 lie sleepy s0.8 ; 🔔 45 y25 shake +1
+Bạn mở mắt. Trời đã sáng, nhưng có gì đó rất lạ.
+Không có tiếng gà, không có tiếng rao bánh mì, chỉ có tiếng chuông nhà thờ, và nó không chịu ngừng.
+@ street dawn : you 50 shock ; "1348" y14 +1 ; "Siena" y27 s0.7 +1
+Bạn bước ra đường.
+Đây là thành phố Siena, nước Ý, mùa xuân năm 1348, và bạn vừa thức dậy ngay giữa trận dịch chết chóc nhất trong lịch sử châu Âu.
+@ paper : man 14 ; woman 28 ; man 42 c=green ; death 60 ; ❓ 80 s1.2 beat ; "?" y15 +1
+Trong khoảng 5 năm, nó sẽ lấy đi từ một phần ba đến một nửa số người trên cả lục địa.
+Hãy nhìn hai người hàng xóm của bạn. Theo xác suất, ít nhất một trong ba người các bạn sẽ không còn ở đây vào mùa đông.
+@ street : you 40 think ; 🐀 75 s0.4 to90 ; "24h" y15 +1
+Câu hỏi hôm nay rất đơn giản: với tất cả những gì bạn biết ở thế kỷ 21, bạn có sống nổi không?
+Chúng ta sẽ đi từng giờ một. Và tôi báo trước, kẻ giết bạn không phải là thứ mà mọi người xung quanh đang sợ.
+== Nó đến từ đâu | tense
+@ sea dusk waves : %ship 20 y55 s1.6 to45 ; %ship 70 y52 s1.1 to85 ; "1347" y14
+Trước khi ăn sáng, bạn cần biết chuyện gì đã xảy ra. Quay lại tháng 10 năm 1347, một đoàn tàu buôn cập cảng Messina, trên đảo Sicily.
+Họ trở về từ Biển Đen, nơi hàng hóa phương Đông đổ về châu Âu: lụa, gia vị, và lông thú.
+@ harbor dusk : merchant 25 happy up ; %ship 72 y62 s1.7 ; merchant 40 shock +1
+Người dân chạy ra bến để đón hàng.
+Nhưng khi bước lên boong, họ thấy phần lớn thủy thủ đã chết, còn những người sống thì sốt cao và không đứng nổi.
+@ deck dusk : sailor 25 lie sick ; sailor 60 kneel sick ; sailor 85 cower sick
+Trên người họ có những cục sưng to bằng quả trứng, ở nách và ở bẹn, màu đen sẫm, đau tới mức chạm nhẹ cũng hét lên.
+@ harbor storm : officer 25 angry point ; %ship 65 y60 s1.5 to98 ; 🐀 40 s0.35 to10 +1 ; 🐀 48 s0.3 to14 +1
+Chính quyền hoảng sợ, ra lệnh đuổi đoàn tàu ra khỏi cảng ngay lập tức.
+Nhưng đã quá muộn. Có những hành khách không ai để ý đã rời tàu từ trước, bằng bốn chân.
+@ map : "Messina" 38 y70 s0.6 ; 💀 40 y60 s0.5 ; arrow 42 58 60 40 ; 💀 63 y36 s0.5 +1 ; arrow 60 40 75 28 +1 ; 💀 78 y25 s0.5 +1
+Từ Messina, căn bệnh đi theo những con đường buôn bán.
+Đầu năm 1348 nó tới Venice, Genoa, rồi Pisa, mùa hè tới Paris, và trước khi năm kết thúc thì nó đã vượt biển sang Anh.
+@ yellow : peasant 25 walk to60 ; "1348" y14 ; 💀 82 s1.1 bob +1
+Vào thời mà người ta đi bộ, cưỡi ngựa, và không có máy bay, tốc độ đó là khủng khiếp.
+Ở vài nơi, cái chết đi nhanh ngang với một thương nhân đang vội.
+@ castle : mongol 20 x3 point ; 💀 45 y30 s0.5 to70 toy20 ; 💀 40 y40 s0.4 to66 toy28 ; "Caffa" y12 s0.8
+Có một câu chuyện nổi tiếng về điểm khởi đầu. Trước đó, quân Mông Cổ bao vây thành phố cảng Caffa, bên bờ Biển Đen, và chính họ mắc bệnh.
+Một người Ý tên là Gabriele de Mussi kể rằng họ đã dùng máy bắn đá, ném xác người chết qua tường thành.
+@ castle : scientist 30 think ; ❓ 60 y35 s1.2 beat
+Nghe như phim, nhưng nhiều khả năng ông không hề có mặt ở đó. Các nhà sử học cho rằng có thể chuyện này bị thổi phồng.
+Lũ chuột trong thành vốn đâu cần ai ném giúp. Chúng tự biết đường đi.
+@ mountain : 🐀 15 s0.4 to40 ; 🐪 65 x3 s0.8 to85 ; "1338" y14 +1
+Vậy trước nữa thì sao? Các nhà khoa học đã tìm thấy dấu vết của vi khuẩn này trong những ngôi mộ ở Kyrgyzstan, Trung Á.
+Trên bia mộ có khắc năm 1338 và một chữ rất ngắn gọn: dịch bệnh. Tức là tử thần đã khởi hành trước cả chục năm.
+== Bữa sáng nguy hiểm | mystery
+@ tavern : you 30 sit ; 🍞 47 s0.6 ; 🍺 58 s0.6 ; granny 82 L
+Bây giờ quay lại buổi sáng của bạn. Bạn đói.
+Trên bàn có bánh mì đen và một cốc bia nhạt. Đúng vậy, bia cho bữa sáng, chuyện hoàn toàn bình thường ở thời này.
+@ tavern : you 30 sit happy hold=🍞 ; 🐀 55 s0.45 ; ❗ 55 y55 s0.5 beat +1
+Bạn cầm miếng bánh lên, và phát hiện có người đã gặm trước.
+Một con chuột đen, nằm ngay dưới gầm bàn, và nó không chạy đi. Vì nó đã chết.
+@ red shake : 🐀 50 s1.6 r180 ; "!" 75 y40 s2 beat
+Đây là khoảnh khắc quan trọng nhất trong ngày của bạn. Người hàng xóm bên cạnh sẽ cúi xuống, cầm đuôi con chuột, rồi ném ra đường.
+@ blue : 🐀 25 ; arrow 34 80 46 80 ; %flea 56 y78 s0.8 shake ; arrow 66 80 76 80 ; you 86 scared
+Còn bạn thì biết sự thật. Trong máu con chuột là vi khuẩn dịch hạch, và trên lông nó là những con bọ chét.
+Khi con chuột chết và lạnh dần, lũ bọ chét đói bụng sẽ đi tìm chỗ ấm hơn. Chỗ ấm gần nhất chính là bạn.
+@ dark : %flea 50 y55 s1.7 shake ; 🦠 25 y40 s0.6 float +1 ; 🦠 78 y35 s0.5 float +1
+Con bọ chét này còn có một mánh rất ác.
+Vi khuẩn làm tắc dạ dày của nó, nên nó cắn mãi mà vẫn đói, và mỗi lần cắn nó lại nôn vi khuẩn vào vết thương của bạn.
+@ street : man 25 think ; woman 50 think ; merchant 75 think ; ❓ 50 y30 s1.1 float +1
+Các nhà khoa học ngày nay vẫn tranh luận, có thể cả chấy và rận trên người cũng góp phần làm bệnh lan nhanh như vậy.
+Nhưng ở năm 1348, không ai nghi ngờ bất cứ con bọ nào. Họ có những giả thuyết khác, và chúng thú vị hơn nhiều.
+== Vì sao mọi người nghĩ mình bị bệnh | happy
+@ hall : king 25 sit ; scientist 65 point c=purple ; "Paris" y14 s0.8
+Hãy nghe thử những bộ óc giỏi nhất thời đó. Vua Pháp hỏi các giáo sư của Đại học Paris: vì sao dân của ta chết?
+@ space : 🪐 30 y40 s1.1 float ; 🔴 52 y35 s0.6 float ; 🟠 70 y42 s0.8 float ; "1345" y14 +1
+Các giáo sư nghiên cứu rất nghiêm túc rồi trả lời: tại Sao Thổ, Sao Hỏa và Sao Mộc.
+Ba hành tinh này đã đứng gần nhau vào năm 1345, và làm không khí trên Trái Đất bị thối.
+@ street fog : man 30 sick ; 💨 55 y50 s1.2 float ; woman 78 hold=💐
+Từ đó sinh ra thuyết khí độc. Mùi hôi là bệnh, mùi thơm là thuốc.
+Vì vậy ai ra đường cũng cầm một bó hoa trên tay, và dí nó vào mũi như bạn dí điện thoại vào mặt.
+@ room : doctor 30 L point ; man 60 lie sick ; 🔥 85 s0.7 beat ; 🧅 75 y30 s0.6 float +1 ; 🧄 88 y30 s0.6 float +1
+Thầy thuốc khuyên bạn đốt gỗ thơm trong nhà, không tắm nước nóng, và đừng ngủ ban ngày.
+Có nơi còn khuyên đặt hành tây trong phòng để nó hút khí độc. Thứ duy nhất nó hút được là khách tới chơi nhà.
+@ paper : doctor 25 hold=🔪 ; man 55 sit scared ; 🩸 72 y50 s0.7 drop +1 ; 🩸 82 y58 s0.6 drop +1
+Còn nếu bạn đã bệnh, cách chữa phổ biến là trích máu, tức là rạch tay cho máu chảy bớt ra.
+Bạn đang sốt, mất nước, kiệt sức, và bác sĩ quyết định lấy thêm máu của bạn. Cảm ơn bác sĩ.
+@ street : plague 50 point ; ❌ 50 y45 s1.6 +1 ; "1348" 20 y15 +1 ; "≈1619" 80 y15 +1
+À, và chắc bạn đang chờ nhân vật này: ông bác sĩ mặt nạ mỏ chim.
+Xin lỗi phải làm bạn thất vọng, bộ đồ nổi tiếng đó mãi gần 300 năm sau mới xuất hiện. Năm 1348 chưa hề có ông ấy.
+== Giữa trưa: đi chợ | tense
+@ street : you 25 walk to60 ; peasant 75 lie dead ; woman 90 cry kneel
+Đã tới trưa. Bạn cần thức ăn, nên bạn phải đi qua thành phố.
+Cứ vài căn nhà lại có một cánh cửa đóng kín, và phía sau cánh cửa ấy là sự im lặng.
+@ street grey : monk 25 pray ; peasant 55 dig ; peasant 75 dig L ; 🪦 90
+Người giàu đã bỏ chạy về nông thôn từ lâu. Người nghèo thì ở lại, vì không có nơi nào để chạy.
+Tiền công của người đào huyệt tăng vọt, vì đó là nghề mà gần như không ai sống đủ lâu để nghỉ hưu.
+@ church grey : monk 30 bow sad ; ⚰️ 60 s0.8 ; ⚰️ 78 s0.8 ; ⚰️ 92 s0.8
+Các linh mục bị ảnh hưởng nặng không kém, bởi vì công việc của họ là ngồi sát giường người sắp chết để nghe lời xưng tội.
+Người càng tử tế, ở lại chăm sóc người khác, thì lại càng dễ chết. Đó là điều tàn nhẫn nhất của trận dịch này.
+@ grave dusk : elder 45 kneel cry hat=beret ; 🪦 62 s0.6 ; 🪦 69 s0.6 ; 🪦 76 s0.6 ; 🪦 83 s0.6 ; 🪦 90 s0.6
+Ở chính thành phố Siena này có một người tên là Agnolo di Tura. Ông làm nghề đóng giày và ghi chép biên niên sử.
+Ông viết một câu mà gần 700 năm sau người ta vẫn trích lại: tôi đã chôn năm đứa con của mình bằng chính đôi tay này.
+@ grave dusk : elder 45 pray cry hat=beret
+Không chuông, không nước mắt, ông kể, vì ai cũng nghĩ mình là người tiếp theo.
+Nhiều người tin rằng đó là ngày tận thế.
+@ church storm : 🔨 25 y40 shake ; ❌ 50 y40 s1.4 +1
+Siena khi đó đang xây một nhà thờ định sẽ thuộc hàng lớn nhất thế giới. Công trình dừng lại vì dịch.
+Bức tường dang dở ấy vẫn đứng đó cho tới tận hôm nay, như một câu nói bị cắt ngang giữa chừng.
+@ shop : merchant 72 L ; you 28 point say="Bánh?" ; 🪙 50 y60 s0.6 ; 🍶 50 y66 s0.6 +1
+Bạn tìm được một cửa hàng vẫn còn mở. Người bán không cho bạn chạm vào hàng.
+Ông ta đẩy ra một cái bát đựng giấm và chỉ vào đó. Bạn phải thả tiền xu vào giấm, rồi mới được nhận bánh.
+@ yellow : 🪙 35 y50 s1.1 drop ; 🍶 60 s1.2 ; ✅ 82 y40 s0.8 +1
+Ông tin rằng giấm đuổi được khí độc.
+Khoa học ngày nay sẽ nói: ừ, axit cũng diệt được một số vi khuẩn đấy. Một ông bán bánh vừa phát minh ra nước rửa tay mà không hề hay biết.
+@ street grey : 🐖 25 s0.8 ; 🐖 42 s0.7 ; you 70 shock L ; 🐄 88 s0.9
+Trên đường về, bạn thấy lợn và bò đi lang thang giữa phố, không người chăn.
+Ngoài cánh đồng, lúa chín rũ xuống mà không ai gặt. Thế giới không nổ tung. Nó chỉ đơn giản là hết người trông coi.
+@ court : judge 50 y52 s0.8 ; man 22 shrug ; ❓ 80 y40 s0.9 float +1
+Tòa án đóng cửa vì thẩm phán đã chết. Giấy tờ thừa kế chất đống, vì người thừa kế cũng chết trước khi kịp ký tên.
+Có gia đình, tài sản đổi chủ bốn lần chỉ trong một tháng. Người giữ nó cuối cùng là một ông chú xa mà chẳng ai nhớ mặt.
+== Buổi chiều: ba dạng của cái chết | mystery
+@ room : man 35 sit sick ; 🤒 65 y40 float ; "1" 85 y20 s1.5
+Bạn về tới nhà và thấy người bạn cùng phòng đang run. Đừng lại gần vội. Dịch hạch có ba dạng.
+Dạng thứ nhất là thể hạch, do bọ chét cắn. Sốt, ớn lạnh, rồi hạch sưng to bằng quả trứng, thậm chí bằng quả táo.
+@ blue : bars "Sống=5,Chết=5" ; "≈" y14 s1.4 ; "1" 12 y16 s1.2
+Nghe đáng sợ, nhưng đây là dạng nhẹ nhất. Nếu không chữa, khoảng ba đến sáu người trong mười người bệnh sẽ chết, thường là trong vòng 10 ngày.
+@ red : man 35 sick ; 💨 55 y48 s0.9 float ; you 80 scared L ; "2" 12 y16 s1.2
+Dạng thứ hai là thể phổi. Vi khuẩn vào phổi, và bây giờ bệnh lây qua tiếng ho, từ người sang người, không cần chuột nữa.
+Không có kháng sinh thì gần như không ai qua khỏi, và nhiều người chết chỉ trong hai hoặc ba ngày.
+@ dark : man 50 lie dead ; 🩸 30 y30 s0.7 float ; "3" 12 y16 s1.2
+Dạng thứ ba là thể nhiễm trùng máu. Hiếm nhất và nhanh nhất.
+Có người lên giường ngủ khi vẫn thấy khỏe, và không bao giờ thức dậy.
+@ tavern : man 30 laugh hold=🍺 ; merchant 60 laugh L hold=🍗 ; death 88 smug +1
+Nhà văn Boccaccio, người sống qua trận dịch ở Florence, viết rằng có những người ăn trưa với bạn bè.
+Rồi ăn tối với tổ tiên của mình ở thế giới bên kia.
+@ paper : "Black Death" y20 s1.1 ; 📜 30 s1.1 ; ❌ 30 y70 s1.1 +1 ; scientist 72 point L
+Nhân tiện, người thời đó không gọi nó là Cái Chết Đen. Họ gọi là đại dịch, hay cái chết lớn.
+Cái tên nghe rợn người mà bạn biết chỉ phổ biến mãi về sau này.
+== Những người mất trí vì sợ | tense
+@ street dusk : monk 25 walk to70 x4 ; "33½" y14 +1
+Khoảng bốn giờ chiều, có tiếng hát vang ngoài đường. Một đoàn người đang diễu hành, tự quất roi vào lưng mình.
+Họ đi từ thị trấn này qua thị trấn khác trong 33 ngày rưỡi, tin rằng nếu tự trừng phạt đủ đau, Chúa sẽ tha cho thế giới.
+@ map : monk 20 walk to80 y60 s0.7 ; 🦠 26 y70 s0.4 float ; 🦠 40 y66 s0.4 float +1 ; 🦠 62 y70 s0.4 float +1
+Trên thực tế, một đám đông kiệt sức, đầy vết thương hở, đi bộ từ thành phố bệnh sang thành phố khỏe.
+Giáo hoàng cũng thấy không ổn, và năm 1349 ông đã ra lệnh cấm.
+@ village dusk : man 25 angry point x3 ; man 75 cower scared c=teal ; woman 87 cower scared
+Còn một chuyện nữa mà chúng ta không được phép lướt qua. Khi sợ hãi, con người tìm ai đó để đổ lỗi.
+Tin đồn lan ra rằng người Do Thái đã bỏ độc vào giếng nước. Hoàn toàn bịa đặt, và chính họ cũng đang chết vì dịch.
+@ dark : 🕯️ 30 ; 🕯️ 50 ; 🕯️ 70 ; "1349" y20 +1
+Nhưng hàng trăm cộng đồng đã bị tấn công và xóa sổ.
+Riêng ở Strasbourg, tháng 2 năm 1349, hàng trăm người bị thiêu sống, trước cả khi bệnh dịch đến được thành phố đó.
+@ dark : 🕯️ 50 s1.3 beat
+Con vi khuẩn không làm điều đó. Con người làm.
+== Những người chọn cách khác | happy
+@ tavern : man 22 laugh dance ; woman 42 laugh dance ; merchant 62 laugh dance ; 🎶 82 y35 s0.9 float
+Không phải ai cũng cầu nguyện. Một số người nghĩ ngược lại hoàn toàn: nếu ngày mai chết, thì tối nay phải vui.
+Họ đi từ quán rượu này sang quán rượu khác, vào cả nhà người lạ mà uống, vì chủ nhà có còn đâu để đuổi họ ra.
+@ field : man 15 sit happy ; woman 30 sit happy ; man 45 sit laugh c=green ; woman 60 sit laugh c=purple ; 📖 82 y55 float +1
+Nhóm khác thì trốn về một ngôi nhà ở quê, khóa cổng, ăn nhẹ, uống nhẹ, và cấm nhắc tới cái chết.
+Boccaccio đã dùng đúng bối cảnh đó để viết cuốn Mười Ngày: bảy cô gái và ba chàng trai, trốn dịch, mỗi ngày kể nhau nghe mười câu chuyện.
+@ room : you 30 phone ; 📱 60 y45 s1.1 bob ; 😂 80 y40 s0.9 float +1
+Một nhóm bạn trẻ bị kẹt trong nhà, và tự làm nội dung giải trí cho nhau suốt mười ngày.
+Nói cách khác, năm 1348 đã có người phát minh ra việc cày phim mùa giãn cách.
+@ river : man 30 pray x2 ; 🌊 70 y70 s1.2 float ; "Avignon" y14 s0.8 +1
+Ở chiều ngược lại, có nơi người ta chết nhanh tới mức nghĩa trang không còn chỗ.
+Tại Avignon, giáo hoàng phải ban phép thánh cho cả một dòng sông, để thi thể thả xuống đó được coi như đã chôn trong đất thánh.
+== Buổi tối: ai có cách đúng | calm
+@ harbor dusk : %ship 70 y58 s1.5 float ; officer 25 point ; "Venice" y13 s0.8 ; "40" 45 y35 s1.6 +1
+Trong bóng tối cũng có vài người tìm ra hướng đi đúng, dù họ chẳng biết gì về vi khuẩn.
+Ở vùng biển Adriatic, tàu lạ phải neo ngoài khơi và chờ. Lúc đầu là 30 ngày, sau thành 40 ngày.
+@ blue : "quaranta = 40" y25 ; arrow 50 35 50 52 +1 ; "quarantine" y65 s1.2 +1
+Trong tiếng Ý, 40 là quaranta.
+Và từ đó sinh ra chữ quarantine, nghĩa là cách ly, một chữ mà cả thế giới bỗng dưng thuộc lòng vào năm 2020.
+@ castle : gangster 25 c=purple hat=beret point angry ; "Milan" y14 s0.8 ; 🧱 60 x3 s0.6 +1 ; 🚪 82 s0.8 +1
+Thành phố Milan thì chọn cách khác. Có tài liệu kể rằng ba nhà đầu tiên có người bệnh đã bị xây tường bít kín.
+Cả người bệnh lẫn người khỏe ở bên trong. Tàn nhẫn không tưởng, và Milan là một trong những nơi chịu thiệt hại nhẹ hơn.
+@ hall : emperor 50 sit sad hat=crown c=white ; 🔥 25 s1.1 beat ; 🔥 75 s1.1 beat ; "Avignon" y14 s0.8
+Ở Avignon, bác sĩ của giáo hoàng bắt ông ngồi một mình giữa hai đống lửa lớn, suốt nhiều tuần, giữa mùa hè.
+Lý do thì sai hoàn toàn. Họ muốn đốt sạch khí độc. Nhưng kết quả thì đúng: chuột và bọ chét ghét lửa, và khách khứa cũng vậy.
+@ hall : emperor 45 happy hat=crown c=white ; 🔥 75 beat ; ✅ 60 y30 s0.9 +1
+Giáo hoàng sống sót.
+Đôi khi trong lịch sử, bạn làm đúng vì một lý do hết sức ngớ ngẩn, và như thế vẫn tính là đúng.
+== Vậy bạn sống sót thế nào | epic
+@ yellow : you 25 think ; "1" 45 y25 ; 🐀 62 ; ❌ 62 y75 s0.9 +1
+Trời sắp tối, và đã đến lúc lập kế hoạch. Bạn không có kháng sinh, nhưng bạn có kiến thức.
+Việc thứ nhất, tránh xa chuột chết. Bịt mọi lỗ hổng, treo thức ăn lên cao, và đừng bao giờ chạm vào chúng bằng tay không.
+@ yellow : you 25 point ; "2" 45 y25 ; 🧼 60 s0.8 bob ; 👕 78 s0.9 +1
+Việc thứ hai, giữ sạch quần áo và chăn nệm. Phơi nắng, giặt nước sôi, để diệt bọ chét và chấy rận.
+Hàng xóm sẽ nghĩ bạn bị điên. Cứ để họ nghĩ vậy, vì bạn đang là người khỏe nhất khu phố.
+@ yellow : you 20 ; "3" 45 y25 ; man 75 sick ; arrow 32 60 62 60 +1 ; arrow 62 60 32 60 +1
+Việc thứ ba, không lại gần người đang ho.
+Nếu buộc phải chăm sóc ai đó, hãy che kín mũi miệng, rửa tay, và ở nơi thoáng gió.
+@ field : you 30 run to75 ; 🏠 12 ; "4" 45 y20
+Việc thứ tư, nếu có thể, hãy rời thành phố thật sớm.
+Lời khuyên y học nổi tiếng nhất thời trung cổ chỉ có ba chữ La Tinh, dịch ra là: đi nhanh, đi xa, về muộn.
+@ paper : doctor 25 up happy ; doctor 25 shock ; 😅 70 y40 s1.1 +1
+Đó là lời khuyên từ thời cổ đại, và nó thật sự có tác dụng.
+Trớ trêu là nhiều bác sĩ đã áp dụng ngay lập tức, và bỏ lại tất cả bệnh nhân.
+@ village : you 25 say="Mèo!" ; 🐈 50 s0.8 ; 🐀 72 s0.5 to90 ; ❤️ 50 y45 s0.6 beat +1
+Việc thứ năm, nuôi một con mèo, nhưng đừng ôm nó. Mèo bắt chuột rất giỏi, nhưng nó cũng có thể mang bọ chét và cả bệnh về cho bạn.
+Nghe đau lòng, nhưng năm nay mèo chỉ là đồng nghiệp, chưa phải là bạn thân.
+@ yellow : you 30 up happy ; ✅ 62 y40 s0.7 ; ✅ 72 y40 s0.7 ; ✅ 82 y40 s0.7 +1
+Làm đủ năm việc đó, bạn đã tránh được gần như mọi con đường lây chính.
+Không ai tính được con số chính xác, nhưng rủi ro của bạn giảm đi rất nhiều so với phần còn lại của thành phố.
+== Đêm xuống | sad
+@ bedroom night : you 40 sit sad ; 🕯️ 60 s0.6
+Bây giờ là đêm. Tiếng chuông cuối cùng cũng ngừng, vì người kéo chuông đã chết hồi chiều.
+Bạn ngồi bên ngọn nến và tự kiểm tra cổ, nách, và bẹn. Không có gì. Hôm nay bạn vẫn sống.
+@ grey : bars "1346=100,1353=60" ; "%" y12
+Ngoài kia, khi trận dịch lắng xuống vào đầu những năm 1350, châu Âu đã mất hàng chục triệu người.
+Ở nhiều vùng, phải mất hơn một thế kỷ rưỡi dân số mới trở lại như cũ.
+@ field dawn : peasant 25 ; king 60 L angry ; 💰 42 y45 s0.8 float +1
+Nhưng câu chuyện có một đoạn kết mà ít ai ngờ. Vì thiếu người làm, nông dân bỗng nhiên trở nên quý giá.
+Họ đòi tăng lương, và lần đầu tiên sau nhiều thế kỷ, các ông chủ đất buộc phải gật đầu.
+@ field : peasant 30 angry point say="Tăng lương!" ; king 70 shock L ; 📜 86 y40 s0.8 float +1
+Nước Anh ra luật cấm trả lương cao hơn trước dịch.
+Luật đó hiệu quả tới mức vài chục năm sau, năm 1381, nông dân kéo cả đội quân vào thẳng London.
+@ wheat : peasant 25 happy up ; woman 50 happy ; kid 70 laugh dance ; 🍖 88 y60 s0.7 bob
+Những người sống sót được ăn ngon hơn cha ông của họ: nhiều thịt hơn, nhiều bánh mì hơn.
+Nhiều nhà sử học tin rằng chế độ nông nô ở Tây Âu đã rạn vỡ nhanh hơn, chính vì một con bọ chét.
+@ church : 🖼️ 30 y45 s1.1 ; death 55 dance ; king 70 dance scared ; peasant 85 dance scared
+Nghệ thuật cũng đổi khác. Suốt nhiều thế kỷ sau, trên tường nhà thờ xuất hiện một đề tài mới: vũ điệu của thần chết.
+Bộ xương nắm tay vua, giáo hoàng, nông dân, trẻ nhỏ, và tất cả cùng nhảy thành một hàng. Thông điệp rất rõ: ở đây ai cũng như ai.
+@ lab : scientist 30 point ; 🧬 65 y40 s1.1 float ; ❗ 85 y40 s0.7 beat +1
+Dấu vết còn nằm ngay trong người sống. Năm 2022, các nhà khoa học so sánh DNA từ xương người chết trước và sau trận dịch ở London.
+Họ cho rằng những người mang một biến thể gen miễn dịch có cơ hội sống cao hơn. Giới khoa học vẫn còn đang tranh luận về kết quả này.
+@ blue : 🧬 50 y45 s1.2 float ; you 20 shock ; "700" 82 y40 s1.3 +1
+Nếu đúng, thì có người hôm nay đang mang trong mình món quà từ một tổ tiên đã sống sót năm 1348.
+Và món quà đó có mặt trái: cũng chính gen ấy có thể liên quan tới vài bệnh tự miễn ở thời hiện đại.
+== Kẻ giết người vẫn còn đó | mystery
+@ lab : scientist 35 point ; 🦠 65 y40 s0.9 float ; "1894" y14 +1
+Mãi tới năm 1894, trong một đợt dịch ở Hồng Kông, bác sĩ Alexandre Yersin mới tìm ra thủ phạm dưới kính hiển vi.
+Vi khuẩn ấy mang tên ông: Yersinia pestis.
+@ mountain : scientist 35 happy hat=straw ; 🐎 60 ; ❤️ 80 y35 s0.8 beat ; "Nha Trang" y14 s0.8
+Và nếu cái tên Yersin nghe quen quen, thì bạn đúng rồi. Ông đã sống phần lớn cuộc đời ở Nha Trang.
+Ông lập viện Pasteur tại đó, tìm ra cao nguyên Lâm Viên nơi có Đà Lạt ngày nay, và được chôn cất ngay trên đất Việt Nam.
+@ hospital : doctor 30 happy hold=💊 ; you 65 happy ; ✅ 85 y35 s0.9 beat +1
+Tin vui là ngày nay dịch hạch chữa được bằng kháng sinh thông thường, miễn là phát hiện sớm.
+Tin ít vui hơn là nó chưa hề biến mất. Mỗi năm thế giới vẫn ghi nhận những ca bệnh mới, ở Madagascar, Congo, và cả nước Mỹ.
+@ street dawn : you 50 happy ; 🌞 78 y25 s0.9 float ; 🐦 25 y40 s0.6 to75
+Vậy, bạn có sống qua được năm 1348 không? Nếu nhớ tránh chuột, tránh bọ chét, và tránh người ho, cơ hội của bạn cao hơn hẳn một ông giáo sư Paris.
+Không phải vì bạn thông minh hơn ông ấy. Mà vì bạn được đứng trên vai 700 năm những người đã không chịu ngừng hỏi tại sao.
+@ yellow : you 30 say="?" ; death 70 shrug ; 💬 50 y25 s0.9 beat +1
+Còn bạn, bạn nghĩ mình trụ được bao lâu: một ngày, một tuần, hay cả năm?
+Hãy viết câu trả lời ở phần bình luận. Và nhớ rửa tay trước khi gõ phím nhé.

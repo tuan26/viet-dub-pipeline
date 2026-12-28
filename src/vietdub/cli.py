@@ -404,7 +404,7 @@ def _auto(args: argparse.Namespace) -> int:
     import time
 
     from .auto import config as auto_config
-    from .auto import creating, dashboard, orchestrator, publishing, versions
+    from .auto import clips, creating, dashboard, orchestrator, publishing, versions
     from .auto.store import Store
 
     cfg = auto_config.load(args.config)
@@ -497,7 +497,9 @@ def _auto(args: argparse.Namespace) -> int:
             store.release(video_id, target)
         store.log(video_id, "human", "info", f"{args.action}: {getattr(args, 'note', '') or ''}".strip())
         print(f"{video_id} → {store.get(video_id)['state']}")
-        if args.action == "approve" and (message := publishing.after_approval(cfg, store, video_id)):
+        for step in (publishing, clips) if args.action == "approve" else ():
+            if not (message := step.after_approval(cfg, store, video_id)):
+                continue
             print(f"  {message}")
     return 0
 

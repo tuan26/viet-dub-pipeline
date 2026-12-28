@@ -124,7 +124,7 @@ def test_process_says_what_is_missing(tmp_path, paid, monkeypatch):
     now = modes()
     assert now["Tìm video"] == "you"  # a folder only holds what a person puts there
     assert now["Xác minh quyền sử dụng"] == now["Đăng YouTube"] == "auto" and now["Lồng tiếng Việt"] == "missing"
-    assert "tiếng Anh" in flow.stages(cfg, store)[-1]["todo"]  # no channel for that language
+    assert "tiếng Anh" in next(r for r in flow.stages(cfg, store) if r["name"] == "Đăng YouTube")["todo"]  # no channel for that language
     store.sql("UPDATE sources SET type = 'commons', rights = 'needs_approval'")
     now = modes()
     assert now["Tìm video"] == "auto" and now["Xác minh quyền sử dụng"] == "you"

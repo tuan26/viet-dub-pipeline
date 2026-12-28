@@ -149,6 +149,27 @@
 </section>
 {% endif %}
 
+{% if clips or tiktok_wanted %}
+<section class="card stack" id="tiktok">
+  <h2>Clip TikTok</h2>
+  {% if not clips %}<p class="muted">Chưa có clip. {{ 'Đang chờ hoặc đang cắt.' if v.shorts in ('QUEUED', 'RUNNING') else 'Bấm nút cắt ở mục Short 9:16 để cắt.' }}</p>{% else %}
+  <form method="post" action="/video/tiktok" class="stack"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ v.id }}">
+    {% for s in clips %}{% set waiting = s.upload and s.upload.state in ('QUEUED', 'RUNNING') %}{% set link = '/media?id=' ~ (v.id|urlencode) ~ '&kind=tiktok&name=' ~ s.file %}
+    <fieldset class="pubitem"><div class="row between"><label class="check"><input type="checkbox" name="kind" value="{{ s.kind }}" {{ 'checked' if not s.done and not waiting }} {{ 'disabled' if waiting }}>
+      <b>Clip {{ loop.index }}</b> <span class="muted">{{ s.seconds|round|int }} giây · {{ '%.1f'|format(s.bytes / 1e6) }} MB{{ ' · đang chờ gửi' if waiting else ' · đã gửi' if s.done }}</span></label>
+      <span class="actions"><a class="button" href="{{ link }}" target="_blank">Xem</a> <a class="button" href="{{ link }}&download=1">Tải MP4</a></span></div>
+      <label>Mô tả để dán khi đăng <textarea rows="4" readonly>{{ s.caption }}</textarea></label></fieldset>{% endfor %}
+    <p class="muted small">Khi đăng trên TikTok, dán mô tả ở trên và bật nhãn nội dung do AI tạo vì clip dùng giọng máy.</p>
+    {% if v.state != 'READY' %}<p class="muted small">Duyệt bản này xong mới gửi được.</p>
+    {% elif not tiktok_account %}<p class="small">Chưa kết nối TikTok: tải clip về rồi tự đăng, hoặc kết nối ở trang <a href="/publish#tiktok">Phát hành</a>.</p>
+    {% elif allowed(user.role, 'reviewer') %}
+    {% if v.license == 'licensed' %}<label class="check"><input type="checkbox" name="permitted" value="1" required> Văn bản cho phép bao gồm cắt và phát hành trên TikTok</label>{% endif %}
+    {% if clips|selectattr('done')|list %}<label class="check"><input type="checkbox" name="again" value="1"> Gửi lại cả những clip đã gửi</label>{% endif %}
+    <div><button class="primary">Gửi vào hộp thư TikTok</button></div>{% endif %}
+  </form>{% endif %}
+</section>
+{% endif %}
+
 {% if publishable and v.state != 'READY' and publishable|selectattr('texts')|list %}
 <section class="card"><h2>Tiêu đề, mô tả và thẻ sẽ dùng khi đăng</h2>
   <p class="muted small">AI viết từ lời thoại. {{ 'Bản này đang đặt tự đăng: duyệt xong là đăng với đúng nội dung dưới đây.' if publish_mode == 'auto' else 'Duyệt xong bạn sửa được trước khi bấm đăng.' }}</p>

@@ -138,10 +138,14 @@ def chain(cfg: Config, store: Store, video: dict) -> tuple[dict, list[str]]:
     """What follows by itself once a dub was checked: the other languages, then shorts of
     this one. Everything made here is a draft: a person still approves each version.
     Returns fields to save with the video and notes for the log. Safe to repeat."""
+    from . import clips
+
     chosen = options.load(cfg, store)["languages"]
     wanted = [] if video["parent"] else [x for x, o in chosen.items() if o["make"] and x != languages.MAIN
                                        and not (x == languages.ORIGINAL and video["source"] == CREATED)]
-    cut = chosen[video["target"] or languages.MAIN]["shorts"] > 0
+    folders = ["shorts"] if chosen[video["target"] or languages.MAIN]["shorts"] > 0 else []
+    folders += [clips.FOLDER] if clips.wanted(store, video["target"]) else []
+    cut = bool(folders)
     if not wanted and not cut:
         return {}, []
     if video["license"] == "licensed":
@@ -159,8 +163,8 @@ def chain(cfg: Config, store: Store, video: dict) -> tuple[dict, list[str]]:
     if cut and video["shorts"] not in ("QUEUED", "RUNNING"):
         out = Path(video["out_dir"])
         report = json.loads((out / "report.json").read_text(encoding="utf-8")) if (out / "report.json").exists() else None
-        made = shorts.load(out / "shorts", out / report["output"]) if report else None
-        if report and (made is None or made["stale"]):  # new, or exported again since
+        made = [shorts.load(out / f, out / report["output"]) for f in folders] if report else []
+        if any(m is None or m["stale"] for m in made):  # new, or exported again since
             fields = {"shorts": "QUEUED", "shorts_error": None}
             notes.append("Đã xếp hàng cắt Short.")
     return fields, notes

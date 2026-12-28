@@ -15,8 +15,8 @@ ALLOWED = {
 }
 CREATED = "created"  # the source name of videos this system made itself
 _CREATED = {
-    "vi": "Video dựng tự động bằng vietdub: lời dẫn do AI viết dựa trên bài tham khảo ở trên và do giọng máy đọc.",
-    "en": "Made automatically with vietdub: the narration was written by AI from the reference above and is read by a synthetic voice.",
+    "vi": "Video dựng tự động bằng vietdub: lời dẫn do AI viết dựa trên tài liệu tham khảo ở trên và do giọng máy đọc.",
+    "en": "Made automatically with vietdub: the narration was written by AI from the references above and is read by a synthetic voice.",
     "ja": "vietdubによる自動制作動画です。ナレーションは上記の参考記事をもとにAIが作成し、合成音声で読み上げています。",
 }
 _CREDITS = {

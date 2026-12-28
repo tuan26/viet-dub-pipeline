@@ -1,0 +1,200 @@
+title: Bạn bị bán làm đấu sĩ La Mã: sự thật khác hẳn trong phim
+about: Một mùa giải trong đời đấu sĩ: ăn gì, tập gì, ai sống, ai chết.
+source: National Geographic: Two gladiators enter, only one leaves alive, right? | https://www.nationalgeographic.com/magazine/article/two-gladiators-enter-only-one-leaves-alive-right-think-again-feature
+source: History: 10 things you may not know about Roman gladiators | https://www.history.com/articles/10-things-you-may-not-know-about-roman-gladiators
+source: Live Science: Did Roman gladiators really fight to the death? | https://www.livescience.com/archaeology/romans/did-roman-gladiators-really-fight-to-the-death
+source: Discover: Gladiators get a thumbs-up | https://www.discovermagazine.com/gladiators-get-a-thumbs-up-11924
+== Cánh cổng mở ra | epic
+@ arena : gladiator 45 scared hold=🗡️ ; "50.000" y14 +1
+Cát nóng dưới chân. Ánh nắng làm bạn lóa mắt. Và rồi bạn nghe thấy tiếng gầm.
+Không phải sư tử. Đó là 50 nghìn người đang hét lên, và họ hét vì bạn.
+@ arena : gladiator 25 fight scared hold=🗡️ ; gladiator 75 fight angry L hold=🔱 ; emperor 50 y55 s0.7
+Trước mặt bạn là một gã to gấp rưỡi bạn. Bạn chắc rằng một trong hai người sẽ chết hôm nay, vì phim nào cũng nói vậy.
+Tin vui là phim nói sai gần hết. Tin ít vui hơn là phần đúng còn lại cũng khá tệ.
+@ paper : you 30 shock ; 🎬 65 y48 s1.1 ; ❌ 65 y48 s0.9 +1
+Hôm nay, bạn sẽ sống trọn một mùa giải của một đấu sĩ La Mã.
+Từ lúc bị bán, tới bữa ăn, tới tập luyện, tới trận đấu, và tới câu hỏi lớn nhất: liệu bạn có ra khỏi đây được không?
+== Ngày bạn bị bán | sad
+@ street : you 40 sad c=tan ; roman 20 guard ; merchant 65 L happy ; 💰 78 s0.7 ; "≈ 100" y14
+Rome, khoảng năm 100 sau Công nguyên. Bạn là tù binh từ một cuộc chiến mà bạn thậm chí không hiểu lý do.
+Bạn đứng ở chợ, cổ đeo một tấm bảng gỗ ghi tuổi, quê quán, và tật xấu. Bạn có tật xấu là hay cãi.
+@ street : you 25 sad ; man 50 smug point c=purple L ; 💰 75 y50 s0.8 float ; "Lanista" 50 y14 s0.8 +1
+Một người đàn ông béo tốt bóp thử bắp tay bạn, xem răng bạn, rồi gật đầu.
+Ông ta là một lanista, ông chủ của trường đấu sĩ. Trong mắt giới thượng lưu, nghề của ông ta thấp kém ngang chủ nhà thổ. Nhưng ông ta rất giàu.
+@ yellow : you 20 sad ; peasant 40 sad ; roman 58 sad hat=none ; man 78 laugh c=green
+Đứng chung hàng với bạn có tù binh, có nô lệ, có kẻ phạm tội.
+Và có một anh chàng đang cười tươi. Anh ta là người tự do. Anh ta tự nguyện ký hợp đồng vào đây.
+@ yellow : man 30 happy write c=green ; 💰 55 y50 s0.9 ; 🍞 72 y50 s0.8 ; 🌟 88 y48 s0.8 +1
+Tại sao lại có người tự nguyện? Vì nợ nần. Vì ba bữa một ngày. Vì chỗ ngủ và bác sĩ miễn phí.
+Và vì nổi tiếng. Một số nhà sử học cho rằng tới một thời điểm, có lẽ một phần lớn đấu sĩ là người tự nguyện.
+@ tomb : gladiator 40 pray ; 🔥 65 s0.8 beat ; 🔗 82 s0.7 ; 🗡️ 82 y50 s0.7 +1
+Bạn phải đọc lời thề. Nó ngắn, và không dễ chịu.
+Bạn đồng ý chịu bị đốt, bị xích, bị đánh, và bị giết bằng gươm. Ký vào đây, và ký thêm ở trang sau.
+@ grave dusk : man 30 fight hold=🗡️ hat=none ; man 60 fight L hold=🗡️ hat=none c=brown ; ⚰️ 85 s0.9 ; "-264" y14
+Nhưng khoan, ai đã nghĩ ra trò này? Trận đấu sĩ đầu tiên được ghi lại ở Rome là vào năm 264 trước Công nguyên.
+Và nó không diễn ra trong đấu trường, mà ở một đám tang.
+@ grave dusk : man 25 bow sad c=navy ; gladiator 55 fight hold=🗡️ ; gladiator 78 fight L hold=🗡️ ; "3" 66 y22 s1.3
+Hai người con trai cho ba cặp đấu sĩ đánh nhau, để vinh danh người cha vừa mất.
+Người ta tin rằng máu đổ xuống sẽ làm hài lòng linh hồn người chết.
+@ hall : senator 25 smug point ; senator 45 angry ; senator 68 angry L ; count 6 640 "" y12
+Rồi các gia đình quyền quý bắt đầu ganh đua. Cha anh có ba cặp? Cha tôi phải có hai mươi.
+Tới thời Julius Caesar, ông đưa ra hơn 600 đấu sĩ cho một lần tổ chức. Đám tang chỉ còn là cái cớ. Lá phiếu mới là mục đích.
+== Trường đấu sĩ | happy
+@ camp : gladiator 20 fight ; gladiator 42 fight L ; oldman 75 point L angry
+Chào mừng tới ludus, trường đấu sĩ. Ở đây có phòng ngủ nhỏ như cái tủ, có sân tập, và có những ông thầy vốn là đấu sĩ già còn sống.
+Riêng việc họ còn sống tới tuổi già đã là tấm bằng đáng tin nhất rồi.
+@ camp : gladiator 30 fight hold=🪵 ; 🌳 60 s1.0 ; "x2" 30 y25 +1
+Bạn chưa được chạm vào vũ khí thật. Bạn cầm gươm gỗ, đánh vào một cây cọc, hết ngày này qua ngày khác.
+Có tài liệu nói vũ khí tập nặng gấp đôi vũ khí thật, để khi ra đấu trường, thanh gươm trong tay bạn nhẹ như không.
+@ blue : gladiator 20 guard hold=🛡️ ; gladiator 50 fight hold=🔱 hat=none ; gladiator 80 L guard hold=🗡️ ; "1" 20 y18 ; "2" 50 y18 ; "3" 80 y18
+Ông thầy nhìn vóc dáng của bạn, và chọn cho bạn một kiểu đấu. Đây là phần hay nhất, vì nó giống hệt trò chơi điện tử.
+Mỗi lớp nhân vật có điểm mạnh và điểm yếu riêng, và ban tổ chức cố tình ghép những lớp khắc chế nhau.
+@ blue : gladiator 30 fight hold=🔱 hat=none ; 🕸️ 55 y55 s1.0 float ; ⚡ 78 y45 s0.8 +1 ; 🛡️ 88 y45 s0.6 +1 ; ❌ 88 y45 s0.4 +1
+Có retiarius, người cầm lưới và đinh ba. Anh ta gần như không mặc giáp, không mũ, chỉ có tốc độ.
+Trúng một nhát là xong. Nhưng để trúng được anh ta thì phải đuổi kịp đã.
+@ blue : gladiator 30 guard hold=🛡️ ; 🐟 55 y50 s0.9 to40 ; ⏳ 80 y45 s0.8 +1
+Đối thủ của anh ta là secutor, người truy đuổi. Mũ trơn nhẵn như quả trứng để lưới không mắc vào, chỉ có hai lỗ mắt nhỏ xíu.
+Anh ta được bảo vệ rất tốt, nhưng gần như không thở nổi. Nếu trận đấu kéo dài, chính cái mũ sẽ đánh bại anh ta.
+@ blue : woman 30 fight c=tan hold=🗡️ ; woman 65 fight L c=red hold=🛡️ ; "Amazon" 30 y20 s0.8 +1 ; "Achillia" 65 y20 s0.8 +1
+Và đúng, có cả đấu sĩ nữ. Hiếm, nhưng có thật.
+Một bức phù điêu tìm thấy ở Thổ Nhĩ Kỳ khắc hình hai người phụ nữ đang đấu, với nghệ danh là Amazon và Achillia. Kết quả trận đó: hòa, cả hai được ra về trong danh dự.
+== Bữa tối của những ông béo | happy
+@ kitchen : gladiator 30 sit sad hat=none hold=🥣 ; 🌾 58 s0.8 ; 🫘 76 s0.8 ; ❌ 88 y35 s0.5 +1 ; 🥩 88 y35 s0.7
+Tới giờ ăn. Bạn mơ tới một tảng thịt nướng. Người ta đưa cho bạn một bát cháo lúa mạch, với đậu.
+Ngày mai cũng vậy. Ngày kia cũng vậy.
+@ lab : scientist 30 point ; 🦴 55 y48 s1.0 ; 🌾 78 y48 s1.0 ; arrow 72 48 62 48
+Chuyện này không phải suy đoán. Ở Ephesus, các nhà khoa học tìm thấy một nghĩa địa đấu sĩ, và phân tích xương của họ.
+Kết quả cho thấy họ ăn chủ yếu là thực vật: lúa mạch, lúa mì, và các loại đậu. Người La Mã còn đặt biệt danh cho họ là những kẻ ăn lúa mạch.
+@ yellow : gladiator 35 smug hat=none s1.1 ; 🛡️ 65 y45 s1.0 beat
+Vì sao lại nuôi võ sĩ bằng cháo? Có một giả thuyết: để có một lớp mỡ.
+Lớp mỡ đó che cho cơ bắp và dây thần kinh. Bị chém nông thì chảy nhiều máu, trông rất ấn tượng, mà vẫn đánh tiếp được.
+@ yellow : gladiator 30 hat=none hold=🥤 sick ; 🔥 60 s0.7 ; 🦴 75 s0.7 +1
+Nghĩa là đấu sĩ thật có lẽ trông giống một bác tài xế xe tải khỏe mạnh, hơn là giống người mẫu trên bìa tạp chí.
+Sau khi tập, họ có thể đã uống một thứ nước pha tro, để bổ sung canxi cho xương. Nước tăng lực đời đầu, vị lò than.
+@ hospital : doctor 35 hold=🩹 c=white ; gladiator 62 sit happy hat=none L ; "Galen" 35 y16 s0.8 +1
+Còn việc chăm sóc y tế thì thuộc hàng tốt nhất thời đó. Bạn là một khoản đầu tư đắt tiền mà.
+Galen, vị bác sĩ nổi tiếng nhất La Mã, từng khởi nghiệp bằng việc chữa cho đấu sĩ. Ông gọi những vết thương là cửa sổ nhìn vào trong cơ thể.
+@ kitchen night : gladiator 25 sit happy hat=none ; gladiator 42 sit laugh hat=none c=red ; gladiator 60 sit scared hat=none c=blue ; 🍖 80 s0.8 ; 🍷 90 s0.6 ; "Cena libera" y12 s0.9
+Đêm trước ngày đấu, thực đơn thay đổi. Có tiệc thật, có thịt, có rượu, và dân chúng được vào xem các đấu sĩ ăn.
+Có người ăn như thể đó là bữa cuối cùng. Có người không nuốt nổi miếng nào.
+@ kitchen night : gladiator 30 write sad hat=none ; gladiator 65 L happy hat=none c=red say="Mai gặp!" ; 📜 45 y55 s0.5
+Có người viết lại lời dặn dò, nhờ bạn cùng phòng chăm sóc vợ con. Đúng vậy, nhiều đấu sĩ có gia đình.
+Họ cũng lập những hội nhỏ, góp tiền chung, để nếu ai chết thì ít nhất cũng có một đám tang tử tế và một tấm bia.
+== Ngày thi đấu | tense
+@ street : 📜 30 y45 s1.0 ; man 50 happy point ; woman 65 happy ; kid 80 up laugh ; "Miễn phí" y14 s0.8
+Rồi ngày đó cũng tới. Khắp thành phố, người ta vẽ quảng cáo lên tường: tên đấu sĩ, thành tích, và cả thông tin là có bạt che nắng.
+Vé vào cửa miễn phí. Người trả tiền là hoàng đế, hoặc một chính trị gia đang cần phiếu bầu.
+@ arena : 🦁 25 s1.2 ; 🐘 50 s1.3 ; 🦒 78 s1.4
+Chương trình kéo dài cả ngày. Buổi sáng là thú dữ: sư tử, báo, voi, hươu cao cổ, chở về từ khắp đế chế.
+Khi khánh thành đấu trường Colosseum, người ta kể rằng hàng nghìn con thú bị giết chỉ trong 100 ngày hội. Có vùng, vài loài gần như biến mất vì chuyện này.
+@ arena : peasant 40 scared ; roman 20 guard ; man 60 y60 s0.6 sleepy ; woman 70 y60 s0.6 sleepy
+Buổi trưa là giờ hành quyết tội phạm. Đây mới là phần tàn bạo nhất, và cũng là lúc nhiều khán giả bỏ đi ăn trưa.
+Triết gia Seneca từng ở lại xem. Ông viết rằng khi về nhà, ông thấy mình bớt tính người đi.
+@ arena : 🎺 15 s0.8 ; 🎵 28 y40 s0.6 float ; gladiator 50 up ; gladiator 70 up L
+Buổi chiều mới tới lượt bạn. Có dàn nhạc: kèn, tù và, và một cây đàn ống chạy bằng nước.
+Họ chơi nhạc theo diễn biến trận đấu, như nhạc phim, chỉ khác là nhạc phim không có máu.
+@ paper : emperor 30 ; gladiator 65 bow L ; ❌ 48 y35 s0.7 +1
+Khoan, còn câu chào nổi tiếng thì sao? Hoàng đế vạn tuế, những người sắp chết xin chào ngài.
+Theo sử liệu, câu đó chỉ được ghi lại đúng một lần, do một nhóm tử tù nói trong một trận hải chiến giả. Đấu sĩ thường ngày có lẽ chẳng bao giờ nói như vậy.
+@ tomb : gladiator 30 scared ; %lift 60 s1.3 ; 🦁 60 y62 s0.6 ; roman 85 pull L
+Bạn chờ bên dưới sàn đấu. Ở Colosseum, tầng hầm là một cỗ máy khổng lồ: hàng chục thang nâng, kéo bằng sức người.
+Chúng đẩy thú dữ, cây cối, cả những ngọn đồi giả, trồi lên giữa sân cát như trò ảo thuật.
+@ arena waves : %ship 30 y82 s1.0 float ; %ship 72 y82 s1.0 float ; roman 50 y58 s0.7 shock
+Sử sách còn kể rằng có lần người ta bơm nước vào đấu trường để diễn cảnh thủy chiến, với tàu thật và người thật.
+Các nhà khảo cổ vẫn còn cãi nhau xem họ làm cách nào để nước không rò ra ngoài.
+@ tomb dim : gladiator 40 bow scared ; gladiator 65 happy L c=red ; ☀️ 52 y20 s0.9 beat
+Người đứng cạnh bạn, đã đấu mười hai trận, thì thầm một lời khuyên: đừng nhìn khán đài. Hãy nhìn vào vai đối thủ, vì vai di chuyển trước gươm.
+Rồi cánh cổng mở ra, và ánh nắng tràn vào.
+== Trận đấu | epic
+@ arena : gladiator 25 fight hold=🗡️ ; gladiator 72 fight L hold=🔱 hat=none ; roman 50 y82 s0.8 point c=white hat=none
+Trận đấu bắt đầu, và điều đầu tiên làm bạn bất ngờ là có trọng tài.
+Đúng vậy, một người mặc áo trắng, cầm gậy, có thể dừng trận bất cứ lúc nào. Có luật. Có nghỉ giữa hiệp. Đây là một môn thể thao, chứ không phải đánh nhau ngoài quán rượu.
+@ arena : gladiator 30 guard hold=🛡️ ; 🕸️ 45 y55 s0.9 to32 ; gladiator 70 fight L hat=none hold=🔱
+Đối thủ ném lưới. Bạn lùi lại. Cái mũ nặng khoảng bốn ký, qua hai lỗ nhỏ bạn chỉ thấy cát, nắng, và một cái bóng đang di chuyển.
+Bạn nghe tiếng thở của chính mình, to như trong hang.
+@ arena sparks : gladiator 40 fight angry hold=🗡️ ; gladiator 60 fight angry L hold=🔱 hat=none ; 💥 50 y55 s0.9 shake
+Các chuyên gia ước tính, một trận có lẽ kéo dài khoảng 10 tới 15 phút.
+Hãy thử đấm vào gối liên tục trong hai phút, rồi bạn sẽ hiểu 10 phút dài thế nào.
+@ arena : gladiator 35 kneel sad hold=☝️ ; gladiator 62 guard L hold=🔱 hat=none ; "Missio?" y14 +1
+Rồi bạn trượt chân. Đinh ba chạm vào ngực bạn. Bạn buông khiên, và giơ một ngón tay lên trời.
+Đó là dấu hiệu xin thua. Trọng tài lập tức chặn đối thủ lại. Bây giờ, số phận bạn nằm ở phía khán đài.
+@ red : 👍 30 y48 s1.2 ; 👎 70 y48 s1.2 ; ❓ 50 y40 s1.0 beat +1
+Bạn đang chờ ngón tay cái giơ lên hay chúc xuống? Đây là hiểu lầm lớn nhất trong lịch sử điện ảnh.
+Sử liệu chỉ viết rằng đám đông xoay ngón cái. Xoay hướng nào thì không ai biết chắc.
+@ paper : 🖼️ 35 y48 s1.6 ; "1872" 35 y18 ; man 72 write c=navy L
+Hình ảnh ngón cái chúc xuống nghĩa là chết trở nên nổi tiếng nhờ một bức tranh của họa sĩ người Pháp Gérôme, vẽ năm 1872.
+Một số nhà nghiên cứu cho rằng có khi ngược lại: ngón cái giơ ra nghĩa là giết, còn giấu ngón cái đi là tha.
+@ arena : emperor 50 y56 s0.9 think ; man 30 y56 s0.7 say="Tha!" ; woman 70 y56 s0.7 say="Tha!" ; gladiator 50 kneel hat=none
+Đám đông hét lên: tha cho nó! Người tổ chức nhìn quanh. Ông không chỉ nghĩ tới lòng thương.
+Ông đang nghĩ tới tiền. Nếu bạn chết, ông phải bồi thường cho ông chủ trường đấu, một khoản có khi gấp nhiều chục lần giá thuê.
+@ arena : gladiator 40 up happy hat=none ; gladiator 60 happy hat=none L ; ✅ 50 y28 s0.8 beat
+Vậy là bạn được tha. Bạn thua, nhưng bạn sống, và được đi ra bằng cổng dành cho người sống.
+Đối thủ vỗ vai bạn. Hai người ngủ cách nhau có ba phòng mà. Rất có thể các bạn vừa ăn sáng cùng bàn.
+@ hospital : gladiator 30 sit sad hat=none ; doctor 55 L hold=🍷 ; 🩹 78 s0.8 ; 🍯 90 s0.7
+Trong phòng y tế, bác sĩ rửa vết thương của bạn bằng rượu vang và giấm, đắp mật ong, rồi khâu lại.
+Không ai ở đó biết vi khuẩn là gì. Nhưng rượu, giấm và mật ong đều kìm vi khuẩn khá tốt.
+@ lab : 🦴 35 y45 s1.3 ; scientist 70 point L ; ✅ 52 y35 s0.7 +1
+Dấu vết còn lưu trong xương. Nhiều bộ xương ở Ephesus có những vết gãy đã liền lại rất đẹp.
+Điều đó cho thấy những người này từng bị thương nặng, được chữa trị cẩn thận, và sống tiếp để đấu trận sau.
+== Vậy có bao nhiêu người chết | mystery
+@ blue : bars "Sống=9,Chết=1" ; "≈ 1/10 – 1/5" y12
+Giờ tới con số. Các ước tính cho thời kỳ này nói rằng khoảng một trong mười, tới một trong năm trận kết thúc bằng một cái chết.
+Nghĩa là phần lớn các trận, cả hai người đều ra về. Khác xa với phim.
+@ grey : gladiator 30 sad ; "3-5" 65 y25 s1.6 ; 🪦 65 s0.9 +1
+Nhưng đừng vội thở phào. Bạn sẽ đấu khoảng ba tới năm trận mỗi năm. Cứ nhân lên, và bạn sẽ thấy vấn đề.
+Nhiều tấm bia mộ đấu sĩ cho thấy họ chết khi mới ngoài hai mươi tuổi, sau khoảng mười trận.
+@ grave dusk : woman 30 kneel cry ; kid 45 sad ; 🪦 65 s1.1 ; 🌹 80 s0.6
+Trên bia, vợ con và bạn cùng phòng viết những dòng rất ngắn. Tên. Số trận. Số lần thắng. Và một lời nhắn.
+Có đấu sĩ dặn lại người sau, đại ý: đừng tin vào số phận, tôi đã bị nó lừa như thế này đây.
+@ lab : 💀 35 y48 s1.0 ; 🔨 60 y45 s0.9 ; scientist 82 L think
+Xương ở Ephesus còn kể một chi tiết lạnh người. Một số hộp sọ có vết đập gọn gàng, chỉ một nhát, bằng một cái búa.
+Có thể đó là cách kết thúc nhanh cho những người bị thương quá nặng, ở phía sau cánh cửa, nơi khán giả không nhìn thấy.
+== Bạn nổi tiếng rồi | happy
+@ street : gladiator 50 smug hat=none ; woman 25 love ; woman 38 love c=pink ; girl 70 love ; man 82 happy L ; ❤️ 50 y25 s0.7 beat
+Giả sử bạn thắng năm, sáu trận. Mọi thứ thay đổi. Trẻ con chơi trò đóng vai bạn. Tên bạn được viết nguệch ngoạc trên tường.
+Ở Pompeii, người ta còn đọc được dòng chữ: Celadus, người làm các cô gái thở dài.
+@ shop : 🍶 30 s0.9 ; 💦 45 y50 s0.7 ; rich 70 hold=💰 L
+Mặt bạn được in lên đèn dầu, lên cốc, lên bình sữa của trẻ con.
+Người ta kể rằng mồ hôi cạo từ da đấu sĩ được đem đóng chai, và bán làm mỹ phẩm. Bây giờ bạn thấy nước hoa của người nổi tiếng chưa phải thứ kỳ lạ nhất rồi chứ?
+@ court : gladiator 30 sad hat=none ; senator 65 point L angry ; ⛔ 48 y40 s0.7 +1
+Nhưng đây là nghịch lý. Bạn là siêu sao, và cùng lúc, trước pháp luật, bạn là hạng đáy của xã hội.
+Bạn không được bầu cử, không được giữ chức vụ, và có nơi còn không cho chôn bạn chung với người tử tế.
+@ arena : emperor 40 fight angry hold=🗡️ ; gladiator 70 scared L ; "Commodus" y14 s0.8 +1
+Vậy mà có một người đã có mọi thứ, vẫn muốn làm nghề của bạn: hoàng đế Commodus.
+Ông tự mình xuống đấu trường, và kỳ lạ thay, chưa bao giờ thua. Có thể vì đối thủ của ông toàn được phát vũ khí cùn. Cuối cùng, ông bị chính đô vật của mình siết cổ trong bồn tắm.
+== Những người không chịu đấu nữa | tense
+@ camp night : gladiator 25 run hat=none hold=🔪 ; gladiator 42 run hat=none hold=🍴 ; gladiator 59 run hat=none hold=🔪 ; roman 88 shock L ; "-73" y14
+Có người tìm lối ra khác. Năm 73 trước Công nguyên, tại một trường đấu ở Capua, khoảng 70 đấu sĩ đã nổi dậy.
+Vũ khí đầu tiên của họ là dao thái và xiên nướng, lấy từ nhà bếp. Người cầm đầu tên là Spartacus.
+@ mountain : gladiator 30 point hat=none angry ; man 50 x6 s0.8 up angry ; count 70 70000 "" y14
+Vài chục người thành vài nghìn, rồi khoảng 70 nghìn, có sử gia nói còn đông hơn. Nô lệ khắp nước Ý bỏ chạy theo ông.
+Trong gần hai năm, họ đánh bại hết đội quân La Mã này tới đội quân khác.
+@ field storm : roman 20 x6 s0.8 guard ; gladiator 75 fight L hat=none hold=🗡️ ; ❌ 75 y35 s0.7 +1
+Cuối cùng, họ bị dồn vào chân tường và thua trận. Người ta không bao giờ tìm thấy xác Spartacus.
+6.000 người bị bắt đã bị đóng đinh trên thập tự, dọc theo con đường từ Capua về Rome. Đó là lời cảnh cáo dài gần 200 cây số.
+== Thanh gươm gỗ | calm
+@ arena dusk : gladiator 40 kneel hat=none ; emperor 65 L point ; 🪵 52 y50 s0.7 float ; "Rudis" y14 +1
+Còn bạn, sau vài năm, nếu bạn may mắn và đám đông yêu bạn, sẽ có một ngày khác.
+Người tổ chức bước xuống sân, và đưa cho bạn một thanh gươm bằng gỗ. Nó tên là rudis. Nó nghĩa là: bạn được tự do.
+@ arena : gladiator 50 up smug ; "34" 20 y20 s1.2 ; "21" 80 y20 s1.2 +1
+Nhưng không phải ai cũng muốn đi. Có một đấu sĩ người Syria tên là Flamma.
+Bia mộ ghi rằng ông đấu 34 trận, thắng 21, và mất ở tuổi 30. Người ta vẫn hay kể rằng ông được trao gươm gỗ bốn lần, và cả bốn lần đều quay lại đấu trường.
+@ room : gladiator 40 sit think hat=none ; 🪵 62 y55 s0.7 ; ❓ 80 y35 s0.8 float
+Vì sao lại quay lại? Có lẽ vì ở ngoài kia, ông chỉ là một người mang vết nhơ, không nghề nghiệp.
+Còn ở trong đó, khi cánh cổng mở ra, 50 nghìn người gọi tên ông.
+@ arena grey : monk 45 armsout ; gladiator 25 L shock ; gladiator 70 shock ; "404" y14 +1
+Các trận đấu sĩ tắt dần khi đế chế đổi tôn giáo và hết tiền. Theo một câu chuyện, vào khoảng năm 404, một tu sĩ tên Telemachus đã nhảy xuống sân để can hai đấu sĩ.
+Đám đông nổi giận ném đá ông tới chết. Hoàng đế bàng hoàng, và ra lệnh cấm.
+== Bạn có sống được không | calm
+@ yellow : you 25 think ; "1" 50 y22 ; 🧠 60 y48 s0.9 ; "2" 75 y22 +1 ; 🫂 82 y48 s0.9 +1
+Vậy bạn sống được bao lâu? Nếu bạn nghe lời thầy, ăn hết cháo, và học cách làm cho đám đông thích mình, bạn có cơ hội.
+Hãy nhớ rằng thứ cứu mạng bạn không phải là cú chém mạnh nhất. Mà là câu chuyện mà khán giả muốn xem tiếp.
+@ arena dawn : gladiator 50 hat=none ; 🌬️ 75 y40 s0.7 float
+Gần hai nghìn năm sau, Colosseum vẫn đứng đó. Mỗi năm hàng triệu người mua vé vào xem một cái sân trống.
+Không còn tiếng gầm nào nữa. Chỉ còn gió, và những bậc đá đã mòn đi vì những người từng tới xem người khác chiến đấu.
+@ city night : man 25 sit laugh ; woman 40 sit up laugh ; 📺 65 s1.3 ; 🥊 65 y40 s0.6 beat
+Trước khi ta lắc đầu chê người xưa, hãy nhìn lại một chút.
+Ta vẫn trả tiền xem người ta đánh nhau, vẫn có thần tượng, vẫn quyết định số phận họ bằng một ngón tay cái. Chỉ là bây giờ ta bấm nó trên màn hình.
+@ yellow : you 30 say="?" ; gladiator 65 happy ; 💬 50 y22 s0.8 beat +1
+Nếu phải chọn, bạn sẽ là người cầm lưới nhanh nhẹn, hay người mặc giáp chậm mà chắc?
+Hãy viết ở phần bình luận. Và nhân tiện, ngón cái lần này bạn cứ giơ lên nhé, tôi hứa là nó có nghĩa tốt.

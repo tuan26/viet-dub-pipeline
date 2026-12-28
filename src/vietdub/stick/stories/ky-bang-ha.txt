@@ -1,0 +1,200 @@
+title: Sống sót một năm giữa Kỷ Băng Hà: bạn trụ được qua mùa đông không?
+about: 20.000 năm trước, không quần áo ấm, không siêu thị, và có voi ma mút.
+source: Bournemouth University: Ancient humans survived the Ice Age | https://www.bournemouth.ac.uk/news/2024-10-07/ancient-humans-survived-ice-age-through-similar-strategy-wolves-bears
+source: IFLScience: Which humans survived the last ice age | https://www.iflscience.com/study-reveals-which-humans-survived-the-last-ice-age-and-which-didn-t-67753
+source: Wikipedia: Last Glacial Maximum | https://en.wikipedia.org/wiki/Last_Glacial_Maximum
+source: Wikipedia: Sungir | https://en.wikipedia.org/wiki/Sungir
+== Đêm đầu tiên | tense
+@ snow storm snowing : you 45 shiver cold ; "-20.000" y14 +1
+Gió. Đó là thứ đầu tiên bạn cảm thấy. Một cơn gió lạnh tới mức nó làm răng bạn đau.
+Bạn mở mắt ra, và xung quanh là một đồng cỏ đóng băng, kéo dài tới tận chân trời. Không nhà, không đường, không một ánh đèn.
+@ blue : 🏙️ 20 s1.0 ; arrow 32 60 68 60 ; ❄️ 80 y55 s1.3 spin ; "20.000 năm" y18
+Bạn vừa bị ném ngược thời gian, về khoảng 20 nghìn năm trước, đúng lúc lạnh nhất của Kỷ Băng Hà cuối cùng.
+Nhiệm vụ của bạn nghe rất đơn giản: sống sót đủ một năm.
+@ snow storm snowing : you 30 shiver cold ; 👕 60 s0.8 ; 📱 78 s0.8 ; ❌ 78 y75 s0.6 +1
+Bạn mặc một chiếc áo thun. Bạn có một chiếc điện thoại còn 40 phần trăm pin, và không có sóng.
+Với gió như thế này, bạn có khoảng một tiếng trước khi cơ thể bắt đầu bỏ cuộc.
+@ snow storm snowing : you 30 shiver scared ; hunter 72 L point hold=🔥 ; hunter 88 L
+Rồi bạn thấy một đốm lửa, đang tiến lại gần. Vài bóng người quấn trong da thú.
+Tin vui là họ không phải người vượn. Họ thông minh đúng bằng bạn. Tin xấu là họ đang nhìn bạn như nhìn một kẻ ngốc, và họ có lý.
+== Thế giới đóng băng | mystery
+@ map : ❄️ 25 y35 s1.2 ; ❄️ 45 y25 s1.4 ; ❄️ 65 y30 s1.3 ; "3 km" 45 y50 +1
+Để hiểu mình đang ở đâu, hãy nhìn bản đồ. Phía bắc châu Âu và gần hết Canada nằm dưới một lớp băng.
+Có nơi, lớp băng đó dày khoảng ba cây số. Nếu đem mười tòa nhà cao nhất Hà Nội chồng lên nhau, vẫn có thể nằm gọn bên trong.
+@ blue : 🌡️ 30 s1.2 ; "-6 °C" 30 y25 ; 🌊 68 y60 s1.2 ; "-120 m" 68 y25 +1
+Nhiệt độ trung bình toàn cầu thấp hơn ngày nay khoảng bốn tới sáu độ. Nghe ít nhỉ? Nhưng chừng đó đủ để biến nước Pháp thành Siberia.
+Và vì rất nhiều nước bị nhốt trong băng, mực nước biển thấp hơn bây giờ khoảng 120 mét.
+@ map : man 30 walk to45 s0.8 y60 ; 🐘 60 y60 s0.7 to75 ; "Sundaland" y14 +1
+Vì vậy, bản đồ khác hẳn. Bạn có thể đi bộ từ Pháp sang Anh, từ Siberia sang Alaska.
+Và từ Việt Nam, bạn có thể đi bộ một mạch xuống tận đảo Java, qua một vùng đồng bằng mà ngày nay là đáy Biển Đông.
+@ savanna : 🌾 20 s0.6 x4 ; 🦣 60 s1.5 ; 🦬 85 s0.9
+Nhưng đừng nghĩ đây là một thế giới chết. Vùng thảo nguyên lạnh này đầy cỏ, và đầy thú.
+Người ta gọi nó là thảo nguyên ma mút. Mùa hè có hoa nở, có muỗi, và có hàng đàn thú lớn đi ngang qua trước mắt bạn.
+== Ngôi nhà bằng xương | calm
+@ snow dusk : %hut 65 s2.0 ; hunter 30 point ; you 15 shock ; 💨 80 y45 s0.6 rise
+Họ đưa bạn về trại. Và bạn đứng sững lại. Ngôi nhà được làm bằng xương.
+Xương hàm, xương đùi, xương sọ voi ma mút, xếp chồng lên nhau, phủ da thú bên trên, và khói bốc ra từ nóc.
+@ paper : 🦴 25 y50 s1.0 ; "x100" 25 y25 ; %hut 60 s1.6 ; "20 t" 60 y20 +1 ; 🇺🇦 85 y25 s0.6
+Những ngôi nhà như vậy đã được tìm thấy thật, ở Ukraine và Nga. Có cái cần tới hàng trăm khúc xương, nặng tổng cộng khoảng hai mươi tấn.
+Không có cây lớn thì họ xây bằng thứ mình có. Và thứ họ có là voi.
+@ cave : cavewoman 25 sit happy ; 🔥 48 s0.9 beat ; caveman 70 sit L ; you 88 sit happy L
+Bên trong ấm hơn bạn tưởng. Lửa cháy ở giữa, sàn trải da thú, và gió không lọt vào được.
+Lần đầu tiên trong ngày, bạn thấy lại những ngón chân của mình.
+@ cave : 🪵 25 s0.7 ; ❌ 25 y60 s0.5 ; 🦴 50 s0.9 ; 🔥 50 y60 s0.6 beat +1 ; 💩 78 s0.7 +1
+Củi thì hiếm, nên họ đốt xương. Xương tươi có mỡ bên trong, cháy rất lâu.
+Ở vài nơi, phân thú khô cũng được dùng làm chất đốt. Chào mừng tới đời sống không có hóa đơn tiền điện.
+@ snow : hunter 30 point say="?" ; you 65 shrug L ; ❓ 48 y30 s0.7 float
+Họ nói chuyện với bạn, và bạn không hiểu gì cả. Đó là một ngôn ngữ thật sự, với ngữ pháp, với truyện cười, với cả tiếng chửi thề.
+Không ai trên đời ngày nay biết nó nghe ra sao. Mọi ngôn ngữ của Kỷ Băng Hà đều đã tan biến như tuyết.
+@ cave : elder 25 point ; you 50 bow ; cavewoman 72 L laugh ; 🍖 85 y60 s0.6
+Bạn học những từ đầu tiên: lửa, nước, đau, ngon. Bạn làm rơi miếng thịt vào lửa, và cả lều cười ầm lên.
+Hóa ra có những thứ không cần phiên dịch. Người vụng về thì thời nào cũng buồn cười.
+@ snow : you 25 hold=🔥 sad ; 💨 40 y45 s0.8 float ; elder 72 L fight ; ✨ 60 y60 s0.6 beat +1
+Rồi bạn được dạy nhóm lửa. Không có bật lửa, chỉ có một cục đá lửa, một viên pyrit, và một nhúm nấm khô.
+Bạn thử suốt ba tiếng, hai bàn tay phồng rộp. Đứa bé sáu tuổi bên cạnh làm xong trong một phút, rồi nhìn bạn đầy thương hại.
+== Phát minh cứu cả loài người | epic
+@ blue : 🔥 20 s1.0 ; 🗡️ 45 s0.9 ; 🏹 70 s0.9 ; "?" 88 y45 s1.6 beat
+Bây giờ là câu hỏi quan trọng. Theo bạn, phát minh nào đã giúp con người sống qua Kỷ Băng Hà?
+Lửa? Ngọn giáo? Cung tên? Đều quan trọng cả. Nhưng có một thứ nhỏ hơn ngón tay của bạn.
+@ yellow : 🪡 50 y48 s2.0 beat ; "≈ 40.000" y14 +1
+Một cây kim. Một mảnh xương được mài nhọn, có đục một cái lỗ bé xíu ở đuôi.
+Những cây kim có lỗ cổ nhất mà ta biết xuất hiện ở Siberia khoảng 40 nghìn năm trước.
+@ yellow : caveman 25 shiver cold ; hunter 60 happy ; ✅ 82 y45 s0.8 +1
+Không có kim, bạn chỉ khoác được một tấm da lên vai, và gió lùa vào từ mọi phía.
+Có kim, bạn may được áo có tay, quần, mũ trùm, giày, găng tay. Nhiều lớp, ôm sát người, giống hệt đồ leo núi hiện đại.
+@ snow : hunter 30 happy ; caveman 65 fight
+Có nhà khoa học cho rằng đây là một trong những lý do chúng ta còn ở đây, còn người Neanderthal thì không.
+Neanderthal khỏe hơn, thân hình chịu lạnh tốt hơn. Họ biến mất khoảng 40 nghìn năm trước, và cho tới nay chưa ai tìm thấy một cây kim có lỗ nào chắc chắn là của họ.
+@ lab : scientist 30 point ; 🧬 60 y45 s1.1 float ; "1-2 %" 82 y35 +1
+Nhưng họ chưa mất hẳn đâu. Tổ tiên của chúng ta từng có con với họ.
+Nếu bạn là người châu Á hay châu Âu, khoảng một tới hai phần trăm DNA của bạn là của người Neanderthal. Bạn mang họ theo, ngay cả lúc này.
+== Đi săn | tense
+@ snow dawn : hunter 20 walk to35 hold=🏹 ; hunter 34 walk to49 ; you 6 walk to20 cold ; 🦌 80 s1.0 x3
+Bốn giờ sáng, có người đá vào chân bạn. Đi săn. Trên đồng cỏ này, rau gần như không có.
+Bạn cần rất nhiều năng lượng chỉ để giữ ấm, có thể gấp đôi so với ngày bình thường. Và nó tới từ thịt, nhất là mỡ.
+@ snow : 🦣 65 s2.2 ; hunter 25 think ; you 10 shock ; "6 t" y14 +1
+Và rồi bạn thấy nó. Cao hơn ba mét, nặng khoảng sáu tấn, ngà cong dài hơn cả chiếc xe máy.
+Phim ảnh sẽ cho bạn thấy mọi người lao vào đâm nó. Nếu làm vậy, bạn sẽ chết trong bốn giây.
+@ snow : hunter 20 carry ; arrow 30 45 62 55 ; 🦣 78 s1.6 ; "atlatl" 35 y25 s0.8 +1
+Họ có đồ chơi khoa học. Một cái cần ném giáo, gọi là atlatl. Nó nối dài cánh tay, và phóng ngọn giáo đi nhanh hơn rất nhiều.
+Nguyên lý giống hệt cái que nhựa mà người ta dùng để ném bóng cho chó ở công viên.
+@ snow : hunter 15 hold=🔥 point ; hunter 30 hold=🔥 point ; 🦣 50 s1.5 to80 ; 🕳️ 90 y88 s1.0
+Họ không đánh nhau với nó. Họ dồn nó xuống đầm lầy, xuống khe dốc, rồi chờ.
+Có khi họ chờ cả ngày. Kiên nhẫn là vũ khí mà không loài thú nào có nhiều bằng con người.
+@ snow storm : hunter 25 lie dead ; hunter 45 kneel cry ; 🦣 85 s1.4 to99
+Và đôi khi, họ thua. Hôm nay, một người trong nhóm đã bị thương nặng.
+Không ai nói gì trên đường về. Xương của những người thợ săn thời này có rất nhiều vết gãy đã liền. Điều đó có nghĩa là họ không bỏ rơi người bị thương.
+@ cave : 🍖 25 s1.0 ; 🦴 45 s0.8 ; 🧥 65 s0.8 ; 🪡 82 y60 s0.8 ; 🎵 90 y30 s0.5 float +1
+Khi săn được, không gì bị bỏ phí. Thịt để ăn. Mỡ để đốt đèn. Da để may áo. Gân để làm chỉ. Xương để dựng nhà.
+Và từ một khúc xương chim rỗng, có người đục mấy cái lỗ, rồi thổi ra tiếng nhạc.
+@ river : hunter 25 fight hold=🔱 ; 🐟 55 y70 s0.7 float ; 🐟 72 y76 s0.6 float ; 🐇 88 s0.6
+Mà thật ra, voi ma mút là món của ngày lễ thôi. Phần lớn các ngày, bữa ăn của bạn là tuần lộc, ngựa, cá, và thỏ.
+Phụ nữ, trẻ em và người già bẫy thú nhỏ, bắt cá, đào rễ cây, nhặt trứng. Không có họ, cả nhóm đã chết đói giữa hai lần đi săn lớn.
+@ yellow : 🥩 25 y50 s1.0 ; 🫀 50 y50 s1.0 beat ; 🐟 75 y50 s1.0 ; "C" 50 y22 s1.4 +1
+Còn vitamin C thì sao, khi gần như không có trái cây? Gan, thịt tươi và cá ăn sống đều có một ít.
+Người Inuit đã sống khỏe như vậy suốt nhiều đời. Nói cách khác, món gỏi cá hồi của bạn có một lịch sử rất dài.
+== Hàng xóm của bạn | tense
+@ cave dim : you 25 scared cower ; 🐻 68 s2.0 ; 💤 75 y25 s0.7 float
+Một đêm bão, cả nhóm phải trú vào một cái hang. Vấn đề là có người đang thuê chỗ đó rồi.
+Gấu hang, một loài to hơn cả gấu nâu lớn nhất ngày nay. Vào khoảng thời gian này chúng đang dần biến mất, và các bạn cạnh tranh nhau cùng một thứ: bất động sản.
+@ snow night : 🦁 25 s1.3 ; 🐺 52 s0.9 x3 ; 🦏 82 s1.4
+Ngoài kia còn có sư tử hang, to hơn sư tử châu Phi. Có linh cẩu hang. Có tê giác lông xoăn.
+Danh sách những thứ có thể ăn thịt bạn dài hơn danh sách những thứ bạn có thể ăn.
+@ snow night : hunter 25 sit ; 🔥 42 s0.7 beat ; 🐺 70 s0.8 ; 🍖 58 s0.4 +1
+Nhưng có một loài không giống những loài khác. Có những con sói cứ quanh quẩn gần trại.
+Con hung dữ thì bị đuổi đi. Con hiền hơn, dạn hơn, thì được ném cho một khúc xương thừa.
+@ snow dawn : hunter 30 happy ; 🐕 50 s0.8 bob ; ❤️ 50 y45 s0.6 beat ; "15.000 +" y14
+Đời này qua đời khác, những con hiền sinh ra những con hiền hơn. Muộn nhất là 15 nghìn năm trước, chúng đã trở thành chó.
+Đó là loài vật đầu tiên chúng ta thuần hóa, trước cả bò, gà, hay lúa gạo. Trước khi có nông trại đầu tiên, chúng ta đã có người bạn thân nhất.
+@ grave dusk : man 35 bow sad ; 🐕 60 s0.6 ; 🌼 75 s0.4 ; "Bonn" y14 s0.8
+Ở nước Đức, người ta tìm thấy một con chó con được chôn cùng người, khoảng 14 nghìn năm trước.
+Nó từng bị bệnh rất nặng suốt nhiều tuần, và không thể sống lâu tới vậy nếu không có người chăm. Nó chẳng giúp săn được gì cả. Họ chăm nó, chỉ vì thương nó.
+== Mùa đông | sad
+@ snow night snowing : %hut 60 s1.8 ; you 25 shiver cold ; "-30 °C" y14
+Rồi mùa đông thật sự tới. Ban ngày ngắn lại. Ban đêm có thể xuống âm 30 độ.
+Đàn thú đã đi về phía nam. Bây giờ, mọi thứ phụ thuộc vào những gì các bạn đã cất từ mùa hè.
+@ snow : hunter 25 dig ; 🕳️ 45 y90 s0.8 ; 🍖 60 s0.6 x4 ; ❄️ 85 y40 s0.7 spin
+Họ đào những cái hố xuống lớp đất đóng băng vĩnh cửu, bỏ thịt vào, rồi đậy lại bằng đá và xương.
+Đó là tủ đông đầu tiên trong lịch sử. Không cần cắm điện, và chưa ai từng phải gọi thợ sửa.
+@ cave : cavewoman 25 sit write hold=🪡 ; elder 50 sit say="Ngày xưa..." ; kid 68 sit love ; kid 80 sit love ; 🔥 38 s0.5 beat
+Mùa đông dài khoảng bảy, tám tháng. Bạn làm gì suốt thời gian đó? Bạn vá áo. Bạn mài đá. Và bạn nghe kể chuyện.
+Người già nhất kể chuyện, và ai cũng lắng nghe. Vì câu chuyện của ông chính là bản đồ, là cuốn cẩm nang, là trường học.
+@ cave : elder 35 point ; 💭 60 y35 s1.3 float ; 🦌 60 y34 s0.4 ; "40" 85 y30 s1.2 +1
+Ông nhớ một mùa đông tệ như thế này, khi ông còn nhỏ. Ông nhớ người ta đã đi về hướng nào để tìm thấy tuần lộc.
+Trong một thế giới không có chữ viết, một người già là cả một thư viện.
+@ cave : hunter 20 hold=🐚 ; arrow 35 50 62 50 ; hunter 78 L hold=🪨 ; "300 km" y14
+Bạn cũng nhận ra nhóm mình không hề đơn độc. Trên cổ một cô gái có chiếc vỏ sò, mà biển thì cách đây hàng trăm cây số.
+Các nhóm gặp nhau, trao đổi đá tốt, vỏ sò, tin tức, và cả người để kết hôn. Mạng xã hội thời đó chạy bằng chân.
+@ snow storm snowing : hunter 30 walk to55 sad ; you 15 walk to40 ; ❓ 75 y35 s0.8 float
+Và nếu mùa đông năm đó tệ quá, bạn chỉ còn một lối: đi tới chỗ một nhóm khác, và xin giúp đỡ.
+Người từng cho đi thì sẽ được nhận lại. Kẻ ích kỷ thì chết một mình. Lòng tốt không phải là thứ xa xỉ. Nó là chiến lược sinh tồn.
+@ cave : you 30 sit sick ; 🦷 55 y45 s1.0 shake ; elder 78 L hold=🌿
+Giữa mùa đông, bạn bị đau răng. Không có nha sĩ. Người già nhất đưa cho bạn một nắm vỏ cây để nhai.
+Có thể đó là vỏ cây liễu hay cây dương. Bên trong có một chất họ hàng với aspirin. Họ không biết hóa học, nhưng họ biết là nó có tác dụng.
+@ cave : cavewoman 30 hold=👶 love ; caveman 52 happy ; elder 70 happy L ; 🔥 86 s0.6 beat
+Một đêm, có tiếng trẻ sơ sinh khóc trong lều. Cả nhóm thức. Không ai phàn nàn.
+Ở một nơi mà cái chết đến dễ như vậy, mỗi tiếng khóc chào đời là một chiến thắng của tất cả mọi người.
+@ snow night : hunter 30 pointup ; kid 45 pointup ; you 60 pointup love ; ⭐ 25 y18 s0.4 beat ; ⭐ 50 y14 s0.5 beat ; ⭐ 72 y20 s0.4 beat
+Khi gió lặng, các bạn ra ngoài ngắm trời. Không ánh đèn thành phố, không khói bụi. Những vì sao nhiều tới mức bầu trời gần như màu trắng.
+Đứa bé chỉ lên một chùm sao, và nói một cái tên. Có thể người ta đã kể chuyện về những ngôi sao đó từ rất lâu trước bất cứ cuốn sách nào.
+== Ánh đèn trong hang sâu | mystery
+@ cave dim : caveman 30 write hold=🕯️ ; 🐎 60 y40 s0.8 ; 🦬 78 y42 s0.9 ; "Lascaux" y12 s0.8 +1
+Một hôm, có người đưa cho bạn một ngọn đèn đá nhỏ đốt bằng mỡ, rồi ra hiệu đi theo. Các bạn bò sâu vào lòng đất.
+Rồi anh ta giơ đèn lên. Trên vách đá, những con ngựa đang chạy.
+@ cave : 🐎 25 y40 s0.9 float ; 🐎 40 y36 s0.9 float ; 🦬 60 y40 s1.0 float ; 🦌 78 y38 s0.9 float ; you 50 pointup love
+Dưới ánh lửa lay động, chúng như sống dậy. Có con được vẽ tới tám cái chân, và khi ngọn lửa rung rinh, nó phi nước đại.
+Có người gọi đó là rạp chiếu phim đầu tiên của loài người.
+@ cave : 🖐️ 30 y42 s1.2 ; 🖐️ 50 y38 s1.0 ; 🖐️ 68 y44 s0.7 ; ❤️ 68 y68 s0.4 +1
+Và có những bàn tay. Họ đặt tay lên đá, rồi thổi bột màu lên. Khi nhấc tay ra, cái bóng ở lại.
+Trong một số hang, có cả bàn tay của trẻ nhỏ. Có người lớn đã bế chúng lên để chúng với tới.
+@ blue : ❓ 25 y45 s1.1 beat ; 🖐️ 55 y48 s1.4 ; "Tôi đã ở đây" y80 +1
+Chúng ta không biết chắc họ vẽ để làm gì. Để cúng, để dạy, hay chỉ vì đẹp.
+Nhưng thông điệp của bàn tay thì ai cũng hiểu, kể cả sau hai mươi nghìn năm: tôi đã ở đây.
+== Mười nghìn hạt ngà | sad
+@ snow dusk : kid 40 lie dead ; kid 60 lie dead ; 📿 50 y55 s0.9 float ; "Sungir" y14 s0.9 +1
+Ở nước Nga ngày nay, tại một nơi tên là Sungir, có một ngôi mộ còn cổ hơn cả thời của bạn, khoảng 34 nghìn năm.
+Trong đó là hai đứa trẻ, đặt nằm đối đầu vào nhau, phủ kín bởi những hạt ngà voi.
+@ paper : 📿 30 y50 s1.2 ; count 0 10000 "+" y14 ; ⏳ 70 y50 s1.0
+Hơn mười nghìn hạt. Các nhà nghiên cứu thử làm lại, và ước tính mỗi hạt có thể mất tới gần một tiếng đồng hồ.
+Nghĩa là hàng nghìn giờ lao động. Cho hai đứa trẻ. Giữa một thế giới mà mỗi giờ đều cần dùng để kiếm ăn.
+@ snow dusk : cavewoman 35 kneel cry ; elder 55 bow sad ; hunter 72 bow sad
+Vậy nên khi có ai nói rằng người tiền sử sống như thú vật, bạn hãy kể cho họ nghe chuyện này.
+Họ yêu thương con mình đúng như chúng ta. Họ chỉ có ít thứ hơn để thể hiện điều đó.
+@ snow night snowing : %hut 62 s1.8 ; you 25 sad ; 🍖 40 s0.4 ; ❌ 40 y60 s0.5 +1
+Tới cuối mùa đông, hố thịt gần cạn. Mỗi ngày chỉ còn một bữa. Rồi hai ngày một bữa.
+Người lớn nhường phần cho bọn trẻ, và nói dối rằng mình không đói. Bạn nhận ra câu nói dối đó. Mẹ bạn cũng từng nói y như vậy.
+@ snow dawn : hunter 25 walk to45 ; hunter 40 walk to60 ; you 10 walk to30 ; 🦌 85 s0.9 ; ❗ 85 y40 s0.6 beat +1
+Các bạn đi bộ hai ngày trong tuyết, theo trí nhớ của ông già, tới một thung lũng khuất gió.
+Và ở đó, đúng như ông kể, có tuần lộc. Đêm đó cả trại vừa ăn vừa khóc.
+@ yellow : 🔥 20 s0.9 beat ; 🪡 40 y55 s0.9 ; 🍖 60 s0.9 ; 🫂 82 s1.1 +1
+Nếu phải tóm tắt bí quyết sống sót của Kỷ Băng Hà, thì nó gồm bốn thứ: lửa, kim, mỡ, và người khác.
+Thiếu một trong ba thứ đầu, bạn sẽ khổ. Thiếu thứ thứ tư, bạn sẽ chết.
+== Mùa xuân | happy
+@ savanna : you 40 up happy ; 🌼 20 s0.5 x3 ; 🐦 70 y30 s0.5 to85 ; 🦌 85 s0.8 x2
+Rồi một sáng, bạn nghe tiếng nước nhỏ giọt. Tuyết đang tan. Đàn thú đang quay lại.
+Bạn gầy đi, da rám đen, tay đầy sẹo. Nhưng bạn biết nhóm lửa, biết may vá, và biết đọc dấu chân trên tuyết.
+@ savanna : hunter 25 happy ; cavewoman 42 happy ; you 60 happy hat=furcap ; elder 78 happy L ; "1 năm" y14 ; ✅ 38 y14 s0.4
+Bạn đã sống được một năm. Không phải nhờ bạn khỏe.
+Mà nhờ có một nhóm người lạ đã chia cho bạn thịt, lửa, và một chiếc áo, khi bạn chưa có gì để trả lại.
+@ blue : kid 25 ; kid 38 c=red ; ❌ 38 y60 s0.7 +1 ; elder 72 happy ; "50-60" 72 y22 +1
+Nhưng nói cho công bằng: đây là một cuộc đời khắc nghiệt. Rất nhiều trẻ em không sống được tới tuổi trưởng thành.
+Còn nếu qua được tuổi đó, nhiều người có thể sống tới năm, sáu mươi tuổi. Hình ảnh người tiền sử ai cũng chết già ở tuổi ba mươi là một hiểu lầm về số trung bình.
+== Rồi băng tan | epic
+@ sea dawn : 🧊 30 y66 s1.4 float ; 🧊 65 y68 s1.0 float ; 🌊 85 y60 s1.2 ; "-11.700" y14
+Khoảng 11.700 năm trước, Kỷ Băng Hà kết thúc. Băng tan, biển dâng lên, nuốt mất những đồng bằng mà người ta từng đi bộ qua.
+Có thể những câu chuyện về trận đại hồng thủy, mà dân tộc nào cũng có, bắt nguồn từ ký ức xa xôi ấy.
+@ snow dusk : 🦣 50 s1.6 ; "-4.000" y14 +1
+Voi ma mút biến mất gần hết. Nhưng một đàn nhỏ còn sống sót trên đảo Wrangel, ngoài khơi Siberia, tới khoảng 4.000 năm trước.
+Nghĩa là khi người Ai Cập xây xong kim tự tháp Giza, trên đời này vẫn còn voi ma mút.
+@ wheat : farmer 30 happy ; woman 50 happy hold=🌾 ; 🏠 75 s1.0 ; 🐄 90 s0.7
+Trời ấm lên, và con người bắt đầu trồng trọt. Rồi có làng, có thành phố, có chữ viết, có internet.
+Tất cả những thứ chúng ta gọi là lịch sử, đều nằm gọn trong quãng ấm áp ngắn ngủi này.
+@ blue : bars "Kỷ Băng Hà=95,Từ đó tới nay=5" ; "%" y12
+Loài người đã tồn tại khoảng 300 nghìn năm. Trong đó, khoảng 95 phần trăm thời gian là trước khi băng tan.
+Chúng ta không phải là những người hiện đại, tình cờ có tổ tiên ở trong hang. Chúng ta là người trong hang, vừa mới dọn lên chung cư.
+@ city night : you 40 happy ; 🪡 25 y45 s0.7 float ; 🐕 58 s0.7 bob ; 🔥 80 s0.7 beat
+Bạn vẫn thích ngồi nhìn lửa cháy. Bạn vẫn thích nghe kể chuyện vào buổi tối. Bạn vẫn cười khi thấy một con chó vẫy đuôi.
+Hai mươi nghìn năm trôi qua, và ở những chỗ quan trọng nhất, bạn chưa thay đổi nhiều đâu.
+@ yellow : you 30 say="?" ; hunter 68 L happy ; 💬 50 y22 s0.8 beat +1
+Nếu chỉ được mang theo đúng một món đồ hiện đại về Kỷ Băng Hà, bạn sẽ mang gì?
+Hãy viết ở phần bình luận. Gợi ý nhỏ: không phải điện thoại đâu nhé.

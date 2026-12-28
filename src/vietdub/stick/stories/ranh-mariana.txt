@@ -1,0 +1,203 @@
+title: Rơi xuống đáy sâu nhất đại dương: chuyện gì xảy ra ở từng mét?
+about: Từ mặt nước xuống gần 11.000 mét ở rãnh Mariana, nơi ít người tới hơn cả Mặt Trăng.
+source: Live Science: What are the deepest spots in Earth's oceans? | https://www.livescience.com/deepest-places-earth-oceans
+source: The Conversation: The deepest-dwelling fish in the sea is small, pink and delicate | https://theconversation.com/the-deepest-dwelling-fish-in-the-sea-is-small-pink-and-delicate-88991
+source: NOAA Ocean Exploration | https://oceanexplorer.noaa.gov/
+source: Wikipedia: Trieste (bathyscaphe) | https://en.wikipedia.org/wiki/Trieste_(bathyscaphe)
+== Mặt nước | calm
+@ sea : diver 45 y78 swim ; 🚤 75 y62 s1.1 float ; "0 m" y14 s1.2
+Bạn đang nổi giữa Thái Bình Dương. Nước ấm, trời xanh. Mọi thứ thật yên bình.
+Bên dưới chân bạn là gần mười một nghìn mét nước.
+@ blue : 🏔️ 35 y62 s1.9 ; "8.849" 35 y32 s0.8 ; arrow 62 25 62 85 ; "10.935" 80 y55 s1.0 +1
+Nếu bạn thả đỉnh Everest vào đúng chỗ này, nó sẽ biến mất hoàn toàn.
+Đỉnh núi vẫn còn nằm sâu dưới mặt nước khoảng hai cây số.
+@ map : 📍 55 y50 s0.9 beat ; "Mariana" 55 y66 s0.9 ; "Guam" 38 y40 s0.6 +1
+Nơi này là rãnh Mariana, gần đảo Guam. Điểm sâu nhất của nó tên là Challenger Deep, vực thẳm Người Thách Thức.
+Trong nhiều thập kỷ, số người từng xuống tới đó còn ít hơn số người từng đi trên Mặt Trăng.
+@ sun bubbles : diver 50 y69 fall ; arrow 80 25 80 75
+Hôm nay, bạn sẽ rơi xuống đó. Không tàu ngầm, chỉ có trí tưởng tượng, và một bộ đồ lặn thần kỳ giữ cho bạn sống.
+Chúng ta sẽ dừng ở từng tầng một. Hít một hơi thật sâu nhé.
+== Tầng có ánh nắng | happy
+@ sun bubbles : diver 40 y74 swim ; 🐠 65 y35 s0.6 to80 ; 🐟 20 y65 s0.6 to35 ; 🐢 80 y65 s0.9 float ; "10 m" y12
+Mười mét. Bạn đã cảm thấy điều gì đó: hai tai đau nhói.
+Nước rất nặng. Cứ xuống thêm mười mét, áp lực lại tăng bằng cả bầu khí quyển phía trên đầu bạn.
+@ sun bubbles : diver 40 y74 swim ; 🎈 70 y50 s1.0 -1 ; 🎈 70 y50 s0.5 +1 ; "x2" y12
+Phổi của bạn lúc này đã co lại còn một nửa, giống như một quả bóng bị bóp.
+Không khí nén được. Nước thì gần như không. Hãy nhớ điều này, vì nó sẽ cứu nhiều sinh vật ở phía dưới.
+@ sun : diver 30 y69 swim ; "40 m" y12 ; 🌈 70 y45 s1.0 float ; ❌ 62 y40 s0.4 +1
+Bốn mươi mét. Đây là giới hạn của người lặn giải trí. Và màu sắc bắt đầu biến mất.
+Màu đỏ đi trước, rồi cam, rồi vàng. Nếu bạn bị đứt tay ở đây, máu của bạn trông có màu xanh đen.
+@ sun : man 45 y74 swim c=navy ; "253 m" y12 +1 ; 😮 75 y45 s0.8
+Kỷ lục lặn tự do sâu nhất, tức là chỉ với một hơi thở, thuộc về Herbert Nitsch, người Áo.
+Ông xuống tới 253 mét. Trên đường lên, ông bị đột quỵ nhiều lần vì bệnh giảm áp, và phải học lại cách đi, cách nói.
+@ twilight : 🐋 50 y50 s2.0 float ; "≈ 100-200 m" y12
+Ở khoảng 200 mét, ánh nắng gần như chào tạm biệt. Mọi tảo và cây cỏ dưới biển đều sống ở phía trên mức này.
+Phần đại dương có nắng đó, nơi có mọi thứ bạn từng thấy trong phim hoạt hình, chỉ là một lớp vỏ mỏng dính.
+@ sun : diver 30 y74 sleepy ; 🍸 55 y45 s1.0 float ; "N₂" 78 y40 s1.2 float ; "30 m" y12
+À, và quanh mức 30 mét, có một thứ kỳ lạ xảy ra với đầu óc bạn. Khí nitơ dưới áp lực cao làm bạn say.
+Người lặn gọi đùa là luật Martini: cứ thêm mười mấy mét, giống như uống thêm một ly rượu. Có người vui quá, đưa cả ống thở cho cá.
+@ twilight : %submarine 30 y45 s1.4 float ; "≈ 300-600 m" y12 ; ❌ 65 y62 s0.8 +1 ; arrow 30 58 60 62 +1
+Tàu ngầm quân sự thường hoạt động trong khoảng vài trăm mét đầu tiên này. Độ sâu tối đa thật sự của chúng là bí mật quân sự.
+Nhưng chắc chắn một điều: nếu xuống tới một phần tư quãng đường hôm nay của ta, vỏ thép của phần lớn tàu ngầm đã nhăn lại như vỏ lon.
+== Tầng hoàng hôn | mystery
+@ twilight bubbles : diver 35 y74 fall scared ; 🐟 75 y40 s0.5 x5 float ; "500 m" y12
+Từ 200 tới 1.000 mét là tầng hoàng hôn. Phía trên đầu bạn chỉ còn một vệt xanh mờ, như cửa sổ của một căn phòng rất xa.
+Và ở đây, có thứ gì đó đang chuyển động. Rất nhiều.
+@ twilight : 🐟 30 y60 s0.4 x7 rise ; 🦑 70 y60 s0.6 rise ; 🦐 50 y75 s0.4 x4 rise ; arrow 90 80 90 30 ; 🌙 85 y15 s0.6
+Mỗi đêm, hàng tỷ con cá, mực và tôm từ tầng này bơi lên mặt nước để ăn, rồi trước bình minh lại lặn xuống.
+Đó là cuộc di cư lớn nhất hành tinh. Nó diễn ra mỗi ngày, và gần như không ai trong chúng ta từng để ý.
+@ twilight : officer 25 say="Đáy!" ; 📡 45 s0.9 ; 🐟 70 y62 s0.4 x7 float ; ❓ 88 y40 s0.7 +1
+Trong Thế chiến thứ hai, máy dò của hải quân liên tục báo rằng có một đáy biển giả, và cái đáy này lại đi lên vào ban đêm.
+Các sĩ quan tưởng máy hỏng. Hóa ra đó là cá, nhiều tới mức sóng âm dội lại như gặp đất liền.
+@ twilight : 🐋 30 y45 s1.6 to45 toy60 ; 🦑 75 y60 s1.5 shake ; "1.000 m" y12
+Đây cũng là chiến trường. Cá nhà táng, nặng bằng bảy con voi, lặn xuống đây săn mực.
+Trên da chúng, người ta tìm thấy những vết sẹo tròn, do giác hút của mực khổng lồ để lại. Chưa ai từng quay phim được một trận đấu như vậy.
+@ twilight : 🦑 35 y50 s1.4 float ; 👁️ 65 y48 s1.4 ; "27 cm" 65 y72 +1
+Để nhìn được trong ánh sáng yếu thế này, bạn cần mắt to. Rất to.
+Mực khổng lồ có con mắt đường kính tới khoảng 27 xăng ti mét, bằng một chiếc đĩa ăn, thuộc hàng lớn nhất trong thế giới động vật.
+@ twilight : 🐟 30 y50 s1.0 float ; 🐟 68 y50 s1.0 float ; ❌ 68 y50 s0.7 +1 ; ✨ 68 y68 s0.4 x4 +1
+Còn nếu bạn là con mồi thì sao? Bạn trốn bằng cách phát sáng. Nghe ngược đời, nhưng hãy nghĩ kỹ.
+Kẻ săn mồi nhìn từ dưới lên sẽ thấy cái bóng đen của bạn. Vì vậy nhiều loài cá thắp đèn ở bụng, vừa khớp với ánh sáng phía trên, và cái bóng biến mất.
+== Tầng nửa đêm | tense
+@ deep : diver 50 y74 scared fall ; "1.000 m" y12
+Một nghìn mét. Tắt đèn. Từ đây xuống tới đáy, không một tia nắng nào từng chạm tới, kể từ khi đại dương hình thành.
+Nước lạnh khoảng 4 độ. Áp lực gấp 100 lần trên bờ, giống như có một con voi đứng trên một con tem.
+@ deep : ✨ 25 y35 s0.5 beat ; ✨ 60 y60 s0.7 beat ; ✨ 80 y30 s0.4 beat ; ✨ 40 y70 s0.4 beat ; diver 50 y79 swim love
+Nhưng bóng tối này không trống rỗng. Bạn thấy một đốm sáng. Rồi hai. Rồi cả trăm.
+Phần lớn sinh vật ở đây tự phát ra ánh sáng. Dưới này, ánh sáng không phải là cảnh đẹp. Nó là một ngôn ngữ.
+@ deep : %angler 65 y50 s1.6 float ; 🐟 32 y45 s0.5 to52 ; "Ăn đi..." 65 y18 s0.7 +1
+Đây là một câu trong ngôn ngữ đó: con cá cần câu. Nó đung đưa một chiếc đèn nhỏ trước cái miệng đầy răng.
+Con cá con tưởng là đồ ăn, và nó đúng một nửa. Có đồ ăn thật, chỉ là không phải cho nó.
+@ deep : %angler 50 y50 s1.9 float ; %angler 72 y60 s0.35 +1 ; ❤️ 76 y48 s0.4 beat +1
+Chuyện tình của loài này còn lạ hơn. Ở vài loài, con đực nhỏ xíu cắn vào người con cái, và không bao giờ nhả ra.
+Hai cơ thể dính liền, chung cả mạch máu. Nó mất dần mắt, mất dần nội tạng. Người ta gọi đó là hôn nhân. Hoặc ký sinh.
+@ deep : 🚢 50 y62 s1.8 r12 ; "3.800 m" y12 ; 🐟 25 y40 s0.4 to40
+Ở độ sâu 3.800 mét, bạn đi ngang qua một độ sâu nổi tiếng. Xác tàu Titanic nằm ở mức này, ở Đại Tây Dương.
+Và bạn mới chỉ đi được khoảng một phần ba quãng đường.
+@ dark : %submarine 35 y50 s1.0 ; 💥 65 y50 s1.2 shake +1 ; "2023" y14
+Ở đây áp lực đã gấp gần 400 lần trên bờ. Năm 2023, chiếc tàu lặn Titan chở khách đi xem Titanic đã bị bóp nát, cùng năm người bên trong.
+Chuyện đó diễn ra trong vài phần nghìn giây. Nhanh hơn thời gian để não nhận ra cơn đau.
+@ deep : 🦑 35 y48 s1.3 float ; "Vampyroteuthis" 35 y75 s0.6 ; ✨ 70 y45 s0.5 x5 +1 beat
+Rồi có con mực ma cà rồng. Tên khoa học của nó dịch ra là: con mực ma cà rồng đến từ địa ngục.
+Nghe đáng sợ, nhưng nó chỉ ăn vụn tuyết biển. Khi hoảng sợ, thay vì phun mực đen, nó phun ra một đám mây phát sáng rồi lẩn mất.
+@ deep : 🦈 45 y50 s1.8 to60 float ; "≈ 400" y12 ; 🎂 80 y35 s0.7 +1
+Gần các vùng nước lạnh phương Bắc còn có cá mập Greenland, bơi chậm như người đi dạo.
+Các nhà khoa học ước tính có con sống tới gần 400 năm. Tức là có con cá đang bơi hôm nay có thể đã ra đời trước khi nước Mỹ tồn tại.
+== Vực thẳm | mystery
+@ abyss : diver 50 y74 fall ; "6.000 m" y12 ; ❄️ 25 y30 s0.3 drop ; ❄️ 75 y40 s0.3 drop
+Từ 4.000 tới 6.000 mét là vực thẳm. Ở hầu hết đại dương, đáy nằm ngay đây: một đồng bằng bùn phẳng lặng, kéo dài hàng nghìn cây số.
+Những hạt trắng rơi quanh bạn được gọi là tuyết biển.
+@ abyss snowing : ❄️ 30 y40 s0.6 drop ; diver 55 y79 pointup ; 💩 80 y40 s0.6 drop +1
+Nghe thơ mộng, cho tới khi bạn biết nó là gì. Xác sinh vật phù du, vảy cá, và phân.
+Nó rơi suốt nhiều tuần mới xuống tới đáy, và nuôi sống gần như cả thế giới dưới này.
+@ seabed : 🐋 50 y78 s2.2 r180 ; 🦀 20 s0.4 ; 🦀 82 s0.5 ; 🐙 90 s0.5 +1 ; 🪱 35 s0.4 +1
+Thỉnh thoảng, có một món quà lớn. Một con cá voi chết chìm xuống đáy.
+Với cư dân nơi đây, đó như một siêu thị rơi từ trên trời. Một xác cá voi có thể nuôi sống cả một cộng đồng sinh vật trong nhiều chục năm.
+@ abyss : diver 50 y74 think ; "0.001 %" y12 ; 🌍 78 y45 s0.9 float
+Có một ước tính mới đây làm nhiều người giật mình. Trong toàn bộ đáy biển sâu, con người mới chỉ nhìn tận mắt chưa tới một phần nghìn của một phần trăm.
+Phần còn lại, tới nay chưa có ai từng nhìn thấy.
+== Dưới cả vực thẳm | epic
+@ abyss dim : diver 40 y74 scared ; arrow 60 30 60 85 ; "6.000 m" y12 ; "Hadal" 78 y70 s0.9 +1
+Bạn chạm tới đáy bùn. Nhưng trước mặt bạn, cái đáy đó nứt ra, thành một khe tối hun hút.
+Đây là vùng hadal, đặt theo tên Hades, thần địa ngục của người Hy Lạp. Mời bạn bước vào.
+@ dark : line 5 45 45 45 s2 ; arrow 10 38 40 38 c=blue ; line 95 45 55 45 s2 ; arrow 52 48 40 85
+Vì sao lại có cái khe này? Vì vỏ Trái Đất là những mảnh ghép đang trôi. Ở đây, một mảnh đang chui xuống bên dưới mảnh kia.
+Mảng Thái Bình Dương là một trong những phần vỏ già nhất, lạnh nhất và nặng nhất, nên nó chìm rất sâu, kéo theo cả đáy biển.
+@ abyss bubbles : diver 30 y64 ; %slug 68 y50 s1.2 float ; "8.000 m" y12
+Tám nghìn mét. Áp lực gấp 800 lần. Bạn nghĩ sẽ gặp một con quái vật bọc thép, đầy gai nhọn.
+Rồi nó bơi tới. Nó màu hồng. Nó mềm nhũn. Trông nó giống một miếng khăn giấy ướt biết bơi.
+@ abyss bubbles : %slug 50 y48 s2.0 float ; ❤️ 80 y30 s0.7 beat +1
+Đó là cá ốc Mariana. Không vảy, da trong suốt tới mức nhìn thấy cả gan của nó.
+Vậy mà nó là một trong những loài săn mồi đứng đầu ở đây. Nó chẳng sợ ai cả, vì không ai khác xuống tới được mức này.
+@ abyss : %slug 25 y48 s1.0 float ; 🎈 55 y48 s0.9 ; ❌ 55 y48 s0.7 +1 ; 💧 80 y48 s0.9 +1
+Bí mật của nó là không chống lại áp lực. Nó không có túi khí nào trong người để mà bị bóp.
+Cơ thể nó toàn nước và chất keo, bên trong đẩy ra bằng đúng với bên ngoài ép vào. Quả bóng thì vỡ, còn giọt nước thì không.
+@ abyss : 🧬 30 y48 s1.0 float ; "TMAO" 60 y35 +1 ; "8.200 m" y12 ; ⛔ 60 y60 s0.8 +1
+Nhưng áp lực còn bóp méo cả các phân tử protein. Để chống lại, cá chứa trong tế bào một chất tên là TMAO.
+Càng xuống sâu càng cần nhiều. Và các nhà khoa học tính rằng, ở khoảng 8.200 tới 8.400 mét, cá sẽ chạm tới giới hạn. Dưới mức đó, không còn con cá nào nữa.
+@ lab : scientist 28 sad ; %slug 62 y52 s0.9 ; ⬆️ 82 y45 s0.8 +1
+Sống giỏi ở dưới này cũng có cái giá của nó. Khi các nhà khoa học kéo một con cá ốc lên mặt nước, cơ thể nó mềm nhão ra, gần như tan chảy trong chậu.
+Nó được thiết kế để sống dưới sức nặng của tám trăm bầu khí quyển. Với nó, chỗ của chúng ta mới là nơi chết người.
+@ abyss : 🇯🇵 25 y30 s0.6 ; %slug 55 y50 s1.0 float ; "8.336 m" y12
+Tới năm 2022, một nhóm nghiên cứu đã quay được một con cá ốc ở độ sâu 8.336 mét, gần Nhật Bản.
+Tới giờ đó vẫn là con cá sâu nhất từng được quay phim. Nó bơi thong thả, như đang đi dạo công viên.
+== Những người đầu tiên | epic
+@ deep bubbles : %bathy 50 y45 s2.2 float ; "23/1/1960" y12
+Bạn không phải là người đầu tiên tới đây. Ngày 23 tháng 1 năm 1960, hai người đàn ông đã đi trước bạn.
+Jacques Piccard, người Thụy Sĩ, và Don Walsh, trung úy hải quân Mỹ, trong một cỗ máy tên là Trieste.
+@ sun : %bathy 50 y50 s2.6 float ; arrow 80 30 62 42 ; "xăng" 86 y25 s0.8 ; arrow 28 75 45 68 +1 ; "2 m" 22 y80 s0.8 +1
+Trông nó như một chiếc khinh khí cầu dưới nước. Phần lớn bên trên là một bồn chứa đầy xăng, vì xăng nhẹ hơn nước.
+Còn con người thì ngồi trong quả cầu thép bé xíu ở bên dưới, rộng khoảng hai mét, chật như trong tủ lạnh.
+@ deep shake : %bathy 50 y48 s2.0 shake ; 💥 60 y62 s0.6 ; "≈ 9.000 m" y12
+Họ rơi xuống trong gần năm tiếng. Rồi ở độ sâu khoảng chín nghìn mét, có một tiếng nổ lớn. Cả con tàu rung lên.
+Một ô cửa kính ở lối vào đã bị nứt. Hai người nhìn nhau. Đồng hồ vẫn bình thường. Họ quyết định đi tiếp.
+@ seabed : %bathy 45 y60 s2.2 ; 🐟 80 y85 s0.4 to90 ; ❓ 80 y68 s0.6 +1 ; "20 phút" y12
+Họ chạm đáy, và ở lại đó 20 phút, ăn thanh sô cô la, trong cái lạnh như tủ đá. Bùn bốc lên trắng như sữa.
+Piccard nói ông thấy một con cá dẹt. Ngày nay, hầu hết nhà khoa học tin rằng ông đã nhầm, có lẽ đó là một con hải sâm.
+@ space : 🌙 30 y48 s1.3 ; "12" 30 y20 s1.3 ; 🌊 70 y50 s1.2 ; "2" 70 y20 s1.3 +1 ; "1960 – 2012" y88 s0.8 +1
+Rồi suốt 52 năm sau, không một ai quay lại.
+Trong thời gian đó, con người đã đi bộ trên Mặt Trăng sáu lần, với 12 người. Còn nơi sâu nhất của chính hành tinh mình thì vẫn chỉ có hai.
+@ seabed : man 30 y84 s0.8 c=navy happy ; %sub 55 y55 s2.0 float ; "2012" y12
+Tới năm 2012, một người xuống đó một mình. Đó là James Cameron, đạo diễn phim Titanic và Avatar.
+Ông ở dưới đó khoảng ba giờ. Ông kể rằng nó trống trải, hoang vu, như thể ông vừa đi tới một hành tinh khác, rồi trở về, trong một ngày.
+@ seabed : woman 30 y86 s0.8 happy c=navy ; ⛰️ 60 y45 s0.7 ; 🌌 80 y35 s0.6 ; "Kathy Sullivan" y12 s0.7 ; "2020" 45 y25 s0.8 +1
+Từ năm 2019, một chiếc tàu lặn mới có thể đi về nhiều lần, và số khách tăng lên nhanh.
+Năm 2020, bà Kathy Sullivan trở thành người đầu tiên từng đi bộ ngoài không gian, và cũng từng xuống tới điểm sâu nhất đại dương.
+@ sea : ⚓ 25 y40 s0.9 drop ; count 0 8184 "m" y14 ; %ship 70 y56 s1.5 float ; "1875" 25 y68 s0.9 +1
+Nhưng làm sao người ta biết chỗ này sâu bao nhiêu? Năm 1875, tàu Challenger của Anh đã đo bằng cách đơn giản nhất: thả một sợi dây buộc quả nặng.
+Dây chạy ra, chạy mãi, hơn tám cây số mới chạm đáy. Họ tưởng dụng cụ bị hỏng, nên đo lại lần nữa.
+@ sea : 📡 30 y48 s0.8 ; arrow 30 58 30 90 ; arrow 38 90 38 58 +1 ; "~14 s" y14
+Ngày nay người ta gửi một tiếng ping xuống, rồi bấm giờ chờ tiếng vọng. Ở đây, âm thanh phải mất khoảng 14 giây cho cả chuyến đi và về.
+Các phép đo lệch nhau vài chục mét, nên bạn sẽ thấy nhiều con số khác nhau. Gần mười một nghìn mét là cách nói an toàn.
+== Chạm đáy | mystery
+@ seabed : diver 45 ; "≈ 10.935 m" y12
+Và bây giờ, tới lượt bạn. Chân bạn chạm xuống. Gần mười một nghìn mét.
+Lớp bùn mịn như bột, tích tụ từ hàng triệu năm. Không có gió, không có sóng. Chỉ có tiếng thở của bạn.
+@ seabed : diver 40 shock ; 🐘 60 y35 s0.5 drop ; 🐘 70 y30 s0.5 drop ; 🐘 80 y35 s0.5 drop ; "> 1 tấn / cm²" y12
+Trên mỗi xăng ti mét vuông da bạn là sức nặng hơn một tấn. Trên mỗi đầu ngón tay là một chiếc xe hơi.
+Nếu bộ đồ thần kỳ của bạn hỏng, bạn sẽ không kịp biết là nó hỏng.
+@ seabed : diver 30 ; 🦐 55 s0.4 x5 ; 🦐 80 s0.7 ; 🦠 70 y50 s0.4 float +1
+Nhưng rồi bạn chiếu đèn xuống. Và có thứ gì đó động đậy.
+Bọn giáp xác nhỏ, giống như tôm, bơi thành đàn. Có con dài bằng cả bàn tay. Ngay cả ở đây, sự sống vẫn đang bận rộn.
+@ seabed : 🦠 30 y50 s0.9 float ; 🦠 50 y62 s0.6 float ; 🦠 70 y48 s0.7 float ; 🔬 86 y70 s0.8 +1
+Cả lớp bùn dưới chân bạn cũng đang sống. Trong đó có những vi khuẩn mà nếu đem lên phòng thí nghiệm bình thường thì sẽ không lớn nổi.
+Chúng cần áp lực, giống như ta cần không khí. Người ta phải nuôi chúng trong những ống thép bơm nén.
+Có một điều khá an ủi trong chuyện này: nơi khắc nghiệt nhất với bạn lại là nhà của một ai đó.
+@ seabed : diver 35 sad ; 🛍️ 60 y82 s0.8 float ; "10.927 m" y12 +1
+Và rồi bạn thấy một thứ khác nữa. Nó nhẹ, nó mềm, nó trôi lờ đờ. Không phải sứa.
+Năm 2019, người thợ lặn Victor Vescovo xuống tới đây, và báo rằng ông thấy thứ gì đó do con người làm ra, trông như rác nhựa.
+@ lab : scientist 25 sad ; 🦐 50 y50 s1.0 ; 🔬 68 s0.9 ; 🧵 85 y48 s0.7 +1
+Các nhà khoa học bắt những con giáp xác ở các rãnh sâu nhất thế giới, rồi mổ bụng chúng ra xem.
+Trong nhiều con, có sợi nhựa. Ở rãnh Mariana, họ tìm thấy sợi nhân tạo trong mọi con mà họ kiểm tra.
+@ seabed : diver 45 bow sad ; 👕 70 y45 s0.9 float ; arrow 70 58 70 80 +1
+Những sợi đó có thể tới từ chiếc áo bạn đang mặc. Mỗi lần giặt, nó rụng ra một ít, đi theo nước thải, ra sông, ra biển.
+Chúng ta mất hàng trăm nghìn năm mới tới được đây. Còn rác của chúng ta thì đến trước.
+@ seabed : 🎙️ 30 s0.8 ; 🎵 50 y50 s0.6 float ; 🐋 72 y40 s1.0 float ; ⛈️ 88 y25 s0.7
+Còn một điều bất ngờ nữa: dưới này không hề im lặng. Các nhà khoa học từng thả một chiếc micro xuống tận đáy, và để nó ghi âm suốt ba tuần.
+Họ nghe thấy động đất ở rất xa, tiếng cá voi gọi nhau, tiếng chân vịt tàu thủy, và cả một cơn bão đang đi qua, mười một cây số phía trên đầu.
+== Vì sao nơi này quan trọng | calm
+@ seabed : ♨️ 25 y75 s0.9 float ; 🌋 25 s1.2 ; 🦠 50 y50 s0.8 float ; ❓ 75 y45 s1.0 beat
+Vậy tại sao phải quan tâm tới một cái hố tối tăm, lạnh lẽo, và xa xôi?
+Vì có thể mọi thứ đã bắt đầu từ một nơi như thế này. Nhiều nhà khoa học cho rằng sự sống đầu tiên xuất hiện quanh các miệng phun nước nóng dưới đáy biển.
+@ space : 🪐 30 y40 s1.1 float ; ⚪ 60 y50 s1.0 float ; 🦠 60 y50 s0.4 +1 ; "Europa" 60 y70 s0.8
+Và vì ngoài kia, có những mặt trăng như Europa của Sao Mộc, bị phủ kín bởi băng, bên dưới là một đại dương tối đen.
+Nếu sự sống tồn tại được ở đáy Mariana, thì ai dám nói nó không thể tồn tại ở đó?
+@ map : 🌋 40 y45 s0.9 ; 🌊 65 y50 s1.0 to80 ; ⚠️ 85 y25 s0.7 beat
+Nó còn liên quan tới mạng sống của chúng ta. Những rãnh như thế này là nơi sinh ra các trận động đất và sóng thần lớn nhất lịch sử.
+Hiểu cái khe này nghĩa là có thêm vài phút cảnh báo cho hàng triệu người sống ven bờ.
+== Đi lên | happy
+@ twilight bubbles : diver 50 y79 up happy ; arrow 80 80 80 25
+Đã tới lúc quay về. Bạn không được đi lên nhanh, vì khí trong máu bạn sẽ sủi bọt, như chai nước ngọt vừa bật nắp.
+Bạn trôi lên qua tầng nửa đêm, qua những đốm sáng, qua đàn mực đang đi săn.
+@ sun bubbles : diver 50 y69 up love ; 🐠 25 y55 s0.6 to40 ; 🐢 78 y60 s0.9 float ; 🐬 80 y30 s0.8 to68
+Rồi có một chút xanh. Rồi xanh hơn. Rồi một chùm nắng.
+Bạn chưa bao giờ nghĩ rằng màu xanh lại có thể đẹp tới vậy.
+@ sea dawn : diver 45 y78 up happy ; 🐦 70 y30 s0.5 to85 ; 🚤 78 y62 s1.0 float
+Bạn trồi lên, tháo mặt nạ, và hít một hơi. Không khí có mùi muối.
+Mười một cây số. Trên mặt đất, đó chỉ là một chuyến xe buýt. Theo chiều thẳng đứng, đó là đường tới một thế giới khác.
+@ yellow : bars "Đại dương=71,Đất liền=29" ; "%" y12
+Đại dương phủ hơn 70 phần trăm hành tinh. Chúng ta gọi nơi này là Trái Đất.
+Nhưng nếu có ai đó nhìn từ bên ngoài, có lẽ họ sẽ đặt tên cho nó là Trái Nước.
+@ yellow : you 30 say="?" ; %slug 65 y50 s1.2 float ; 💬 50 y20 s0.8 beat +1
+Nếu có một vé miễn phí, bạn sẽ chọn đi đâu: lên Mặt Trăng, hay xuống đáy rãnh Mariana?
+Hãy viết ở phần bình luận. Còn chú cá ốc hồng này thì đã chọn xong từ lâu rồi.

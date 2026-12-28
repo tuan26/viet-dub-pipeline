@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import array
+import re
 import shutil
 import subprocess
 import wave
@@ -112,20 +113,26 @@ def to_mp4(video: Path, out: Path) -> None:
         part.unlink(missing_ok=True)
 
 
+LOUDNESS = -15.0  # LUFS; YouTube turns louder videos down to -14 but never turns quiet ones up
+
+
+def _gain(inputs: list[str], graph: str) -> float:
+    """Decibels that bring the sound of ``graph`` up to LOUDNESS. Never turns it down."""
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *inputs, "-filter_complex", f"{graph},ebur128[m]", "-map", "[m]", "-f", "null", "-"],
+                         capture_output=True, text=True).stderr
+    found = re.findall(r"^\s+I:\s+(-?[\d.]+) LUFS", err, re.M)
+    level = float(found[-1]) if found else 0.0
+    return 0.0 if level < -50 else min(max(LOUDNESS - level, 0.0), 10.0)  # near silence is left as it is
+
+
 def mux(video: Path, bed: Path | None, dub: Path, out: Path, bed_volume: float) -> None:
     """Replace the video's audio with bed (background or ducked original) + dub."""
-    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(video)]
     if bed is None:
-        cmd += ["-i", str(dub), "-map", "0:v:0", "-map", "1:a:0"]
+        inputs, graph = ["-i", str(dub)], "[0:a]volume=1.0"
     else:
-        cmd += [
-            "-i", str(bed), "-i", str(dub),
-            "-filter_complex",
-            f"[1:a]volume={bed_volume}[b];[2:a]volume=1.0[d];"
-            # amix adds the two tracks; the limiter keeps the sum from clipping, with headroom
-            # because AAC encoding overshoots a limited signal by about 1 dB (measured)
-            "[b][d]amix=inputs=2:duration=longest:normalize=0,alimiter=limit=0.8:level=false[a]",
-            "-map", "0:v:0", "-map", "[a]",
-        ]
-    cmd += ["-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out)]
-    _run(cmd)
+        inputs, graph = ["-i", str(bed), "-i", str(dub)], f"[0:a]volume={bed_volume}[b];[b][1:a]amix=inputs=2:duration=longest:normalize=0"
+    # the limiter keeps the sum from clipping, with headroom because AAC encoding overshoots a
+    # limited signal by about 1 dB (measured)
+    graph += f",volume={_gain(inputs, graph):.2f}dB,alimiter=limit=0.8:level=false[a]"
+    _run(["ffmpeg", "-y", "-v", "error", *inputs, "-i", str(video), "-filter_complex", graph, "-map", f"{len(inputs) // 2}:v:0", "-map", "[a]",
+          "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(out)])

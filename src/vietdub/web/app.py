@@ -28,12 +28,12 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import creating, describe, flow, options, publishing, review_edit, topics, versions
+from ..auto import clips, creating, describe, flow, options, publishing, review_edit, topics, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
 from .. import shorts as shorts_module
-from .. import youtube
+from .. import tiktok, youtube
 from ..engines import translate
 from ..ingest import trends as trends_module
 from ..models import VietdubError
@@ -316,7 +316,8 @@ def create_app(config_path: Path) -> Starlette:
         made = shorts_module.load(out / "shorts", out / report["output"]) if report else None
         spent = [{**r, "label": usage.STEPS.get(r["step"], r["step"]), "target": x["target"] or languages.MAIN}
                  for x in family(v) for r in db().usage(x["id"])]
-        return render(request, "video.html", versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
+        return render(request, "video.html", tiktok=clips.options(db()), tiktok_wanted=clips.wanted(db(), v["target"]),
+                      tiktok_account=tiktok.account(cfg.library), clips=clips.items(db(), v) if v["state"] in ("QC_PASS", "NEEDS_REVIEW", "READY") else [], versions=[outputs(x) for x in family(v)], v=v, spent=spent, AI=translate.LABELS,
                       publishable=publishing.items(db(), v) if v["state"] in ("QC_PASS", "NEEDS_REVIEW", "READY") else [], publish_mode=options.of(cfg, db(), v["target"])["publish"], channels=youtube.channels(cfg.library),
                       channel=publishing.channel_for(cfg.library, v["target"]), PRIVACY=youtube.PRIVACY, defaults={**cfg.youtube, "synthetic": publishing.synthetic_default(cfg, v)}, qc=qc, report=report, events=db().events(v["id"], 200),
                       edits=db().edits(v["id"], 200), shorts=made, has_output=bool(report and (out / report["output"]).exists()))
@@ -381,8 +382,9 @@ def create_app(config_path: Path) -> Starlette:
             return RedirectResponse(back, status_code=303)
         store.log(v["id"], "human", "info", f"{label}" + (f": {note}" if note else ""), username=u["username"])
         flash(request, f"Đã {label.lower()}.")
-        if action == "approve" and (message := publishing.after_approval(cfg, store, v["id"], u["username"])):
-            flash(request, message)
+        for step in (publishing, clips) if action == "approve" else ():
+            if message := step.after_approval(cfg, store, v["id"], u["username"]):
+                flash(request, message)
         return RedirectResponse(back, status_code=303)
 
     # --- review
@@ -466,11 +468,11 @@ def create_app(config_path: Path) -> Starlette:
                     "source_srt": "source.srt"}[kind]
             path = out / name
             download = name if request.query_params.get("download") else None
-        elif kind == "short" and out:
+        elif kind in ("short", "tiktok") and out:
             name = request.query_params.get("name", "")
             if re.fullmatch(r"short_\d{2}\.(mp4|txt)", name):
-                path = out / "shorts" / name
-                download = f"{_slug(v['title'] or v['id'])}_{name}" if request.query_params.get("download") else None
+                path = out / ("shorts" if kind == "short" else clips.FOLDER) / name
+                download = f"{_slug(v['title'] or v['id'])}_{'tiktok' if kind == 'tiktok' else 'short'}{name[5:]}" if request.query_params.get("download") else None
         elif kind == "preview" and out:
             name = request.query_params.get("name", "")
             if re.fullmatch(r"[0-9a-f]{16}\.(mp3|wav)", name):
@@ -655,7 +657,8 @@ def create_app(config_path: Path) -> Starlette:
 
     @guard("viewer")
     async def find(request: Request):
-        return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES)
+        return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES,
+                      stories=creating.stories(db()))
 
     def topic_api(work):
         """A JSON request that may ask the AI or another site."""
@@ -698,6 +701,19 @@ def create_app(config_path: Path) -> Starlette:
         db().log(item.id, "human", "info", "Thêm từ trang Chủ đề", username=request.state.user["username"])
         flash(request, "Đã thêm. Kiểm tra giấy phép ở trang gốc rồi xác nhận quyền để tải và lồng tiếng.")
         return RedirectResponse(f"/video?id={quote(item.id, safe='')}", status_code=303)
+
+    @guard("admin")
+    async def find_story(request: Request):
+        try:
+            vid = creating.add_story(db(), str((await request.form()).get("story", "")))
+            if not vid:
+                raise VietdubError("Có video khác vừa được thêm. Hãy bấm lại.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/find", status_code=303)
+        db().log(vid, "human", "info", "Làm phim người que từ kịch bản có sẵn", username=request.state.user["username"])
+        flash(request, "Đã thêm. Máy đọc lời, vẽ hình rồi làm các bản đã chọn trong Cài đặt.")
+        return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
 
     @guard("admin")
     async def find_watch(request: Request):
@@ -932,42 +948,92 @@ def create_app(config_path: Path) -> Starlette:
         for r in rows:
             r["title"] = json.loads(r["body"])["snippet"]["title"]
             r["status"] = json.loads(r["body"])["status"]
-        sent = {r["video_id"] for r in rows if r["state"] not in ("CANCELLED", publishing.REMOVED)}
+        sent = {r["video_id"] for r in rows if r["channel"] != publishing.TIKTOK and r["state"] not in ("CANCELLED", publishing.REMOVED)}
         return render(request, "publish.html", ready=[v for v in db().videos("READY") if v["id"] not in sent], uploads=rows,
                       channels=youtube.channels(cfg.library), configured=youtube.configured(), PRIVACY=youtube.PRIVACY,
-                      UPLOAD_LABELS=UPLOAD_LABELS, options=options.load(cfg, db()))
+                      UPLOAD_LABELS=UPLOAD_LABELS, options=options.load(cfg, db()), TIKTOK=publishing.TIKTOK,
+                      tiktok=clips.options(db()), tiktok_account=tiktok.account(cfg.library), tiktok_ready=tiktok.configured(), SEND=clips.SEND)
 
-    @guard("admin")
-    async def youtube_connect(request: Request):
+    def _start(request: Request, service, callback: str):
+        """Send the person to a service to sign in, remembering what the answer must match."""
         state, verifier = secrets.token_urlsafe(24), secrets.token_urlsafe(48)
-        redirect = str(request.url.replace(path="/youtube/callback", query="", fragment=""))
+        redirect = str(request.url.replace(path=callback, query="", fragment=""))
         try:
-            url = youtube.auth_url(redirect, state, verifier)
+            url = service.auth_url(redirect, state, verifier)
         except VietdubError as exc:
             flash(request, str(exc), "error")
             return RedirectResponse("/publish", status_code=303)
         # kept in the database: the session cookie is signed but readable
-        db().set_setting("youtube_oauth", json.dumps({"state": state, "verifier": verifier, "redirect": redirect,
-                                                      "user": request.state.user["username"], "at": time.time()}))
+        db().set_setting(f"{service.__name__.split('.')[-1]}_oauth", json.dumps(
+            {"state": state, "verifier": verifier, "redirect": redirect, "user": request.state.user["username"], "at": time.time()}))
         return RedirectResponse(url, status_code=303)
 
-    @guard("admin")
-    async def youtube_callback(request: Request):
-        store = db()
-        wait = json.loads(store.setting("youtube_oauth") or "{}")
+    async def _finish(request: Request, service, label: str) -> dict | None:
+        """Check the answer and connect. None, with a message for the person, when it cannot."""
+        store, key = db(), f"{service.__name__.split('.')[-1]}_oauth"
+        wait = json.loads(store.setting(key) or "{}")
         given = request.query_params.get("state", "")
         try:
             if not wait or not secrets.compare_digest(given.encode(), wait["state"].encode()) or time.time() - wait["at"] > 900 \
                     or wait["user"] != request.state.user["username"]:
                 raise VietdubError("Yêu cầu kết nối không hợp lệ hoặc đã quá 15 phút. Hãy bấm kết nối lại.")
-            store.set_setting("youtube_oauth", "")  # one use
+            store.set_setting(key, "")  # one use
             if request.query_params.get("error") or not request.query_params.get("code"):
-                raise VietdubError("Bạn đã huỷ hoặc Google từ chối kết nối.")
-            channel = await run_in_threadpool(youtube.connect, cfg.library, request.query_params["code"], wait["redirect"], wait["verifier"])
+                raise VietdubError(f"Bạn đã huỷ hoặc {label} từ chối kết nối.")
+            return await run_in_threadpool(service.connect, cfg.library, request.query_params["code"], wait["redirect"], wait["verifier"])
         except VietdubError as exc:
             flash(request, str(exc), "error")
-        else:
-            store.log(None, "publish", "info", f"Kết nối kênh YouTube {channel['title']}", username=request.state.user["username"])
+            return None
+
+    @guard("admin")
+    async def tiktok_connect(request: Request):
+        return _start(request, tiktok, "/tiktok/callback")
+
+    @guard("admin")
+    async def tiktok_callback(request: Request):
+        if account := await _finish(request, tiktok, "TikTok"):
+            db().log(None, "publish", "info", f"Kết nối TikTok {account['name']}", username=request.state.user["username"])
+            flash(request, f"Đã kết nối TikTok {account['name']}.")
+        return RedirectResponse("/publish#tiktok", status_code=303)
+
+    @guard("admin")
+    async def tiktok_save(request: Request):
+        form = await request.form()
+        try:
+            if form.get("disconnect"):
+                await run_in_threadpool(tiktok.disconnect, cfg.library)
+                flash(request, "Đã ngắt kết nối TikTok.")
+            else:
+                clips.choose(db(), *(str(form.get(k, "")) for k in ("send", "version", "count", "min_seconds", "max_seconds")))
+                db().log(None, "human", "info", f"Đổi cài đặt TikTok: {clips.SEND[clips.options(db())['send']].lower()}", username=request.state.user["username"])
+                flash(request, "Đã lưu cài đặt TikTok.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        return RedirectResponse("/publish#tiktok", status_code=303)
+
+    @guard("reviewer")
+    async def video_tiktok(request: Request):
+        form = await request.form()
+        v = video_or_404(str(form.get("id", "")))
+        if v is None:
+            flash(request, "Không có video này.", "error")
+            return RedirectResponse("/videos", status_code=303)
+        try:
+            n = clips.queue(cfg, db(), v, [str(k) for k in form.getlist("kind")], permitted=form.get("permitted") == "1",
+                            again=form.get("again") == "1", username=request.state.user["username"])
+            flash(request, f"Đã xếp hàng gửi {n} clip. Gửi xong, mở TikTok trên điện thoại, vào Hộp thư để đăng.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        return RedirectResponse(f"/video?id={quote(v['id'], safe='')}#tiktok", status_code=303)
+
+    @guard("admin")
+    async def youtube_connect(request: Request):
+        return _start(request, youtube, "/youtube/callback")
+
+    @guard("admin")
+    async def youtube_callback(request: Request):
+        if channel := await _finish(request, youtube, "Google"):
+            db().log(None, "publish", "info", f"Kết nối kênh YouTube {channel['title']}", username=request.state.user["username"])
             flash(request, f"Đã kết nối kênh {channel['title']}.")
         return RedirectResponse("/publish", status_code=303)
 
@@ -1181,7 +1247,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/review", review), Route("/review/save", review_save, methods=["POST"]),
         Route("/review/preview", review_preview, methods=["POST"]), Route("/media", media),
         Route("/find", find), Route("/find/add", find_add, methods=["POST"]), Route("/find/watch", find_watch, methods=["POST"]),
-        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
+        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/story", find_story, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
         Route("/find/suggest", topic_api(lambda b: {"topics": topics.suggest(cfg, db(), b.get("field", ""))}), methods=["POST"]),
         Route("/find/keywords", topic_api(lambda b: {"query": topics.keywords(cfg, b.get("topic", ""))}), methods=["POST"]),
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),
@@ -1196,6 +1262,8 @@ def create_app(config_path: Path) -> Starlette:
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),
         Route("/trends/scan", trends_scan, methods=["POST"]), Route("/trends/add", trends_add, methods=["POST"]),
         Route("/history", history), Route("/publish", publish),
+        Route("/tiktok/connect", tiktok_connect, methods=["POST"]), Route("/tiktok/callback", tiktok_callback),
+        Route("/tiktok/save", tiktok_save, methods=["POST"]), Route("/video/tiktok", video_tiktok, methods=["POST"]),
         Route("/youtube/connect", youtube_connect, methods=["POST"]), Route("/youtube/callback", youtube_callback),
         Route("/youtube/channels", youtube_channels, methods=["POST"]), Route("/video/publish", video_publish, methods=["POST"]),
         Route("/upload/action", upload_action, methods=["POST"]),

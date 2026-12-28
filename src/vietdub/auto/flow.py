@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from importlib.util import find_spec
 
-from .. import languages, youtube
+from .. import languages, tiktok, youtube
 from ..engines import translate
-from . import creating, options
+from . import clips, creating, options, publishing
 from .config import Config
 from .store import Store
 
@@ -89,5 +89,10 @@ def stages(cfg: Config, store: Store) -> list[dict]:
         mode, todo = "auto", f"Chưa có kênh cho {', '.join(lacking)}." if lacking else ""
     rows.append(stage("Đăng YouTube", "Đăng cả video dài và Short của bản đã duyệt" + (
         f", chế độ {youtube.PRIVACY[chosen['privacy']].lower()}: {', '.join(label[x] for x in wanted)}." if wanted else "."), mode, todo,
-        sum(u["state"] in ("QUEUED", "RUNNING") for u in store.uploads()), "/publish"))
+        sum(u["state"] in ("QUEUED", "RUNNING") and u["channel"] != publishing.TIKTOK for u in store.uploads()), "/publish"))
+    t, linked = clips.options(store), tiktok.account(cfg.library)
+    mode = "off" if t["send"] == "no" else "auto" if t["send"] == "auto" and linked else "you"
+    rows.append(stage("Gửi clip TikTok", f"Cắt tối đa {t['count']} clip dọc {t['min_seconds']}–{t['max_seconds']} giây từ bản {label[t['version']]}, gửi vào hộp thư TikTok; bạn bấm đăng trong ứng dụng.",
+                      mode, "Bật ở trang Phát hành." if mode == "off" else "" if linked else "Chưa kết nối TikTok: tải clip về và tự đăng.",
+                      sum(u["state"] in ("QUEUED", "RUNNING") and u["channel"] == publishing.TIKTOK for u in store.uploads()), "/publish#tiktok"))
     return rows

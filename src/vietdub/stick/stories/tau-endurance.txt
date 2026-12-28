@@ -1,0 +1,210 @@
+title: 28 người, con tàu bị băng nghiền nát, và gần 2 năm không ai chết: chuyện tàu Endurance
+about: Shackleton mất con tàu giữa Nam Cực, và đưa cả 28 người trở về.
+source: Royal Geographical Society: Shackleton expedition timeline | https://www.rgs.org/media/ev4lehtv/wseshackletonexpeditiontimeline.pdf
+source: PBS NOVA: Shackleton timeline | https://www.pbs.org/wgbh/nova/shackletonexped/1914/timeline.html
+source: Ernest Shackleton, South (Project Gutenberg) | https://gutenberg.org/cache/epub/5199/pg5199-images.html
+source: History: Shackleton's Endurance survival | https://history.com/news/shackleton-endurance-survival
+== Con tàu trên băng | mystery
+@ ice night snowing : %ship 60 y62 s2.2 shake ; captain 22 sad R ; "1915" y14
+Tháng 10 năm 1915. Giữa Nam Cực, cách nơi có người ở gần nhất hơn một nghìn cây số, một con tàu đang kêu gào.
+Đó là tiếng gỗ sồi dày hơn nửa mét đang bị băng bóp nát, từ từ, như bạn bóp một lon nước ngọt.
+@ ice : captain 20 ; sailor 45 x7 s0.8 sad ; 🐕 85 s0.6 x2 ; "28" y14 s1.4 +1
+Đứng nhìn nó chết là 28 người đàn ông. Không có sóng điện thoại. Không có bộ đàm liên lạc được với ai. Không có ai trên thế giới biết họ ở đâu.
+Và đáng lẽ, câu chuyện phải kết thúc ở đây.
+@ dark : "28" 30 y45 s2.4 ; arrow 42 45 60 45 ; "?" 72 y45 s2.6 +1
+Nhưng hãy nhớ con số 28. Vì điều bạn sắp nghe là một trong những chuyến sống sót điên rồ nhất mà loài người từng làm được.
+Bao nhiêu người trong số họ trở về? Cứ đoán đi, rồi ta sẽ cùng xem.
+== Quảng cáo tuyển người | happy
+@ office : captain 35 point ; 📰 65 y42 s1.1 float ; "1914" y14
+Quay lại năm 1914. Ernest Shackleton, một nhà thám hiểm người Anh gốc Ireland, có một kế hoạch.
+Nam Cực đã có người đặt chân tới rồi, vậy thì ông sẽ làm điều chưa ai làm: đi bộ xuyên qua cả lục địa, từ bờ này sang bờ kia.
+@ paper : 📜 50 y48 s1.8 ; "?" 78 y30 s1.4 +1
+Có một mẩu quảng cáo nổi tiếng gắn với tên ông: cần người cho chuyến đi nguy hiểm, lương thấp, lạnh buốt, không chắc trở về.
+Nghe rất hay. Tiếc là chưa ai tìm được bản gốc của tờ báo đó. Nhiều khả năng nó được bịa ra sau này.
+@ office : man 18 happy x3 c=brown ; captain 80 L happy ; "5.000" y14 +1
+Nhưng chuyện đông người xin đi thì có thật, người ta kể là khoảng 5.000 lá đơn.
+Shackleton phỏng vấn rất kỳ quặc. Ông hỏi một nhà vật lý: anh có biết hát không? Vì ông biết, ở nơi đó, người biết hát đáng giá hơn người biết tính.
+@ harbor : %ship 65 y62 s2.0 float ; captain 20 up happy ; 🐕 38 s0.6 x3
+Con tàu tên là Endurance, nghĩa là sự bền bỉ, đặt theo câu châm ngôn của gia đình ông: bền bỉ thì sẽ thắng.
+Nó chở theo 69 con chó kéo xe, một con mèo tên là Bà Chippy, và như mọi người phát hiện ra sau này, một cậu bé trốn trong tủ.
+@ deck : captain 30 angry point ; kid 60 scared L c=brown ; sailor 82 laugh L
+Cậu tên là Perce Blackborow, 18 tuổi, lẻn lên tàu ở Argentina. Shackleton nổi trận lôi đình.
+Ông quát: cậu có biết trong những chuyến đi như thế này, khi hết thức ăn, người trốn vé sẽ bị ăn thịt đầu tiên không?
+@ deck : captain 35 ; kid 62 say="…" L c=brown ; sailor 82 shock L
+Cậu bé nhìn ông thủ lĩnh to béo và đáp: thưa ngài, trên người ngài có nhiều thịt hơn.
+Shackleton quay mặt đi để giấu nụ cười, rồi bảo: đưa nó xuống bếp. Từ đó thủy thủ đoàn đủ 28 người.
+== Kẹt | tense
+@ sea grey snowing : %ship 25 y62 s1.6 to55 ; 🧊 70 y70 s0.9 float ; 🧊 88 y74 s1.0 float ; "12/1914" y14
+Tháng 12 năm 1914, họ rời đảo South Georgia, trạm săn cá voi cuối cùng của thế giới văn minh.
+Những người săn cá voi cảnh báo: năm nay băng tệ lắm, đừng đi. Họ vẫn đi.
+@ ice snowing : %ship 50 y60 s1.8 ; ❄️ 25 y30 s0.7 spin ; ❄️ 78 y28 s0.6 spin ; "1/1915" y14 +1
+Suốt sáu tuần, con tàu luồn lách giữa những tảng băng lớn như thành phố.
+Rồi vào giữa tháng 1 năm 1915, chỉ còn cách đích khoảng một ngày đường, gió đổi chiều. Băng khép lại quanh con tàu, và không bao giờ mở ra nữa.
+@ ice : sailor 20 dig ; sailor 36 dig ; %ship 70 y60 s1.8 ; ❌ 45 y35 s0.7 +1
+Họ thử mọi cách. Cưa băng, đục băng, chạy máy hết công suất.
+Một người viết trong nhật ký rằng họ bị kẹt như một hạt hạnh nhân giữa thanh kẹo.
+@ map : %ship 45 y50 s0.7 ; 🌀 45 y50 s1.2 spin ; captain 80 think s0.8
+Điều tệ hơn là băng không đứng yên. Cả cánh đồng băng trôi đi, mang theo con tàu, mỗi ngày một xa khỏi đất liền.
+Shackleton hiểu rằng kế hoạch vượt lục địa đã chết. Ông không nói gì. Ông chỉ bảo mọi người chuẩn bị qua mùa đông ngay tại đây.
+@ ice night : %ship 60 y60 s1.8 ; 🏒 25 s0.6 ; sailor 18 run ; sailor 36 run L ; 🏐 28 y80 s0.25 bob
+Mùa đông Nam Cực nghĩa là Mặt Trời lặn, và không mọc lại trong nhiều tuần liền.
+Nhưng Shackleton biết kẻ thù lớn nhất không phải cái lạnh. Mà là sự buồn chán, và cái đầu của chính họ. Nên ông bắt họ chơi bóng đá.
+@ tent : sailor 20 dance laugh ; sailor 40 up laugh hold=🪕 ; sailor 60 dance laugh ; captain 82 laugh L
+Họ đua chó kéo xe, diễn kịch, cắt trọc đầu nhau, tổ chức sinh nhật cho nhau.
+Có một người tên Hussey chơi đàn banjo. Hãy nhớ cây đàn này, vì nó sẽ còn quay lại.
+== Tiếng con tàu chết | sad
+@ ice dusk shake : %ship 55 y60 s2.1 shake ; sailor 18 scared ; 🐧 85 s0.5 x3
+Tới tháng 10, mùa xuân về, và băng bắt đầu chuyển động. Đáng lẽ đó là tin mừng.
+Nhưng băng không tan ra. Nó ép vào. Những tảng băng nặng hàng triệu tấn cọ vào nhau, và ở giữa là một con tàu bằng gỗ.
+@ deck shake storm : captain 30 point say="Rời tàu!" ; sailor 55 run hold=📦 ; sailor 75 run hold=🐕 ; "27/10" y14 +1
+Sàn tàu cong lên. Đinh bật ra như đạn. Nước tràn vào nhanh hơn máy bơm.
+Ngày 27 tháng 10 năm 1915, Shackleton ra lệnh rời tàu. Ngoài trời là khoảng âm 25 độ.
+@ ice dusk : 🐧 25 x5 s0.6 ; %ship 75 y60 s1.6 r12 ; sailor 50 shock
+Khi họ dựng lều trên băng, tám con chim cánh cụt lớn bỗng tiến lại, nhìn về phía con tàu, và cất lên những tiếng kêu kỳ lạ như một bài hát buồn.
+Một thủy thủ già quay sang nói: nghe không? Không ai trong chúng ta về được nhà nữa đâu.
+@ ice : captain 45 point ; sailor 70 x5 s0.8 L
+Sáng hôm sau, Shackleton gọi cả đoàn lại. Ông không nói về việc mất con tàu.
+Ông nói, giọng bình thường như đang bàn chuyện bữa sáng: tàu mất rồi, đồ cũng mất rồi. Vậy giờ chúng ta về nhà.
+@ ice : captain 35 ; 🪙 55 s0.6 drop ; ⌚ 65 s0.6 drop +1 ; 📖 75 s0.6 drop +1 ; 🪕 90 s0.8 +1
+Mỗi người chỉ được mang khoảng một ký đồ cá nhân. Để làm gương, ông lấy đồng tiền vàng và chiếc đồng hồ vàng của mình, ném xuống tuyết, ngay trước mặt mọi người.
+Nhưng ông bắt Hussey phải giữ lại cây đàn banjo nặng năm ký rưỡi. Ông nói đó là thuốc bổ tinh thần.
+@ ice grey : sailor 20 sad ; 🐕 45 s0.7 ; 🐈 60 s0.5
+Rồi tới phần mà không ai muốn kể. Những con vật không thể đi cùng, kể cả con mèo Bà Chippy.
+Người thợ mộc McNish, chủ của con mèo, không bao giờ tha thứ cho Shackleton vì chuyện đó.
+@ ice storm : %ship 60 y70 s1.5 to60 toy95 ; captain 22 bow sad ; "21/11/1915" y14
+Ngày 21 tháng 11, băng hé ra trong chốc lát. Con tàu chúi mũi xuống, và biến mất.
+Shackleton viết đúng một câu trong nhật ký: tôi không thể viết về chuyện này.
+== Sống trên một tảng băng | mystery
+@ ice : sailor 15 pull ; sailor 28 pull ; sailor 41 pull ; ⛵ 65 s1.3 shake ; "1 tấn" y14
+Họ có ba chiếc thuyền cứu sinh. Kế hoạch là kéo chúng qua băng, tới vùng nước mở, cách đó mấy trăm cây số.
+Mỗi chiếc nặng cả tấn. Sau nhiều ngày kéo tới kiệt sức, họ mới đi được vài cây số. Shackleton đành dừng lại.
+@ ice snowing : ⛺ 82 s1.3 ; captain 22 think ; sailor 55 sit x3 ; "Patience" y14
+Vậy là họ dựng trại, và chờ. Họ gọi nơi đó là Trại Kiên Nhẫn.
+Ý tưởng thật đơn giản và đáng sợ: ngồi trên một tảng băng, và để đại dương chở mình đi.
+@ ice : ⛺ 10 s1.1 ; sailor 30 sit hold=🍖 ; 🦭 55 s0.8 ; 🐧 75 s0.6 ; 🍽️ 90 y40 s0.6
+Thực đơn mỗi ngày: hải cẩu. Hôm sau: chim cánh cụt. Hôm sau nữa: hải cẩu nấu với chim cánh cụt.
+Mỡ hải cẩu dùng để đốt lò, nên mọi thứ, kể cả mặt mũi họ, đều phủ một lớp muội đen.
+@ ice : sailor 30 run scared to12 ; %seal 65 s1.5 shake ; ❗ 40 y35 s0.7 beat ; man 88 fight c=brown L
+Rồi có hôm, chính họ suýt nằm trong thực đơn. Một con hải cẩu báo, dài hơn ba mét, lao lên khỏi mặt băng và đuổi theo Thomas Orde-Lees.
+Nó lặn xuống, bơi dưới lớp băng, dõi theo cái bóng của anh, rồi trồi lên ngay phía trước mặt. Một người bạn đã kịp bắn hạ nó.
+@ tent night : captain 25 walk to70 ; sailor 40 lie sleep ; sailor 88 sit sleepy ; ☕ 55 y60 s0.4
+Suốt những tháng đó, Shackleton làm những việc rất nhỏ. Ông biết ai đang yếu đi, và gọi thêm trà nóng cho tất cả, để người đó không thấy xấu hổ.
+Ông xếp những kẻ hay than vãn vào ngủ chung lều với mình, để họ không lây cái bi quan đó sang người khác.
+@ ice night shake : captain 30 run ; line 50 88 50 100 s2 ; sailor 60 fall scared ; "4/1916" y14
+Tháng 4 năm 1916, tảng băng của họ đã nhỏ dần, từ rộng hàng cây số còn vài trăm mét.
+Một đêm, nó nứt đôi, ngay dưới một chiếc lều. Một người rơi xuống biển trong túi ngủ. Shackleton nằm sấp xuống, và kéo cả túi lẫn người lên bằng tay không.
+== Bảy ngày trên ba chiếc thuyền | tense
+@ sea storm waves raining : %caird 25 y70 s1.1 float ; %caird 52 y68 s1.0 float ; %caird 78 y70 s1.1 float ; "9/4" y14
+Ngày 9 tháng 4, băng mở ra. 28 người nhảy lên ba chiếc thuyền gỗ không có mái che.
+Họ chèo giữa những tảng băng trôi, trong thứ nước đủ lạnh để giết người chỉ sau vài phút.
+@ sea night snowing waves : sailor 30 y84 row shiver cold ; sailor 48 y84 row shiver cold ; %caird 40 y80 s1.8 float ; 🐋 80 y62 s0.9 float
+Quần áo họ đông cứng lại, kêu lách cách như áo giáp mỗi khi cử động. Có người chèo tới mức hai bàn tay dính chặt vào mái chèo.
+Cá voi sát thủ trồi lên thở ngay bên cạnh thuyền, trong bóng tối.
+@ sea grey waves : captain 40 y84 up ; %caird 40 y80 s1.8 float ; 💧 70 y35 s0.7 ; ❌ 70 y38 s0.6 +1
+Họ hết nước ngọt. Họ nhai thịt hải cẩu sống để lấy chút máu cho đỡ khát.
+Suốt mấy ngày đêm liền, Shackleton gần như không ngủ. Ông đứng ở đuôi thuyền, để cả hai thuyền kia lúc nào cũng nhìn thấy ông.
+@ shore storm : sailor 20 kneel cry ; sailor 40 laugh dance ; sailor 60 lie laugh ; captain 82 happy L ; "497" y14 +1
+Rồi họ thấy đảo Voi: một mỏm đá trơ trọi, đầy gió và băng. Họ khóc, họ cười, họ bốc sỏi đổ lên người.
+Đó là lần đầu tiên họ được đứng trên đất liền, sau 497 ngày.
+== Ý tưởng điên rồ | epic
+@ shore grey : captain 30 think ; 📍 60 y40 s0.7 ; ❌ 60 y25 s0.6 +1 ; "?" 80 y35 s1.2 +1
+Nhưng có một vấn đề. Đảo Voi không nằm trên bất cứ tuyến đường tàu nào. Không ai biết họ ở đó, và sẽ chẳng ai tới.
+Nếu ngồi yên thì họ sẽ chết, chỉ là chết trên đất liền thôi.
+@ map : 📍 25 y75 s0.6 ; %caird 25 y68 s0.5 to75 toy35 ; 📍 78 y32 s0.6 ; "1.300 km" y14 +1
+Nơi gần nhất có thể cầu cứu và thuận chiều gió là South Georgia, đúng cái đảo họ đã rời đi 17 tháng trước.
+Khoảng cách là 1.300 cây số, băng qua eo biển Drake, vùng biển dữ nhất hành tinh.
+@ shore : man 30 c=brown fight hold=🔨 ; %caird 60 s1.8 ; captain 88 L ; "6,9 m" y14
+Phương tiện của họ là chiếc James Caird, một cái thuyền gỗ dài chưa tới bảy mét. Ngắn hơn một chiếc xe buýt nhỏ.
+Bác thợ mộc McNish, người vẫn còn giận vì con mèo, lấy vải bạt, gỗ thùng, và cả máu hải cẩu để bịt kín nó lại. Không có ông, họ đã chìm ngay ngày đầu.
+@ shore grey : captain 25 point ; sailor 42 ; sailor 54 ; sailor 66 ; sailor 78 ; man 90 c=brown ; "6" y14 s1.4 +1
+Shackleton chọn năm người đi cùng. Ông chọn cả hai kẻ khó chịu nhất đoàn, vì không muốn để họ lại làm khổ người khác.
+Ngày 24 tháng 4, sáu người đẩy thuyền ra biển. 22 người còn lại đứng trên bờ đá, vẫy tay, cố mỉm cười.
+== Mười sáu ngày | tense
+@ sea storm waves raining : %caird 50 y66 s1.5 shake ; 🌊 85 y55 s1.6 to60
+Hãy hình dung một ngày của họ. Sóng cao như tòa nhà sáu tầng. Thuyền leo lên, đứng khựng ở đỉnh, rồi lao xuống.
+Cứ như vậy, mỗi phút một lần, suốt hơn hai tuần.
+@ sea night snowing waves : sailor 35 y84 fight hold=🪓 shiver ; %caird 45 y80 s1.9 float ; 🧊 58 y64 s0.8
+Nước biển bắn lên và đóng thành băng ngay trên thuyền, dày cả gang tay. Thuyền nặng dần và bắt đầu chìm.
+Họ phải thay nhau bò ra ngoài, bám bằng đầu gối, rồi dùng rìu đập băng đi. Mỗi lần chỉ chịu nổi vài phút.
+@ sea storm waves : man 40 y84 c=navy write ; %caird 45 y80 s1.8 float ; ☀️ 75 y22 s0.7 -1 ; ☁️ 75 y22 s1.3 float
+Và rồi tới người hùng thầm lặng: Frank Worsley, hoa tiêu. Để biết mình đang ở đâu, ông cần nhìn thấy Mặt Trời.
+Trong 16 ngày, ông chỉ thấy nó có bốn lần, mỗi lần vài giây, trên một chiếc thuyền chao đảo như điên. Phần còn lại, ông đoán.
+@ map : 📍 80 y35 s0.7 ; arrow 25 75 74 38 ; arrow 25 75 80 22 c=grey +1 ; "1°" 60 y80 +1
+Nếu ông tính lệch chỉ khoảng một độ, họ sẽ trượt qua hòn đảo.
+Và phía sau hòn đảo đó là hàng nghìn cây số Đại Tây Dương, không có gì cả.
+@ sea night waves : captain 30 y84 pointup shock ; %caird 40 y80 s1.8 float ; 🌊 80 y45 s2.6 to55
+Đêm ngày thứ mười một, Shackleton thấy một vệt trắng trên trời và reo lên: trời quang rồi!
+Rồi ông nhận ra đó không phải là mây. Đó là đỉnh một con sóng, lớn nhất ông từng thấy trong 26 năm đi biển. Ông chỉ kịp hét: vì Chúa, bám chặt vào!
+@ sea dawn waves : sailor 35 y84 up laugh ; %caird 45 y80 s1.8 float ; ⛰️ 82 y48 s1.1 ; 🐦 65 y30 s0.5 to85 ; "10/5" y14 +1
+Con thuyền ngập nửa nước, nhưng vẫn nổi. Họ tát nước như điên, và sống sót.
+Rồi họ thấy rong biển. Rồi một con chim. Rồi là vách đá đen của South Georgia. Worsley đã tính đúng, gần như hoàn hảo.
+== Sai phía hòn đảo | mystery
+@ shore storm : captain 25 sad ; sailor 45 lie ; sailor 62 lie ; 🏔️ 85 y55 s1.4
+Họ đã làm được điều không thể. Chỉ còn một vấn đề nho nhỏ: họ lên bờ nhầm phía.
+Trạm săn cá voi nằm ở bờ bên kia. Con thuyền thì đã hỏng, và hai người đã yếu tới mức không thể đi thêm.
+@ mountain snowing : captain 25 walk ; sailor 42 walk ; man 58 walk c=navy ; 🔩 80 s0.8 ; "36 h" y14 +1
+Giữa hai bờ là những dãy núi phủ băng chưa từng có ai vượt qua. Trên bản đồ, nó là một khoảng trắng.
+Shackleton, Worsley và Crean tháo đinh vít trên thuyền, vặn vào đế giày làm móng bám, mang theo một sợi dây, và cứ thế đi. Suốt 36 tiếng, không lều, không túi ngủ.
+@ mountain night : captain 25 think ; sailor 45 think ; man 62 think c=navy ; ⬇️ 85 y60 s1.0 shake
+Đêm xuống, họ mắc kẹt trên đỉnh một con dốc dựng đứng, sương mù kéo tới. Đứng lại thì chết cóng. Trèo xuống từng bước thì quá chậm.
+Shackleton nói: ta trượt xuống. Họ cuộn sợi dây lại thành cái đệm, ngồi ôm nhau thành một hàng, rồi thả mình vào bóng tối.
+@ ice night : captain 40 laugh fall ; sailor 55 laugh fall ; man 70 laugh fall c=navy ; "3 phút" y14 +1
+Họ hét lên. Rồi họ cười. Xuống tới nơi, ba người đàn ông trung niên trịnh trọng bắt tay nhau.
+Trong vài phút, họ vừa trượt xuống mấy trăm mét, vào một chỗ mà không ai biết là có gì ở dưới.
+@ mountain dawn : captain 40 shock ; sailor 58 shock ; man 74 cry c=navy ; 📯 85 y35 s0.8 shake +1 ; "7:00" y14
+Sáng hôm sau, lúc bảy giờ, họ nghe thấy một âm thanh. Tiếng còi hơi của trạm săn cá voi, gọi công nhân dậy đi làm.
+Đó là âm thanh đầu tiên của thế giới bên ngoài mà họ nghe được, sau gần 18 tháng. Shackleton nói ông chưa từng nghe bản nhạc nào hay hơn thế.
+@ harbor : kid 15 run scared to5 ; captain 40 ; sailor 54 ; man 68 c=navy ; oldman 88 shock L
+Khi họ bước vào trạm, tóc dài, râu ria đen kịt vì mỡ hải cẩu, hai đứa trẻ nhìn thấy họ và bỏ chạy.
+Người quản lý trạm mở cửa, nhìn chằm chằm, rồi hỏi: các ông là ai? Người đứng giữa đáp: tên tôi là Shackleton. Người ta kể rằng ông quản lý đã quay mặt đi và khóc.
+== Hai mươi hai người bị bỏ lại | sad
+@ shore snowing : %caird 45 s2.0 r180 ; sailor 20 sit shiver cold ; sailor 80 sit shiver cold L ; "137" y14 +1
+Trong khi đó, trên đảo Voi, 22 người đang sống dưới hai chiếc thuyền lật úp, chất đá xung quanh làm tường.
+Họ sẽ ở trong cái ổ tối om, đầy khói đó tổng cộng 137 ngày.
+@ tent night : doctor 30 hold=🔪 ; kid 60 lie scared c=brown ; 🕯️ 85 s0.6 beat
+Cậu bé trốn vé Blackborow bị hoại tử ngón chân. Hai bác sĩ đã cắt năm ngón chân của cậu, ngay dưới đáy thuyền, bên ánh sáng của một cây đèn mỡ.
+Cậu tỉnh dậy, và việc đầu tiên cậu làm là mỉm cười, rồi xin một điếu thuốc.
+@ tent night : sailor 25 sit laugh ; sailor 45 sit happy hold=🪕 ; sailor 65 sit laugh ; 🎵 45 y30 s0.7 float
+Mỗi tối thứ bảy, có một buổi hòa nhạc. Đúng rồi, là cây đàn banjo.
+Họ tự chế lời để trêu chọc nhau. Trong một nơi mà mọi thứ đều muốn giết bạn, 22 người ngồi hát trong bóng tối, dưới một chiếc thuyền lật.
+@ shore dawn : man 35 point c=green say="Hôm nay!" ; sailor 65 L sad ; sailor 80 L sad
+Người được giao chỉ huy là Frank Wild. Mỗi sáng, ông đều cuộn túi ngủ của mình lại, và nói cùng một câu.
+Cuộn đồ lại đi các cậu, sếp có thể tới hôm nay đấy. Ông nói câu đó mỗi ngày, hơn bốn tháng liền.
+== Lần thứ tư | epic
+@ sea grey waves : %ship 25 y62 s1.4 to55 ; 🧊 75 y66 s1.3 ; "1" 20 y15 ; "2" 40 y15 +1 ; "3" 60 y15 +1
+Vì sao lâu như vậy? Vì Shackleton không vào được. Chỉ ba ngày sau khi tới trạm, ông đã lên một con tàu quay lại. Băng chặn.
+Ông mượn một con tàu khác của Uruguay. Băng chặn. Rồi con thứ ba. Hỏng máy, và lại là băng.
+@ harbor grey : captain 40 sad ; %ship 78 y62 s1.3
+Những người quen kể rằng mái tóc ông bạc đi rất nhanh trong mấy tháng đó.
+Ông không ngủ. Ông đi gõ cửa từng chính phủ, xin bất cứ thứ gì nổi được trên mặt nước.
+@ sea dawn : 🚢 25 y62 s1.3 to60 float ; 🇨🇱 45 y30 s0.6 ; "30/8/1916" y14
+Cuối cùng, Chile cho ông mượn Yelcho, một chiếc tàu kéo nhỏ xíu, vỏ mỏng, không hợp với băng chút nào.
+Ngày 30 tháng 8 năm 1916, băng mở ra trong đúng một khoảnh khắc. Chiếc tàu nhỏ lách vào.
+@ shore dawn : sailor 20 up shock ; sailor 34 up happy ; sailor 48 up happy ; 🚢 82 y62 s0.9 float ; 🔥 65 s0.7 beat
+Trên đảo, một người đang nhìn ra biển thì hét lên: có tàu! Người ta chạy, ngã, quăng cả bữa trưa đi.
+Họ thấy một chiếc xuồng tiến vào, và đứng ở mũi xuồng là một bóng người mà ai cũng nhận ra.
+@ sea dawn : captain 35 y84 say="Đủ không?" ; %caird 40 y80 s1.8 float ; man 82 y75 up happy c=green L
+Shackleton hét to từ xa: các cậu có ổn không?
+Và Frank Wild hét lại: tất cả đều ổn, thưa sếp!
+@ blue : "28" y45 s3 beat ; "28 / 28" y78 s1.2 +1
+Ông đếm từng bóng người trên bờ. Đủ 22. Cộng với sáu người trên thuyền, là 28.
+28 người ra đi, 28 người trở về. Không thiếu một ai.
+== Vì sao họ sống | calm
+@ grey : captain 30 ; 🎖️ 60 y45 s0.8 ; soldier 80 L ; "1916" y14
+Câu chuyện thật thì không bao giờ gọn gàng. Ở phía bên kia lục địa, một nhóm khác của ông đi đặt lương thực đã mất ba người.
+Và khi 28 người này về tới nhà, thế giới đang giữa Đại chiến thứ nhất. Vài người sống sót qua Nam Cực, rồi chết ngoài mặt trận chỉ ít tháng sau.
+@ sea dusk : %ship 40 y60 s1.4 float ; ⚰️ 75 y40 s0.7 ; "1922" y14
+Năm 1922, Shackleton quay lại phương Nam lần nữa. Ông mất vì đau tim trên tàu, ngay tại South Georgia, khi mới 47 tuổi.
+Vợ ông gửi một lời nhắn: hãy chôn anh ấy ở đó. Và ông vẫn nằm đó tới hôm nay, giữa những người săn cá voi.
+@ abyss bubbles : %ship 55 y60 s2.4 ; 🤖 22 y40 s0.6 float ; "2022" y14 ; "3.008 m" y85 s0.8 +1
+Rồi tháng 3 năm 2022, đúng một trăm năm sau, một con robot lặn xuống biển Weddell, sâu khoảng ba nghìn mét.
+Trong ánh đèn, người ta thấy con tàu. Còn nguyên vẹn tới kinh ngạc. Trên đuôi tàu, từng chữ cái đồng vẫn sáng: Endurance.
+@ yellow : captain 25 ; ❌ 50 y40 s0.9 ; "1914" 50 y62 s0.8 ; ✅ 75 y40 s0.9 +1 ; "28" 75 y62 s1.0 +1
+Xét theo mục tiêu ban đầu, Shackleton đã thất bại hoàn toàn. Ông chưa hề đặt chân lên lục địa mà ông định vượt qua.
+Nhưng hơn một trăm năm sau, chẳng ai nhớ những người tới đích trong năm đó. Người ta chỉ nhớ người đã đưa tất cả về nhà.
+@ ice dawn : captain 30 point ; sailor 50 happy ; sailor 64 happy hold=🪕 ; 🐧 82 s0.6
+Có lẽ bài học ở đây không phải là đừng bao giờ bỏ cuộc. Ông đã bỏ cuộc, ngay khi con tàu chìm, rồi chọn một mục tiêu mới.
+Mục tiêu đó chỉ có hai chữ: về nhà. Và ông không chịu đánh đổi nó, kể cả bằng một người.
+@ yellow : you 30 say="?" ; captain 65 ; 💬 50 y22 s0.8 beat +1
+Nếu là một trong 28 người đó, bạn muốn ở đâu: trên chiếc thuyền bảy mét, hay dưới chiếc thuyền lật úp trên đảo?
+Hãy viết lựa chọn của bạn ở phần bình luận. Riêng tôi, tôi chọn ngồi cạnh người chơi đàn banjo.

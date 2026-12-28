@@ -1,0 +1,214 @@
+title: Nếu Mặt Trời biến mất ngay bây giờ, bạn sống được bao lâu?
+about: Từng phút, từng ngày, từng năm trên một Trái Đất không còn Mặt Trời.
+source: Live Science: What would happen to Earth if the sun suddenly vanished? | https://www.livescience.com/planet-earth/what-would-happen-to-earth-if-the-sun-suddenly-vanished
+source: Popular Science: If the sun went out, how long would life on Earth survive? | https://www.popsci.com/science/article/2013-07/if-sun-went-out-how-long-could-life-earth-survive/
+source: Discovery: What would happen if the Sun disappeared? | https://www.discovery.com/science/What-Would-Happen-If-the-Sun-Disappeared
+== Tám phút cuối cùng | mystery
+@ field clear : you 40 happy ; 🌞 72 y25 s1.1 float ; 🐦 20 y35 s0.5 to60 ; ☕ 52 s0.4
+Một buổi trưa bình thường. Trời xanh, gió nhẹ, và bạn đang uống cà phê ngoài hiên.
+Bạn không biết rằng ngay lúc này, Mặt Trời vừa biến mất.
+@ space : 🌞 25 y45 s2.2 -1 ; 💨 25 y45 s1.2 +1 ; 🌍 80 y50 s0.8 float
+Không nổ, không tắt dần, không có tiếng động. Chỉ đơn giản là biến mất, như có ai bấm nút xóa.
+Chuyện này không thể xảy ra theo các định luật vật lý mà chúng ta biết. Nhưng cứ giả sử đi, vì câu trả lời rất đáng sợ, và cũng rất đẹp.
+@ field clear : you 40 happy hold=☕ ; 🌞 72 y25 s1.1 float ; ❓ 60 y60 s0.7 beat +1
+Vậy chuyện gì xảy ra với bạn ở giây đầu tiên? Không gì cả. Mặt Trời vẫn ở trên đầu bạn.
+Bạn vẫn thấy ấm trên da. Bạn vẫn phải nheo mắt lại.
+@ space : 🌞 14 y45 s1.6 ; 🌍 86 y45 s0.9 ; arrow 26 45 76 45 ; "8:20" y18 s1.4 +1
+Vì ánh sáng cần thời gian để đi. Từ Mặt Trời tới Trái Đất là khoảng 150 triệu cây số.
+Ánh sáng, thứ nhanh nhất vũ trụ, cũng phải mất 8 phút 20 giây mới tới nơi.
+@ dark : you 30 point ; 🌞 65 y40 s1.3 ; ⏳ 88 y40 s0.8 +1
+Nói cách khác, Mặt Trời mà bạn nhìn thấy mỗi ngày luôn là Mặt Trời của 8 phút trước.
+Bạn đang nhìn vào quá khứ. Và hôm nay, quá khứ đó sắp hết hàng.
+@ space : 🌍 50 y50 s1.2 float ; circle 50 y50 s2.6 c=gold ; ✅ 78 y30 s0.7 +1
+Lực hấp dẫn thì sao? Trái Đất có văng đi ngay không? Cũng không.
+Theo thuyết tương đối của Einstein, thay đổi của lực hấp dẫn cũng chạy với vận tốc ánh sáng. Suốt 8 phút, Trái Đất vẫn ngoan ngoãn quay quanh một chỗ trống không.
+@ field clear : you 40 happy phone ; 🌞 72 y25 s1.1 ; count 500 0 "s" y14
+Bạn có đúng 500 giây cuối cùng của một thế giới bình thường.
+Nếu biết trước, bạn sẽ làm gì? Gọi cho ai? Hay chỉ ngồi yên và uống nốt ly cà phê?
+== Tắt đèn | tense
+@ field black : you 40 shock ; "0:00" y14 ; ❗ 52 y45 s0.8 beat
+Rồi nó tới. Không có hoàng hôn. Giữa trưa, bầu trời chuyển sang đen, nhanh như có người tắt công tắc.
+Chim ngừng hót. Chó bắt đầu sủa. Hàng tỷ người cùng ngẩng đầu lên, và cùng im lặng.
+@ city black : man 20 shock pointup ; woman 38 scared pointup ; you 56 shock ; kid 74 scared ; ⭐ 30 y15 s0.4 ; ⭐ 75 y20 s0.4 ; ⭐ 55 y12 s0.3
+Ở nửa bên kia địa cầu, nơi đang là ban đêm, mọi người chưa thấy gì khác lạ, cho tới khi Mặt Trăng tắt.
+Mặt Trăng không tự phát sáng. Nó chỉ là một tấm gương đá, và bây giờ không còn gì để phản chiếu nữa.
+@ space : 🪐 30 y40 s1.1 float ; 🟠 65 y55 s0.9 float ; ❌ 65 y55 s0.7 +1 ; ❌ 30 y40 s0.7 +1
+Các hành tinh thì tắt lần lượt, từng cái một.
+Sao Mộc vẫn sáng thêm hơn một tiếng nữa, vì ánh sáng cuối cùng còn phải chạy tới đó rồi mới quay về mắt bạn.
+@ mountain black : you 45 pointup love ; ✨ 25 y20 s0.8 beat ; ✨ 70 y25 s1.0 beat ; ✨ 48 y15 s0.6 beat
+Nhưng các vì sao thì vẫn còn đó. Chúng rực rỡ hơn bao giờ hết.
+Lần đầu tiên trong đời, giữa trưa, bạn nhìn thấy trọn vẹn dải Ngân Hà. Đó là cảnh đẹp nhất bạn từng thấy, và nó có nghĩa là bạn đang gặp rắc rối lớn.
+@ space : 🌍 20 y55 s0.8 to95 toy20 ; "30 km/s" y82 +1
+Ngoài kia, sợi dây vô hình vừa đứt. Trái Đất thôi đi vòng, và bay thẳng.
+Tốc độ là khoảng 30 cây số mỗi giây, hơn 100 nghìn cây số mỗi giờ. Nhanh hơn viên đạn súng trường khoảng ba mươi lần.
+@ room black : you 40 think ; ☕ 58 s0.5 ; ✅ 70 y40 s0.7 +1
+Bạn có cảm thấy gì không? Không hề. Cà phê trong ly còn chẳng sánh ra ngoài.
+Trái Đất vốn đã bay với tốc độ đó từ bốn tỷ rưỡi năm nay rồi. Chỉ là bây giờ nó không rẽ nữa.
+== Ngày đầu tiên | tense
+@ city black : you 30 phone ; 💡 60 y35 s0.8 ; 📱 80 y45 s0.7 ; ✅ 60 y60 s0.5 +1 ; ✅ 80 y65 s0.5 +1
+Một giờ sau, đèn đường bật sáng. Điện vẫn còn. Mạng vẫn còn. Đây là tin tốt.
+Phần lớn điện của thế giới tới từ than, khí đốt, hạt nhân và thủy điện. Trong vài ngày đầu, bạn vẫn có thể lướt điện thoại.
+@ shop : man 20 run hold=🧻 ; woman 40 fight angry hold=🍞 ; man 60 fight angry L c=red hold=🍞 ; you 85 shock L
+Nhưng siêu thị thì không còn gì sau đúng ba tiếng.
+Và vì một lý do mà khoa học chưa giải thích được, thứ đầu tiên hết hàng vẫn là giấy vệ sinh.
+@ room black : reporter 30 say="..." ; 📺 62 s1.2 ; 🌡️ 85 s1.0
+Trên truyền hình, các nhà khoa học cố nói bằng giọng bình tĩnh. Câu hỏi mà ai cũng hỏi: sẽ lạnh nhanh tới mức nào?
+Câu trả lời là không phải ngay lập tức. Trái Đất là một cái nồi rất lớn, và cái nồi lớn thì nguội chậm.
+@ blue : 🌍 28 y52 s1.3 ; 🌊 58 y55 s1.0 ; ☁️ 80 y40 s1.0 float
+Khí quyển giữ nhiệt như một tấm chăn. Đại dương thì giữ nhiệt như một bình nước nóng khổng lồ.
+Nhờ vậy, ngày đầu tiên chỉ giống một đêm mùa đông rất dài.
+@ snow black : you 30 shiver cold ; count 15 0 "°C" y14 ; 🌡️ 75 s1.1 shake
+Nhưng nhiệt độ cứ thế rơi. Vài ngày đầu có thể rơi rất nhanh, nhất là giữa các lục địa, xa biển.
+Chỉ trong khoảng một tuần, nhiệt độ trung bình bề mặt sẽ xuống dưới 0 độ.
+@ desert black snowing : 🐪 30 ; 🐪 48 s0.8 ; you 75 shock L ; ⛄ 90 s0.8 +1
+Sài Gòn dưới 0 độ. Sahara dưới 0 độ. Amazon dưới 0 độ.
+Những nơi chưa từng biết tới tuyết, giờ sẽ có tuyết, và đó là đợt tuyết cuối cùng của họ.
+== Tuần đầu tiên: cây xanh | sad
+@ forest black snowing : 🌳 25 s1.4 ; 🌿 48 s0.7 ; 🌻 65 s0.8 ; 🥀 65 s0.8 +1
+Trong khi mọi người lo về cái lạnh, một thảm họa khác diễn ra trong im lặng. Cây cối ngừng ăn.
+Cây ăn ánh sáng. Không có ánh sáng, quá trình quang hợp dừng lại trên toàn thế giới, ngay từ phút đầu tiên.
+@ yellow : 🌿 20 ; arrow 28 70 36 70 ; 🐇 43 ; arrow 51 70 59 70 ; 🦊 67 ; arrow 75 70 82 70 ; you 90
+Hầu như toàn bộ thức ăn trên hành tinh này bắt đầu từ một chiếc lá. Lá nuôi thỏ. Thỏ nuôi cáo. Lá nuôi bò, và bò nuôi bạn.
+Rút chiếc lá ra khỏi dãy này, thì mọi thứ phía sau chỉ còn là chuyện thời gian.
+@ forest black snowing : 🌱 20 s0.6 ; 🥀 35 s0.6 ; 🌲 70 s1.8 ; ⏳ 88 y35 s0.7 +1
+Cây nhỏ chết trong vài ngày tới vài tuần.
+Những cây cổ thụ lớn thì lại rất lì. Chúng có lượng đường dự trữ đủ để sống vài năm, thậm chí vài chục năm, nếu cái lạnh không giết chúng trước. Và lần này, cái lạnh sẽ thắng.
+@ blue : you 30 scared
+Còn ôxy thì sao? Cây chết hết rồi, vậy chúng ta có ngạt thở không?
+Bất ngờ là không. Không khí đang chứa nhiều ôxy tới mức đủ cho tất cả mọi người hít thở trong hàng nghìn năm.
+@ blue : you 30 happy ; ✅ 50 y35 s0.8 ; death 80 shrug
+Vậy đó, bạn sẽ không chết vì ngạt.
+Bạn sẽ chết vì đói, hoặc vì lạnh, từ rất lâu trước khi hết ôxy. Không biết đây có tính là tin vui không.
+@ field black snowing : 🐄 25 ; 🐄 45 s0.9 ; farmer 70 sad L ; 🌾 88 s0.7
+Ở các nông trại, người ta phải chọn. Cỏ khô chỉ đủ cho vài tháng, chuồng trại thì không đủ ấm.
+Trong vài tuần, thế giới có nhiều thịt hơn bất cứ lúc nào trong lịch sử. Và không cần tủ lạnh, vì cả hành tinh chính là tủ lạnh.
+@ shop black : 🌾 30 s1.0 x3 ; ⏳ 70 s1.1 ; 🚗 70 y45 s0.8 +1
+Lương thực dự trữ của thế giới, phần lớn là ngũ cốc, chỉ đủ dùng trong vài tháng.
+Sau đó, tiền mất hết ý nghĩa. Một bao gạo đắt hơn một chiếc xe hơi, vì chiếc xe hơi thì không nấu lên được.
+@ city black snowing : reporter 25 say="!!!" ; man 45 pray ; woman 60 pray ; rich 75 run to92 hold=💼
+Con người phản ứng theo đủ mọi kiểu. Có người cầu nguyện. Có người trộm cắp. Có người mở tiệc trên sân thượng, vì chẳng còn gì để mất.
+Và chắc chắn sẽ có người lên mạng, giải thích rằng Mặt Trời vẫn còn đó, chỉ là chính phủ đang giấu đi.
+== Tháng thứ hai | sad
+@ sea black snowing : 🐋 60 y72 s1.2 float ; 🧊 25 y64 s0.8 float ; 🧊 82 y66 s0.6 float
+Bây giờ hãy ra biển. Mặt nước bắt đầu đóng băng, từ hai cực, lan dần về phía xích đạo.
+Và ở đây, có một chi tiết nhỏ của vật lý vừa cứu lấy cả một thế giới: băng thì nổi.
+@ ice black : you 40 point ; arrow 60 70 60 95 ; "km" 70 y80
+Vì băng nổi, nên nó nằm bên trên như một chiếc nắp đậy, giữ cho phần nước bên dưới không bị đông nốt.
+Lớp băng dày lên từng mét, rồi từng trăm mét, có thể tới hàng cây số. Nhưng bên dưới đó, đại dương vẫn là nước lỏng.
+@ snow black : count 0 -100 "°C" y14 ; 🏠 30 s1.2 ; 🚗 60 s0.8 ; ⛄ 85 s0.8
+Trên mặt đất, các ước tính không giống nhau, nhưng đều tệ. Có nguồn nói âm 100 độ trong vòng một năm.
+Có nguồn nói chỉ cần hai tháng là đã xuống hơn âm 120 độ. Nơi lạnh nhất từng đo được trên Trái Đất tới nay là khoảng âm 89 độ, ở Nam Cực.
+@ snow black : you 35 shiver cold ; 🚗 65 ; ❌ 65 y60 s0.8 +1
+Ở nhiệt độ đó, xăng đặc lại thành thạch. Cao su giòn như thủy tinh. Thép có thể nứt như bánh quy.
+Bước ra ngoài không có đồ bảo hộ, bạn chỉ còn vài phút.
+@ city black snowing : 🔌 30 s0.8 ; 💡 50 y35 ; ❌ 50 y35 s0.8 +1
+Rồi lưới điện sập. Sông đóng băng, thủy điện dừng. Đường ống dẫn khí đông cứng.
+Lần lượt từng thành phố tắt đèn. Nhìn từ không gian, đó là lần đầu tiên sau hơn một thế kỷ, mặt tối của Trái Đất thật sự tối.
+== Ai còn sống | epic
+@ map : 📍 30 y40 s0.8 beat ; "Iceland" 30 y56 s0.7 ; 🌋 60 y40 s1.0 ; ♨️ 80 y45 s0.8 float
+Vậy là hết rồi sao? Chưa đâu. Con người cứng đầu lắm.
+Có vài nơi trên Trái Đất không cần Mặt Trời để ấm. Chúng lấy nhiệt từ dưới lên, chứ không phải từ trên xuống.
+@ snow black : 🌋 25 s1.8 ; 🏠 58 s0.8 ; you 78 happy ; ♨️ 58 y55 s0.6 float
+Iceland là một ví dụ. Ở đó, chín trong mười ngôi nhà đã được sưởi bằng nước nóng từ lòng đất.
+Nước nóng tới từ bên dưới, nơi đá vẫn đang nóng chảy, và nó không hề quan tâm tới chuyện trên trời đang có gì.
+@ earth storm : arrow 50 95 50 78 ; "5.000 °C" y20
+Lõi Trái Đất nóng khoảng 5.000 độ, gần ngang với bề mặt của chính Mặt Trời mà ta vừa đánh mất.
+Nó nóng là nhờ nhiệt còn sót lại từ khi hành tinh này hình thành, và nhờ các chất phóng xạ phân rã chậm. Nó sẽ còn nóng trong hàng tỷ năm nữa.
+@ bunker : scientist 22 point ; soldier 42 carry ; woman 60 hold hold=🌱 ; you 80 happy
+Vậy nên, kế hoạch sống sót của loài người là đào xuống.
+Những hầm ngầm sâu, ấm nhờ địa nhiệt, có đèn nhân tạo để trồng rau, có lò phản ứng hạt nhân để phát điện.
+@ sun : 🚢 50 y20 s1.6 float ; 🐟 30 y60 s0.6 to70
+Hoặc xuống biển. Các nhà khoa học từng gợi ý, tàu ngầm nằm sâu dưới lớp băng là một chỗ trú không tệ.
+Nước ở đó gần 0 độ. Nghe thì lạnh, nhưng so với âm 100 độ bên trên, nó giống như bãi biển mùa hè.
+@ bunker : you 25 think ; count 0 8200 "triệu người" y14 ; 🚪 70 s0.9 ; "?" 70 y45 s1.3 beat +1
+Nhưng đây là phần khó nói. Những nơi đó chứa được bao nhiêu người?
+Hiện có hơn tám tỷ người trên thế giới. Số có chỗ trong hầm có lẽ chỉ là một phần rất nhỏ. Ai được chọn? Bạn hay hàng xóm? Bác sĩ hay kỹ sư?
+@ bunker : officer 30 guard ; 🚪 50 s1.3 ; man 70 L sad ; woman 84 L cry
+Có thể câu hỏi đáng sợ nhất của năm đầu tiên không phải là câu hỏi về vật lý.
+Mà là cánh cửa hầm đóng lại lúc nào, và ai là người đứng ở phía ngoài.
+== Một năm trong hầm | calm
+@ bunker : you 30 sit write ; 🕯️ 45 s0.5 ; 📅 70 y35 s1.0
+Giả sử bạn có vé. Chúc mừng. Hãy thử sống một ngày ở dưới đó.
+Bạn thức dậy lúc 7 giờ sáng. Chẳng có gì chứng minh đó là buổi sáng, ngoài một cái đồng hồ.
+@ bunker : you 30 sit sad hold=🥣 ; 🍄 60 s0.7 ; 🥔 72 s0.7 ; 🦗 84 s0.6 +1
+Bữa sáng là nấm. Bữa trưa là khoai tây. Bữa tối là nấm với khoai tây.
+Nấm không cần ánh sáng, nên nó trở thành vua. Còn thịt thì có dế, ngày nào cũng có dế.
+@ bunker : doctor 30 hold=💊 ; you 60 dance ; 💡 80 y30 s1.1 beat
+Mỗi người đều phải uống vitamin D và ngồi trước đèn tia cực tím. Không có nó, xương bạn sẽ yếu dần.
+Ở Trái Đất cũ, bạn nhận thứ này miễn phí, chỉ bằng cách đi bộ ra ngoài mua ổ bánh mì.
+@ bunker : granny 30 sit ; kid 52 sit love ; girl 66 sit love ; 🌞 45 y25 s0.8 float
+Buổi tối, người già kể chuyện cho bọn trẻ nghe về một quả cầu lửa trên trời.
+Bọn trẻ cười. Chúng nghĩ bà đang bịa. Làm sao có thứ gì sưởi ấm được cả thế giới mà không ai phải trả tiền?
+@ bunker : you 50 sit cry ; 💭 65 y40 s0.8 float
+Bạn nhớ nhiều thứ bạn không ngờ tới. Không phải bãi biển hay kỳ nghỉ hè.
+Bạn nhớ cái nóng khó chịu lúc một giờ trưa, khi bạn vừa đi vừa càu nhàu.
+@ bunker : man 25 angry point ; woman 48 angry point L ; judge 75 shock
+Rồi con người vẫn là con người. Tới tháng thứ ba, đã có người cãi nhau vì ai được ngồi gần ống nước nóng.
+Tới tháng thứ sáu, đã có hai phe, ba tờ báo, và một cuộc bầu cử.
+@ bunker : woman 30 hold=👶 love ; man 48 happy ; oldman 66 happy ; 🎂 85 s0.7 +1
+Nhưng rồi có một đứa bé được sinh ra. Đứa trẻ đầu tiên của thời đại không Mặt Trời.
+Cả khu hầm góp bột làm một chiếc bánh nhỏ. Không ai nói gì về chuyện bên ngoài. Tối hôm đó, lần đầu tiên sau nhiều tháng, có người hát.
+@ snow black : astronaut 25 walk to60 ; 🏠 82 s0.9 ; 🍽️ 82 y45 s0.6 float +1
+Thỉnh thoảng, một đội nhỏ phải mặc đồ như phi hành gia, đi lên mặt đất tìm phụ tùng.
+Họ đi ngang qua những thành phố đứng im trong bóng tối. Mọi thứ vẫn nguyên vẹn. Cái lạnh giữ lại tất cả, kể cả bữa tối dở dang trên bàn.
+== Mười năm sau: trời rơi xuống | mystery
+@ snow black : "-200 °C" y14 ; 🏠 30 s0.9 ; ❄️ 60 y40 s0.8 spin ; ❄️ 80 y30 s0.6 spin
+Trên mặt đất, chuyện kỳ lạ nhất bây giờ mới bắt đầu. Trời lạnh tới mức chính không khí cũng không chịu nổi.
+Đầu tiên là khí CO2, nó đóng băng ở khoảng âm 78 độ. Rồi khi lạnh xuống gần âm 200 độ, tới lượt ôxy và nitơ.
+@ snow black snowing : astronaut 45 point ; "N₂ + O₂" y14
+Chúng ngưng tụ, rơi xuống như mưa, rồi đông cứng lại như tuyết.
+Bầu trời, theo đúng nghĩa đen, rơi xuống đất. Toàn bộ không khí trên đầu bạn chỉ còn là một lớp băng dày khoảng chục mét.
+@ space : astronaut 35 fall ; ☄️ 65 y30 s0.9 to85 toy70 ; ☄️ 85 y20 s0.6 to95 toy60
+Không còn khí quyển, bầu trời không bao giờ xanh nữa, kể cả khi có ánh sáng.
+Không còn gió. Không còn tiếng động. Và không còn lá chắn chống thiên thạch.
+@ bunker : scientist 30 think ; you 50 sit ; "2.7 K" y14 +1
+Các nhà khoa học trong hầm ước lượng, bề mặt Trái Đất cuối cùng sẽ dừng lại ở quanh mức âm 240 độ.
+Nó không xuống tới âm 270 độ như không gian bên ngoài. Vì có hơi ấm từ lòng đất rỉ lên, rất yếu, nhưng không bao giờ ngừng.
+== Những kẻ không hề hay biết | happy
+@ seabed bubbles : 🌋 30 s1.0 ; 🦐 50 s0.5 x3 ; 🦀 72 s0.6 ; 🐙 88 s0.8 float
+Nhưng có những sinh vật chẳng nhận ra điều gì khác. Hãy lặn xuống đáy đại dương, sâu vài nghìn mét.
+Ở đó có những miệng phun nước nóng, và xung quanh chúng là cua, tôm, giun ống dài hơn cả người bạn.
+@ seabed : 🦠 30 y50 s0.8 float ; arrow 40 55 52 55 ; 🦐 62 y55 s0.8 ; ❌ 85 y25 s0.6 +1 ; 🌞 85 y25 s0.7
+Chúng không ăn thứ gì bắt nguồn trực tiếp từ ánh sáng. Vi khuẩn ở đó lấy năng lượng từ hóa chất phun lên từ lòng đất.
+Với những con này, Mặt Trời là thứ mà chúng chưa bao giờ thấy, và cũng chẳng bao giờ cần. Dù vậy, về lâu dài nhiều loài vẫn sẽ gặp khó, vì ôxy trong nước cũng do cây cỏ phía trên tạo ra.
+@ cave : 🦠 35 y55 s0.9 float ; 🦠 55 y45 s0.7 float ; 🦠 72 y60 s0.8 float ; "km" 88 y80 s0.8
+Và sâu hơn nữa, bên trong lớp đá dưới chân chúng ta, có cả một thế giới vi sinh vật sống chậm tới mức khó tin.
+Có loài có thể chỉ phân chia một lần sau nhiều năm, thậm chí nhiều thế kỷ. Ngày tận thế của loài người, với chúng, chỉ là một buổi chiều.
+@ dark : 🦠 50 y50 s1.6 float ; "?" 75 y35 +1
+Điều này làm các nhà khoa học rất hứng thú. Vì ngoài kia có thể có hàng tỷ hành tinh lang thang, không thuộc về ngôi sao nào.
+Nếu sự sống có thể trụ lại trên một Trái Đất không Mặt Trời, thì có lẽ nó cũng có thể tồn tại ở những nơi mà chúng ta chưa dám nghĩ tới.
+== Chuyến đi dài nhất | epic
+@ space : 🌍 15 y60 s0.7 to90 toy35 ; ✨ 70 y25 s0.6 beat ; ✨ 40 y20 s0.4 beat
+Lúc này, Trái Đất là một con tàu. Một con tàu bằng đá và băng, chở trong bụng nó những người cuối cùng.
+Nó bay về đâu? Không ai lái cả. Hướng đi phụ thuộc vào đúng khoảnh khắc sợi dây bị đứt, vào tháng nào, ngày nào trong năm.
+@ space : 🌍 12 y60 s0.6 ; ⭐ 88 y30 s1.0 beat ; arrow 20 58 80 34 ; count 0 43000 "năm" y82 +1
+Ngôi sao gần nhất là Cận Tinh, cách hơn bốn năm ánh sáng. Kể cả khi may mắn bay thẳng tới đó thì sao?
+Với tốc độ 30 cây số mỗi giây, chúng ta sẽ mất hơn 40 nghìn năm. Gấp khoảng tám lần toàn bộ lịch sử có chữ viết của loài người.
+@ bunker : kid 25 pointup ; elder 50 sit ; "1.700" y14
+Khoảng 1.700 thế hệ. Người khởi hành và người tới nơi sẽ không nói chung một ngôn ngữ nào.
+Có thể khi đó, họ đã quên mất rằng mình đang ở trên một con tàu.
+@ space : 🌍 35 y50 s0.9 float ; 🌟 75 y40 s1.4 beat ; arrow 45 50 62 44
+Và ngay cả khi tới gần một ngôi sao khác, Trái Đất gần như chắc chắn sẽ chỉ lướt ngang qua.
+Bị bắt lại đúng vào khoảng cách vừa đủ ấm là chuyện may mắn như ném một hạt cát từ Hà Nội, và trúng một ly nước ở Sài Gòn.
+== Vậy bạn sống được bao lâu | calm
+@ yellow : you 20 think ; ⏳ 50 y45 s1.2 ; ❓ 78 y45 beat
+Quay lại câu hỏi ban đầu. Bạn, ở nhà của bạn, với những gì đang có trong tủ lạnh ngay lúc này.
+Vài ngày đầu bạn vẫn ổn. Sau một tuần, bạn mặc hết quần áo trong tủ.
+@ room black : you 35 shiver cold ; man 55 shiver cold ; woman 70 shiver cold ; 🔥 88 s0.7 beat
+Nếu bạn có củi, có chăn, có người thân ngồi sát bên, có thể bạn trụ được vài tuần.
+Ở những nước nhiệt đới như Việt Nam, nhà cửa được xây để thoát nhiệt, không phải để giữ nhiệt. Chúng ta sẽ khổ sớm hơn người Na Uy.
+@ snow black : 🏠 28 s1.2 ; "?" 28 y30 s1.2 beat ; 🚪 70 s1.2 ; ♨️ 70 y40 s0.7 float +1
+Không có hầm sâu và nguồn nhiệt từ lòng đất, phần lớn nhân loại khó qua nổi vài tháng đầu.
+Có hầm, một nhóm nhỏ có thể sống rất lâu, về lý thuyết là nhiều thế hệ.
+@ field clear : you 45 happy ; 🌞 72 y40 s1.4 rise
+Nhưng tin tốt là chuyện này sẽ không xảy ra. Mặt Trời không thể biến mất.
+Nó đã cháy hơn bốn tỷ rưỡi năm, và còn đủ nhiên liệu cho khoảng năm tỷ năm nữa.
+@ space : 🌞 50 y50 s2.6 float ; "4.000.000 t/s" y12 s0.9 +1
+Mỗi giây, nó biến hơn bốn triệu tấn vật chất thành ánh sáng. Mỗi giây, từ trước khi có khủng long tới tận bây giờ.
+Chỉ một phần rất, rất nhỏ trong số đó chạm được tới chúng ta. Và phần nhỏ đó nuôi sống mọi khu rừng, mọi cánh đồng, mọi con người từng tồn tại.
+@ street clear : you 40 walk to60 angry ; 🌞 72 y22 s1.1 shake ; 💦 48 y45 s0.5
+Nên lần tới, khi bạn dừng đèn đỏ giữa trưa tháng Năm, mồ hôi chảy ròng ròng, và bạn định ngẩng lên trời chửi một câu.
+Hãy nhớ rằng ánh nắng đang làm bạn khó chịu đó đã rời nhà từ 8 phút trước, băng qua 150 triệu cây số, chỉ để tới chạm vào bạn.
+@ field dusk : you 30 sit happy ; woman 45 sit happy ; ☕ 38 s0.3 ; 💬 75 y35 s0.9 float +1
+Còn nếu bạn chỉ có đúng 8 phút 20 giây cuối cùng của ánh sáng, bạn sẽ dành nó cho ai?
+Hãy kể ở phần bình luận. Và nếu có thể, hãy nhắn cho người đó ngay hôm nay, đừng đợi Mặt Trời biến mất.

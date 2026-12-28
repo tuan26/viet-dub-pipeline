@@ -1,0 +1,209 @@
+title: Cậu học sinh 11 ngày không ngủ: chuyện gì xảy ra với bộ não?
+about: Randy Gardner, 17 tuổi, và 264 giờ thức trắng đổi cả ngành nghiên cứu giấc ngủ.
+source: NPR: The 60th anniversary of Randy Gardner's world record | https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record
+source: NPR: The haunting effects of going days without sleep | https://www.npr.org/2017/12/27/573739653/the-haunting-effects-of-going-days-without-sleep
+source: Wikipedia: Randy Gardner sleep deprivation experiment | https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment
+== Một ý tưởng rất tệ | happy
+@ bedroom night : student 35 crazy ; 🕐 60 y30 s0.8 spin ; "264 h" y12 +1
+Ba giờ sáng. Bạn thức khuya xem nốt một tập phim, và ngày mai bạn sẽ như xác sống.
+Bây giờ hãy tưởng tượng bạn làm vậy không phải một đêm, mà là mười một đêm liên tục. Không chợp mắt. 264 giờ.
+@ room : student 40 happy say="OK!" ; student 60 happy c=red L ; "1963" y13
+Có một người đã làm đúng như thế. Tên cậu là Randy Gardner, 17 tuổi, học sinh trung học ở San Diego, nước Mỹ.
+Và lý do cậu làm chuyện đó nghe rất quen: cậu cần một đề tài cho hội thi khoa học ở trường.
+@ lab : student 30 think ; student 50 think c=red ; 🐁 72 s0.4 ; ❓ 85 y35 s0.7 float
+Là tháng 12 năm 1963, sắp tới kỳ nghỉ đông. Randy và cậu bạn Bruce McAllister ngồi nghĩ xem nên làm gì.
+Ý tưởng đầu tiên là nghiên cứu xem thiếu ngủ có ảnh hưởng tới khả năng đặc biệt nào không, kiểu như ngoại cảm.
+@ blue : 🪙 35 y45 s1.2 spin ; student 65 shock ; student 82 laugh c=red
+Họ nhanh chóng nhận ra là không biết đo ngoại cảm bằng cách nào. Vậy thì đo chính cái đầu của người không ngủ vậy.
+Nhưng ai sẽ là người không ngủ? Hai cậu tung đồng xu. Randy thua.
+@ paper : "260 h" y15 s1.2 ; student 40 point ; 🏆 65 s1.0 ; "Honolulu" 65 y45 s0.6
+Kỷ lục trước đó được cho là khoảng 260 giờ, của một người dẫn chương trình phát thanh ở Honolulu.
+Vậy mục tiêu là 264 giờ, đúng 11 ngày. Nghe hợp lý, nếu bạn 17 tuổi, và chưa từng thử.
+@ dark : student 40 ; death 65 point ; ❗ 50 y35 beat
+Trước khi đi tiếp, tôi cần nói rõ một điều: đừng thử làm theo.
+Sách kỷ lục Guinness đã ngừng nhận loại kỷ lục này từ những năm 1990, vì nó nguy hiểm thật sự. Bạn sẽ hiểu lý do trong ít phút nữa.
+== Ngày 1 và ngày 2: dễ ợt | happy
+@ bedroom dawn : student 40 happy up ; "1" y14 s1.5 ; ☀️ 80 y25 spin
+Ngày 28 tháng 12. Sáu giờ sáng, Randy thức dậy, và đồng hồ bắt đầu chạy.
+Ngày đầu tiên chẳng có gì đáng nói. Cậu cười đùa, cậu tự tin. Ai mà chẳng từng thức trắng một đêm.
+@ yellow : 🧠 40 y48 s1.6 beat ; 💊 70 y50 s0.7 float x3
+Nhưng bên trong đầu cậu, một thứ đang tích tụ. Mỗi giờ bạn thức, não bạn đốt năng lượng, và để lại một chất tên là adenosine.
+Hãy tưởng tượng nó như bụi. Bụi càng dày, bạn càng buồn ngủ. Khi bạn ngủ, não mở cửa sổ và quét sạch.
+@ yellow : ☕ 30 s1.1 ; 🛑 55 y55 s0.8 ; 🧠 78 y50 s1.2
+Cà phê không quét bụi. Nó chỉ bịt mũi bạn lại để bạn không ngửi thấy bụi.
+Đó là lý do vì sao khi cà phê hết tác dụng, cơn buồn ngủ đập vào bạn như một chiếc xe tải. Bụi vẫn còn nguyên, và nhiều hơn.
+@ bedroom night : student 40 sleepy ; student 65 point c=red ; "2" y14 s1.5
+Sang ngày thứ hai, Randy bắt đầu khó tập trung mắt nhìn. Cậu mất khả năng nhận ra đồ vật chỉ bằng cách sờ.
+Người bạn đưa cho cậu một món đồ, bảo nhắm mắt lại mà đoán. Bình thường ai cũng đoán được. Randy thì không.
+@ city night : 🚗 30 to70 ; 🍺 25 y25 s0.7 ; "=" y25 s1.2 ; "24 h" 78 y25
+Nhân tiện, các nghiên cứu về lái xe cho thấy, thức trắng 24 giờ làm bạn phản ứng chậm tương đương với người say rượu.
+Tức là say hơn cả mức bị cấm lái ở nhiều nước. Chỉ khác là không ai ngửi được mùi trên người bạn.
+@ paper : 🌙 25 y45 s1.0 ; ☀️ 75 y45 s1.0 ; line 15 75 85 75 ; you 50 think
+Có một chiếc đồng hồ thứ hai cũng đang chạy trong đầu cậu: nhịp sinh học. Nó không quan tâm bạn đã thức bao lâu.
+Nó chỉ biết rằng bây giờ là ban ngày hay ban đêm.
+@ bedroom dawn : student 35 happy ; "?" 60 y30 s1.6 beat ; ☀️ 80 y25 spin
+Đó là lý do vì sao sau một đêm trắng, tới khoảng 9 giờ sáng bạn bỗng thấy tỉnh táo hẳn, dù chẳng ngủ chút nào.
+Bạn không hề hồi phục. Chỉ là chiếc đồng hồ kia vừa báo thức. Tới tối, cả hai cùng quay lại đòi nợ một lúc.
+== Ngày 3: buồn nôn | tense
+@ kitchen : student 40 sick ; 🍊 62 s0.7 ; "3" y14 s1.5
+Ngày thứ ba, cuộc vui kết thúc. Randy bắt đầu buồn nôn, và cảm giác đó gần như không bao giờ buông cậu ra nữa.
+Nhiều chục năm sau, cậu kể rằng cậu phải ngậm cam quýt liên tục, vì đó là thứ duy nhất giúp cậu dễ chịu hơn.
+@ room : student 40 angry ; student 65 scared c=red say="Peter Piper" ; ❌ 40 y35 s0.6 +1
+Cậu cáu gắt với mọi người. Cậu không lặp lại được những câu nói líu lưỡi đơn giản mà hôm trước cậu vẫn nói trơn tru.
+Cậu tự thừa nhận: hồi đó tôi thật khó chịu với những người xung quanh.
+@ paper : 🧠 30 y48 s1.4 ; 😡 70 y40 s1.0 beat ; ❌ 50 y48 s0.8 +1
+Vì sao lại cáu gắt? Trong não bạn có một vùng nhỏ gọi là hạch hạnh nhân, nơi sinh ra sợ hãi và giận dữ.
+Bình thường, phần trán của não giữ nó lại, như người cầm dây xích dắt chó. Thiếu ngủ thì sợi xích đó tuột ra.
+@ paper : bars "Ngủ đủ=100,Thức trắng=160" ; 😡 85 y20 s0.6 beat
+Trong một nghiên cứu năm 2007, những người thức trắng một đêm có vùng này phản ứng mạnh hơn khoảng 60 phần trăm khi xem ảnh khó chịu.
+Nói cách khác, có thể hôm qua sếp bạn không quá đáng đến vậy. Có thể bạn chỉ thiếu ngủ thôi.
+== Người gác cổng xuất hiện | happy
+@ city : scientist 30 run to60 ; "Dement" 45 y14 s0.8 ; 📰 78 y45 s0.9
+Lúc này, báo chí địa phương đã biết chuyện. Và một bài báo rơi vào tay William Dement, ở Đại học Stanford.
+Ông là một trong số rất ít người trên thế giới lúc đó thật sự nghiên cứu giấc ngủ. Ông lập tức bay tới San Diego.
+@ room : scientist 25 happy ; student 45 sleepy ; woman 68 scared ; man 82 scared c=brown
+Cha mẹ Randy thở phào khi thấy ông. Họ đang sợ con trai mình có thể chết.
+Và thật ra, vào năm 1964, chẳng ai dám chắc là không. Người ta từng làm thí nghiệm trên mèo, và thí nghiệm đó kết thúc không tốt cho con mèo.
+@ city night : student 30 run sleepy ; scientist 50 run ; 🏀 40 y55 s0.6 bob ; "3:00" y14
+Nhiệm vụ của Dement là giữ cho Randy thức. Ban ngày thì dễ. Từ ba giờ sáng trở đi mới là địa ngục.
+Hễ Randy nằm xuống hay nhắm mắt lại, là ông kéo cậu dậy đi chơi bóng rổ, đi mua bánh, hoặc mở nhạc thật to.
+@ shop night : student 35 happy up ; 🕹️ 55 s1.3 ; scientist 78 shock L
+Họ chơi máy bắn bi cả đêm. Và đây là chi tiết mà Dement kể đi kể lại suốt đời: Randy toàn thắng.
+Tới tận những ngày cuối, một thằng bé không ngủ hơn mười ngày vẫn đánh bại một ông giáo sư đã ngủ đủ.
+== Ngày 4 và 5: những thứ không có thật | mystery
+@ city fog : student 35 scared ; 🚏 60 s1.1 -1 ; man 60 +1 ; "4" y14 s1.5
+Ngày thứ tư. Randy nhìn một tấm biển báo bên đường, và tin chắc rằng đó là một con người.
+Rồi cậu tưởng mình là một cầu thủ bóng bầu dục nổi tiếng. Khi bạn bè cãi lại, cậu tức giận thật sự.
+@ bedroom night : student 30 shock ; 🌲 60 s1.4 ; 🌲 78 s1.7 ; 🌲 92 s1.3 ; 🦌 70 s0.8 +1 ; "5" y14 s1.5
+Sang ngày thứ năm, cậu nhìn vào một căn phòng, và thấy một khu rừng.
+Cậu biết là không có khu rừng nào ở đó. Nhưng mắt cậu thì vẫn cứ thấy.
+@ dark : 🧠 30 y48 s1.4 ; 💤 55 y35 s0.8 float ; 👁️ 78 y48 s1.1
+Vì sao lại như vậy? Có một giả thuyết rất hay. Khi bạn không chịu ngủ, giấc ngủ tự tìm tới bạn.
+Từng phần nhỏ của não tắt đi trong một hai giây, ngay khi mắt bạn vẫn mở. Người ta gọi đó là giấc ngủ siêu ngắn.
+@ purple : student 35 sleepy ; 💭 60 y35 s1.4 float ; 🦄 60 y35 s0.6 bob
+Giấc mơ, vốn phải ở yên trong đêm, rò rỉ sang ban ngày.
+Bạn vừa đang đi trên phố, vừa đang mơ, và não bạn không phân biệt được đâu là đâu.
+@ city night : 🚚 20 s1.5 to75 ; 💤 40 y35 s0.8 float ; ❗ 85 y40 beat +1
+Nghe thú vị, cho tới khi bạn nhớ ra rằng chuyện này xảy ra với tài xế xe tải mỗi ngày.
+Ở tốc độ 100 cây số một giờ, ngủ ba giây nghĩa là chiếc xe chạy hơn 80 mét mà không có người lái.
+@ stage : man 45 sit happy c=navy ; 🎙️ 60 s0.7 ; "1959" y14 +1
+Nhân đây, Randy không phải người đầu tiên thấy những thứ không có thật.
+Năm 1959, một người dẫn chương trình phát thanh ở New York, Peter Tripp, thức hơn 200 giờ để quyên tiền từ thiện, ngay giữa quảng trường Thời Đại.
+@ stage dim : man 40 scared c=navy ; %spider 60 s0.6 shake ; %spider 75 s0.5 shake ; %spider 88 y40 s0.4 shake ; 🐁 50 s0.3 to30
+Sau vài ngày, ông thấy nhện bò trong giày của mình. Ông thấy chuột chạy trên sàn. Ông tin rằng một chiếc bàn đang bốc cháy.
+Tới cuối cuộc thử thách, ông bỏ chạy khỏi một vị bác sĩ mặc đồ đen, vì tưởng đó là người tới lo tang lễ cho mình.
+@ dark : man 30 sad c=navy ; student 70 think ; ❓ 50 y35 beat
+Ông cũng hồi phục sau một giấc ngủ dài, nhưng gia đình kể rằng ông không còn giống như trước.
+Khác với Tripp, người được cho uống thuốc kích thích để tỉnh, Randy không dùng loại nào cả. Chỉ có nước ngọt, bạn bè, và sự lì lợm của tuổi 17.
+== Ngày 6 tới ngày 9: cái máy dần hỏng | sad
+@ room dusk : student 40 sad ; "6" 20 y15 ; "7" 40 y15 ; "8" 60 y15 ; "9" 80 y15
+Những ngày tiếp theo trôi vào nhau như sương mù. Randy nói chậm lại. Cậu nói ngắn dần.
+Cậu bắt đầu một câu, rồi bỏ dở giữa chừng, vì quên mất mình định nói gì.
+@ hospital : doctor 30 write ; student 60 sit sleepy ; 🌡️ 80 s0.8 ; 💓 90 y35 s0.6 beat
+Một bác sĩ của hải quân, John Ross, theo dõi sức khỏe của cậu.
+Tim cậu vẫn ổn. Huyết áp vẫn ổn. Cơ thể cậu, theo một cách kỳ lạ, gần như bình thường. Vấn đề nằm hết ở phía trên cổ.
+@ blue : 🛡️ 30 s1.1 ; 🦠 60 y50 s0.8 float ; 🦠 75 y40 s0.6 float ; 🦠 85 y60 s0.7 float
+Ngày nay chúng ta biết nhiều hơn thời đó. Chỉ cần một đêm ngủ bốn tiếng, một nhóm tế bào miễn dịch quan trọng của bạn đã hoạt động yếu đi rõ rệt.
+Trong một thí nghiệm khác, người ta nhỏ virus cảm lạnh vào mũi các tình nguyện viên. Nhóm ngủ dưới sáu tiếng bị ốm nhiều hơn khoảng bốn lần.
+@ kitchen night : student 40 love ; 🍔 60 ; 🍟 74 ; 🍩 86
+Thiếu ngủ còn làm rối loạn hai loại hoóc môn: một loại bảo bạn đói, một loại bảo bạn no.
+Loại báo đói tăng lên, loại báo no giảm xuống. Đó là lý do vì sao lúc một giờ sáng, chưa ai từng thèm một đĩa rau luộc.
+@ dark : 🧠 50 y48 s1.6 ; 💧 25 y40 s0.7 to45 ; 💧 75 y60 s0.7 to55 ; 🧹 82 y40 s0.8 shake +1
+Và đây là phát hiện mà năm 1964 không ai ngờ tới. Khi bạn ngủ, một dòng chất lỏng chảy qua não và cuốn rác thải đi.
+Trong số rác đó có một loại protein liên quan tới bệnh Alzheimer. Não bạn chỉ rửa bát vào ban đêm. Không ngủ, bát chất đầy trong bồn.
+== Ngày 10 và 11 | tense
+@ room night : student 35 angry point ; 📻 65 s1.1 shake ; "10" y14 s1.5
+Ngày thứ mười. Randy nghe đài, và tin rằng người dẫn chương trình đang cố tình làm cho cậu trông như một thằng ngốc.
+Bác sĩ gọi đó là hoang tưởng. Thế giới bắt đầu có vẻ như đang âm mưu chống lại cậu.
+@ lab : doctor 30 ; student 60 sleepy ; "100 - 7" y14 ; "93" 25 y35 s0.8 +1 ; "86" 42 y35 s0.8 +1 ; "79" 59 y35 s0.8 +1 ; "72" 76 y35 s0.8 +1
+Ngày cuối cùng, người ta cho cậu một bài toán: lấy 100, trừ 7, rồi cứ trừ 7 tiếp.
+93. 86. 79. 72. Rồi cậu dừng lại ở 65, và im lặng.
+@ lab : doctor 30 say="?" ; student 60 shrug sleepy
+Bác sĩ hỏi: sao em lại dừng?
+Randy trả lời: em quên mất mình đang làm gì rồi.
+@ court : reporter 20 ; reporter 34 c=red ; reporter 80 L ; student 55 happy ; "264" y13 s1.6
+Ngày 8 tháng 1 năm 1964, 264 giờ. Kỷ lục bị phá. Phóng viên đứng chật kín căn phòng.
+Và rồi chuyện lạ xảy ra. Cậu bé đó đứng trước báo chí, nói năng khá rõ ràng, trả lời từng câu hỏi như một người bình thường.
+@ paper : scientist 25 happy ; doctor 75 angry L ; "≠" y30 s1.8
+Vì khoảnh khắc này mà hai nhà khoa học kể hai câu chuyện khác nhau suốt nhiều năm.
+Dement nói: thấy chưa, cậu ta hầu như không sao cả. Còn Ross thì chỉ vào sổ ghi chép: trí nhớ hỏng, ảo giác, hoang tưởng. Thế mà gọi là không sao à?
+== Giấc ngủ quý giá nhất thế kỷ | calm
+@ hospital night : student 78 y60 lie sleep s0.9 ; scientist 30 write ; 💤 65 y35 float
+Randy được đưa tới một bệnh viện hải quân, để người ta gắn điện cực lên đầu, và xem não cậu làm gì.
+Cậu chìm vào giấc ngủ gần như ngay lập tức. Cả phòng nín thở, vì có một câu hỏi không ai trả lời được: liệu cậu có tỉnh lại không?
+@ hospital dawn : student 60 up happy ; "14 h" y14 s1.4 ; ☀️ 25 y25 spin
+Cậu ngủ hơn 14 tiếng. Rồi cậu tỉnh dậy, vì cần đi vệ sinh. Và cậu thấy khỏe.
+Khoan đã. Cậu mất gần 90 giờ ngủ, mà chỉ ngủ bù 14 tiếng thôi sao?
+@ blue : bars "Mất=88,Ngủ bù=15" ; "h" y12
+Đó là một trong những điều quan trọng nhất mà thí nghiệm này chỉ ra. Bạn không cần trả hết món nợ ngủ theo từng giờ.
+Não chọn phần quan trọng nhất để trả trước: giấc ngủ sâu, và giấc ngủ có mơ. Phần còn lại, nó xóa sổ.
+@ dark : 🧠 35 y48 s1.4 beat ; 💤 60 y35 float ; ✅ 80 y45 s0.8 +1
+Các đêm sau đó, tỷ lệ giấc ngủ có mơ của cậu tăng vọt, rồi từ từ trở lại bình thường.
+Có vẻ như não rất cần được mơ. Nó thà bỏ bữa phụ, chứ không bỏ bữa chính.
+@ red : ❌ 30 y45 s1.1 ; bars "Thứ 2-6=5,Thứ 7=12" +1
+Nhưng đừng vội mừng. Điều đó không có nghĩa là ngủ bù cuối tuần sẽ sửa được mọi thứ.
+Thiếu mỗi đêm một ít, tuần này qua tuần khác, lại là một câu chuyện khác, và cơ thể không xóa sổ món nợ đó dễ dàng như vậy.
+== Món nợ quay lại | sad
+@ bedroom night : oldman 40 sit sad ; 🕐 65 y30 s0.8 spin ; "≈ 2007" y13 s0.9
+Suốt hơn bốn mươi năm, Randy ngủ ngon. Cậu tưởng câu chuyện đã khép lại.
+Rồi vào cuối những năm 2000, khi đã ngoài 60 tuổi, ông bỗng dưng không ngủ được nữa. Không phải một đêm, mà gần như mỗi đêm, suốt nhiều năm.
+@ bedroom night : oldman 40 sit cry ; ❓ 65 y40 s0.9 float
+Ông nằm đó hàng giờ, và có khi chỉ ngủ được mười lăm phút.
+Ông gọi đó là quả báo cho những gì mình đã làm hồi trẻ. Khoa học chưa chứng minh được mối liên hệ này. Nhưng ông thì tin như vậy.
+@ dark : 🕯️ 25 ; oldman 55 bow sad
+Hãy nghĩ về điều đó một chút. Người nổi tiếng nhất thế giới vì không ngủ, về già chỉ ước một điều.
+Được ngủ.
+== Những kẻ còn đi xa hơn | tense
+@ paper : "19" y18 s1.6 ; man 30 sit crazy ; 🪑 50 s0.9 ; "1986" 78 y20 s0.8
+Randy không giữ kỷ lục lâu. Nhiều người đã vượt qua cậu. Năm 1986, một người Mỹ tên Robert McDonald được ghi nhận gần 19 ngày.
+Sau đó, Guinness quyết định ngừng nhận. Họ không muốn ai chết chỉ để có tên trong một cuốn sách.
+@ prison : man 40 cower scared ; officer 72 guard L ; 💡 40 y25 beat
+Vì mặt tối của câu chuyện này là có thật. Suốt nhiều thế kỷ, không cho ngủ là một kiểu tra tấn.
+Nó không để lại vết thương nào trên da, và chỉ sau vài ngày, người ta có thể ký vào bất cứ tờ giấy nào.
+@ lab : 🐁 35 s0.8 ; scientist 70 sad L ; "2-3" 35 y40 +1 ; ⚰️ 50 s0.6 +1
+Những năm 1980, các nhà khoa học Mỹ giữ cho chuột thức liên tục. Tất cả đều chết, trong khoảng hai tới ba tuần.
+Điều khó chịu nhất là họ mổ ra, và không tìm được một nguyên nhân duy nhất nào. Chỉ là toàn bộ cơ thể thôi hoạt động.
+@ grey : 🧬 30 y45 s1.1 float ; man 60 sit sad ; 🧠 80 y40 s0.8
+Ở người, có một căn bệnh di truyền cực hiếm, gọi là mất ngủ gia đình gây tử vong.
+Nó khiến người bệnh dần dần mất hẳn khả năng ngủ, thường ở tuổi trung niên. Cho tới nay, vẫn chưa có thuốc chữa.
+@ sea : 🐬 40 y60 s1.2 float ; 🧠 70 y35 s0.9 ; 💤 80 y25 s0.6 float +1
+Điều kỳ lạ là hầu như loài vật nào cũng ngủ, kể cả khi ngủ rất nguy hiểm.
+Cá heo phải ngoi lên thở nên không thể ngủ hẳn. Thế là tiến hóa cho nó ngủ mỗi lần một nửa bộ não. Tiến hóa thà chẻ đôi bộ não, chứ không bỏ giấc ngủ.
+== Vậy ngủ để làm gì | mystery
+@ blue : scientist 25 point ; 🧠 55 y48 s1.3 ; ❓ 80 y40 s1.0 beat
+Vậy tại sao tự nhiên lại bắt chúng ta nằm bất động tám tiếng, giữa một thế giới đầy thú dữ?
+Có vài câu trả lời, và có lẽ tất cả đều đúng một phần.
+@ blue : 📚 25 s1.0 ; arrow 35 70 48 60 ; 🧠 62 y50 s1.4 beat ; 💾 85 y45 s0.7 +1
+Thứ nhất là trí nhớ. Những gì bạn học ban ngày mới chỉ là bản nháp. Trong giấc ngủ sâu, não chép bản nháp đó vào kho lưu trữ lâu dài.
+Vì vậy thức trắng đêm để ôn thi là một ý tưởng rất tệ. Bạn đang viết rất nhiều, rồi quên bấm nút lưu.
+@ blue : 💪 25 y50 s1.1 beat ; kid 50 happy ; 🌱 75 s0.9 grow
+Thứ hai là sửa chữa. Phần lớn hoóc môn tăng trưởng được tiết ra trong giấc ngủ sâu.
+Khi bà của bạn nói đi ngủ sớm cho mau lớn, bà đã đúng, từ rất lâu trước khi có phòng thí nghiệm nào xác nhận điều đó.
+@ purple : you 25 lie sleep ; 💭 55 y35 s1.6 float ; 😱 52 y34 s0.4 ; 😂 58 y34 s0.4 ; ❤️ 80 y45 s0.8 beat +1
+Thứ ba là cảm xúc. Trong lúc mơ, não chiếu lại những chuyện đau lòng, nhưng với lượng hoóc môn căng thẳng xuống rất thấp.
+Giống như xem lại một bộ phim buồn khi đã ngồi an toàn ở nhà. Có lẽ vì vậy mà người ta hay khuyên: ngủ một giấc đi, mai tính.
+== Còn bạn thì sao | calm
+@ bedroom night : you 40 phone happy ; 📱 60 y45 s0.8 ; "1:47" y14
+Bây giờ nói về bạn. Có thể bạn đang nghe video này trên giường, vào một giờ mà đáng lẽ bạn đã ngủ.
+Tôi không trách bạn đâu. Nhưng nghe nốt đoạn này đã.
+@ blue : you 25 sit write ; "6 h" 60 y25 s1.6 ; "x 14" 60 y45 +1 ; 🧠 82 y50 s1.0 shake +1
+Trong một thí nghiệm nổi tiếng, người ta cho một nhóm ngủ đúng sáu tiếng mỗi đêm, suốt hai tuần.
+Tới cuối, họ phản ứng tệ ngang với người thức trắng hẳn một, hai đêm. Và phần đáng sợ là họ nói rằng họ thấy mình hoàn toàn ổn.
+@ yellow : you 35 smug say="OK" ; ❌ 65 y45 s1.1 +1
+Thứ đầu tiên mà thiếu ngủ lấy đi của bạn chính là khả năng nhận ra rằng mình đang thiếu ngủ.
+Giống như người say cứ khăng khăng là mình vẫn lái được.
+@ yellow : you 20 ; "1" 40 y20 ; ⏰ 45 s0.9 ; "2" 62 y20 +1 ; 📵 65 s0.9 +1
+Vậy phải làm gì? Không có gì mới lạ cả, nhưng nó hiệu quả. Một, thức dậy cùng một giờ mỗi ngày, kể cả cuối tuần.
+Hai, cất điện thoại đi trước khi ngủ nửa tiếng. Vấn đề không chỉ là ánh sáng, mà là vì luôn có thêm một video nữa.
+@ yellow : you 20 ; "3" 40 y20 ; ☕ 45 s0.9 ; ❌ 45 y70 s0.6 ; "4" 62 y20 +1 ; ❄️ 65 s0.8 +1
+Ba, đừng uống cà phê sau hai giờ chiều. Sau năm hay sáu tiếng, một nửa lượng cà phê vẫn còn ở trong máu bạn.
+Bốn, để phòng mát và tối. Cơ thể cần hạ nhiệt một chút thì mới chìm vào giấc ngủ được.
+@ hospital : doctor 40 point ; you 65 sit sleepy L
+Và nếu bạn mất ngủ ít nhất ba đêm mỗi tuần, kéo dài vài tháng, thì đó không phải là lười hay yếu đuối.
+Đó là một vấn đề sức khỏe chữa được, và bạn nên gặp bác sĩ.
+@ bedroom night : student 35 happy ; oldman 60 happy ; ⭐ 47 y30 s0.7 beat
+Cậu bé 17 tuổi năm ấy chỉ muốn thắng một cuộc thi khoa học. Và cậu đã thắng.
+Nhưng món quà lớn nhất cậu để lại là một câu hỏi mà sáu mươi năm sau khoa học vẫn chưa trả lời trọn vẹn: tại sao chúng ta phải ngủ?
+@ bedroom night : you 78 y60 lie sleep s0.9 ; 💤 60 y35 s0.8 float ; 🌙 40 y20 s0.7
+Chúng ta dành một phần ba cuộc đời để làm một việc mà không ai hiểu hết. Và chỉ cần bỏ nó vài ngày là ta không còn là chính mình nữa.
+Lần thức lâu nhất của bạn là bao nhiêu tiếng? Hãy kể ở phần bình luận. Nhưng để sáng mai đi. Bây giờ thì ngủ ngon nhé.

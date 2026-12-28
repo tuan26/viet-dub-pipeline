@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Callable
 
 from .. import create
+from ..stick import film as stick
 from ..ingest import trends
 from ..ingest.catalog import Item
 from ..models import VietdubError
@@ -66,6 +67,22 @@ def add(cfg: Config, store: Store, topic: str = "", minutes: float | None = None
     return vid if done else None
 
 
+def stories(store: Store) -> list[dict]:
+    """The ready-written stick-figure stories, each with the video already made from it, if any."""
+    made = {store.setting(f"story:{v['id']}"): v["id"] for v in store.videos() if v["source"] == CREATED}
+    return [{**s, "video": made.get(s["key"])} for s in stick.library()]
+
+
+def add_story(store: Store, key: str) -> str | None:
+    """Queue a stick-figure film of a ready story. Its words are already written, so this step needs no AI."""
+    story = stick.load(key)
+    vid = f"created:{store.count_created() + 1:04d}"
+    store.set_setting(f"story:{vid}", key)  # first, or a quick worker would write a script of its own
+    done = store.add({"id": vid, "source": CREATED, "title": story.title, "license": "owned", "language": "vi", "state": "APPROVED",
+                      "rights_basis": "phim người que tự vẽ, kịch bản có sẵn của vietdub"})
+    return vid if done else None
+
+
 def when_idle(cfg: Config, store: Store) -> str | None:
     """Queue a video when no usable one turned up for a while and nothing is being processed."""
     c = choices(cfg, store)
@@ -100,6 +117,11 @@ def build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) ->
     from ..engines import tts
     from ..engines.translate import ChatConfig
 
+    if key := store.setting(f"story:{video['id']}"):
+        slug, d = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug(), cfg.dubbing
+        film = cfg.library / "created" / f"{slug}.mp4"
+        made = stick.build(key, cfg.library / "dubbed" / slug, film, tts.get(d["tts"], d["voice"]), log)
+        return {"path": film, "title": made["title"], "attribution": made["credits"], "page_url": made["source"]}
     _ready(cfg)
     d, c = cfg.dubbing, choices(cfg, store)
     slug = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug()
