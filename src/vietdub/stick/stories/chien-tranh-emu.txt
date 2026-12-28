@@ -171,7 +171,7 @@ Công nhân làm mất nhiều năm, dùng lạc đà để chở cọc và dây
 Và trước khi nó được dựng xong, thỏ đã ở sẵn phía bên kia rồi.
 Nhưng ba mươi năm sau, khi lũ emu kéo tới, cái hàng rào đó lại có một công việc mới. Nó được sửa sang, nâng cấp, và lần này nó đứng vững hơn cả súng máy.
 Có những phát minh chỉ là đang chờ đúng vấn đề của mình.
-@ yellow : %emu 30 y88 s1.4 ; 🥚 65 y68 s0.9 +1
+@ yellow : %emu 30 s1.5 ; %emuegg 65 s0.9 +1
 Ngày nay, emu còn được nuôi trong trang trại ở nhiều nước, để lấy thịt, lấy da, và lấy dầu.
 Trứng của chúng màu xanh lục đậm, nặng hơn nửa ký, trông như một quả bơ khổng lồ. Một quả đủ làm món trứng chiên cho cả nhà.
 @ savanna dusk : scientist 30 think ; %emu 65 s1.4 ; 🌍 85 y35 s0.7 float
