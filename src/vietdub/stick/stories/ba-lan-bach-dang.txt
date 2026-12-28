@@ -106,6 +106,14 @@ Sử chép rằng năm 987, chính nhà vua xuống ruộng cày, mở đầu ch
 @ map : mongol 20 y60 s0.8 walk to80 ; 🐎 30 y64 s0.7 to88 ; 🔥 40 y40 s0.6 beat ; 🔥 60 y35 s0.6 beat ; 🔥 78 y45 s0.6 beat ; "1206 →" y12
 Ba trăm năm nữa trôi qua. Và bây giờ, kẻ thù là đội quân đáng sợ nhất mà thế giới từng thấy.
 Quân Mông Cổ. Từ Triều Tiên tới Ba Lan, từ Nga tới Baghdad, các vương quốc lần lượt sụp đổ trước vó ngựa của họ.
+@ hall : king 30 sad ; oldman 65 c=red angry point say="Đừng lo!" L ; "1258" y14
+Trong lần đầu, kinh thành thất thủ, có người đã khuyên vua nên chạy sang nhà Tống. Vua hỏi thái sư Trần Thủ Độ.
+Ông trả lời một câu mà tới nay người ta vẫn nhắc: đầu thần chưa rơi xuống đất, xin bệ hạ đừng lo.
+Chưa đầy hai tuần sau, quân Mông Cổ đã phải rút lui.
+@ camp dusk : general 35 angry say="Không!" ; mongol 68 L point ; 👑 82 y45 s0.7 +1 ; "1285" y14
+Lần thứ hai, tướng Trần Bình Trọng ở lại chặn giặc để vua kịp rút, và bị bắt. Họ hứa phong vương cho ông nếu ông chịu theo.
+Ông đáp: ta thà làm quỷ nước Nam, chứ không thèm làm vương đất Bắc. Rồi ông chấp nhận cái chết.
+Khi cả một triều đình nghĩ như vậy, thì chiếm được kinh thành không có nghĩa là chiếm được đất nước.
 @ blue : "1258" 20 y40 s1.1 ; ❌ 20 y62 s0.8 ; "1285" 50 y40 s1.1 +1 ; ❌ 50 y62 s0.8 +1 ; "1287" 80 y40 s1.1 +1 ; ❓ 80 y62 s0.8 +1
 Họ đã tới Đại Việt lần đầu năm 1258, và phải rút lui. Lần thứ hai, năm 1285, với một đạo quân khổng lồ, và cũng thất bại.
 Hốt Tất Liệt nổi giận. Ông hoãn cả kế hoạch đánh Nhật Bản, để dồn quân cho lần thứ ba.
@@ -187,6 +195,10 @@ Chúng vẫn đứng nghiêng nghiêng dưới bùn, đúng ở vị trí mà t�
 @ field : farmer 25 dig ; %stakes 50 s1.0 ; scientist 72 think L ; "Cao Quỳ 2019" y14 s0.8 ; ❓ 88 y35 s0.7 float +1
 Năm 2019, ở cánh đồng Cao Quỳ, Hải Phòng, một người nông dân lại phát hiện thêm cọc gỗ, và các nhà khảo cổ tới khai quật.
 Nhiều người tin rằng nó thuộc về trận 1288. Một số nhà nghiên cứu thì cho rằng cần thêm bằng chứng. Khoa học là như thế, và lịch sử thì vẫn còn đang được đào lên.
+@ river dusk : oldman 30 write ; 📜 55 y50 s1.0 ; %junk 80 y62 s0.9 float
+Khoảng nửa thế kỷ sau trận cuối, một vị quan tên là Trương Hán Siêu đi thuyền qua đây. Ông nhìn mặt nước, và viết bài Phú sông Bạch Đằng.
+Bài phú kết lại bằng một ý rất đẹp: giặc tan, đất nước thanh bình, không phải chỉ nhờ đất hiểm, mà cốt ở con người có đức cao.
+Nghĩa là sông nào cũng có thể có thủy triều. Nhưng không phải nơi nào cũng có người biết cùng nhau chờ con nước.
 @ river dawn : ngo 25 ; general 45 hat=crown c=gold ; general 65 ; viet 85 x2 s0.9 L
 Ba vị tướng, ba thời đại, một dòng sông. Trần Hưng Đạo từng dặn nhà vua trước khi mất: hãy khoan thư sức dân, để làm kế sâu rễ bền gốc. Đó là thượng sách giữ nước.
 Cọc gỗ rồi cũng mục. Còn câu nói đó thì không.

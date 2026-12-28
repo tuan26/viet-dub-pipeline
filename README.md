@@ -251,6 +251,12 @@ privacy = "private"      # hoặc unlisted, public
 made_for_kids = false    # YouTube bắt buộc khai báo
 ```
 
+## Clip TikTok
+
+Bật ở trang **Phát hành**, mục TikTok. Máy cắt một bộ clip dọc riêng từ mỗi video dài (mặc định 3 clip, 61–90 giây, mỗi file dưới 60 MB),
+bạn duyệt bản đó, rồi máy gửi clip vào hộp thư trong ứng dụng TikTok để bạn dán mô tả và bấm đăng. Chưa kết nối TikTok thì tải clip và
+chép mô tả ở trang từng video. Cách tạo ứng dụng TikTok: `docs/INSTALL.md`.
+
 ## Quyền sử dụng nội dung
 
 Công cụ chỉ chạy khi bạn khai báo `--license` và `--source`. Giấy phép được nhận:

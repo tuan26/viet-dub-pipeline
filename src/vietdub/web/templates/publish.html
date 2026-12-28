@@ -2,11 +2,11 @@
 {% block title %}Phát hành{% endblock %}
 {% block head %}{% if uploads|selectattr('state', 'in', ('QUEUED', 'RUNNING'))|list %}<meta http-equiv="refresh" content="15">{% endif %}{% endblock %}
 {% block content %}
-<h1>Phát hành lên YouTube</h1>
+<h1>Phát hành lên YouTube và TikTok</h1>
 <p class="muted">Chỉ bản đã duyệt mới được đăng. {% for code, o in options.languages.items() if o.make %}{{ VERSIONS[code]|cap }}: <b>{{ {'no': 'không đăng', 'manual': 'đăng khi bạn bấm', 'auto': 'tự đăng sau khi duyệt'}[o.publish] }}</b>. {% endfor %}<a href="/settings">Đổi cài đặt</a></p>
 {% if not configured %}<div class="flash error">Máy chủ chưa có biến môi trường <code>YOUTUBE_CLIENT_ID</code> và <code>YOUTUBE_CLIENT_SECRET</code>. Cách tạo: docs/INSTALL.md.</div>{% endif %}
 <section class="card">
-  <h2>Kênh đã kết nối</h2>
+  <h2>Kênh YouTube đã kết nối</h2>
   {% if channels %}
   <form method="post" action="/youtube/channels">
     <input type="hidden" name="csrf" value="{{ csrf }}">
@@ -19,22 +19,38 @@
   {% else %}<p class="muted">Chưa có kênh nào.</p>{% endif %}
   {% if configured and allowed(user.role, 'admin') %}<form method="post" action="/youtube/connect"><input type="hidden" name="csrf" value="{{ csrf }}"><button {{ 'class=primary' if not channels }}>Kết nối {{ 'thêm ' if channels }}kênh YouTube</button></form>{% endif %}
 </section>
+<section class="card stack" id="tiktok">
+  <h2>TikTok</h2>
+  <p class="muted small" style="margin: 0">Máy cắt clip dọc riêng cho TikTok từ mỗi video dài. Sau khi bạn duyệt, clip được gửi vào <b>Hộp thư</b> trong ứng dụng TikTok;
+    bạn mở ra, dán mô tả và bấm đăng. TikTok không cho ứng dụng cá nhân tự đăng công khai.</p>
+  <form method="post" action="/tiktok/save" class="stack"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <fieldset class="stack" style="border: 0; padding: 0; margin: 0; min-width: 0" {{ 'disabled' if not allowed(user.role, 'admin') }}>
+    <div class="grid2"><label>Dùng TikTok <select name="send">{% for k, label in SEND.items() %}<option value="{{ k }}" {{ 'selected' if k == tiktok.send }}>{{ label }}</option>{% endfor %}</select></label>
+      <label>Cắt từ bản <select name="version">{% for code, label in VERSIONS.items() %}<option value="{{ code }}" {{ 'selected' if code == tiktok.version }}>{{ label|cap }}</option>{% endfor %}</select></label></div>
+    <div class="grid2"><label>Số clip mỗi video (1–5) <input type="number" name="count" min="1" max="5" value="{{ tiktok.count }}" required></label>
+      <div class="row"><label>Dài từ (giây) <input type="number" name="min_seconds" min="5" max="180" value="{{ tiktok.min_seconds }}" required></label>
+        <label>đến (giây) <input type="number" name="max_seconds" min="5" max="180" value="{{ tiktok.max_seconds }}" required></label></div></div>
+    {% if allowed(user.role, 'admin') %}<div><button class="primary">Lưu cài đặt TikTok</button></div>{% endif %}</fieldset></form>
+  {% if tiktok_account %}<div class="row"><span>Đã kết nối: <b>{{ tiktok_account.name }}</b></span>{% if allowed(user.role, 'admin') %}<form method="post" action="/tiktok/save"><input type="hidden" name="csrf" value="{{ csrf }}"><button name="disconnect" value="1" class="danger">Ngắt kết nối TikTok</button></form>{% endif %}</div>
+  {% elif tiktok_ready %}{% if allowed(user.role, 'admin') %}<form method="post" action="/tiktok/connect"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="primary">Kết nối TikTok</button></form>{% endif %}
+  {% else %}<p class="small" style="margin: 0">Chưa kết nối. Vẫn dùng được ngay: tải clip và chép mô tả ở trang từng video rồi tự đăng. Muốn máy gửi giúp, tạo ứng dụng TikTok theo docs/INSTALL.md.</p>{% endif %}
+</section>
 <section class="card">
   <h2>Lượt đăng</h2>
   {% if uploads %}<table><tr><th>Video</th><th>Hiển thị</th><th>Trạng thái</th><th></th></tr>
   {% for r in uploads %}<tr>
-    <td><a href="/video?id={{ r.video_id|urlencode }}">{{ r.title }}</a><br><small class="muted">{{ 'Video dài' if r.kind == 'long' else 'Short' }} · {{ r.created_at|ts }}{% if r.username %} · {{ r.username }}{% endif %}</small></td>
-    <td>{% if r.status.publishAt %}Hẹn giờ {{ r.status.publishAt }}{% else %}{{ PRIVACY[r.status.privacyStatus]|replace(' (ai có link đều xem được)', '') }}{% endif %}</td>
+    <td><a href="/video?id={{ r.video_id|urlencode }}">{{ r.title }}</a><br><small class="muted">{{ 'Clip TikTok' if r.channel == TIKTOK else 'Video dài' if r.kind == 'long' else 'Short' }} · {{ r.created_at|ts }}{% if r.username %} · {{ r.username }}{% endif %}</small></td>
+    <td>{% if r.channel == TIKTOK %}Hộp thư TikTok{% elif r.status.publishAt %}Hẹn giờ {{ r.status.publishAt }}{% else %}{{ PRIVACY[r.status.privacyStatus]|replace(' (ai có link đều xem được)', '') }}{% endif %}</td>
     <td><span class="badge {{ {'DONE': 'g-done', 'FAILED': 'g-error', 'RUNNING': 'g-busy', 'QUEUED': 'g-queue'}.get(r.state, 'g-off') }}">{{ UPLOAD_LABELS[r.state] }}</span>
       {% if r.state == 'RUNNING' and r.file_bytes %}{{ (100 * r.sent / r.file_bytes)|round|int }}%{% endif %}
       {% if r.state == 'QUEUED' and r.video_state != 'READY' %}<br><small class="warnc">Chờ video được duyệt lại</small>{% endif %}
       {% if r.error %}<br><small class="bad">{{ r.error }}</small>{% endif %}</td>
-    <td class="actions">{% if r.youtube_id %}<a class="button" href="https://studio.youtube.com/video/{{ r.youtube_id }}/edit" target="_blank" rel="noopener">Mở YouTube Studio</a>{% endif %}
+    <td class="actions">{% if r.youtube_id and r.channel != TIKTOK %}<a class="button" href="https://studio.youtube.com/video/{{ r.youtube_id }}/edit" target="_blank" rel="noopener">Mở YouTube Studio</a>{% endif %}
       {% if r.state in ('QUEUED', 'FAILED') and allowed(user.role, 'reviewer') %}<form method="post" action="/upload/action" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="id" value="{{ r.id }}">
       <button name="action" value="{{ 'cancel' if r.state == 'QUEUED' else 'retry' }}">{{ 'Huỷ' if r.state == 'QUEUED' else 'Thử lại' }}</button></form>{% endif %}</td></tr>{% endfor %}</table>
   {% else %}<p class="muted">Chưa đăng video nào.</p>{% endif %}
 </section>
-<section class="card"><h2>Đã duyệt, chưa đăng ({{ ready|length }})</h2>
+<section class="card"><h2>Đã duyệt, chưa đăng YouTube ({{ ready|length }})</h2>
   <ul>{% for v in ready %}<li><a href="/video?id={{ v.id|urlencode }}#publish">{{ v.title or v.id }}</a></li>{% else %}<li class="muted">Không có.</li>{% endfor %}</ul>
 </section>
 {% endblock %}

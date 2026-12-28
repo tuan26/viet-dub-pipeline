@@ -211,3 +211,21 @@ Mỗi lần quét theo chủ đề dùng 2 lệnh tìm kiếm và khoảng 2 l�
 - Mở dashboard qua tên miền thì cần loại **Web application** và khai báo `https://<tên miền>/youtube/callback`.
 - Hạn mức mặc định là 100 lượt tải lên mỗi ngày cho một dự án (tra ngày 2026-12-26). Hết hạn mức thì worker chờ 6 giờ rồi thử lại.
 - Mã truy cập kênh nằm trong `library/youtube/`. Đừng chia sẻ thư mục đó.
+
+## Gửi clip lên TikTok
+
+Không cần cài gì để dùng cách thủ công: bật TikTok ở trang **Phát hành**, tải clip và chép mô tả ở trang từng video.
+
+Muốn máy tự gửi clip vào hộp thư TikTok:
+
+1. Vào developers.tiktok.com, đăng nhập, tạo ứng dụng (Manage apps → Connect an app), nền tảng **Desktop**.
+2. Thêm hai sản phẩm **Login Kit** và **Content Posting API**, với quyền `user.info.basic` và `video.upload`.
+3. Ở Login Kit, khai báo địa chỉ quay về `http://127.0.0.1:8800/tiktok/callback`.
+4. Đặt hai biến môi trường `TIKTOK_CLIENT_KEY` và `TIKTOK_CLIENT_SECRET` trên máy chạy `vietdub serve`, rồi khởi động lại.
+5. Mở `http://127.0.0.1:8800`, vào **Phát hành → Kết nối TikTok**.
+
+- TikTok phải cấp quyền `video.upload` cho ứng dụng thì mới gửi được. Phần này **chưa được chạy thử với tài khoản TikTok thật**.
+- Clip vào hộp thư dưới dạng nháp; bạn mở ứng dụng TikTok để dán mô tả và đăng. Theo tài liệu TikTok (tra ngày 2026-12-28), ứng dụng
+  chưa kiểm duyệt chỉ đăng thẳng được ở chế độ riêng tư, và ứng dụng dùng cho cá nhân không được duyệt.
+- Mỗi tài khoản có tối đa 5 bản nháp chưa đăng trong 24 giờ. Đủ 5 bản thì worker chờ 6 giờ rồi thử lại.
+- Mã truy cập nằm trong `library/tiktok/`. Đừng chia sẻ thư mục đó.

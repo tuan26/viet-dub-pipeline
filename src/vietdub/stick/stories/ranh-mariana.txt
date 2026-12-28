@@ -97,7 +97,7 @@ Với cư dân nơi đây, đó như một siêu thị rơi từ trên trời. M
 Có một ước tính mới đây làm nhiều người giật mình. Trong toàn bộ đáy biển sâu, con người mới chỉ nhìn tận mắt chưa tới một phần nghìn của một phần trăm.
 Phần còn lại, tới nay chưa có ai từng nhìn thấy.
 == Dưới cả vực thẳm | epic
-@ abyss dim : diver 50 y59 scared ; arrow 50 60 50 92 ; "6.000 m" y12 ; "Hadal" 78 y70 s0.9 +1
+@ abyss dim : diver 40 y74 scared ; arrow 60 30 60 85 ; "6.000 m" y12 ; "Hadal" 78 y70 s0.9 +1
 Bạn chạm tới đáy bùn. Nhưng trước mặt bạn, cái đáy đó nứt ra, thành một khe tối hun hút.
 Đây là vùng hadal, đặt theo tên Hades, thần địa ngục của người Hy Lạp. Mời bạn bước vào.
 @ dark : line 5 45 45 45 s2 ; arrow 10 38 40 38 c=blue ; line 95 45 55 45 s2 ; arrow 52 48 40 85
@@ -115,6 +115,9 @@ Cơ thể nó toàn nước và chất keo, bên trong đẩy ra bằng đúng v
 @ abyss : 🧬 30 y48 s1.0 float ; "TMAO" 60 y35 +1 ; "8.200 m" y12 ; ⛔ 60 y60 s0.8 +1
 Nhưng áp lực còn bóp méo cả các phân tử protein. Để chống lại, cá chứa trong tế bào một chất tên là TMAO.
 Càng xuống sâu càng cần nhiều. Và các nhà khoa học tính rằng, ở khoảng 8.200 tới 8.400 mét, cá sẽ chạm tới giới hạn. Dưới mức đó, không còn con cá nào nữa.
+@ lab : scientist 28 sad ; %slug 62 y52 s0.9 ; ⬆️ 82 y45 s0.8 +1
+Sống giỏi ở dưới này cũng có cái giá của nó. Khi các nhà khoa học kéo một con cá ốc lên mặt nước, cơ thể nó mềm nhão ra, gần như tan chảy trong chậu.
+Nó được thiết kế để sống dưới sức nặng của tám trăm bầu khí quyển. Với nó, chỗ của chúng ta mới là nơi chết người.
 @ abyss : 🇯🇵 25 y30 s0.6 ; %slug 55 y50 s1.0 float ; "8.336 m" y12
 Tới năm 2022, một nhóm nghiên cứu đã quay được một con cá ốc ở độ sâu 8.336 mét, gần Nhật Bản.
 Tới giờ đó vẫn là con cá sâu nhất từng được quay phim. Nó bơi thong thả, như đang đi dạo công viên.
@@ -147,7 +150,7 @@ Dây chạy ra, chạy mãi, hơn tám cây số mới chạm đáy. Họ tưở
 Ngày nay người ta gửi một tiếng ping xuống, rồi bấm giờ chờ tiếng vọng. Ở đây, âm thanh phải mất khoảng 14 giây cho cả chuyến đi và về.
 Các phép đo lệch nhau vài chục mét, nên bạn sẽ thấy nhiều con số khác nhau. Gần mười một nghìn mét là cách nói an toàn.
 == Chạm đáy | mystery
-@ seabed : diver 45 ; "10.935 m" y12 ; "≈" 24 y12 s0.9
+@ seabed : diver 45 ; "≈ 10.935 m" y12
 Và bây giờ, tới lượt bạn. Chân bạn chạm xuống. Gần mười một nghìn mét.
 Lớp bùn mịn như bột, tích tụ từ hàng triệu năm. Không có gió, không có sóng. Chỉ có tiếng thở của bạn.
 @ seabed : diver 40 shock ; 🐘 60 y35 s0.5 drop ; 🐘 70 y30 s0.5 drop ; 🐘 80 y35 s0.5 drop ; "> 1 tấn / cm²" y12
@@ -156,6 +159,10 @@ Nếu bộ đồ thần kỳ của bạn hỏng, bạn sẽ không kịp biết 
 @ seabed : diver 30 ; 🦐 55 s0.4 x5 ; 🦐 80 s0.7 ; 🦠 70 y50 s0.4 float +1
 Nhưng rồi bạn chiếu đèn xuống. Và có thứ gì đó động đậy.
 Bọn giáp xác nhỏ, giống như tôm, bơi thành đàn. Có con dài bằng cả bàn tay. Ngay cả ở đây, sự sống vẫn đang bận rộn.
+@ seabed : 🦠 30 y50 s0.9 float ; 🦠 50 y62 s0.6 float ; 🦠 70 y48 s0.7 float ; 🔬 86 y70 s0.8 +1
+Cả lớp bùn dưới chân bạn cũng đang sống. Trong đó có những vi khuẩn mà nếu đem lên phòng thí nghiệm bình thường thì sẽ không lớn nổi.
+Chúng cần áp lực, giống như ta cần không khí. Người ta phải nuôi chúng trong những ống thép bơm nén.
+Có một điều khá an ủi trong chuyện này: nơi khắc nghiệt nhất với bạn lại là nhà của một ai đó.
 @ seabed : diver 35 sad ; 🛍️ 60 y82 s0.8 float ; "10.927 m" y12 +1
 Và rồi bạn thấy một thứ khác nữa. Nó nhẹ, nó mềm, nó trôi lờ đờ. Không phải sứa.
 Năm 2019, người thợ lặn Victor Vescovo xuống tới đây, và báo rằng ông thấy thứ gì đó do con người làm ra, trông như rác nhựa.
@@ -182,7 +189,7 @@ Hiểu cái khe này nghĩa là có thêm vài phút cảnh báo cho hàng tri�
 @ twilight bubbles : diver 50 y79 up happy ; arrow 80 80 80 25
 Đã tới lúc quay về. Bạn không được đi lên nhanh, vì khí trong máu bạn sẽ sủi bọt, như chai nước ngọt vừa bật nắp.
 Bạn trôi lên qua tầng nửa đêm, qua những đốm sáng, qua đàn mực đang đi săn.
-@ sun bubbles : diver 50 y69 up love ; 🐠 25 y55 s0.6 to40 ; 🐢 78 y60 s0.9 float ; 🐬 70 y30 s0.8 to50
+@ sun bubbles : diver 50 y69 up love ; 🐠 25 y55 s0.6 to40 ; 🐢 78 y60 s0.9 float ; 🐬 80 y30 s0.8 to68
 Rồi có một chút xanh. Rồi xanh hơn. Rồi một chùm nắng.
 Bạn chưa bao giờ nghĩ rằng màu xanh lại có thể đẹp tới vậy.
 @ sea dawn : diver 45 y78 up happy ; 🐦 70 y30 s0.5 to85 ; 🚤 78 y62 s1.0 float

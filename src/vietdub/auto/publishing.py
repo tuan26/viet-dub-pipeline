@@ -5,7 +5,7 @@ import json
 import time
 from pathlib import Path
 
-from .. import languages, shorts, youtube, usage
+from .. import languages, shorts, tiktok, youtube, usage
 from ..models import Segment, TransientError, VietdubError
 from ..rights import CREATED, NEEDS_ATTRIBUTION, check_rights
 from . import options, versions
@@ -13,6 +13,7 @@ from .config import Config
 from .store import Store
 
 LONG = "long"
+TIKTOK = "tiktok"  # the channel of a row that goes to the TikTok inbox
 TEXTS = "texts.json"  # titles, description and tags written by AI, per file
 REMOVED = "REMOVED"  # deleted on YouTube by a person, so never sent again by itself
 WAIT_WHEN_LIMITED = 6 * 3600
@@ -212,6 +213,8 @@ def send(cfg: Config, store: Store, row: dict) -> str:
     stat = file.stat() if file.is_file() else None
     if not stat or (stat.st_mtime, stat.st_size) != (row["file_mtime"], row["file_bytes"]):
         raise VietdubError("File đã được xuất lại sau khi xếp hàng nên không đăng. Hãy duyệt và đăng bản mới.")
+    if row["channel"] == TIKTOK:
+        return tiktok.upload(cfg.library, file, row["session"], lambda s: store.set_upload(row["id"], session=s or None))
     return youtube.upload(cfg.library, row["channel"], file, json.loads(row["body"]), row["session"],
                           lambda s: store.set_upload(row["id"], session=s),
                           lambda sent: store.set_upload(row["id"], sent=sent, locked_at=time.time()))
@@ -224,18 +227,19 @@ def run_next(cfg: Config, store: Store, worker: str, sender=send, log=print, sta
         return False
     started(row)
     vid, what = row["video_id"], "video dài" if row["kind"] == LONG else row["kind"]
+    to_tiktok = row["channel"] == TIKTOK
     log(f"publish: {vid} ({what})")
     free = {"locked_by": None, "locked_at": None}
     try:
         youtube_id = sender(cfg, store, row)
         store.set_upload(row["id"], state="DONE", youtube_id=youtube_id, error=None, session=None, sent=row["file_bytes"], **free)
-        store.log(vid, "publish", "info", f"Đã đăng {what}: https://youtu.be/{youtube_id}")
+        store.log(vid, "publish", "info", f"Đã gửi {what} vào hộp thư TikTok" if to_tiktok else f"Đã đăng {what}: https://youtu.be/{youtube_id}")
     except (KeyboardInterrupt, SystemExit):
         store.set_upload(row["id"], state="QUEUED", **free)
         raise
     except youtube.LimitReached as exc:
         store.set_upload(row["id"], state="QUEUED", error=f"{exc} Sẽ thử lại sau.", next_attempt_at=time.time() + WAIT_WHEN_LIMITED, **free)
-        store.log(vid, "publish", "warning", f"Chờ hạn mức YouTube: {exc}")
+        store.log(vid, "publish", "warning", f"Chờ hạn mức {'TikTok' if to_tiktok else 'YouTube'}: {exc}")
     except Exception as exc:
         detail = str(exc) if isinstance(exc, VietdubError) else f"{type(exc).__name__}: {exc}"
         attempts = row["attempts"] + 1

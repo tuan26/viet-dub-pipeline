@@ -163,6 +163,17 @@ Thay vào đó, họ trả tiền thưởng cho từng con chim. Chỉ trong sá
 @ savanna : line 0 62 100 62 s1 c=grey ; line 0 72 100 72 s1 c=grey ; line 20 58 20 88 s2 ; line 50 58 50 88 s2 ; line 80 58 80 88 s2 ; %emu 35 y40 s0.7 ; farmer 65 happy
 Nhưng thứ thật sự giải quyết vấn đề lại là một thứ nhàm chán nhất trên đời. Một cái hàng rào.
 Hàng rào dài, chắc, đủ cao để emu không qua được. Không ai làm phim về hàng rào, nhưng nó hiệu quả hơn mười nghìn viên đạn.
+@ desert : arrow 10 60 90 60 ; 🐇 25 y82 s0.8 ; 🐇 40 y82 s0.6 ; farmer 72 sad ; "1.800 km" y14
+Thật ra nước Úc đã có kinh nghiệm với hàng rào. Đầu thế kỷ 20, họ dựng một hàng rào chống thỏ dài hơn 1.800 cây số, chạy từ bờ biển phía Nam lên tới tận phía Bắc.
+Để dễ hình dung, nó dài hơn cả quãng đường từ Hà Nội vào Thành phố Hồ Chí Minh.
+Công nhân làm mất nhiều năm, dùng lạc đà để chở cọc và dây thép qua sa mạc.
+@ desert : 🐇 30 y82 s1.0 bob ; 🐇 45 y82 s0.8 bob ; ❓ 60 y35 s0.8 +1 ; farmer 80 sad L
+Và trước khi nó được dựng xong, thỏ đã ở sẵn phía bên kia rồi.
+Nhưng ba mươi năm sau, khi lũ emu kéo tới, cái hàng rào đó lại có một công việc mới. Nó được sửa sang, nâng cấp, và lần này nó đứng vững hơn cả súng máy.
+Có những phát minh chỉ là đang chờ đúng vấn đề của mình.
+@ yellow : %emu 30 y88 s1.4 ; 🥚 65 y68 s0.9 +1
+Ngày nay, emu còn được nuôi trong trang trại ở nhiều nước, để lấy thịt, lấy da, và lấy dầu.
+Trứng của chúng màu xanh lục đậm, nặng hơn nửa ký, trông như một quả bơ khổng lồ. Một quả đủ làm món trứng chiên cho cả nhà.
 @ savanna dusk : scientist 30 think ; %emu 65 s1.4 ; 🌍 85 y35 s0.7 float
 Nhìn lại, có lẽ câu hỏi ngay từ đầu đã sai. Những con chim không đi vào đất của con người.
 Con người đã trồng một bữa tiệc ngay giữa con đường mà chúng vẫn đi suốt hàng nghìn năm.

@@ -175,7 +175,7 @@ def library() -> list[dict]:
         head, _, body = file.read_text(encoding="utf-8").partition("\n==")
         meta = dict(x.split(":", 1) for x in head.splitlines() if ":" in x)
         spoken = sum(len(x.split()) for x in body.splitlines() if x.strip() and x.strip()[0] not in "@=#")
-        rows.append({"key": file.stem, "title": meta.get("title", file.stem).strip(), "about": meta.get("about", "").strip(), "minutes": round(spoken / 205)})
+        rows.append({"key": file.stem, "title": meta.get("title", file.stem).strip(), "about": meta.get("about", "").strip(), "minutes": round(spoken / 172)})
     return rows
 
 
