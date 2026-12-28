@@ -245,6 +245,17 @@ def test_mix_of_loud_background_and_voice_does_not_clip(clip, tmp_path):
     assert peak <= -0.5
 
 
+def test_quiet_sound_is_brought_up(clip, tmp_path):
+    video, _ = clip
+    for name, volume, bed in (("a", "-12dB", None), ("b", "-12dB", 0.1), ("silent", "-90dB", None)):
+        quiet, out = tmp_path / f"{name}.wav", tmp_path / f"{name}.mp4"
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "sine=frequency=700:duration=6", "-af", f"volume={volume}", str(quiet)], check=True)
+        media.mux(video, quiet if bed else None, quiet, out, bed or 1.0)
+        info = subprocess.run(["ffmpeg", "-nostats", "-i", str(out), "-vn", "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr
+        level = float(info.split("I:")[-1].split(" LUFS")[0])
+        assert level < -60 if name == "silent" else -26 < level < -14, (name, level)
+
+
 def test_report_records_picture_length_for_sources_with_longer_audio(tmp_path):
     video = tmp_path / "uneven.mp4"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "testsrc=duration=4:size=160x120:rate=10",
