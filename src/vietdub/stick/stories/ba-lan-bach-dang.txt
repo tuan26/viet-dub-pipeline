@@ -1,0 +1,195 @@
+title: Một dòng sông, ba lần nhấn chìm quân xâm lược: Bạch Đằng 938, 981, 1288
+about: Vì sao cùng một cái bẫy lại hiệu quả sau 350 năm?
+source: Wikipedia: Trận Bạch Đằng (938) | https://vi.wikipedia.org/wiki/Trận_Bạch_Đằng_(938)
+source: Wikipedia: Battle of Bạch Đằng (1288) | https://en.wikipedia.org/wiki/Battle_of_B%E1%BA%A1ch_%C4%90%E1%BA%B1ng_(1288)
+source: Giáo dục Việt Nam: Bãi cọc Cao Quỳ | https://giaoduc.net.vn/van-hoa/bai-coc-cao-quy--chung-tich-cua-hao-kiet-cong-danh-dat-ay-tung-post206118.gd
+source: Tuổi Trẻ: Bãi cọc Cao Quỳ có phải là nơi chống quân Nguyên? | https://tuoitre.vn/bai-coc-cao-quy-co-phai-la-noi-chong-quan-nguyen-20200929213713913.htm
+== Tiếng gỗ gãy | epic
+@ river grey fog : %junk 60 y62 s1.8 to45 ; %junk 85 y56 s1.0 to72 ; general 15 y80 s0.8 point
+Sáng sớm, trên một dòng sông ở miền Bắc Việt Nam. Hàng trăm chiến thuyền đang rút ra biển.
+Chỉ huy đứng ở mũi thuyền, cảm thấy nhẹ nhõm. Chỉ còn vài cây số nữa là thoát.
+@ river storm shake : %junk 50 y60 s2.2 r12 shake ; %stakes 50 y80 s1.5 ; 💥 40 y70 s0.8 +1 ; mongol 75 y60 fall shock
+Rồi có một tiếng rắc. Con thuyền khựng lại, nghiêng hẳn sang một bên.
+Dưới làn nước đang rút xuống, có thứ gì đó nhô lên. Nhọn. Đen. Và nhiều không đếm xuể.
+@ blue : "938" 20 y45 s1.5 ; "981" 50 y45 s1.5 +1 ; "1288" 80 y45 s1.5 +1 ; 🌊 50 y75 s1.2
+Dòng sông này tên là Bạch Đằng. Và điều kỳ lạ nhất không phải là cái bẫy.
+Mà là chuyện này xảy ra không chỉ một lần. Suốt 350 năm, ba đạo quân lớn đã tiến vào đây, và cả ba đều thất bại.
+@ yellow : viet 30 think ; ❓ 55 y40 s1.0 beat ; han 78 L shrug
+Câu hỏi là: vì sao? Một cái bẫy đã nổi tiếng, được ghi trong sách sử của cả hai bên, tại sao lại vẫn có người dính lần nữa?
+Để trả lời, chúng ta phải bắt đầu bằng một vụ phản bội.
+== Con rể đòi nợ | tense
+@ village : "≈ 1.000 năm" y14 ; han 30 guard ; viet 60 dig sad ; viet 78 dig sad c=brown
+Đầu thế kỷ thứ 10, đất Việt đã nằm dưới quyền các triều đại phương Bắc gần một nghìn năm, với vài lần giành lại tự chủ ngắn ngủi.
+Nhưng nhà Đường vừa sụp đổ. Phương Bắc rối loạn. Và ở đây, người Việt bắt đầu tự cai quản lấy mình.
+@ hall : oldman 50 stand c=red ; viet 25 guard ; viet 75 guard L c=brown
+Người đứng đầu là Dương Đình Nghệ, vừa đánh đuổi quân Nam Hán vài năm trước. Ông có nhiều tướng giỏi, và nuôi hàng nghìn con nuôi làm quân.
+Năm 937, một trong những tướng của ông, Kiều Công Tiễn, đã giết ông để giành quyền.
+@ camp : ngo 40 angry ; 📜 58 y45 s0.8 +1 ; viet 75 bow sad L ; 🐎 90
+Tin đó tới tai một người ở Ái Châu, vùng Thanh Hóa ngày nay. Tên ông là Ngô Quyền, 40 tuổi.
+Ông là tướng của Dương Đình Nghệ. Và ông cũng là con rể. Chuyện này vừa là việc nước, vừa là việc nhà.
+@ hall : man 30 scared c=purple hat=hanhelm ; ✉️ 52 y45 s0.7 to80 ; emperor 85 happy L hat=crown
+Kiều Công Tiễn hoảng sợ, và làm một điều mà sử sách sẽ không bao giờ tha thứ. Ông ta gửi thư sang Nam Hán, xin quân cứu viện.
+Vua Nam Hán, Lưu Cung, đọc thư và mỉm cười. Có người đang tự mở cửa mời ông vào.
+@ hall : emperor 35 point hat=crown ; oldman 65 L think c=grey say="Khoan đã..." ; 🌧️ 85 y35 s0.8 +1
+Một cận thần can ngăn: mưa dầm cả tuần rồi, đường biển thì hiểm, Ngô Quyền lại là người mưu trí. Xin bệ hạ đừng vội.
+Vua không nghe. Ông giao đoàn thuyền chiến cho con trai mình, Lưu Hoằng Tháo.
+@ field : ngo 45 walk to65 point ; viet 20 x5 s0.8 walk to40 hold=🔱 ; ❌ 85 y40 s0.9 +1
+Còn Ngô Quyền thì không chờ. Ông kéo quân ra Bắc, và diệt Kiều Công Tiễn trước.
+Khi đoàn thuyền Nam Hán tới nơi để cứu người mời mình, thì người đó đã không còn nữa. Nội ứng mất, họ vẫn tiếp tục tiến vào.
+== Ý tưởng của Ngô Quyền | mystery
+@ river : ngo 25 think ; %junk 70 y58 s1.4 ; "?" 50 y25 s1.4 beat
+Bài toán của ông rất khó. Thuyền địch to, cao, đông. Thủy quân của ông thì nhỏ hơn nhiều.
+Đánh trực diện là thua. Vậy thì phải tìm một đồng minh. Và ông tìm thấy đồng minh đó ở trên trời.
+@ river black : 🌕 70 y25 s1.4 ; 🌊 50 y70 s1.2 float ; arrow 80 80 80 55 ; ngo 22 pointup
+Đó là Mặt Trăng. Mặt Trăng kéo nước biển lên xuống, tạo ra thủy triều.
+Ở vùng cửa sông Bạch Đằng, nước lên và nước xuống có thể chênh nhau tới khoảng ba mét. Bằng một tầng nhà.
+@ blue : %stakes 30 y72 s1.8 ; line 5 45 55 45 s2 c=blue ; "Nước lên" 30 y30 s0.7 ; %stakes 76 y72 s1.8 ; line 60 80 95 80 s2 c=blue +1 ; "Nước xuống" 78 y30 s0.7 +1
+Ý tưởng của ông đơn giản tới mức thiên tài. Đóng những cây cọc lớn xuống lòng sông, đầu bịt sắt.
+Khi nước lên, cọc biến mất. Thuyền đi qua mà không hay biết gì. Khi nước xuống, dòng sông mọc răng.
+@ forest : viet 20 fight hold=🪓 ; viet 40 fight hold=🪓 c=brown ; viet 62 carry hold=🪵 ; viet 80 carry hold=🪵 c=red ; 🌲 92 s1.4
+Nói thì dễ. Hãy thử làm xem. Hàng nghìn người vào rừng, đốn những cây gỗ cứng như lim, có khi to bằng cả vòng tay ôm.
+Rồi vót nhọn, kéo ra sông, và canh lúc nước ròng để cắm xuống bùn.
+@ river : viet 20 y84 fight ; %stakes 45 y82 s1.2 ; viet 70 y84 fight L ; %stakes 88 y82 s1.0 ; ⏳ 50 y25 s0.8
+Ngâm mình trong nước lạnh, giữa bùn ngập tới ngực, mà lại phải làm thật nhanh trước khi nước lên, và thật kín trước khi địch tới.
+Không ai trong số họ được ghi tên vào sử sách. Nhưng trận đánh này đã được thắng từ lúc đó.
+== Trận thứ nhất: 938 | epic
+@ river dawn : %junk 75 y56 s1.5 to55 ; %junk 92 y52 s1.0 to75 ; %junk 60 y50 s0.8 to48 ; "938" y14 s1.3
+Cuối năm 938. Đoàn thuyền Nam Hán tiến vào cửa sông. Hoằng Tháo còn trẻ, tự tin, và rất nóng lòng lập công.
+Nước đang lên. Mặt sông phẳng lặng như gương. Bên dưới, hàng loạt mũi cọc nằm im chờ đợi.
+@ river dawn : viet 20 y82 row shock ; viet 34 y82 row shock ; %raft 27 y84 s2.0 ; %junk 75 y58 s1.7 to50 ; han 78 y48 s0.7 laugh point L
+Rồi một nhóm thuyền nhẹ của quân Việt lao ra. Họ đánh vài đòn, và bỏ chạy.
+Họ chạy rất đạt. Hoằng Tháo nhìn theo, cười lớn, rồi hạ lệnh: đuổi theo!
+@ river : %junk 45 y58 s1.6 to30 ; %stakes 50 y88 s1.2 ; arrow 90 35 90 65 +1 ; 🌕 90 y20 s0.6
+Cả đoàn thuyền lớn vượt qua bãi cọc, tiến sâu vào trong sông.
+Và đúng lúc đó, Mặt Trăng bắt đầu làm phần việc của mình. Nước rút.
+@ river shake : ngo 15 point say="Đánh!" ; viet 32 x4 s0.8 fight hold=🔱 ; %junk 75 y60 s1.8 shake
+Ngô Quyền ra lệnh. Quân mai phục hai bên bờ đổ ra. Tiếng trống, tiếng hô dậy khắp mặt sông.
+Đoàn thuyền Nam Hán quay đầu chạy ra biển, đi theo dòng nước đang chảy xiết. Đi thẳng về phía những cây cọc.
+@ river storm shake : %junk 35 y64 s1.7 r15 shake ; %junk 70 y62 s1.6 r340 shake ; %stakes 35 y84 s1.3 ; %stakes 70 y84 s1.3 ; han 88 y70 fall scared
+Gỗ đâm vào gỗ. Thuyền thủng đáy, thuyền sau đâm vào thuyền trước. Người rơi xuống nước giữa một rừng cọc nhọn.
+Theo sử cũ, quá nửa quân Nam Hán chết đuối. Hoằng Tháo cũng tử trận tại đó.
+@ sea grey : emperor 35 cry kneel hat=crown ; %junk 75 y55 s0.9 to98
+Vua Nam Hán đang đóng quân ở gần biên giới để tiếp ứng. Nghe tin con chết, ông khóc, rồi thu nhặt tàn quân quay về.
+Người ta nói rằng ông không bao giờ nghĩ tới chuyện xuống phương Nam nữa.
+@ castle dawn : ngo 45 up happy hat=crown ; viet 20 happy ; viet 70 happy c=red ; "939" y14 +1 ; "Cổ Loa" 80 y25 s0.8 +1
+Mùa xuân năm 939, Ngô Quyền xưng vương, đóng đô ở Cổ Loa.
+Gần một nghìn năm Bắc thuộc khép lại. Không phải bằng một bản hiệp ước, mà bằng một con nước ròng.
+@ room night : ngo 40 sit sick ; ⏳ 60 y45 s0.9 ; kid 80 sad ; "944" y14
+Nhưng ông chỉ làm vua được khoảng sáu năm thì mất. Sau đó, các tướng lĩnh tranh giành nhau, mỗi người chiếm một vùng.
+Sử gọi đó là loạn mười hai sứ quân. Một đất nước vừa giành được tự do, phải học thêm một bài khó hơn: ở chung với nhau.
+@ field : general 40 fight hold=🗡️ c=green ; viet 60 x4 s0.8 up L ; "968" y14 ; "Đại Cồ Việt" y27 s0.7 +1
+Người dẹp yên được là Đinh Bộ Lĩnh, cậu bé chăn trâu từng lấy bông lau làm cờ để tập trận.
+Năm 968, ông lên ngôi hoàng đế, đặt tên nước là Đại Cồ Việt. Và rồi, tới lượt nhà Tống nhìn xuống phương Nam.
+== Trận thứ hai: 981 | tense
+@ hall : kid 50 sit sad hat=crown ; woman 28 sad c=gold ; general 75 L ; "980" y14
+Bốn mươi năm sau, chuyện cũ gần như lặp lại. Vua Đinh Tiên Hoàng bị sát hại. Người nối ngôi mới sáu tuổi.
+Ở phương Bắc, nhà Tống vừa thống nhất Trung Hoa, và họ nhìn thấy cơ hội.
+@ hall : woman 35 hold=👘 c=gold ; general 65 L kneel ; viet 85 x2 s0.8 up L hold=🔱
+Quân lính nói: vua còn nhỏ quá, ai sẽ biết tới công lao của chúng tôi? Rồi họ tôn viên tướng Lê Hoàn lên ngôi.
+Thái hậu Dương Vân Nga lấy áo long bào khoác lên người ông. Đó là một quyết định mà người ta còn tranh cãi suốt nghìn năm sau. Nhưng quân Tống thì không chờ ai cãi nhau xong.
+@ map : arrow 30 15 45 55 ; arrow 85 40 60 60 +1 ; 🐎 28 y25 s0.6 ; %junk 85 y30 s0.7 +1 ; "981" y12
+Đầu năm 981, quân Tống tiến sang bằng hai đường. Đường bộ qua vùng núi. Đường thủy vào cửa Bạch Đằng.
+Người chỉ huy quan trọng nhất là Hầu Nhân Bảo.
+@ river : general 25 point hat=crown ; viet 45 y84 fight ; %stakes 65 y82 s1.4 ; 📜 88 y35 s0.7 +1
+Theo Đại Việt sử ký toàn thư, Lê Hoàn sai quân đóng cọc ngăn sông, học theo cách của Ngô Quyền.
+Tôi cần nói rõ: chi tiết trận này được ghi rất ngắn, và các sử gia vẫn tranh luận nó diễn ra chính xác ở đâu, như thế nào.
+@ river : %junk 65 y58 s1.7 ; han 65 y44 s0.7 smug ; viet 22 bow ; ✉️ 42 y50 s0.7 to60 +1
+Ban đầu, quân Tống thắng vài trận và chiếm được cửa sông. Lê Hoàn không liều lĩnh.
+Ông sai người gửi thư trá hàng. Hầu Nhân Bảo tin. Ông ta đã quá quen với những người đầu hàng.
+@ river storm : general 25 fight hold=🗡️ hat=crown ; viet 42 fight hold=🔱 ; han 68 fall shock L ; ❌ 85 y35 s0.8 +1
+Và ông ta bị dụ vào chỗ mai phục, rồi bị giết.
+Mất chỉ huy, cánh quân bộ rối loạn và tháo chạy. Vua Tống hạ lệnh lui quân, và xử tội nhiều tướng của mình.
+@ field dawn : general 40 dig hat=crown ; 🐃 58 s1.1 ; viet 80 happy L ; "987" y14 +1
+Lê Hoàn hiểu rằng thắng trận chưa đủ. Ông trả lại tù binh, nối lại quan hệ với nhà Tống, rồi quay về lo chuyện ruộng đồng.
+Sử chép rằng năm 987, chính nhà vua xuống ruộng cày, mở đầu cho lễ tịch điền. Đánh giặc xong thì đi cày. Một phong cách lãnh đạo rất thực tế.
+== Kẻ thù mạnh nhất thế giới | tense
+@ map : mongol 20 y60 s0.8 walk to80 ; 🐎 30 y64 s0.7 to88 ; 🔥 40 y40 s0.6 beat ; 🔥 60 y35 s0.6 beat ; 🔥 78 y45 s0.6 beat ; "1206 →" y12
+Ba trăm năm nữa trôi qua. Và bây giờ, kẻ thù là đội quân đáng sợ nhất mà thế giới từng thấy.
+Quân Mông Cổ. Từ Triều Tiên tới Ba Lan, từ Nga tới Baghdad, các vương quốc lần lượt sụp đổ trước vó ngựa của họ.
+@ blue : "1258" 20 y40 s1.1 ; ❌ 20 y62 s0.8 ; "1285" 50 y40 s1.1 +1 ; ❌ 50 y62 s0.8 +1 ; "1287" 80 y40 s1.1 +1 ; ❓ 80 y62 s0.8 +1
+Họ đã tới Đại Việt lần đầu năm 1258, và phải rút lui. Lần thứ hai, năm 1285, với một đạo quân khổng lồ, và cũng thất bại.
+Hốt Tất Liệt nổi giận. Ông hoãn cả kế hoạch đánh Nhật Bản, để dồn quân cho lần thứ ba.
+@ hall : oldman 50 point c=red say="Nên đánh?" ; oldman 20 up angry c=blue ; oldman 34 up angry c=brown ; oldman 72 up angry c=green ; oldman 86 up angry c=purple
+Trước đó, vua Trần đã làm một việc hiếm thấy. Ông mời các bô lão khắp nước về điện Diên Hồng, và hỏi thẳng: nên hòa hay nên đánh?
+Sử chép rằng tất cả cùng hô một tiếng: đánh! Vạn người cùng nói, như từ một miệng.
+@ camp : general 40 write ; 📜 60 y48 s0.9 ; viet 80 L up ; "Trần Hưng Đạo" y13 s0.9
+Người cầm quân là Hưng Đạo Vương Trần Quốc Tuấn. Cha ông có mối thù lớn với nhà vua, và trước khi mất đã dặn ông phải cướp lấy ngôi.
+Ông từ chối. Khi đất nước lâm nguy, ông đặt mối thù nhà xuống, và cầm lấy quân đội.
+@ camp : general 35 say="Chém đầu thần trước" ; emperor 75 L think hat=crown
+Có lần nhà vua hỏi, có lẽ để thử lòng ông: thế giặc mạnh quá, hay là ta hàng?
+Ông đáp: nếu bệ hạ muốn hàng, xin hãy chém đầu thần trước đã.
+@ camp night : general 35 write ; 🕯️ 50 s0.5 ; viet 72 sit x3 s0.8 L ; "Hịch tướng sĩ" y13 s0.9
+Ông viết một bài hịch cho binh sĩ. Trong đó có những câu mà học sinh Việt Nam nào cũng từng phải học thuộc.
+Ta thường tới bữa quên ăn, nửa đêm vỗ gối, ruột đau như cắt, nước mắt đầm đìa.
+@ camp : viet 25 up angry ; viet 45 up angry c=red ; viet 65 up angry c=brown ; ✊ 85 y45 s0.8 beat ; "Sát Thát" y14 +1
+Người ta kể rằng quân lính đã xăm lên tay mình hai chữ: Sát Thát. Nghĩa là diệt giặc Thát, tức quân Mông Cổ.
+Đã xăm lên tay rồi thì không còn đường đầu hàng nữa.
+@ river : kid 30 fight angry c=red hold=🚩 ; viet 55 x4 s0.9 ; 🍊 15 y45 s0.6 ; "Trần Quốc Toản" y13 s0.8
+Có cả những người còn rất trẻ. Trần Quốc Toản mới mười mấy tuổi, không được vào dự họp vì nhỏ quá, đã tức tới mức bóp nát quả cam trong tay.
+Rồi cậu tự lập một đội quân riêng, may lá cờ thêu sáu chữ, và ra trận năm 1285.
+== Cái dạ dày của đội quân | mystery
+@ castle grey : mongol 30 shock ; mongol 48 angry ; 🍚 70 s0.8 ; ❌ 70 y62 s0.7 +1 ; "Thăng Long" y13 s0.8
+Cuối năm 1287, quân Nguyên lại tới, và chiếm được Thăng Long. Nhưng họ bước vào một kinh thành trống rỗng.
+Không người. Không gạo. Người Việt gọi kế đó là vườn không nhà trống.
+@ sea storm waves : %junk 70 y62 s1.2 r15 shake ; %junk 88 y64 s0.9 r350 shake ; 🍚 70 y85 s0.5 drop ; general 22 y80 s0.9 point c=blue ; "Vân Đồn" y13 s0.8
+Không sao, đoàn thuyền lương thực sắp tới rồi. Trên đó là một lượng gạo khổng lồ.
+Nhưng ở Vân Đồn, tướng Trần Khánh Dư đã chờ sẵn. Ông để đoàn thuyền chiến đi qua, rồi đánh úp vào đoàn thuyền lương phía sau. Gạo chìm xuống đáy biển.
+@ camp hot : mongol 25 sick sit ; mongol 42 sick sit ; mongol 60 sick lie ; 🦟 50 y35 s0.6 shake ; 🥣 85 s0.5
+Đội quân mạnh nhất thế giới giờ đây đang đói. Rồi cái nóng ập tới, rồi muỗi, rồi bệnh dịch.
+Thoát Hoan, con trai Hốt Tất Liệt, quyết định rút lui. Quân bộ theo đường Lạng Sơn. Quân thủy, do Ô Mã Nhi dẫn đầu, theo đường sông Bạch Đằng.
+@ river : general 30 smug ; ❗ 50 y35 s0.8 beat ; 🌕 75 y22 s0.8
+Khi nghe tin đó, tôi đoán Trần Hưng Đạo đã mỉm cười.
+Ông đã đọc sử. Và ông biết giờ con nước.
+== Trận thứ ba: 9 tháng 4 năm 1288 | epic
+@ river night : viet 18 y84 carry hold=🪵 ; viet 36 y84 fight c=brown ; %stakes 55 y84 s1.2 ; viet 74 y84 fight c=red L ; %stakes 90 y84 s1.1
+Suốt tháng 3, trong rừng vang tiếng rìu. Hàng nghìn cây lim, cây táu được đốn hạ.
+Lần này họ làm trên quy mô lớn hơn trước nhiều. Ở các nhánh sông, cọc được đóng thành từng bãi, chừa ra những lối đi mà chỉ người trong cuộc mới biết.
+@ village black : viet 25 say="Bà ơi, triều?" ; granny 60 L point ; 🌕 82 y25 s0.8
+Dân gian kể rằng có một bà bán nước bên bến đò đã chỉ cho Trần Hưng Đạo giờ nước lên, nước xuống, và địa thế của dòng sông.
+Ở Quảng Yên ngày nay vẫn còn miếu thờ bà, gọi là miếu Vua Bà. Dù chuyện có thật tới đâu, thì ý nghĩa của nó vẫn đúng: người dân là người biết dòng sông rõ nhất.
+@ river dawn : %junk 85 y56 s1.5 to62 ; %junk 96 y52 s1.1 to80 ; %junk 70 y50 s0.9 to52 ; mongol 80 y42 s0.6 ; "9/4/1288" y13
+Ngày 9 tháng 4 năm 1288. Đoàn thuyền Nguyên, khoảng 600 chiếc theo một số nguồn, xuôi dòng ra biển.
+Ô Mã Nhi là một thủy tướng dày dạn. Nhưng ông ta đang vội, mệt, và không còn kỵ binh hộ tống trên bờ.
+@ river : viet 18 y82 row shock ; viet 32 y82 row scared ; %raft 25 y84 s2.0 ; %junk 72 y58 s1.7 to45 ; mongol 75 y46 s0.7 point angry L
+Một đội thuyền nhỏ của quân Trần chặn đường, đánh vài hiệp, rồi giả thua, bỏ chạy.
+Bạn thấy quen không? Đúng kịch bản của 350 năm trước. Và nó lại hiệu quả.
+@ river shake : %junk 40 y64 s1.7 r14 shake ; %junk 68 y60 s1.5 r345 shake ; %stakes 40 y86 s1.3 ; %stakes 70 y86 s1.3 ; mongol 88 y70 shock
+Nước rút nhanh. Những chiếc thuyền đi đầu mắc vào cọc. Những chiếc đi sau không dừng kịp.
+Trong phút chốc, cả đoàn thuyền biến thành một bức tường gỗ, chắn ngang chính lối thoát của mình.
+@ river dusk sparks : 🔥 25 y70 s1.2 to45 beat ; 🔥 45 y75 s1.0 to60 beat ; %junk 75 y60 s1.8 shake ; viet 15 y80 up hold=🔥
+Rồi tới lửa. Những chiếc bè chất đầy củi khô và dầu, thả trôi theo dòng nước.
+Từ hai bên bờ, quân mai phục đồng loạt đánh ra. Sử chép rằng nước sông hôm đó đỏ màu máu.
+@ river dusk : mongol 45 kneel sad ; viet 25 guard hold=🔱 ; viet 65 guard L hold=🔱 ; general 85 L ; "400 thuyền" y13 s0.9 +1
+Tới chiều, trận đánh kết thúc. Hàng trăm chiến thuyền bị chiếm. Ô Mã Nhi bị bắt sống.
+Cánh quân bộ của Thoát Hoan cũng bị phục kích suốt dọc đường. Người ta kể rằng có lúc hoàng tử phải trốn trong một ống đồng để thoát thân.
+@ hall : emperor 40 angry hat=furcap ; 🗺️ 65 y48 s1.0 ; ❌ 65 y48 s0.9 +1 ; "1294" 85 y25 +1
+Hốt Tất Liệt đã lên kế hoạch cho lần thứ tư. Nhưng ông mất năm 1294, và người kế vị hủy bỏ nó.
+Đại Việt vẫn còn đó.
+@ castle dawn : oldman 30 happy c=gold ; general 55 happy ; viet 78 up happy x2 ; "Thái bình" y14 s0.9 +1
+Khi trở về kinh thành, nhà vua thấy mấy con ngựa đá ở lăng tổ tiên bị lấm bùn, như thể chính chúng cũng vừa ra trận.
+Ông làm hai câu thơ, đại ý: xã tắc hai phen làm mệt cả ngựa đá, non sông nghìn thuở vững như chậu vàng.
+@ map : 🌏 50 y48 s1.6 float ; ✅ 72 y35 s0.7 +1 ; "1258 · 1285 · 1288" y12 s0.8
+Hãy đặt chuyện này lên bản đồ thế giới. Cùng thế kỷ đó, quân Mông Cổ đã hạ được nhà Kim, nhà Tống, Baghdad, Kiev.
+Rất ít nơi từng đẩy lùi họ. Một nước nhỏ bên bờ biển Đông đã làm việc đó ba lần trong ba mươi năm.
+== Vì sao họ lại dính bẫy | calm
+@ yellow : ❓ 20 y45 s1.0 ; han 42 shrug ; mongol 65 shrug ; "350 năm" y14
+Bây giờ quay lại câu hỏi ban đầu. Vì sao cùng một cái bẫy lại hiệu quả tới lần thứ ba?
+Có mấy lý do, và lý do nào cũng đáng để suy nghĩ.
+@ yellow : "1" 20 y20 ; ⏳ 25 y48 s1.1 ; "2" 50 y20 +1 ; 😤 55 y48 s1.1 +1
+Một: ký ức ngắn hơn ta tưởng. 350 năm là hơn mười thế hệ. Với người Nguyên, đó là chuyện của một triều đại khác, dân tộc khác.
+Hai: sự kiêu ngạo. Người đã thắng quá nhiều sẽ luôn nghĩ rằng kẻ đang bỏ chạy là đang bỏ chạy thật.
+@ yellow : "3" 20 y20 ; 🌕 25 y48 s1.1 ; 🌊 40 y60 s0.9 ; "4" 65 y20 +1 ; viet 62 ; viet 72 c=brown ; granny 83 +1
+Ba: dòng sông không thay đổi. Thủy triều không theo phe nào cả, nhưng nó luôn giúp người chịu tìm hiểu nó.
+Và bốn: hàng nghìn người dân đốn cây, vót cọc, giữ kín bí mật. Một cái bẫy lớn như vậy chỉ cần một người mách lẻo là hỏng.
+@ field : viet 25 dig shock ; %stakes 45 s1.1 ; scientist 68 L happy ; "1953" y14
+Rồi dòng sông đổi dòng, và bồi thành ruộng. Người ta quên mất chỗ đóng cọc. Cho tới những năm 1950, khi dân Quảng Yên đào đất, họ đụng phải những thân gỗ đen.
+Chúng vẫn đứng nghiêng nghiêng dưới bùn, đúng ở vị trí mà tổ tiên đã cắm xuống.
+@ field : farmer 25 dig ; %stakes 50 s1.0 ; scientist 72 think L ; "Cao Quỳ 2019" y14 s0.8 ; ❓ 88 y35 s0.7 float +1
+Năm 2019, ở cánh đồng Cao Quỳ, Hải Phòng, một người nông dân lại phát hiện thêm cọc gỗ, và các nhà khảo cổ tới khai quật.
+Nhiều người tin rằng nó thuộc về trận 1288. Một số nhà nghiên cứu thì cho rằng cần thêm bằng chứng. Khoa học là như thế, và lịch sử thì vẫn còn đang được đào lên.
+@ river dawn : ngo 25 ; general 45 hat=crown c=gold ; general 65 ; viet 85 x2 s0.9 L
+Ba vị tướng, ba thời đại, một dòng sông. Trần Hưng Đạo từng dặn nhà vua trước khi mất: hãy khoan thư sức dân, để làm kế sâu rễ bền gốc. Đó là thượng sách giữ nước.
+Cọc gỗ rồi cũng mục. Còn câu nói đó thì không.
+@ yellow : you 30 say="?" ; ngo 55 ; general 78 L ; 💬 45 y18 s0.7 beat +1
+Theo bạn, trong ba trận Bạch Đằng, trận nào là khó thắng nhất?
+Hãy viết ở phần bình luận. Và lần tới khi đi ngang qua vùng Quảng Yên, hãy thử nhìn xuống mặt nước một chút nhé.

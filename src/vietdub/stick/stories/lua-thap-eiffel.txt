@@ -1,0 +1,210 @@
+title: Người đàn ông bán tháp Eiffel, rồi quay lại bán lần nữa: Victor Lustig
+about: Kẻ lừa đảo lịch lãm nhất thế kỷ 20, từ tháp Eiffel tới Al Capone.
+source: Smithsonian Magazine: The Man Who Sold the Eiffel Tower. Twice. | https://www.smithsonianmag.com/history/man-who-sold-eiffel-tower-twice-180958370/
+source: La tour Eiffel (trang chính thức): Who sold the Eiffel Tower? | https://www.toureiffel.paris/en/news/history-and-culture/who-sold-eiffel-tower
+source: Wikipedia: Victor Lustig | https://en.wikipedia.org/wiki/Victor_Lustig
+== Món hàng 7.000 tấn | mystery
+@ paris : conman 28 smug ; "?" 80 y20 s1.4 beat ; "7.300 t" 50 y92 s0.7 +1
+Bạn có một món hàng cần bán. Nó cao 300 mét, nặng hơn 7.000 tấn, và nằm ngay giữa Paris.
+Chỉ có một vấn đề nhỏ: nó không phải của bạn.
+@ paris : conman 28 happy hold=📜 ; rich 72 L happy hold=💰 ; "1925" y14
+Năm 1925, một người đàn ông ăn mặc lịch sự đã bán được tháp Eiffel. Ông cầm tiền thật, từ một người mua thật.
+Và vài tuần sau, ông quay lại Paris để thử bán nó thêm lần nữa.
+@ dark : conman 50 smug ; 🎭 25 y40 s1.1 float ; 🃏 75 y40 s1.1 float ; "47" y14 +1
+Tên ông là Victor Lustig. Hay ít nhất, đó là một trong khoảng 47 cái tên mà ông từng dùng.
+Hôm nay, bạn sẽ xem ông làm việc. Và hãy tự hỏi ở mỗi bước: nếu là mình, mình có mắc bẫy không?
+@ paper : scientist 30 point ; 📜 60 y48 s1.2 ; ❓ 82 y40 s0.8 float +1
+Một lời cảnh báo trước. Phần lớn những gì ta biết đến từ hồ sơ mật vụ, báo chí thời đó, và lời kể của chính ông.
+Nguồn thứ ba là của một kẻ nói dối chuyên nghiệp. Chỗ nào đáng ngờ, tôi sẽ nói cho bạn biết.
+== Cậu bé giỏi quá mức | happy
+@ village : kid 40 smug hold=🃏 ; man 65 angry L ; "1890" y14
+Ông sinh năm 1890, ở vùng đất ngày nay thuộc Cộng hòa Séc. Có lúc ông kể rằng nhà mình nghèo khó.
+Có lúc ông kể rằng cha mình là quý tộc. Bạn thấy chưa, mới câu đầu tiên mà đã có hai phiên bản.
+@ room : conman 30 say="Bonjour!" hat=none ; 🗣️ 60 y40 s0.9 beat ; "5" 80 y40 s1.6 +1
+Điều chắc chắn là ông rất thông minh. Ông nói được năm thứ tiếng.
+Ông học các trò bài, trò móc túi, trò đánh tráo. Và ông sớm nhận ra rằng móc túi thì phải chạm vào người ta. Còn lừa đảo thì người ta tự đưa ví cho mình.
+@ deck : conman 30 smug ; rich 60 L happy ; rich 78 L laugh
+Sân khấu đầu tiên của ông là những con tàu xuyên Đại Tây Dương, chạy giữa Pháp và New York.
+Hãy nghĩ thử: một đám người giàu có, buồn chán, bị nhốt chung trên một chiếc tàu suốt một tuần. Với ông, đó là một nhà hàng buffet.
+@ deck : conman 35 think ; rich 65 L happy say="..." ; 👂 48 y40 s0.7 beat
+Ông không khoe khoang, không mời chào. Ông chỉ ngồi nghe.
+Ông để người ta kể về tiền bạc, về nỗi lo, về những ước mơ. Ai cũng nghĩ mình vừa gặp được người hiểu mình nhất trên đời.
+@ sea storm : 🚢 50 y60 s1.4 float ; ❌ 50 y30 s0.8 +1 ; "1914" y14
+Rồi Thế chiến thứ nhất nổ ra. Tàu khách ngừng chạy. Nhà hàng buffet đóng cửa.
+Lustig chuyển sang Mỹ. Và ông mang theo một chiếc hộp.
+== Chiếc hộp in tiền | mystery
+@ room : conman 25 point ; %moneybox 50 s1.4 ; rich 78 shock L
+Đây là kiệt tác đầu tiên của ông: chiếc hộp Rumani. Một cái hộp gỗ đẹp, có núm vặn, có bánh răng, có khe để nhét tiền.
+Lustig nói nhỏ, vẻ ngượng ngùng: tôi không nên cho ngài xem cái này.
+@ room : conman 25 hold=💵 ; %moneybox 50 s1.4 shake ; rich 78 love L ; "6 h" y14 +1
+Ông nhét vào một tờ 100 đô thật, vặn núm, rồi bảo: hóa chất cần sáu tiếng.
+Hai người ngồi chờ, uống rượu, tâm sự. Sáu tiếng sau, hai tờ 100 đô, còn ướt, chui ra khỏi hộp.
+@ shop : conman 25 smug ; 💵 50 y50 s0.9 ; ✅ 65 y45 s0.6 +1 ; man 82 happy L c=grey
+Đem ra ngân hàng kiểm tra: thật trăm phần trăm. Tất nhiên rồi, vì cả hai tờ đều là tiền thật.
+Ông đã giấu sẵn chúng bên trong, và chọn hai tờ có số sê-ri gần như giống nhau, rồi sửa đi một chút.
+@ room : rich 30 fight hold=💰 ; %moneybox 55 s1.2 ; conman 80 shrug L sad
+Người khách nài nỉ mua chiếc hộp. Lustig từ chối. Khách trả thêm. Lustig thở dài, từ chối tiếp.
+Rồi cuối cùng ông miễn cưỡng đồng ý, với giá có khi lên tới hàng chục nghìn đô.
+@ blue : %moneybox 30 s1.2 ; 💵 48 y50 s0.6 ; 📄 60 y50 s0.6 +1 ; conman 85 run to97 +1 ; "12 h" y14
+Chỗ thiên tài nằm ở con số sáu tiếng. Hộp vẫn còn nhả ra thêm một hoặc hai tờ thật nữa.
+Nạn nhân ngồi canh, sung sướng, mười hai tiếng. Khi tờ giấy trắng đầu tiên chui ra, Lustig đã ở cách đó mấy trăm cây số.
+@ prison : police 30 angry ; conman 60 smug L ; %moneybox 82 s0.9
+Người ta kể rằng ông còn bán được chiếc hộp cho một cảnh sát trưởng ở Texas. Người này tức giận đuổi theo ông tới tận Chicago.
+Lustig bình tĩnh nói: chắc là ngài vặn sai núm rồi. Rồi ông đền cho ông ta một cọc tiền mặt. Toàn tiền giả.
+@ field : conman 30 point ; 🏚️ 55 s1.2 ; farmer 80 L
+Ông cũng lừa cả ngân hàng. Có lần, ở vùng nông thôn nước Mỹ, ông vào vai một bá tước sa cơ, muốn mua một nông trại bị ngân hàng tịch thu.
+Ông trả bằng trái phiếu, và nhờ ngân hàng đổi thêm một ít ra tiền mặt để làm vốn.
+@ office : conman 30 smug ; ✉️ 48 y50 s0.7 ; ✉️ 58 y50 s0.7 ; rich 80 happy L c=navy
+Người ta kể rằng trên bàn có hai phong bì giống hệt nhau. Một cái đựng tiền, một cái đựng trái phiếu.
+Đôi tay từng luyện bài suốt nhiều năm chỉ cần nửa giây. Khi ngân hàng mở phong bì ra, cả tiền lẫn trái phiếu đều đã ở trên một chuyến tàu.
+@ office : police 25 angry ; conman 50 smug say="Cứ bắt đi!" ; rich 78 sad L c=navy
+Họ bắt được ông. Nhưng ông bình thản nói: các ngài cứ đưa tôi ra tòa. Rồi cả nước sẽ biết là ngân hàng này để mất tiền dễ thế nào.
+Kết quả là họ thả ông ra. Có lời kể nói rằng họ còn đưa thêm cho ông một khoản tiền, vì đã gây phiền phức.
+== Một mẩu tin nhỏ | tense
+@ tavern : conman 35 sit ; 📰 60 y45 s1.2 ; 💡 82 y35 s0.8 +1 beat ; "5/1925" y14
+Tháng 5 năm 1925, Lustig đang ở Paris. Ông ngồi trong quán cà phê, đọc báo.
+Một mẩu tin nói rằng tháp Eiffel đang gỉ sét, chi phí sửa chữa và sơn lại rất tốn kém. Ông đọc lại lần nữa. Rồi ông mỉm cười.
+@ paris : "1889" 20 y15 ; "20 năm" 82 y15 +1 ; man 25 angry c=brown ; woman 38 angry
+Điều bạn cần biết là ngày đó, tòa tháp chưa được yêu như bây giờ. Nó được dựng cho hội chợ năm 1889, và giấy phép ban đầu chỉ có 20 năm.
+Giới văn nghệ sĩ từng ký đơn phản đối, gọi nó là cây cột đèn bi thảm. Nó còn đứng được là nhờ rất hữu ích cho việc phát sóng vô tuyến.
+@ paper : conman 30 write ; 📜 55 y50 s1.0 ; 🏛️ 78 y48 s1.0
+Vậy là câu chuyện tháo dỡ nghe hoàn toàn hợp lý. Đó là quy tắc đầu tiên của một lời nói dối tốt.
+Đừng bịa ra điều người ta không tin. Hãy tìm điều người ta đã gần tin rồi, và đẩy nhẹ một cái.
+@ office : conman 30 smug ; 📜 52 y50 s0.7 x5 ; "Bộ Bưu điện" 65 y18 s0.8
+Ông thuê người làm giả giấy tờ có tiêu đề của chính phủ. Ông tự phong cho mình chức Phó Tổng giám đốc Bộ Bưu điện.
+Rồi ông gửi thư mời khoảng năm, sáu nhà buôn sắt vụn lớn nhất nước Pháp tới họp kín.
+== Cuộc họp ở khách sạn Crillon | tense
+@ hall : conman 25 point ; rich 55 ; rich 68 c=brown ; rich 81 c=navy ; "Crillon" y12 s0.8
+Địa điểm là khách sạn Crillon, một trong những nơi sang trọng nhất Paris. Không ai nghi ngờ một người tiếp khách ở Crillon.
+Rượu ngon, thảm dày, và một quan chức trông mệt mỏi, hơi lo lắng.
+@ hall : conman 25 say="Suỵt!" ; rich 55 shock ; rich 68 shock c=brown ; rich 81 shock c=navy
+Ông hạ giọng: thưa các ngài, vì lý do kinh phí, chính phủ buộc phải tháo tháp Eiffel, và bán nó làm sắt vụn.
+Dân chúng sẽ nổi giận. Vì vậy, đây là bí mật quốc gia. Tôi tin vào sự kín đáo của các ngài.
+@ yellow : 🤫 50 y42 s1.5 beat ; "?" 78 y35 s1.4 +1
+Bạn có thấy ông vừa làm gì không? Bí mật quốc gia nghĩa là không ai được đi hỏi ai cả.
+Chỉ một câu, ông vừa khóa mọi con đường mà nạn nhân có thể dùng để kiểm tra. Nếu có ai yêu cầu bạn giữ bí mật về một món hời, hãy nhớ lại cảnh này.
+@ paris : 🚗 25 s0.9 to40 ; conman 55 point ; rich 70 ; rich 80 c=brown ; rich 90 c=navy
+Rồi ông thuê xe sang, đưa cả nhóm đi tham quan tòa tháp. Ông rút ra một tấm thẻ nhân viên, và họ đi thẳng qua hàng người đang xếp hàng mua vé.
+Ông mời họ nộp giá thầu ngay ngày hôm sau. Nhưng thật ra, ông không hề quan tâm tới giá.
+@ paper : rich 20 ; rich 38 c=brown ; rich 56 c=navy ; rich 76 c=grey sad ; circle 76 y62 s2.0 +1
+Trong lúc họ ngắm tòa tháp, ông ngắm họ. Ông tìm người dễ bị tổn thương nhất.
+Và ông tìm thấy. André Poisson: mới lên Paris, giàu, nhưng luôn cảm thấy giới thượng lưu coi thường mình. Tên họ của ông, tiếng Pháp nghĩa là con cá.
+== Con cá cắn câu | mystery
+@ room : rich 30 think c=grey ; woman 60 think say="Lạ quá..." ; ❓ 82 y35 s0.8 float
+Nhưng vợ của Poisson thấy lạ. Sao phải gấp như vậy? Sao lại họp trong khách sạn, chứ không phải ở bộ?
+Bà ấy đã đúng. Hãy luôn lắng nghe người thứ hai trong phòng, người không thấy tiền trước mắt.
+@ office : conman 35 sit sad ; rich 65 L think c=grey ; 💧 40 y40 s0.4
+Poisson yêu cầu gặp riêng. Đây là lúc một kẻ lừa đảo tồi sẽ cố giải thích thật nhiều.
+Lustig thì làm điều ngược lại. Ông cúi mặt xuống, và thú nhận. Nhưng thú nhận một tội khác.
+@ office : conman 35 sad say="Lương thấp..." ; rich 65 L happy c=grey ; 💡 82 y35 s0.7 beat +1
+Ông than thở: làm quan chức, tôi phải ăn mặc đẹp, tiếp khách sang, mà lương thì chẳng được bao nhiêu.
+Poisson hiểu ra ngay lập tức. À, thì ra ông ta muốn ăn hối lộ!
+@ yellow : ❓ 25 y45 s1.0 ; arrow 34 45 46 45 ; 🤝 58 y45 s1.0 ; arrow 68 45 78 45 +1 ; ✅ 88 y45 s1.0 +1
+Và mọi nghi ngờ biến mất. Vì sao ông ta lén lút? Vì ông ta đòi hối lộ. Vì sao phải gấp? Vì ông ta đòi hối lộ.
+Trong đầu Poisson, chỉ có quan chức thật thì mới tham nhũng như vậy. Lời nói dối vừa được chứng minh bằng một lời nói dối khác.
+@ office : rich 35 happy hold=💰 c=grey ; conman 65 smug L ; "70.000 F" y14 +1
+Thế là Poisson trả cả hai khoản: tiền mua tháp, và tiền hối lộ.
+Các nguồn ghi con số khác nhau. Có nguồn nói 70 nghìn franc. Dù là bao nhiêu, Lustig đã trở thành người duy nhất bị nạn nhân cảm ơn vì đã nhận tiền.
+@ field : 🚂 25 to90 s1.2 ; "Wien" 80 y20 s0.8 +1
+Một tiếng sau, ông đã ở trên tàu hỏa đi Áo, cùng một chiếc va li đầy tiền mặt.
+Mỗi sáng ở Vienna, ông mua báo Pháp, và lật tìm tên mình. Một ngày. Một tuần. Một tháng. Không có gì cả.
+@ room dusk : rich 40 sit cry c=grey ; 🤐 65 y40 s1.0 beat
+Vì sao? Vì Poisson quá xấu hổ. Hãy thử tưởng tượng ông bước vào đồn cảnh sát, và nói: tôi vừa mua tháp Eiffel.
+Ông im lặng. Và đó là thứ mà mọi kẻ lừa đảo đều trông cậy, từ năm 1925 cho tới tận bây giờ.
+@ yellow : 🧠 25 y48 s1.2 ; ❤️ 50 y48 s1.2 beat ; 👛 75 y48 s1.2 ; arrow 33 48 41 48 ; arrow 58 48 66 48 +1
+Hãy dừng lại một chút, vì đây là bài học đáng giá nhất của cả câu chuyện. Poisson không bị lừa vì ngu ngốc.
+Ông bị lừa vì khao khát được thuộc về. Tòa tháp chỉ là đạo cụ. Thứ Lustig thật sự bán cho ông là cảm giác được bước vào vòng tròn của những người quan trọng.
+@ blue : man 20 happy c=green ; 💍 32 y45 s0.6 ; woman 45 happy ; 💼 57 y45 s0.6 ; oldman 72 happy ; 💊 86 y45 s0.6
+Mỗi người đều có một tòa tháp Eiffel của riêng mình. Có người khao khát tình yêu, có người khao khát giàu nhanh, có người khao khát khỏi bệnh.
+Kẻ lừa đảo giỏi không đi tìm người tham lam. Hắn đi tìm xem bạn đang thiếu thứ gì.
+== Lần thứ hai | happy
+@ paris : conman 30 smug up ; rich 60 ; rich 72 c=brown ; rich 84 c=green ; "2" y14 s1.6
+Nếu là bạn, bạn sẽ dừng lại ở đó. Lustig thì không. Ông quay lại Paris.
+Vẫn tòa tháp đó, vẫn kịch bản đó, vẫn lá thư đó. Chỉ đổi nhóm người mua sắt vụn.
+@ hall : rich 30 angry point c=green ; police 60 L ; conman 90 run to98 ; ❗ 48 y30 s0.8 beat
+Nhưng lần này, theo câu chuyện thường được kể, có người đã đi báo cảnh sát.
+Chuyện lên mặt báo, và Lustig kịp bỏ trốn sang Mỹ. Lần bán thứ hai hụt vào phút chót.
+@ paris grey : ❓ 30 y40 s1.1 float ; scientist 70 think L
+Đây là chỗ tôi phải nói thật với bạn. Không có tài liệu gốc nào của cảnh sát Pháp về vụ này được biết rộng rãi.
+Rất nhiều chi tiết đến từ những cuốn sách viết về sau. Có thể chính câu chuyện bán tháp Eiffel cũng đã được đánh bóng thêm. Nghĩa là có khi ông vẫn đang lừa chúng ta.
+== Lừa cả Al Capone | tense
+@ office : gangster 65 sit angry L ; conman 28 smug ; "50.000 $" y14 +1 ; "Chicago" 85 y20 s0.7
+Nạn nhân tiếp theo là người mà không ai dám lừa: Al Capone, trùm băng đảng của Chicago.
+Lustig tới gặp ông ta, xin 50 nghìn đô để đầu tư, và hứa sẽ nhân đôi trong 60 ngày.
+@ bunker : 💰 50 s1.3 ; 🔒 50 y40 s0.8 ; conman 80 walk to95 ; "60" y14 +1
+Rồi ông làm gì với số tiền? Không gì cả. Ông cất nguyên vào két sắt.
+Hai tháng sau, ông quay lại, mặt buồn rười rượi.
+@ office : conman 30 bow sad hold=💰 ; gangster 65 shock L ; ❗ 48 y35 s0.7 beat
+Ông nói: thưa ngài, phi vụ thất bại rồi. Capone đã bắt đầu nổi giận.
+Rồi Lustig đặt lên bàn đúng 50 nghìn đô, đủ từng tờ. Đây là tiền của ngài. Tôi thật sự xin lỗi.
+@ office : gangster 65 happy L hold=💵 ; conman 30 happy ; "5.000 $" y14 +1
+Capone sững sờ. Trong đời ông ta, có lẽ chưa ai tự nguyện trả lại tiền. Ông ta nói: trời ơi, anh là người trung thực!
+Và ông ta rút ra 5.000 đô, đưa cho Lustig để an ủi. Đó chính là số tiền mà Lustig nhắm tới ngay từ đầu.
+@ yellow : bars "Đặt cọc=50,Tiền thưởng=5" ; 🧠 85 y18 s0.7 float
+Ông không lừa tiền của Capone. Ông lừa lấy lòng tin, rồi bán lại lòng tin đó.
+Với một người đa nghi, thứ dụ được họ không phải là món lời lớn. Mà là cảm giác rằng cuối cùng họ cũng gặp được một người thật thà.
+== Mười điều răn | happy
+@ paper : 📜 30 y48 s1.6 ; "1" 55 y25 s0.9 ; 👂 68 y27 s0.6 ; "2" 55 y45 s0.9 ; 🥱 68 y47 s0.6 ; ❌ 68 y47 s0.4 ; "3" 55 y65 s0.9 +1 ; 🤔 68 y67 s0.6 +1
+Người ta vẫn truyền nhau một danh sách gọi là mười điều răn của kẻ lừa đảo, và gán cho ông. Chưa chắc là ông viết, nhưng nó rất giống ông.
+Điều một: hãy là người kiên nhẫn lắng nghe. Điều hai: đừng bao giờ tỏ ra chán. Điều ba: chờ người kia nói quan điểm trước, rồi đồng ý với họ.
+@ paper : "7" 30 y25 s0.9 ; 🤐 45 y27 s0.6 ; "8" 30 y45 s0.9 ; 🎩 45 y47 s0.6 ; "10" 30 y65 s0.9 +1 ; 🍺 45 y67 s0.6 +1 ; ❌ 45 y67 s0.5 +1 ; conman 78 smug L
+Đừng tò mò chuyện riêng, họ sẽ tự kể. Đừng khoe khoang, cứ để sự quan trọng của mình lặng lẽ lộ ra.
+Và luôn gọn gàng, không bao giờ say. Đọc kỹ mà xem: nếu bỏ hai chữ lừa đảo đi, đây là một cuốn sách dạy cách làm người dễ mến.
+@ blue : conman 25 smug ; you 70 think L ; ❓ 48 y35 s0.9 beat
+Đó mới là điều đáng sợ. Kẻ lừa đảo giỏi không có vẻ ngoài gian xảo.
+Họ trông giống hệt người bạn tốt nhất mà bạn mới quen.
+== Kẻ lừa đảo và đồng đô la | tense
+@ bunker : conman 25 point ; man 48 write c=brown ; 💵 72 s0.9 x5 ; "1930+" y14
+Những năm 1930, Lustig bắt tay với một nhà hóa học và một thợ khắc, để in tiền giả.
+Lần này không còn là trò ảo thuật nữa. Đó là hàng nghìn, rồi hàng trăm nghìn đô mỗi tháng.
+@ office : police 30 think c=grey hat=fedora ; 💵 60 y45 s0.8 ; 💵 75 y45 s0.8 ; ❓ 68 y25 s0.7 float
+Tiền giống tới mức nhân viên ngân hàng cũng không phân biệt được. Mật vụ Mỹ bắt đầu lo cho cả nền kinh tế, vốn đang kiệt quệ vì Đại khủng hoảng.
+Họ gọi thứ tiền đó là tiền Lustig.
+@ street night : woman 30 angry phone ; 💔 50 y35 s0.8 beat ; conman 75 happy ; girl 88 love L
+Vậy thứ gì đã đánh bại thiên tài? Không phải một thám tử lừng danh. Theo nhiều lời kể, đó là một người phụ nữ bị phản bội.
+Bạn gái của ông phát hiện ông qua lại với người yêu của kẻ đồng lõa. Bà nhấc điện thoại lên, và gọi cho mật vụ.
+@ street : conman 50 shock up ; police 25 point ; police 78 point L ; 🔑 50 y30 s0.7 +1 ; "10/5/1935" y14
+Tháng 5 năm 1935, ông bị bắt trên đường phố New York. Trong va li chỉ có quần áo đắt tiền.
+Nhưng trong túi ông có một chiếc chìa khóa. Nó mở một tủ đồ ở ga tàu điện ngầm quảng trường Thời Đại, bên trong là 51 nghìn đô tiền giả, cùng bộ bản khắc.
+== Trốn khỏi nơi không thể trốn | epic
+@ prison : conman 40 smug hat=none ; 🛏️ 70 s1.0 ; "1/9/1935" y14
+Ông bị giam ở một nhà tù New York mà người ta vẫn tự hào là không ai trốn được.
+Một ngày trước phiên tòa, ông giả ốm. Rồi ông xé ga trải giường, bện thành dây, cắt lưới cửa sổ, và trèo ra ngoài.
+@ city : conman 50 y45 fight hold=🧽 hat=none ; line 50 0 50 32 ; man 25 pointup ; woman 80 pointup
+Lúc đó là giữa ban ngày. Người đi đường ngẩng lên, thấy có người đang đu dây ngoài tường nhà tù.
+Lustig bình tĩnh rút ra một cái giẻ, và giả vờ lau cửa kính. Từng tầng một. Xuống tới đất, ông cúi chào, rồi chạy mất.
+@ prison : 🛏️ 40 s1.0 ; 📝 65 y48 s1.0 ; police 85 shock L
+Trên giường, ông để lại một mẩu giấy, chép một đoạn trong tiểu thuyết Những người khốn khổ.
+Ngay cả lúc bỏ trốn, ông vẫn muốn được nhớ tới như một nhân vật văn học.
+@ street night : 🚗 25 s1.0 to55 ; 🚓 8 s1.0 to40 ; "28" y14 +1
+Ông tự do được khoảng một tháng. Ở Pittsburgh, mật vụ phát hiện ra ông. Một cuộc rượt đuổi bằng xe hơi, chín dãy phố.
+Hai chiếc xe đâm vào nhau. Ông bước ra, phủi bụi trên áo, và nói: thôi được rồi các anh, tôi đây.
+@ prison : conman 45 sad hat=none c=grey ; "Alcatraz" y14 ; "20" 75 y40 s1.6 +1
+Bản án là 20 năm, ở Alcatraz. Trên cùng hòn đảo đó, có một tù nhân tên là Al Capone.
+Không có ghi chép nào nói rằng ông ta từng nhận ra mình đã bị lừa.
+== Dòng chữ cuối cùng | sad
+@ hospital grey : conman 45 sit sick hat=none c=grey ; doctor 70 L shrug ; "1.192" y14 +1
+Trong tù, ông nộp đơn xin khám bệnh hết lần này tới lần khác, người ta kể là hơn một nghìn đơn. Cai ngục nghĩ rằng ông đang diễn trò.
+Lần cuối cùng, ông không diễn. Năm 1947, ông mất vì viêm phổi, trong một bệnh viện nhà tù ở Missouri.
+@ paper : 📜 45 y48 s1.6 ; ✍️ 68 y60 s0.8 +1
+Người ta kể rằng trên giấy chứng tử, ở ô nghề nghiệp, có người đã ghi: nhân viên bán hàng tập sự.
+Nếu chuyện đó là thật, thì có lẽ đây là câu trung thực nhất, và cũng hài hước nhất, từng được viết về ông.
+@ village grey : scientist 40 think ; 📁 62 s0.9 ; ❌ 78 y45 s0.8 +1
+Sau này, các nhà nghiên cứu tìm về thị trấn nơi ông nói mình sinh ra. Họ lục sổ sách, và không tìm thấy một Victor Lustig nào.
+Cho tới hôm nay, chẳng ai chắc chắn ông thật sự là ai.
+== Vì sao chúng ta vẫn mắc bẫy | calm
+@ city : you 35 phone happy ; 📱 60 y45 s1.0 beat ; "+300%" 80 y25 s0.9 +1
+Bạn nghĩ rằng thời nay chẳng ai mua tháp Eiffel nữa? Hãy mở điện thoại ra.
+Một đồng tiền ảo lạ lãi 300 phần trăm. Một người nước ngoài đẹp trai muốn gửi quà. Một cán bộ nào đó gọi tới, và dặn bạn không được nói với ai.
+@ yellow : "1" 25 y20 ; 🤫 25 y45 s0.9 ; "2" 50 y20 ; ⏰ 50 y45 s0.9 shake ; "3" 75 y20 +1 ; 😳 75 y45 s0.9 +1
+Kịch bản vẫn y hệt một trăm năm trước. Một: phải giữ bí mật. Hai: phải làm ngay.
+Ba: khi phát hiện ra, bạn sẽ quá xấu hổ để kể. Thấy đủ ba dấu hiệu đó, hãy đứng dậy và đi ra ngoài.
+@ yellow : you 25 phone ; woman 70 phone L ; arrow 35 45 60 45 ; ✅ 48 y28 s0.8 +1
+Và cách phòng thủ thì rẻ tới mức buồn cười. Hãy gọi cho một người bạn, và kể to món hời đó lên.
+Nếu bà Poisson được lắng nghe, thì có lẽ hôm nay chẳng ai biết tới Victor Lustig.
+@ room : rich 40 sad c=grey ; you 62 happy L ; 💬 50 y28 s0.8 beat
+Còn nếu bạn từng bị lừa, thì hãy nhớ rằng bạn không ngốc.
+Lustig đã qua mặt cả ngân hàng, cảnh sát trưởng, lẫn ông trùm mafia. Sự im lặng chỉ giúp cho kẻ tiếp theo.
+@ paris dusk : conman 35 smug ; you 65 L say="Bao nhiêu?" ; 💬 50 y20 s0.7 beat +1
+Tháp Eiffel hiện vẫn đứng đó, và theo như tôi biết, vẫn chưa bán.
+Còn bạn, bạn từng gặp cú lừa nào khéo nhất? Hãy kể ở phần bình luận, biết đâu bạn sẽ cứu được một người nào đó đang đọc.

@@ -179,6 +179,15 @@ Trang **Chủ đề**: nhập chủ đề, hoặc để AI gợi ý theo lĩnh v
   trang gốc rồi xác nhận quyền, máy mới tải và lồng tiếng. **Tự tìm chủ đề này mỗi ngày** thêm ba nguồn tìm kiếm chạy mỗi ngày.
 - **Tự tạo video**: AI viết lời dẫn và ghép ảnh.
 
+## Phim người que từ kịch bản có sẵn
+
+Trang **Chủ đề** có danh sách kịch bản viết sẵn, mỗi bài khoảng 15 phút. Bấm **Làm video**: máy đọc lời, vẽ phim người que, thêm nhạc nền
+tự tạo, rồi đi tiếp chuỗi như mọi video khác. Bước tạo phim không gọi AI nên không tốn tiền; dịch sang ngôn ngữ khác và viết tiêu đề thì có.
+Cần `pip install -e '.[stick]'` (đã nằm trong `all`).
+
+Kịch bản là file chữ trong `src/vietdub/stick/stories/`, cách viết ghi ở đầu `src/vietdub/stick/film.py`. Biểu tượng: Twemoji (CC BY 4.0).
+Chữ: Baloo 2 (SIL OFL 1.1). Nguồn tham khảo của từng bài tự được ghi vào mô tả video.
+
 ## Tự tạo video khi hết nguồn
 
 Bật, đặt chủ đề chỉ định và lĩnh vực ở cuối trang **Chủ đề**. Lựa chọn ở đó thay cho phần này trong `pipeline.toml`:

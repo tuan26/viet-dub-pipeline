@@ -655,7 +655,8 @@ def create_app(config_path: Path) -> Starlette:
 
     @guard("viewer")
     async def find(request: Request):
-        return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES)
+        return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES,
+                      stories=creating.stories(db()))
 
     def topic_api(work):
         """A JSON request that may ask the AI or another site."""
@@ -698,6 +699,19 @@ def create_app(config_path: Path) -> Starlette:
         db().log(item.id, "human", "info", "Thêm từ trang Chủ đề", username=request.state.user["username"])
         flash(request, "Đã thêm. Kiểm tra giấy phép ở trang gốc rồi xác nhận quyền để tải và lồng tiếng.")
         return RedirectResponse(f"/video?id={quote(item.id, safe='')}", status_code=303)
+
+    @guard("admin")
+    async def find_story(request: Request):
+        try:
+            vid = creating.add_story(db(), str((await request.form()).get("story", "")))
+            if not vid:
+                raise VietdubError("Có video khác vừa được thêm. Hãy bấm lại.")
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+            return RedirectResponse("/find", status_code=303)
+        db().log(vid, "human", "info", "Làm phim người que từ kịch bản có sẵn", username=request.state.user["username"])
+        flash(request, "Đã thêm. Máy đọc lời, vẽ hình rồi làm các bản đã chọn trong Cài đặt.")
+        return RedirectResponse(f"/video?id={quote(vid, safe='')}", status_code=303)
 
     @guard("admin")
     async def find_watch(request: Request):
@@ -1181,7 +1195,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/review", review), Route("/review/save", review_save, methods=["POST"]),
         Route("/review/preview", review_preview, methods=["POST"]), Route("/media", media),
         Route("/find", find), Route("/find/add", find_add, methods=["POST"]), Route("/find/watch", find_watch, methods=["POST"]),
-        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
+        Route("/find/auto", find_auto, methods=["POST"]), Route("/find/story", find_story, methods=["POST"]), Route("/find/search", topic_api(find_search), methods=["POST"]),
         Route("/find/suggest", topic_api(lambda b: {"topics": topics.suggest(cfg, db(), b.get("field", ""))}), methods=["POST"]),
         Route("/find/keywords", topic_api(lambda b: {"query": topics.keywords(cfg, b.get("topic", ""))}), methods=["POST"]),
         Route("/sources", sources), Route("/source/new", source_new, methods=["GET", "POST"]),

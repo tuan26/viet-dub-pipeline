@@ -17,6 +17,10 @@
   <div class="scroll"><table id="ideas"></table></div></section>
 <div id="results"></div>{% endif %}
 </div>
+<section class="card stack" id="stories"><h2>Phim người que: kịch bản có sẵn</h2>
+  <p class="muted small" style="margin: 0">Lời dẫn đã viết xong nên bước tạo phim không tốn tiền AI. Chỉ tốn khi dịch sang ngôn ngữ khác và viết tiêu đề.</p>
+  <div class="scroll"><table>{% for s in stories %}<tr><td><b>{{ s.title }}</b><br><span class="muted small">{{ s.about }}</span></td><td class="small" style="white-space: nowrap">khoảng {{ s.minutes }} phút</td>
+    <td style="white-space: nowrap">{% if s.video %}<a href="/video?id={{ s.video|urlencode }}">Xem video</a>{% elif admin %}<form method="post" action="/find/story"><input type="hidden" name="csrf" value="{{ csrf }}"><button name="story" value="{{ s.key }}">Làm video</button></form>{% endif %}</td></tr>{% endfor %}</table></div></section>
 <form method="post" action="/find/auto" class="card stack" id="auto"><h2>Tự làm video khi hết nguồn</h2>
   <input type="hidden" name="csrf" value="{{ csrf }}">
   <fieldset class="stack" style="border: 0; padding: 0; margin: 0; min-width: 0" {{ 'disabled' if not admin }}>

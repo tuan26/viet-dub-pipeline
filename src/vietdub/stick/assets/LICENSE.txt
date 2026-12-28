@@ -1,0 +1,4 @@
+emoji/: Twemoji, Copyright Twitter, Inc and other contributors, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),
+https://github.com/jdecked/twemoji. Changed: converted to PNG and outlined.
+Files with a plain word as their name (emu, ship, junk, ...) were drawn for this project.
+Baloo2-Bold.ttf: Baloo 2, Copyright 2019 The Baloo 2 Project Authors (https://github.com/yanone/Baloo2-Variable), SIL Open Font License 1.1.

@@ -1,0 +1,97 @@
+"""Stick-figure films from ready stories."""
+import json
+import wave
+
+import pytest
+
+cv2 = pytest.importorskip("cv2")
+pytest.importorskip("PIL")
+
+from vietdub import media  # noqa: E402
+from test_create import setup  # noqa: E402
+from test_web import client, pytestmark, setup_admin  # noqa: E402,F401
+from vietdub.auto import orchestrator  # noqa: E402
+from vietdub.models import VietdubError  # noqa: E402
+from vietdub.stick import film, figure, scenes  # noqa: E402
+
+
+def quiet(text, stem):
+    out = stem.with_suffix(".wav")
+    with wave.open(str(out), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(16000)
+        w.writeframes(b"\x00\x20\x00\xe0" * 5600)
+    return out
+
+
+STORY = """title: Thử
+source: Nguồn | https://example.org/a
+== Một | tense
+@ street night raining : man 30 scared walk to50 ; 🐀 65 x3 s0.6 ; "1348" y14 ; woman 80 say="Ơ!" +1
+Câu một.
+Câu hai.
+== Hai | happy
+@ blue : bars "A=1,B=2" ; arrow 10 20 30 40
+Câu ba.
+"""
+
+
+@pytest.mark.parametrize("key", [s["key"] for s in film.library()])
+def test_every_story_is_whole(key):
+    story = film.load(key)
+    assert 2400 < story.words < 4500 and story.sources and all("https://" in s for s in story.sources)
+    assert all(1 <= len(s.lines) <= 3 for p in story.parts for s in p["shots"])
+    for p in story.parts:  # a thing cannot wait for a sentence that never comes
+        for s in p["shots"]:
+            assert all(i.get("from", 0) < len(s.lines) for i in s.items), s.lines[0]
+
+
+def test_mistakes_name_the_line():
+    for bad, reason in (("@ nowhere\nx", "bối cảnh"), ("@ blue : dragon 5\nx", "dragon"), ("@ blue : man 5 jumpy\nx", "jumpy"), ("x", "chưa có hình"), ('@ blue : "🐀"\nx', "biểu tượng")):
+        with pytest.raises(VietdubError, match=f"dòng 3.*{reason}"):
+            film.parse(f"title: a\n== b\n{bad}", "k")
+    with pytest.raises(VietdubError):
+        film.load("../secret")
+
+
+def test_every_place_effect_and_person_can_be_drawn():
+    pen = figure.Pen(scenes.paint("blue")[0])
+    for place in scenes.PLACES:
+        frame, ground = scenes.paint(place, "night")
+        assert frame.shape == (1080, 1920, 3) and 700 < ground < 1080
+    for name in scenes.EFFECTS:
+        if name != "shake":
+            scenes.effect(name, frame, 1.3, 2)
+    for i, who in enumerate(figure.PEOPLE):
+        figure.person(pen, 900, 900, 1.0, who, figure.POSES[i % len(figure.POSES)], figure.FACES[i % len(figure.FACES)], i % 2 == 0)
+
+
+def test_film_matches_the_narration(tmp_path, monkeypatch):
+    (tmp_path / "s").mkdir()
+    (tmp_path / "s" / "thu.txt").write_text(STORY, encoding="utf-8")
+    monkeypatch.setattr(film, "STORIES", tmp_path / "s")
+    made = film.build("thu", tmp_path / "out", tmp_path / "f.mp4", quiet, lambda m: None)
+    lines = json.loads((tmp_path / "out/work/segments.json").read_text())
+    assert [x["text"] for x in lines] == ["Câu một.", "Câu hai.", "Câu ba."]
+    assert abs(media.duration(tmp_path / "f.mp4") - lines[-1]["end"]) < 2.5
+    assert "https://example.org/a" in made["credits"] and "Twemoji" in made["credits"]
+    assert [p.name for p in (tmp_path / "out/work/create").glob("*.mp4")] == []
+
+
+def test_button_makes_a_checked_video_without_any_ai(tmp_path, monkeypatch):
+    (tmp_path / "s").mkdir()
+    (tmp_path / "s" / "thu.txt").write_text(STORY, encoding="utf-8")
+    monkeypatch.setattr(film, "STORIES", tmp_path / "s")
+    cfg, store = setup(tmp_path, create_options="")
+    cfg.dubbing["translator"] = "none"
+    c = client(tmp_path)
+    token = setup_admin(c)
+    assert "Làm video" in c.get("/find").text
+    assert "Không có kịch bản" in c.post("/find/story", data={"csrf": token, "story": "../x"}).text and not store.videos()
+    assert "Đã thêm" in c.post("/find/story", data={"csrf": token, "story": "thu"}).text
+    assert "Xem video" in c.get("/find").text
+    orchestrator.run_once(cfg, store, log=lambda m: None)
+    video = store.videos()[0]
+    assert video["state"] in ("QC_PASS", "NEEDS_REVIEW"), video["error"]
+    assert video["title"] == "Thử" and "Twemoji" in video["attribution"] and video["page_url"] == "https://example.org/a"

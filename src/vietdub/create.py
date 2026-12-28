@@ -228,7 +228,7 @@ def collect_pictures(script: dict, folder: Path, get_json: GetJson, download: Ca
 
 
 # --- film
-def lay_out(script: dict, synth: SynthFn, clips: Path) -> tuple[list[Segment], list[tuple[float, float]]]:
+def lay_out(script: dict, synth: SynthFn, clips: Path, rest: float = 0.3) -> tuple[list[Segment], list[tuple[float, float]]]:
     """Read every line aloud and give it a slot a little longer than it takes, because the
     same slots must hold the translations. Returns the lines and each section's span."""
     clips.mkdir(parents=True, exist_ok=True)
@@ -242,7 +242,7 @@ def lay_out(script: dict, synth: SynthFn, clips: Path) -> tuple[list[Segment], l
             raw = ready[0] if ready else synth(text, stem)
             tight = clips / f"{index:05d}_trim.wav"
             media.trim_silence(raw, tight)
-            slot = max(media.duration(tight), 0.5) * 1.12 + 0.3
+            slot = max(media.duration(tight), 0.5) * 1.12 + rest
             lines.append(Segment(index, round(at, 2), round(at + slot - 0.1, 2), text, text))
             at += slot
         at += 0.7

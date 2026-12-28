@@ -1,0 +1,200 @@
+title: Ngày quân đội Úc tuyên chiến với đà điểu, và thua: Chiến tranh Emu 1932
+about: Súng máy, một thiếu tá, và 20.000 con chim không chịu thua.
+source: Wikipedia: Emu War | https://en.wikipedia.org/wiki/Emu_War
+source: Scientific American: The Great Emu War | https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/
+source: National Geographic: The bizarre story of when Australia went to war with emus | https://www.nationalgeographic.com/history/article/australian-emu-war-history
+== Phát súng đầu tiên | epic
+@ wheat dawn : soldier 20 fight hold=🔭 ; %gun 38 s1.1 ; %emu 75 x5 s0.9 ; "2/11/1932" y14
+Ngày 2 tháng 11 năm 1932, ở miền Tây nước Úc. Hai khẩu súng máy đã lên đạn. Mười nghìn viên đạn đã sẵn sàng.
+Vị thiếu tá giơ ống nhòm lên. Quân địch ở phía trước, đông khoảng 20 nghìn, và đang tiến lại gần.
+@ wheat dawn : officer 25 shock ; %emu 65 s2.2 shake ; "?!" 40 y30 s1.2 +1
+Quân địch cao gần hai mét. Chạy nhanh gần 50 cây số một giờ. Không biết sợ.
+Và quân địch có lông.
+@ yellow : soldier 25 guard ; "VS" y35 s1.8 ; %emu 75 s1.6 ; 📜 50 y65 s0.7 +1
+Đây là một chuyện có thật. Một quốc gia hiện đại đã đưa quân đội chính quy, cùng súng máy, đi đánh nhau với những con chim.
+Có ghi chép, có báo chí, có tranh luận ở quốc hội. Và như bạn sắp thấy, những con chim đã thắng.
+== Những người lính về vườn | sad
+@ grey : soldier 25 x3 ; 🚢 65 s1.2 float ; "1918" y14
+Để hiểu vì sao lại ra nông nỗi này, ta phải quay lại năm 1918. Thế chiến thứ nhất vừa kết thúc.
+Hàng trăm nghìn người lính Úc trở về nhà. Chính phủ cần tìm việc gì đó cho họ làm.
+@ desert : officer 25 point happy say="Đất đây!" ; farmer 60 shock ; farmer 74 shock L ; 🌵 90 s0.8
+Ý tưởng nghe rất đẹp: tặng mỗi người một mảnh đất, và biến họ thành nông dân.
+Vấn đề là đất tốt thì người ta đã lấy hết rồi. Còn lại là những vùng khô cằn ở rìa sa mạc, nơi nước mặn hơn cả nước mắt.
+@ wheat hot : farmer 30 dig sad ; woman 48 dig sad ; ☀️ 80 y22 s1.2 spin ; "5.000" y14 +1
+Ở miền Tây nước Úc, khoảng 5.000 cựu binh đã nhận đất. Hầu hết chưa từng trồng thứ gì trong đời.
+Họ phát quang bụi rậm bằng tay, dựng nhà bằng tôn, và học cách trồng lúa mì bằng cách làm sai.
+@ paper : bars "1929=100,1932=40" ; 🌾 85 y20 s0.7
+Rồi năm 1929, cả thế giới rơi vào Đại khủng hoảng. Giá lúa mì lao dốc không phanh.
+Chính phủ kêu gọi: hãy trồng nhiều hơn nữa, chúng tôi sẽ hỗ trợ! Nông dân trồng nhiều hơn. Còn tiền hỗ trợ thì không bao giờ tới.
+@ wheat : farmer 35 sad ; woman 52 sad ; 📄 75 y45 s0.8 ; ❗ 75 y25 s0.6 beat ; "10/1932" y14 +1
+Tới tháng 10 năm 1932, họ nợ ngập đầu, và dọa sẽ không giao lúa nữa.
+Đó là lúc mọi thứ đã tệ hết mức có thể. Và rồi, từ phía chân trời, có bụi bốc lên.
+== Cuộc xâm lăng | tense
+@ savanna hot : %emu 25 x7 s0.7 to55 ; 💨 12 y70 s1.0 ; count 0 20000 "" y14
+Emu là loài chim lớn thứ hai hoặc thứ ba thế giới, tùy cách đo. Mỗi năm sau mùa sinh sản, chúng đi bộ hàng trăm cây số, từ vùng khô hạn ra phía biển để tìm nước.
+Chúng đã làm vậy từ rất lâu, trước cả khi có con người nào ở đó.
+@ wheat : %emu 30 s1.2 bob ; %emu 55 s1.0 bob ; 💧 75 s0.8 ; 🌾 88 s0.9 ; ❤️ 45 y30 s0.7 beat
+Nhưng năm nay, trên đường đi, chúng phát hiện ra một điều tuyệt vời. Có ai đó đã dọn sẵn đất, đào sẵn hồ nước, và trồng một bữa tiệc buffet kéo dài tới tận chân trời.
+Với chúng, đó không phải là cuộc xâm lăng. Đó là một nhà hàng mới mở.
+@ wheat : %emu 40 x6 s0.9 bob ; farmer 85 cry L ; 🥀 20 s0.7
+Hai mươi nghìn con emu tràn vào các cánh đồng. Chúng ăn. Chúng giẫm. Chúng dùng cổ húc đổ cả hàng rào.
+Rồi qua những lỗ hổng đó, một đồng minh nữa tiến vào: thỏ. Hàng nghìn con thỏ.
+@ wheat : farmer 25 fight angry hold=%gun ; %emu 70 s1.2 to95 ; %emu 58 s1.0 to88
+Nông dân tự bắn, nhưng đạn thì đắt, mà chim thì quá đông.
+Và rồi họ nhớ lại những năm tháng trong chiến hào. Họ nhớ có một thứ vũ khí có thể ngăn được cả một đội quân.
+@ office : farmer 20 point ; farmer 34 point c=brown ; officer 70 L think ; %gun 50 y45 s0.9 float +1
+Một nhóm cựu binh đi thẳng tới gặp Bộ trưởng. Không phải Bộ trưởng Nông nghiệp. Mà là Bộ trưởng Quốc phòng, ngài George Pearce.
+Yêu cầu của họ rất ngắn gọn: cho chúng tôi mượn súng máy.
+== Kế hoạch hoàn hảo | happy
+@ office : officer 40 happy up ; 💡 60 y35 s0.8 beat ; 🎯 80 y45 s0.8 +1
+Bất ngờ là ngài Bộ trưởng thấy đây là một ý hay. Lính sẽ có bia tập bắn di động.
+Nông dân sẽ bớt giận. Và chính phủ sẽ trông như đang làm một điều gì đó. Có gì mà sai được chứ?
+@ paper : 📜 25 y48 s1.4 ; soldier 50 ; 🍞 65 y45 s0.6 ; %gun 78 y45 s0.6 ; farmer 90 L
+Ông đặt ra điều kiện. Chỉ quân nhân mới được bắn. Bang sẽ trả tiền vận chuyển.
+Còn nông dân thì lo chỗ ăn, chỗ ngủ, và trả tiền đạn. Đúng vậy, đây có thể là cuộc chiến duy nhất mà nạn nhân phải trả tiền đạn.
+@ field : officer 25 smug ; soldier 45 ; soldier 58 ; %gun 75 s1.1 ; "10.000" 75 y35 s0.8 +1
+Quân viễn chinh gồm có: thiếu tá Meredith, thuộc đơn vị pháo binh. Một trung sĩ. Một xạ thủ.
+Hai khẩu súng máy Lewis, và 10 nghìn viên đạn. Theo kế hoạch, họ còn phải mang về 100 tấm da chim, để lấy lông làm mũ cho kỵ binh.
+@ field : 🎥 25 s1.0 ; reporter 42 happy ; officer 70 smug L ; ⭐ 70 y25 s0.6 beat
+Có cả một người quay phim của hãng Fox Movietone đi theo để ghi lại chiến thắng.
+Khi bạn mang theo người quay phim trước khi thắng, vũ trụ thường sẽ để ý tới bạn.
+@ wheat storm raining : soldier 25 sad ; soldier 40 sad ; %emu 80 x4 s0.6 to98 ; "10/1932" y14
+Chiến dịch dự định bắt đầu vào tháng 10. Ngay lập tức, trời đổ mưa.
+Lũ chim tản ra khắp nơi. Kẻ địch chưa hề thấy một khẩu súng nào, mà đã dẫn trước một không.
+@ paper : %emu 30 s1.8 ; "1,9 m" 30 y15 s0.8 ; "45 kg" 58 y35 s0.9 +1 ; "50 km/h" 58 y55 s0.9 +1 ; "2,7 m" 58 y75 s0.9 +1
+Trước khi trận đánh bắt đầu, hãy xem hồ sơ của đối phương. Cao tới một mét chín. Nặng khoảng 45 ký.
+Chạy 50 cây số một giờ, mỗi bước sải dài gần ba mét. Có thể nhịn ăn nhiều tuần, và bơi được khi cần.
+@ paper : %emu 30 s1.8 ; 👁️ 60 y30 s0.7 ; 🦵 60 y55 s0.8 ; 🧠 82 y40 s0.5 +1 ; "?" 82 y60 s1.2 +1
+Mắt tinh, tai thính. Đôi chân đủ khỏe để đá rách cả hàng rào thép.
+Điểm yếu duy nhất được biết tới: hay tò mò, thích nuốt những thứ lấp lánh như đinh, chìa khóa và nắp chai.
+@ paper : soldier 30 ; 🥾 55 s0.8 ; 🎒 70 s0.9 ; ☀️ 85 y25 s0.8 spin
+Còn quân ta? Ba người. Hành lý nặng. Áo len của quân đội, giữa mùa hè nước Úc.
+Nếu đây là một trận đá gà, thì chắc chẳng ai dám đặt cửa cho quân ta.
+== Trận Campion | epic
+@ wheat dawn : soldier 20 kneel ; %gun 36 s1.0 ; %emu 72 x4 s0.8 ; farmer 8 ; "Campion" y14
+Mồng 2 tháng 11, gần thị trấn Campion. Trinh sát báo có khoảng 50 con. Nhưng chúng đứng ngoài tầm bắn.
+Vậy nên nông dân cố lùa chúng vào ổ phục kích.
+@ wheat : %emu 40 to10 s0.9 ; %emu 52 to30 s0.8 ; %emu 62 to92 s0.9 ; %emu 72 to98 s0.8 ; soldier 25 shock ; ❓ 50 y25 s0.9 beat
+Và ngay lúc đó, đàn emu làm một chuyện mà không ai trong Bộ Quốc phòng ngờ tới. Chúng tách ra.
+Năm chục con chim chia thành những nhóm nhỏ, chạy về mọi hướng. Không thể ngắm bắn. Loạt đạn đầu tiên bay vào không khí.
+@ wheat : soldier 20 fight ; %gun 36 s1.0 shake ; 💥 50 y70 s0.7 ; %emu 75 x3 s0.7 to98 ; "≈ 12" y14 s1.2 +1
+Loạt thứ hai trúng một vài con. Chiều hôm đó, họ gặp một đàn nhỏ khác, và hạ được có lẽ một chục.
+Một chục. Còn lại khoảng 19.988 con.
+@ wheat dusk : officer 30 smug hold=🔭 ; soldier 18 kneel ; %emu 75 x7 s0.8 to55 ; "4/11" y14 ; "1.000" 80 y30 +1
+Hai ngày sau, thiếu tá Meredith đổi chiến thuật. Phục kích gần một con đập, nơi chim phải tới uống nước.
+Và chúng tới. Hơn một nghìn con, đi thẳng về phía họng súng. Đây rồi. Thời khắc quyết định.
+@ wheat dusk : officer 25 say="Bắn!" ; soldier 42 fight ; %gun 56 s1.1 ; ❌ 56 y55 s0.8 +1 ; %emu 80 x3 s0.7 to98
+Meredith chờ tới khi chúng thật gần. Rồi ông hô: bắn!
+Khẩu súng nổ được vài loạt. Rồi nó kẹt đạn.
+@ wheat dusk : %emu 40 x6 s0.9 to5 ; soldier 75 shock L ; officer 88 angry L ; "12" y14 s1.2 +1
+Khi họ sửa xong khẩu súng, cánh đồng đã trống trơn. Mười hai con ngã xuống. Gần một nghìn con khác biến mất trong bụi.
+Tới cuối ngày, người ta không còn thấy con emu nào nữa.
+== Chiến thuật của đối phương | mystery
+@ savanna : %emu 70 s1.8 ; %emu 25 x4 s0.6 bob ; 👑 71 y22 s0.5 +1
+Những ngày sau đó, những người lính bắt đầu nhận ra một chuyện lạ. Mỗi đàn dường như có một con chỉ huy.
+Một con chim to, lông đen, đứng cao gần hai mét, canh gác trong khi những con khác phá lúa. Nó thấy lính từ xa, và báo động cho cả đàn.
+@ office : officer 30 write sad ; %emu 70 y45 s1.0 ; 🎖️ 70 y75 s0.5 +1
+Một nhà điểu học đã nhận xét rất thâm thúy: giấc mơ của các xạ thủ về việc bắn thẳng vào đám emu dày đặc đã sớm tan thành mây khói.
+Bộ chỉ huy emu rõ ràng đã ra lệnh dùng chiến thuật du kích, khiến cho thiết bị quân sự trở nên vô dụng.
+@ paper : officer 25 point ; %emu 60 s1.5 ; %gun 45 y50 s0.7 ; 🛡️ 60 y45 s0.6 +1
+Còn thiếu tá Meredith thì nói với vẻ gần như ngưỡng mộ. Nếu chúng ta có một sư đoàn chở đạn giỏi như những con chim này, chúng ta có thể đối đầu với bất cứ quân đội nào trên thế giới.
+Chúng đứng trước súng máy mà vững như xe tăng.
+@ lab : %emu 30 s1.5 ; 🪶 55 y45 s1.0 float ; 🦴 70 y45 s0.8 ; 🎯 86 y45 s0.8 +1
+Vì sao khó hạ tới vậy? Một con emu nhìn thì to, nhưng phần lớn là lông xù. Thân thật của nó nhỏ hơn bạn tưởng nhiều.
+Đạn xuyên qua lông, hoặc trúng chỗ không hiểm, và nó cứ thế chạy tiếp, với tốc độ của một chiếc xe máy trong phố.
+@ wheat night : soldier 25 sit sad ; soldier 42 sit sad ; 🔥 34 s0.5 beat ; %emu 80 y60 s0.6 ; %emu 90 y60 s0.6 ; 👀 85 y40 s0.4
+Hãy thử hình dung buổi tối hôm đó ở trại lính. Họ từng đối mặt với quân Đức. Họ từng sống sót qua những trận pháo kích.
+Và bây giờ, họ ngồi quanh đống lửa, cố nghĩ xem sẽ viết gì trong thư gửi về cho vợ.
+@ wheat night : soldier 30 write ; 💌 55 y45 s0.8 float ; %emu 78 s1.2 bob
+Em yêu, hôm nay bọn anh lại thua một con chim.
+Không, có lẽ nên bỏ câu đó đi. Em yêu, thời tiết ở đây rất đẹp.
+== Ý tưởng cái xe tải | happy
+@ savanna : 🚚 25 s1.4 ; %gun 25 y55 s0.7 ; 💡 45 y30 s0.7 beat ; officer 65 happy point L
+Meredith nảy ra một ý. Nếu chim chạy nhanh hơn người, vậy thì hãy đặt súng máy lên xe tải!
+Trên giấy, đây là một ý tưởng thiên tài. Kiểu ý tưởng mà bạn nghĩ ra lúc hai giờ sáng.
+@ savanna shake : 🚚 30 s1.3 to55 shake ; %gun 30 y52 s0.6 to55 shake ; %emu 70 s1.1 to96 ; "50 km/h" 80 y25 s0.8 +1
+Chiếc xe lao đi trên đồng cỏ đầy ổ gà. Nó xóc tới mức xạ thủ phải dùng cả hai tay để bám cho khỏi văng ra ngoài.
+Không ai bắn nổi một viên nào. Còn lũ emu thì vượt lên trước.
+@ savanna : 🚚 40 s1.3 r20 ; 💥 58 y70 s0.8 ; 🪵 66 s0.8 ; soldier 80 fall shock ; %emu 15 s1.0
+Người ta kể rằng cuối cùng một con chim bị cuốn vào tay lái, xe lạc hướng, và ủi đổ luôn cả một đoạn hàng rào.
+Hàng rào mà nông dân dựng lên để ngăn emu.
+@ blue : bars "Đạn=2500,Chim=200" ; "8/11" y12
+Tới ngày 8 tháng 11, sau sáu ngày chiến tranh, họ đã bắn 2.500 viên đạn. Số chim hạ được thì không ai chắc: có người nói 50, có người nói vài trăm.
+Báo cáo chính thức ghi thêm một dòng rất trang trọng: quân ta không có thương vong.
+@ savanna night : %emu 30 s1.2 ; %emu 50 s1.4 ; %emu 70 s1.2 ; "?" 50 y20 s1.2 beat
+Giờ thử nhìn từ phía bên kia. Bạn là một con emu. Bạn đang ăn tối. Bỗng có tiếng nổ to ở đằng xa.
+Bạn chạy khoảng hai phút, vì chạy rất vui. Rồi bạn dừng lại, quên mất vì sao mình chạy, và quay lại ăn tiếp.
+@ savanna night : %emu 35 s1.3 bob ; 🌾 52 s0.8 ; 🌾 62 s0.8 ; soldier 88 lie sad s0.8
+Đó là lý do vì sao chiến tranh tâm lý không có tác dụng. Muốn dọa được ai, thì trước tiên họ phải hiểu là mình đang bị dọa.
+Còn những người lính thì hiểu quá rõ, nên họ mất ngủ thay cho cả hai bên.
+== Cả nước cười | happy
+@ court : judge 50 y55 s0.8 ; man 20 laugh point c=navy ; man 80 laugh L c=brown ; 🏅 50 y25 s0.7 +1
+Tin tức về tới thủ đô. Ở quốc hội, có nghị sĩ hỏi: liệu có phải trao huy chương cho cuộc chiến này không?
+Một người khác đáp ngay: nếu có huy chương, thì phải trao cho mấy con emu, vì tới giờ chúng thắng mọi hiệp.
+@ office : officer 40 bow sad ; 📰 65 y40 s1.0 float ; 📰 82 y50 s0.8 float
+Bị cả nước chế giễu, Bộ trưởng Pearce ra lệnh rút quân. Báo chí gọi ông là Bộ trưởng Bộ Chiến tranh Emu.
+Lũ chim nghe tin, nếu chúng biết đọc báo, chắc hẳn đã ăn mừng ngay trên cánh đồng.
+@ wheat : %emu 30 x5 s0.9 bob ; %emu 70 s1.1 bob ; farmer 90 cry L
+Rồi thời tiết nóng lên, hạn hán kéo dài, và chim kéo về còn đông hơn trước.
+Nông dân gọi điện, viết thư, năn nỉ. Tới giữa tháng 11, chính phủ đành phải tuyên chiến lần thứ hai.
+== Hiệp hai | tense
+@ wheat hot : officer 25 angry point ; soldier 42 fight ; %gun 56 s1.0 ; %emu 80 x3 s0.7 ; "13/11" y14
+Ngày 13 tháng 11, Meredith quay lại. Lần này ông đã có kinh nghiệm. Ông không còn coi thường đối thủ nữa.
+Hai ngày đầu, họ hạ được khoảng 40 con. Rồi con số tăng dần, có tuần khoảng một trăm con.
+@ blue : count 0 9860 "đạn" y20 ; %emu 30 s1.0 ; "986" 70 y55 s1.5 +1
+Tới ngày 10 tháng 12, ông được gọi về và nộp báo cáo. 9.860 viên đạn. 986 con chim.
+Bạn có để ý không? Đúng chính xác mười viên cho mỗi con. Đẹp như trong mơ. Đẹp tới mức nhiều người không tin nổi.
+@ blue : officer 30 smug ; "+ 2.500" 65 y35 s1.2 ; ❓ 85 y55 s0.9 float +1
+Ông còn nói thêm rằng có đúng 2.500 con nữa đã bị thương rồi chết sau đó.
+Ai đã đi đếm, và đếm bằng cách nào, thì không thấy ghi trong báo cáo.
+@ wheat : bars "Emu=20000,Bị hạ=986" ; %emu 88 y20 s0.6 bob
+Kể cả khi tin toàn bộ con số đó, thì vẫn còn khoảng mười chín nghìn con ngoài kia.
+Quân đội rút về. Lúa vẫn bị ăn. Lịch sử ghi nhận: bên thắng cuộc là loài chim không biết bay.
+@ paper : 📰 30 y48 s1.4 ; "London" 30 y20 s0.8 ; man 65 shock c=navy ; woman 80 angry
+Tin tức lan tới tận nước Anh. Một số người yêu động vật ở London phản đối kịch liệt. Họ gọi đây là một cuộc thảm sát loài chim quý hiếm.
+Nông dân Úc đọc báo, nhìn ra cánh đồng có hai mươi nghìn con chim quý hiếm, rồi thở dài.
+@ office : officer 35 point say="Zulu!" ; reporter 70 write L
+Nhiều năm sau, Meredith vẫn giữ sự kính trọng với kẻ thù cũ. Ông từng so sánh sức chịu đựng của chúng với những chiến binh dũng cảm nhất mà quân Anh từng gặp.
+Không phải vị tướng nào cũng nói về người đánh bại mình một cách đàng hoàng như vậy.
+== Vậy cái gì mới hiệu quả | calm
+@ wheat : farmer 25 hold=%gun ; 💰 50 y50 s0.8 ; man 75 happy c=brown L ; "1934" y14 ; "57.034" y28 s0.8 +1
+Những năm sau, nông dân xin quân đội quay lại ba lần nữa: 1934, 1943, 1948. Cả ba lần, chính phủ đều nói: không, cảm ơn.
+Thay vào đó, họ trả tiền thưởng cho từng con chim. Chỉ trong sáu tháng của năm 1934, có hơn 57 nghìn con được đem đi lĩnh thưởng.
+@ savanna : line 0 62 100 62 s1 c=grey ; line 0 72 100 72 s1 c=grey ; line 20 58 20 88 s2 ; line 50 58 50 88 s2 ; line 80 58 80 88 s2 ; %emu 35 y40 s0.7 ; farmer 65 happy
+Nhưng thứ thật sự giải quyết vấn đề lại là một thứ nhàm chán nhất trên đời. Một cái hàng rào.
+Hàng rào dài, chắc, đủ cao để emu không qua được. Không ai làm phim về hàng rào, nhưng nó hiệu quả hơn mười nghìn viên đạn.
+@ savanna dusk : scientist 30 think ; %emu 65 s1.4 ; 🌍 85 y35 s0.7 float
+Nhìn lại, có lẽ câu hỏi ngay từ đầu đã sai. Những con chim không đi vào đất của con người.
+Con người đã trồng một bữa tiệc ngay giữa con đường mà chúng vẫn đi suốt hàng nghìn năm.
+== Những lần con người thua | happy
+@ yellow : 🐦 30 y50 s1.0 ; ❌ 30 y50 s0.7 ; 🦗 65 y50 s0.9 x4 +1 ; "1958" y14
+Và đừng nghĩ chỉ có nước Úc. Năm 1958, Trung Quốc phát động cả nước đi diệt chim sẻ, vì cho rằng chúng ăn mất thóc.
+Họ gần như thành công. Rồi họ phát hiện ra chim sẻ còn ăn cả châu chấu. Không còn chim, châu chấu bùng nổ, góp phần vào một nạn đói khủng khiếp.
+@ yellow : 🐸 45 s1.3 bob ; "1935" y14 ; 🐸 25 s0.6 +1 ; 🐸 65 s0.7 +1 ; 🐸 80 s0.6 +1
+Chính nước Úc, ba năm sau Chiến tranh Emu, lại nhập về khoảng một trăm con cóc mía để ăn bọ phá mía.
+Bọ ở trên ngọn cây. Cóc thì không biết trèo. Ngày nay, nước Úc có khoảng 200 triệu con cóc, và chúng có độc.
+@ yellow : 🐇 35 s1.0 bob ; "24" 35 y30 s1.2 ; 🐇 70 s0.7 x7 +1 ; "10 tỷ" 70 y30 s1.2 +1
+Còn thỏ? Năm 1859, một người đàn ông thả khoảng 24 con thỏ ra trang trại, để đi săn cho vui.
+Vài chục năm sau, người ta ước tính nước Úc có tới 10 tỷ con. Có vẻ như nước Úc có một lịch sử rất đặc biệt với động vật.
+@ yellow : 🐐 30 s1.2 ; 🏝️ 65 s1.4 ; "Galápagos" y14 s0.9 ; 🚁 75 y35 s0.8 to40 +1
+Thỉnh thoảng con người cũng thắng, nhưng phải trả giá đắt. Ở quần đảo Galápagos, dê hoang ăn trụi cây cỏ của loài rùa khổng lồ.
+Người ta phải dùng cả trực thăng, mất nhiều năm và hàng triệu đô, mới dọn sạch được chúng.
+@ yellow : 🐐 45 s1.3 ; 📡 45 y40 s0.6 ; 🐐 70 s0.8 x3 +1
+Mánh hay nhất là gắn thiết bị định vị lên một con dê, rồi thả nó đi. Dê vốn thích có bạn, nên nó sẽ dẫn người ta tới những con còn trốn.
+Họ gọi nó là con dê phản bội. Còn với emu thì tới giờ, chưa có con nào chịu phản bội cả.
+== Người chiến thắng | calm
+@ savanna dawn : %emu 40 s1.5 ; %emu 60 s0.6 ; %emu 68 s0.6 ; %emu 76 s0.6 ; ❤️ 55 y40 s0.6 beat
+Còn emu thì sao? Chúng sống khỏe. Ngày nay có hơn 600 nghìn con trên khắp nước Úc.
+Và đây là chi tiết dễ thương nhất: chính con bố là người ấp trứng, gần hai tháng, hầu như không ăn, không uống. Rồi nó nuôi đàn con một mình.
+@ blue : %emu 35 s1.5 ; 🦘 65 s1.5 ; 🛡️ 50 y48 s1.1 ; 🇦🇺 50 y18 s0.7
+Chúng còn được in trên quốc huy của nước Úc, đứng cạnh con kangaroo.
+Người ta hay nói rằng hai con vật này được chọn vì chúng hầu như không đi lùi, tượng trưng cho một đất nước chỉ tiến về phía trước. Thiếu tá Meredith chắc sẽ đồng ý với phần đó.
+@ wheat dusk : soldier 25 bow sad ; farmer 45 bow sad ; %emu 80 s1.0
+Câu chuyện này buồn cười, và ta cứ cười đi. Nhưng cũng nên nhớ tới những người ở giữa.
+Những cựu binh đã sống sót qua chiến hào châu Âu, được hứa hẹn một cuộc đời mới, rồi bị bỏ lại với đất khô, nợ nần, và hai khẩu súng máy.
+@ yellow : you 25 think ; 🔨 50 y48 s1.1 ; 🪰 75 y42 s0.8 shake
+Bài học là gì? Có lẽ là thế này. Khi bạn có một khẩu súng máy, mọi vấn đề trông đều giống như một cuộc chiến.
+Nhưng đôi khi, bạn chỉ cần một cái hàng rào.
+@ yellow : you 25 say="Phe nào?" ; %emu 70 s1.5 bob ; 💬 50 y20 s0.8 beat +1
+Nếu được chọn phe trong Chiến tranh Emu, bạn sẽ đứng về phía nào?
+Hãy viết ở phần bình luận. Riêng tôi, tôi luôn chọn phe đang thắng, và phe đó có lông.

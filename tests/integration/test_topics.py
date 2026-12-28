@@ -56,7 +56,7 @@ def test_ideas_and_search(tmp_path, world, monkeypatch):  # noqa: F811
     other = client(tmp_path)
     theirs = login(other, "rev")
     assert "AI gợi ý" in other.get("/find").text
-    for url in ("/find/add", "/find/watch", "/find/auto"):
+    for url in ("/find/add", "/find/watch", "/find/story", "/find/auto"):
         assert other.post(url, data={"csrf": theirs}).status_code == 403
 
     assert flow.stages(cfg, store)[0]["mode"] == "off"
