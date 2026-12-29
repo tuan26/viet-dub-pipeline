@@ -13,7 +13,7 @@ from vietdub.auto import dashboard, orchestrator
 from vietdub.auto.orchestrator import Steps
 from vietdub.auto.store import Store
 from vietdub.ingest.catalog import Item
-from vietdub.models import TransientError, VietdubError
+from vietdub.models import TransientError, VietdubError, VoiceBusy
 
 BACKENDS = ["sqlite"] + (["postgres"] if os.environ.get("VIETDUB_TEST_PG") else [])
 
@@ -162,6 +162,19 @@ def test_transient_failure_is_retried_then_gives_up(store, tmp_path):
     orchestrator.run_once(cfg, store, steps=steps, log=lambda m: None)
     row = store.get("a:1")
     assert row["state"] == "FAILED" and row["attempts"] == 2 and "mạng rớt" in row["error"]
+
+
+def test_busy_voice_service_is_waited_for_and_never_gives_up(store, tmp_path):
+    def busy(cfg, s, v):
+        raise VoiceBusy("máy chủ giọng đọc không trả lời")
+
+    cfg, steps = make(tmp_path, store, [Item("a:1", "mine", "One", "u", "owned")], download=busy)
+    for _ in range(4):  # more often than max_attempts
+        store.sql("UPDATE videos SET next_attempt_at = 0")
+        orchestrator.run_once(cfg, store, steps=steps, log=lambda m: None)
+        row = store.get("a:1")
+        assert row["state"] == "APPROVED" and row["attempts"] == 0 and row["next_attempt_at"] > time.time() + 600
+    assert "Tự thử lại sau 15 phút" in row["error"]
 
 
 def test_permanent_failure_stops_at_once_and_crash_counts_as_retry(store, tmp_path):
