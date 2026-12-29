@@ -1,0 +1,201 @@
+title: Apollo 13: nổ tung cách Trái Đất 320.000 km, và ba người trở về nhờ băng keo
+about: Bốn ngày trong con tàu lạnh như tủ lạnh, với ít điện hơn một cái ấm đun nước.
+source: NASA: Detailed Chronology of the Apollo 13 Accident | https://www.nasa.gov/history/detailed-chronology-of-events-surrounding-the-apollo-13-accident/
+source: NASA: Apollo 13 Mission Details | https://www.nasa.gov/history/apollo-13-mission-details/
+source: NASA SP-350: Houston, We've Had a Problem | https://www.nasa.gov/wp-content/uploads/static/history/SP-350/ch-13-3.html
+source: NASA: Apollo 13 Review Board Report | https://www.nasa.gov/history/50-years-ago-apollo-13-review-board-report
+source: NASA: Apollo 13 Flight Journal | https://www.nasa.gov/history/afj/ap13fj/30postflight.html
+tags: Apollo 13, NASA, phi hành gia, không gian, sinh tồn, Mặt Trăng
+short: 59-66 | Hộp vuông / nhét vào lỗ tròn | Bài toán hộp vuông lỗ tròn đã cứu ba phi hành gia
+short: 89-96 | Cả thế giới nín thở / 4 phút im lặng | Apollo 13: bốn phút im lặng dài nhất lịch sử NASA
+short: 103-108 | Hóa đơn cứu hộ / 312.421 đô la | Hóa đơn kéo xe đắt nhất vũ trụ của Apollo 13
+== Tiếng nổ | tense
+@ space stars : %csm 45 y48 s2.2 float ; 🌍 12 y25 s0.5 ; 🌙 88 y30 s0.9 ; "13/4/1970" y88 s0.9
+Ba người đàn ông đang ở nơi gần như không ai từng tới: cách nhà ba trăm hai mươi nghìn cây số, giữa khoảng không đen đặc.
+Họ vừa quay xong một buổi truyền hình trực tiếp. Không kênh nào chiếu cả. Khán giả thấy đi lên Mặt Trăng đã chán rồi.
+@ space stars shake : %csm 45 y48 s2.2 shake ; 💥 66 y45 s1.4 beat ; "BÙM" 66 y20 s1.6
+Chín phút sau, con tàu rung lên bần bật.
+Và một người nói vào micro câu nói mà cả thế giới sẽ nhớ sai: Houston, chúng tôi vừa gặp một vấn đề.
+@ dark : ⚡ 22 y45 s1.2 ; ❌ 22 y45 s0.8 +1 ; 💨 50 y45 s1.2 ; ❌ 50 y45 s0.8 +1 ; 💧 78 y45 s1.2 ; ❌ 78 y45 s0.8 +1
+Vấn đề đó nghĩa là: sắp hết điện, sắp hết dưỡng khí, sắp hết nước.
+Còn đường về nhà thì mất bốn ngày. Đây là câu chuyện về cách người ta về nhà khi chẳng còn gì cả.
+== Chuyến bay số 13 | happy
+@ paper : astronaut 22 happy ; astronaut 45 happy ; astronaut 68 happy ; "Lovell" 22 y86 s0.8 ; "Swigert" 45 y86 s0.8 ; "Haise" 68 y86 s0.8
+Làm quen nhé. Jim Lovell, chỉ huy, người từng bay nhiều nhất thế giới lúc đó. Fred Haise, lái tàu đổ bộ. Và Jack Swigert, lái tàu mẹ.
+Swigert mới được gọi vào đội ba ngày trước khi phóng.
+@ hospital : astronaut 30 sad ; doctor 60 L point ; 🦠 82 y40 s0.9 spin
+Người đáng ra ngồi ghế đó là Ken Mattingly. Nhưng anh đã tiếp xúc với một người bị sởi Đức, và bác sĩ không cho bay.
+Anh rất buồn. Anh không hề bị sởi, cả lúc đó lẫn về sau. Nhớ tên anh nhé, vì anh sẽ quay lại đúng lúc cần nhất.
+@ field clear : 🚀 60 y45 s2.0 rise ; "13:13" y14 ; you 18 up happy
+Tàu Apollo 13 phóng lúc 13 giờ 13 phút, giờ Houston. Người mê tín đã đủ lý do để lo.
+Hai ngày đầu trơn tru tới mức người trực dưới đất nói với phi hành đoàn: bọn tôi chán tới phát khóc đây.
+@ space stars : astronaut 30 y82 shock hold=🧾 ; %csm 72 y42 s1.6 float ; 😄 52 y30 s0.8 +1
+Swigert còn sực nhớ ra mình quên nộp tờ khai thuế, và hỏi xem có xin gia hạn được không. Cả phòng điều khiển cười ầm lên.
+Người ta bảo anh yên tâm: ở ngoài lãnh thổ nước Mỹ thì được gia hạn. Mà anh thì đang ở rất ngoài lãnh thổ.
+== Một cái bình bị rơi | mystery
+@ lab : scientist 25 scared ; 🛢️ 55 y60 s1.2 drop ; "5 cm" 78 y35 s1.4 +1
+Để hiểu vụ nổ, phải tua ngược lại gần hai năm. Trong nhà máy, một bình chứa ô xy lỏng bị rơi.
+Chỉ rơi khoảng năm phân. Kiểm tra bên ngoài thấy không sao. Người ta lắp nó vào Apollo 13.
+@ lab : scientist 25 think ; 🛢️ 55 y60 s1.2 ; 🔥 55 y80 s0.7 beat ; "28 V" 82 y35 ; "65 V" 82 y55 s1.3 +1
+Khi thử nghiệm, bình không xả hết ô xy ra được. Họ quyết định bật máy sưởi bên trong cho nó bay hơi, suốt tám tiếng.
+Cái công tắc nhiệt làm cho điện 28 vôn. Bệ phóng thì cấp 65 vôn. Công tắc bị hàn dính, không ngắt nữa.
+@ red : 🛢️ 35 y50 s1.6 shake ; 🌡️ 60 y45 s1.6 ; "> 500°C" 80 y40 s1.3 +1
+Nhiệt độ bên trong vọt lên hàng trăm độ, làm cháy lớp vỏ dây điện. Đồng hồ thì chỉ đo được tới một mức nhất định, nên không ai thấy gì lạ.
+Từ lúc đó, trong bụng con tàu có một quả bom. Nó đợi ai đó bật quạt.
+@ space stars : %csm 45 y48 s2.0 float ; astronaut 85 y75 s0.7 point L ; ⚡ 60 y46 s0.8 beat +1
+Hai ngày rưỡi sau khi phóng, Houston nhờ Swigert một việc vặt: khuấy bình ô xy lên giúp.
+Anh gạt công tắc. Dây trần chạm nhau.
+== Căn phòng ở Houston | epic
+@ office night : man 20 think c=white ; man 38 write c=white ; man 56 phone c=white ; man 78 point c=white L ; "Gene Kranz" y14
+Để biết ai đang giữ sợi dây, ta phải vào căn phòng đó. Mấy chục người ngồi trước màn hình, phần lớn mới hai mươi mấy tuổi. Mỗi người chỉ phụ trách một thứ: người lo điện, người lo khí thở, người lo đường bay.
+Chỉ huy ca là Gene Kranz, 36 tuổi, tóc cắt ngắn, mặc áo gi lê trắng do vợ may.
+@ paper : "Hỏng gì?" 28 y35 s1.2 ; ❌ 28 y35 s0.9 +1 ; "Còn gì?" 70 y35 s1.6 +1
+Khi mọi đồng hồ cùng lúc báo động, cả phòng bắt đầu đoán già đoán non. Kranz cắt ngang: bình tĩnh nào, hãy giải quyết vấn đề, đừng làm nó tệ thêm bằng cách đoán mò.
+Rồi ông đổi câu hỏi. Đừng nói cho tôi biết cái gì đã hỏng. Nói cho tôi biết trên tàu còn cái gì chạy được.
+@ office : man 25 write c=white x3 s0.8 ; ☕ 65 y60 s0.8 x3 ; "Không ai về nhà" y14 +1
+Từ lúc đó, người của các ca trực khác kéo tới, dù không ai gọi. Nhà máy làm tàu mở đèn suốt đêm. Các trường đại học gọi điện tới hỏi có cần tính giúp gì không.
+Không ai về nhà. Họ ngủ dưới gầm bàn, mỗi lần vài chục phút, rồi dậy tính tiếp.
+@ map : 🇺🇸 20 y40 s0.7 ; 🇬🇧 45 y32 s0.7 ; 🇫🇷 50 y48 s0.7 ; 🇷🇺 68 y30 s0.7 +1 ; 🇯🇵 86 y45 s0.7 ; "Cùng cầu nguyện" y86 +1
+Còn thế giới, hôm trước vừa chê là chán, giờ dán mắt vào ti vi. Nhà thờ, đền chùa, thánh đường mở cửa cầu nguyện.
+Nhiều nước cho tàu chiến sẵn sàng tới vớt người, kể cả Liên Xô, đối thủ của Mỹ trong cuộc đua lên Mặt Trăng.
+== Bỏ nhà mà đi | tense
+@ space stars : %csm 50 y45 s2.2 r-8 ; 💨 70 y55 s1.4 to90 ; astronaut 15 y75 s0.7 shock
+Ban đầu, dưới đất tưởng là lỗi đồng hồ. Không thể có bốn thứ cùng hỏng một lúc.
+Rồi Lovell nhìn ra cửa sổ, và báo về một câu làm cả phòng lặng đi: chúng tôi đang xì thứ gì đó ra ngoài không gian.
+@ office night : man 25 point c=white ; man 55 phone c=white ; ⏳ 80 y40 s1.2 ; "< 2 giờ" 80 y62 +1
+Đó là ô xy. Thứ để thở, và cũng là thứ để làm ra điện và nước.
+Người ta tính: tàu mẹ còn chưa đầy hai tiếng nữa là chết hẳn.
+@ space stars : %csm 32 y48 s1.6 ; %lem 64 y48 s1.5 float ; arrow 42 30 58 30 c=green +1
+Chỉ có một chỗ để chạy. Gắn ở mũi tàu mẹ là con tàu đổ bộ, cái máy nhỏ xíu làm ra để đậu xuống Mặt Trăng.
+Nó có điện riêng, ô xy riêng, động cơ riêng. Nó sẽ không đậu xuống đâu cả. Nó sẽ là xuồng cứu sinh.
+@ paper : %lem 25 y50 s1.6 ; "2 người" 55 y30 ; "2 ngày" 55 y48 ; "3 người" 80 y30 c=red +1 ; "4 ngày" 80 y48 c=red +1
+Có một rắc rối nhỏ. Nó được thiết kế cho hai người, trong khoảng hai ngày.
+Bây giờ nó phải nuôi ba người, trong gần bốn ngày.
+@ earth stars : 🌍 15 y35 s1.2 ; 🌙 82 y35 s1.2 ; line 24 38 74 28 s2 +1 ; line 74 44 24 44 s2 +1 ; "Không phanh được" 50 y70
+Và không thể quay đầu. Trong không gian, bạn không quẹo xe được. Cách an toàn nhất là cứ đi tiếp, vòng ra sau Mặt Trăng, để nó quăng mình về.
+Tức là muốn về nhà, trước hết phải đi xa nhà thêm nữa.
+== Phía sau Mặt Trăng | sad
+@ space stars : 🌙 60 y45 s2.6 ; %lem 22 y40 s0.7 to40 ; "254 km" y86 s0.9
+Ngày 15 tháng 4, họ lướt qua mặt sau của Mặt Trăng, chỉ cách hơn hai trăm cây số.
+Haise và Swigert dán mũi vào cửa kính chụp ảnh. Lovell thì im lặng. Ông đã tới đây hai lần, và lần nào cũng không được đặt chân xuống.
+@ dark stars : 🌍 12 y35 s0.4 ; %lem 85 y45 s0.9 ; line 17 37 78 45 s1 ; "400.171 km" 50 y68 s1.4 +1
+Lúc đó, họ là ba con người ở xa Trái Đất nhất trong lịch sử.
+Hơn bốn trăm nghìn cây số. Kỷ lục đó đứng vững suốt hơn nửa thế kỷ. Không ai trong số họ muốn có nó.
+@ space stars : %lem 40 y48 s1.6 ; 🔥 40 y72 s0.9 r180 beat ; 🌍 85 y30 s0.7 ; "4 phút 24 giây" y14 +1
+Rồi họ bật động cơ của tàu đổ bộ, một việc nó chưa bao giờ được làm ra để làm, để tăng tốc về nhà.
+Hơn bốn phút. Động cơ chạy hoàn hảo. Bây giờ chỉ còn phải sống sót bên trong nó.
+== Tủ lạnh bay | mystery
+@ blue snowing : astronaut 25 shiver cold ; astronaut 48 shiver cold ; astronaut 71 shiver cold ; "3°C" 90 y25 s1.4
+Để tiết kiệm điện, họ tắt gần như mọi thứ. Cả hệ thống sưởi, cả máy tính. Toàn bộ con tàu chạy với lượng điện ít hơn một cái ấm siêu tốc.
+Nhiệt độ tụt xuống còn khoảng ba, bốn độ. Tường ướt đẫm. Xúc xích đông cứng lại.
+@ paper : 🥛 25 y48 s1.0 ; "200 ml / ngày" 55 y35 s1.2 ; "-6,5 kg" 55 y58 s1.2 +1 ; astronaut 86 sick s0.8 L
+Nước còn quý hơn, vì phải để dành làm mát máy móc. Mỗi người chỉ uống chừng một ly nhỏ một ngày.
+Riêng Lovell sút hơn sáu ký. Haise bị nhiễm trùng, sốt, run cầm cập. Lovell ôm lấy anh để sưởi ấm cho anh.
+@ space stars : %lem 30 y48 s1.4 ; 🛍️ 58 y45 s0.8 float ; ❌ 58 y45 s0.6 +1 ; 💧 75 y40 s0.4 float x3
+Có một chi tiết ít ai kể. Dưới đất dặn đừng xả nước tiểu ra ngoài, vì sợ làm lệch đường bay.
+Đó chỉ là lệnh tạm thời, nhưng phi hành đoàn hiểu là cấm luôn. Thế là họ gom hết vào túi, cất khắp nơi trong tàu, suốt mấy ngày.
+== Một ngày trong xuồng cứu sinh | sad
+@ space stars : astronaut 25 y82 sleepy float ; astronaut 50 y80 shiver cold ; %lem 80 y45 s1.4 ; "≈ 2 cái tủ quần áo" y14 +1
+Bạn thử tưởng tượng một ngày ở đó. Khoang tàu nhỏ như hai cái tủ quần áo ghép lại, không có ghế. Ba người đàn ông trôi lơ lửng, va vào nhau mỗi khi trở mình.
+Lovell và Haise xỏ đôi ủng dự định dùng để đi trên Mặt Trăng, cho đỡ cóng chân. Swigert thì không có ủng, vì anh vốn không được đi xuống đó.
+@ dark stars : astronaut 40 y82 sleepy ; 🥶 65 y40 s1.2 shake ; "2-3 tiếng / ngày" y14 +1
+Họ chia ca ngủ, nhưng gần như không ai ngủ được. Lạnh quá. Nằm yên thì hơi ấm từ người tạo thành một lớp mỏng quanh da, chỉ cần nhúc nhích là nó bay mất.
+Mỗi ngày họ chợp mắt được hai, ba tiếng. Và càng thiếu ngủ thì càng dễ bấm nhầm. Mà ở đây, bấm nhầm một nút là hết.
+@ space stars : astronaut 30 y82 write ; 📝 55 y45 s1.0 ; "KHÔNG BẤM" 78 y40 s1.1 c=red +1
+Swigert sợ nhất một cái nút: nút tách tàu đổ bộ ra. Lỡ tay chạm vào nó lúc hai người kia còn ở bên trong thì coi như xong.
+Anh lấy một mẩu giấy, viết chữ: không được bấm, rồi dán đè lên. Một phi hành gia, giữa vũ trụ, được cứu bằng cách mà mẹ bạn vẫn làm với cái tủ lạnh.
+== Hộp vuông, lỗ tròn | happy
+@ red : "CO₂" 30 y42 s2.2 ; 📈 58 y45 s1.6 ; 🫁 82 y48 s1.2 beat
+Rồi một cái đèn báo động khác sáng lên. Ba người, mỗi lần thở ra đều nhả khí các bô níc. Khí đó đang tích lại.
+Bộ lọc của tàu đổ bộ thì sắp hết hạn. Thêm chừng một ngày nữa, họ sẽ lịm đi vì chính hơi thở của mình.
+@ yellow : ⬜ 28 y48 s1.6 ; ⭕ 70 y48 s1.6 ; "≠" 49 y48 s2.0 +1
+Tàu mẹ còn đầy bộ lọc mới. Tuyệt vời. Chỉ có một điều: bộ lọc của tàu mẹ hình vuông.
+Lỗ cắm của tàu đổ bộ hình tròn. Hai công ty khác nhau làm, và chưa ai nghĩ sẽ có ngày cần dùng chung.
+@ office night : man 22 point c=white ; 📦 50 y62 s1.4 ; 🧦 68 y50 s0.8 drop +1 ; 📘 80 y50 s0.8 drop +1 ; 🛍️ 90 y55 s0.7 drop +1
+Ở Houston, một kỹ sư đổ lên bàn đúng những món mà trên tàu có. Rồi cả nhóm bắt đầu làm thủ công.
+Túi ni lông. Bìa cuốn sổ tay bay. Ống dẫn khí của bộ đồ phi hành. Một chiếc tất. Và rất nhiều băng keo.
+@ space stars : astronaut 25 y82 happy hold=📦 ; astronaut 45 y82 happy ; 📉 72 y45 s1.6 +1
+Họ đọc từng bước qua bộ đàm, như đọc công thức nấu ăn. Trên tàu, ba người vừa run vừa dán.
+Cái hộp trông xấu tệ. Nhưng khi cắm vào, con số trên đồng hồ bắt đầu tụt xuống. Họ thở được rồi.
+== Phép tính không được sai | mystery
+@ office night : man 25 write c=white ; 🔋 50 y40 s1.4 ; count 100 20 50 68 "%" ; "Tắt gì?" 82 y35 s1.2 +1
+Trong khi đó, dưới đất, người lo về điện đang làm một bài toán ngược. Bình điện của tàu đổ bộ chỉ đủ dùng khoảng hai ngày. Muốn dùng gần bốn ngày thì phải cắt đi hơn một nửa.
+Họ đi qua từng thiết bị một, như bạn soát lại hóa đơn cuối tháng. Cái này có cần để sống không? Không thì tắt.
+@ paper : 💧 25 y42 s1.4 ; "Máy cần nước" 25 y70 s0.8 ; astronaut 55 y60 cold s0.8 ; "Người cần nước" 55 y84 s0.8 ; "?" 82 y42 s2.0 +1
+Nước còn khó hơn. Máy móc trên tàu được làm mát bằng nước, và nếu thiếu, chúng sẽ quá nóng mà hỏng. Người thì cũng cần uống.
+Phi hành đoàn tự chọn: để dành cho máy. Tới lúc hạ cánh, họ còn dư nước và điện. Các kỹ sư tính cẩn thận tới mức dư ra gần một phần năm.
+== Lái bằng mắt | tense
+@ space stars : 🌍 60 y42 s1.4 ; "+" 60 y42 s1.6 c=red ; astronaut 20 y84 think ; "2 độ" 85 y25 +1
+Gần về tới nơi thì lại có chuyện. Họ đang lệch. Góc lao vào bầu khí quyển rất hẹp, chỉ khoảng hai độ.
+Nông quá thì nảy bật ra ngoài vũ trụ như viên sỏi lia trên mặt nước. Sâu quá thì cháy rụi.
+@ space stars : %lem 30 y50 s1.3 ; 🔥 30 y72 s0.7 r180 beat ; ⌚ 60 y45 s1.0 ; "14 giây" 80 y45 s1.4 +1
+Phải đốt động cơ chỉnh lại. Nhưng máy tính đã tắt để tiết kiệm điện. Vậy thì dùng mắt.
+Lovell ngắm vào đường ranh giới sáng tối trên Trái Đất. Haise giữ một trục. Swigert bấm đồng hồ đeo tay. Mười bốn giây. Tắt.
+@ dark : ⌚ 35 y48 s1.6 ; ✅ 65 y48 s1.6 +1
+Một con tàu vũ trụ, được lái bằng ba đôi mắt và một chiếc đồng hồ đeo tay.
+Vừa đủ.
+== Mặt đất đang chờ | calm
+@ room : woman 30 sad c=blue ; kid 45 sad ; girl 57 sad ; 📺 82 y55 s1.4 ; "Nhà Lovell" y14
+Trong lúc đó, ở Houston, vợ của Lovell, bà Marilyn, đang ngồi trước ti vi với bốn đứa con. Nhà đầy người tới an ủi.
+Bà phải nói chuyện với cậu con trai út. Bà bảo: con nhớ các bạn của bố ở chỗ làm không, họ đang tìm cách đưa bố về.
+@ room night : granny 35 happy sit c=purple ; astronaut 65 happy L s0.8 ; 💬 50 y25 s0.8 ; 🛁 85 y60 s0.9 +1
+Mẹ của Lovell, một cụ bà đã ngoài bảy mươi, thì bình tĩnh nhất nhà.
+Bà nói với mấy đứa cháu một câu mà về sau ai cũng nhắc: đừng lo, nếu người ta làm cho cái máy giặt biết bay, thằng Jimmy của bà cũng hạ cánh nó được.
+== Người bị bỏ lại | epic
+@ lab night : astronaut 35 think ; 📋 60 y50 s1.2 ; ☕ 78 y62 s0.6 ; "Mattingly" y14
+Còn một câu đố cuối. Tàu mẹ đã đông lạnh bốn ngày, và chỉ còn vài cục pin dự phòng. Mà muốn đáp xuống thì buộc phải dùng nó.
+Chưa có ai từng bật lại một con tàu đã tắt hoàn toàn giữa không gian. Không có hướng dẫn nào cả.
+@ lab night : astronaut 30 write ; man 60 c=white L think ; ✅ 76 y32 s0.6 ; ❌ 84 y32 s0.6 ; ✅ 92 y32 s0.6 ; "3 tháng → 3 ngày" y14 s1.1 +1
+Và ở Houston, trong buồng tập lái tối om, có Ken Mattingly. Người đã bị gạch tên.
+Cùng các kỹ sư, anh thử bật từng công tắc, đổi thứ tự, thử lại, để tiết kiệm từng chút điện. Công việc bình thường cần ba tháng, họ làm xong trong ba ngày.
+@ space stars : astronaut 25 y82 write cold ; 💧 50 y35 s0.6 x4 ; ⚡ 80 y45 s1.0 beat ; "?" 65 y60 s1.2 +1
+Swigert chép lại hàng trăm bước lên bất cứ mẩu giấy nào có. Rồi anh nhìn bảng điều khiển: nước đọng ướt sũng sau từng cái nút.
+Bật điện vào chỗ ướt thì chập. Nhưng sau một vụ cháy tàu ba năm trước đó, NASA đã bọc kín dây điện rất kỹ. Những người đã khuất trên Apollo 1 đang bảo vệ họ. Tàu mẹ sáng đèn trở lại.
+@ space stars : %csm 65 y45 s1.8 r20 to85 ; 📷 25 y55 s0.9 ; astronaut 12 y82 shock s0.8 ; ⚫ 66 y48 s0.5 to86
+Họ thả phần thân tàu bị hỏng ra, và lần đầu tiên nhìn thấy nó.
+Cả một mảng sườn đã biến mất. Lovell nhìn, và nói: chà, cả một bên tàu bay mất rồi. Giờ thì ai cũng lo cùng một điều: tấm chắn nhiệt ngay bên cạnh có bị nứt không?
+== Bốn phút | mystery
+@ red shake : ☄️ 50 y45 s2.0 shake ; "2.700°C" 82 y25 s1.2 +1
+Ngày 17 tháng 4, họ lao vào khí quyển. Vỏ tàu nóng tới hàng nghìn độ. Nếu tấm chắn có vết nứt, thì không có gì để sửa nữa.
+Lúc này, lớp khí cháy bao quanh sẽ chặn hết sóng vô tuyến. Bình thường khoảng ba phút.
+@ office night : man 20 think c=white ; man 40 bow c=white ; man 60 pray c=white ; woman 80 pray L ; count 180 262 50 18 "giây"
+Ba phút trôi qua. Houston gọi. Không ai trả lời.
+Ba phút rưỡi. Gọi lại. Im lặng. Trong phòng điều khiển, không ai nhìn ai.
+@ dark : "..." 50 y45 s3.0 beat
+Bốn phút.
+Cả thế giới đang xem. Lần này thì mọi kênh đều chiếu.
+@ sea clear : 🪂 50 y32 s1.8 ; "OK, Joe." 80 y30 s1.2 +1
+Rồi trong tiếng rè, giọng Swigert vang lên, bình thản: được rồi, Joe.
+Ba chiếc dù mở ra trên nền trời xanh. Lâu hơn dự tính tám mươi bảy giây. Tới giờ người ta vẫn chưa hoàn toàn chắc vì sao.
+@ deck clear : astronaut 30 up happy ; astronaut 48 up happy ; astronaut 66 happy ; sailor 88 up happy L
+Họ rơi xuống Thái Bình Dương, gần ngay con tàu đón.
+Ba người gầy rộc, râu ria, run rẩy. Và còn sống.
+== Nếu quả bom nổ sớm hơn | tense
+@ blue : ⏰ 22 y40 s1.4 ; "Nổ lúc đi: sống" 62 y28 ; "Nổ lúc về: chết" 62 y48 c=red +1 ; %lem 88 y70 s0.8
+Có một điều chỉ nhận ra khi ngồi tính lại. Quả bom trong bình ô xy đã nổ vào đúng khoảng thời gian duy nhất mà họ có thể sống sót.
+Nếu nó nổ muộn hơn hai ngày, khi tàu đổ bộ đã dùng xong và bị bỏ lại, sẽ không có xuồng cứu sinh nào cả.
+@ lab : scientist 28 write ; 🛢️ 55 y60 s1.2 ; ✅ 55 y40 s0.8 +1 ; "Sửa hết" 80 y35 s1.2 +1
+Sau chuyến bay, NASA tháo tung mọi thứ ra tìm lỗi. Họ thiết kế lại bình ô xy, bỏ quạt, bỏ dây trần, thêm một bình dự phòng nữa, đặt ở chỗ khác.
+Chín tháng sau, Apollo 14 cất cánh. Bốn chuyến tiếp theo đều đáp xuống Mặt Trăng, và đều về tới nhà.
+== Hóa đơn | happy
+@ office : man 30 smug c=brown ; 🧾 58 y45 s1.4 ; "312.421 $" 80 y45 s1.2 +1
+Vài ngày sau, công ty chế tạo tàu đổ bộ gửi cho công ty chế tạo tàu mẹ một tờ hóa đơn đùa.
+Phí kéo xe: bốn đô la cho dặm đầu tiên, một đô la cho mỗi dặm tiếp theo. Tổng cộng, bốn trăm nghìn dặm.
+@ paper : 🔋 25 y32 s0.9 ; "Sạc bình điện" 58 y32 ; 🛏️ 25 y52 s0.9 ; "Thêm một khách" 58 y52 ; 😄 85 y70 s0.9 +1
+Có cả tiền sạc bình điện, tiền ô xy, và tiền phòng cho người khách thứ ba.
+Sau khi giảm giá, còn hơn ba trăm mười hai nghìn đô la.
+@ office : man 30 laugh c=blue ; 🧾 55 y45 s1.0 ; ❌ 55 y45 s0.8 +1 ; 🌙 82 y35 s1.0
+Bên kia từ chối trả.
+Lý do: trước đó, tàu mẹ của họ đã chở mấy con tàu đổ bộ lên Mặt Trăng nhiều lần, mà có lấy đồng nào đâu.
+@ space stars : astronaut 40 happy ; 🌙 75 y45 s1.8 ; "Apollo 16" y14
+Còn Ken Mattingly, người bị giữ lại vì căn bệnh mình không mắc? Hai năm sau, anh bay lên Mặt Trăng, trên Apollo 16.
+Riêng Lovell thì không bao giờ có cơ hội thứ ba.
+@ blue : 🌙 28 y45 s1.4 ; ❌ 28 y45 s1.0 ; 🌍 70 y45 s1.6 +1 ; ❤️ 70 y45 s0.6 beat +1
+Người ta gọi Apollo 13 là một thất bại thành công. Nó không làm được việc nó được giao.
+Nhưng nó cho thấy điều người ta làm được khi hàng nghìn người cùng nhìn vào một câu hỏi: trong tay ta còn đúng những thứ này. Vậy ta làm gì với chúng?
+@ yellow : you 30 think ; 🧦 55 y45 s0.9 ; 📘 68 y45 s0.9 ; 🛍️ 81 y45 s0.9
+Có lẽ cũng là cách hay để giải quyết một ngày tồi tệ. Đừng nhìn vào thứ đã nổ mất rồi.
+Đổ hết những gì còn lại lên bàn. Rồi tìm cuộn băng keo.
+@ dark stars : you 30 say="?" ; %csm 70 y45 s1.4 float ; 💬 50 y20 s0.8 beat +1
+Nếu phải kẹt bốn ngày trong một chỗ nhỏ như cái tủ quần áo, bạn muốn kẹt với hai người nào?
+Gắn thẻ họ ở phần bình luận. Rồi xem họ có chọn lại bạn không.

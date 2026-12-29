@@ -1,0 +1,186 @@
+title: Một ngày làm thợ xây kim tự tháp: không phải nô lệ như bạn nghĩ
+about: 4.500 năm trước, ai đã kéo 2,3 triệu khối đá, họ ăn gì, ngủ ở đâu, và được trả công ra sao?
+source: National Geographic: How were the Pyramids of Giza built? | https://www.nationalgeographic.com/history/article/giza-pyramids
+source: PBS NOVA: Excavating the Lost City | https://www.pbs.org/wgbh/nova/article/lehner-giza
+source: Harvard Magazine: Who Built the Pyramids? | https://harvardmagazine.com/2003/07/who-built-the-pyramids-html
+source: History: Egypt's Oldest Papyri Detail Great Pyramid Construction | https://www.history.com/articles/egypts-oldest-papyri-detail-great-pyramid-construction
+source: Smithsonian: Massive Void Found Within the Great Pyramid | https://www.smithsonianmag.com/science-nature/massive-void-found-within-great-pyramid-giza-180967058/
+tags: kim tự tháp, Ai Cập cổ đại, Giza, Khufu, khảo cổ, lịch sử
+short: 49-54 | Nhật ký 4.500 năm tuổi / của một đội trưởng | Cuốn nhật ký 4.500 tuổi kể chuyện xây kim tự tháp
+short: 33-38 | Hai phút rưỡi / một khối đá | Muốn xây xong kim tự tháp, phải đặt đá nhanh cỡ nào?
+short: 41-48 | Mẹo đổ nước / lên cát | Người Ai Cập kéo đá nặng bằng một mẹo với nước
+== Bị đánh thức | happy
+@ village dawn : you 30 sleepy c=white hat=none ; man 65 point c=white hat=none L say="Dậy!" ; %halfpyramid 88 y62 s1.0
+Dậy đi. Mặt trời chưa lên, mà đội trưởng đã đứng ở cửa rồi.
+Lưng bạn đau. Vai bạn đau. Và phía xa kia là lý do: một ngọn núi mà bạn đang giúp xây.
+@ desert dawn : %halfpyramid 60 y55 s2.6 ; you 18 think c=white ; "≈ 2560 TCN" y14
+Bạn đang ở cao nguyên Giza, Ai Cập, khoảng bốn nghìn năm trăm năm trước. Kia là lăng mộ của vua Khufu.
+Khi xong, nó sẽ là công trình cao nhất thế giới. Và sẽ giữ kỷ lục đó suốt khoảng ba nghìn tám trăm năm.
+@ red : man 25 pull sad c=white x3 s0.8 ; soldier 75 angry fight L ; "Hollywood" y14 ; ❌ 50 y45 s1.6 +1
+Có lẽ bạn đang nghĩ: khổ thân, mình là nô lệ, sắp có người cầm roi tới quất.
+Phim ảnh dạy vậy đó. Nhưng hôm nay bạn sẽ thấy sự thật thú vị hơn nhiều. Bắt đầu từ bữa sáng.
+== Ai là bạn? | mystery
+@ field : peasant 35 happy c=white hat=none ; 🐂 60 s1.1 ; 🌾 80 s1.0
+Bạn vốn là nông dân, ở một ngôi làng cách đây vài ngày đi thuyền. Không ai bắt trói bạn mang tới đây.
+Nhà vua đánh thuế. Có người nộp bằng lúa. Làng bạn thì nộp bằng sức người: mỗi đợt gửi đi một nhóm trai khỏe, làm vài tháng, rồi đổi nhóm khác về.
+@ paper : "100.000 nô lệ" 62 y40 s1.3 ; ❌ 62 y62 s1.0 +1 ; oldman 20 smug c=white ; "Herodotus" 20 y30 s0.8
+Vậy chuyện nô lệ ở đâu ra? Từ một ông người Hy Lạp tên Herodotus, đi du lịch Ai Cập và ghi lại lời kể rằng có một trăm nghìn người làm việc.
+Ông tới đó khi kim tự tháp đã hai nghìn tuổi. Ông ở cách thời của bạn xa y như chúng ta ở cách thời Chúa Giê-su.
+@ desert : 🐎 25 s0.9 ; ❗ 40 y30 s0.8 beat +1 ; scientist 65 shock hold=🔦 ; 🧱 82 s1.0
+Rồi tới năm 1990, một con ngựa vấp chân vào một bức tường gạch trên sa mạc.
+Các nhà khảo cổ đào lên, và thấy một nghĩa địa. Mộ của những người thợ. Nằm ngay cạnh lăng vua. Không ai cho nô lệ một chỗ nằm danh dự như thế.
+== Bữa sáng | happy
+@ kitchen : you 25 happy hold=🍞 c=white ; 🍞 50 y62 s1.0 x2 ; 🧅 72 y62 s0.8 ; 🍺 86 y62 s0.9
+Được rồi, ăn sáng. Bánh mì, hành, và bia.
+Vâng, bia. Bạn uống vài lít một ngày. Nó đặc, ngọt, ít cồn, và no như cháo. Nó cũng sạch hơn nước sông.
+@ village : woman 25 c=white ; 🏺 45 y62 s1.2 x3 ; 🔥 45 y82 s0.7 beat ; "Lò bánh" y14
+Ở phía nam công trường, người ta đã đào được cả một thị trấn: phố xá, lò bánh mì, chỗ ngủ tập thể, kho chứa.
+Có người dựng lại chiếc lò đó và nướng thử. Mỗi ổ bánh to và nặng tới mức nuôi được mấy người.
+@ field : 🐂 25 s1.2 ; 🐑 45 s0.9 x2 ; 🐐 70 s0.9 x2 ; 🍖 90 y40 s1.0 +1
+Và có thịt. Rất nhiều thịt. Người ta đếm xương trong bãi rác và ước tính mỗi ngày công trường ăn hết hơn chục con bò và vài chục con cừu, dê.
+Phần lớn là bò tơ, loại ngon. Ở làng, có khi cả năm bạn mới được ăn thịt vài lần.
+@ yellow : you 25 happy c=white ; "Ăn ngon" 60 y28 ; "Miễn thuế" 60 y46 ; "Kể chuyện cả đời" 60 y64 +1
+Nghĩa là gì? Nghĩa là nhà vua cần bạn khỏe. Công trình này là dự án lớn nhất đất nước, và bạn là động cơ của nó.
+Có cực không? Rất cực. Có được tự do từ chối không? Có lẽ là không. Nhưng nó giống nghĩa vụ quân sự hơn là xiềng xích.
+== Ai nướng bánh cho hai mươi nghìn người? | mystery
+@ kitchen hot : woman 22 c=white ; man 40 c=white hat=none ; 🍞 60 y62 s1.1 x3 ; 🔥 60 y82 s0.8 beat ; "Hàng nghìn ổ / ngày" y14 +1
+Dừng lại ở lò bánh một chút, vì đây mới là chỗ thật sự khó. Hai mươi nghìn người, mỗi sáng ai cũng đói. Không có tủ lạnh, không có xe tải, không có siêu thị.
+Lúa mì phải gặt, xay, nhào, nướng, mỗi ngày, không được trễ ngày nào. Trễ một bữa là cả công trường dừng lại.
+@ river : ⛵ 25 y64 s1.2 float ; ⛵ 50 y60 s1.0 float ; ⛵ 75 y65 s1.2 float ; 🐂 25 y54 s0.6 ; 🌾 50 y50 s0.6 ; 🧅 75 y55 s0.5 ; "Cả nước gửi tới" y14 +1
+Nên mỗi ngày, thuyền từ khắp Ai Cập cập bến: bò từ vùng châu thổ, lúa từ miền trung, cá, hành, củi, đồng.
+Có nhà nghiên cứu nói vui rằng không phải người Ai Cập xây kim tự tháp, mà chính kim tự tháp đã xây nên nước Ai Cập. Muốn làm được nó, họ phải học cách tổ chức cả một quốc gia.
+@ office : man 30 write c=white hat=none ; 📜 58 y45 s1.4 ; "Đủ" 80 y30 ; ✅ 92 y30 s0.5 ; "Thiếu" 80 y48 ; ❌ 92 y48 s0.5 ; "Nghỉ ốm ?" 82 y66 +1
+Và phải có người ghi chép. Mọi thứ đều được đếm: bao nhiêu ổ bánh, bao nhiêu vò bia, đội nào thiếu người.
+Từ một làng thợ khác, về sau này, người ta còn tìm thấy cả sổ ghi lý do nghỉ làm. Người thì bị bọ cạp đốt. Người thì bận nấu bia. Có người xin nghỉ vì cãi nhau với vợ. Ông sếp nào cũng quen cả.
+== Đội của bạn | epic
+@ desert : you 15 up happy c=white ; man 32 up happy c=white hat=none ; man 49 up happy c=white hat=none ; man 66 up happy c=white hat=none ; man 83 up happy c=white hat=none
+Ăn xong thì tập hợp. Bạn không làm một mình. Bạn có đội, và đội nào cũng có tên.
+Những cái tên này là thật, thợ viết bằng sơn đỏ lên đá, ở những chỗ mà họ nghĩ sẽ không ai nhìn thấy.
+@ cave : "Những người bạn của Khufu" 50 y32 s1.1 ; "Bọn say của Menkaure" 50 y55 s1.1 +1 ; 😄 85 y75 s0.8 +1
+Có đội tên là Những người bạn của Khufu.
+Ở kim tự tháp bên cạnh, có đội tên là Những kẻ say của Menkaure. Bốn nghìn năm trăm năm, và khiếu đặt tên nhóm chat của con người không đổi chút nào.
+@ desert hot : man 20 pull c=white hat=none x4 s0.8 ; %sledge 72 s1.4 ; "Đua!" y14 +1
+Các đội ganh đua nhau. Đội nào kéo nhanh hơn, đội nào đặt được nhiều đá hơn.
+Người quản lý ngày xưa cũng đã biết: muốn người ta làm việc quá sức, hãy cho họ một cái tên đội và một đội khác để thắng.
+== Hai phút rưỡi | tense
+@ blue : %pyramid 30 y48 s2.2 ; "2.300.000 khối" 70 y30 s1.2 ; "≈ 2,5 tấn / khối" 70 y50 +1 ; "≈ 20 năm" 70 y70 +1
+Giờ thì làm toán. Khoảng hai triệu ba trăm nghìn khối đá.
+Mỗi khối trung bình cỡ hai tấn rưỡi, tức là nặng hơn một chiếc ô tô. Và phải xong trong khoảng hai mươi năm, trước khi nhà vua qua đời.
+@ desert hot : ⏱️ 25 y40 s1.4 ; %sledge 60 s1.4 to80 ; count 150 0 25 72 "giây"
+Chia ra: nếu làm mười tiếng một ngày, không nghỉ ngày nào, thì cứ khoảng hai phút tới hai phút rưỡi phải có một khối đá được đặt vào chỗ.
+Trong lúc bạn nghe đoạn này, đáng lẽ đã có thêm một khối nữa rồi.
+@ paper : "Đục" 20 y70 ; "Kéo" 40 y70 ; "Chở" 60 y70 ; "Đặt" 80 y70 ; man 20 y58 dig s0.7 c=white ; man 40 y58 pull s0.7 c=white ; ⛵ 60 y48 s0.9 ; man 80 y58 push s0.7 c=white
+Bí mật là làm song song. Hàng chục đội đục đá, hàng chục đội kéo, hàng chục đội đặt, tất cả cùng một lúc.
+Tính ra, không cần một trăm nghìn người. Khoảng hai chục nghìn là đủ, tính cả thợ nướng bánh. Kim tự tháp không phải là phép màu của sức mạnh. Nó là phép màu của việc xếp lịch.
+== Mẹo với nước | mystery
+@ desert : man 20 dig c=white hat=none ; 🪨 45 s1.4 ; 🔨 62 y60 s0.9 ; "Đồng" 82 y35 ; "không phải sắt" 82 y50 s0.8 +1
+Đá vôi thường thì đục ngay tại chỗ, cách công trường vài trăm mét. Dụng cụ của bạn là đục bằng đồng.
+Chưa có sắt. Đồng thì mềm, cùn rất nhanh. Nên có hẳn một đội chỉ chuyên đi mài đục.
+@ desert hot : %sledge 60 s1.8 ; man 25 pull c=white hat=none x3 ; "Bánh xe?" 80 y25 ; ❌ 80 y25 s0.7 +1
+Rồi tới lượt bạn. Khối đá nằm trên một chiếc xe trượt bằng gỗ, dây thừng quàng qua vai. Kéo!
+Sao không dùng bánh xe? Vì trên cát, với hai tấn rưỡi, bánh xe chỉ có lún.
+@ tomb : 🖼️ 50 y45 s2.2 ; you 18 think c=white ; "?" 82 y40 s1.6 +1
+Xe trượt thì cũng lún chứ. Cát cứ dồn lên phía trước thành một đống.
+Trong một ngôi mộ Ai Cập có bức tranh vẽ cảnh kéo tượng khổng lồ, và có một người đứng ở mũi xe, đổ nước xuống cát. Suốt nhiều năm, người ta tưởng đó là nghi lễ.
+@ lab : scientist 25 happy ; 🏖️ 50 y60 s1.0 ; 💧 50 y35 s0.8 drop ; "-50%" 80 y42 s1.8 +1
+Năm 2014, các nhà vật lý ở Amsterdam làm thử trong phòng thí nghiệm. Cát ẩm vừa đủ thì cứng lại, như khi bạn xây lâu đài cát.
+Lực kéo giảm đi một nửa. Nghĩa là cùng một khối đá, chỉ cần một nửa số người.
+@ desert hot : man 78 hold=💧 c=white hat=none L ; %sledge 55 s1.6 to65 ; man 20 pull happy c=white hat=none x3 ; 😄 40 y25 s0.8 +1
+Người đổ nước đó không phải thầy cúng. Ông ấy là kỹ sư.
+Và cả đội của bạn đang rất biết ơn ông ấy.
+== Nhật ký của Merer | calm
+@ desert : scientist 25 dig ; 📜 55 y65 s1.2 rise ; "2013" y14 ; 🌊 88 y80 s0.9
+Làm sao ta biết nhiều chuyện như vậy? Năm 2013, bên bờ Biển Đỏ, nhà khảo cổ Pierre Tallet tìm thấy những mảnh giấy cói.
+Đó là những trang giấy có chữ cổ nhất Ai Cập từng được biết tới. Và nó là một cuốn sổ công tác.
+@ river : %raft 45 y62 s1.8 float to60 ; man 45 y56 s0.7 point c=white hat=none ; 🪨 58 y56 s0.7 to73 ; "Merer" y14
+Tác giả là Merer, một đội trưởng. Việc của ông là chở đá vôi trắng loại đẹp từ mỏ Tura, bên kia sông Nin, về Giza bằng thuyền.
+Ông ghi từng ngày. Hôm nay lấy đá. Hôm nay chèo thuyền. Hôm nay ngủ lại bên hồ của Khufu.
+@ paper : "Ngày 25: Tura, lấy đá" 50 y28 ; "Ngày 26: chở về Giza" 50 y46 ; "Ngày 27: ngủ lại" 50 y64 ; 😐 86 y46 s0.9 +1
+Không có thần linh. Không có bí ẩn vũ trụ. Chỉ có lịch làm việc và khẩu phần bánh mì.
+Đó là văn bản duy nhất ta có của một người thật sự tham gia xây Đại kim tự tháp. Và nó đọc giống hệt nhóm chat công ty.
+== Dòng sông đi vòng | calm
+@ map : line 48 95 50 20 s5 c=blue ; %pyramid 28 y50 s0.7 ; 🪨 72 y55 s0.6 ; arrow 68 56 36 54 c=blue +1 ; "Nhánh sông" 50 y12 s0.8
+Bạn có thắc mắc không: kim tự tháp bây giờ đứng giữa sa mạc, thì thuyền của Merer cập vào đâu? Các nhà khoa học khoan lấy đất, và tìm thấy phấn hoa của cây mọc ven nước.
+Hồi đó, có một nhánh sông Nin chảy ngay gần chân cao nguyên. Người ta đào kênh, đào hồ, dẫn nước tới tận nơi.
+@ harbor dawn : 🪨 40 y60 s1.4 ; man 20 pull c=white hat=none x2 ; %pyramid 80 y48 s1.4 ; "Mùa lũ = mùa chở đá" y14 +1
+Và họ chờ. Mỗi năm, vào mùa hè, sông Nin dâng lên, ngập cả đồng ruộng. Nông dân không có việc gì làm. Nước thì lên cao, thuyền nặng đi được khắp nơi.
+Đúng lúc rảnh người thì cũng là lúc dễ chở đá nhất. Họ không chống lại dòng sông. Họ đưa nó vào biên chế.
+@ desert : %pyramid 50 y48 s2.4 ; ✨ 50 y18 s1.4 beat ; "Trắng" 80 y30 s1.2 +1
+Thứ đá trắng mà Merer chở là lớp áo ngoài cùng. Khi hoàn thành, kim tự tháp không nhám và nâu như trong ảnh bây giờ.
+Nó phẳng lì, trắng bóng, chói tới mức đứng từ xa cũng phải nheo mắt. Nhiều thế kỷ sau, người ta gỡ lớp áo đó đi để xây nhà cửa ở Cairo. Có lẽ tới giờ vẫn còn những bức tường ở đó làm từ đá của Khufu.
+== Người giữ đồ nghề | calm
+@ desert : man 25 point c=white hat=none ; 🔨 48 y60 s0.9 ; ⚖️ 65 y58 s1.1 ; 📜 82 y50 s0.9 ; "Mất là đền" y14 +1
+Trước khi leo lên, bạn phải tới gặp một nhân vật đáng sợ hơn cả vua: ông giữ kho. Đục đồng rất quý. Có những bản ghi thời sau cho thấy, đục được đem cân lúc phát ra, và cân lại lúc thu về.
+Thiếu vài lạng, bạn sẽ phải giải thích. Nghĩa là từ bốn nghìn năm trước, đã có người ký sổ mượn cái búa.
+@ desert : man 25 dig c=white hat=none ; 🔥 45 s0.9 ; 🔨 62 y55 s0.9 ; 🔁 82 y45 s1.0 spin +1
+Đồng thì mềm, đục vài chục nhát là cùn. Vì vậy, bên cạnh đội đục đá luôn có một đội khác, nhóm lửa cả ngày, chỉ để nung và mài lại đục.
+Nhìn quanh, bạn sẽ thấy với mỗi người chạm tay vào đá, có vài người đứng phía sau mà không ai nhớ tên. Người mài đục, người gánh nước, người bện dây, người nướng bánh.
+== Đi lên bằng cách nào? | mystery
+@ desert : %halfpyramid 65 y58 s2.4 ; line 10 82 52 48 s4 c=brown ; man 25 y72 pull s0.6 c=white ; "?" 85 y25 s1.6 +1
+Bây giờ bạn kéo đá lên dốc. Và đây là chỗ mà tới nay các nhà khoa học vẫn cãi nhau.
+Dốc thẳng, dốc vòng quanh, hay dốc nằm bên trong? Ai cũng có một mô hình rất đẹp. Có lẽ người ta đã dùng nhiều kiểu.
+@ harbor : 🪨 60 y62 s2.0 ; %raft 60 y74 s2.2 float ; "80 tấn" y14 ; "800 km" y88 s0.9 +1
+Còn những khối đá lớn nhất thì không phải đá vôi. Đó là đá hoa cương trên nóc phòng của vua, có tảng nặng tới mấy chục tấn.
+Chúng tới từ Aswan, cách khoảng tám trăm cây số, trôi xuôi theo sông Nin.
+@ blue : %pyramid 50 y45 s2.4 ; line 22 80 78 80 s2 c=red ; "Lệch 2 cm" 50 y88 s1.0 +1
+Và độ chính xác thì đáng sợ. Mỗi cạnh dài khoảng 230 mét. Vậy mà nền gần như phẳng tuyệt đối, chỗ cao nhất và thấp nhất chỉ chênh nhau chừng hai phân.
+Bốn cạnh thì hướng gần đúng bắc, nam, đông, tây. Không la bàn. Chỉ có dây, que, nước, và các vì sao.
+== Vì sao lại là hình tam giác? | happy
+@ desert : 🧱 25 y70 s1.2 ; %halfpyramid 50 y64 s1.2 ; %pyramid 78 y56 s1.6 ; "100 năm" y14 +1
+Lúc nghỉ uống nước, bạn hỏi ông thợ già: sao không xây hình vuông cho dễ? Ông cười. Người ta đã thử rồi.
+Ban đầu, lăng mộ chỉ là một cái bục phẳng. Rồi có người nảy ra ý xếp bục nhỏ lên bục to, thành hình bậc thang. Chưa đầy một trăm năm trước thời của bạn thôi.
+@ desert : %pyramid 35 y56 s1.8 r-4 ; 😬 62 y35 s1.2 ; "Đổi góc giữa chừng!" 72 y60 s0.9 +1
+Rồi bố của Khufu, vua Sneferu, muốn làm mặt phẳng nhẵn. Lần đầu, nền yếu quá, tường bắt đầu nứt khi đang xây dở. Thợ hoảng, đổi góc nghiêng cho thoải bớt.
+Kết quả là một kim tự tháp bị gãy lưng, vẫn đứng đó cho tới giờ. Đó là lỗi kỹ thuật nổi tiếng nhất lịch sử, và cũng là bài học để cái của bạn đứng vững.
+@ yellow : ⏳ 28 y45 s1.6 ; %pyramid 66 y48 s1.8 ; "Vững như đống cát" 66 y84 s0.9 +1
+Còn lý do sâu xa thì đơn giản. Hãy đổ một xô cát xuống đất. Nó thành hình gì? Đáy rộng, đỉnh nhọn.
+Đó là hình dạng mà trọng lực không còn gì để phàn nàn. Kim tự tháp trông như sẽ đứng mãi mãi, vì theo một nghĩa nào đó, nó đã sập sẵn rồi.
+== Giữa trưa | tense
+@ desert hot shake : man 45 fall scared c=white hat=none ; 🪨 55 y70 s1.4 drop ; you 80 shock c=white L
+Rồi có tiếng hét. Dây đứt. Khối đá trượt xuống, và một người trong đội bạn nằm lại.
+Chuyện này không hiếm. Trên những bộ xương ở nghĩa địa thợ, người ta thấy lưng bị mòn vì mang nặng, tay chân gãy.
+@ tent : doctor 30 c=white hat=none ; man 60 lie c=white hat=none ; 🦴 82 y40 s1.0 ; ✅ 82 y40 s0.6 +1
+Nhưng cũng trên những bộ xương đó, có một chi tiết khác. Nhiều chỗ gãy đã lành lại, thẳng hàng. Tức là có người nắn xương, bó nẹp.
+Có người bị cắt cụt chân mà vẫn sống thêm nhiều năm. Ở công trường này có thầy thuốc. Người ta chăm sóc nhau.
+@ tomb : 🏺 30 y70 s0.9 ; 🍞 45 y75 s0.7 ; "Đốc công" 70 y35 ; %pyramid 85 y70 s0.6
+Người bạn của bạn sẽ được chôn trên sườn đồi, có vò bia và bánh mì cho kiếp sau. Có những ngôi mộ thợ còn có mái nhỏ hình kim tự tháp.
+Họ tự hào về công việc này. Tự hào tới mức mang nó theo xuống mộ.
+== Cuộc đình công đầu tiên | epic
+@ desert : man 25 sit angry c=white hat=none ; man 42 sit angry c=white hat=none ; man 59 sit angry c=white hat=none ; 🍞 80 y40 s1.2 ; ❌ 80 y40 s0.9 +1
+Nếu hết bánh mì thì sao? Ta có câu trả lời, từ một thời muộn hơn. Khoảng một nghìn bốn trăm năm sau Khufu, những người thợ làm lăng mộ cho vua Ramses đệ tam bị chậm lương gần hai chục ngày.
+Họ đặt dụng cụ xuống, kéo nhau tới ngồi trong đền, và nói: chúng tôi đói, chúng tôi khát.
+@ hall : man 30 up happy c=white hat=none ; rich 70 L scared c=white hat=none ; 🍞 50 y60 s1.4 +1 ; 📜 88 y35 s0.8
+Quan chức chạy đôn chạy đáo, năn nỉ, dọa dẫm, rồi cuối cùng phải mang lương thực tới.
+Đó là cuộc đình công đầu tiên trong lịch sử mà ta có ghi chép. Người bị xích thì không đình công được. Chỉ có người thợ biết mình đáng giá bao nhiêu mới làm thế.
+@ desert : man 30 think c=white hat=none ; 🔨 50 y62 s0.9 ; "Tay nghề" 74 y35 s1.4 +1
+Vì ngoài những người kéo đá theo mùa như bạn, còn có vài nghìn thợ chính ở đây quanh năm. Thợ đục, thợ đo, thợ mài.
+Họ học nghề từ cha, dạy lại cho con. Có gia đình làm lăng mộ suốt nhiều đời. Với họ, đây không phải là khổ sai. Đây là nghề nghiệp, và họ giỏi nhất thế giới.
+@ field dusk : you 25 think c=white ; 🏠 55 s1.4 ; 🌾 78 s1.2 ; 💭 40 y25 s0.9 float
+Còn bạn, sau vài tháng, bạn được về. Bạn mang theo đôi vai chai sần, vài câu chửi học từ người miền khác, và một bí quyết đổ nước lên cát.
+Ở làng, chẳng ai tin khi bạn dang tay ra tả nó to thế nào.
+== Vị vua bé nhất | happy
+@ hall : king 50 y82 s0.4 sit c=gold ; "7,5 cm" 72 y40 s1.4 +1 ; 🔎 32 y45 s1.4
+Thế còn ông vua? Khufu xây lăng mộ lớn nhất trong lịch sử loài người.
+Và đoán xem, bức tượng duy nhất chắc chắn là của ông mà ta còn giữ được cao bao nhiêu? Bảy phân rưỡi. Nhỏ hơn cái điện thoại của bạn.
+@ tomb : 📦 55 y70 s1.6 ; "Trống" 55 y35 s1.4 +1 ; you 20 shrug c=white
+Trong phòng mộ chỉ còn cái quan tài đá, không nắp, trống rỗng. Có lẽ kẻ trộm đã vào từ thời cổ đại.
+Tất cả sự vĩ đại đó, để giữ an toàn cho một người. Và nó không giữ được.
+@ dark : %pyramid 45 y50 s2.6 ; ⬜ 45 y45 s0.4 beat ; "≥ 30 m" 80 y40 s1.4 +1
+Nhưng nó vẫn còn giấu gì đó. Năm 2017, các nhà khoa học dùng hạt vũ trụ để soi qua khối đá, như chụp X quang.
+Họ thấy một khoảng trống lớn, dài ít nhất ba mươi mét, nằm sâu bên trong. Tới nay chưa ai biết chắc nó để làm gì.
+== Tan ca | calm
+@ desert dusk : %pyramid 60 y50 s2.6 ; you 18 happy c=white ; ✨ 60 y20 s1.2 beat
+Chiều xuống. Hôm nay đội bạn đặt được vài khối. Chỉ vài khối, trong hơn hai triệu.
+Có thể bạn sẽ không sống tới ngày thấy nó hoàn thành, trắng toát, phủ đá vôi bóng loáng, sáng rực dưới nắng.
+@ village night stars : you 25 sit happy hold=🍺 c=white ; man 45 sit laugh c=white hat=none ; man 65 sit laugh c=white hat=none ; 🔥 82 s0.9 beat
+Bạn về, uống bia, nghe đội bên cạnh khoác lác. Vài tháng nữa bạn sẽ về làng, và kể chuyện này cho tới già.
+Không ai trong số các bạn được ghi tên vào sử sách. Vua thì có.
+@ blue : "Cleopatra" 50 y22 ; %pyramid 15 y55 s1.0 ; line 20 70 85 70 s3 ; queen 65 y64 s0.6 c=gold ; 🚀 82 y55 s0.9 +1
+Có một cách để cảm nhận nó cũ tới mức nào. Nữ hoàng Cleopatra, mà ta vẫn nghĩ là Ai Cập cổ đại, sống gần với ngày con người đáp xuống Mặt Trăng hơn là với ngày kim tự tháp được xây.
+Với bà, nó cũng đã là đồ cổ rồi.
+@ yellow : %pyramid 65 y48 s2.0 ; you 22 think c=white ; ✋ 65 y55 s0.7 beat +1
+Bây giờ, khi có ai nói kim tự tháp do người ngoài hành tinh xây, bạn biết phải trả lời sao rồi.
+Người làm ra nó ăn hành với bánh mì, đau lưng, đặt tên đội rất buồn cười, và ghi sổ rất cẩn thận. Họ là người. Đó mới là phần khó tin.
+@ blue : you 30 say="?" c=white ; man 60 up happy c=white hat=none ; man 76 up happy c=white hat=none ; 💬 50 y20 s0.8 beat +1
+Vậy đội kéo đá của bạn sẽ tên là gì? Nhớ là nó sẽ nằm trên đá bốn nghìn năm trăm năm đấy nhé.
+Đặt tên ở phần bình luận. Tôi sẽ đọc hết.

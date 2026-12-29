@@ -1,0 +1,199 @@
+title: Chernobyl: vì sao bấm nút tắt khẩn cấp thì lò phản ứng lại nổ?
+about: Một cuộc thử nghiệm để an toàn hơn, một cái nút dừng làm mọi thứ nổ tung, và những người đi dọn.
+source: World Nuclear Association: Chernobyl Accident 1986 | https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident
+source: History: Chernobyl Disaster Timeline | https://www.history.com/articles/chernobyl-disaster-timeline
+source: Atomic Archive: Chernobyl Timeline of Events | https://www.atomicarchive.com/science/power/chernobyl-timeline.html
+source: U.S. NRC: Backgrounder on Chernobyl | https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/chernobyl-bg
+source: Phỏng vấn Alexei Ananenko | https://www.exutopia.com/?p=30497
+tags: Chernobyl, nhà máy điện hạt nhân, thảm họa, Pripyat, khoa học
+short: 55-62 | Đế giày / tố cáo cả một bí mật | Một đôi giày ở Thụy Điển đã làm lộ bí mật Chernobyl
+short: 63-70 | Ba người / lội xuống hầm tối | Ba người lội xuống hầm lò phản ứng Chernobyl, họ ra sao?
+short: 71-76 | Người máy hỏng / thì người làm | Robot chết vì phóng xạ, nên họ gọi con người
+== 1 giờ 23 phút | tense
+@ lab night : man 35 y85 c=white hat=beret point ; 🔴 65 y50 s1.2 beat ; "1:23:40" y14
+Một giờ sáng, 26 tháng 4 năm 1986. Trong phòng điều khiển, một người đàn ông bấm cái nút màu đỏ.
+Nút đó tên là AZ-5. Nhiệm vụ của nó chỉ có một: tắt lò phản ứng, ngay lập tức.
+@ red shake : %ruin 50 y55 s2.8 ; 💥 50 y35 s1.6 beat
+Vài giây sau, lò phản ứng nổ tung.
+Bạn không nghe nhầm. Cái phanh khẩn cấp đã làm chiếc xe lao xuống vực.
+@ dark : 🔴 35 y45 s1.6 ; "=" 50 y45 s2.0 ; 💥 66 y45 s1.6 ; "?" 85 y45 s2.0 +1
+Hôm nay ta sẽ đi tìm lý do. Và rồi đi theo những người đã phải lao vào dọn dẹp nó.
+Vì nếu câu chuyện chỉ có cái nút, thì tôi đã không kể.
+== Thành phố trẻ | happy
+@ city clear : %reactor 70 y60 s2.0 ; woman 20 happy ; kid 32 up happy ; 🎡 45 s1.3 ; "Pripyat" y14
+Cách nhà máy khoảng ba cây số có một thành phố mới tinh tên là Pripyat, ở Ukraina, lúc đó thuộc Liên Xô. Gần năm mươi nghìn người, tuổi trung bình chưa tới ba mươi.
+Có hồ bơi, rạp phim, hoa hồng khắp nơi. Một công viên giải trí sắp khai trương vào ngày 1 tháng 5.
+@ paper : 💧 20 y50 s1.0 ; "+" 31 y50 s1.4 ; ⚛️ 43 y50 s1.2 ; arrow 52 50 62 50 ; ♨️ 71 y50 s1.0 ; arrow 78 50 86 50 ; 💡 92 y50 s1.0
+Nhà máy điện hạt nhân nghe phức tạp, nhưng thật ra là một cái ấm đun nước khổng lồ. Nguyên tử vỡ ra, sinh nhiệt, đun sôi nước.
+Hơi nước quay tua bin, và bạn có điện để xem phim.
+@ blue : ⚛️ 28 y48 s1.6 beat ; line 60 25 60 60 s3 c=grey ; line 68 25 68 60 s3 c=grey ; line 76 25 76 60 s3 c=grey ; "Thanh điều khiển" 68 y74 s0.9
+Để cái ấm không sôi quá, người ta dùng những thanh điều khiển. Cắm xuống thì phản ứng chậm lại, rút lên thì mạnh lên.
+Giống bàn đạp phanh. Nhớ chi tiết này nhé.
+== Con số không ai nhìn thấy | mystery
+@ blue : ⚛️ 28 y45 s1.6 spin ; ✨ 48 y35 s0.6 to70 ; ✨ 48 y50 s0.6 to72 ; you 85 y80 c=blue s0.9 ; ❓ 85 y30 s0.8 +1
+Trước khi đi tiếp, ta cần hiểu kẻ thù. Phóng xạ là những hạt, những tia cực nhỏ bắn ra từ nguyên tử không ổn định. Chúng xuyên qua cơ thể bạn, làm đứt gãy những sợi thông tin bên trong tế bào.
+Vấn đề là bạn không thấy, không ngửi, không nghe được gì cả. Trong một căn phòng chết người, mọi thứ trông vẫn hoàn toàn bình thường.
+@ yellow : 🍌 20 y42 s1.1 ; ✈️ 44 y42 s1.1 ; 🩻 68 y42 s1.1 ; "rất ít" 20 y66 ; "ít" 44 y66 ; "vừa" 68 y66 ; ☢️ 88 y42 s1.1 +1
+Một chút phóng xạ thì ở đâu cũng có. Chuối có. Ngồi máy bay có. Chụp X quang thì nhiều hơn chút.
+Cơ thể bạn tự sửa được chừng đó, mỗi ngày. Chỉ là đêm hôm ấy, có những chỗ mà vài phút đứng yên đã nhiều hơn cả một đời cộng lại, rất nhiều lần.
+@ hospital : man 35 happy c=blue sit ; ⏳ 58 y42 s1.2 ; "Khỏe lại?" 78 y35 s1.1 ; ❌ 78 y58 s0.7 +1
+Và nó có một trò rất ác. Sau vài tiếng nôn mửa, người bị nhiễm nặng thường thấy đỡ hẳn. Họ ngồi dậy, nói cười, đòi về nhà.
+Các bác sĩ biết quãng đó tên là giai đoạn ủ bệnh. Bên trong, tủy xương đã ngừng làm việc. Vài ngày sau, bệnh quay lại.
+== Cuộc thử nghiệm vì an toàn | mystery
+@ office : man 30 write c=white ; 🔌 55 y45 s1.2 ; ❌ 55 y45 s0.8 +1 ; "?" 78 y40 s1.6 +1
+Điều trớ trêu là tất cả bắt đầu từ một bài thử nghiệm an toàn.
+Câu hỏi: nếu mất điện đột ngột, tua bin còn đang quay theo đà có đủ sức chạy máy bơm nước trong gần một phút, chờ máy phát dự phòng nổ máy không?
+@ lab : man 25 phone c=white ; ⏰ 60 y40 s1.3 ; "+10 giờ" 80 y40 s1.2 +1
+Bài thử định làm vào ban ngày. Nhưng thành phố Kyiv cần điện, nên bên điều độ yêu cầu hoãn lại.
+Hoãn khoảng mười tiếng. Nhóm đã chuẩn bị thì về nhà. Ca đêm bước vào, gần như không được báo trước. Kỹ sư ngồi bàn điều khiển mới 25 tuổi.
+@ lab night : man 25 scared c=white ; 📉 60 y45 s1.6 ; "30 MW" 82 y35 s1.2 +1
+Khi giảm công suất, họ lỡ để nó tụt gần về không. Lò gần như tắt.
+Đáng lẽ phải dừng, chờ một ngày rồi làm lại. Nhưng người chỉ huy muốn làm cho xong.
+@ red : 🏎️ 30 y55 s1.4 shake ; line 60 20 60 34 s3 c=grey ; line 68 20 68 34 s3 c=grey ; line 76 20 76 34 s3 c=grey ; "Phanh rút hết" 68 y60 +1
+Để kéo công suất lên lại, họ rút gần hết các thanh điều khiển ra khỏi lò. Rồi tắt bớt vài hệ thống bảo vệ, vì chúng cứ làm phiền bài thử.
+Tức là chiếc xe đang đứng yên trên dốc, phanh đã tháo, chân thì đạp ga.
+== Cái nút | tense
+@ paper : line 50 15 50 55 s4 c=grey ; line 50 55 50 72 s4 c=ink +1 ; "Phanh" 68 y34 ; "Ga!" 68 y64 s1.4 +1
+Và đây là bí mật mà những người trong phòng không được biết đầy đủ. Thanh điều khiển của loại lò này có phần đầu làm bằng than chì.
+Phần thân thì là phanh. Nhưng cái đầu than chì, khi mới đi vào, trong vài giây đầu, lại là chân ga.
+@ lab night : man 30 point c=white ; 🔴 60 y50 s1.2 beat ; 📈 82 y42 s1.4 +1
+Một giờ hai mươi ba phút bốn mươi giây. Bài thử vừa chạy, ai đó bấm AZ-5 để kết thúc.
+Hơn hai trăm thanh cùng lao xuống một lúc. Tất cả đều dẫn đầu bằng phần than chì.
+@ lab night shake : man 40 fall scared c=white ; 📈 70 y40 s2.0 shake ; "x100" y16 s1.6 +1
+Công suất vọt lên, gấp nhiều lần mức tối đa, trong vài giây. Nước biến thành hơi, tức thì, ở khắp nơi.
+Các thanh kẹt lại giữa chừng. Đúng lúc cái đầu than chì đang nằm ở chỗ nguy hiểm nhất.
+@ city night shake : %ruin 55 y60 s2.6 ; 💥 55 y35 s1.8 beat ; ⚫ 72 y30 s0.7 spin ; "1.000 tấn" y14 +1
+Hai tiếng nổ. Cái nắp lò nặng cả nghìn tấn bay lên như nắp nồi.
+Lõi lò mở toang ra trời đêm. Một cột sáng xanh nhạt chiếu thẳng lên những vì sao.
+== Lửa trên mái nhà | sad
+@ city night : %ruin 65 y60 s2.4 ; man 20 run c=red hat=visor ; man 34 run c=red hat=visor ; 🚒 10 s1.0 ; "1:28" y14
+Năm phút sau, xe cứu hỏa tới. Họ tưởng đây là một vụ cháy mái nhà bình thường. Không ai nói gì về phóng xạ.
+Họ mặc áo sơ mi, đội mũ, và trèo lên. Có người nhặt một mảnh than chì lên xem, hỏi: cái gì thế này?
+@ hospital : man 40 lie sick c=white ; nurse 70 sad L ; 👕 88 y70 s0.8 ; ☢️ 88 y45 s0.6 +1
+Họ thấy vị kim loại trong miệng. Rồi họ nôn. Trời chưa sáng, những người đầu tiên đã phải vào viện.
+Quần áo của họ bị ném xuống tầng hầm bệnh viện Pripyat. Nhiều chục năm sau, chúng vẫn còn nhiễm xạ.
+@ paper : "2" 25 y42 s2.2 ; "28" 52 y42 s2.2 +1 ; "134" 80 y42 s1.8 +1
+Đêm đó có hai công nhân thiệt mạng ngay. Trong những tuần sau, trong số 134 người bị bệnh phóng xạ cấp, 28 người không qua khỏi.
+Hầu hết là lính cứu hỏa và nhân viên nhà máy. Nhờ họ, lửa không lan sang lò số ba bên cạnh.
+@ office night : man 25 hold=📟 c=white ; "3,6" 58 y38 s2.4 ; man 85 smug c=ink L ; "Kịch kim" 58 y68 +1
+Trong khi đó, trong hầm chỉ huy, người ta cầm một cái máy đo và thở phào: ba phẩy sáu, không tốt lắm, nhưng không sao.
+Ba phẩy sáu là mức cao nhất mà cái máy đó đo được. Kim đã chạm vạch cuối. Mức thật cao hơn hàng nghìn lần.
+== Buổi sáng yên bình | mystery
+@ city dawn : kid 20 run happy ; woman 40 happy hold=🌹 ; %ruin 85 y55 s1.0 ; "26/4" y14
+Sáng thứ bảy, Pripyat thức dậy, trời rất đẹp. Trẻ con vẫn đi học. Có một đám cưới.
+Người ta thấy khói ở xa. Người ta thấy xe rửa đường phun bọt trắng. Không ai thông báo gì cả.
+@ city : police 25 hat=visor ; 🚌 50 s1.2 ; 🚌 68 s1.2 ; 🚌 86 s1.2 ; "36 giờ" y14 +1
+Tới chiều hôm sau, loa phát thanh mới vang lên. Mời các đồng chí tạm sơ tán. Mang theo giấy tờ và đồ ăn cho ba ngày.
+Đó là ba mươi sáu giờ sau vụ nổ. Khoảng 1.200 chiếc xe buýt chở cả thành phố đi trong một buổi chiều.
+@ street dusk : granny 30 sad hold=🐈 ; 🐕 60 s0.9 ; 🚌 88 s1.2 to98 ; "3 ngày" y14 ; ❌ 50 y14 s0.8 +1
+Thú nuôi phải để lại. Có những con chó chạy theo xe buýt cho tới khi không chạy nổi nữa.
+Ba ngày đó, tới nay vẫn chưa kết thúc.
+== Lễ diễu hành | tense
+@ city clear : kid 20 up happy hold=🚩 ; girl 36 up happy hold=🎈 ; woman 54 up happy ; ☢️ 84 y25 s0.7 float +1 ; "1/5 · Kyiv" y14
+Ngày 1 tháng 5, năm ngày sau vụ nổ. Ở Kyiv, thành phố hơn hai triệu dân, cách nhà máy khoảng một trăm cây số, lễ diễu hành vẫn diễn ra.
+Trẻ con mặc đồ đẹp, cầm cờ, cầm bóng bay, đi giữa đường suốt nhiều giờ. Đúng hôm đó, gió đổi hướng, thổi về phía thành phố.
+@ office : man 25 scared c=grey ; man 65 L angry c=ink ; 📞 45 y45 s0.9 shake ; "Đừng gây hoang mang" y14 s1.0 +1
+Có người biết. Mức phóng xạ đã tăng, và có quan chức địa phương từng muốn hủy buổi lễ.
+Nhưng lệnh từ trên xuống là: cứ làm, để cho thấy mọi thứ vẫn ổn. Người ta sợ sự hoảng loạn hơn là sợ thứ gây ra nó.
+@ street : woman 30 walk hold=🧳 sad c=blue ; kid 45 walk sad ; 🚂 80 s1.4 to95 ; "Tin đồn" y14 +1
+Vậy nên người dân phải tự đoán. Ai có người quen làm trong ngành thì nhận được một cuộc điện thoại nói nhỏ: đưa bọn trẻ đi ngay.
+Ga tàu chật cứng những bà mẹ và trẻ con. Sự thật đi vòng quanh thành phố bằng lời thì thầm, chậm hơn gió rất nhiều.
+== Đôi giày Thụy Điển | happy
+@ map : ☢️ 65 y65 s0.7 ; ☁️ 60 y55 s1.0 to35 toy20 ; "1.100 km" y14 +1
+Trong lúc đó, Moskva im lặng. Nhưng gió thì không biết giữ bí mật.
+Đám mây phóng xạ bay lên phía tây bắc, qua hơn một nghìn cây số, tới tận Thụy Điển.
+@ hall : man 35 shock c=yellow ; 👟 60 y75 s0.9 ; 🚨 80 y35 s1.0 beat ; "28/4" y14
+Sáng 28 tháng 4, ở nhà máy điện Forsmark, một nhân viên đi qua cổng kiểm tra phóng xạ. Máy hú lên.
+Lạ ở chỗ: anh ấy đang đi vào, chứ không phải đi ra. Phóng xạ nằm ở đế giày.
+@ lab : scientist 30 think ; 🌧️ 55 y35 s1.0 ; "Không phải ta!" 78 y40 +1 ; scientist 88 shrug L s0.8
+Họ kiểm tra khắp nhà máy, tưởng là mình bị rò rỉ. Không phải.
+Vậy là từ mưa. Họ dò theo hướng gió, và cái mũi tên chỉ thẳng về phía Liên Xô.
+@ office night : reporter 40 y85 ; "Có một tai nạn..." 65 y30 ; ⏱️ 85 y60 s0.7 +1
+Tối hôm đó, bản tin Liên Xô đọc một thông báo ngắn, chừng vài câu, rồi chuyển sang tin khác.
+Cả thế giới biết tới Chernobyl nhờ một đôi giày.
+== Ba người đàn ông trong hầm nước | tense
+@ red : %ruin 50 y42 s2.0 ; 🔥 50 y40 s0.8 beat ; 💧 50 y82 s1.2 x3 ; ⬇️ 50 y64 s0.8 +1
+Lò vẫn cháy. Trực thăng thả xuống khoảng năm nghìn tấn cát, đất sét, chì. Nhưng ở bên dưới có một vấn đề.
+Một khối nhiên liệu nóng chảy đang ăn dần xuống sàn. Mà ngay dưới sàn là những bể nước lớn. Các nhà khoa học lo rằng nếu hai thứ đó gặp nhau, sẽ có thêm một vụ nổ hơi nước nữa.
+@ cave black : diver 30 walk ; diver 48 walk ; diver 66 walk ; 🔦 80 y55 s0.8
+Phải có người xuống mở van xả nước. Van nằm trong hành lang ngập nước, tối đen, đầy phóng xạ.
+Ba người đi: Alexei Ananenko, Valeri Bezpalov, và Boris Baranov, trưởng ca, người cầm đèn.
+@ cave black : diver 35 think ; line 10 70 92 70 s3 c=grey ; ⚙️ 70 y60 s1.2 spin +1 ; "?" 40 y25 s1.4
+Họ lần theo một đường ống trong bóng tối, chỉ mong nó dẫn tới đúng chỗ.
+Nó dẫn đúng. Van không kẹt. Nước bắt đầu chảy, và họ nói đó là âm thanh hay nhất họ từng nghe.
+@ blue : man 25 happy c=blue ; man 45 happy c=blue ; man 65 happy c=blue ; ✅ 85 y40 s1.2 +1
+Trên mạng, người ta hay kể rằng cả ba chết sau vài tuần, chôn trong quan tài chì. Nghe rất bi tráng. Và hoàn toàn sai.
+Cả ba đều sống. Baranov mất vì bệnh tim năm 2005, gần hai mươi năm sau. Hai người kia còn tiếp tục làm trong ngành.
+== Những người máy sinh học | epic
+@ city grey : 🤖 40 y50 s1.2 shake ; ☢️ 70 y45 s1.0 ; ❌ 40 y48 s1.0 +1
+Trên mái nhà vẫn còn những mảnh than chì và nhiên liệu, phóng xạ cực mạnh. Phải hất chúng xuống lại lò, thì mới đậy lại được.
+Người ta đưa robot lên. Phóng xạ làm cháy mạch điện, robot đứng hình.
+@ city grey : soldier 30 dig hat=visor c=grey ; soldier 55 run hat=visor c=grey hold=🪨 ; count 90 0 82 18 "giây"
+Vậy là họ gọi con người. Những người lính trẻ, tự may giáp bằng những tấm chì.
+Luật chơi: chạy lên, xúc một hai xẻng, ném xuống, chạy về. Chừng chín mươi giây. Đôi khi ít hơn. Rồi về nhà, vì đã nhận đủ liều cho cả đời.
+@ city dusk : soldier 20 y85 x6 s0.7 hat=visor c=grey ; "3.828 người" y14 +1
+Họ tự gọi mình, nửa đùa nửa thật, là những người máy sinh học.
+Hơn ba nghìn tám trăm người đã lên mái nhà đó.
+@ field grey : man 25 dig c=brown x3 ; 🚁 70 y25 s1.2 float ; 🚜 82 s1.2 ; "600.000" y14 +1
+Còn cả nước thì gửi tới thợ mỏ, tài xế, y tá, phi công, lính. Họ đào hầm, rửa đường, chôn cả những ngôi làng.
+Tổng cộng khoảng sáu trăm nghìn người được công nhận là người dọn dẹp Chernobyl. Phần lớn chúng ta không biết tên một ai.
+@ city : %reactor 50 y58 s2.4 ; "206 ngày" y14 +1
+Tới tháng 11, họ xây xong một chiếc hộp bê tông thép khổng lồ, trùm lên lò số bốn.
+Người ta gọi nó là quan tài đá. Dựng trong hơn hai trăm ngày, ở nơi phóng xạ nhất hành tinh.
+== Những người dưới lòng đất | epic
+@ cave hot : man 22 dig c=tan ; man 40 dig c=tan ; man 58 dig c=tan ; "50°C" 82 y30 s1.4 +1
+Có một nhóm nữa ít khi được nhắc tới: thợ mỏ. Khoảng bốn trăm người được gọi tới để đào một đường hầm ngay bên dưới lò phản ứng.
+Dưới đó nóng tới gần năm mươi độ, không dám bật quạt vì sợ thổi bụi phóng xạ lên. Họ cởi áo, bỏ khẩu trang, vì không thở nổi, và đào tiếp.
+@ cave : man 25 push c=tan ; 🛒 45 s1.2 to60 ; "≈ 1 tháng" 78 y30 ; "Không dùng tới" 78 y50 s1.1 +1
+Kế hoạch là đặt một hệ thống làm mát ở đó để chặn khối nhiên liệu nóng chảy. Họ làm xong nhanh hơn dự kiến rất nhiều.
+Rồi khối nhiên liệu tự nguội trước khi tới nơi. Hệ thống làm mát chưa bao giờ được dùng. Nhưng lúc đào, không ai trong số họ biết điều đó, và họ vẫn đào.
+@ tomb black : 🐘 58 y62 s1.8 ; 🔦 25 y50 s0.9 ; "Chân voi" 58 y25 s1.1 +1
+Cuối năm đó, trong một hành lang dưới lò, người ta tìm thấy khối nhiên liệu, bê tông và cát đã chảy lẫn vào nhau rồi đông cứng, nhăn nheo như da voi.
+Họ gọi nó là chân voi. Ngày ấy, đứng cạnh nó vài phút là đủ chết người. Nó vẫn nằm đó tới hôm nay, nguội dần, và không ai mang đi được.
+== Một cái máy đo | mystery
+@ village : reporter 25 y86 hold=📟 ; 🌳 50 s1.2 ; 🏠 72 s1.3 ; "Bíp" 38 y28 s0.9 ; "Bíp bíp bíp" 60 y22 s1.1 +1
+Điều khó chịu nhất về phóng xạ là nó rất tùy hứng. Người đi dọn cầm máy đo, bước trên cỏ: kêu nhè nhẹ. Bước thêm hai mét, tới gốc cây: kêu inh ỏi.
+Mưa đã rửa bụi xuống theo cách của mưa: chỗ nhiều, chỗ ít. Có ngôi làng phải bỏ đi, trong khi làng bên cạnh thì không sao.
+@ field : soldier 25 dig ; soldier 45 dig ; 🏠 72 s1.3 shake to72 ; "Chôn cả làng" y14 s1.1 +1
+Ở nơi nặng nhất, họ hớt cả lớp đất mặt lên. Rồi họ đào hố, đẩy những ngôi nhà gỗ xuống, và lấp lại. Trên mỗi gò đất cắm một tấm biển nhỏ hình cánh quạt.
+Có lẽ đó là lần đầu tiên trong lịch sử, người ta phải đem chôn những ngôi nhà.
+== Bao nhiêu người? | sad
+@ paper : "≈ 30" 22 y42 s1.6 ; "4.000" 50 y42 s1.6 +1 ; "?" 78 y42 s2.2 +1
+Vậy Chernobyl đã lấy đi bao nhiêu mạng người? Câu trả lời thành thật là: không ai biết chắc.
+Khoảng ba mươi người chết trong những tháng đầu. Các cơ quan của Liên Hợp Quốc ước tính về lâu dài có thể tới khoảng bốn nghìn. Có nhóm nghiên cứu đưa ra con số cao hơn nhiều lần, và họ vẫn tranh luận.
+@ hospital : kid 35 sit sad ; doctor 60 L ; 🥛 82 y60 s1.0 ; ☢️ 82 y38 s0.6 +1
+Có một điều thì rõ ràng: hàng nghìn trẻ em bị ung thư tuyến giáp, nhiều em vì uống phải sữa nhiễm xạ trong những ngày đầu.
+May mắn là hầu hết được chữa khỏi. Nhưng đáng ra chuyện đó tránh được, nếu có ai nói với bố mẹ chúng một câu: đừng cho con uống sữa.
+@ court : man 30 bow sad c=grey ; judge 70 L ; 🤐 50 y35 s1.0 +1
+Người vận hành bị đưa ra tòa. Họ có lỗi thật: họ đã phá nhiều quy định.
+Nhưng những kỹ sư thiết kế đã biết về cái đầu than chì từ mấy năm trước. Không ai cảnh báo cho phòng điều khiển. Bí mật đó mới là vết nứt đầu tiên.
+== Những bà cụ quay về | happy
+@ village : granny 28 happy c=red ; granny 48 laugh c=blue ; 🐓 66 y84 s0.7 ; 🏠 84 s1.4 ; "Babushka" y14
+Không phải ai cũng chịu đi. Sau vài tháng, hơn một nghìn người, phần lớn là các cụ già, lẻn qua hàng rào, băng rừng quay về làng cũ.
+Lính gác bắt được thì đưa ra. Các cụ lại quay vào. Cuối cùng chính quyền làm ngơ.
+@ village : granny 30 dig happy c=red ; 🥔 50 y84 s0.8 ; ☢️ 72 y35 s0.8 ; 💬 40 y25 s0.7 ; "Đói mới sợ" 58 y18 s0.9 +1
+Các cụ trồng khoai, nuôi gà, nấu rượu, trên mảnh đất mà khoa học bảo là không nên ở. Có cụ nói: tôi đã qua nạn đói, qua chiến tranh, giờ lại sợ thứ mình không nhìn thấy à?
+Nhiều cụ sống tới tám, chín mươi tuổi. Điều đó không có nghĩa là phóng xạ vô hại. Nó chỉ cho thấy, với một số người, mất nhà cũng là một thứ bệnh.
+@ city grey : 🎡 40 s2.2 still ; you 75 think L ; 📷 60 y82 s0.6 ; "Chưa từng khai trương" y14 s0.9 +1
+Còn Pripyat thì đứng yên. Trong trường học, vở vẫn mở trên bàn. Chiếc vòng đu quay màu vàng trong công viên chưa bao giờ có ngày khai trương chính thức.
+Nó trở thành một trong những vật được chụp ảnh nhiều nhất thế giới, chính vì chẳng có đứa trẻ nào ngồi trên đó.
+== Khu rừng không người | calm
+@ forest : 🐺 25 s1.0 ; 🐎 50 s1.2 ; 🦌 78 s1.1 ; ☢️ 90 y30 s0.6
+Bạn nghĩ nơi đó bây giờ là sa mạc chết? Ngược lại.
+Trong vùng cấm rộng hàng nghìn cây số vuông, rừng mọc xuyên qua các căn hộ. Sói, nai sừng, linh miêu, cả ngựa hoang quý hiếm sống ở đó.
+@ forest dusk : 🐺 40 s1.1 ; you 75 think L ; "Người > phóng xạ" y16 s1.0 +1
+Không phải vì phóng xạ tốt cho chúng. Phóng xạ vẫn gây hại.
+Chỉ là, với thú rừng, sự vắng mặt của con người có lẽ quan trọng hơn. Đó là câu khen khó nghe nhất mà ta từng nhận được.
+@ city clear : %reactor 50 y60 s1.8 ; circle 50 52 24 ; "36.000 tấn" y14 +1
+Có một chuyện ít người tin: ba lò còn lại vẫn chạy tiếp. Lò cuối cùng chỉ tắt vào tháng 12 năm 2000.
+Năm 2016, người ta kéo một mái vòm thép nặng 36.000 tấn trùm lên chiếc quan tài cũ. Nó cao tới mức có thể chứa cả tượng Nữ thần Tự do.
+== Cái nút thật sự | mystery
+@ yellow : you 25 think ; 🔴 55 y45 s1.4 ; 🤐 80 y45 s1.4 +1
+Quay lại câu hỏi ban đầu. Vì sao cái nút dừng lại gây nổ? Về vật lý thì là do than chì.
+Còn về con người, là do nhiều người đã biết có vấn đề, và ai cũng nghĩ rằng nói ra thì phiền phức hơn là im lặng.
+@ blue : man 28 pointup c=white say="Dừng lại!" ; ✅ 62 y45 s1.2 +1 ; 🏭 82 y60 s1.4
+Cái nút khẩn cấp tốt nhất trong mọi nhà máy, mọi bệnh viện, mọi công ty, không nằm trên bảng điều khiển.
+Nó là một người dám nói: khoan đã, có gì đó sai sai, và được người khác lắng nghe.
+@ dark : you 30 say="?" ; ☢️ 70 y48 s1.4 ; 💬 50 y20 s0.8 beat +1
+Bạn đã bao giờ thấy có gì đó sai ở chỗ làm hay ở trường, mà không dám nói chưa?
+Kể ở phần bình luận nhé, giấu tên cũng được. Biết đâu câu chuyện của bạn là cái nút của một người khác.

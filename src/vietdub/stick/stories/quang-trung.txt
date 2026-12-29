@@ -1,0 +1,203 @@
+title: Ăn Tết sớm để đi đánh trận: Quang Trung và 5 ngày Tết Kỷ Dậu 1789
+about: Từ đêm 30 Tết tới trưa mồng 5, đội quân của Quang Trung đánh tan quân Thanh và vào Thăng Long.
+source: Zing News: Trận Ngọc Hồi - Đống Đa trong sử sách Việt - Trung | https://znews.vn/tran-ngoc-hoi-dong-da-230-nam-truoc-trong-su-sach-viet-trung-post914995.html
+source: Báo Giáo dục Việt Nam: Nhìn lại trận Ngọc Hồi - Đống Đa năm 1789 | https://giaoduc.net.vn/tieu-diem/nhin-lai-tran-ngoc-hoi-dong-da-nam-1789-post195246.gd
+source: HistoryNet: The First Tet Offensive of 1789 | https://www.historynet.com/the-first-tet-offensive-of-1789.htm
+source: Hoàng Lê nhất thống chí, hồi thứ mười bốn | https://luatminhkhue.vn/ke-lai-doan-trich-hoang-le-nhat-thong-chi.aspx
+tags: Quang Trung, Nguyễn Huệ, Ngọc Hồi Đống Đa, Tây Sơn, lịch sử Việt Nam, Tết Kỷ Dậu 1789
+short: 51-56 | Đêm mồng 3 Tết / chiếm đồn không tốn mũi tên | Vây đồn giặc đêm mồng 3 Tết mà không tốn một mũi tên
+short: 62-70 | Lá chắn làm từ / rơm ướt | Lá chắn rơm ướt đã phá đồn Ngọc Hồi thế nào?
+short: 83-90 | Tướng giặc bỏ chạy / không kịp mặc giáp | Tôn Sĩ Nghị bỏ chạy, ngựa không kịp đóng yên
+== Bữa tất niên lạ lùng | mystery
+@ camp night : viet 20 sit happy x3 s0.8 ; 🍲 48 y70 s0.8 ; general 72 point L ; 🏮 90 y30 s0.7 float
+Ninh Bình, đêm cuối tháng Chạp. Một trăm nghìn người lính đang ăn Tết. Chỉ có điều, Tết chưa tới.
+Bánh chưng, rượu, thịt, đủ cả. Nhưng ngoài kia không có pháo. Và ai cũng buộc sẵn hành lý.
+@ red : general 30 pointup ; "Mồng 7" 68 y42 s1.8 beat +1
+Vì người đứng đầu họ vừa nói: ta ăn Tết trước đi đã. Còn cái Tết thật, thì hẹn nhau ở Thăng Long.
+Ông hẹn hẳn ngày: mồng bảy tháng Giêng, vào thành mở tiệc ăn mừng.
+@ map : 🏯 60 y30 s0.8 ; soldier 60 y55 x7 s0.5 c=navy hat=hanhelm ; "?" 85 y40 s1.6 +1
+Nghe rất oai. Trừ một chi tiết: Thăng Long lúc đó đang có một đội quân nước ngoài đóng kín, và họ tự xưng là hai mươi chín vạn người.
+Vậy ông vua này là ai, và lấy đâu ra sự tự tin đó?
+== Vua chạy đi cầu cứu | tense
+@ hall : king 30 scared c=gold ; "1788" y14 ; 🐎 78 s0.9 to95
+Quay lại vài tháng. Đất nước khi ấy tan nát sau hơn hai trăm năm chia cắt, và nhà Tây Sơn vừa đánh sập cả hai thế lực Trịnh, Nguyễn.
+Vua Lê Chiêu Thống mất ngôi, bỏ chạy, và làm một việc mà sử sách không bao giờ quên: cho người sang cầu cứu nhà Thanh.
+@ court : emperor 50 c=gold hat=hanhelm smug ; 📜 28 y45 s0.8 float ; general 80 L bow c=navy hat=hanhelm
+Hoàng đế Càn Long nghe xong thì thấy một cơ hội đẹp. Danh nghĩa là giúp vua Lê. Còn thực tế thì ai cũng hiểu.
+Ông giao việc cho Tôn Sĩ Nghị, tổng đốc Lưỡng Quảng, một quan văn rất muốn lập công.
+@ mountain grey : soldier 15 x6 s0.7 walk c=navy hat=hanhelm to35 ; 🚩 70 y40 s1.0 shake ; "29 vạn" y14 +1
+Cuối năm 1788, quân Thanh chia nhiều đường tràn qua biên giới.
+Con số hai mươi chín vạn là họ tự hô lên. Nhiều nhà nghiên cứu cho rằng thực tế ít hơn khá nhiều. Nhưng ít hơn thì vẫn là rất đông.
+@ street : ngo 25 think c=blue ; general 50 angry fight ; 💬 38 y22 s0.8 ; "Lui?" 75 y30 s1.2 +1
+Ở Thăng Long, quân Tây Sơn chỉ có một nhúm người giữ thành. Đánh thì chết. Có viên tướng vẫn đòi đánh.
+Nhưng quan văn Ngô Thì Nhậm nói một câu rất lạ: cứ cho chúng ngủ trọ một đêm, rồi lại đuổi đi.
+@ river : %junk 25 y62 s1.1 to70 ; soldier 15 walk L x3 s0.7 ; ❌ 85 y30 s0.7 ; "Tam Điệp" y14 +1
+Thế là họ rút. Không mất một người. Rút về dãy núi Tam Điệp ở Ninh Bình, chặn cả đường bộ lẫn đường thủy.
+Rồi cho ngựa phi suốt ngày đêm vào Phú Xuân, tức là Huế bây giờ, báo tin cho Nguyễn Huệ.
+== Người anh hùng nóng tính | epic
+@ hall : general 35 angry shake ; ✉️ 65 y45 s0.8 drop ; "Phú Xuân" y14
+Nguyễn Huệ lúc đó 35 tuổi. Từ năm mười mấy tuổi tới giờ, ông đi đánh trận, và chưa thua trận lớn nào.
+Nhận thư xong, ông nổi giận, định cầm quân đi ngay.
+@ mountain dawn : king 45 up c=red ; viet 15 bow s0.8 x2 ; viet 80 bow L s0.8 x2 ; "22/12/1788" y14 +1
+Nhưng các tướng can: khoan đã. Muốn dân miền Bắc theo mình thì phải có danh nghĩa. Xin ngài lên ngôi trước.
+Ông nghe. Người ta đắp đàn ở núi Bân, và ngày 25 tháng Mười Một âm lịch, Nguyễn Huệ thành hoàng đế Quang Trung. Cũng ngay ngày hôm đó, ông xuất quân.
+@ camp : king 30 point c=red ; viet 60 x5 s0.7 up L ; "10 vạn" y14 +1 ; 🐘 90 s1.0 +1
+Bốn ngày sau, đoàn quân tới Nghệ An. Ở đó họ dừng lại hơn mười ngày để tuyển thêm lính: cứ ba người trai tráng thì lấy một.
+Quân số vượt mười vạn, thêm vài trăm con voi. Phần đông trong số đó vài tuần trước còn đang cày ruộng.
+@ village : elder 30 c=grey ; king 62 L think c=red ; 💬 46 y24 s0.8 ; "10 ngày" 82 y30 s1.0 +1
+Quang Trung ghé hỏi một ông già ở ẩn nổi tiếng thông thái, Nguyễn Thiếp: ông thấy trận này thế nào?
+Ông già đáp: quân Thanh ở xa tới, không biết ta mạnh yếu ra sao. Bệ hạ đi chuyến này, không quá mười ngày, giặc sẽ tan.
+@ field : viet 20 walk s0.9 ; viet 44 walk s0.9 ; 🛏️ 32 y64 s0.8 ; viet 78 run s0.9 ; "?" 88 y30 s1.2 +1
+Đội quân này đi nhanh tới mức sinh ra truyền thuyết. Người ta kể rằng lính chia tổ ba người, hai người khiêng võng cho người thứ ba ngủ, rồi đổi nhau, đi suốt ngày đêm.
+Chuyện cái võng không có trong chính sử, nên hãy coi là lời kể. Nhưng tốc độ thì có thật, và đối phương không hề ngờ tới.
+== Bài toán trên giấy | tense
+@ paper : "29 vạn" 25 y32 s1.4 c=navy ; "10 vạn" 75 y32 s1.4 c=red ; "đồn lũy, đại bác" 25 y55 s0.8 ; "đi bộ hàng trăm cây" 75 y55 s0.8 +1
+Dừng lại một phút và nhìn cuộc chiến này như một bài toán. Bên kia đông hơn, theo lời họ nói là gấp ba. Họ có đồn lũy, có đại bác, có thành trì để dựa lưng.
+Bên này thì đông lính mới, vừa đi bộ hàng trăm cây số, và phải tấn công lên những bức tường đã dựng sẵn.
+@ yellow : king 22 think c=red ; "Xa nhà" 55 y28 ; "Chủ quan" 55 y46 ; "Đang ăn Tết" 55 y64 +1
+Vậy Quang Trung nhìn thấy gì mà người khác không thấy? Ông thấy ba thứ. Một, họ ở xa nhà, lương thực phải chở qua núi. Hai, họ thắng dễ quá nên coi thường đối thủ.
+Và ba, họ có ngày nghỉ. Một đội quân có lịch nghỉ Tết là một đội quân mà ta biết chính xác lúc nào nó yếu nhất.
+@ camp dusk : viet 20 up angry s0.9 x3 ; king 72 L pointup c=red say="Đánh!" ; 🚩 90 y35 s0.9 shake
+Trước lúc lên đường, ông nói với quân lính mấy câu mà tới nay học sinh vẫn học. Đánh cho để dài tóc. Đánh cho để đen răng.
+Tóc dài, răng đen là cách ăn mặc của người Việt khi ấy. Ông không nói về đất đai hay ngai vàng. Ông nói: đánh để được tiếp tục là chính mình.
+== Xin lỗi, tôi biết các anh sẽ rút | calm
+@ camp grey : king 70 L c=red ; general 30 kneel scared ; ngo 45 kneel c=blue ; "20 tháng Chạp" y14
+Ngày 20 tháng Chạp, vua tới Tam Điệp. Các tướng giữ thành ra đón, vác gươm trên lưng xin chịu tội, vì đã bỏ Thăng Long mà không đánh.
+Theo phép quân, chuyện đó đủ mất đầu.
+@ camp : king 65 L happy c=red ; ngo 35 shock c=blue ; 💡 50 y22 s0.9 beat +1
+Nhưng Quang Trung nói: các khanh tránh mũi nhọn của giặc, để bên trong thì kích động lòng quân, bên ngoài thì làm chúng kiêu căng. Kế này hẳn là của Ngô Thì Nhậm.
+Hỏi ra thì đúng thật. Ông tha cho tất cả.
+@ paper : king 25 think c=red ; "1. Đánh" 62 y32 s1.1 ; "2. Giảng hòa" 62 y52 s1.1 +1
+Và ông nói thêm một điều cho thấy ông nhìn xa tới đâu: ta đã có sẵn kế đánh, trong mười ngày là đuổi được chúng.
+Nhưng nước họ lớn gấp mười nước ta. Thua một trận, họ sẽ nuôi hận. Nên đánh xong phải có người khéo nói để dập lửa chiến tranh. Trận còn chưa đánh, ông đã chọn xong người đi hòa giải.
+== Trong lúc đó, ở Thăng Long | happy
+@ tavern night : general 30 c=navy hat=hanhelm laugh hold=🍶 ; soldier 55 dance laugh c=navy hat=hanhelm ; soldier 78 sit laugh c=navy hat=hanhelm ; 🏮 45 y25 s0.7 float
+Trong khi đó, tổng đốc Tôn Sĩ Nghị đang có những ngày đẹp nhất đời.
+Ông vào Thăng Long gần như không gặp kháng cự. Trong đầu ông, cuộc chiến đã xong. Ông cho quân nghỉ ăn Tết, hẹn mồng sáu mới ra quân.
+@ hall : king 25 bow sad c=gold ; general 70 L smug sit c=navy hat=hanhelm ; "Chờ." 50 y25 s1.1 +1
+Vua Lê Chiêu Thống ngày nào cũng phải tới dinh ông ta chầu chực, có khi còn không được gặp.
+Dân trong thành thì thầm: nước Nam từ khi có vua tới giờ, chưa thấy vị vua nào luồn cúi đến thế.
+@ street dusk : soldier 25 hold=🐔 laugh run c=navy hat=hanhelm ; granny 60 angry point ; peasant 80 sad L
+Lính thì tản ra khắp nơi, kiếm củi, buôn bán, cướp bóc. Giá gạo tăng, dân đói, đúng dịp giáp Tết.
+Tất nhiên, họ có dựng một chuỗi đồn chặn đường phía nam. Đồn lớn nhất tên là Ngọc Hồi. Và họ tin rằng không ai đánh nhau vào ngày Tết.
+== Đêm 30 | tense
+@ camp night : king 25 point c=red ; "1" 50 y30 ; "2" 58 y45 ; "3" 66 y30 ; "4" 74 y45 ; "5" 82 y30 ; arrow 50 62 86 62 c=red +1
+Đêm 30, ăn Tết sớm xong, năm đạo quân xuất phát.
+Một đạo đi thẳng theo đường cái. Một đạo vòng phía tây. Các đạo còn lại theo đường thủy, chặn sẵn lối về nước của giặc. Đây không phải là đánh đuổi. Đây là cái lưới.
+@ river night fog : viet 20 crawl s0.8 x3 ; soldier 72 sleepy sit c=navy hat=hanhelm ; 🌑 85 y18 s0.6
+Họ vượt sông Gián Khẩu trong đêm giao thừa, đánh tan toán quân canh đầu tiên.
+Rồi tới một chi tiết quyết định tất cả: họ đuổi theo và bắt sống hết quân do thám. Không để sót một người nào.
+@ dark : 🤐 30 y45 s1.6 ; 🏯 72 y45 s1.4 ; ❌ 51 y45 s0.8 +1
+Bạn thử nghĩ xem điều đó nghĩa là gì. Năm 1789 không có điện thoại. Tin tức chỉ chạy nhanh bằng đôi chân của người mang nó.
+Nên khi không ai chạy về được, thì ở Thăng Long, người ta vẫn tiếp tục nâng ly.
+@ village night fog : 🏚️ 50 s1.4 ; viet 12 x4 s0.6 crawl ; viet 88 x4 s0.6 crawl L ; "Mồng 3 Tết" y14
+Nửa đêm mồng ba Tết, họ tới đồn Hà Hồi. Quân trong đồn đang ngủ say.
+Quang Trung cho người lặng lẽ vây kín cả làng, rồi bắc loa lên gọi.
+@ village night fog : viet 14 x4 s0.6 up say="DẠ!" ; viet 86 x4 s0.6 up L ; soldier 50 shock up c=navy hat=hanhelm shake
+Từ trong bóng tối, quân lính thay phiên nhau dạ ran. Nghe như có hàng vạn người ở mọi phía.
+Trong đồn, người ta choàng tỉnh, không nhìn thấy gì, chỉ nghe tiếng dạ vang trời.
+@ village night : soldier 45 kneel scared up c=navy hat=hanhelm x3 s0.8 ; ⚔️ 80 y60 s0.7 drop ; "0" y16 s1.6 +1
+Họ rụng rời, xin hàng ngay. Lương thực, vũ khí bị lấy sạch.
+Không một mũi tên nào phải bắn ra. Chỉ bằng một cái loa.
+== Ngọc Hồi | epic
+@ field dawn fog : 🏰 72 s1.6 ; 💣 40 s0.4 x3 ; king 15 c=red ; "Mồng 5" y14
+Nhưng Ngọc Hồi thì khác. Đây là đồn mạnh nhất, cách Thăng Long hơn chục cây số, với lũy đất cao, đại bác, chông sắt, và địa lôi chôn khắp xung quanh.
+Mờ sáng mồng năm, quân Tây Sơn đứng trước nó.
+@ field dawn : 🐘 20 s1.2 to45 ; 🐘 32 s1.3 to58 ; 🐎 82 s0.9 to98 shake +1
+Mở màn là voi. Hơn một trăm con, dàn hàng xông lên.
+Kỵ binh nhà Thanh phi ra đón. Nhưng ngựa của họ chưa từng thấy voi. Chúng hí lên, quay đầu, giẫm đạp lên nhau mà chạy ngược vào đồn.
+@ field : 🏰 75 s1.6 ; 💥 45 y60 s0.9 beat ; 💥 58 y70 s0.7 beat ; viet 15 guard s0.8 x3
+Từ trên lũy, đại bác và tên bắn xuống như mưa. Cứ xông thẳng vào thì bao nhiêu người cũng hết.
+Vậy làm sao đi qua một bức tường lửa? Quang Trung đã chuẩn bị sẵn từ trước, bằng thứ rẻ nhất mà nhà nông nào cũng có: rơm.
+@ paper : 🚪 28 y50 s1.6 ; "+" 42 y50 s1.6 ; 🌾 56 y50 s1.4 ; "+" 69 y50 s1.6 ; 💧 82 y50 s1.2
+Ông cho ghép cứ ba tấm ván làm một, bên ngoài phủ rơm nhúng nước, làm cả thảy hai mươi bức.
+Tên cắm vào rơm thì mắc lại. Lửa chạm vào nước thì tắt. Đó là một chiếc xe tăng bằng rơm, năm 1789.
+@ field : 🚪 40 s1.5 to55 ; viet 30 push x4 s0.7 to45 ; 🏰 84 s1.5 ; 🔥 66 y60 s0.7 beat
+Mười người khỏe nhất khiêng một bức, lưng giắt dao ngắn. Hai mươi người cầm vũ khí nép phía sau. Rồi tất cả dàn thành hàng ngang, tiến lên.
+Nhà vua cưỡi voi đi ngay phía sau, đốc thúc.
+@ field fog : 💨 70 y50 s1.3 to35 ; soldier 86 smug c=navy hat=hanhelm L ; 🌬️ 15 y30 s0.9 +1 ; viet 25 guard s0.8 x2
+Quân Thanh dùng ống phun khói lửa, định làm đối phương mù mắt. Khói mù mịt, cách gang tấc không thấy gì.
+Nhưng đúng lúc đó, gió đổi chiều. Khói quay ngược lại, trùm kín chính cái đồn.
+@ field shake : viet 38 fight angry x3 s0.8 ; soldier 72 fight scared L x3 s0.8 c=navy hat=hanhelm ; 🚪 52 y80 s0.9 r80 drop
+Hai bên chạm nhau, ván quăng xuống đất, dao ngắn rút ra. Lũy vỡ.
+Quân Thanh bỏ chạy, và giẫm lên chính bãi địa lôi của mình.
+@ field grey : soldier 15 run scared c=navy hat=hanhelm x4 s0.7 to55 ; 🐘 85 s1.4 to72 ; "Đầm Mực" y14 +1
+Số còn lại chạy về phía Thăng Long, thì thấy trên đê có bụi cờ mở trống dong. Họ hoảng, rẽ sang đường vòng.
+Đường vòng dẫn tới Đầm Mực. Một đạo voi đã đợi sẵn ở đó từ đêm. Cái lưới khép lại.
+== Nếu bạn là người khiêng ván | mystery
+@ field dawn fog : you 30 scared hat=nonla c=brown ; 🚪 45 s1.4 ; viet 62 hold=🔪 s0.9 ; ❤️ 30 y35 s0.6 beat +1
+Thử đứng vào chỗ của một người trong nhóm mười người đó. Bạn hai mươi tuổi, mấy tuần trước còn đang gặt lúa ở Nghệ An. Tay bạn giữ một góc tấm ván ướt, nặng trĩu.
+Bạn không nhìn thấy gì phía trước, ngoài rơm. Bạn chỉ nghe tiếng tên cắm phập phập, và tiếng người bên cạnh thở.
+@ field fog : viet 20 push x4 s0.7 ; 🚪 38 s1.3 ; arrow 48 60 70 60 c=red ; "Không ai được dừng" y16 +1
+Cả bức tường chỉ có tác dụng khi mười người cùng bước. Một người hoảng, buông tay, là hai mươi người phía sau hở ra.
+Nên thứ khó làm nhất trong trận này không phải là ghép ván. Mà là làm cho mấy trăm người chưa từng đánh trận tin rằng người bên cạnh sẽ không bỏ chạy.
+== Cùng giờ đó, phía bên kia thành | tense
+@ field night : 🔥 20 y60 s0.7 beat ; 🔥 32 y56 s0.7 beat ; 🔥 44 y60 s0.7 beat ; 🔥 56 y56 s0.7 beat ; 🏯 82 s1.4 ; "Đống Đa" y14 +1
+Cùng rạng sáng hôm ấy, ở phía tây nam thành, đô đốc Long đánh úp đồn Khương Thượng.
+Nơi đó ngày nay bạn vẫn đi ngang qua giữa Hà Nội, với cái tên gò Đống Đa.
+@ village night : 🐉 50 y45 s1.6 shake ; viet 20 run s0.7 x3 ; soldier 82 shock L c=navy hat=hanhelm
+Theo lời kể, dân chín xã quanh vùng bện rơm thành những con rồng dài, tẩm dầu, đốt lên, rồi cùng quân lính vây kín đồn.
+Hãy hình dung bạn là một người lính xa nhà, tỉnh dậy trên đất lạ, và thấy một con rồng lửa đang trườn về phía mình.
+@ grave grey : 🌳 55 s1.6 ; general 25 sad c=navy hat=hanhelm
+Viên tướng giữ đồn, Sầm Nghi Đống, thấy không còn đường thoát, đã tự kết liễu đời mình.
+Về sau, trong lúc hòa giải, chính người Việt cho phép lập một ngôi miếu nhỏ thờ ông ở Hà Nội. Đánh thì đánh, nhưng người chết rồi thì vẫn thắp cho một nén nhang.
+== Cây cầu | sad
+@ bedroom night : general 45 shock c=navy ; soldier 78 run scared L c=navy hat=hanhelm say="Chúng tới!" ; "Canh tư" y14
+Tôn Sĩ Nghị đang chờ tin từ Ngọc Hồi, thì nghe tin đồn phía tây đã mất, và tiếng súng đang ở rất gần.
+Gần tới mức không còn kịp nghĩ.
+@ street night : 🐎 45 s1.4 to90 ; general 45 y60 s0.9 scared c=navy to90 ; ❌ 15 y30 s0.7 ; 🛡️ 22 y60 s0.7 drop +1
+Sách chép lại rằng vị tổng đốc sợ mất mật: ngựa không kịp đóng yên, người không kịp mặc áo giáp.
+Ông cùng mấy kỵ binh chuồn trước qua cầu phao, nhằm hướng bắc mà chạy. Không báo cho ai.
+@ river dawn : line 5 62 95 62 s3 c=brown ; soldier 18 y58 run x7 s0.6 scared c=navy hat=hanhelm to30
+Khi quân lính biết chủ tướng đã đi, tất cả đổ ra bờ sông Hồng. Hàng vạn người, một cây cầu phao.
+Ai cũng muốn qua trước. Họ xô nhau xuống nước.
+@ river grey shake : line 5 62 40 70 s3 c=brown ; line 60 70 95 62 s3 c=brown ; 🌊 50 y72 s1.3
+Rồi cây cầu đứt.
+Sách cũ viết, có lẽ hơi phóng đại, rằng nước sông Nhị Hà vì thế mà tắc nghẽn, không chảy được nữa.
+@ mountain : king 30 run scared c=gold to60 ; general 75 run c=navy L to95 ; 😭 45 y30 s0.7 float +1
+Còn Lê Chiêu Thống chạy theo, đuổi kịp Tôn Sĩ Nghị, rồi hai người nhìn nhau mà chảy nước mắt.
+Ông vua cuối cùng của nhà Lê sống nốt đời mình ở Trung Quốc, tóc phải tết đuôi sam theo kiểu nhà Thanh, và mất ở đó vài năm sau, chưa tới ba mươi tuổi.
+== Bên kia chiến tuyến | calm
+@ mountain grey : soldier 25 walk sad c=navy hat=hanhelm s0.9 ; soldier 45 walk sad c=navy hat=hanhelm s0.9 ; soldier 65 walk sad c=navy hat=hanhelm s0.9 ; ✉️ 85 y35 s0.8 float
+Còn những người lính nhà Thanh bình thường thì sao? Phần lớn cũng là nông dân, bị gọi đi, chẳng biết vì sao phải tới một nơi xa thế này để ăn Tết.
+Người bị bắt làm tù binh được Quang Trung cho ăn, cấp áo mặc, rồi tha về. Ông hiểu rằng mỗi người trở về được là thêm một lý do để nhà bên kia không muốn quay lại.
+@ yellow : you 25 think ; "Thắng" 58 y30 s1.4 ; "Biết dừng" 58 y55 s1.6 +1 ; ✅ 90 y55 s0.8 +1
+Nhiều người trong lịch sử biết cách thắng một trận đánh.
+Số người biết dừng lại đúng lúc thì ít hơn nhiều.
+== Chiếc áo màu khói | happy
+@ street dawn : 🐘 45 s1.5 ; king 45 y58 s0.8 up c=red ; peasant 12 up happy x2 s0.8 ; granny 82 up happy L ; "Mồng 5" y14
+Trưa mồng năm Tết, vua Quang Trung cưỡi voi vào Thăng Long. Sớm hai ngày so với lời hẹn.
+Người ta kể, chiếc chiến bào màu đỏ của ông đã sạm đen vì khói súng.
+@ room : queen 65 happy ; 🌸 40 y48 s1.3 float ; 🐎 12 s0.6
+Cũng có một câu chuyện mà ai cũng muốn tin: ông sai ngựa phi về Phú Xuân, mang cho công chúa Ngọc Hân một cành đào Nhật Tân, để báo tin thắng trận.
+Sử không chép, nên cứ để nó là một câu chuyện đẹp ngày Tết.
+@ blue : "5 ngày" 28 y45 s1.5 ; 🏯 53 y45 s1.0 ; "40 ngày" 81 y45 s1.5 +1
+Tính lại nhé. Từ lúc nổ phát súng đầu tiên tới lúc vào thành: chưa đầy sáu ngày.
+Tính từ ngày lên ngôi ở Huế, qua hàng trăm cây số đi bộ, tuyển quân, luyện quân, và thắng: khoảng bốn mươi ngày.
+== Vì sao nhanh được như thế? | happy
+@ blue : 🍚 25 y42 s1.3 ; 🐘 50 y42 s1.4 ; ⛵ 76 y42 s1.3 ; "Ăn" 25 y70 ; "Chở" 50 y70 ; "Nước" 76 y70
+Có một câu hỏi mà các nhà quân sự rất thích: mười vạn người ăn gì, và ai chở? Hành quân nhanh thì không thể kéo theo cả kho gạo.
+Câu trả lời là chia nhỏ. Voi kéo đại bác. Thuyền chở nặng đi dọc bờ biển. Lương khô thì mỗi người tự mang trên lưng.
+@ village : granny 25 hold=🍚 happy ; viet 50 bow s0.9 ; viet 64 happy s0.9 ; 🍌 82 y60 s0.9 +1
+Phần còn lại là dân. Đi tới đâu, làng nào cũng gói sẵn thức ăn mang ra. Đội quân của Tôn Sĩ Nghị thì ngược lại: họ tới đâu, dân giấu gạo tới đó.
+Một bên phải canh chừng sau lưng mình. Bên kia thì sau lưng là nhà. Trên giấy, hai chuyện đó không hiện ra trong con số hai mươi chín vạn.
+== Trận đánh sau trận đánh | calm
+@ court : ngo 25 write c=blue ; ✉️ 50 y40 s0.9 to72 ; emperor 85 L think c=gold hat=hanhelm
+Và rồi ông làm đúng điều đã nói. Đánh xong, ông viết thư giảng hòa. Lời lẽ mềm mỏng, do Ngô Thì Nhậm soạn.
+Chỉ trong năm đó, nhà Thanh công nhận ông là vua nước Nam. Không có cuộc chiến thứ hai.
+@ room : king 30 write c=red ; 📚 60 y50 s0.9 ; "chữ Nôm" y14 ; 🌾 82 y50 s0.9 +1
+Lúc không đánh trận, ông muốn dùng chữ Nôm, tiếng nói của người Việt, trong việc nước, thay cho chữ Hán.
+Ông kêu gọi dân lưu tán trở về làm ruộng, mở lại chợ búa, muốn dựng nhà học ở tận các xã.
+@ field dusk : king 50 sad c=red s0.9 ; "1792" y14
+Nhưng ông không có nhiều thời gian. Tháng Chín năm 1792, Quang Trung đột ngột qua đời, khi chưa đầy bốn mươi tuổi. Không ai biết chắc vì bệnh gì.
+Mười năm sau, triều đại của ông cũng mất. Lăng mộ ông bị phá, và tới nay người ta vẫn đang đi tìm dấu vết.
+== Điều còn lại | epic
+@ field : viet 25 happy ; peasant 45 happy ; kid 62 up happy ; 🏮 82 y35 s0.8 float ; "Mồng 5" y14 +1
+Vì sao một đội quân gồm nhiều nông dân mới cầm gươm lại thắng? Có tốc độ. Có bất ngờ. Có tính toán tới từng bó rơm.
+Và có một điều nữa: mỗi năm, tới mồng năm Tết, người Hà Nội vẫn kéo nhau lên gò Đống Đa, rước một con rồng lửa bằng rơm.
+@ yellow : you 25 think ; 🍲 50 y55 s1.0 ; "30 Tết" 75 y35 s1.2 +1
+Nên lần tới, khi bạn ngồi bên mâm cơm tất niên, hãy thử nghĩ tới mười vạn người đã ăn bữa đó sớm hơn, rồi đứng dậy đi trong đêm.
+Để những bữa tất niên sau này được ăn đúng ngày.
+@ red : you 30 say="?" ; king 68 c=red L ; 💬 50 y22 s0.8 beat +1
+Nếu bạn là Quang Trung, trong tay có mười vạn lính mới, bạn có dám hẹn trước ngày thắng trận không?
+Viết câu trả lời ở phần bình luận nhé. Và nếu nhà bạn có tục lệ mồng năm Tết nào, kể cho mọi người cùng nghe với.
