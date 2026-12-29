@@ -3,7 +3,7 @@ import json
 import pytest
 
 from vietdub.engines.translate import translate
-from vietdub.models import Segment, VietdubError
+from vietdub.models import Segment, TransientError, VietdubError, VoiceBusy
 
 
 def segs(n):
@@ -65,6 +65,21 @@ def test_edge_voice_retries_dropped_requests(tmp_path, monkeypatch):
                                    "save": lambda self, path: (_ for _ in ()).throw(RuntimeError("down"))})))
     with pytest.raises(VietdubError, match="sau 2 lần thử"):
         tts.edge(retries=2, pause=0)("xin chào", tmp_path / "x")
+
+    def failing(error):
+        async def save(self, path):
+            raise error
+        return types.SimpleNamespace(Communicate=type("C", (), {"__init__": lambda self, *a, **k: None, "save": save}))
+
+    waits = []
+    monkeypatch.setattr(tts.time, "sleep", waits.append)
+    for error, kind in ((RuntimeError("The service closed the connection before sending any audio"), VoiceBusy),
+                        (RuntimeError("No audio was received"), TransientError), (ValueError("Invalid voice 'x'."), VietdubError)):
+        monkeypatch.setitem(sys.modules, "edge_tts", failing(error))
+        with pytest.raises(VietdubError) as caught:
+            tts.edge()("xin chào", tmp_path / "x")
+        assert type(caught.value) is kind
+    assert waits == [2, 4, 8, 16, 32] * 2  # and a wrong voice name is not tried again
 
 
 def test_line_left_in_chinese_is_retried_alone():

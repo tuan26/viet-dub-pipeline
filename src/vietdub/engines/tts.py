@@ -7,12 +7,12 @@ from pathlib import Path
 from typing import Callable
 
 from .. import languages
-from ..models import TransientError, VietdubError
+from ..models import TransientError, VietdubError, VoiceBusy
 
 SynthFn = Callable[[str, Path], Path]  # (text, path without suffix) -> written audio file
 
 
-def edge(voice: str = "vi-VN-HoaiMyNeural", retries: int = 4, pause: float = 1.5,
+def edge(voice: str = "vi-VN-HoaiMyNeural", retries: int = 6, pause: float = 2,
          pitch: str = "+0Hz", rate: str = "+0%") -> SynthFn:
     """Microsoft Edge online voices via the unofficial edge-tts package (needs internet)."""
     try:
@@ -27,16 +27,24 @@ def edge(voice: str = "vi-VN-HoaiMyNeural", retries: int = 4, pause: float = 1.5
 
     def synth(text: str, stem: Path) -> Path:
         out = stem.with_suffix(".mp3")
-        # The service drops a request now and then ("No audio was received"); retrying succeeds.
+        # The service drops a request now and then; when it is busy it needs a minute or two,
+        # so each wait is twice the one before (2, 4, 8, 16, 32 seconds).
         for attempt in range(1, retries + 1):
             try:
                 asyncio.run(edge_tts.Communicate(text, voice, proxy=proxy, pitch=pitch, rate=rate).save(str(out)))
+                time.sleep(pause * 0.15)  # a film is over a hundred requests: do not send them in one burst
                 return out
             except Exception as exc:  # the library raises many network error types
                 out.unlink(missing_ok=True)
+                if isinstance(exc, ValueError) and str(exc).startswith("Invalid"):  # a wrong voice name: waiting will not help
+                    raise VietdubError(f"Giọng đọc “{voice}” không dùng được: {exc}") from None
                 if attempt == retries:
-                    raise TransientError(f"edge-tts lỗi khi đọc câu {text!r} sau {retries} lần thử: {exc}")
-                time.sleep(pause * attempt)
+                    # "No audio" can be the sentence's own fault, so that one may not wait for ever.
+                    silent = type(exc).__name__ == "NoAudioReceived" or "No audio" in str(exc)
+                    raise (TransientError if silent else VoiceBusy)(
+                        f"Máy chủ giọng đọc miễn phí (edge-tts) không trả lời sau {retries} lần thử. Các câu đã đọc vẫn được giữ. "
+                        f"Câu đang đọc: {text[:60]!r}. Chi tiết: {str(exc)[:200]}") from None
+                time.sleep(pause * 2 ** (attempt - 1))
         return out
 
     return synth
@@ -87,13 +95,13 @@ def beep() -> SynthFn:
     return synth
 
 
-def get(name: str, voice: str | None, target: str = "vi") -> SynthFn:
+def get(name: str, voice: str | None, target: str = "vi", retries: int = 6) -> SynthFn:
     if target != "vi":
         voice = None  # the configured voice is a Vietnamese one
         if name == "piper":
             raise VietdubError("Piper ở đây chỉ dùng cho giọng tiếng Việt; dùng --tts edge cho ngôn ngữ khác.")
     if name == "edge":
-        return edge(voice or languages.get(target).female)
+        return edge(voice or languages.get(target).female, retries=retries)
     if name == "piper":
         return piper(voice)
     if name == "beep":

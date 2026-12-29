@@ -26,7 +26,7 @@ from .. import shorts as shorts_module
 from ..ingest import fetch as ingest_fetch
 from ..ingest import net
 from ..ingest.catalog import Item
-from ..models import Segment, TransientError, VietdubError
+from ..models import Segment, TransientError, VietdubError, VoiceBusy
 from .. import usage
 from ..engines import translate
 from ..rights import CREATED, check_rights, rights_of
@@ -35,6 +35,9 @@ from . import sources as sources_module
 from . import clips, creating, describe, options, planned, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
+
+
+VOICE_WAIT = 900  # seconds before asking a busy voice service again
 
 
 class Defer(Exception):
@@ -294,6 +297,12 @@ def _attempt(cfg: Config, store: Store, video: dict, waiting_state: str, stage: 
     except Defer as wait:
         store.release(video["id"], waiting_state, next_attempt_at=wait.until, error=str(wait))
         store.log(video["id"], stage, "info", str(wait))
+        return waiting_state
+    except VoiceBusy as exc:
+        # The sentences already read are kept, so every new try gets further. Not counted as a failure.
+        store.release(video["id"], waiting_state, next_attempt_at=time.time() + VOICE_WAIT, error=f"Tự thử lại sau {VOICE_WAIT // 60} phút. {exc}")
+        store.log(video["id"], stage, "warning", f"Chờ giọng đọc, tự thử lại sau {VOICE_WAIT // 60} phút: {exc}", time.time() - started)
+        log(f"  {video['id']}: chờ giọng đọc, tự thử lại sau {VOICE_WAIT // 60} phút")
         return waiting_state
     except Exception as exc:
         permanent = isinstance(exc, VietdubError) and not isinstance(exc, TransientError)

@@ -199,9 +199,9 @@ def preview(out_dir: Path, dubbing: dict, text: str, vid: str | None) -> Path:
         return found[0]
     if dubbing.get("tts") == "edge" and vid:
         v = _voice(vid, target_of(out_dir))
-        synth = tts.edge(v["name"], pitch=v["pitch"], rate=v["rate"])
+        synth = tts.edge(v["name"], pitch=v["pitch"], rate=v["rate"], retries=3)  # someone is waiting for the page
     else:
-        synth = tts.get(dubbing.get("tts") or "edge", dubbing.get("voice"), target_of(out_dir))
+        synth = tts.get(dubbing.get("tts") or "edge", dubbing.get("voice"), target_of(out_dir), retries=3)
     return synth(text, folder / key)
 
 
