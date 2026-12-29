@@ -1,0 +1,204 @@
+title: Năm 1518, cả thành phố nhảy múa không dừng được: chuyện gì đã xảy ra?
+about: Một người phụ nữ bắt đầu nhảy giữa đường. Một tháng sau, có thể đã có tới 400 người nhảy cùng.
+source: National Geographic: The dancing plague of 1518 | https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania
+source: Public Domain Review: The Dancing Plague of 1518 | https://publicdomainreview.org/essay/the-dancing-plague-of-1518/
+source: History: What Was the Dancing Plague of 1518? | https://www.history.com/articles/what-was-the-dancing-plague-of-1518
+source: Discover: Dancing 'Till Death | https://www.discovermagazine.com/mind/dancing-till-death-the-mystery-behind-dancing-manias
+source: Popular Science: The mysterious dancing plague | https://www.popsci.com/science/dancing-plague-medieval-strasbourg/
+tags: dịch nhảy múa, Strasbourg 1518, bí ẩn lịch sử, tâm lý đám đông, trung cổ
+short: 24-32 | Bác sĩ kê đơn: / nhảy tiếp đi! | Bác sĩ năm 1518 chữa bệnh nhảy múa bằng cách... nhảy thêm
+short: 45-52 | Đôi giày đỏ / và cái kết | Đôi giày đỏ đã chấm dứt trận dịch nhảy múa thế nào?
+short: 87-92 | Cười không dừng / suốt nhiều tháng | Năm 1962, cả trường học cười không dừng được
+== Điệu nhảy không có nhạc | mystery
+@ street clear : woman 50 dance c=red hat=none ; peasant 18 shrug ; peasant 82 think L ; "7/1518" y14
+Tháng 7 năm 1518, thành phố Strasbourg. Một người phụ nữ bước ra khỏi nhà và bắt đầu nhảy.
+Không có nhạc. Không có lễ hội. Cô không cười.
+@ street dusk : woman 50 dance sick c=red hat=none ; ☀️ 80 y25 s0.9 drop ; "?" 25 y35 s1.4 +1
+Cô nhảy tới trưa. Cô nhảy tới tối. Chân bắt đầu rớm máu, cô vẫn nhảy.
+Có người giữ cô lại. Cô gạt ra, và nhảy tiếp.
+@ red : peasant 12 dance scared ; woman 27 dance cry c=red hat=none ; man 42 dance scared c=brown ; granny 57 dance scared ; merchant 72 dance scared ; monk 87 dance scared ; "≤ 400" y14 s1.4 +1
+Trong vòng một tuần, có thêm hơn ba chục người. Một tháng sau, theo một số ghi chép, con số lên tới bốn trăm.
+Họ không múa cho vui. Họ khóc, họ xin được cứu. Nhưng chân họ không chịu dừng. Đây không phải truyền thuyết. Nó có trong sổ sách của thành phố.
+== Thành phố trước cơn điên | calm
+@ street : merchant 25 happy ; peasant 48 walk ; monk 70 walk L ; "Strasbourg" y14
+Đó là Strasbourg, ngày nay thuộc nước Pháp, hồi ấy là một thành phố tự do của đế quốc La Mã Thần thánh. Có chợ, có tường thành, và có một nhà thờ với ngọn tháp cao gần như nhất thế giới.
+Người ở đây không hề cả tin. Họ có nhà in, có sách, có luật lệ rõ ràng, có cả một hội đồng biết họp rất lâu mà chưa quyết được gì. Rất giống chúng ta.
+== Người đầu tiên | calm
+@ village : woman 35 sad c=red hat=none ; 🏠 65 s1.6 ; "Frau Troffea" y14
+Sử chép tên cô là Frau Troffea, tức là bà Troffea. Ta gần như không biết gì thêm về cô.
+Một thầy thuốc nổi tiếng tên Paracelsus, viết lại chuyện này vài năm sau, đưa ra một giả thuyết: cô làm vậy để chọc tức chồng.
+@ room : man 30 angry c=brown ; woman 60 dance smug c=red hat=none L ; ❌ 45 y25 s0.9 +1
+Theo ông, chồng bảo cô làm một việc cô không thích, và cô biết anh ghét nhất là thấy vợ nhảy múa.
+Đó là lời giải thích của một người đàn ông thế kỷ 16. Bạn có thể tin, nhưng xin nhớ là cô đã nhảy tới chảy máu chân suốt mấy ngày liền.
+@ street : woman 45 lie sleep c=red hat=none ; "6 ngày" y14 s1.2 +1 ; 🩸 60 y84 s0.5
+Cô kiệt sức, gục xuống, ngủ vài tiếng. Rồi tỉnh dậy và lại nhảy.
+Cứ như vậy khoảng bốn tới sáu ngày. Nhưng lúc đó, người ta không còn nhìn mỗi cô nữa.
+@ street : woman 20 dance c=red hat=none ; man 40 dance scared c=blue ; kid 55 dance scared ; peasant 70 dance scared ; "+34" y14 s1.4 +1
+Vì người hàng xóm bắt đầu nhảy. Rồi một người qua đường.
+Ban đầu họ đứng xem. Rồi chân họ nhúc nhích. Và không dừng lại được nữa.
+== Thử tự nhảy xem được bao lâu | tense
+@ blue : you 30 dance happy ; ⏱️ 60 y40 s1.4 ; "3 phút: vui" 82 y30 ; "3 giờ: đau" 82 y48 +1 ; "3 ngày: ?" 82 y66 +1
+Để hiểu nó đáng sợ cỡ nào, hãy thử tính. Nhảy theo một bài hát ba phút, bạn vui, hơi thở gấp một chút.
+Nhảy ba tiếng, bắp chân bạn cứng lại, bàn chân phồng rộp, bạn phải ngồi xuống. Phải ngồi. Cơ thể bạn không cho lựa chọn khác.
+@ red : 🏃 28 y48 s1.4 ; "42 km" 28 y75 ; 💃 68 y48 s1.4 ; "nhiều ngày" 68 y75 +1
+Người chạy ma ra tông chạy hết bốn mươi hai cây số trong vài tiếng, rồi mất cả tuần để hồi phục. Họ tập nhiều năm, uống nước dọc đường, mang giày tốt.
+Những người ở Strasbourg nhảy từ ngày này sang ngày khác, đi guốc gỗ hoặc chân trần, trên đường lát đá, giữa tháng bảy.
+@ street : woman 35 dance sick c=red hat=none ; 🦶 62 y70 s1.4 shake ; 👁️ 82 y40 s1.0 ; "Trống rỗng" 82 y60 s0.9 +1
+Nhân chứng tả rằng mắt họ nhìn vào khoảng không. Gọi không thưa. Bàn chân sưng lên, giày đẫm máu, mà mặt họ như thể đang ở một nơi khác.
+Đây là manh mối quan trọng nhất của vụ án. Ta sẽ quay lại với nó.
+== Hội đồng thành phố họp khẩn | happy
+@ court : judge 30 scared ; judge 50 think ; judge 70 shock ; 📜 88 y45 s0.9 ; "Phải làm gì?" y14
+Các ông trong hội đồng thành phố hoảng thật sự. Đây không phải là cháy nhà, không phải dịch hạch, không phải quân thù.
+Không có trang nào trong sổ tay hướng dẫn cách xử lý một đám đông đang nhảy.
+@ hospital : doctor 30 think c=ink hat=beret ; 🩸 60 y42 s1.2 ; 🔥 78 y42 s1.0 beat ; "Máu nóng" y14 +1
+Họ mời thầy thuốc tới. Các thầy bàn bạc, rồi kết luận: không phải do ma quỷ, cũng không phải do sao trên trời.
+Đây là bệnh tự nhiên. Do máu quá nóng.
+@ hospital : doctor 30 pointup smug c=ink hat=beret say="Nhảy tiếp!" ; man 65 dance shock c=blue ; 💃 85 y60 s1.0 +1
+Và cách chữa là gì? Bình thường, các thầy sẽ trích máu.
+Nhưng lần này, họ kê một đơn thuốc độc nhất vô nhị trong lịch sử y học: cứ để họ nhảy, nhảy ngày nhảy đêm, tới khi nào hết nóng thì thôi.
+@ stage : man 20 hold=🥁 c=blue ; man 35 hold=🎺 c=red ; peasant 60 dance scared ; woman 75 dance scared c=red hat=none ; 🎵 45 y25 s0.9 float ; "Sân khấu mới!" y12
+Thành phố làm theo rất nhiệt tình. Họ dọn trống các hội quán, dựng hẳn một sân khấu ngoài chợ.
+Họ thuê nhạc công thổi kèn, đánh trống. Thuê cả những người khỏe mạnh tới nhảy cùng, để ai mệt thì có người đỡ dậy cho nhảy tiếp.
+@ stage shake : peasant 15 dance scared ; woman 30 dance cry c=red hat=none ; man 45 dance scared c=brown ; granny 60 dance scared ; man 75 dance scared c=green ; kid 90 dance scared ; 📈 50 y25 s1.2 +1
+Bạn đoán được kết quả rồi đấy. Có nhạc, có sân khấu, giữa chợ đông người, ai cũng nhìn thấy.
+Số người nhảy tăng vọt. Họ vừa chữa một trận dịch bằng cách quảng cáo cho nó.
+== Phóng viên hiện trường | happy
+@ street : reporter 25 y86 ; merchant 50 happy hold=🥨 ; peasant 68 dance scared ; peasant 82 dance scared ; "Trực tiếp" y14
+Hãy tưởng tượng bạn được cử tới đó làm phóng viên. Bạn hỏi người bán bánh ở góc chợ: tình hình sao rồi bác?
+Bác bảo: khổ thì khổ thật, nhưng chưa bao giờ đông khách thế này. Người từ các làng kéo tới xem mỗi ngày. Có khi một nửa đám đông ở đây là khán giả.
+@ street : reporter 25 y86 ; woman 55 dance cry c=red hat=none ; 💬 40 y28 s0.8 ; "Cứu tôi" 72 y25 s1.1 +1
+Bạn đưa micro cho một người đang nhảy. Cô ấy không trả lời câu hỏi. Cô ấy gọi tên các vị thánh.
+Chồng cô đi bên cạnh, cầm bình nước, chờ một nhịp chậm để đưa lên miệng cô. Anh cũng đã đi như thế suốt hai ngày rồi.
+@ street : reporter 25 y86 think ; doctor 60 smug c=ink hat=beret ; 📋 80 y45 s1.0 ; "Đang có tiến triển" y14 s0.9 +1
+Bạn tìm ông thầy thuốc để hỏi. Ông gật gù: rất khả quan, bệnh nhân đang toát mồ hôi, tức là máu nóng đang thoát ra.
+Bạn chỉ vào đám đông đang to gấp đôi hôm qua. Ông bảo: đấy, càng nhiều người chịu tới chữa bệnh.
+== Khi trò vui thành thảm họa | sad
+@ stage dusk : man 40 fall sick c=brown ; woman 65 lie sick c=red hat=none ; 💔 52 y30 s0.9 beat ; "15 / ngày?" y14 +1
+Tháng bảy, giữa mùa hè nóng nực. Nhảy nhiều ngày liền, gần như không ăn, không uống.
+Có nguồn kể rằng có lúc mười lăm người chết mỗi ngày. Nhưng các ghi chép cùng thời của thành phố thì không nhắc tới con số người chết nào.
+@ paper : 📜 30 y48 s1.6 ; 🔎 55 y45 s1.4 ; "50 ... 400" 80 y40 s1.1 +1
+Vậy nên phải nói cho công bằng: ta không biết bao nhiêu người đã mất, thậm chí không chắc có ai mất hay không.
+Số người nhảy cũng vậy, có nơi ghi vài chục, có nơi ghi bốn trăm. Chỉ có việc nó xảy ra thì gần như không ai nghi ngờ.
+@ court : judge 35 shock ; 🎺 65 y45 s1.0 ; ❌ 65 y45 s0.9 +1 ; "Cấm nhạc" y14 +1
+Cuối cùng hội đồng cũng nhận ra đơn thuốc có vấn đề. Họ quay ngoắt một trăm tám mươi độ.
+Dỡ sân khấu. Cấm nhạc, cấm nhảy nơi công cộng. Chỉ đám cưới mới được dùng đàn dây, và tuyệt đối không được có trống.
+== Vị thánh nổi giận | mystery
+@ church night : 🕯️ 25 y70 s0.9 beat ; monk 45 pray ; "Thánh Vitus" y14 ; 🕯️ 72 y70 s0.9 beat
+Nếu không phải do máu nóng, thì là do ai? Người dân có sẵn một câu trả lời.
+Thánh Vitus. Người ta tin rằng ông có thể ban cho kẻ có tội một lời nguyền: phải nhảy múa không ngừng.
+@ mountain : 🛒 40 s1.6 to65 ; woman 38 y66 s0.6 dance c=red hat=none to63 ; monk 82 walk L ; ⛪ 88 y40 s0.9
+Thế là thành phố chất những người nhảy nặng nhất lên xe, chở đi mấy ngày đường, lên một ngôi đền thờ Thánh Vitus trên núi, gần thị trấn Saverne.
+Vừa đi, trên xe họ vừa giật giật tay chân.
+@ church : peasant 45 happy c=tan ; 👠 70 y70 s1.6 ; ✝️ 85 y40 s1.0 +1 ; "Giày đỏ" y14
+Ở đó, người ta xỏ vào chân mỗi người một đôi giày đỏ.
+Trên mũi và dưới đế giày có vẽ hình thánh giá, rưới nước thánh. Rồi dẫn họ đi vòng quanh bàn thờ, trong mùi hương trầm và tiếng kinh cầu.
+@ church dawn : woman 35 kneel happy c=red hat=none ; peasant 55 kneel happy ; man 72 kneel happy c=blue ; ✨ 50 y30 s1.2 beat ; "Dừng" y14 s1.6 +1
+Và họ dừng lại.
+Từng người một. Tới khoảng tháng chín, cả trận dịch lặng lẽ biến mất, cũng khó hiểu y như lúc nó tới.
+== Đi tìm cô Troffea | mystery
+@ office : scientist 28 write ; 📜 55 y42 s1.3 ; 🔍 72 y45 s1.2 ; "Rồi cô ấy ra sao?" y14 +1
+Còn cô Troffea thì sao? Đây là chỗ làm người viết sử bực mình. Người ta ghi lại rằng cô được đưa tới đền thánh. Rồi hết.
+Không ai ghi cô bao nhiêu tuổi, cô có về nhà không, chồng cô nói gì. Người mở đầu cho cả câu chuyện lại biến mất khỏi chính câu chuyện đó.
+@ village dusk : woman 40 walk c=red hat=none ; 🏠 75 s1.5 ; "?" 58 y35 s1.4 +1
+Tôi muốn nghĩ rằng cô đã về được tới nhà, ngồi xuống, ngâm chân vào chậu nước ấm.
+Và từ đó về sau, mỗi khi có đám cưới trong làng, cô xin phép được ngồi yên.
+== Đây không phải lần duy nhất | tense
+@ church night : peasant 25 dance scared ; peasant 42 dance scared ; peasant 59 dance scared ; monk 85 angry point L ; "≈ 1020" y14
+Trước khi truy tìm thủ phạm, hãy lật thêm vài trang hồ sơ. Khoảng năm 1020, ở một làng nước Đức, theo truyền thuyết, mười mấy người nhảy múa ngoài sân nhà thờ đúng đêm Giáng sinh, làm phiền buổi lễ.
+Vị linh mục nổi giận, nguyền cho họ nhảy suốt một năm. Truyện kể rằng họ nhảy tới mức lún xuống đất tới tận hông.
+@ river : line 10 62 90 62 s4 c=brown ; peasant 30 y58 dance s0.7 x5 ; 🌊 50 y80 s1.2 ; "1278" y14 ; 💥 50 y60 s0.9 beat +1
+Năm 1278, có ghi chép về khoảng hai trăm người nhảy trên một cây cầu, tới khi cây cầu sập.
+Chuyện nào là thật, chuyện nào là thêm thắt, không dễ gỡ ra. Nhưng câu chuyện cứ được kể đi kể lại, từ đời này sang đời khác, và ai lớn lên ở vùng này cũng đã nghe.
+@ village night : granny 30 sit point ; kid 50 sit scared ; girl 64 sit scared ; 🔥 82 s1.0 beat ; 💃 46 y25 s0.9 float +1
+Hãy tưởng tượng một đứa trẻ ở Strasbourg. Bên bếp lửa, bà kể: ngày xưa có những người làm Thánh Vitus giận, thế là họ phải nhảy cho tới chết.
+Đứa bé sợ, trùm chăn kín đầu. Lớn lên, nó quên mất câu chuyện. Nhưng câu chuyện thì không quên nó.
+== Nghi phạm số một: ổ bánh mì | mystery
+@ dark : 🔎 50 y42 s1.6 ; "Hồ sơ: 1518" 50 y75 s1.2 +1
+Năm trăm năm sau, các nhà khoa học mở lại hồ sơ.
+Chuyện gì có thể khiến hàng trăm người mất quyền điều khiển đôi chân của chính mình?
+@ wheat : 🌾 35 s1.8 ; 🍄 60 y60 s0.8 ; 🍞 80 y60 s1.2 ; "Nấm cựa gà" y14
+Nghi phạm đầu tiên nghe rất hợp lý: nấm cựa gà. Nó mọc trên lúa mạch đen khi thời tiết ẩm, lẫn vào bột làm bánh.
+Nó chứa những chất họ hàng với LSD. Ăn phải thì co giật, thấy ảo giác.
+@ hospital : man 40 lie sick c=brown shake ; doctor 70 L shrug ; ❌ 55 y30 s1.0 +1
+Nhưng có một lỗ hổng to đùng. Loại nấm đó còn làm mạch máu co thắt lại, tay chân tê dại, hoại tử.
+Người trúng độc co quắp trên giường, chứ không thể nhảy suốt nhiều ngày. Một nhà sử học nói thẳng: giả thuyết này hoàn toàn không đứng vững.
+== Nghi phạm số hai: giáo phái bí mật | tense
+@ forest night : monk 30 dance ; monk 50 dance ; monk 70 dance ; "?" y18 s1.6
+Có người nghi đây là một giáo phái bí mật, mượn cớ bị nguyền để làm nghi lễ cấm.
+Nhưng nhìn lại lời kể của nhân chứng: những người nhảy sợ hãi, kêu cứu, đau đớn. Không ai tổ chức nghi lễ kiểu đó cả.
+@ map : 📍 40 y40 s0.6 ; 📍 48 y50 s0.6 ; 📍 44 y60 s0.6 ; "1374: sông Rhine" y14 +1
+Và rồi người ta để ý tới bản đồ. Đây không phải là lần đầu tiên.
+Năm 1374, một trận dịch nhảy lớn hơn nhiều lan qua hàng chục thị trấn dọc sông Rhine. Vẫn là vùng này. Vẫn là những người tin vào cùng một lời nguyền.
+== Thử một giả thuyết khác | calm
+@ lab : scientist 28 think ; 🕷️ 52 y45 s1.2 ; "Nhện cắn?" 78 y35 s1.1 ; ❌ 78 y55 s0.8 +1
+Ở miền nam nước Ý, người ta từng có lời giải thích khác cho chuyện nhảy múa: bị nhện cắn. Muốn khỏi thì phải nhảy thật nhanh theo nhạc cho ra hết nọc.
+Từ đó sinh ra một điệu nhảy vẫn còn tới nay, điệu tarantella. Có điều, nọc của loài nhện đó chẳng làm ai muốn nhảy cả.
+@ hospital : doctor 28 think c=white ; 🧠 55 y45 s1.4 ; "Động kinh? Múa giật?" 78 y30 s0.8 ; ❌ 78 y50 s0.8 +1
+Hay là một bệnh thần kinh thật sự? Có những bệnh làm tay chân giật ngoài ý muốn, có bệnh còn được đặt theo tên Thánh Vitus.
+Nhưng những bệnh đó không lan qua cả một khu phố trong một tuần, rồi cùng biến mất trong một tháng. Vậy là chỉ còn lại một nghi phạm, và nó không để lại dấu vết trong cơ thể.
+== Nghi phạm số ba: nỗi sợ | sad
+@ village grey : peasant 25 sad ; granny 45 sad ; kid 60 cry ; 🌾 85 s1.0 r70 ; "Đói" y14 s1.4
+Muốn hiểu, phải nhìn xem họ đã sống thế nào trước đó. Mùa màng thất bát nhiều năm liền. Giá bánh mì cao chưa từng có.
+Người ta bán gia súc, vay nợ, rồi đi ăn xin.
+@ hospital grey : man 30 lie sick c=brown ; woman 50 lie sick c=red hat=none ; plague 78 L ; 💀 90 y30 s0.7
+Rồi dịch bệnh. Đậu mùa, dịch hạch, và một căn bệnh mới toanh, khủng khiếp, tên là giang mai.
+Trại mồ côi chật kín. Nghĩa địa cũng vậy.
+@ paper : "Kiệt sức" 20 y45 ; "+" 34 y45 s1.4 ; "Sợ hãi" 48 y45 ; "+" 62 y45 s1.4 ; "Niềm tin" 78 y45 ; 🧠 50 y72 s1.2 beat +1
+Nhà sử học John Waller, người dành nhiều năm nghiên cứu vụ này, cho rằng đó chính là lời giải.
+Lấy một đám đông kiệt quệ tới cùng cực. Cho họ một nỗi sợ rất cụ thể: Thánh Vitus sẽ bắt mày nhảy. Rồi để họ nhìn thấy một người đang nhảy.
+@ dark : woman 35 dance c=red hat=none ; 🌀 66 y42 s1.8 spin ; "Trạng thái xuất thần" y88 s1.0 +1
+Não người có một cánh cửa thoát hiểm khi không chịu nổi nữa. Người ta gọi là trạng thái xuất thần.
+Lúc đó, cơ thể đau mà không thấy đau, mệt mà không thấy mệt. Và nó làm theo kịch bản mà cả đời họ đã được nghe kể.
+@ stage : peasant 14 dance scared ; peasant 30 dance scared ; "Càng nhiều người xem" 70 y25 s0.9 ; "càng nhiều người nhảy" 70 y42 s0.9 +1
+Bây giờ hãy nhớ lại cái sân khấu giữa chợ. Ngày nào cũng có hàng nghìn người tới xem, và ai cũng thầm nghĩ: lỡ người tiếp theo là mình?
+Còn đôi giày đỏ thì sao? Nó hiệu nghiệm, vì cũng nằm trong câu chuyện đó. Lời nguyền do niềm tin tạo ra, và được niềm tin gỡ xuống.
+== Chuyện đó không thể xảy ra bây giờ? | happy
+@ hall : girl 25 laugh c=blue ; girl 42 laugh c=blue ; girl 59 laugh c=blue ; woman 82 shock L c=green ; "Tanganyika, 1962" y14
+Bạn đang nghĩ: người xưa dễ tin quá, bây giờ làm gì có. Vậy tới năm 1962 nhé, ở một trường nữ sinh thuộc Tanzania ngày nay.
+Ba cô bé bắt đầu cười. Cười không dừng được. Rồi cả lớp cười.
+@ village : girl 20 cry c=blue ; girl 35 laugh c=blue ; kid 50 laugh ; woman 65 laugh c=pink ; ❌ 85 y40 s1.0 +1 ; "Đóng cửa trường" y14 +1
+Có em cười từng cơn suốt nhiều ngày, vừa cười vừa khóc vì mệt và sợ. Không ai thấy có gì đáng cười cả.
+Trường phải đóng cửa. Học sinh về làng, và cơn cười theo về làng.
+@ paper : "≈ 1.000 người" 50 y32 s1.4 ; "14 trường" 50 y52 s1.2 ; "nhiều tháng" 50 y70 +1
+Nó lan ra khoảng một nghìn người, mười mấy ngôi trường phải đóng cửa, kéo dài nhiều tháng.
+Bác sĩ xét nghiệm đủ thứ: không vi khuẩn, không chất độc. Những cô bé đó đang chịu áp lực rất lớn, trong một đất nước vừa thay đổi tất cả.
+@ bedroom : student 35 phone shake c=pink ; 📱 65 y45 s1.6 ; 👀 82 y40 s1.0 +1
+Còn gần đây hơn? Khoảng năm 2020, bác sĩ nhiều nước thấy hàng loạt thiếu niên đột ngột bị giật người, bật ra những tiếng giống hệt nhau.
+Nhiều em chưa từng gặp nhau. Điểm chung là các em cùng xem một kiểu video trên mạng. Các em không giả vờ. Sân khấu giữa chợ bây giờ nằm gọn trong lòng bàn tay.
+== Bốn quy tắc của một cơn dịch vô hình | mystery
+@ paper : "1. Áp lực" 50 y20 s1.1 ; "2. Một câu chuyện chung" 50 y37 s1.1 ; "3. Người đầu tiên" 50 y54 s1.1 +1 ; "4. Người xem" 50 y71 s1.1 +1
+Đặt Strasbourg, trường nữ sinh và những chiếc điện thoại cạnh nhau, bạn sẽ thấy cùng một khuôn mẫu. Phải có áp lực kéo dài mà người ta không nói ra được. Phải có một câu chuyện chung mà ai cũng nửa tin nửa ngờ.
+Rồi cần một người đầu tiên. Và cuối cùng, cần khán giả.
+@ hall : girl 20 scared c=blue ; girl 38 scared c=blue ; girl 56 scared c=blue ; arrow 26 30 50 30 c=red ; arrow 56 30 80 30 c=red +1
+Khi đủ bốn thứ, triệu chứng chạy từ người này sang người khác, nhanh nhất là giữa những người thân thiết, giống nhau, và ở gần nhau.
+Không cần vi rút. Chỉ cần nhìn thấy.
+@ blue : 🔇 25 y42 s1.4 ; 🏠 50 y42 s1.4 ; 🤝 75 y42 s1.4 ; "Bớt ồn" 25 y68 ; "Tách ra" 49 y68 ; "Lắng nghe" 78 y68 +1
+Vậy ngày nay người ta xử lý ra sao? Gần như ngược lại hoàn toàn với các ông thầy thuốc năm 1518. Giảm sự chú ý, đưa mọi người về nhà, cho họ nghỉ ngơi.
+Không chế giễu, không quay phim. Và nói cho họ biết điều quan trọng nhất: bạn không điên, bạn không giả vờ, và nó sẽ qua.
+@ stage night : 🎺 30 y55 s1.2 ; 🥁 50 y60 s1.2 ; ❌ 40 y40 s1.4 +1 ; you 80 think L
+Nên nếu có dịp quay về năm 1518, bạn chỉ cần thì thầm với hội đồng thành phố đúng một câu.
+Xin các ngài, làm gì cũng được, nhưng đừng dựng sân khấu.
+== Nếu bạn là thị trưởng | happy
+@ court : you 28 think ; "A. Cấm" 65 y30 ; "B. Thuê thêm nhạc" 65 y48 ; "C. Chờ" 65 y66 +1
+Giờ tới lượt bạn. Bạn là thị trưởng, ngoài kia có vài trăm người đang nhảy, và ai cũng nhìn bạn chờ lệnh. Cấm? Họ không dừng được. Thuê thêm nhạc? Ta biết kết cục rồi.
+Chờ thì trông như không làm gì cả, mà người làm lãnh đạo rất sợ trông như không làm gì cả. Có lẽ đó là lý do sân khấu được dựng lên: vì dựng sân khấu thì ít nhất cũng có việc để làm.
+== Có thật là họ bị bệnh? | calm
+@ blue : 🧠 35 y45 s1.8 beat ; 🦵 72 y50 s1.4 shake ; line 45 48 62 50 s3 c=red +1
+Người ta hay nói: à, chỉ là do tâm lý. Như thể vậy thì không phải là thật.
+Nhưng máu ở chân họ là thật. Nỗi đau là thật. Não bộ và cơ thể vốn là một, và khi cái này gào lên, thì cái kia sẽ lên tiếng.
+@ yellow : you 25 think ; 🥱 50 y42 s1.4 ; "Bạn vừa ngáp?" 75 y42 s1.0 +1
+Bạn vẫn đang bị lây mỗi ngày đấy thôi. Người bên cạnh ngáp, bạn cũng ngáp. Cả rạp cười, bạn cười theo dù chưa hiểu gì.
+Nhân tiện, có thể bạn vừa ngáp khi nghe tới chữ ngáp.
+@ room night : woman 30 sad c=blue ; woman 60 L c=green love ; 🍵 45 y62 s0.6 ; "Nghỉ một chút" y14 +1
+Điều đáng nhớ là trận dịch không bắt đầu từ một người kỳ quặc. Nó bắt đầu từ một thành phố đã chịu đựng quá lâu mà không ai hỏi han.
+Có lẽ đơn thuốc tốt nhất năm 1518 không phải là trống kèn, cũng không phải là đôi giày. Mà là bánh mì, giấc ngủ, và một ai đó chịu ngồi xuống nghe.
+== Bài nhạc cuối | epic
+@ street dusk : woman 50 stand c=red hat=none ; 👠 62 y84 s0.8 ; 🎵 75 y30 s0.7 float
+Sau tháng chín năm 1518, không ai ghi thêm gì về bà Troffea nữa.
+Tôi thích nghĩ rằng cô đã về nhà, ngâm chân vào nước ấm, và ngủ một giấc thật dài.
+@ street clear : you 30 dance happy ; kid 48 dance happy ; granny 66 dance laugh ; 🎵 82 y30 s0.9 float ; "Vui thôi nhé" y14 +1
+Còn lần tới, khi một bài hát làm chân bạn tự động nhịp theo mà bạn không hề ra lệnh, hãy nhớ tới cô.
+Rồi cứ nhảy đi. Chỉ cần nhớ là bạn dừng lại được.
+@ yellow : you 30 say="?" ; 💃 65 y50 s1.6 ; 💬 50 y20 s0.8 beat +1
+Theo bạn, bà Troffea đã nghĩ gì khi bước ra khỏi cửa nhà sáng hôm đó?
+Viết giả thuyết của bạn ở phần bình luận. Và nếu bạn vừa ngáp thật, thì cũng nhớ khai ra nhé.

@@ -1,0 +1,198 @@
+title: 24 giờ cuối cùng ở Pompeii: nếu là bạn, có chạy kịp không?
+about: Sống thử một ngày ở Pompeii năm 79, từ ổ bánh mì buổi sáng tới đám mây tro buổi sớm hôm sau.
+source: National Geographic: Mount Vesuvius and Pompeii | https://www.nationalgeographic.com/history/article/mount-vesuvius-eruption-pompeii
+source: Getty: When Did Vesuvius Erupt? | https://www.getty.edu/news/when-did-vesuvius-erupt-august-october-24/
+source: History: Vesuvius Erupts | https://www.history.com/this-day-in-history/august-24/vesuvius-erupts
+source: National Geographic: Herculaneum's haunting final moments | https://www.nationalgeographic.com/history/article/mount-vesuvius-victims-herculaneum-archival
+tags: Pompeii, núi lửa Vesuvius, La Mã cổ đại, thảm họa, khảo cổ
+short: 13-18 | Đồ ăn nhanh / 2.000 năm trước | Người La Mã cũng mua đồ ăn nhanh, và viết bậy lên tường
+short: 61-68 | Ông mang tàu chiến / đi cứu người | Vị đô đốc lái tàu thẳng vào núi lửa để cứu người
+short: 91-96 | Những khoảng trống / hình người | Người ta tìm ra hình dáng người Pompeii nhờ những khoảng trống
+== Một buổi sáng không có gì đặc biệt | happy
+@ street dawn : you 30 happy hat=laurel c=white ; 🍞 55 y60 s0.9 ; roman 78 happy L ; "Năm 79" y14
+Chào buổi sáng. Bạn sống ở Pompeii, một thành phố biển miền nam nước Ý, năm 79.
+Trời đẹp. Bánh mì vừa ra lò. Bạn hai mươi mấy tuổi, có một cửa hàng nhỏ, và hôm nay bạn định đi tắm.
+@ mountain clear : ⛰️ 60 y48 s2.4 ; 🍇 25 s1.0 ; 🍇 38 s0.8 ; peasant 82 happy L
+Phía sau thành phố là một ngọn núi xanh mướt, phủ đầy nho tới tận gần đỉnh. Rượu ở đây nổi tiếng khắp vùng.
+Bạn yêu ngọn núi đó. Không ai từng nói với bạn nó là cái gì.
+@ red : 🌋 50 y48 s2.4 shake ; "24 giờ" 82 y25 s1.4 beat +1
+Trong tiếng nói của bạn, thậm chí còn chưa có một từ riêng để gọi núi lửa.
+Bạn sẽ học được bài học đó trong hai mươi bốn giờ tới. Bắt đầu nhé.
+== Những dấu hiệu ai cũng bỏ qua | mystery
+@ street : 💧 30 y60 s0.9 ; ❌ 30 y60 s0.7 +1 ; you 55 shrug hat=laurel c=white ; 🐕 80 s0.8 shake
+Mấy ngày nay có vài chuyện lạ. Giếng cạn. Chó sủa cả đêm. Đất rung nhè nhẹ.
+Nhưng vùng này hay rung lắm. Người ta quen rồi.
+@ street shake : 🏛️ 35 s1.6 r-8 ; roman 65 run scared ; "Năm 62" y14
+Mười bảy năm trước, một trận động đất lớn đã làm sập nửa thành phố. Tới giờ nhiều nhà vẫn còn đang xây lại.
+Thợ sơn vẫn đang sơn dở những bức tường. Nên khi đất rung, người ta chỉ thở dài: lại nữa à.
+@ yellow : you 25 think hat=laurel c=white ; "Động đất = quen" 62 y35 s1.1 ; "= cảnh báo" 62 y55 s1.4 +1
+Hãy nhớ khoảnh khắc này. Dấu hiệu nguy hiểm đáng sợ nhất là dấu hiệu lặp lại nhiều tới mức ta coi nó là bình thường.
+Ngọn núi đang hắng giọng. Không ai nghe.
+== Dạo một vòng thành phố | happy
+@ shop : you 25 happy hat=laurel c=white ; roman 65 L happy hold=🍲 ; 🏺 82 s0.9 x2
+Còn sớm, đi ăn đã. Phần lớn người Pompeii không nấu ăn ở nhà, vì nhà họ không có bếp.
+Họ ra quán. Một cái quầy đá quay ra mặt đường, có những vò lớn đựng thức ăn nóng. Gọi món, trả tiền, đứng ăn. Đúng vậy, đồ ăn nhanh, hai nghìn năm trước.
+@ shop : 🦆 25 s0.9 ; 🐐 42 s0.9 ; 🐟 60 y60 s0.8 ; 🐌 76 s0.7 ; "Hôm nay có:" y18
+Năm 2020, người ta đào được nguyên một quầy như thế, trong vò vẫn còn dấu vết thức ăn: vịt, dê, cá và ốc sên.
+Trên quầy còn vẽ hình món ăn, để khách không biết chữ cũng gọi được. Không khác gì thực đơn có ảnh bây giờ.
+@ street : roman 30 write ; "Tôi đã ở đây!" 62 y35 s1.0 ; kid 85 laugh L +1
+Ăn xong thì đọc tường. Tường ở Pompeii là mạng xã hội: người ta viết lên đó quảng cáo, tỏ tình, chửi nhau, chấm điểm quán rượu.
+Có một câu viết rằng: tường ơi, ta ngạc nhiên là mi chưa sập, vì phải mang bao nhiêu thứ nhảm nhí như thế này.
+@ street : 🐕 40 s1.2 ; "CAVE CANEM" 40 y32 s1.0 ; you 75 scared L hat=laurel c=white
+Trước cửa một ngôi nhà giàu có bức tranh ghép hình con chó, kèm dòng chữ: coi chừng chó.
+Chủ nhà nào thời nào cũng giống nhau cả.
+@ arena : gladiator 40 fight ; gladiator 60 fight L ; you 85 up happy hat=laurel c=white s0.8 ; "20.000 chỗ" y14 +1
+Thành phố có đấu trường lớn, nhà hát, nhà tắm nóng, sân thể thao.
+Dân số thì khoảng hơn mười nghìn người, nhiều người trong đó là nô lệ. Một nơi ồn ào, bụi bặm, tham lam và vui vẻ. Giống mọi thành phố khác.
+== Nhà tắm và chợ chiều | calm
+@ hall : roman 25 happy c=white ; roman 45 laugh c=white ; 💧 65 y70 s1.6 ; 🧴 82 y60 s0.8 ; "Nhà tắm" y14
+Trưa rồi, đi tắm thôi. Nhà tắm công cộng có phòng nước ấm, phòng nước nóng, phòng nước lạnh, sàn nhà được sưởi từ bên dưới bằng hơi nóng.
+Vé vào cửa rẻ tới mức ai cũng đi được. Người ta tới đây không chỉ để sạch. Họ tới để bàn chuyện làm ăn, xin việc, và nói xấu nhau.
+@ shop : merchant 25 happy c=white hat=laurel ; 🏺 50 y62 s1.3 ; 🐟 70 y60 s0.9 ; "Garum" y14 ; 🤢 86 y40 s0.9 +1
+Bên cạnh là cửa hàng bán thứ nổi tiếng nhất Pompeii: nước mắm. Người La Mã gọi nó là garum, làm từ cá ủ muối phơi nắng nhiều tuần liền.
+Mùi thì kinh khủng. Vị thì ai cũng mê. Một ông trùm nước mắm ở đây giàu tới mức lát hình mấy cái hũ garum bằng đá màu ngay trên sàn nhà mình. Người Việt chắc sẽ thấy rất đồng cảm.
+@ court : roman 30 point c=white ; "BẦU CHO TÔI" 62 y32 s1.2 ; "bọn ngủ nướng ủng hộ" 62 y52 s0.8 +1 ; 😄 88 y70 s0.8 +1
+Khắp các bức tường là khẩu hiệu tranh cử, vì năm nào cũng có bầu cử. Hãy bầu cho ông này, ông ấy cho bánh mì ngon.
+Có cả những lời ủng hộ do đối thủ chơi xấu viết vào: hội những người ngủ nướng và hội trộm vặt nhiệt liệt đề nghị bầu cho ông Vatia. Tội nghiệp ông Vatia.
+@ street : you 35 happy c=white hat=laurel ; ⛰️ 75 y45 s1.4 ; ☁️ 75 y22 s0.8 float
+Bạn bước ra đường, tóc còn ướt, trong bụng tính tối nay ăn gì. Trên đỉnh núi có một làn khói mỏng.
+Lạ nhỉ, bạn nghĩ. Rồi bạn quên luôn.
+== Khoảng 1 giờ chiều | tense
+@ street shake : 🌋 60 y45 s2.4 shake ; you 20 shock hat=laurel c=white ; roman 34 shock ; "13:00" y14
+Khoảng một giờ chiều. Một tiếng nổ như trời sập.
+Bạn quay đầu lại, và đỉnh núi không còn ở đó nữa.
+@ paper : 🌋 50 y75 s1.4 ; ☁️ 50 y35 s2.6 rise ; "≈ 30 km" 82 y30 s1.4 +1
+Một cột khói khổng lồ phụt thẳng lên trời. Cao mãi, cao mãi, rồi xòe ra như tán một cây thông.
+Nó cao tới khoảng 30 cây số, gấp ba lần độ cao của máy bay chở khách ngày nay.
+@ shore : student 30 write c=white ; 🌋 75 y40 s1.2 ; 📜 48 y55 s0.7 ; "17 tuổi" y14 +1
+Ta biết hình cây thông đó là nhờ một cậu thiếu niên. Ở bờ bên kia vịnh, Pliny Trẻ đang nhìn sang, và sau này kể lại trong hai bức thư.
+Cậu 17 tuổi. Hôm đó, cậu bảo cậu không đi xem được, vì còn phải làm bài tập. Bài tập đã cứu mạng cậu.
+== Quyết định đầu tiên | mystery
+@ street dusk ash : you 40 y85 guard hat=laurel c=white ; 🪨 25 y40 s0.4 drop ; 🪨 60 y35 s0.4 drop ; 🪨 78 y45 s0.4 drop
+Chừng nửa tiếng sau, trời bắt đầu mưa. Nhưng không phải nước. Là đá.
+Đá bọt, nhẹ, đầy lỗ, rơi lộp bộp như mưa đá. Rơi trúng đầu thì đau, nhưng không chết. Mặt trời biến mất.
+@ yellow : "A. Trốn trong nhà" 50 y32 s1.2 ; "B. Chạy ngay" 50 y55 s1.2 ; ⏳ 85 y45 s1.2 +1
+Giờ bạn phải chọn. Vào nhà đóng cửa, chờ cho qua. Hay bỏ hết tất cả, chạy ngay, dưới trời mưa đá, trong bóng tối?
+Bạn có vài giây để nghĩ. Tôi chờ.
+@ street dusk ash : roman 20 run scared to5 x3 s0.8 ; woman 40 run L hold=👶 to18 ; you 70 think hat=laurel c=white
+Câu trả lời đúng là B. Phần lớn người dân Pompeii đã làm vậy, và nhờ thế nhiều người sống sót.
+Đi về phía nam, đi bộ, đội cái gối lên đầu, và không quay lại.
+@ room night : rich 30 hold=💰 c=white hat=laurel ; woman 50 hold=💍 ; 🔑 70 y60 s0.7 ; "Còn đồ đạc..." 50 y20 +1
+Vậy ai ở lại? Người già, người bệnh, phụ nữ sắp sinh. Nô lệ bị bắt ở lại coi nhà.
+Và cả những người tiếc của. Các nhà khảo cổ tìm thấy những bộ xương ôm túi tiền, nữ trang, và rất nhiều chìa khóa. Họ khóa cửa, vì tin là mình sẽ quay về.
+== Nhà hàng xóm nghĩ gì? | tense
+@ street dusk ash : roman 25 smug c=blue ; you 50 think hat=laurel c=white ; woman 72 scared hold=👶 ; "Rồi sẽ tạnh thôi" y14 +1
+Bạn nhìn sang ba nhà bên cạnh. Nhà thứ nhất đã đi từ nửa tiếng trước. Nhà thứ hai đang cãi nhau. Nhà thứ ba ngồi ăn trưa, bảo rằng rồi sẽ tạnh thôi.
+Đây là cái bẫy cũ nhất của con người: khi không biết phải làm gì, ta nhìn xem người khác làm gì. Mà người khác thì cũng đang nhìn ta.
+@ yellow : you 25 think hat=laurel c=white ; "Ai cũng chờ" 65 y32 s1.2 ; "Nên ai cũng chờ" 65 y54 s1.2 +1
+Nếu cả phố cùng chạy, bạn sẽ chạy. Nếu cả phố cùng ngồi, bạn sẽ ngồi.
+Vậy nên quyết định quan trọng nhất đôi khi chỉ là dám làm người đứng dậy trước.
+== Bản đồ chạy trốn | tense
+@ map : 🌋 40 y28 s1.0 ; 📍 58 y55 s0.7 ; arrow 58 62 72 85 c=green +1 ; arrow 58 50 48 38 c=red +1 ; "Pompeii" 70 y52 s0.8
+Giả sử bạn đã chọn chạy. Vẫn còn một câu hỏi quan trọng: chạy hướng nào? Tối om, đá rơi, không nhìn thấy núi ở đâu.
+Gió hôm đó thổi về phía đông nam, mang theo đá bọt trùm lên đúng con đường nhiều người chọn. Ai chạy ngược về phía núi thì không trở lại. Ai cứ đi xa dần về phía nam thì còn cơ hội.
+@ shore dusk ash : roman 20 up scared x3 s0.8 ; ⛵ 60 y70 s1.2 shake ; 🌊 85 y60 s1.6 to75 ; ❌ 60 y40 s0.8 +1
+Còn đường biển? Nghe hợp lý, vì đây là thành phố cảng. Nhưng sóng rất dữ, gió thổi thẳng vào bờ, thuyền buồm không ra nổi.
+Mặt nước thì phủ đầy đá bọt nổi lềnh bềnh như một lớp bè. Nhiều người đã mất những giờ quý giá để đứng chờ một chiếc thuyền không bao giờ rời bến.
+@ paper : "13:00" 15 y40 ; line 22 40 78 40 s3 ; "7:30" 86 y40 ; ⏳ 50 y60 s1.2 ; "≈ 18 giờ" 50 y25 s1.4 +1
+Điều đáng tiếc nhất là thời gian. Từ tiếng nổ đầu tiên tới đám mây cuối cùng là khoảng mười tám tiếng.
+Chỉ cần đi bộ đều chân trong vài tiếng đầu, một người khỏe mạnh đã ra khỏi vùng chết. Pompeii không phải là thảm họa xảy ra trong chớp mắt. Nó cho người ta rất nhiều cơ hội.
+== Trần nhà | tense
+@ room night ash : you 35 cower hat=laurel c=white ; 🪨 70 y82 s1.0 x3 ; "15 cm / giờ" y14 +1
+Giả sử bạn chọn A. Bạn ngồi trong nhà, thắp một ngọn đèn dầu. Nghe đá rơi trên mái.
+Mỗi giờ, lớp đá ngoài đường dày thêm khoảng mười lăm phân.
+@ room night shake ash : you 30 scared cower hat=laurel c=white ; line 45 20 70 45 s3 c=brown ; 🪨 72 y70 s1.6 drop ; "18:00" y14
+Tới chiều tối, tấm mái đang phải đỡ hàng tấn đá. Gỗ bắt đầu kêu.
+Rồi các mái nhà trong thành phố lần lượt sập xuống. Trong nửa đầu của thảm họa, đó là thứ giết nhiều người nhất.
+@ street night ash : 🚪 40 s1.4 ; 🪨 40 y84 s1.4 x2 ; you 75 push L hat=laurel c=white ; ❌ 40 y35 s0.8 +1
+Nếu mái nhà bạn chịu được, thì lại có vấn đề khác. Đá đã lấp tới ngang ngực bên ngoài.
+Cửa không mở ra được nữa.
+== Ông đô đốc | epic
+@ harbor : captain 35 c=white hat=laurel point ; ⛵ 75 y60 s1.6 ; "Pliny Già" y14
+Giờ hãy nhìn sang bên kia vịnh, nơi có hạm đội La Mã. Chỉ huy ở đó là bác của cậu bé: Pliny Già.
+Ông còn là một nhà khoa học, viết bộ bách khoa toàn thư ba mươi bảy tập. Thấy đám mây lạ, việc đầu tiên ông muốn làm là tới gần để xem.
+@ harbor : woman 20 cry hold=✉️ ; captain 45 shock c=white hat=laurel ; ⛵ 82 y60 s1.2 float x2 ; "Cứu tôi!" 25 y25 +1
+Nhưng đúng lúc sắp đi, ông nhận được thư của một người bạn gái sống dưới chân núi: xin cứu tôi, chỉ còn đường biển.
+Thế là chuyến đi xem trở thành chuyến đi cứu người. Ông ra lệnh hạ thủy những chiến thuyền lớn nhất.
+@ sea dusk ash waves : ⛵ 40 y64 s1.6 float to60 ; captain 38 y58 s0.7 point c=white hat=laurel ; 🌋 88 y42 s1.4 ; 🪨 60 y30 s0.4 drop
+Mọi người đang chạy ra xa. Ông lái thẳng vào. Tro rơi trên boong, càng lúc càng dày.
+Người lái tàu khuyên quay về. Ông đáp: vận may ủng hộ kẻ can đảm.
+@ shore night ash : captain 40 lie c=white hat=laurel ; roman 70 kneel cry L ; 🌋 85 y35 s1.0
+Ông cập bờ ở Stabiae, và gió giữ chặt thuyền ở đó. Để mọi người bớt sợ, ông tắm, ăn tối, rồi ngủ ngon, ngáy to tới mức ngoài cửa cũng nghe.
+Sáng hôm sau, họ buộc gối lên đầu rồi chạy ra biển. Ông gục xuống giữa làn khói và không dậy nữa.
+== Nửa đêm | mystery
+@ shore night : 🌋 75 y42 s1.8 ; roman 20 cower scared x4 s0.7 ; "Herculaneum" y14
+Quá nửa đêm, cột khói cao ba mươi cây số không đỡ nổi sức nặng của chính nó nữa. Nó sụp xuống.
+Phía tây ngọn núi có một thị trấn nhỏ hơn, tên là Herculaneum. Suốt buổi chiều, đá gần như không rơi ở đó. Họ tưởng mình may mắn.
+@ red : 🌋 20 y45 s1.4 ; 💨 45 y60 s2.0 to75 ; "> 100 km/h" 65 y28 s1.3 +1
+Thứ lao xuống sườn núi không phải là dung nham chậm chạp như trong phim. Đó là một đám mây khí nóng, tro và đá vụn, nóng hàng trăm độ.
+Nó chạy nhanh hơn ô tô trên cao tốc. Không ai chạy thoát được nó bằng chân.
+@ shore night ash : roman 25 sit scared x4 s0.7 ; woman 65 sit sad hold=👶 L ; "≈ 300" y14 +1
+Dân thị trấn đã chạy ra bãi biển, chen nhau trong những nhà vòm cất thuyền, chờ người tới đón.
+Gần hai nghìn năm sau, người ta tìm thấy họ ở đó. Khoảng ba trăm người, vẫn đang ngồi sát vào nhau.
+== Buổi sáng thứ hai | sad
+@ street grey ash : you 35 walk scared hat=laurel c=white ; roman 55 walk scared ; ☀️ 80 y22 s0.6 ; "6:00" y14
+Ở Pompeii, gần sáng, mưa đá ngớt đi. Những người còn sống chui ra qua cửa sổ tầng hai, vì tầng một đã bị vùi.
+Họ nghĩ: hết rồi. Mình sống rồi. Có người còn quay lại lấy đồ.
+@ street grey ash : you 30 run hat=laurel c=white ; woman 50 run hold=👶 ; kid 62 run ; 💨 10 y45 s2.2 to30 +1
+Bạn đi trên lớp đá dày gần ba mét, ngang tầm mái hiên nhà hàng xóm. Phía sau, đất rung lên lần nữa.
+Đám mây đen thứ nhất dừng lại ngay ngoài tường thành. Đám mây tiếp theo thì không.
+@ grey ash : "≈ 7:30" 50 y45 s2.2
+Mọi chuyện diễn ra trong vài phút. Phần lớn người ta ra đi vì ngạt thở trong tro và hơi nóng.
+Rồi thêm nhiều lớp tro nữa phủ xuống. Khi mặt trời hiện ra, thành phố không còn trên mặt đất.
+== Cậu bé bên kia vịnh | sad
+@ shore dusk shake : student 35 scared c=white ; woman 52 scared c=blue ; 🌊 80 y75 s1.2 to92 ; 🐟 72 y86 s0.6 +1
+Bên kia vịnh, cách hơn ba mươi cây số, Pliny Trẻ và mẹ cũng phải chạy. Đất rung mạnh tới mức xe đứng trên đường bằng mà vẫn lăn qua lăn lại.
+Cậu thấy biển bị hút lùi ra xa, để lại những con cá mắc cạn trên cát. Rồi đám mây đen vượt qua mặt nước, tiến về phía họ.
+@ dark ash : student 40 hold=🔦 c=white ; woman 55 sad c=blue ; 💬 70 y35 s0.8 ; "Con chạy đi!" 70 y22 +1
+Mẹ cậu nói: con còn trẻ, chạy đi, mẹ già rồi, đừng để mẹ làm chậm chân con. Cậu nắm lấy tay mẹ và bảo: con không đi một mình.
+Rồi bóng tối ập tới. Cậu viết rằng nó không giống đêm không trăng, mà giống như trong một căn phòng đóng kín vừa tắt đèn.
+@ dark ash : roman 20 cry s0.8 ; woman 38 cry s0.8 ; roman 56 pray s0.8 ; "Gọi tên nhau" y18 +1
+Trong bóng tối, người ta gọi tên nhau. Cha mẹ gọi con, con gọi cha mẹ, chỉ nhận ra nhau qua giọng nói. Có người cầu xin các vị thần. Có người nói rằng chẳng còn thần nào nữa.
+Hai mẹ con cậu sống sót. Và nhờ hai bức thư của cậu, ngày hôm đó có người kể lại.
+== Thành phố ngủ quên | calm
+@ field : 🌿 25 s1.0 ; 🍇 45 s0.9 ; peasant 70 dig L ; "1.700 năm" y14 +1
+Người ta quên nó. Nho lại mọc trên đó. Không ai còn nhớ thành phố nằm chính xác ở đâu.
+Gần một nghìn bảy trăm năm sau, năm 1748, những người đào đất chạm phải bức tường đầu tiên.
+@ kitchen : 🍞 30 y60 s1.2 ; 🥚 50 y60 s0.8 ; 🫒 68 y60 s0.8 ; "81 ổ bánh" y16 +1
+Tro bụi đã giữ lại những thứ mà lịch sử thường vứt đi. Bát trứng. Quả ô liu. Con xúc xắc đang chơi dở.
+Trong một lò bánh, có 81 ổ bánh mì vẫn nằm nguyên trong lò, cháy thành than, còn rõ từng vết cắt. Bữa sáng hôm đó chưa bao giờ được dọn ra.
+@ tomb : scientist 30 think ; "?" 65 y45 s2.0 ; 🕳️ 65 y78 s1.6
+Nhưng có một thứ làm người ta bối rối. Trong lớp tro cứng, họ cứ gặp những cái hốc trống, bên trong chỉ có vài mẩu xương.
+Năm 1863, nhà khảo cổ Giuseppe Fiorelli nghĩ ra: hay là mình đổ thạch cao vào đó?
+@ tomb : scientist 18 shock ; man 45 lie c=bone hat=none still ; man 68 cower c=bone hat=none still ; 🐕 88 s0.8 r180 +1
+Chờ khô, gạt tro ra. Và trước mặt ông là những con người. Có người lấy tay che mặt. Có người ôm lấy nhau. Có một con chó vẫn còn đeo vòng cổ.
+Thân thể họ đã tan từ lâu, nhưng lớp tro đã giữ lại hình dáng, tới cả nếp áo và nét mặt.
+@ grave grey : 🕯️ 30 y72 s0.9 beat ; "> 1.100 người" 60 y35 s1.4 ; 🔎 84 y60 s1.0 +1
+Tới nay, người ta đã tìm thấy hơn một nghìn một trăm người ở Pompeii. Khoảng một phần ba thành phố vẫn còn nằm dưới đất.
+Người ta cố ý để dành. Vì thế hệ sau sẽ có dụng cụ tốt hơn, và biết đặt câu hỏi hay hơn.
+== Những người ta gặp lại | calm
+@ room : man 28 bow sad c=bone hat=none still ; woman 45 lie c=bone hat=none still ; kid 60 cower c=bone hat=none still ; 🕯️ 84 y70 s0.8 beat
+Mỗi hình thạch cao là một câu chuyện dở dang. Có người đàn ông ngồi co gối, hai tay che mũi miệng. Có một gia đình nấp dưới gầm cầu thang.
+Khi khoa học tiến bộ, ta mới biết mình từng đoán sai nhiều. Hai người ôm nhau, lâu nay gọi là hai cô gái, thì xét nghiệm gen cho thấy ít nhất một người là nam.
+@ kitchen : roman 25 dig c=grey hat=none ; 🍞 48 y62 s1.0 ; line 62 20 62 60 s2 ; line 70 20 70 60 s2 ; line 78 20 78 60 s2 ; "Không có cửa ra" 70 y14 s0.9 +1
+Mới vài năm gần đây, người ta đào được một lò bánh có cửa sổ nhỏ xíu, chắn song sắt. Bên trong là chỗ nhốt chung nô lệ và lừa, để xay bột suốt ngày.
+Họ không có quyền chọn giữa chạy và ở lại. Khi kể chuyện Pompeii, đừng quên những người mà cánh cửa chưa bao giờ thuộc về họ.
+@ shop : roman 30 happy c=white ; 🎲 52 y60 s1.0 ; 💬 68 y30 s0.8 ; "Trả nợ đây!" 78 y44 s0.9 +1
+Nhưng cũng có những thứ làm ta bật cười. Một tờ giấy nợ. Những viên xúc xắc bị gọt để ăn gian. Dòng chữ của một anh chàng: ta với Auge yêu nhau.
+Hai nghìn năm, và không có gì trong số đó cần phải giải thích cho bạn hiểu cả.
+== Một câu hỏi về ngày tháng | mystery
+@ paper : "24/8" 28 y42 s1.8 ; "24/10" 72 y42 s1.8 +1 ; "?" 50 y42 s1.6
+Còn một bí ẩn cuối. Sách giáo khoa nói núi lửa phun ngày 24 tháng 8.
+Nhưng trong đống đổ nát lại có lựu, hồ đào, lò sưởi, quần áo dày. Toàn những thứ của mùa thu.
+@ room : roman 30 write ; "17/10" 65 y40 s1.6 +1 ; scientist 85 shock L
+Rồi năm 2018, người ta tìm thấy một dòng chữ viết bằng than trên tường, kiểu ghi chú của thợ sửa nhà.
+Nó ghi một ngày tương đương 17 tháng 10. Than thì dễ phai, nên khó mà nó được viết từ năm trước. Các nhà nghiên cứu vẫn chưa thống nhất, nhưng có thể một dòng chữ nguệch ngoạc đã sửa lại cả sách sử.
+== Ngọn núi hôm nay | tense
+@ city clear : 🌋 60 y42 s2.2 ; 🏘️ 25 s1.4 ; 🏘️ 85 s1.4 ; "1944" y14
+Vesuvius vẫn ở đó. Lần cuối nó phun là năm 1944.
+Hôm nay, khoảng sáu, bảy trăm nghìn người sống trong vùng đỏ, tức là vùng phải sơ tán đầu tiên nếu nó thức dậy.
+@ lab : scientist 30 point ; 📈 60 y45 s1.6 ; 🛰️ 85 y25 s0.8 float
+Khác với bạn của năm 79, họ có máy đo rung, vệ tinh, và cả một đài quan sát canh ngọn núi ngày đêm.
+Họ có thứ quý nhất: thời gian báo trước. Miễn là khi có báo động, họ chịu đi.
+@ yellow : you 25 think hat=laurel c=white ; "Đi ngay" 62 y32 s1.4 ; 🔑 62 y60 s1.0 ; ❌ 62 y60 s0.8 +1
+Nếu có một điều bạn nên mang về từ Pompeii, thì nó là đây. Những người sống sót không phải là người khỏe nhất hay giàu nhất.
+Họ là những người chịu bỏ lại chùm chìa khóa.
+@ blue : you 30 say="?" hat=laurel c=white ; 🌋 72 y50 s1.6 ; 💬 50 y20 s0.8 beat +1
+Vậy, một giờ chiều, đá bắt đầu rơi, bạn chỉ được mang theo đúng một món đồ. Bạn chọn gì?
+Viết xuống phần bình luận, và nhớ là đồng hồ vẫn đang chạy.

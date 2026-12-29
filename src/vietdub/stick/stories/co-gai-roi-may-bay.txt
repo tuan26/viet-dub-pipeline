@@ -1,0 +1,209 @@
+title: Rơi 3.000 mét xuống rừng Amazon, cô gái 17 tuổi đi bộ 11 ngày để sống
+about: Câu chuyện có thật của Juliane Koepcke, người sống sót duy nhất của chuyến bay LANSA 508.
+source: BBC World Service: Juliane Koepcke, How I survived a plane crash | https://bbc.in/2HqSMU4
+source: Irish Times: She fell 3km out of the sky and walked away | https://www.irishtimes.com/life-and-style/people/she-fell-3km-out-of-the-sky-and-walked-away-1.4600329
+source: Vice: The Woman Who Fell to Earth | https://www.vice.com/en_ca/read/the-woman-who-fell-to-earth-508-v17n9
+source: Spektrum: Die Frau, die aus 3000 Metern stürzte | https://www.spektrum.de/news/flug-lansa-508-die-frau-die-aus-3000-metern-stuerzte/1963879
+source: Snopes: Juliane Koepcke, Lone Survivor | https://www.snopes.com/fact-check/juliane-koepcke-plane-crash/
+tags: Juliane Koepcke, Amazon, sinh tồn, LANSA 508, câu chuyện có thật, rừng nhiệt đới
+short: 27-32 | Vì sao cô ấy / không chết khi rơi? | Rơi từ 3.000 mét mà vẫn sống: khoa học nói gì?
+short: 47-54 | Lời dặn của bố / giữa rừng Amazon | Một lời dặn của bố đã đưa cô ra khỏi rừng Amazon
+short: 79-86 | Cô ấy đổ xăng / lên vết thương | Một mình trong rừng, cô chữa vết thương bằng can xăng
+== Chiếc ghế bay | mystery
+@ forest dawn : girl 40 lie sick c=pink hat=none ; 💺 62 y80 s1.4 ; 🌳 85 s1.8 ; "?" 40 y35 s1.4 +1
+Một cô gái 17 tuổi mở mắt ra giữa rừng rậm Amazon. Cô nằm trên đất ướt, cạnh một hàng ghế máy bay.
+Cô nhìn quanh tìm chiếc máy bay. Không có chiếc máy bay nào cả.
+@ blue : ✈️ 50 y20 s1.2 ; arrow 50 30 50 78 c=red s2 +1 ; "3.000 mét" 74 y50 s1.6 +1
+Vì cô không rơi cùng máy bay. Máy bay vỡ tung trên trời, còn cô thì rơi xuống từ đó.
+Ba nghìn mét, cao gần gấp mười lần tháp Eiffel. Và phần khó nhất của câu chuyện này còn chưa bắt đầu.
+== Đêm Giáng sinh | happy
+@ hall : girl 35 happy c=pink ; woman 55 happy L c=blue ; ✈️ 82 y35 s1.2 ; "24/12/1971" y14
+Lima, thủ đô Peru, sáng 24 tháng 12 năm 1971. Sân bay chật kín người muốn về nhà kịp Giáng sinh.
+Juliane Koepcke, 17 tuổi, vừa dự lễ tốt nghiệp hôm trước. Mẹ cô, bà Maria, đã chiều con gái mà lùi chuyến bay lại một ngày.
+@ forest clear : man 25 happy c=green hat=slouch ; woman 42 happy c=blue ; girl 58 happy c=pink s0.9 ; 🦜 78 y35 s0.9 ; 🐊 85 y80 s0.8 ; "Panguana" y14 +1
+Họ đang bay về với bố. Cả bố lẫn mẹ cô đều là nhà động vật học người Đức.
+Họ dựng một trạm nghiên cứu tên là Panguana, ngay giữa rừng Amazon. Juliane đã sống ở đó một thời gian dài, học cách nhận ra tiếng chim, dấu chân, và cả những thứ cắn được mình.
+@ hall : man 30 point c=green hat=slouch say="Đừng đi hãng đó" ; ✈️ 72 y42 s1.4 ; ❌ 72 y42 s0.9 +1
+Bố cô đã dặn: đừng bay hãng LANSA. Hãng này có tiếng xấu, đã mất mấy máy bay rồi.
+Nhưng mọi chuyến khác đều hết vé. Và chuyến bay chỉ dài có một tiếng.
+== Hai mươi phút cuối | tense
+@ twilight : ✈️ 45 y45 s2.2 float ; ☁️ 20 y60 s1.4 float ; "92 người" y14 +1
+Trên máy bay có 92 người, tính cả phi hành đoàn. Quà cáp nhét đầy khoang hành lý, có cả bánh Giáng sinh.
+Nửa đầu chuyến bay bình thường. Người ta phục vụ bánh mì kẹp và nước.
+@ sea storm shake raining : ✈️ 45 y40 s2.0 shake ; ⚡ 60 y30 s1.4 beat ; 🎁 30 y60 s0.6 drop +1 ; 🎁 65 y62 s0.5 drop +1
+Rồi máy bay chui thẳng vào một đám mây dông đen kịt. Hành lý rơi khỏi ngăn. Người ta khóc.
+Juliane ngồi sát cửa sổ. Mẹ cô ngồi ghế giữa, nắm tay cô, và nói: mong là mọi chuyện ổn.
+@ white flash : ⚡ 50 y45 s2.8 beat
+Một ánh chớp sáng lóa đánh trúng cánh phải.
+Mẹ cô nói rất bình tĩnh: thế là hết rồi. Đó là câu cuối cùng Juliane nghe được từ mẹ.
+@ dark : 🔇 50 y42 s1.6 ; "Im lặng." 50 y75 s1.4 +1
+Tiếng động cơ, tiếng la hét, tất cả tràn đầy trong đầu cô. Rồi đột ngột biến mất.
+Cô nói sau này: không phải tôi rời máy bay. Máy bay rời khỏi tôi.
+== Bài kiểm tra bất ngờ | calm
+@ paper : 🐦 20 y42 s1.0 ; 🐸 40 y42 s1.0 ; 🐜 60 y42 s1.0 ; 🌿 80 y42 s1.0 ; "Lớp học của Juliane" y14 ; "?" 50 y70 s1.4 +1
+Trước khi cô chạm đất, hãy tua lại một chút. Vì những gì sắp xảy ra phụ thuộc vào mấy năm trước đó.
+Khi mới 14 tuổi, Juliane theo bố mẹ rời thành phố vào ở trong một túp lều giữa rừng, không điện, không điện thoại, không hàng xóm. Bạn bè cô nghĩ như thế là bị phạt.
+@ forest : girl 30 happy c=pink ; woman 48 happy c=blue point ; 🐦 72 y32 s0.9 float ; "Nghe kìa" 72 y18 s0.8 +1
+Mẹ dạy cô phân biệt từng loài chim bằng tiếng hót. Bố dạy cô nhìn mặt đất trước khi đặt chân, gõ vào giày trước khi xỏ vào.
+Cô học được rằng rừng không độc ác. Nó chỉ không quan tâm tới bạn. Nên bạn phải là người quan tâm tới nó.
+@ forest night : girl 35 think c=pink ; 🔥 58 s0.9 beat ; 🐜 75 y84 s0.5 x4 ; "Thứ nhỏ mới nguy hiểm" y14 s0.9 +1
+Có một điều mà người thành phố hay nghĩ sai. Người ta sợ báo, sợ trăn khổng lồ. Người sống ở đây thì sợ những thứ bé tí: muỗi, kiến, một vết xước không rửa sạch.
+Hãy nhớ điều đó. Nó sẽ quay lại, vào ngày thứ mười.
+== Ba nghìn mét | mystery
+@ mountain clear : girl 45 y42 sit s0.9 c=pink hat=none ; 🥦 20 y80 s1.2 ; 🥦 40 y84 s1.2 ; 🥦 60 y80 s1.2 ; 🥦 80 y84 s1.2 ; "3.000 m" 80 y25 s1.4
+Cô đang ở ngoài trời, vẫn buộc chặt vào hàng ghế, rơi tự do từ độ cao ba nghìn mét.
+Cô nhớ mình thấy cánh rừng bên dưới xoay tròn, dày và xanh, giống như những bông súp lơ. Rồi cô ngất đi.
+@ paper : 💺 25 y45 s1.6 spin ; ⬆️ 50 y40 s1.0 ; "Gió thổi ngược" 50 y70 s0.8 ; 🌳 80 y55 s1.8 +1
+Làm sao một người rơi từ độ cao đó mà sống? Không ai biết chắc, nhưng có vài lời giải thích hợp lý.
+Hàng ghế ba chỗ có thể đã xoay tròn như cánh quạt, làm cô rơi chậm lại.
+@ forest storm raining : 💺 50 y40 s1.4 drop ; ⬆️ 25 y45 s1.4 rise ; ⬆️ 78 y45 s1.4 rise ; 🌿 50 y82 s1.6
+Trong cơn dông có những luồng gió thổi ngược lên rất mạnh, có thể đã đỡ cô thêm một chút.
+Và cuối cùng là khu rừng. Tầng lá dày mấy chục mét, đầy dây leo, đã hứng lấy chiếc ghế như một tấm lưới.
+@ blue : "Ghế xoay" 25 y35 ; "Gió đỡ" 50 y35 +1 ; "Lưới lá" 75 y35 +1 ; "= 1 người / 92" 50 y65 s1.4 +1
+Không cái nào trong số đó đủ để cứu người. Cả ba cộng lại thì may ra.
+Và phép cộng đó chỉ đúng với một trong 92 người.
+== Sáng Giáng sinh | sad
+@ forest dawn : girl 40 lie sick c=pink hat=none ; 💺 60 y80 s1.2 ; 🐸 80 y86 s0.5 ; "25/12" y14
+Chín giờ sáng hôm sau, Juliane mở mắt. Việc đầu tiên cô nghĩ rất rõ ràng: mình vừa sống sót qua một tai nạn máy bay.
+Cô nằm dưới gầm ghế, người ướt sũng, đầy bùn.
+@ paper : girl 25 sad c=pink hat=none ; "Gãy xương đòn" 62 y25 ; "Rách bắp chân" 62 y42 ; "Một mắt sưng húp" 62 y59 ; "Mất kính, mất 1 giày" 62 y76 +1
+Gãy xương đòn. Vết rách sâu ở chân và tay. Chấn động não, một mắt sưng không mở được. Cô vốn cận thị, mà kính thì mất rồi.
+Trên người chỉ có chiếc váy ngắn không tay. Và đúng một chiếc giày, loại xăng đan.
+@ forest : girl 30 crawl sad c=pink hat=none ; 💺 60 y80 s1.0 ; "Mẹ?" 45 y30 s1.6 +1
+Cô ngất đi, tỉnh lại, ngất đi, suốt gần một ngày.
+Khi bò được, cô chỉ làm một việc: tìm mẹ. Chiếc ghế bên cạnh trống không. Cô gọi. Chỉ có tiếng ếch trả lời.
+@ forest : girl 35 happy hold=🍬 c=pink hat=none ; "Thức ăn: 1 túi kẹo" 65 y25 s1.0 +1
+Thứ duy nhất ăn được mà cô tìm thấy là một túi kẹo.
+Đó sẽ là toàn bộ lương thực của cô, giữa khu rừng rộng nhất thế giới.
+== Vì sao không ai tìm thấy? | tense
+@ map : ✈️ 30 y35 s0.8 ; ❌ 60 y58 s0.8 ; circle 60 58 16 c=red +1 ; "Rừng: hàng triệu km²" y88 s0.9
+Cùng lúc đó, bên ngoài, một trong những cuộc tìm kiếm lớn nhất lịch sử Peru đang diễn ra. Mười mấy chiếc máy bay quần thảo trên trời, cùng quân đội và người dân tình nguyện.
+Họ biết máy bay mất tích ở đâu đó giữa Lima và Pucallpa. Chỉ có điều, ở đâu đó là một vùng rừng rộng mênh mông.
+@ paper : 🌳 20 y45 s1.6 ; 🌳 38 y45 s1.6 ; 🌳 56 y45 s1.6 ; 🌳 74 y45 s1.6 ; 🚁 50 y12 s0.8 ; girl 47 y92 s0.5 up c=pink hat=none +1
+Nhìn từ trên cao, rừng Amazon là một tấm thảm xanh kín mít. Cả một chiếc máy bay chở gần trăm người rơi xuống, vỡ ra nhiều mảnh, và tán lá khép lại như chưa có chuyện gì.
+Một cô gái mặc váy ngắn thì càng không thể thấy.
+@ blue : "Ngồi chờ" 28 y32 s1.2 ; "Đi" 72 y32 s1.6 ; 🚁 28 y55 s1.0 ; 💧 72 y55 s1.0 ; "?" 50 y40 s1.6
+Lời khuyên thông thường khi bị lạc là: ở yên một chỗ, chờ người tới. Nếu có mảnh vỡ lớn, có nước, có đồ ăn, thì điều đó đúng.
+Nhưng cô nằm một mình dưới tán lá, không ai thấy được, chỉ có một túi kẹo. Ở yên nghĩa là biến mất. Cô phải tự đi tìm con người.
+== Lời dặn của bố | epic
+@ forest : 🐍 25 s0.9 ; 🕷️ 42 y60 s0.8 ; 🐆 80 s1.0 ; girl 58 scared c=pink hat=none
+Với phần lớn chúng ta, chỗ này là hết phim. Rắn, nhện, báo, muỗi, và không có đường nào cả.
+Nhưng Juliane không phải là một cô gái thành phố lạc vào rừng. Với cô, khu rừng này gần như là nhà.
+@ river : 💧 20 y55 s0.8 ; arrow 28 60 42 66 c=blue ; 🌊 55 y72 s0.8 ; arrow 64 74 78 78 c=blue ; 🏘️ 90 y60 s1.0 +1
+Cô nhớ lời bố từng dặn: nếu lạc trong rừng mà thấy một dòng nước, dù nhỏ, hãy đi theo nó.
+Nước nhỏ chảy ra suối. Suối chảy ra sông. Và ở đâu có sông, thì sớm muộn cũng có người.
+@ river : girl 30 walk c=pink hat=none ; 🥿 45 y82 s0.5 ; 🐟 65 y80 s0.6 ; "Đi giữa suối" y14 +1
+Cô nghe tiếng nước nhỏ giọt, tìm ra một con lạch, và bắt đầu đi.
+Cô đi ngay dưới lòng suối, vì trên bờ cây cối quá rậm. Mỗi bước, cô đưa chân có giày ra trước để dò rắn.
+@ river : girl 35 swim c=pink hat=none ; 🐊 78 y74 s1.2 ; 🐟 58 y82 s0.6 x2 ; "OK" 78 y48 s1.0 +1
+Khi nước sâu, cô bơi giữa dòng. Cô biết cá đuối gai nằm ở chỗ nông, cá răng đao thì thích chỗ nước lặng.
+Cô thấy cá sấu trườn xuống nước. Cô biết chúng ít khi tấn công người. Nên cô bơi tiếp.
+== Những tiếng chim | sad
+@ forest grey : 🦅 60 y30 s1.0 float ; girl 30 y85 sad c=pink hat=none ; "Ngày thứ 4" y14
+Ngày thứ tư, cô nghe tiếng đập cánh của một loài kền kền lớn. Mẹ cô là chuyên gia về chim, nên cô biết ngay tiếng đó có nghĩa gì.
+Chúng chỉ tới khi có nhiều xác chết.
+@ forest grey : 💺 60 y78 s1.4 r180 ; girl 28 bow sad c=pink hat=none
+Cô thấy một hàng ghế cắm sâu xuống đất, với ba người vẫn còn thắt dây an toàn.
+Cô sợ một trong ba người là mẹ. Cô dùng một cành cây chạm nhẹ, nhìn thấy móng chân sơn màu. Không phải. Mẹ cô không bao giờ sơn móng chân. Cô thấy nhẹ nhõm, và lập tức xấu hổ vì đã thấy nhẹ nhõm.
+@ forest raining : girl 35 up c=pink hat=none say="Ở đây!" ; 🚁 70 y18 s0.9 to90 ; 🌳 60 s1.8 ; 🌳 80 s1.8
+Trên trời có tiếng máy bay tìm kiếm. Cô hét. Nhưng tán lá dày tới mức không ai nhìn thấy cô.
+Vài ngày sau, tiếng động cơ cũng tắt. Người ta đã ngừng tìm. Bây giờ thì chỉ còn một mình cô.
+== Đồ nghề của người đi rừng | tense
+@ paper : 🥿 22 y45 s1.4 ; "1 chiếc giày" 22 y72 s0.8 ; 👗 50 y45 s1.4 ; "1 chiếc váy" 50 y72 s0.8 ; 👓 78 y45 s1.4 ; ❌ 78 y45 s1.0 +1
+Thử kiểm tra ba lô của cô. Một chiếc váy ngắn không tay, vì hôm đó là ngày lễ. Một chiếc xăng đan. Không kính, mà cô thì cận nặng. Không dao, không bật lửa, không thuốc.
+Trong khi các đội tìm kiếm ngoài kia có máy bay, bản đồ và bộ đàm. Cuối cùng, người ra được khỏi khu rừng là cô gái với một chiếc xăng đan.
+@ forest : girl 30 walk c=pink ; 🐍 62 y86 s0.7 ; 🥿 45 y86 s0.6 ; "Chân có giày đi trước" y14 s1.0 +1
+Và cô dùng nó rất đúng cách: bàn chân có giày luôn bước lên trước, để dò đường. Vì cô nhìn không rõ, mà rắn trong rừng thì trông y như lá khô.
+Không có mẹo nào trong số này làm nên phép màu. Nhưng mỗi mẹo giúp cô thêm được một ngày.
+== Mỗi ngày yếu đi một chút | tense
+@ river night raining : girl 40 cower shiver c=pink hat=none ; 🦟 60 y35 s0.6 x3 float ; "Đêm" y14
+Ban ngày nóng như lò. Ban đêm mưa lạnh như đá, trên người cô chỉ có chiếc váy ướt.
+Muỗi chui cả vào tai, vào mũi. Cô gần như không ngủ được đêm nào.
+@ river : girl 30 think sick c=pink hat=none ; 🍬 60 y45 s0.8 ; ❌ 60 y45 s0.7 +1 ; 🐸 80 y80 s0.6 +1
+Kẹo hết. Đang là mùa mưa, không có trái cây. Có lúc đói quá, cô thử bắt một con ếch để ăn, nhưng không bắt được.
+Sau này cô biết đó là ếch độc. Đôi khi, thất bại cũng là một kiểu may mắn.
+@ river hot : girl 35 swim sick c=pink hat=none ; ☀️ 75 y20 s1.2 ; 🐓 80 y40 s0.7 +1 ; "?" 92 y30 +1
+Nắng thiêu cháy lưng cô tới mức chảy máu. Cô bắt đầu thấy mái nhà không có thật, nghe tiếng gà gáy không có thật.
+Nhưng cứ mỗi sáng, cô lại thả mình xuống dòng nước, và để nó chở đi thêm một đoạn.
+== Cuộc trò chuyện một mình | calm
+@ river night stars : girl 35 sit think c=pink hat=none ; ⭐ 70 y22 s0.6 beat ; 💭 50 y30 s0.9 float
+Ban đêm, khi không đi được, cô ngồi tựa lưng vào bờ dốc hay gốc cây to, để không bị bất ngờ từ phía sau. Và cô nghĩ.
+Cô nghĩ về mẹ. Cô nghĩ về lễ tốt nghiệp. Cô nghĩ tới những chuyện vặt vãnh mình từng cho là quan trọng.
+@ river night : girl 35 pray c=pink hat=none ; 🙏 60 y40 s1.0 ; "Nếu mình sống..." 72 y25 s1.0 +1
+Cô kể rằng cô đã cầu nguyện, và tự hứa một điều: nếu còn sống, mình sẽ dành cuộc đời cho một việc có ý nghĩa, một việc phục vụ thiên nhiên và con người.
+Lúc đó cô chưa biết việc đó là gì. Cô chỉ biết là phải còn sống đã.
+@ river : girl 30 walk sick c=pink hat=none ; "Hôm nay: thêm một khúc sông" 60 y25 s0.9 ; ✅ 88 y50 s1.0 +1
+Có một điều đáng chú ý trong cách cô kể lại. Cô không nói mình dũng cảm. Cô nói mình gần như ở trong một trạng thái lơ mơ, không hoảng loạn, không khóc.
+Cô chỉ chia chuyện khổng lồ kia ra thành những chuyện nhỏ. Uống nước suối. Bước qua khúc cây. Tìm chỗ ngủ. Rồi sáng mai lại làm lại từ đầu.
+@ river storm raining : girl 35 cower c=pink hat=none ; 🍃 60 y60 s1.4 ; ❌ 60 y60 s0.9 +1 ; ⚡ 82 y25 s0.9 beat
+Đêm khó nhất là những đêm mưa. Mưa ở đây không rơi từng giọt, mà đổ xuống như ai dội nước. Cô bẻ lá to che lên đầu, nhưng vô ích.
+Lạnh, ướt, một mình, trong bóng tối đặc quánh. Cô nói rằng những lúc đó, cảm giác bị bỏ rơi còn đau hơn cả vết thương.
+== Chiếc thuyền | mystery
+@ river dusk : ⛵ 65 y68 s1.2 float ; girl 30 y82 shock c=pink hat=none ; "Ngày 10" y14
+Chiều ngày thứ mười, cô nằm lả trên một bãi sỏi. Ngước lên, cô thấy một chiếc thuyền.
+Cô nghĩ lại là ảo giác. Cô bò tới, đưa tay sờ vào nó. Nó là thật.
+@ forest dusk : 🛖 60 s1.8 ; girl 30 crawl c=pink hat=none ; ⛽ 80 y78 s0.8
+Từ bờ sông có một lối mòn dẫn lên. Chỉ vài mét dốc, mà cô mất hàng tiếng đồng hồ mới leo nổi.
+Trên đó là một cái lán nhỏ của thợ rừng. Không có ai. Chỉ có một can xăng và cái máy của thuyền.
+@ tent night : girl 35 sit sick c=pink hat=none ; ⛽ 60 y72 s0.9 ; 🐕 82 s0.8 ; 💡 50 y25 s0.8 +1
+Vết thương trên tay cô đã nhiễm trùng, và có giòi bên trong. Cô nhớ ra: con chó của nhà từng bị như vậy, và bố đã dùng dầu hỏa.
+Cô hút xăng từ trong can, và đổ thẳng lên vết thương.
+@ tent night : girl 35 cry c=pink hat=none shake ; "30" 65 y40 s2.0 +1 ; 🐛 80 y42 s0.8 +1
+Đau tới mức muốn ngất. Nhưng chúng bắt đầu bò ra. Cô ngồi gắp từng con một.
+Cô đếm được khoảng ba mươi con. Và cô kể rằng lúc đó, cô thấy rất tự hào về mình.
+@ river night : girl 30 think c=pink hat=none ; ⛵ 70 y68 s1.2 float ; ❌ 70 y45 s0.8 +1
+Cô có thể lấy thuyền đi tiếp. Nhưng cô không lấy.
+Cô không muốn ăn trộm. Mười ngày không ăn, và cô vẫn nghĩ: lỡ người ta cần nó thì sao?
+== Nữ thần nước | happy
+@ forest dusk raining : man 60 shock L c=tan hat=straw ; man 74 shock L c=green hat=straw ; man 88 shock L c=brown hat=straw ; girl 25 c=pink hat=none say="Xin chào..." +1
+Tối hôm sau, cô nghe tiếng người. Giống như nghe tiếng thiên thần, cô nói.
+Ba người thợ rừng bước ra khỏi bụi cây, và sững lại. Trước mặt họ là một cô gái tóc vàng, mắt đỏ ngầu, đầy vết thương.
+@ forest dusk : girl 30 c=pink hat=none ; 🧜 65 y42 s1.4 ; "?" 82 y35 s1.4 beat
+Họ tưởng cô là một nữ thần nước, một sinh vật trong truyền thuyết của vùng này.
+Cô nói bằng tiếng Tây Ban Nha: cháu là một người trên chuyến bay LANSA bị rơi. Cháu tên là Juliane.
+@ river dawn : ⛵ 55 y68 s1.8 float to75 ; girl 50 y62 s0.6 lie c=pink hat=none ; man 62 y62 s0.7 row c=tan hat=straw ; "11 ngày" y14 +1
+Họ cho cô ăn, băng bó cho cô, rồi sáng hôm sau chèo thuyền nhiều giờ đưa cô tới nơi có người.
+Từ lúc rơi xuống tới lúc được tìm thấy: mười một ngày.
+@ hospital : girl 35 lie c=pink hat=none ; man 60 L cry c=green hat=slouch ; ❤️ 48 y35 s0.8 beat +1
+Bố cô bước vào phòng bệnh. Ông hỏi: con thế nào rồi? Cô đáp: con ổn, bố ạ.
+Rồi hai bố con ôm nhau. Không ai nói thêm được câu nào.
+== Những gì còn lại trong rừng | sad
+@ forest grey : 🌹 50 y70 s1.2 ; "14" y18 s2.0 +1 ; 🕯️ 70 y70 s0.8 beat
+Nhờ lời kể của cô, đội tìm kiếm tới được nơi máy bay rơi. Và họ phát hiện một điều đau lòng.
+Có thể có tới mười mấy người khác cũng đã sống sót qua cú rơi, rồi mất trong lúc chờ được cứu.
+@ grave dusk : girl 35 sad c=ink hat=none ; 🐦 62 y35 s0.8 float ; 💐 58 y76 s0.8
+Mẹ cô là một trong số đó. Người ta tìm thấy bà vào giữa tháng Một.
+Trong nhiều năm, Juliane sống với một câu hỏi không có lời đáp: vì sao lại là tôi, mà không phải ai khác?
+@ office : 📰 30 y45 s1.4 ; reporter 65 L ; reporter 82 L ; "Hãng bay: đóng cửa" y14 +1
+Báo chí khắp thế giới kéo tới. Có người gửi thư chỉ ghi: gửi Juliane, Peru, và thư vẫn tới nơi.
+Còn hãng LANSA thì mất giấy phép bay chỉ sau đó vài tuần.
+== Câu hỏi của người sống sót | sad
+@ bedroom night : woman 35 sit sad c=pink hat=none ; ☁️ 65 y30 s1.2 float ; ✈️ 65 y24 s0.8 float
+Trong nhiều năm, cô hay gặp cùng một giấc mơ. Có lúc cô lao nhanh trong bóng tối sát mặt tường. Có lúc cô rơi. Và lúc nào cũng tỉnh dậy với cùng câu hỏi.
+Người ta gọi đó là mặc cảm của người sống sót. Không phải buồn vì mình bị nạn, mà day dứt vì mình đã không bị.
+@ room : woman 30 think c=green ; 🎬 58 y45 s1.2 ; ❌ 58 y45 s0.9 +1 ; 😐 82 y45 s1.0
+Báo chí thì thích một phiên bản khác. Có bộ phim dựng cô thành một cô gái hoảng loạn, la hét giữa rừng. Cô xem và thấy buồn cười.
+Cô nói thật ra mình không hề la hét. Nhưng im lặng và đi bộ thì lên phim không hấp dẫn.
+@ office : woman 35 write c=green ; 📖 62 y50 s1.6 ; "2011" y14 ; ❤️ 82 y40 s0.8 beat +1
+Phải bốn mươi năm sau, cô mới viết được cuốn sách của riêng mình, đặt tên là Khi tôi rơi từ trên trời xuống.
+Trong đó, cô không giải thích được vì sao mình sống. Cô chỉ kể mình đã làm gì với quãng đời được cho thêm đó.
+== Quay lại | calm
+@ lab : woman 35 happy c=green ; 🦇 65 y40 s1.2 float ; "Tiến sĩ" y14 +1
+Bạn đoán xem một người từng suýt chết trong rừng sẽ làm gì? Tránh xa nó cả đời chăng?
+Cô sang Đức học sinh học, lấy bằng tiến sĩ, và chuyên nghiên cứu về dơi. Ở đâu? Ở chính khu rừng đó.
+@ forest clear : woman 25 happy c=green ; 🦋 45 y40 s0.7 float ; 🐸 60 y84 s0.7 ; 🦜 75 y35 s0.9 ; 🌳 88 s1.8 ; "Panguana" y14
+Sau khi bố mất, cô nhận trông coi trạm Panguana. Nhờ cô vận động, khu vực đó trở thành khu bảo tồn, và cứ rộng dần ra.
+Cô nói: khu rừng đã cứu mạng tôi. Giờ tới lượt tôi.
+@ forest : woman 40 y84 c=green ; man 62 c=ink L hold=🎥 ; ✈️ 80 y30 s0.8 ; "1998" y14
+Năm 1998, đạo diễn Werner Herzog mời cô quay lại chỗ máy bay rơi để làm phim. Mảnh vỡ vẫn còn nằm đó, trong đám dây leo.
+Cô ngồi trên chuyến bay cùng đường, đúng số ghế cũ: 19F. Ông Herzog kể rằng hồi năm 1971, chính ông cũng cố mua vé chuyến bay đó, mà không được.
+== Dòng nước nhỏ | epic
+@ paper : 💺 18 y45 s1.0 ; 💧 40 y45 s1.0 +1 ; 🥿 60 y45 s0.9 +1 ; ⛽ 82 y45 s0.9 +1 ; "May" 18 y70 ; "Biết" 61 y70 s1.4 +1
+Rơi mà sống là do may mắn. Chẳng ai học được điều đó.
+Nhưng mười một ngày sau đó thì không phải do may. Đó là những lời dặn lúc ăn cơm, những buổi đi dạo cùng bố mẹ, những điều tưởng nghe rồi quên.
+@ river dawn : girl 30 walk c=pink hat=none ; arrow 45 68 80 74 c=blue ; ☀️ 80 y22 s1.0 rise
+Và hãy để ý: cô không hề biết đường ra ở đâu. Cô chỉ biết bước tiếp theo là gì.
+Tìm nước. Đi theo nước. Hôm nay đi thêm một đoạn. Có những lúc trong đời, chừng đó là đủ.
+@ blue : you 30 say="?" ; 💧 68 y50 s1.4 ; 💬 50 y20 s0.8 beat +1
+Còn bạn, có lời dặn nào của bố mẹ mà hồi nhỏ thấy phiền, lớn lên mới thấy quý không?
+Kể lại ở phần bình luận nhé. Biết đâu một ngày nào đó, nó giúp được một người xa lạ.

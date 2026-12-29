@@ -1,0 +1,194 @@
+title: Rơi vào hố đen: chuyện gì xảy ra với bạn ở từng cây số?
+about: Một chuyến đi một chiều tới Sagittarius A*, hố đen nặng bằng hơn 4 triệu Mặt Trời.
+source: NASA: New Black Hole Visualization Takes Viewers Beyond the Brink | https://science.nasa.gov/supermassive-black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/
+source: NASA: What Happens When Something Gets Too Close to a Black Hole? | https://science.nasa.gov/universe/what-happens-when-something-gets-too-close-to-a-black-hole/
+source: Harvard CfA: Astronomers Discover Closest Black Hole to Earth | https://pweb.gws.cfa.harvard.edu/news/astronomers-discover-closest-black-hole-earth
+source: Royal Museums Greenwich: What happens if you fall into a black hole? | https://rmg.co.uk/stories/topics/what-happens-if-you-fall-black-hole
+tags: hố đen, vũ trụ, thuyết tương đối, NASA, Sagittarius A, khoa học
+short: 23-30 | Bạn bị kéo thành / sợi mì Ý | Rơi vào hố đen nhỏ, bạn sẽ thành sợi mì theo nghĩa đen
+short: 53-60 | 1 giờ của bạn / 7 năm của họ? | Đứng gần hố đen, thời gian của bạn chạy chậm lại
+short: 73-78 | Bạn không thể / nhìn thấy cú rơi | Người ngoài sẽ không bao giờ thấy bạn rơi vào hố đen
+== Bước ra khỏi cửa | mystery
+@ space stars : %blackhole 68 y48 s3.0 float ; astronaut 18 y70 s0.8 float
+Trước mặt bạn là một vòng lửa. Ở giữa vòng lửa là một chỗ không có gì cả.
+Không phải màu đen. Màu đen vẫn là một thứ gì đó. Chỗ này là nơi ánh sáng đi vào và không trở ra.
+@ space stars : astronaut 25 y70 fall ; arrow 34 62 55 52 c=red ; %blackhole 80 y45 s2.2 ; "1 chiều" 45 y30 s1.2 +1
+Bạn sắp nhảy vào đó. Vé một chiều, không hoàn tiền.
+Tin vui là tôi sẽ đi cùng, và kể cho bạn nghe chuyện gì xảy ra ở từng chặng. Tin buồn là sau một điểm nhất định, tôi không biết nữa. Và cũng không ai biết.
+== Hố đen là cái gì? | calm
+@ earth clear : you 30 happy ; 🏐 50 y30 s0.6 rise ; "11 km / giây" 78 y35 s1.4 +1
+Bắt đầu từ mặt đất nhé. Ném quả bóng lên trời, nó rơi xuống. Ném mạnh hơn, nó lên cao hơn, rồi vẫn rơi xuống.
+Nhưng nếu ném nhanh hơn 11 cây số mỗi giây, nó sẽ đi luôn, không bao giờ quay lại. Đó là vé ra khỏi Trái Đất.
+@ paper : 🌍 25 y45 s1.6 ; arrow 38 45 55 45 ; ⚫ 62 y45 s0.25 ; "9 mm" 82 y45 s1.6 +1
+Bây giờ hãy bóp Trái Đất nhỏ lại, giữ nguyên khối lượng. Càng nhỏ, vé càng đắt.
+Bóp nó tới khi bán kính còn chín mi li mét, bằng viên bi. Lúc này muốn thoát ra phải nhanh hơn ánh sáng. Mà không gì nhanh hơn ánh sáng cả. Chúc mừng, bạn vừa làm ra một hố đen.
+@ space stars : ⭐ 30 y45 s2.2 shake ; 💥 30 y45 s1.6 beat +1 ; ⚫ 72 y45 s0.8 +1
+Vũ trụ thì tự làm việc đó. Khi một ngôi sao rất nặng cháy hết nhiên liệu, không còn gì chống đỡ, nó sụp vào chính mình.
+Phần ngoài nổ tung. Phần lõi co lại, và cứ co mãi.
+@ yellow : %blackhole 30 y48 s1.6 ; "Máy hút bụi?" 68 y35 s1.2 ; ❌ 68 y35 s0.9 +1 ; 🌍 68 y65 s0.7 spin +1
+Một hiểu lầm cần dẹp trước: hố đen không phải là cái máy hút bụi.
+Nếu tối nay Mặt Trời biến thành hố đen cùng khối lượng, Trái Đất vẫn quay quanh nó y như cũ. Ta sẽ chết cóng, nhưng không bị hút vào.
+== Ông già viết thư từ chiến hào | calm
+@ bunker : soldier 30 write ; ✉️ 60 y45 s1.0 float ; oldman 85 L shock c=brown ; "1916" y14
+Ai nghĩ ra cái thứ điên rồ này? Câu chuyện bắt đầu trong Đại chiến thứ nhất, giữa tiếng đại bác. Karl Schwarzschild, một nhà thiên văn người Đức đã ngoài bốn mươi, tình nguyện ra mặt trận.
+Rảnh lúc nào, ông ngồi giải các phương trình mà Einstein vừa công bố. Rồi ông gửi lời giải cho chính Einstein.
+@ office : oldman 30 shock c=brown ; 📜 58 y45 s1.4 ; "r = ?" 82 y35 s1.4 ; ❌ 82 y58 s0.8 +1
+Einstein kinh ngạc. Ông không nghĩ có ai giải chính xác được nhanh như thế.
+Trong lời giải đó có một khoảng cách kỳ lạ, nơi các con số nổ tung. Cả hai người đều nghĩ đó chỉ là trò của toán học. Vài tháng sau, Schwarzschild qua đời vì bệnh. Ông không bao giờ biết mình vừa vẽ ra bản đồ của hố đen.
+@ paper : student 28 write c=blue ; ⛴️ 52 y45 s1.2 ; ⭐ 76 y40 s1.0 ; "19 tuổi" y14 +1
+Năm 1930, một chàng trai Ấn Độ 19 tuổi, tên Chandrasekhar, ngồi trên tàu thủy sang Anh du học. Buồn quá không có gì làm, anh lấy giấy ra tính số phận của các ngôi sao.
+Anh thấy rằng nếu xác sao nặng quá một mức nào đó, nó không thể đứng yên. Nó phải sụp mãi.
+@ court : oldman 30 laugh c=ink ; student 65 sad c=blue ; ❌ 48 y30 s0.9 ; "Nobel 1983" y14 s1.2 +1
+Nhà thiên văn nổi tiếng nhất nước Anh đứng lên giữa hội nghị và chế giễu anh: phải có một định luật nào đó ngăn sao cư xử ngớ ngẩn như vậy chứ.
+Không có định luật nào cả. Vũ trụ cứ ngớ ngẩn như thế. Hơn năm mươi năm sau, chàng trai trên tàu nhận giải Nobel.
+== Chọn đúng cái hố | happy
+@ blue : ⚫ 25 y48 s0.5 ; "nhỏ: ≈ 10 Mặt Trời" 25 y70 s0.8 ; %blackhole 70 y45 s2.6 ; "to: 4,3 triệu" 70 y80 s0.8 +1
+Muốn rơi vào hố đen thì phải chọn. Có loại nhỏ, nặng bằng chừng chục Mặt Trời, bề ngang chỉ vài chục cây số.
+Và có loại siêu to, nặng bằng hàng triệu, hàng tỷ Mặt Trời. Theo bạn, loại nào an toàn hơn?
+@ space stars : ⚫ 82 y55 s0.6 ; you 25 y82 scared ; "1.560 năm ánh sáng" 50 y20 s1.0 +1
+Thử loại nhỏ trước. Hố đen gần ta nhất mà người ta biết tên là Gaia BH1.
+Gần theo nghĩa thiên văn thôi: ánh sáng phải đi hơn một nghìn năm trăm năm mới tới nơi.
+@ paper : astronaut 30 y70 fall ; "Đầu" 14 y28 ; "Chân" 46 y40 ; arrow 48 60 68 74 c=red s2 ; arrow 14 62 8 76 c=red ; ⚫ 78 y82 s0.6 +1
+Bạn rơi chân xuống trước. Chân bạn gần hố đen hơn đầu bạn chưa tới hai mét.
+Ở Trái Đất, chừng đó chẳng là gì. Nhưng ở đây, chân bạn bị kéo mạnh hơn đầu bạn gấp nhiều lần. Người bạn bắt đầu căng ra.
+@ red : 🍝 50 y48 s2.4 ; "Mì Ý hóa" 50 y84 s1.2 +1
+Căng nữa. Và nữa. Dài ra theo chiều dọc, bị ép lại theo chiều ngang.
+Các nhà khoa học có một từ chuyên môn cho việc này. Tôi thề là thật: họ gọi nó là mì Ý hóa.
+@ dark : ⚫ 70 y48 s0.8 ; circle 70 48 20 ; ❌ 30 y48 s1.4 ; "Chưa tới cửa" 30 y75 s1.0 +1
+Với hố đen nhỏ, bạn thành sợi mì khi còn cách cái cửa hàng trăm cây số.
+Tức là bạn còn chưa kịp nhìn thấy bên trong. Rất phí tiền vé. Vậy nên, chọn cái to đi.
+== Tới trung tâm thiên hà | epic
+@ space stars : 🌌 50 y45 s3.0 spin ; 📍 72 y60 s0.6 ; "Bạn" 72 y78 s0.8 ; "26.000 năm ánh sáng" y12 s1.0 +1
+Điểm đến: chính giữa dải Ngân Hà. Ở đó có Sagittarius A sao, hố đen của riêng thiên hà chúng ta.
+Cách đây khoảng hai mươi sáu nghìn năm ánh sáng. Nếu bạn lái ô tô, thì thôi, đừng.
+@ space stars : ⭐ 35 y35 s0.7 spin to75 toy60 ; ⭐ 60 y70 s0.5 ; circle 50 48 24 ; "?" 50 y48 s1.6 beat
+Làm sao biết có nó, khi nó không phát sáng? Nhờ nhìn hàng xóm.
+Suốt mấy chục năm, các nhà thiên văn theo dõi những ngôi sao chạy vòng quanh một điểm trống. Có ngôi sao lao đi với tốc độ hàng nghìn cây số mỗi giây, quanh cái chỗ chẳng có gì.
+@ lab : scientist 25 up happy ; scientist 42 up happy ; %blackhole 72 y45 s2.0 ; "2019 · 2022" y14 +1
+Rồi người ta nối các kính viễn vọng khắp thế giới lại, thành một con mắt to bằng cả Trái Đất.
+Năm 2019, bức ảnh hố đen đầu tiên. Năm 2022, tới lượt hố đen của chính chúng ta. Một chiếc bánh vòng mờ mờ màu cam, đẹp nhất lịch sử.
+@ paper : %blackhole 38 y48 s2.4 ; ☀️ 80 y40 s0.18 ; "≈ 25 triệu km" 38 y84 +1 ; "Mặt Trời" 80 y55 s0.8 +1
+Nó nặng bằng 4,3 triệu Mặt Trời. Vậy mà nó không to như bạn tưởng.
+Bề ngang vùng không thể thoát ra chỉ khoảng hai mươi lăm triệu cây số. Để vừa vào bên trong quỹ đạo của sao Thủy, vẫn còn thừa chỗ.
+== Chặng một: ánh sáng bẻ cong | mystery
+@ space stars : %blackhole 60 y46 s2.8 ; astronaut 15 y72 s0.7 shock ; "Phía sau?" 30 y25 +1
+Bạn đang tới gần. Và mắt bạn bắt đầu nói dối.
+Cái vòng sáng quanh hố đen là khí nóng, xoay thành cái đĩa phẳng. Nhưng bạn thấy nó vòng cả lên phía trên và xuống phía dưới.
+@ blue : ⚫ 50 y50 s1.2 ; line 10 30 40 30 s2 c=yellow ; line 40 30 62 42 s2 c=yellow ; line 62 42 80 75 s2 c=yellow ; 💡 10 y30 s0.7 ; 👁️ 82 y78 s0.8
+Vì hố đen bẻ cong đường đi của ánh sáng. Ánh sáng từ phần đĩa ở phía sau vòng qua đầu nó, rồi mới tới mắt bạn.
+Bạn đang nhìn thấy mặt sau của một vật, trong khi đứng ở phía trước. Không cần gương.
+@ dark : ⚫ 50 y48 s1.6 ; circle 50 48 22 c=yellow ; astronaut 27 y60 s0.5 ; astronaut 70 y60 s0.5 L +1 ; "Gáy của bạn" 80 y30 s0.9 +1
+Gần thêm chút nữa, có một khoảng cách rất lạ. Ở đó, ánh sáng có thể chạy trọn một vòng quanh hố đen.
+Về lý thuyết, nếu nhìn thẳng về phía trước, bạn sẽ thấy cái gáy của chính mình.
+== Hai người, một bức ảnh | happy
+@ lab : scientist 25 up happy ; woman 48 happy c=green ; %blackhole 76 y42 s1.5 ; "8 đài thiên văn" y14 +1
+Mà làm sao chụp được thứ không phát sáng, ở xa tới vậy? Hơn hai trăm nhà khoa học đã nối tám đài thiên văn khắp thế giới lại, tạo thành một chiếc kính to gần bằng Trái Đất.
+Dữ liệu nhiều tới mức không gửi qua mạng được. Họ phải chất ổ cứng lên máy bay. Vâng, để nhìn thấy hố đen, có người đã phải ra sân bay gửi hành lý.
+== Món khai vị: cái đĩa lửa | tense
+@ space stars hot : %blackhole 62 y46 s2.8 ; 🌡️ 18 y40 s1.4 ; "hàng triệu độ" 20 y75 +1
+Khoan, trước khi đi tiếp, tôi phải thú nhận một chuyện. Trong đời thật, nhiều khả năng bạn chưa kịp tới cửa thì đã chết vì cái khác.
+Vòng lửa kia không phải để trang trí. Khí rơi vào hố đen cọ xát với nhau ở tốc độ kinh hoàng, và có thể nóng tới hàng triệu độ.
+@ space stars : ⭐ 25 y40 s1.0 shake ; line 32 42 62 48 s3 c=orange ; %blackhole 78 y48 s1.8 ; "Bữa tối" 25 y65 s0.9 +1
+Những hố đen đang ăn là thứ sáng nhất vũ trụ. Nghe ngược đời, nhưng đúng vậy: thứ tối nhất lại thắp lên ngọn đèn sáng nhất.
+Có con ở cách ta hàng tỷ năm ánh sáng mà vẫn nhìn thấy được, vì một mình nó sáng hơn cả thiên hà chứa nó.
+@ space stars : %blackhole 60 y46 s2.2 ; 😴 60 y18 s1.0 float ; astronaut 22 y80 happy ; "Đang nhịn ăn" y88 s0.9 +1
+May cho bạn, Sagittarius A sao đang ăn kiêng. Nó chỉ nhấm nháp chút khí loãng, nên quanh nó khá mờ và yên.
+Để kể cho hết câu chuyện, hãy cho là bạn mặc một bộ đồ không gì xuyên thủng được. Vật lý cho phép tôi nói quá một lần thôi nhé.
+== Chặng hai: đồng hồ chạy chậm | tense
+@ space stars : astronaut 25 y75 ; ⌚ 38 y60 s0.7 ; %blackhole 85 y45 s1.6 ; man 55 y82 c=blue ; ⏰ 67 y60 s0.8 spin +1
+Giờ tới phần làm Einstein nổi tiếng. Bạn nhìn đồng hồ trên tay. Nó chạy bình thường.
+Bạn của bạn ở lại trên con tàu ở xa, cũng nhìn đồng hồ của mình. Cũng bình thường. Chỉ có điều, hai chiếc đồng hồ không còn khớp nhau nữa.
+@ blue : "Bạn: 6 giờ" 30 y35 s1.2 ; "Tàu: 6 giờ 36" 70 y35 s1.2 +1 ; ⌚ 30 y60 s1.0 ; ⏰ 70 y60 s1.0
+Gần thứ gì thật nặng, thời gian trôi chậm lại. NASA đã tính thử một chuyến bay vòng: tới gần một hố đen cỡ này rồi quay về.
+Chuyến đi khoảng sáu tiếng, và khi trở lại, bạn trẻ hơn người ở nhà ba mươi sáu phút.
+@ red : 🌍 30 y45 s1.2 ; "1 giờ" 30 y70 ; ⚫ 70 y45 s1.0 spin ; "nhiều năm" 70 y70 s1.2 +1
+Nghe ít quá phải không? Nhưng nếu hố đen quay cực nhanh và bạn áp thật sát, một giờ của bạn có thể bằng nhiều năm ở nhà.
+Đúng như trong phim.
+@ city : you 25 happy hold=📱 ; 🛰️ 70 y25 s1.0 float ; "+38 micro giây / ngày" 65 y48 s0.9 +1
+Và chuyện này xảy ra mỗi ngày, ngay trên đầu bạn. Đồng hồ trên vệ tinh định vị chạy nhanh hơn đồng hồ dưới đất một chút xíu.
+Nếu không trừ đi, bản đồ trong điện thoại của bạn sẽ lệch thêm chừng chục cây số mỗi ngày. Bạn tìm được quán cà phê là nhờ Einstein.
+== Nhật ký chuyến bay | calm
+@ space stars : astronaut 25 y80 write ; 📝 48 y45 s1.0 ; %blackhole 80 y45 s1.8 ; "Ngày cuối cùng" y88 s0.9
+Trước khi bước qua, dừng lại một chút, và nhìn quanh. Bầu trời lúc này thật kỳ lạ.
+Mọi ngôi sao như bị dồn về phía sau lưng bạn, co lại thành một hình tròn sáng rực, càng lúc càng nhỏ. Còn phía trước là một màu đen lớn dần, chiếm hết tầm mắt.
+@ dark stars : ⭕ 50 y40 s2.0 beat ; "Cả vũ trụ" 50 y76 s1.1 +1
+Tất cả những gì từng tồn tại, mọi thiên hà, mọi ngôi sao, kể cả Trái Đất, giờ nằm gọn trong cái vòng sáng đó.
+Và ánh sáng từ đó chuyển sang xanh hơn, chói hơn, vì nó cũng đang rơi cùng với bạn.
+@ yellow : 📱 28 y45 s1.6 ; "Gửi tin nhắn" 62 y32 ; "Tới nơi: có" 62 y50 +1 ; "Trả lời kịp: không" 62 y68 +1
+Bạn muốn nhắn cho ai đó câu cuối? Nhắn ngay đi. Từ ngoài gửi vào thì bạn vẫn nhận được, kể cả khi đã ở bên trong.
+Nhưng từ bên trong gửi ra thì không. Từ giờ trở đi, bạn chỉ có thể nghe, không thể trả lời. Giống hệt khi nhóm chat gia đình bật chế độ chỉ trưởng nhóm được nói.
+== Chặng ba: cánh cửa | epic
+@ space stars : %blackhole 60 y46 s3.0 ; astronaut 32 y55 s0.5 ; "Chân trời sự kiện" y86 s1.0
+Trước mặt bạn là chân trời sự kiện. Cái tên nghe như một bức tường, nhưng ở đó không có gì cả.
+Không vách, không tiếng động, không biển báo.
+@ paper : line 50 10 50 90 s3 c=red ; you 30 y75 ; you 70 y75 +1 ; "Còn kịp" 28 y25 ; "Hết kịp" 72 y25 c=red +1
+Nó chỉ là một ranh giới. Ở bên này, nếu có tên lửa đủ mạnh, bạn vẫn còn đường về.
+Bước qua bên kia thì không. Kể cả với mọi tên lửa trong vũ trụ.
+@ dark stars : astronaut 50 y68 shrug ; "?" 72 y35 s1.6 +1
+Và đây là điều kỳ lạ nhất: với một hố đen to thế này, lúc bước qua, bạn sẽ không cảm thấy gì đặc biệt.
+Có thể bạn đang nói dở một câu. Có thể bạn đang gãi mũi. Và từ khoảnh khắc đó, tương lai của bạn chỉ còn một.
+@ space stars : man 15 y84 shock c=blue ; %blackhole 70 y44 s2.4 ; astronaut 48 y50 s0.4 still ; "Đứng im" 48 y25 +1
+Nhưng người bạn đang nhìn theo từ con tàu lại thấy một câu chuyện hoàn toàn khác.
+Họ thấy bạn rơi chậm dần. Chậm nữa. Rồi gần như đứng im, ngay trước cánh cửa.
+@ dark : astronaut 40 y68 s0.8 c=red still ; 🔴 70 y45 s1.0 ; "mờ dần..." 70 y70 +1
+Ánh sáng từ bạn phải leo ra khỏi một cái dốc ngày càng đứng. Nó mệt, nó đỏ dần, rồi mờ dần.
+Họ sẽ không bao giờ nhìn thấy bạn bước qua. Với họ, bạn là một tấm ảnh cứ phai đi mãi.
+@ blue : astronaut 28 y75 fall ; "Đã rơi" 28 y25 ; "≠" 50 y45 s2.0 ; man 72 c=blue shock L ; "Chưa rơi" 72 y25
+Vậy ai đúng? Bạn, người đã rơi vào? Hay họ, người chưa bao giờ thấy chuyện đó?
+Cả hai. Đó là điều mà thuyết tương đối bắt ta phải chấp nhận: không có một chiếc đồng hồ chung cho cả vũ trụ.
+== Chặng bốn: bên trong | tense
+@ dark : astronaut 50 y70 scared float ; arrow 50 78 50 94 c=red ; "Lối ra?" 20 y30 ; ❌ 20 y30 s0.8 +1
+Bạn đã ở bên trong. Bạn bật tên lửa để bay ngược ra. Tệ rồi: làm vậy chỉ khiến bạn tới đáy nhanh hơn, hoặc cùng lắm là không giúp gì.
+Ở đây, tâm hố đen không còn là một nơi chốn phía trước. Nó là một thời điểm trong tương lai.
+@ paper : "Thứ Hai" 20 y45 ; arrow 30 45 42 45 ; "Thứ Ba" 52 y45 ; arrow 62 45 74 45 ; ⚫ 84 y45 s0.8
+Bạn có tránh được ngày mai không? Dù chạy sang trái hay sang phải, ngày mai vẫn tới.
+Bên trong hố đen cũng thế. Mọi con đường đều dẫn tới giữa, vì giữa chính là ngày mai.
+@ red : count 12.8 0 50 40 "giây" ; astronaut 20 y80 scared ; "128.000 km cuối" 78 y70 s0.9 +1
+Đồng hồ đếm ngược. Theo mô phỏng của NASA, từ lúc bước qua cửa tới lúc bị kéo thành sợi mì: chỉ còn 12,8 giây.
+Rồi từ đó tới tâm, quãng đường cuối cùng hơn một trăm nghìn cây số, trôi qua trong chớp mắt.
+@ dark : 🍝 50 y45 s1.6 shake ; "?" 82 y45 s2.4 +1
+Hóa ra bạn vẫn thành mì. Chỉ là được ngắm cảnh trước.
+Còn ở chính giữa thì sao?
+== Chỗ mà bản đồ ghi dấu hỏi | mystery
+@ office : scientist 25 think ; "1 ÷ 0" 60 y42 s2.4 ; ❌ 85 y42 s1.0 +1
+Theo phương trình của Einstein, ở tâm có một điểm nhỏ vô cùng, đặc vô cùng. Người ta gọi là điểm kỳ dị.
+Nhưng khi một phương trình cho ra kết quả vô cùng, thường nó đang muốn nói: tôi hỏng ở chỗ này rồi.
+@ blue : "Rất to" 28 y30 ; 📘 28 y55 s1.2 ; "Rất nhỏ" 72 y30 ; 📕 72 y55 s1.2 ; ⚡ 50 y45 s1.2 ; "không khớp" 50 y82 +1
+Chúng ta có một bộ luật cho những thứ rất to, và một bộ luật khác cho những thứ rất nhỏ. Cả hai đều đúng tuyệt vời.
+Nhưng ở tâm hố đen, mọi thứ vừa rất nặng vừa rất nhỏ, và hai bộ luật cãi nhau. Ai làm chúng hòa thuận được, người đó sẽ có giải Nobel.
+@ space stars : 🕳️ 30 y50 s1.4 ; line 40 50 62 50 s3 ; 🚪 74 y48 s1.4 ; "Lỗ sâu?" 50 y20 s1.2 ; "Chưa có bằng chứng" 50 y84 s0.9 +1
+Có khi nào nó là cánh cửa sang nơi khác không? Toán học cho phép vẽ ra những đường hầm như vậy.
+Nhưng cho tới nay, chưa ai tìm thấy dấu hiệu nào ngoài đời thật. Tôi khuyên bạn đừng đặt cược mạng mình vào đó.
+== Tiếng chuông của hai con quái vật | epic
+@ space stars : ⚫ 38 y45 s0.9 spin to46 ; ⚫ 62 y45 s0.7 spin to54 ; 🌀 50 y45 s2.4 spin ; "1,3 tỷ năm trước" y14
+Làm sao ta tin được tất cả những điều này là thật, chứ không phải là phim? Vì ta đã nghe thấy chúng. Hơn một tỷ năm trước, hai hố đen xoáy vào nhau, ngày càng nhanh, rồi nhập làm một.
+Trong tích tắc cuối, chúng tỏa ra nhiều năng lượng hơn mọi ngôi sao trong vũ trụ nhìn thấy được cộng lại.
+@ earth stars : 🌍 60 y45 s1.6 shake ; circle 60 45 16 ; circle 60 45 26 +1 ; "14/9/2015" y14
+Cú va đó làm chính không gian gợn sóng, như mặt hồ khi ném đá xuống. Con sóng đi suốt hơn một tỷ năm, và lướt qua Trái Đất ngày 14 tháng 9 năm 2015.
+Nó làm bạn dài ra rồi co lại, chừng một phần rất nhỏ của một hạt nguyên tử. Chắc bạn không để ý.
+@ lab : scientist 25 shock ; line 45 60 92 60 s4 ; line 45 60 45 25 s4 ; "4 km" 70 y72 ; 🔔 78 y32 s1.2 beat +1
+Nhưng có một cái máy để ý. Hai ống dài bốn cây số đặt vuông góc, với tia la de chạy bên trong, đủ nhạy để đo được chuyển động nhỏ như thế.
+Người ta chuyển tín hiệu đó thành âm thanh. Nghe chỉ như một tiếng chim chíp ngắn. Einstein đã dự đoán nó từ đúng một trăm năm trước, và ông từng nghĩ sẽ không ai đo được.
+@ yellow : oldman 28 shock c=brown ; ✅ 48 y40 s1.1 ; "100 năm sau" 77 y40 s1.1 +1
+Điều tôi thích ở câu chuyện này là: gần như ai cũng từng nghi ngờ hố đen, kể cả người có phương trình sinh ra nó.
+Toán học cứ kiên nhẫn chỉ vào cùng một chỗ, suốt một thế kỷ, cho tới khi ta chế ra được đôi tai đủ thính để nghe.
+== Hố đen cũng chết | calm
+@ space stars : %blackhole 50 y46 s1.8 beat ; ✨ 25 y30 s0.8 to10 ; ✨ 75 y30 s0.8 to90 ; "Hawking, 1974" y86 s1.0
+Thế hố đen có tồn tại mãi mãi không? Năm 1974, Stephen Hawking tính ra một điều bất ngờ.
+Hố đen rò rỉ. Rất, rất chậm, nó tỏa ra nhiệt, và nhỏ dần đi.
+@ dark : "10" 40 y48 s2.4 ; "87" 52 y30 s1.4 ; "năm" 66 y50 s1.2 ; ⌛ 20 y48 s1.4
+Với hố đen bạn vừa rơi vào, để bay hơi hết phải mất một khoảng thời gian dài tới mức nó cần một con số với gần chín mươi chữ số không.
+Vũ trụ hiện tại mới có mười chữ số. Nên khỏi chờ.
+@ space stars : %blackhole 50 y45 s2.4 ; ⭐ 20 y30 s0.6 ; ⭐ 80 y28 s0.6 ; ⭐ 25 y70 s0.6 ; ⭐ 82 y66 s0.6 ; 🌍 65 y82 s0.4 +1
+Và hố đen không chỉ là kẻ phá hoại. Gần như mọi thiên hà lớn đều có một con ở giữa.
+Các nhà khoa học tin rằng chúng góp phần quyết định thiên hà lớn lên ra sao, sao mới sinh ra nhiều hay ít. Có thể nhờ một con quái vật ở xa như thế mà có chỗ yên ổn cho bạn.
+== Trở về ghế | happy
+@ room : you 35 sit happy hold=🍵 ; 📺 75 y55 s1.6 ; %blackhole 75 y52 s0.7
+Thở ra nào. Bạn vẫn đang ngồi trên ghế, vẫn nguyên hình người, chưa phải sợi mì.
+Hố đen gần nhất ở cách đây hơn một nghìn năm trăm năm ánh sáng, và nó không hề đi về phía bạn.
+@ yellow : you 25 think ; ⌚ 55 y45 s1.2 ; "Mỗi giây chỉ đi một chiều" 60 y75 s1.0 +1
+Nhưng có một thứ của hố đen thì bạn đang có sẵn. Bên trong nó, người ta chỉ đi được về phía trước, không quay lại được.
+Thời gian của bạn cũng vậy. Chỉ khác là bạn được chọn mình sẽ rơi qua những chỗ nào.
+@ space stars : you 30 say="?" y84 ; %blackhole 72 y45 s1.8 ; 💬 50 y20 s0.8 beat +1
+Câu hỏi cho phần bình luận: nếu được gửi đúng một câu hỏi vào trong hố đen và chắc chắn có câu trả lời, bạn sẽ hỏi gì?
+Hỏi điểm thi thì thôi nhé.

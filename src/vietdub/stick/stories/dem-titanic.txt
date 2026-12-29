@@ -1,0 +1,207 @@
+title: Bạn có 2 giờ 40 phút trên tàu Titanic: làm gì để sống sót?
+about: Từng phút trong đêm 14 tháng 4 năm 1912, qua mắt một hành khách vé hạng ba.
+source: National Geographic: Iceberg, Right Ahead! | https://www.nationalgeographic.com/history/history-magazine/article/despite-the-warning-iceberg-right-ahead-the-titanic-was-doomed
+source: Lưu trữ Quốc gia Mỹ: They Said It Couldn't Sink | https://www.archives.gov/publications/prologue/2012/spring/titanic.html
+source: Điều tra của Thượng viện Mỹ: lời khai Cyril Evans | https://www.titanicinquiry.org/USInq2/AmInq08EvansCF01.php
+source: History: 5 Things About Titanic's Rescue Ship | https://history.com/news/5-things-you-may-not-know-about-titanics-rescue-ship
+source: Woods Hole: 1985 Discovery of RMS Titanic | https://www.whoi.edu/ocean-learning-hub/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/
+tags: Titanic, chìm tàu, sinh tồn, lịch sử, tảng băng trôi
+short: 53-60 | 28 người / trên thuyền 65 chỗ | Vì sao thuyền cứu sinh Titanic rời đi gần như trống?
+short: 63-68 | Con tàu ở gần / đã thấy pháo hiệu | Một con tàu đã nhìn thấy pháo hiệu của Titanic, và đi ngủ
+short: 97-102 | 107 km trong đêm / để cứu người lạ | Con tàu tắt cả lò sưởi để chạy tới cứu Titanic
+== 23 giờ 40 | mystery
+@ bedroom night : you 40 sleep ; ⏰ 78 y35 s0.8 ; "23:40" 78 y60 s1.2
+Bạn đang ngủ trong một cabin nhỏ xíu, sát đáy một con tàu khổng lồ. Rồi có tiếng gì đó đánh thức bạn.
+Không phải tiếng nổ. Người sống sót tả nó như ai đó xé một mảnh vải dài. Hoặc như lăn trên một nghìn viên bi.
+@ dark : "Máy tàu" 50 y35 s1.2 ; "im lặng" 50 y58 s1.8 +1
+Rồi bạn nhận ra thứ thật sự đáng sợ. Bốn ngày nay, sàn nhà lúc nào cũng rung nhè nhẹ.
+Bây giờ nó đứng yên.
+@ sea night stars : %titanic 50 y56 s2.8 float ; "2:20" 82 y18 s1.4 beat +1
+Bạn đang ở trên tàu Titanic, đêm 14 tháng 4 năm 1912.
+Con tàu còn đúng hai giờ bốn mươi phút để sống. Câu hỏi là: còn bạn thì sao?
+== Tấm vé của bạn | calm
+@ harbor : %titanic 65 y55 s2.6 ; you 18 happy hold=🎫 ; "10/4" y14
+Hãy tua lại bốn ngày. Ở cảng Southampton nước Anh, bạn bước lên con tàu lớn nhất thế giới, tay cầm tấm vé hạng ba.
+Giá khoảng bảy bảng, bằng tiền công nhiều tuần lễ. Bạn sang Mỹ để làm lại cuộc đời, giống phần lớn những người ở tầng của bạn.
+@ paper : %titanic 50 y42 s2.6 ; line 26 70 74 70 s2 ; "269 mét" 50 y80 s1.2 +1
+Con tàu dài 269 mét, có hồ bơi, phòng tập, nhà tắm hơi. Những thứ đó không dành cho bạn.
+Nhưng cabin hạng ba ở đây sạch sẽ, có điện, có ba bữa ăn mỗi ngày. Với nhiều người, nó còn tốt hơn ngôi nhà họ vừa rời đi.
+@ deck : you 30 think ; ⛵ 55 y45 s0.8 ; ⛵ 67 y45 s0.8 ; ⛵ 79 y45 s0.8 ; "20" y14 s1.4 +1
+Đi dạo trên boong, có thể bạn để ý mấy chiếc thuyền cứu sinh. Có 20 chiếc.
+Bạn không phải là người giỏi toán, nên bạn chẳng để tâm. Đáng tiếc là những người giỏi toán cũng không.
+@ yellow : bars "Người=2208,Chỗ=1178"
+Trên tàu có khoảng 2.200 người. Toàn bộ thuyền cứu sinh cộng lại chở được 1.178 người.
+Và đây là điều điên rồ: chuyện đó hoàn toàn hợp pháp. Luật thời ấy tính số thuyền theo trọng tải tàu, và viết từ khi tàu còn bé hơn nhiều. Titanic thậm chí còn chở dư so với luật.
+== Một thành phố nổi có ba tầng lớp | happy
+@ hall : rich 25 smug ; queen 42 smug c=purple ; 🍽️ 62 y55 s1.2 ; 🍾 78 y55 s1.0 ; "11 món" y14 +1
+Trước khi mọi chuyện xảy ra, hãy đi dạo một vòng. Trên cùng là hạng nhất: có cầu thang gỗ sồi uốn lượn, mái vòm bằng kính, và nhà hàng với những bữa tối dài hơn mười món.
+Tấm vé đắt nhất ở đây có giá bằng một căn nhà. Trong danh sách khách có vài người giàu nhất hành tinh.
+@ hall : man 25 dance happy c=brown ; woman 40 dance happy c=green ; kid 55 dance happy ; man 75 hold=🎻 happy c=grey ; 🎵 88 y30 s0.7 float
+Còn ở tầng của bạn, phòng sinh hoạt chung chỉ có ghế gỗ và một cây đàn piano. Nhưng tối nào cũng có nhạc.
+Người Ireland kéo vĩ cầm, người Thụy Điển hát, trẻ con chạy khắp nơi. Ở đây có hơn hai chục thứ tiếng. Nhiều người trong số họ đã bán hết những gì mình có để mua vé.
+@ paper : "Hạng nhất" 50 y20 ; "Hạng nhì" 50 y40 ; "Hạng ba" 50 y60 ; line 20 30 80 30 s3 c=red ; line 20 50 80 50 s3 c=red ; "Cổng chắn" 85 y40 s0.8 +1
+Giữa các tầng có những cánh cổng. Chúng không phải để nhốt ai. Luật nhập cư Mỹ yêu cầu tách khách hạng ba ra, vì sợ dịch bệnh.
+Suốt bốn ngày, bạn chẳng để ý tới chúng. Tối nay thì bạn sẽ nhớ.
+== Một ngày Chủ nhật đẹp trời | tense
+@ sea clear : %titanic 40 y57 s2.2 to55 float ; 🧊 88 y66 s0.6 ; ✉️ 20 y25 s0.7 float ; ✉️ 30 y32 s0.6 float +1
+Chủ nhật, 14 tháng 4. Suốt cả ngày, phòng điện báo nhận được những tin nhắn từ các tàu khác.
+Có băng. Có băng trôi. Có cả cánh đồng băng ngay trước mặt. Ít nhất sáu lời cảnh báo trong một ngày.
+@ office night : sailor 35 write ; 📻 55 y60 s0.9 ; ✉️ 75 y40 s0.7 x3 float
+Vài tin tới được tay thuyền trưởng. Vài tin thì không.
+Hai nhân viên điện báo bận gửi thư riêng cho khách, thư kiểu như: em khỏe, mai tới nơi. Đó mới là việc họ được trả tiền để làm.
+@ sea night stars : %titanic 45 y57 s2.4 to60 ; "≈ 40 km/h" y16 +1
+Thuyền trưởng Smith không giảm tốc độ. Nghe thật liều lĩnh, nhưng thời đó ai cũng làm vậy.
+Trời trong thì cứ chạy nhanh, tới gần nhìn thấy thì tránh. Con tàu lao đi với tốc độ khoảng 40 cây số một giờ.
+@ sea night stars : "Không gió. Không sóng." 50 y25 s1.2
+Và đêm đó thì đẹp tới kỳ lạ. Không trăng, biển phẳng như mặt gương.
+Đẹp, và chết người. Vì bình thường, người ta phát hiện núi băng từ xa nhờ sóng vỗ trắng xóa quanh chân nó. Không có sóng, thì không có gì để thấy.
+@ paper : 🔭 32 y48 s1.6 ; ❌ 32 y48 s1.0 +1 ; 🔑 70 y48 s1.4 +1
+Trên cột buồm có hai người canh. Họ không có ống nhòm.
+Ống nhòm thì có, nhưng cất trong tủ khóa. Và chìa khóa nằm trong túi một sĩ quan bị đổi khỏi tàu vào phút chót. Có ống nhòm thì có cứu được không? Tới giờ người ta vẫn cãi nhau.
+== Ba mươi bảy giây | tense
+@ sea night : %titanic 25 y57 s2.0 to42 ; 🧊 78 y56 s2.2 ; ❗ 50 y20 s0.9 beat ; "23:39" 12 y14
+23 giờ 39. Người canh Frederick Fleet thấy một mảng đen, đen hơn cả bầu trời.
+Anh giật chuông ba lần, gọi điện xuống: núi băng, ngay trước mặt!
+@ sea night shake : %titanic 48 y57 s2.4 r6 ; 🧊 76 y56 s2.2 ; count 37 0 80 18 "giây"
+Trên buồng lái, người ta bẻ lái hết cỡ. Con tàu năm mươi nghìn tấn từ từ, từ từ quay mũi.
+Theo tính toán sau này, từ lúc nhìn thấy tới lúc chạm là khoảng 37 giây. Suýt nữa thì tránh được.
+@ blue : %titanic 50 y35 s2.4 ; "x" 30 y62 ; "x" 38 y62 ; "x" 46 y62 ; "x" 54 y62 ; "x" 62 y62 +1 ; "x" 70 y62 +1
+Tảng băng không đâm thủng tàu. Nó rê dọc bên sườn, làm bung các mối ghép.
+Titanic được thiết kế để vẫn nổi khi bốn khoang đầu ngập nước. Đêm đó, sáu khoang bị thủng.
+@ office night : man 35 point c=navy ; captain 70 shock L ; 📐 52 y45 s0.9 ; "≤ 2 giờ" 52 y20 s1.2 +1
+Người thiết kế con tàu, Thomas Andrews, đang có mặt trên tàu. Ông đi xem một vòng, rồi quay lại gặp thuyền trưởng.
+Ông biết từng con đinh của nó. Ông nói: tàu sẽ chìm. Một tiếng rưỡi, may ra hai tiếng.
+== Con tàu không thể chìm? | calm
+@ paper : 📰 28 y45 s1.6 ; "KHÔNG THỂ CHÌM" 66 y35 s1.2 ; "gần như" 66 y55 s1.0 c=red +1
+Có một câu mà ai cũng thuộc: người ta từng bảo Titanic không thể chìm. Sự thật thì hơi khác một chút.
+Trước chuyến đi, một tạp chí kỹ thuật viết rằng nó gần như không thể chìm. Hai chữ gần như ấy rơi đâu mất, sau khi mọi chuyện đã xảy ra.
+@ blue : 💧 14 y60 s0.9 ; line 22 40 22 80 s3 ; line 34 40 34 80 s3 ; line 46 40 46 80 s3 ; line 58 40 58 80 s3 ; line 70 40 70 80 s3 ; line 10 80 88 80 s3 ; arrow 16 38 28 38 c=blue +1
+Vì sao người ta tin vậy? Vì bụng tàu được chia thành mười sáu khoang bằng những vách thép. Thủng một khoang, đóng cửa lại, khoang bên cạnh vẫn khô.
+Nhưng các vách ngăn không cao tới tận nóc. Khi mũi tàu chúi xuống, nước tràn qua đỉnh vách thứ nhất, sang khoang thứ hai, rồi thứ ba. Giống như khi bạn nghiêng một khay làm đá.
+@ sea night : %titanic 50 y60 s2.4 r8 ; count 1 6 50 18 "khoang"
+Từ lúc sáu khoang bị thủng, kết cục đã được viết xong. Không có máy bơm nào cứu nổi. Chỉ còn lại một con số chưa biết: bao nhiêu phút.
+Và một con số nữa: bao nhiêu người.
+== 0 giờ 05: bạn ở sai tầng | mystery
+@ hall night : you 30 scared ; man 55 c=brown sleepy ; woman 72 scared ; 💧 45 y84 s0.5 ; "0:05" y14
+Quay lại với bạn, dưới tầng hạng ba. Nước lạnh đã len dưới khe cửa. Một nhân viên gõ cửa, bảo mặc áo phao vào.
+Anh ta không nói vì sao. Chính anh ta cũng không biết. Không ai nói cho ai biết rằng tàu đang chìm.
+@ paper : "Boong" 80 y18 ; "Bạn" 18 y82 ; line 22 76 40 76 ; line 40 76 40 58 ; line 40 58 62 58 ; line 62 58 62 38 ; line 62 38 80 38 ; line 80 38 80 26 ; "?" 50 y48 s1.6 +1
+Quyết định đầu tiên: ở lại chờ, hay tự đi? Từ chỗ bạn tới thuyền cứu sinh là một mê cung hành lang và cầu thang.
+Biển chỉ dẫn thì viết bằng tiếng Anh, mà nhiều người quanh bạn không đọc được. Có vài cánh cổng ngăn hạng ba với hạng trên vẫn đóng.
+@ hall night : you 35 run ; woman 55 run L c=green ; kid 65 run L ; ➡️ 85 y30 s0.9 beat +1
+Nhiều người chọn ngồi trên hành lý, chờ có người tới dẫn đi. Đó là lựa chọn nguy hiểm nhất đêm nay.
+Muốn sống, bạn phải đi ngay, khi trên kia mọi người còn tưởng đây là một cuộc diễn tập.
+== 0 giờ 45: những chiếc thuyền trống | happy
+@ deck night : you 20 shock ; rich 45 smug ; woman 60 L ; 🎻 80 y55 s0.9 ; 🎵 84 y30 s0.7 float ; "0:45" y14
+Bạn lên tới boong. Và cảnh tượng trước mắt thật khó tin: bình tĩnh.
+Đèn sáng trưng. Ban nhạc đang chơi những bản vui tươi. Có người còn đá mấy mảnh băng vụn cho vui.
+@ deck night : captain 25 point ; ⛵ 60 s1.6 ; woman 60 y58 s0.6 ; rich 85 shrug L ; "28 / 65" y14 s1.2 +1
+Thuyền đầu tiên được hạ xuống lúc 0 giờ 45. Nó có 65 chỗ.
+Nó rời tàu với 28 người.
+@ deck night : man 25 say="Ấm hơn." c=brown ; woman 45 sit ; ⬇️ 75 y55 s1.4 ; 🌑 75 y80 s0.6 +1
+Vì sao lại thế? Hãy đứng vào chỗ họ. Một bên là con tàu khổng lồ, sáng rực, ấm áp, có nhạc.
+Bên kia là một chiếc thuyền gỗ, treo lơ lửng trên khoảng không tối om cao bằng tòa nhà sáu tầng. Bạn sẽ chọn bên nào?
+@ deck night : sailor 30 point ; woman 55 walk ; kid 65 walk ; man 85 bow sad L c=grey ; "Phụ nữ, trẻ em trước" y14 s0.9
+Thuyền trưởng ra lệnh phụ nữ và trẻ em lên trước. Ở mạn phải, sĩ quan hiểu là: ưu tiên họ, còn chỗ thì đàn ông lên.
+Ở mạn trái, sĩ quan hiểu là: chỉ có phụ nữ và trẻ em. Còn chỗ trống thì hạ thuyền luôn. Cùng một câu lệnh, hai số phận.
+@ sea night : ⛵ 45 y64 s1.4 float ; "12 / 40" y18 s1.4 +1
+Vậy nên nếu bạn là đàn ông, hãy chạy sang mạn phải.
+Có một chiếc thuyền 40 chỗ rời tàu với đúng 12 người. Tính ra, đêm đó hơn 400 chỗ ngồi đã xuống nước mà không có ai ngồi.
+== Phòng điện báo | tense
+@ office night : sailor 35 write scared ; 📻 58 y60 s1.0 shake ; "SOS" y22 s1.6 beat +1
+Trong lúc đó, hai chàng trai ở phòng điện báo đang gõ không ngừng. Jack Phillips 25 tuổi. Harold Bride 22.
+Bride đùa với bạn: thử dùng tín hiệu mới, SOS ấy, biết đâu đây là lần cuối anh được dùng nó.
+@ sea night stars : %titanic 18 y58 s1.4 ; 🎆 24 y25 s1.0 beat ; 🚢 86 y62 s0.8 ; "?" 86 y40 s1.0 +1
+Trên boong, người ta bắn pháo hiệu trắng lên trời. Và ở phía chân trời, có ánh đèn của một con tàu khác.
+Đó rất có thể là tàu Californian, đang dừng lại vì băng, chỉ cách đó mấy chục cây số.
+@ office night : sailor 30 sleepy ; 📻 55 y60 s0.9 ; ❌ 55 y60 s0.7 +1 ; "23:30" 80 y30
+Trước đó, điện báo viên của Californian đã gọi cảnh báo Titanic: bọn tôi bị băng vây rồi. Phillips đang bận gửi thư cho khách, gắt lại: im đi, tôi đang làm việc.
+Thế là anh chàng kia tắt máy, và đi ngủ. Khoảng mười phút sau, Titanic đâm vào băng.
+@ deck night : sailor 35 pointup ; sailor 55 shrug L ; 🎆 80 y25 s0.8 beat ; "8" 80 y50 s1.4 +1
+Trên boong Californian, các sĩ quan có nhìn thấy những quả pháo trắng. Họ đếm được tám quả. Họ báo cho thuyền trưởng đang nằm nghỉ.
+Nhưng không ai nghĩ tới chuyện đánh thức người điện báo viên. Sáng hôm sau họ mới biết.
+== 1 giờ 40: đêm bắt đầu nghiêng | sad
+@ deck night : you 40 lean ; woman 60 scared L ; 🪑 78 s0.7 r15 to88 ; "1:40" y14
+Sàn tàu bây giờ dốc hẳn. Ly tách trượt khỏi bàn. Không ai còn đùa với mấy cục băng nữa.
+Mỗi chiếc thuyền lúc này đều chật cứng. Và chỉ còn vài chiếc.
+@ deck night : oldman 40 ; granny 52 L love ; ⛵ 82 s1.2 ; ❤️ 46 y35 s0.7 beat +1
+Bà Ida Straus đã có chỗ trên thuyền. Chồng bà, Isidor, đồng sở hữu chuỗi cửa hàng Macy's, thì không chịu lên trước phụ nữ khác.
+Bà bước xuống khỏi thuyền và nói: chúng ta đã sống với nhau bao nhiêu năm. Ông đi đâu, tôi theo đó.
+@ hall night : rich 35 smug ; man 55 c=ink hat=bowler ; 🥃 75 y60 s0.8
+Nhà triệu phú Guggenheim cởi áo phao, mặc bộ lễ phục đẹp nhất vào. Ông nhắn lại rằng mình đã mặc đồ đẹp nhất, và sẵn sàng ra đi như một quý ông.
+Dưới buồng máy, những người thợ không tên tuổi vẫn giữ cho đèn sáng. Gần như không ai trong số họ lên được tới boong.
+@ deck night : man 25 hold=🎻 c=ink ; man 42 hold=🎻 c=ink ; man 59 hold=🎻 c=ink ; 🎵 75 y30 s0.8 float ; "8 người" y14 +1
+Và ban nhạc vẫn chơi. Tám người, do Wallace Hartley chỉ huy.
+Không ai bắt họ. Họ chơi để mọi người đỡ hoảng loạn. Cả tám người đều không trở về.
+== 2 giờ 05: hết thuyền | tense
+@ deck night shake : ⛵ 85 y40 s0.9 to98 ; you 35 scared ; man 55 run scared c=brown ; captain 15 bow sad ; "2:05" y14
+Chiếc thuyền cuối cùng được hạ xuống. Trên tàu vẫn còn khoảng 1.500 người.
+Thuyền trưởng tới phòng điện báo và bảo: các cậu làm tròn bổn phận rồi, giờ ai lo thân người nấy. Phillips vẫn gõ thêm vài phút nữa.
+@ yellow : you 25 think ; 🌊 55 y50 s1.2 ; "-2°C" 78 y45 s2.0 +1
+Nếu bạn còn ở đây, thì kẻ thù của bạn không phải là chuyện chết đuối. Bạn có áo phao mà.
+Kẻ thù là nhiệt độ. Nước biển đêm đó khoảng âm hai độ. Nước muối nên mới chưa đóng băng.
+@ blue : 🥶 25 y42 s1.4 shake ; "1 phút: mất thở" 62 y30 ; "10 phút: tay liệt" 62 y48 ; "15-30 phút" 62 y66 s1.2 +1
+Phút đầu tiên, cơ thể bị sốc, bạn thở dốc không kiểm soát. Mười phút, ngón tay không còn nghe lời.
+Sau khoảng mười lăm tới ba mươi phút, phần lớn mọi người không còn tỉnh nữa.
+@ deck night : man 40 hold=🍞 c=white hat=beret ; 🪑 65 s0.7 ; 🌊 85 y80 s1.0 ; ✅ 40 y25 s0.7 +1
+Vậy phải làm gì? Ở trên tàu càng lâu càng tốt, và xuống nước càng ít càng tốt. Giống như bác thợ làm bánh trưởng, Charles Joughin.
+Ông ném hàng chục chiếc ghế xuống biển cho người ta bám, rồi leo ra tận đuôi tàu. Theo lời ông kể, lúc tàu chìm hẳn, ông bước xuống nước mà tóc còn chưa ướt. Và ông sống.
+== Những người ở lại bên dưới | sad
+@ kitchen hot : man 25 dig c=grey ; man 45 dig c=grey ; 🔥 65 y60 s1.2 beat ; 💧 82 y80 s1.0 +1
+Trong lúc cả boong tàu tranh nhau từng chỗ, có những người chưa hề nhìn thấy bầu trời. Dưới buồng nồi hơi, thợ đốt lò vẫn xúc than.
+Họ xả hơi để nồi không nổ, họ chạy máy bơm để mua thêm từng phút. Nước đã tới đầu gối.
+@ deck night : 💡 25 y30 s0.9 beat ; 💡 45 y30 s0.9 beat ; 💡 65 y30 s0.9 beat ; man 80 bow sad c=grey L ; "0 / 35" y14 s1.2 +1
+Nhờ họ, đèn vẫn sáng tới gần hai giờ mười tám. Nhờ có đèn, người ta mới hạ được thuyền. Nhờ có điện, tín hiệu cầu cứu mới bay đi được.
+Trong số các kỹ sư máy của con tàu, không một ai sống sót. Ở Southampton, có những con phố mà sáng hôm sau, gần như nhà nào cũng mất một người.
+@ sea night stars : ⛵ 30 y66 s1.2 float ; woman 30 y60 s0.5 point c=purple ; 💬 50 y40 s0.7 ; "Molly Brown" 72 y30 s1.0 +1
+Còn trên thuyền số sáu, một bà khách hạng nhất tên Margaret Brown đang cãi nhau với người lái thuyền. Bà muốn quay lại vớt người. Ông ta nhất quyết không chịu.
+Bà cầm lấy mái chèo, bảo những phụ nữ khác cùng chèo cho ấm người. Sau này báo chí gọi bà là bà Brown không thể chìm.
+== 2 giờ 20 | sad
+@ sea night stars : %titanic 50 y60 s2.4 r25 shake ; "2:18" y14 ; ⚡ 50 y40 s0.8 +1
+2 giờ 18. Đèn trên tàu nhấp nháy một lần, rồi tắt vĩnh viễn.
+Con tàu gãy làm đôi. Suốt mấy chục năm, người sống sót kể chuyện đó và không được ai tin, cho tới khi tìm thấy xác tàu.
+@ sea night stars : %titanic 50 y84 s1.6 r80 ; "2:20" y14
+2 giờ 20. Đuôi tàu dựng lên giữa bầu trời đầy sao, đứng yên một lát.
+Rồi trượt xuống.
+@ sea night stars : ⛵ 25 y66 s1.0 float ; ⛵ 78 y64 s0.8 float ; "18 → 1" 50 y22 s1.4 +1
+Trong bóng tối, tiếng kêu cứu vang lên từ mặt nước. Trên những chiếc thuyền còn chỗ, người ta tranh cãi có nên quay lại không. Họ sợ bị lật.
+Sĩ quan Harold Lowe dồn khách sang thuyền khác để lấy một chiếc trống, rồi quay lại tìm. Nhưng ông đã chờ hơi lâu. Ông chỉ vớt được bốn người, và một người trong đó không qua khỏi.
+== Con tàu chạy trong đêm | epic
+@ office night : captain 35 point angry ; sailor 60 L ; 📻 80 y60 s0.9 ; "Quay đầu!" 50 y20 s1.1 +1
+Cách đó khoảng 107 cây số, có một con tàu nhỏ tên là Carpathia. Điện báo viên của nó đang cởi giày để đi ngủ, tai vẫn đeo máy, và nghe được lời kêu cứu.
+Thuyền trưởng Arthur Rostron ra lệnh quay đầu trước, rồi mới hỏi: cậu chắc chứ?
+@ sea night : 🚢 25 y60 s1.3 to65 ; 🧊 45 y66 s0.6 ; 🧊 75 y64 s0.8 ; ♨️ 15 y25 s0.7 ; ❌ 15 y25 s0.7 +1
+Ông tắt hết lò sưởi và nước nóng trong tàu, dồn từng chút hơi nước cho máy.
+Con tàu chạy nhanh hơn cả tốc độ thiết kế của nó, trong đêm tối, luồn giữa những núi băng.
+@ sea dawn : 🚢 70 y58 s1.5 ; ⛵ 25 y66 s0.9 float ; ⛵ 40 y68 s0.8 float ; "4:00" y14
+Khoảng 4 giờ sáng, nó tới nơi. Con tàu lớn nhất thế giới đã biến mất.
+Chỉ còn những chiếc thuyền nhỏ, nằm rải rác giữa một rừng băng hồng lên trong ánh bình minh. Carpathia đón lên hơn 700 người.
+== Những câu hỏi "giá như" | mystery
+@ paper : "Giá như có ống nhòm" 50 y18 ; "Giá như chạy chậm lại" 50 y34 ; "Giá như có người trực điện báo" 50 y50 +1 ; "Giá như đủ thuyền" 50 y66 +1
+Suốt hơn một trăm năm, người ta chơi trò giá như với con tàu này. Giá như có ống nhòm. Giá như chạy chậm lại. Giá như người ở tàu Californian thức thêm mười lăm phút.
+Đáng sợ ở chỗ, chỉ cần một trong số đó thành sự thật là câu chuyện đã khác. Thảm họa hiếm khi do một sai lầm khổng lồ. Nó do nhiều sai lầm nhỏ, xếp thẳng hàng.
+@ blue : %titanic 28 y45 s1.6 ; 🧊 48 y48 s1.0 ; "Đâm thẳng?" 74 y32 s1.2 ; "Có thể vẫn nổi" 74 y54 +1
+Có cả một câu giá như kỳ lạ: giá như đừng né. Nếu con tàu đâm thẳng mũi vào núi băng, phía trước sẽ bẹp dúm, và nhiều người ở đó sẽ chết.
+Nhưng có lẽ chỉ vài khoang đầu bị ngập. Nhiều kỹ sư cho rằng nó đã có thể nổi tới sáng. Không ai trách được người bẻ lái cả. Ai mà chẳng né.
+@ deck night : sailor 28 think ; sailor 48 shrug L ; ⛵ 75 y55 s1.4 ; "Chưa từng tập" y14 s1.2 +1
+Và còn một chi tiết nữa mà tôi thấy khó chịu nhất. Sáng Chủ nhật hôm đó, đáng lẽ có một buổi tập thoát hiểm bằng thuyền cứu sinh.
+Buổi tập không diễn ra. Tới đêm, nhiều thủy thủ còn không biết mình thuộc chiếc thuyền nào, và không chắc nó có chịu nổi đủ 65 người hay không. Nó chịu được. Người ta đã thử rồi. Chỉ là không ai nói cho họ biết.
+== Ai được sống? | mystery
+@ paper : bars "Hạng nhất=62,Hạng nhì=41,Hạng ba=25,Thủy thủ=24"
+Giờ hãy nhìn các con số, tính theo phần trăm người sống sót. Hạng nhất, khoảng 62. Hạng ba, tức là bạn, khoảng 25.
+Phụ nữ hạng nhất gần như sống hết. Phụ nữ hạng ba, chưa tới một nửa.
+@ yellow : you 25 think ; "1. Đi ngay" 62 y28 ; "2. Mạn phải" 62 y46 ; "3. Đừng xuống nước" 62 y64 +1
+Vậy nên công thức sống sót của bạn là thế này. Đừng chờ ai cho phép: rời cabin ngay phút đầu tiên. Sang mạn phải. Lên bất cứ chiếc thuyền nào, trong một giờ đầu, khi người khác còn chê nó lạnh.
+Và nếu lỡ mất, thì ở trên khô càng lâu càng tốt.
+@ court : judge 50 ; man 25 scared c=grey ; 📜 78 y45 s1.0 ; "24/24" 78 y25 +1
+Sau đêm đó, thế giới đổi luật. Tàu nào cũng phải có đủ chỗ trên thuyền cứu sinh cho tất cả mọi người, phải tập thoát hiểm, và phòng điện báo phải có người trực suốt ngày đêm.
+Người ta lập cả một đội tuần tra băng trên Đại Tây Dương, và đội đó vẫn làm việc tới ngày nay.
+@ abyss bubbles : %titanic 55 y58 s2.6 r4 ; 🤖 20 y38 s0.7 float ; "1985" y14 ; "3.800 mét" y86 +1
+Năm 1985, một con tàu ngầm không người lái tìm thấy Titanic, ở độ sâu khoảng 3.800 mét. Nó gãy làm hai mảnh, đúng như những người sống sót đã nói.
+Xung quanh nó, trên nền cát, có những đôi giày nằm cạnh nhau.
+@ sea night stars : ⛵ 50 y66 s1.4 float ; you 50 y60 s0.5 sad
+Điều ám ảnh nhất về Titanic không phải là tảng băng. Mà là những chỗ ngồi trống.
+Có thứ để cứu người, có thời gian để cứu người. Chỉ thiếu một ai đó nói to lên sự thật: tàu đang chìm, hãy đi ngay.
+@ blue : you 30 say="?" ; ⛵ 70 y55 s1.4 ; 💬 50 y22 s0.8 beat +1
+Còn bạn, lúc 0 giờ 45, khi tàu vẫn sáng đèn và nhạc vẫn chơi, bạn có bước lên chiếc thuyền gỗ đó không?
+Trả lời thật lòng ở phần bình luận nhé.
