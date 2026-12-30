@@ -1,0 +1,127 @@
+title: Con tàu ma Mary Celeste: đồ ăn còn đó, 10 người biến mất
+about: Năm 1872, một con tàu trôi giữa Đại Tây Dương, buồm còn căng, trên tàu không có một ai.
+source: Smithsonian: Abandoned Ship, the Mary Celeste | https://www.smithsonianmag.com/history/abandoned-ship-the-mary-celeste-174488104/
+source: Royal Museums Greenwich: The mystery of the Mary Celeste | https://www.rmg.co.uk/stories/maritime-history/mystery-mary-celeste
+source: Mental Floss: On the decks of the Mary Celeste | https://www.mentalfloss.com/history/mystery/decks-mary-celeste-december-1872
+source: Wikipedia: Mary Celeste | https://en.wikipedia.org/wiki/Mary_Celeste
+tags: Mary Celeste, tàu ma, bí ẩn, đại dương, chuyện có thật, lịch sử
+short: 3-8 | Buồm còn căng / mà không có ai | Con tàu trôi giữa đại dương suốt 9 ngày không người lái
+short: 33-36 | Ly trà còn ấm? / Bịa đấy | Chuyện tàu ma bạn từng nghe là do... tác giả Sherlock Holmes viết
+short: 49-54 | 1.701 thùng cồn / và một sợi dây | Lời giải thích hợp lý nhất cho con tàu ma
+== Con tàu đi như người say | mystery
+@ sea grey : %junk 70 y50 s2.0 ; captain 22 think ; 🔭 38 y44 s1.0 ; "5 / 12 / 1872" 50 y14 s1.1
+Giữa Đại Tây Dương, ngày 5 tháng 12 năm 1872. Thuyền trưởng David Morehouse của tàu Dei Gratia nhìn thấy một con tàu buồm ở phía xa. Nó đi rất lạ. Cứ lảo đảo, quay bên này, quay bên kia, như một người say rượu.
+Ông giơ ống nhòm lên. Không có ai cầm lái. Không có ai trên boong. Ông nhìn kỹ hơn cái tên ở đuôi tàu, và thấy lạnh sống lưng.
+@ sea grey : man 30 shock c=navy hat=beanie ; man 44 shock c=brown hat=beanie ; %junk 76 y50 s2.0 ; "Có ai không?" 36 y18 s1.2 +1
+Đó là tàu Mary Celeste. Ông biết con tàu này. Nó rời cảng New York trước tàu của ông tám ngày, và đáng lẽ bây giờ phải tới nước Ý rồi. Thuyền trưởng của nó, ông Benjamin Briggs, cũng là người ông quen.
+Ông cho người chèo xuồng sang, leo lên tàu. Họ gọi lớn. Chỉ có tiếng gió, và tiếng nước ọc ạch ở dưới hầm.
+@ deck grey : 🧥 26 y60 s1.2 ; 👗 44 y60 s1.2 ; 🧸 62 y62 s1.0 ; 🥫 78 y62 s1.2 ; "Đồ ăn đủ cho 6 tháng" 50 y16 s1.0 +1
+Quần áo vẫn nằm trong rương. Tẩu thuốc của thủy thủ vẫn còn, mà thủy thủ thì không bao giờ đi đâu mà quên tẩu thuốc. Đồ chơi của trẻ con. Đồ ăn và nước uống đủ cho sáu tháng.
+Hàng hóa còn gần như nguyên vẹn. Không có vết máu. Không có dấu hiệu đánh nhau. Chỉ là không có người.
+@ paper : 🛶 28 y44 s1.8 ; ❌ 28 y44 s1.4 +1 ; 🧭 54 y44 s1.4 ; 📜 78 y44 s1.4 ; "Mất: xuồng, đồ đo hướng, giấy tờ" 50 y78 s0.8 +1
+Có ba thứ biến mất. Chiếc xuồng cứu sinh duy nhất. Dụng cụ dẫn đường của thuyền trưởng. Và giấy tờ của tàu.
+Vậy là họ đã bước xuống xuồng, tất cả mười người, giữa đại dương, bỏ lại một con tàu vẫn còn đi tốt. Tại sao?Hơn một trăm năm mươi năm rồi, vẫn chưa ai biết chắc.
+== Mười người trên tàu | calm
+@ harbor clear : captain 24 happy ; woman 40 happy c=purple ; kid 52 happy c=pink ; %junk 80 y48 s1.6 ; "New York, 11/1872" 40 y14 s1.0
+Ông Benjamin Briggs ba mươi bảy tuổi, là người đi biển từ nhỏ, có tiếng là giỏi và công bằng. Ông rất mộ đạo, sáng nào cũng đọc kinh, và cấm uống rượu trên tàu.
+Chuyến này ông đưa theo vợ là bà Sarah, và cô con gái hai tuổi Sophia. Cậu con trai bảy tuổi Arthur thì phải ở lại nhà với bà nội, vì còn đi học. Nhờ vậy mà Arthur còn sống.
+@ harbor : sailor 20 stand ; sailor 32 stand c=brown ; sailor 44 stand c=green ; sailor 56 stand c=grey ; 🎹 78 y58 s1.4 ; "7 thủy thủ" 38 y16 s1.0 ; "và một cây đàn" 78 y28 s0.9 +1
+Bảy thủy thủ do chính ông chọn. Trong lá thư cuối cùng gửi về cho mẹ, ông viết: con tàu rất đẹp, và con hy vọng chúng ta sẽ có một chuyến đi tốt lành.
+Bà Sarah còn mang theo cả cây đàn nhỏ, để hát cho con gái nghe mỗi tối. Đây không phải là hành lý của những người đang chuẩn bị bỏ trốn.
+@ harbor : 🛢️ 30 y60 s1.4 ; 🛢️ 46 y60 s1.4 ; 🛢️ 62 y60 s1.4 ; count 0 1701 46 20 "thùng cồn" s1.4 +1 ; "không uống được" 78 y36 s0.8 +1
+Dưới hầm tàu là một nghìn bảy trăm lẻ một thùng cồn công nghiệp, đem sang Ý để pha vào rượu vang cho mạnh hơn. Loại này mà uống thẳng thì mù mắt.
+Hãy nhớ những cái thùng này. Rất có thể chúng chính là chìa khóa của toàn bộ câu chuyện.
+== Trang nhật ký cuối cùng | tense
+@ room dim : 📖 34 y50 s2.0 ; ✏️ 54 y56 s1.0 ; "25 / 11, 8 giờ sáng" 60 y14 s1.0 ; "Thấy đảo Santa Maria" 66 y80 s0.9 +1
+Trong phòng thuyền trưởng có một cuốn nhật ký. Dòng cuối cùng ghi vào tám giờ sáng ngày 25 tháng 11: nhìn thấy đảo Santa Maria, thuộc quần đảo Azores, cách khoảng mười cây số.
+Trước đó, suốt hai tuần, họ gặp gió bão không ngừng. Và bây giờ, lần đầu tiên sau bao nhiêu ngày, họ nhìn thấy đất liền. Sau dòng chữ đó, giấy trắng.
+@ map : "25 / 11" 60 y40 s1.0 ; 🏝️ 62 y56 s1.0 ; %junk 30 y60 s1.0 ; arrow 58 64 36 66 c=red +1 ; "9 ngày, không người lái" 44 y82 s0.9 +1
+Từ hòn đảo đó tới chỗ tàu được tìm thấy là gần bảy trăm cây số. Tức là con tàu đã tự đi, không người lái, suốt khoảng chín ngày, căng buồm băng qua đại dương.
+Còn chiếc xuồng nhỏ với mười con người thì ở đâu đó phía sau, và không một ai còn nhìn thấy nó nữa.
+@ deck grey : man 26 think c=navy hat=beanie ; 🔩 50 y60 s1.2 ; 💧 66 y62 s1.2 ; "Máy bơm bị tháo ra" 50 y16 s1.0 ; "nước cao 1 mét" 66 y32 s0.8 +1
+Những người lên tàu ghi lại vài chi tiết. Nắp hầm đang mở. Một trong hai cái máy bơm bị tháo rời. Dưới hầm có khoảng một mét nước, nghe thì nhiều, nhưng với con tàu cỡ đó thì chẳng đáng ngại.
+Một sợi dây thừng dài, rất chắc, buộc vào thành tàu, và đầu kia thì đứt, kéo lê dưới nước.
+== Ba người đưa một con tàu về | epic
+@ deck grey : sailor 26 pull c=navy ; sailor 44 push c=brown ; sailor 62 crawl c=green ; 💧 80 y60 s1.4 ; "3 người, 1.100 km" 50 y14 s1.0 +1
+Đừng quên những người đã tìm thấy nó. Ông Morehouse chỉ có tám người trên tàu. Ông chia ra ba người sang lái con tàu ma, nghĩa là cả hai con tàu đều thiếu người, giữa mùa đông, trên Đại Tây Dương.
+Không ai bắt họ phải làm vậy, và họ biết rõ là rất nguy hiểm. Họ bơm nước, vá buồm, và lái đi hơn một nghìn cây số. Ban đêm, ba người đàn ông nằm trong những cái giường còn nguyên chăn gối của người khác, nghe con tàu kêu cót két.
+@ bedroom dim : man 30 sit scared c=navy hat=beanie ; 🧸 56 y64 s1.0 ; "Vết lõm nhỏ trên nệm" 50 y14 s0.9 +1
+Trong phòng thuyền trưởng, chiếc giường chưa dọn. Trên nệm còn in một vết lõm nhỏ, vừa bằng một đứa trẻ đang nằm ngủ.
+Bên cạnh là mấy món đồ chơi, và chiếc máy may của bà Sarah, vẫn còn đặt ngay ngắn. Người thuyền phó kể lại chi tiết đó trước tòa. Và không cần đến con mực khổng lồ nào, câu chuyện này đã đủ làm người ta mất ngủ rồi.
+@ harbor storm : %junk 60 y52 s1.8 ; captain 24 happy ; "Thứ sáu, ngày 13" 50 y14 s1.1 c=red +1
+Gió bão tách hai con tàu ra. Tàu Dei Gratia tới Gibraltar trước. Mary Celeste lò dò vào sau một ngày, trong sương mù.
+Hôm đó là thứ sáu, ngày mười ba tháng mười hai. Không, tôi không bịa đâu. Bạn mở lịch ra mà xem.
+== Phiên tòa đi tìm kẻ xấu | tense
+@ court : judge 50 think ; captain 24 stand ; man 78 point angry L c=dark hat=top ; "Các ông giết họ!" 74 y18 s1.0 c=red +1
+Tàu Dei Gratia kéo con tàu trống về cảng Gibraltar, và xin được nhận tiền công cứu hộ. Theo luật, họ sẽ được chia một phần lớn. Nhưng ông trưởng công tố ở đó, tên là Solly-Flood, không tin một chút nào.
+Ông đưa ra hết giả thuyết này tới giả thuyết kia. Thủy thủ say rượu nổi loạn. Rồi: chính các ông đã giết họ để lấy tiền.
+@ lab : scientist 26 shrug ; 🗡️ 50 y48 s1.4 ; "Vết đỏ này là MÁU!" 56 y16 s0.9 ; "Không, là gỉ sắt" 60 y78 s0.9 +1
+Bằng chứng của ông là vài vết đỏ trên thành tàu và trên một thanh kiếm cũ. Ông cho đi xét nghiệm. Kết quả: không phải máu. Chỉ là gỉ sét thôi.
+Ông không vui, và giữ kín kết quả đó. Mãi nhiều năm sau người ta mới biết. Còn muốn say thì cũng chẳng có gì mà say, vì loại cồn kia không uống nổi.
+@ court : captain 30 sad ; 💰 56 y50 s1.0 ; "Chỉ được 1/6" 56 y18 s1.0 +1 ; judge 78 stand
+Sau ba tháng, tòa không tìm được bằng chứng nào. Thuyền trưởng Morehouse được trả một khoản tiền, nhưng chỉ bằng khoảng một phần sáu giá trị con tàu và hàng hóa.
+Đó là cách mà tòa nói rằng: chúng tôi không chứng minh được gì, nhưng chúng tôi vẫn nghi các ông. Cái bóng đó đi theo ông Morehouse cho tới hết đời.
+== Tội của Sherlock Holmes | happy
+@ room : man 30 write c=brown ; 📖 54 y48 s1.4 ; "Conan Doyle, 25 tuổi" 50 y16 s1.0 +1 ; 🔎 76 y46 s1.2 +1
+Rồi mọi người gần như quên mất chuyện này. Cho tới năm 1884, có một bác sĩ trẻ, ít khách, nên ngồi viết truyện cho đỡ buồn. Anh viết một truyện ngắn dựa theo con tàu, đổi tên nó thành Marie Celeste, và thêm thắt đủ thứ.
+Tên anh là Arthur Conan Doyle. Vài năm nữa, anh sẽ viết ra Sherlock Holmes.
+@ deck : ☕ 34 y56 s1.4 ; 🍳 54 y56 s1.4 ; 🐈 74 y60 s1.2 ; "Trà còn ấm?" 34 y28 s0.8 ; "Bữa sáng dở dang?" 60 y40 s0.8 ; "TOÀN BỊA" 50 y14 s1.3 c=red +1
+Câu chuyện hay tới mức nhiều người tưởng thật. Rồi các tờ báo thêm vào nữa. Tách trà vẫn còn bốc khói trên bàn. Bữa sáng ăn dở. Con mèo nằm ngủ yên lành.
+Không có tách trà nào cả. Không có bữa sáng. Tàu đã trôi chín ngày trong gió bão, lấy đâu ra trà nóng?Có ông công tố viên ở Gibraltar còn tức giận viết thư hỏi xem ai là tác giả của bản tường thuật láo toét ấy.
+@ stage : 🦑 20 y42 s1.6 ; 👽 42 y42 s1.4 ; 🏴‍☠️ 62 y42 s1.4 ; 🌊 82 y42 s1.4 ; "Mực" 20 y70 s0.8 ; "UFO" 42 y70 s0.8 ; "Cướp biển" 61 y70 s0.7 ; "Động đất" 84 y70 s0.7
+Từ đó, giả thuyết mọc ra như nấm. Mực khổng lồ thò vòi lên, bốc từng người xuống ăn. Người ngoài hành tinh. Tam giác quỷ, dù nơi đó cách tam giác quỷ cả nửa đại dương.
+Cướp biển ư? Cướp biển gì mà bỏ lại hết hàng hóa, rồi chỉ lấy đúng mười con người và một cái la bàn?
+== Người đàn ông ghét rượu | calm
+@ deck : captain 30 angry ; sailor 56 stand ; sailor 70 stand c=brown ; 🍺 44 y40 s1.0 ; ❌ 44 y40 s1.0 +1 ; "Nổi loạn?" 60 y16 s1.0
+Hãy loại trừ từng thứ, như Sherlock Holmes vẫn làm. Nổi loạn? Nếu thủy thủ giết thuyền trưởng, thì họ sẽ lái tàu đi, chứ sao lại leo xuống cái xuồng bé tí?
+Hơn nữa, ông Briggs là một thuyền trưởng tử tế. Hồ sơ của bảy thủy thủ cũng sạch. Có người viết rằng, bốn anh thủy thủ người Đức trên tàu là những người hiền lành và đi biển hạng nhất.
+@ office : rich 30 smug ; captain 56 stand ; 💰 76 y52 s1.2 ; "Lừa bảo hiểm?" 50 y16 s1.0 ; ❌ 76 y52 s1.2 +1
+Lừa tiền bảo hiểm? Có người nói hai ông thuyền trưởng là bạn, đã bàn trước với nhau. Nhưng tiền cứu hộ thì ít hơn giá trị phần hùn của ông Briggs trong con tàu.
+Và có ai lại đi lừa bảo hiểm bằng cách biến mất vĩnh viễn, cùng với vợ và con gái hai tuổi, bỏ lại đứa con trai bảy tuổi ở nhà không?
+== Trận động đất dưới đáy biển | tense
+@ deep : 🌋 50 y66 s1.8 ; arrow 50 48 50 20 c=red +1 ; %junk 50 y16 s1.0 shake ; "Biển rung?" 78 y30 s1.0 +1
+Quần đảo Azores nằm trên một vùng núi lửa. Có nhà nghiên cứu tin rằng một trận động đất dưới đáy biển đã lắc con tàu dữ dội, làm bếp lò xê dịch, thùng cồn va vào nhau, tro bay ra khắp nơi.
+Giữa tàn lửa và mùi cồn, ai mà không hoảng? Nghe rất hợp lý. Chỉ có điều, không một ai trên những hòn đảo gần đó ghi lại rằng ngày hôm ấy mặt đất có rung.
+@ sea storm : 🌪️ 60 y42 s2.4 ; %junk 28 y54 s1.4 r-8 ; "Vòi rồng?" 30 y16 s1.1 +1
+Có người thì nói tới vòi rồng trên biển. Nó đi ngang qua, hút áp suất không khí xuống thấp, làm nước trong ống đo vọt lên cao. Thuyền trưởng nhìn thước, và tưởng tàu sắp chìm.
+Giả thuyết nào cũng có một điểm chung. Phải có một điều gì đó làm cho một người bình tĩnh nhất tin rằng, ở lại trên tàu còn nguy hiểm hơn là xuống xuồng.
+== Mùi cồn trong hầm tàu | epic
+@ paper : 🛢️ 26 y50 s2.0 ; ☁️ 44 y32 s0.8 rise ; ☁️ 52 y24 s0.8 rise ; "9 thùng rỗng" 74 y34 s1.2 +1 ; "gỗ sồi đỏ" 74 y56 s1.0 +1
+Khi dỡ hàng ở nước Ý, người ta phát hiện ra chín thùng cồn trống rỗng. Mấy thùng đó làm bằng gỗ sồi đỏ, loại gỗ có lỗ li ti, trong khi những thùng khác làm bằng gỗ sồi trắng, kín hơn.
+Tức là cồn đã rỉ ra, bốc hơi, và dồn lại trong hầm tàu đóng kín suốt ba tuần liền. Hơn một nghìn lít.
+@ deck shake : ☁️ 60 y30 s2.0 ; captain 26 shock ; "Bùm?" 60 y30 s1.4 +1 ; sailor 80 shock
+Bạn thử là ông Briggs xem. Dưới hầm tàu là cồn đã rỉ ra từ chín cái thùng. Bão vừa tan, ông cho mở nắp hầm ra cho thoáng. Một luồng hơi nồng nặc phụt lên. Ông chưa từng chở cồn bao giờ.
+Ông nghĩ: con tàu này sắp nổ tung.
+@ lab : scientist 24 point ; 🔥 56 y44 s1.8 ; 📦 56 y60 s1.2 ; "Lửa bùng lên... không để lại vết cháy" 54 y14 s0.8 +1
+Năm 2006, một nhà khoa học ở London dựng mô hình hầm tàu, bơm khí vào rồi châm lửa. Một quả cầu lửa bùng lên, rất to, rất đáng sợ. Nhưng khi nó tắt, không có gì cháy đen, giấy bên trong cũng không sém.
+Nghĩa là có thể đã có một vụ nổ thật, đủ để làm mọi người khiếp vía, mà không để lại dấu vết nào.
+@ sea : %junk 76 y48 s1.8 ; 🛶 24 y60 s1.4 ; line 32 60 64 56 s2 c=brown ; "Chờ cho bay hết hơi" 40 y16 s0.9 ; ❌ 48 y58 s0.7 +1
+Vậy ông làm điều hợp lý: cho mọi người xuống xuồng, buộc xuồng vào tàu bằng một sợi dây dài, rồi thả trôi phía sau. Chờ vài tiếng cho hơi bay hết, rồi quay lại.
+Bạn nhớ sợi dây đứt chứ? Gió nổi lên. Buồm căng. Sợi dây bật ra.Và mười con người ngồi trong chiếc xuồng nhỏ, nhìn con tàu của mình đi xa dần, xa dần.
+== Hay là cái đồng hồ sai? | mystery
+@ deck : captain 28 think ; ⏰ 52 y46 s1.4 ; 📏 70 y48 s1.2 ; "Tưởng tàu đang chìm?" 50 y16 s1.0 +1
+Có người lại nghĩ khác. Chuyến trước đó, tàu chở than, và vừa được sửa chữa. Bụi than và mạt gỗ làm nghẹt máy bơm. Đó là lý do cái máy bơm bị tháo ra.
+Không bơm được, ông chỉ còn cách thả cái thước xuống đo mực nước. Nếu thước đo sai, ông sẽ tưởng nước đã ngập tới ngực, và tàu sắp chìm tới nơi.
+@ map : 🏝️ 66 y46 s1.4 ; 🛶 40 y56 s1.0 ; arrow 46 54 58 48 c=blue ; "10 km" 52 y36 s1.0 ; "Đảo ở ngay kia mà!" 50 y78 s0.9 +1
+Thêm một manh mối nữa: đồng hồ của ông có lẽ đã chạy sai. Ông tưởng đảo ở một chỗ, mà thật ra nó ở chỗ khác. Suốt ba ngày ông tìm mà không thấy đất liền.
+Rồi sáng hôm đó, hòn đảo hiện ra. Mười cây số. Máy bơm hỏng, hơi cồn bốc lên, mà vợ con thì ở ngay bên cạnh. Có lẽ ông nghĩ: đây là cơ hội cuối cùng để đưa họ vào bờ.
+@ sea storm : 🛶 46 y60 s1.4 ; 🌊 20 y62 s1.8 ; 🌊 76 y62 s1.8 ; "Chiều hôm đó: gió giật" 50 y14 s1.0 +1
+Trạm khí tượng trên đảo có ghi lại thời tiết ngày hôm đó. Buổi sáng yên. Tới chiều, gió mạnh dần lên, có mưa to.
+Một chiếc xuồng dài sáu mét, mười người. Có một em bé hai tuổi. Có lẽ không ai cần phải nói thêm gì nữa.
+== Con tàu không ai muốn | sad
+@ harbor grey : %junk 60 y50 s2.0 ; sailor 22 scared ; "Tàu xui xẻo!" 26 y18 s1.1 +1
+Còn con tàu thì sao? Nó vốn đã xui từ đầu. Khi mới hạ thủy, nó mang tên Amazon, và người thuyền trưởng đầu tiên lăn ra chết chỉ sau vài ngày. Rồi nó đâm vào tàu khác, rồi mắc cạn.
+Sau vụ này, thủy thủ nhìn thấy nó là làm dấu thánh. Mười mấy năm trời, nó đổi chủ liên tục, chủ nào cũng lỗ. Có thuyền trưởng nói thẳng: ai trả bao nhiêu tôi cũng không lên con tàu đó.
+@ sea : %junk 56 y54 s2.0 r14 ; captain 22 smug ; 🪨 76 y68 s1.6 ; "Cố tình đâm vào đá, 1885" 50 y14 s0.9 +1
+Năm 1885, người thuyền trưởng cuối cùng chất lên tàu toàn đồ bỏ đi, khai là hàng quý, mua bảo hiểm thật cao, rồi lái thẳng vào một rạn san hô ở Haiti. Lần này mới đúng là lừa bảo hiểm.
+Nhưng con tàu không chịu chìm. Nó mắc kẹt ở đó, cứng đầu như xưa nay vẫn vậy. Ông ta bị đưa ra tòa. Ba tháng sau thì ông ta chết. Một người đồng phạm phát điên. Người kia tự tử.
+== Cậu bé Arthur | sad
+@ room : kid 30 sad ; granny 50 sad c=purple ; ✉️ 74 y46 s1.2 ; "Bao giờ ba mẹ về ạ?" 34 y18 s1.0 +1
+Người ta kể mãi về con tàu ma, về mực khổng lồ. Mà ít ai nhắc tới cậu bé Arthur Briggs, bảy tuổi, đang ngồi chờ ở nhà bà nội.
+Mỗi khi có tàu vào cảng, chắc cậu lại chạy ra xem. Lá thư cuối cùng của mẹ viết cho bà nội vẫn còn, trong đó mẹ nhắn: bảo Arthur là con đang mong thư của nó lắm.
+@ sea dusk : captain 30 stand ; woman 42 stand c=purple ; kid 52 stand c=pink ; ☀️ 78 y44 s1.4 ; "Người thật, không phải ma" 50 y14 s1.0 +1
+Có lẽ đó là điều ta nên nhớ về Mary Celeste. Nó không phải là chuyện ma. Nó là chuyện về một người cha phải quyết định trong vài phút, với những thông tin sai, và chọn cách mà ông tin là an toàn nhất cho gia đình.
+Con tàu thì vẫn nổi. Nếu ông không làm gì hết, thì tất cả đã sống. Nhưng ông đâu có biết điều đó. Mà có lẽ không ai trong chúng ta biết, cho tới khi đã quá muộn.
+@ harbor dusk : you 30 think ; 🧵 50 y60 s1.2 ; "Một sợi dây" 50 y18 s1.1 ; "tốt hơn một chút" 50 y34 s1.0 +1
+Biển cả giữ bí mật rất giỏi, và nó chưa bao giờ vội vàng kể cho ai nghe điều gì cả. Tất cả những gì tôi kể về ngày hôm đó, xin nhắc lại, chỉ là phỏng đoán có lý nhất mà thôi. Có thể một ngày nào đó, ai đó sẽ tìm thấy một mẩu gỗ, một cái la bàn, và ta sẽ biết thêm.
+Còn từ giờ tới lúc đó, nếu bạn phải rời khỏi một nơi an toàn, chỉ một chút thôi, thì hãy kiểm tra kỹ cái sợi dây nối bạn với đường về.
