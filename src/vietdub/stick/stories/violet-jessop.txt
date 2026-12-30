@@ -1,0 +1,135 @@
+title: Cô gái sống sót qua cả 3 tai nạn của tàu Titanic và hai chị em nó
+about: Violet Jessop có mặt trên Olympic, Titanic và Britannic. Cả ba đều gặp nạn. Và cô vẫn quay lại biển.
+source: Wikipedia: Violet Jessop | https://en.wikipedia.org/wiki/Violet_Jessop
+source: National Geographic: The Titanic survivor nicknamed Miss Unsinkable | https://www.nationalgeographic.com/magazine/article/titanic-woman-survivor-nurse-illness-unsinkable
+source: Mental Floss: The Unsinkable Violet Jessop | https://www.mentalfloss.com/history/titanic/unsinkable-violet-jessop
+source: Sky History: The unsinkable Violet Jessop | https://www.history.co.uk/articles/unsinkable-violet-jessop
+tags: Violet Jessop, Titanic, Britannic, Olympic, đắm tàu, chuyện có thật, lịch sử
+short: 1-4 | Ba con tàu chị em / một người phụ nữ | Người đen đủi nhất, hay may mắn nhất thế giới?
+short: 33-38 | "Bế giúp đứa bé này!" / rồi tàu chìm | Đứa bé trên xuồng cứu sinh số 16 là con của ai?
+short: 51-56 | Chân vịt khổng lồ / hút xuồng vào | Cô không biết bơi, và phải nhảy khỏi xuồng
+== Người không thể chìm | mystery
+@ sea night stars : %titanic 60 y48 s2.4 ; woman 22 stand c=navy hat=nurse ; "Violet Jessop" 24 y18 s1.1
+Bạn được mời lên một con tàu. Rồi bạn nghe nói trên tàu có một cô phục vụ. Con tàu đầu tiên cô làm việc bị đâm thủng. Con tàu thứ hai chìm. Tên nó là Titanic. Con tàu thứ ba cũng chìm.
+Vậy bạn có bước lên tàu nữa không? Hay là bạn nên bám sát lấy cô ấy, vì cô chưa bao giờ chết?
+@ blue : %titanic 20 y44 s1.6 ; %titanic 50 y44 s1.6 ; %titanic 80 y44 s1.6 ; "OLYMPIC" 20 y72 s0.9 ; "TITANIC" 50 y72 s0.9 ; "BRITANNIC" 80 y72 s0.9 ; ❌ 50 y44 s1.2 +1 ; ❌ 80 y44 s1.2 +1
+Đầu thế kỷ hai mươi, công ty White Star đóng ba con tàu chị em. Olympic, Titanic, Britannic. Ba con tàu lớn nhất hành tinh, sang trọng nhất, và được quảng cáo là an toàn nhất.
+Cả ba đều gặp nạn. Hai chiếc nằm dưới đáy biển. Và trong hàng nghìn con người từng làm việc trên đó, cô có mặt trong cả ba lần.
+@ yellow : woman 34 shrug c=navy ; "Xui nhất?" 64 y30 s1.2 ; "Hay may nhất?" 64 y52 s1.2 +1
+Tên cô là Violet Jessop. Về sau báo chí đặt cho cô biệt danh là cô nàng không thể chìm. Cô làm nghề phục vụ phòng trên tàu, mười bảy tiếng một ngày, lương chỉ hơn hai bảng Anh một tháng.
+Đây không phải là chuyện về một nữ hoàng hay một thuyền trưởng. Đây là chuyện về người đi dọn giường. Và cô nhớ mọi thứ.
+== Đứa bé mà bác sĩ đã bó tay | sad
+@ field clear : 🐑 60 y64 s1.2 ; 🐑 74 y64 s1.2 ; kid 34 sick sit c=pink ; woman 20 cry ; "Argentina, 1887" 50 y14 s1.0
+Violet sinh năm 1887 ở Argentina, là con cả của một gia đình người Ireland di cư sang đó nuôi cừu. Bố mẹ cô có chín người con, chỉ có sáu người sống được.
+Hồi nhỏ, cô mắc bệnh lao. Vào thời đó, đó gần như là một bản án. Bác sĩ nói với mẹ cô rằng con bé chỉ còn vài tháng nữa thôi.
+@ field clear : kid 40 run happy c=pink ; ☀️ 74 y30 s1.2 ; "Bác sĩ: sai" 40 y18 s1.1 +1
+Violet không chết. Không ai giải thích được vì sao. Đó là lần đầu tiên cô làm sai lời tiên đoán của người khác. Bạn cứ bắt đầu đếm đi là vừa.
+Năm cô mười sáu tuổi, bố mất. Cả nhà dắt díu nhau về Anh. Mẹ cô đi làm phục vụ trên tàu biển để nuôi con, còn Violet học trường dòng và trông em.
+@ office : woman 24 stand c=brown ; man 60 think c=dark ; "Cô trẻ quá. Và xinh quá." 62 y18 s0.9 +1
+Rồi mẹ đổ bệnh, và cô phải nghỉ học đi làm thay. Hai mươi mốt tuổi, cô đi xin việc phục vụ trên tàu. Người ta lắc đầu. Không phải vì cô kém. Mà vì cô trẻ quá, và xinh quá. Họ sợ khách đàn ông và thủy thủ sẽ gây rắc rối.
+Phụ nữ làm nghề này hồi ấy thường đã đứng tuổi.
+@ office : woman 40 sad c=grey ; 👗 62 y48 s1.4 ; "Áo cũ, không son phấn" 50 y18 s1.0 +1
+Thế là lần sau, cô mặc cái áo cũ nhất, xấu nhất, không trang điểm chút nào, tóc búi thật chặt. Cô được nhận ngay.
+Sau này cô kể trong hồi ký rằng, chỉ trong một chuyến đi mà đã có tới ba người cầu hôn cô. Một trong số đó là một ông khách vé hạng nhất. Vậy là cái áo xấu cũng chẳng giúp được gì mấy.
+== Một ngày của người dọn phòng | calm
+@ bedroom : woman 30 carry c=navy ; 🛏️ 60 y60 s1.6 ; 🧺 80 y64 s1.0 ; "5 giờ sáng → 10 giờ đêm" 50 y14 s1.0
+Một ngày của cô bắt đầu trước khi mặt trời mọc. Bưng trà sáng, dọn giường, đổ bô, lau sàn, ủi váy, cài nút áo cho các bà, dỗ trẻ con, dắt chó đi dạo. Vâng, chó nhà giàu cũng có vé.
+Khi tàu lắc, khách nằm bẹp vì say sóng. Người dọn phòng thì không được phép say sóng.
+@ deck clear : rich 26 stand smug ; woman 44 stand c=navy ; "Cô ơi, tắt sóng giúp tôi!" 30 y16 s0.9 +1 ; woman 70 angry c=purple hold=🐶
+Trong hồi ký, cô tả khách rất buồn cười. Có bà đòi đổi phòng vì sóng biển ồn quá. Có người mang theo cả chục cái rương, rồi mất ngủ vì sợ có ai lấy mất.
+Cô để ý hết, ghi nhớ hết. Cô thích ngành này không phải vì tàu đẹp, mà vì được nhìn thấy con người lúc họ tưởng không ai đang nhìn.
+@ office : woman 26 stand c=navy ; man 56 happy c=brown ; "Cảm ơn ông, ông Andrews" 50 y16 s0.9 +1 ; 📐 74 y48 s1.0
+Có một người khách khác hẳn. Đó là ông Thomas Andrews, người thiết kế ra những con tàu này. Ông là người duy nhất chịu hỏi nhân viên xem phòng của họ thế nào, có cần sửa gì không, và rồi ông sửa thật.
+Các cô phục vụ quý ông tới mức góp tiền mua tặng ông một món quà. Violet không bao giờ quên khuôn mặt ông trong đêm cuối cùng trên Titanic. Ông đi khắp nơi, bảo mọi người mặc áo phao vào.
+== Lần thứ nhất: Olympic | tense
+@ harbor clear : %titanic 60 y50 s2.4 ; woman 18 happy c=navy ; "20 / 9 / 1911" 24 y14 s1.0
+Năm 1911, cô lên làm trên Olympic, con tàu lớn nhất thế giới vào lúc đó. Có hồ bơi, có phòng tắm hơi kiểu Thổ, có cầu thang gỗ sồi. Còn phòng của cô thì chỉ rộng vừa đủ để xoay người, ở chung với người khác.
+Thuyền trưởng là ông Edward Smith. Bạn từng nghe tên ông ấy chưa? Cứ chờ một chút nhé.
+@ sea : %titanic 40 y50 s2.4 ; 🚢 78 y56 s1.4 ; 💥 66 y56 s1.2 +1 ; "HMS Hawke" 80 y28 s0.9
+Ngày 20 tháng 9, vừa rời cảng Southampton, Olympic chạy song song với một chiến hạm của hải quân tên là Hawke. Olympic lớn tới mức nước quanh nó tạo thành một lực hút, kéo chiếc chiến hạm lại gần.
+Mũi chiếc chiến hạm, vốn được thiết kế để đâm thủng tàu địch, cắm phập vào hông Olympic. Hai lỗ thủng lớn, hai khoang ngập nước.
+@ harbor : %titanic 60 y50 s2.4 ; "Không ai chết" 24 y20 s1.1 ; "Vậy là an toàn thật!" 72 y20 s0.8 +1 ; man 26 smug c=dark hat=bowler
+Không ai thiệt mạng. Con tàu tự lết được về cảng. Và người ta rút ra một bài học hoàn toàn sai: thấy chưa, thủng hai lỗ to như vậy mà vẫn nổi. Đúng là không thể chìm.
+Để sửa Olympic cho nhanh, xưởng đóng tàu phải lấy người và phụ tùng từ con tàu em đang làm dở bên cạnh. Con tàu em bị trễ mất mấy tuần. Nếu không trễ, nó đã khởi hành vào một ngày khác, và tảng băng có lẽ đã trôi ở một chỗ khác.
+== Lần thứ hai: Titanic | epic
+@ harbor clear : %titanic 60 y50 s2.6 ; woman 18 shrug c=navy ; "Đi cho biết, vui lắm!" 30 y18 s0.9 +1
+Con tàu em đó tên là Titanic. Thật ra Violet không muốn đổi tàu. Cô đang quen việc ở Olympic. Nhưng bạn bè cứ bảo: đi đi, chuyến đầu tiên, sẽ là một kỷ niệm tuyệt vời.
+Đúng là một kỷ niệm thật. Ngày 10 tháng 4 năm 1912, cô bước lên tàu trong bộ váy nâu mới.
+@ deck night stars : woman 30 stand c=navy ; 🙏 50 y40 s1.0 ; 📖 64 y50 s1.0 ; "Đêm lạnh và yên quá" 50 y16 s0.9 +1
+Tối nào cô cũng có thói quen ra boong hít thở trước khi ngủ. Tối ngày 14 tháng 4, cô thấy trời lạnh lạ thường, biển phẳng như gương. Cô trở về phòng, đọc một bài kinh mà một bà cụ người Ireland đã đưa cho.
+Rồi cô thiu thiu ngủ. Và nghe một tiếng rào rạo, kéo dài, không lớn lắm.
+@ deck night : woman 24 stand c=navy ; officer 44 point ; woman 66 shock c=purple ; woman 78 shock c=green ; "Làm gương cho họ xem" 44 y16 s0.9 +1
+Cô được gọi lên boong. Nhiệm vụ lạ lùng: đứng làm mẫu. Nhiều phụ nữ nước ngoài không hiểu tiếng Anh, bám chặt lấy chồng, không ai chịu bước xuống xuồng. Các cô phục vụ phải bình tĩnh bước xuống trước, cho họ thấy là an toàn.
+Cô kể rằng cô đứng nhìn những người vợ ôm chồng, trước khi bị đặt xuống xuồng cùng với các con. Một lúc sau, một sĩ quan gọi các cô vào xuồng số 16.
+@ sea night : 👶 50 y36 s1.4 drop ; officer 24 point ; woman 74 shock c=navy ; "Này cô, trông đứa bé!" 34 y16 s0.9
+Khi xuồng đang được thả xuống, người sĩ quan hét lên: này cô Jessop, trông đứa bé này! Rồi ông đặt vào lòng cô một cái bọc nhỏ.
+Đó là một em bé. Không ai biết con của ai. Cô ôm chặt lấy nó, giữa mặt biển đen ngòm, suốt gần tám tiếng đồng hồ.
+@ sea night stars : %titanic 60 y48 s2.4 r25 ; woman 20 sit cry c=navy ; "1.500 người" 66 y16 s1.1 +1
+Cô nhìn đèn trên tàu tắt dần từng hàng, từng hàng. Rồi có tiếng gầm như sấm. Rồi tới những tiếng kêu. Và rồi, im lặng.
+Khoảng một nghìn năm trăm người chết trong đêm đó. Có rất nhiều bạn của cô, và cả ông thuyền trưởng Smith.
+@ deck dawn : woman 26 stand c=navy ; woman 44 run L cry c=brown ; 👶 34 y44 s1.0 ; "Không một lời cảm ơn" 50 y16 s1.0 +1
+Sáng ra, tàu Carpathia tới cứu. Cô vừa lên boong, còn đang run cầm cập, thì một người phụ nữ lao tới, giật phắt đứa bé khỏi tay cô, rồi vừa khóc vừa chạy đi mất.
+Violet kể: tôi lạnh cóng, đầu óc tê dại, nên chỉ thấy hơi lạ là cô ấy đã quên nói cảm ơn.
+@ room : woman 34 think c=navy ; 🪥 62 y48 s1.4 ; "Thứ cô tiếc nhất" 50 y16 s1.0 +1
+Và bạn biết trên tàu Carpathia, cô thèm món gì nhất không? Một cái bàn chải đánh răng. Mọi người mang theo nữ trang, giấy tờ. Không ai nhớ mang bàn chải.
+Cô ghi nhớ điều đó. Bạn cứ tin tôi đi, chi tiết này sẽ quay trở lại.
+== Quay lại biển | calm
+@ room : woman 30 stand c=navy ; "Nếu không đi lại ngay" 50 y16 s0.9 ; "thì sẽ không bao giờ đi nữa" 50 y28 s0.9 +1 ; 🚢 74 y56 s1.4 +1
+Vài tuần sau, cô làm gì? Cô quay lại làm việc. Trên một con tàu. Chính là Olympic, con tàu đầu tiên. Bạn bè tưởng cô bị điên.
+Cô viết rằng cô biết, nếu không trở lại biển ngay, thì cô sẽ chẳng bao giờ dám nữa. Vả lại, còn mẹ và các em ở nhà. Nỗi sợ thì không trả được tiền thuê nhà.
+@ hospital : woman 30 stand c=white hat=nurse ; soldier 56 lie sick ; "1914: chiến tranh" 50 y14 s1.0
+Rồi thế chiến thứ nhất nổ ra. Violet học làm y tá Hội Chữ thập đỏ. Còn con tàu em út, Britannic, vừa đóng xong thì được sơn lại màu trắng, vẽ những dấu chữ thập đỏ khổng lồ, và trở thành tàu bệnh viện.
+Sau vụ Titanic, người ta sửa Britannic rất nhiều. Vỏ đôi, vách ngăn cao hơn, thêm xuồng cứu sinh. Lần này thì nó thật sự an toàn.
+== Lần thứ ba: Britannic | tense
+@ sea clear : %titanic 56 y50 s2.6 ; 💥 76 y60 s1.4 +1 ; "21 / 11 / 1916, biển Aegean" 50 y14 s0.9
+Tám giờ mười hai phút sáng, ngày 21 tháng 11 năm 1916, gần một hòn đảo của Hy Lạp. Trời đẹp. Violet đang ở phòng ăn, vừa đi lễ sáng về, lấy đồ ăn cho một cô y tá bị ốm.
+Bùm. Con tàu rùng mình. Có lẽ là một quả thủy lôi của Đức. Cả phòng ăn đứng phắt dậy cùng một lúc, và không ai bảo ai, chạy ra cửa.
+@ room : woman 34 run c=white hat=nurse ; 🪥 60 y44 s1.4 ; ⏰ 76 y42 s1.0 ; "Lần này thì có!" 50 y16 s1.1 +1
+Violet không chạy ra xuồng ngay. Cô chạy về phòng trước. Để lấy gì? Đúng rồi đấy. Cái bàn chải đánh răng.
+Cô nhét nó vào túi áo, cùng với cái nhẫn và cái đồng hồ. Em trai cô vẫn hay đùa: lần sau có đắm tàu, chị nhớ mang theo bàn chải trước tiên nhé.
+@ sea : %titanic 50 y46 s2.4 r15 ; arrow 70 74 84 60 c=blue ; captain 18 point ; "Cố chạy vào bờ!" 24 y18 s0.9 +1
+Vấn đề là con tàu chìm nhanh gấp ba lần Titanic. Trời nóng, nên các cô y tá đã mở cửa sổ cho thoáng. Nước tràn thẳng vào qua hàng loạt cửa sổ đó. Vỏ đôi, vách ngăn, tất cả đều trở thành vô nghĩa.
+Thuyền trưởng cho tàu chạy hết tốc lực, cố lao vào bãi cạn. Quyết định đúng. Nhưng nó có nghĩa là những chân vịt khổng lồ ở đuôi tàu vẫn đang quay.
+@ sea shake : 🌀 74 y52 s2.8 spin ; woman 30 sit shock c=white hat=nurse ; woman 44 sit shock c=navy ; arrow 50 66 62 60 c=red ; "Chân vịt vẫn quay!" 40 y16 s1.0 +1
+Có người hạ xuồng xuống quá sớm, không đợi lệnh. Xuồng của Violet chạm nước, và cô thấy mọi người trên xuồng đột nhiên nhảy hết xuống biển, không nói một lời.
+Cô quay lại nhìn. Phía sau, đuôi tàu đang nhô lên, và những cánh quạt bằng đồng cao bằng ngôi nhà mấy tầng đang quay, chém nát chiếc xuồng phía trước, và hút xuồng của cô về phía nó.
+@ deep bubbles : woman 44 fall shock c=white ; "Cô không biết bơi" 50 y16 s1.1 +1 ; 🌀 80 y30 s1.6 spin
+Violet không biết bơi. Cô ôm lấy áo phao, và nhảy.
+Nước cuốn cô xuống dưới. Khi nổi lên, đầu cô đập mạnh vào đáy tàu, một lần, rồi một lần nữa. Cô thấy một cánh tay chìa ra, và nắm lấy.
+@ sea dawn : woman 34 sit cry c=white ; %titanic 74 y54 s1.6 r60 ; "55 phút" 74 y18 s1.3 +1
+Ngồi trên xuồng cứu hộ, cô nhìn con tàu trắng khổng lồ cúi đầu xuống, rồi lật nghiêng, rồi biến mất. Năm mươi lăm phút. Titanic còn mất hơn hai tiếng rưỡi.
+Ba mươi người thiệt mạng, hầu hết là vì những cái chân vịt. Hơn một nghìn người sống sót.Và trong túi áo của Violet, có một cái bàn chải đánh răng.
+== Xác tàu dưới đáy biển | mystery
+@ seabed dim : %titanic 56 y60 s2.4 r90 ; diver 24 swim ; 🐠 40 y30 s0.8 ; "Sâu 120 mét" 60 y16 s1.0 +1
+Britannic vẫn nằm đó, nghiêng về một bên, gần như nguyên vẹn, dưới một trăm hai mươi mét nước. Nhà thám hiểm Jacques Cousteau tìm ra nó năm 1975. Nó là chiếc tàu khách lớn nhất nằm dưới đáy biển.
+Thợ lặn chui vào thì thấy đúng như lời kể: hàng loạt ô cửa sổ tròn vẫn đang mở toang. Chỉ vì các cô y tá muốn cho phòng bệnh có chút gió biển trong lành.
+@ harbor dusk : %titanic 60 y50 s2.4 ; "Olympic: 24 năm phục vụ" 50 y14 s1.0 +1
+Còn Olympic, người chị cả, thì sống rất thọ. Chạy suốt hai mươi bốn năm, từng đâm chìm cả một tàu ngầm Đức, rồi mới được tháo dỡ.
+Vài mảnh ván gỗ và cầu thang của nó hiện đang nằm trong một khách sạn ở nước Anh. Nếu bạn muốn biết đi trên Titanic là cảm giác thế nào, thì đó là nơi gần đúng nhất.
+== Vết nứt trong hộp sọ | calm
+@ hospital : woman 30 sit c=navy ; doctor 56 shock ; 🩻 76 y42 s1.4 ; "Cô từng vỡ sọ à?" 56 y16 s0.9 +1
+Nhiều năm sau, cô đi khám vì hay nhức đầu. Bác sĩ chụp phim, rồi nhìn cô rất lạ: cô có biết hộp sọ của cô từng bị nứt không?
+Cô không hề biết. Cô nói chắc là nhờ mái tóc dày của mình đỡ bớt. Lúc đó cô chỉ thấy đau đầu mấy hôm, rồi lại đi làm.
+@ sea clear : 🚢 60 y52 s2.0 ; woman 24 happy c=navy ; count 0 42 40 20 "năm trên biển" s1.0 +1
+Và dĩ nhiên rồi, cô lại quay về với biển. Cô làm việc trên tàu tổng cộng bốn mươi hai năm, đi vòng quanh thế giới hai lần, và chỉ nghỉ hưu năm 1950, lúc đã sáu mươi ba tuổi.
+Cô có lấy chồng một lần, rất ngắn ngủi, và hầu như không nhắc gì tới trong hồi ký. Có vẻ như với Violet, đắm tàu còn dễ kể hơn.
+@ village : granny 34 happy c=purple ; 🐔 56 y66 s1.0 ; 🐔 66 y66 s1.0 ; 🌷 80 y64 s1.0 ; "Suffolk, nước Anh" 50 y14 s1.0
+Cô về một ngôi nhà tranh cổ ở miền quê nước Anh, nuôi gà, trồng hoa. Trong nhà treo đầy những kỷ vật từ các con tàu.
+Hàng xóm chỉ thấy một bà cụ hiền lành, vui tính. Ít ai biết bà đã từng đứng nhìn Titanic chìm.
+== Cú điện thoại nửa đêm | mystery
+@ room night storm : granny 34 phone c=purple ; "Có phải cô đã cứu một em bé?" 50 y16 s0.9 +1
+Rồi có một chuyện kỳ lạ, theo lời người bạn và cũng là người viết tiểu sử của bà kể lại. Một đêm mưa bão, chuông điện thoại reo. Giọng một người phụ nữ hỏi: có phải bà đã cứu một em bé trong đêm Titanic chìm không?
+Violet đáp: phải. Giọng kia nói: tôi chính là em bé đó. Rồi cười lên một tiếng, và cúp máy.
+@ room night : granny 34 think c=purple ; man 58 shrug c=brown ; "Chắc trẻ con nghịch?" 58 y16 s0.9 ; "Tôi chưa kể với ai cả" 34 y30 s0.9 +1
+Người bạn bảo: chắc là đứa trẻ nào trong làng gọi phá thôi. Violet lắc đầu: không, John ạ. Trước hôm nay, tôi chưa từng kể chuyện đó cho ai nghe cả.
+Danh sách hành khách cho thấy, em bé duy nhất trên xuồng số 16 có lẽ là một bé trai, và mọi chuyện vẫn chưa bao giờ được làm rõ. Tới giờ không ai biết người gọi điện hôm ấy là ai.
+@ sea dusk : woman 30 stand c=navy hat=nurse ; %titanic 66 y48 s1.6 ; "1887 - 1971" 50 y14 s1.1 +1
+Violet Jessop mất năm 1971, vì bệnh tim, thọ tám mươi ba tuổi. Tám mươi năm sau cái ngày mà bác sĩ bảo cô chỉ còn vài tháng.
+Không phải thủy lôi, không phải băng trôi, cũng chẳng phải chân vịt. Bà đi rất bình yên, trên đất liền.
+== Vậy là xui hay may? | calm
+@ paper : 🎲 26 y44 s1.6 ; 💪 74 y44 s1.6 ; "May mắn" 26 y74 s1.0 ; "Đứng dậy đi làm tiếp" 72 y74 s0.9 +1
+Người ta hay hỏi: Violet là người xui nhất hay may nhất? Tôi nghĩ câu hỏi đó bỏ sót mất phần hay nhất. May rủi thì chỉ giải thích được chuyện cô sống sót.
+Nó không giải thích được vì sao, sau mỗi lần như thế, cô lại giặt sạch bộ đồng phục, và xách va li ra cảng.
+@ sea dawn : you 30 think ; 🪥 56 y48 s1.4 ; ☀️ 78 y34 s1.4 ; "Bài học thực tế" 50 y14 s1.0 +1
+Cuộc đời không hỏi ý kiến bạn trước khi thả một tảng băng ra giữa đường. Nhưng nó để bạn tự chọn xem sáng hôm sau mình sẽ làm gì.
+Và nếu bạn chỉ nhớ được một điều duy nhất từ câu chuyện này, thì xin hãy nhớ: khi có biến, đừng quên cái bàn chải đánh răng.

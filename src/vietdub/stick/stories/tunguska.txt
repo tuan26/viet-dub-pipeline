@@ -88,7 +88,7 @@ Không khí phía trước không kịp dạt ra. Nó bị ép lại, nóng lên
 @ white flash shake : 💥 50 y44 s3.6 ; "5 - 10 km trên mặt đất" 50 y88 s1.0 +1
 Và ở độ cao khoảng năm tới mười cây số, trong chưa đầy một giây, cả tảng đá vỡ tan rồi bốc hơi. Toàn bộ năng lượng của nó thoát ra cùng một lúc.
 Mạnh cỡ mười tới mười lăm triệu tấn thuốc nổ. Gần một nghìn quả bom Hiroshima. Tảng đá trở thành bụi. Đó là lý do Kulik không tìm thấy gì cả.
-@ sun : 🌫️ 30 y36 s1.4 float ; 🌫️ 60 y30 s1.4 float ; "Bụi + băng trên cao" 50 y66 s1.1 +1
+@ sun : ☁️ 30 y36 s1.4 float ; ☁️ 60 y30 s1.4 float ; "Bụi + băng trên cao" 50 y66 s1.1 +1
 Bụi và hơi nước bay lên rất cao, tạo thành những đám mây băng mỏng, bắt được ánh mặt trời từ phía bên kia trái đất. Và người London đọc báo lúc nửa đêm.
 Tới giờ người ta vẫn cãi nhau nó là tiểu hành tinh bằng đá hay là một mảnh sao chổi bằng băng. Phần đông nghiêng về đá.
 == Nếu bạn đứng ngay bên dưới | tense

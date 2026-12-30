@@ -1,0 +1,128 @@
+title: Lò bánh mì quên tắt đã thiêu rụi cả London như thế nào?
+about: London, tháng 9 năm 1666: một đốm lửa, một ông thị trưởng buồn ngủ, và một miếng phô mai được chôn dưới đất.
+source: London Museum: The Great Fire of London | https://www.londonmuseum.org.uk/collections/london-stories/great-fire-of-london/
+source: London Fire Brigade: The Great Fire of London | https://www.london-fire.gov.uk/museum/history-and-stories/the-great-fire-of-london
+source: History: When London Burned, 1666's Great Fire | https://www.history.com/articles/when-london-burned-1666s-great-fire
+source: Royal Museums Greenwich: The Great Fire of London | https://www.rmg.co.uk/stories/royal-history/great-fire-london
+tags: đại hỏa hoạn London, 1666, Samuel Pepys, lịch sử Anh, London, chuyện có thật
+short: 13-18 | "Đàn bà tè cũng tắt được" / rồi thành phố cháy rụi | Câu nói tệ nhất lịch sử của một ông thị trưởng
+short: 31-34 | Cứu vàng bạc? / Không, cứu phô mai | Thành phố đang cháy, và ông này đi chôn một bánh phô mai
+short: 51-56 | Nhận tội đốt London / dù chưa hề ở đó | Vì sao một người vô tội lại khai mình là thủ phạm?
+== Một giờ sáng ở phố Pudding | mystery
+@ street night : 🥖 30 y54 s1.4 ; 🔥 50 y64 s0.6 ; man 74 sleep lie c=white ; "2 / 9 / 1666, 1 giờ sáng" 50 y14 s1.0
+London, rạng sáng chủ nhật ngày 2 tháng 9 năm 1666. Trên con phố nhỏ tên là Pudding, ông thợ bánh Thomas Farriner đi ngủ. Ông làm bánh quy cho hải quân của nhà vua. Trước khi lên gác, ông xem lại lò: ổn, tắt hết rồi.
+Sau này ông vẫn thề với tòa như vậy. Tắt hết rồi. Nhưng trong lò, có một hòn than nhỏ vẫn còn đỏ.
+@ bedroom night : man 30 shock c=white ; ☁️ 56 y40 s1.4 float ; 🔥 80 y64 s1.2 ; "Khói!" 30 y18 s1.3 +1
+Khoảng một giờ sáng, người hầu tỉnh dậy vì ngạt thở. Khói tràn lên cầu thang. Bên dưới là lửa. Cả nhà bốn người chỉ còn một lối thoát: chui qua cửa sổ áp mái, bò dọc theo máng xối sang nhà hàng xóm.
+Ông thợ bánh qua được. Con gái ông qua được. Người hầu qua được. Còn cô hầu gái thì sợ độ cao quá, không dám bò. Cô ở lại. Cô là nạn nhân đầu tiên, và không ai ghi lại tên cô.
+@ street night : man 26 armsout scared c=white ; 🏠 54 y54 s1.6 ; 🔥 54 y42 s1.2 ; 🏠 78 y54 s1.6 ; "Cháy nhà!" 26 y18 s1.2 +1
+Cháy nhà ở London thì có gì lạ? Tuần nào mà chẳng có. Hàng xóm xách xô nước ra, tạt vài cái. Có người ngó ra cửa sổ, rồi ngủ tiếp.
+Không ai biết rằng bốn ngày nữa, sẽ không còn cửa sổ nào cho họ ngó ra.
+== Thành phố bằng củi khô | calm
+@ paper : 🪵 24 y44 s1.6 ; ☀️ 50 y44 s1.6 ; 🌬️ 76 y44 s1.6 ; "Nhà gỗ" 22 y74 s0.8 ; "Hạn hán" 50 y74 s0.8 ; "Gió đông mạnh" 77 y74 s0.8
+Muốn đốt cháy một thành phố, bạn cần ba thứ. London có đủ cả ba. Thứ nhất: nhà bằng gỗ, quét nhựa đường, mái lợp rơm. Luật đã cấm từ bốn trăm năm trước. Chẳng ai buồn nghe.
+Thứ hai: mùa hè năm đó khô hạn chưa từng thấy, gỗ khô như que diêm. Thứ ba: đêm hôm ấy, có gió đông thổi rất mạnh.
+@ street : 🏠 30 y48 s2.0 r8 ; 🏠 62 y48 s2.0 r-8 ; woman 46 stand ; "Bắt tay được qua đường" 50 y14 s0.9 +1
+Nhà ở đó xây rất lạ. Tầng trên nhô ra hơn tầng dưới, tầng trên nữa lại nhô ra thêm chút nữa, để ăn gian diện tích. Lên tới tầng cao nhất thì hai căn nhà đối diện gần như chạm trán vào nhau.
+Bạn có thể với tay qua cửa sổ mà bắt tay ông hàng xóm bên kia đường. Rất tình cảm. Và lửa thì cũng thấy như vậy.
+@ harbor night : 🛢️ 24 y60 s1.4 ; 🛢️ 40 y60 s1.4 ; 🪵 58 y62 s1.4 ; 💥 78 y56 s1.4 ; "Dầu, nhựa, rượu, thuốc súng" 50 y14 s0.9 +1
+Và cách tiệm bánh chưa tới trăm mét là khu nhà kho ven sông. Bên trong chất đầy dầu, mỡ, nhựa đường, than, rượu mạnh, dây thừng. Trong nhiều nhà dân thì còn thuốc súng, giữ lại từ hồi nội chiến.
+Đó không phải là một thành phố. Đó là một đống củi khổng lồ, đã tẩm dầu sẵn, đang chờ một ông thợ bánh đãng trí.
+== Ông thị trưởng buồn ngủ | tense
+@ street night : rich 30 sleepy hat=none c=red ; police 52 point ; 🔥 78 y56 s1.8 ; "Phải phá nhà ngay, thưa ngài!" 52 y16 s0.8
+Ba giờ sáng, người ta đánh thức ông thị trưởng Thomas Bloodworth. Thời đó chưa có xe cứu hỏa. Cách duy nhất để chặn lửa là giật sập những căn nhà ở phía trước, tạo ra một khoảng trống, để lửa không còn gì mà ăn.
+Cảnh sát xin lệnh: thưa ngài, phải phá nhà ngay bây giờ.
+@ street night : rich 34 smug hat=none c=red ; 💰 58 y56 s1.2 ; "Rồi ai đền tiền?" 34 y18 s1.0 +1 ; 🔥 82 y58 s2.0
+Ông nhìn đám cháy. Ông nghĩ tới chủ nhà. Phá nhà người ta thì ai đền tiền? Thế là ông lắc đầu, và nói một câu mà lịch sử không bao giờ tha thứ cho ông.
+Ông nói: úi dào, đám này thì đàn bà tè một bãi cũng tắt. Rồi ông quay về nhà, ngủ tiếp.
+@ red shake : 🏠 16 y60 s1.0 ; 🏠 32 y60 s1.0 ; 🏠 48 y60 s1.0 ; 🏠 64 y60 s1.0 ; 🏠 80 y60 s1.0 ; 🔥 32 y44 s1.4 float ; 🔥 48 y40 s1.8 float ; 🔥 64 y44 s1.4 float ; count 0 13200 50 14 "căn nhà" s1.2 +1
+Tới sáng, ba trăm ngôi nhà đã cháy. Lửa liếm tới khu nhà kho ven sông, và mọi thứ nổ tung.
+Bốn ngày sau, con số là mười ba nghìn hai trăm ngôi nhà. Không ai còn nhớ ông thị trưởng ấy đã làm được những gì khác trong đời.
+== Cây cầu cứu nửa thành phố | tense
+@ river : line 10 56 90 56 s10 c=brown ; 🏠 24 y42 s1.0 ; 🏠 36 y42 s1.0 ; 🏠 64 y42 s1.0 ; 🏠 76 y42 s1.0 ; 🔥 24 y28 s1.0 ; arrow 34 22 62 22 c=red ; ❌ 50 y40 s1.0 +1 ; "Cầu London" 50 y84 s1.0
+Lửa lan tới cầu London. Thời đó, cầu là một con phố thật sự, hai bên là nhà cửa, tiệm buôn, chen nhau sát rạt trên mặt nước. Nếu lửa chạy hết được qua cầu, thì nửa thành phố bên kia sông cũng xong.
+Nhưng nó khựng lại ở giữa chừng. Vì sao? Vì hơn ba mươi năm trước đó, đã có một vụ cháy trên cầu, và người ta chưa có tiền xây lại chỗ ấy. Cái khoảng trống xấu xí mà ai cũng chê đã cứu nửa London.
+@ river : man 26 shock c=brown ; 💧 48 y50 s1.2 ; ❌ 48 y50 s1.0 +1 ; "Máy bơm nước cũng cháy" 56 y16 s0.9 +1 ; 🔥 78 y52 s1.8
+Dưới chân cầu có mấy bánh xe nước khổng lồ, dùng để bơm nước sông lên cho cả khu phố. Đó chính là thứ mà người ta cần nhất lúc này. Và nó cháy ngay trong những giờ đầu tiên.
+Dân hoảng loạn đào cả đường lên, đập vỡ ống nước bằng gỗ để lấy nước vào xô. Kết quả là nước chảy lênh láng ra đường, và những nhà phía sau thì không còn một giọt.
+== Người viết nhật ký | calm
+@ room night : man 34 sit write c=purple ; 🕯️ 54 y58 s0.8 ; 📖 70 y52 s1.2 ; "Samuel Pepys" 34 y18 s1.0
+Cách đó không xa, một viên chức hải quân tên Samuel Pepys được cô hầu gọi dậy lúc ba giờ sáng để xem đám cháy. Ông ngó ra, thấy cũng xa, và ngủ tiếp. Ừ, ông cũng vậy.
+Nhưng Pepys có một thói quen quý hơn vàng: ông viết nhật ký mỗi ngày, bằng một loại chữ viết tắt bí mật. Nhờ ông mà ta biết chuyện gì đã xảy ra, gần như từng giờ một.
+@ river : man 24 shock c=purple ; 🛶 50 y62 s1.4 ; 🔥 76 y46 s2.2 ; 🐦 60 y24 s0.8 drop ; "Chim bồ câu không chịu bay" 46 y14 s0.8 +1
+Sáng ra, ông đi thuyền trên sông Thames. Ông thấy người ta quẳng đồ đạc xuống nước, chen nhau lên thuyền. Có người ở lại trong nhà cho tới lúc lửa chạm vào người mới chịu chạy.
+Ông viết rằng những con chim bồ câu cũng không nỡ rời tổ, cứ lượn quanh cửa sổ và ban công, cho tới khi cháy xém cánh mà rơi xuống. Có một chi tiết như vậy, bạn sẽ nhớ nó lâu hơn mọi con số.
+@ hall : man 24 point c=purple ; king 56 shock ; "Không phá nhà thì không gì cản nổi" 46 y14 s0.8 +1
+Pepys chạy thẳng tới cung điện, báo cho vua Charles đệ nhị: nếu bệ hạ không ra lệnh phá nhà, thì không gì cản nổi ngọn lửa. Nhà vua lập tức viết lệnh.
+Pepys tìm thấy ông thị trưởng ngoài phố, khăn quấn quanh cổ, như người sắp ngất. Ông ta kêu lên: trời ơi, tôi biết làm gì đây? Tôi kiệt sức rồi. Dân không nghe tôi. Tôi vẫn đang phá nhà đấy chứ, nhưng lửa chạy nhanh hơn chúng tôi phá!
+== Cứu cái gì trước? | happy
+@ street hot : man 16 run c=brown ; woman 30 run c=red ; 🛏️ 46 y60 s1.2 ; 🎹 62 y58 s1.2 ; 🛒 80 y60 s1.4 ; "Thuê xe: 40 bảng!" 56 y14 s1.0 c=red +1
+Bây giờ thử chơi trò này nhé: nhà bạn sắp cháy, bạn mang theo cái gì? Người London vác giường, vác cả những người bệnh nằm trên giường. Pepys để ý thấy cứ ba thuyền thì có một thuyền chở theo cây đàn phím.
+Giá thuê xe chở đồ tăng từ vài đồng lên tới bốn mươi bảng, bằng tiền lương mấy năm của người lao động. Có những người, thời nào cũng vậy, thấy lửa là thấy tiền.
+@ field night : man 34 dig c=purple ; 🧀 56 y68 s1.4 ; 🍷 70 y68 s1.2 ; "Phô mai Parma" 56 y18 s1.1 +1
+Còn Pepys thì sao? Vàng bạc, ông đã gửi về quê. Giấy tờ, ông đã cất kỹ. Rồi tối hôm đó, trong khi bầu trời đỏ rực, ông ra vườn, cầm xẻng, đào một cái hố.
+Để chôn rượu vang. Và một bánh phô mai Parma. Đúng vậy, phô mai.
+@ yellow : 🧀 34 y46 s2.4 ; "=" 56 y46 s1.4 ; 💰 74 y46 s1.8 ; "90 ký, 18 tháng" 34 y80 s0.9 +1
+Bạn đừng cười. Phô mai Parma hồi đó là quà của giáo hoàng tặng cho nhà vua. Mỗi bánh nặng tới chín chục ký, ủ hơn một năm, quý như một cái đồng hồ xịn bây giờ.
+Và chôn dưới đất là cách thông minh nhất, vì đất không cháy. Còn có ai tìm lại được bánh phô mai đó không? Trong nhật ký, ông không hề nhắc tới nữa. Đó là bí ẩn lớn nhất của vụ cháy, theo ý kiến riêng của tôi.
+== Bầu trời riêng của ngọn lửa | tense
+@ paper : 🔥 50 y58 s2.4 ; arrow 14 66 34 62 c=blue ; arrow 86 66 66 62 c=blue ; arrow 50 36 50 12 c=red ; "Lửa tự tạo ra gió" 50 y88 s1.0 +1
+Tới ngày thứ hai, nó không còn là một đám cháy nữa. Không khí nóng bốc lên quá mạnh, hút không khí lạnh từ khắp nơi lao vào thế chỗ. Ngọn lửa tự tạo ra gió cho chính nó.
+Gió đó thổi than hồng bay qua đầu người, rơi xuống những mái nhà cách xa hàng trăm mét. Người ta đang phá nhà ở phố này, thì phố phía sau lưng họ đã cháy rồi.
+@ street night hot : 💰 30 y58 s1.4 ; 📚 50 y58 s1.4 ; 🧵 70 y58 s1.4 ; 🔥 50 y32 s2.0 ; "Phố vàng, phố sách, phố vải" 50 y14 s0.9
+Nó nuốt phố Cheapside, nơi giàu nhất thành phố, với những tiệm vàng. Nó nuốt Sở giao dịch Hoàng gia, nơi buôn hạt tiêu, lụa, quế từ khắp thế giới. Cả thành phố hôm đó thơm mùi gia vị cháy.
+Người ta kể rằng tượng các vị vua đặt quanh sân lần lượt đổ xuống. Chỉ còn đúng một bức tượng đứng vững, của người đã sáng lập ra nơi đó.
+== Ngày thứ ba: nhà thờ tan chảy | epic
+@ church red sparks shake : 🔥 30 y34 s2.0 float ; 🔥 70 y34 s2.0 float ; 📚 50 y66 s1.2 ; "Thánh Paul, 4 / 9" 50 y14 s1.0
+Người dân tin rằng có một nơi chắc chắn an toàn: nhà thờ thánh Paul. Tường đá dày cả mét, đứng đó đã mấy trăm năm. Các nhà xuất bản khiêng hết sách của họ xuống hầm, chèn kín cửa lại.
+Nhưng lúc ấy nhà thờ đang sửa, xung quanh là giàn giáo bằng gỗ. Tối thứ ba, giàn giáo bắt lửa.
+@ street hot : 💧 30 y30 s1.0 drop ; 💧 50 y24 s1.0 drop ; 💧 70 y30 s1.0 drop ; "Chì chảy thành suối" 50 y60 s1.2 +1
+Mái nhà thờ lợp bằng chì, rộng cỡ hai héc ta rưỡi. Nó tan chảy. Một người chứng kiến kể rằng đá nổ tung như lựu đạn, chì chảy thành suối dọc theo đường phố, mặt đường đỏ rực tới mức không người hay ngựa nào dám bước lên.
+Sáu tấm chì trên mái đổ sập xuống, xuyên thẳng qua sàn, vào tận dưới hầm. Toàn bộ kho sách cháy suốt một tuần.
+@ field night : man 20 stand sad c=brown ; woman 32 stand sad ; kid 42 stand sad ; 🔥 76 y40 s2.4 ; "Sáng như ban ngày" 50 y14 s1.0 ; "cách 80 km vẫn thấy" 50 y28 s0.8 +1
+Ngọn lửa cao tới mức, người ta nói ở thành phố Oxford, cách gần chín chục cây số, còn thấy ánh nắng có màu đỏ lạ lùng.
+Hơn một trăm nghìn người ngồi trên những cánh đồng ngoài thành, trên đống đồ đạc của mình. Một nhà quý tộc đi qua đó kể lại: họ đói lả, mất sạch mọi thứ, vậy mà không ai mở miệng xin một đồng nào.
+== Nhà vua xách nước | epic
+@ street hot : king 34 carry hold=🪣 ; man 50 carry hold=🪣 c=brown ; man 66 carry hold=🪣 c=green ; "Bùn ngập tới mắt cá chân" 50 y14 s0.9 +1
+Rồi mọi người thấy một cảnh chưa từng có. Vua Charles đệ nhị và người em trai xắn tay áo, đứng trong hàng người chuyền xô nước, bùn ngập tới mắt cá chân, mặt đen nhẻm vì khói.
+Ông mang theo một túi vàng, ném cho ai làm việc hăng nhất. Ông làm suốt ba chục tiếng đồng hồ. Ông vua nổi tiếng ăn chơi này, vào đúng tuần lễ ấy, đã làm đúng việc của một ông vua.
+@ street night shake : 💥 34 y50 s2.0 ; 💥 62 y50 s2.0 +1 ; sailor 84 guard ; "Nổ tung nhà để chặn lửa" 50 y14 s0.9 +1
+Dùng móc sắt giật từng căn thì quá chậm. Hải quân đề nghị: để chúng tôi cho nổ. Mỗi thùng thuốc súng đặt vào giữa nhà, bùm, cả căn nhà nhấc lên rồi xẹp xuống tại chỗ.
+Nghe tiếng nổ, dân càng hoảng loạn hơn. Nhưng nó có tác dụng. Rồi tối thứ ba, gió ngừng thổi. Ngày thứ tư, ngọn lửa cuối cùng gục xuống, ở góc phố tên là góc Bánh Nướng. Bắt đầu từ phố Pudding, kết thúc ở góc Bánh Nướng. Người London thề là chuyện có thật.
+== Kẻ có tội | sad
+@ street night : man 40 scared up c=blue ; man 20 angry fight to30 c=brown ; man 62 angry fight L to52 c=green ; "Nó nói tiếng nước ngoài!" 40 y14 s0.9 +1
+Khi mất tất cả, người ta cần có một người để ghét. Nước Anh đang đánh nhau với Hà Lan và Pháp. Thế là tin đồn chạy nhanh hơn cả lửa: bọn nước ngoài đốt đấy!
+Một người Pháp bị đánh gục giữa phố vì mang theo một hộp bom lửa. Hộp bom lửa đó hóa ra là một hộp bóng tennis.
+@ court : man 30 sad c=blue ; judge 52 shrug ; "Tôi đã đốt London" 30 y16 s1.0 +1 ; man 78 think c=dark
+Rồi một thợ đồng hồ người Pháp tên Robert Hubert bước ra nhận tội. Anh nói: chính tôi đã đốt London. Anh khai rằng mình ném bom lửa qua cửa sổ tiệm bánh.
+Người ta tới xem lại. Tiệm bánh không có cửa sổ. Lời khai mỗi hôm một khác.
+@ court : judge 26 think ; "Tôi không tin anh ta" 34 y16 s0.9 ; "nhưng anh ta muốn chết" 50 y30 s0.9 ; rich 70 point c=red ; "Có tội!" 86 y30 s1.0 c=red +1
+Quan tòa viết cho nhà vua rằng, ông không tin một lời nào. Có vẻ đây chỉ là một người đáng thương, đã chán sống. Nhưng ai cũng muốn có thủ phạm. Trong những người ký tên buộc tội anh, có ba người mang họ Farriner. Chính là gia đình ông thợ bánh.
+Ngày 27 tháng 10, anh bị treo cổ.
+@ harbor : captain 34 shock ; 🚢 70 y54 s1.6 ; "Anh ta tới SAU vụ cháy 2 ngày" 50 y14 s0.9 c=red +1
+Một thời gian sau, có ông thuyền trưởng nói: anh ta đi trên tàu của tôi. Và tàu của tôi cập bến London hai ngày sau khi đám cháy bắt đầu.
+Robert Hubert thậm chí còn chưa có mặt ở nước Anh khi tiệm bánh bốc lửa.Còn tiệm bánh thì phải tới năm 1986 mới chính thức có lời xin lỗi, của hội thợ làm bánh London. Trễ ba trăm hai mươi năm.
+== Có bao nhiêu người chết? | mystery
+@ paper : "Chính thức:" 34 y24 s1.0 ; "6 người" 34 y46 s1.6 ; "Thật sự:" 74 y24 s1.0 +1 ; "???" 74 y46 s1.8 c=red +1
+Con số chính thức là bao nhiêu? Vài người. Đúng vậy, mười ba nghìn ngôi nhà cháy, tám mươi bảy nhà thờ, và chỉ có vài người chết. Có thể vì lửa đi khá chậm, đủ cho người ta chạy bộ.
+Nhưng nhiều nhà sử học không tin. Người nghèo thì có ai đếm đâu. Mà ở nhiệt độ làm tan được cả sắt, thì cũng chẳng còn lại gì để mà đếm.
+@ street : 🐀 40 y68 s1.0 ; 🔥 58 y60 s1.4 ; "Lửa diệt được dịch hạch?" 50 y16 s0.9 ; ❌ 84 y18 s0.8 +1
+Bạn có thể từng nghe rằng, nhờ đám cháy mà bệnh dịch hạch ở London chấm dứt. Năm trước đó, dịch đã giết khoảng một trăm nghìn người. Lửa thiêu chết chuột, vậy là hết dịch.
+Nghe rất hợp lý. Nhưng theo các bảo tàng ở London thì có lẽ là không phải. Lúc đám cháy xảy ra, dịch đã giảm rồi, và những khu nặng nhất thì lại nằm ngoài vùng cháy.
+== Sống trong lều | sad
+@ field raining : ⛺ 30 y60 s1.4 ; ⛺ 54 y60 s1.4 ; ⛺ 78 y60 s1.4 ; woman 16 sad ; kid 42 sad ; "100.000 người mất nhà" 50 y14 s1.0 +1
+Sáng thứ năm, Pepys leo lên tháp chuông một nhà thờ, và viết rằng đó là cảnh hoang tàn buồn nhất ông từng thấy. Mặt đất vẫn còn nóng tới mức đốt cháy cả đế giày.
+Mùa đông năm đó lạnh kinh khủng, tới mức sông Thames đóng băng. Hàng chục nghìn người sống trong lều, trong lán, ngay trên nền nhà cũ của mình. Nếu tính cả những người đã chết vì lạnh và đói, thì con số vài người kia nghe thật là buồn cười.
+@ office : man 26 point c=dark ; 🗺️ 54 y46 s1.8 ; "Đường thẳng như bàn cờ?" 54 y16 s0.9 ; "Đất này của TÔI!" 76 y76 s0.9 c=red +1
+Các kiến trúc sư thì nhìn thấy cơ hội. Họ vẽ ra một London mới toanh, đại lộ thẳng tắp, quảng trường tròn, đẹp như Paris. Nhà vua rất thích.
+Nhưng muốn vậy thì phải biết miếng đất nào của ai. Dân đã cắm cọc giữ chỗ hết rồi, và không ai chịu nhường ai một tấc. Vậy nên London ngày nay vẫn giữ nguyên những con phố ngoằn ngoèo của thời trung cổ. Bạn mà đi lạc ở đó, thì hãy nhớ cảm ơn những ông chủ đất cứng đầu.
+== Mọc lại từ tro | happy
+@ city : man 26 point c=dark ; 📐 44 y46 s1.0 ; 🧱 62 y60 s1.4 ; ⛪ 80 y48 s1.8 ; "Christopher Wren" 34 y16 s0.9 +1
+Kiến trúc sư Christopher Wren vẽ lại nhà thờ thánh Paul với mái vòm khổng lồ mà ngày nay ai cũng biết. Ông mất ba mươi lăm năm để xây, và khi đã già, mỗi tuần người ta phải kéo ông lên cao bằng cái giỏ, để ông kiểm tra.
+Luật mới: nhà phải bằng gạch, bằng đá. Đường phải rộng hơn. Lần này thì người ta chịu nghe.
+@ office : man 30 smug c=dark hat=top ; 🔥 52 y46 s1.0 ; 🚒 72 y56 s1.6 +1 ; "Bảo hiểm cháy, 1680" 50 y16 s1.0
+Và từ đống tro ấy mọc ra hai thứ mà bạn vẫn dùng tới giờ. Thứ nhất là bảo hiểm cháy nổ. Thứ hai là đội cứu hỏa, do chính các công ty bảo hiểm lập ra, để đỡ phải đền tiền.
+Nhà nào có mua bảo hiểm thì được gắn một tấm biển kim loại lên tường. Vài tấm biển ấy vẫn còn ở London. Bạn có thể đi tìm chúng.
+@ street dawn : you 28 think ; 🏛️ 60 y48 s1.8 ; "Cao 61 mét" 60 y14 s1.0 ; "= cách tiệm bánh 61 mét" 60 y84 s0.8 +1
+Ngày nay, ngay gần đó có một cây cột đá cao sáu mươi mốt mét. Nếu nó đổ về phía đông, thì đỉnh cột sẽ chạm đúng vào chỗ của tiệm bánh ngày xưa.
+Tối nay, trước khi đi ngủ, bạn hãy xuống bếp nhìn lại một lần. Bếp ga, ổ điện, cây nhang trên bàn thờ. Bạn chắc là đã tắt hết rồi chứ? Ông Farriner thì cũng đã chắc chắn như vậy đấy.
