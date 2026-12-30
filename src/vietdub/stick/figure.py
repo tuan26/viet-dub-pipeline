@@ -542,6 +542,11 @@ def _hat(pen, g, poly, r, edge, hat, t):
         pen.line([g(-1.12, 0.52), g(1.3, 0.52)], edge * 2)
         if hat == "hardhat":
             pen.oval(*g(0.55, 0.92), 0.22 * r, fill="white", width=edge * 0.8)
+    elif hat == "vhat":
+        # The woven helmet of the Điện Biên soldiers: a round green dome over a drooping brim.
+        poly([(-0.95, 0.6), (-0.85, 1.1), (-0.35, 1.48), (0.35, 1.48), (0.85, 1.1), (0.95, 0.6)], "green")
+        poly([(-1.4, 0.38), (-0.95, 0.68), (0.95, 0.68), (1.4, 0.38), (0, 0.55)], "green")
+        pen.oval(*g(0.3, 1.02), 0.2 * r, fill="gold", width=edge * 0.7)
     elif hat == "topknot":
         poly([(-0.95, 0.35), (-0.85, 0.95), (-0.35, 1.05), (-0.45, 0.4)], "black")
         poly([(-0.35, 0.98), (-0.3, 1.5), (0.25, 1.35), (0.05, 1.0)], "black")
@@ -549,4 +554,4 @@ def _hat(pen, g, poly, r, edge, hat, t):
         poly([(-1.0, 0.45), (-1.05, 1.05), (-0.4, 1.55), (0.45, 1.55), (1.05, 1.05), (1.0, 0.45)], "white")
         pen.line([g(-0.95, 0.6), g(0.5, 1.45)], edge * 0.8)
         pen.line([g(-0.5, 0.5), g(0.95, 1.1)], edge * 0.8)
-HATS = ("crown straw nonla beak beret mirror nurse plume visor laurel slouch cap police beanie dive top bowler fedora vhelm hanhelm furcap hardhat helmet topknot turban hood furhood death none").split()
+HATS = ("crown straw nonla beak beret mirror nurse plume visor laurel slouch cap police beanie dive top bowler fedora vhelm hanhelm furcap hardhat helmet vhat topknot turban hood furhood death none").split()
