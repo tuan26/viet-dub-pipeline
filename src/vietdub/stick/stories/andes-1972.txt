@@ -1,0 +1,144 @@
+title: 72 ngày trên đỉnh Andes: 45 người rơi, 16 người trở về
+about: Năm 1972, máy bay chở đội bóng bầu dục rơi trên núi tuyết. Đài báo rằng người ta đã ngừng tìm kiếm.
+source: History: How 16 survivors endured the Andes disaster | https://www.history.com/articles/miracle-andes-disaster-survival
+source: National Geographic: The true story of Flight 571 | https://www.nationalgeographic.com/premium/article/flight-571-andes-crash-true-story
+source: Biography: Society of the Snow, the true story | https://www.biography.com/movies-tv/a46265922/society-of-the-snow-true-story-flight-571
+source: Wikipedia: Uruguayan Air Force Flight 571 | https://en.wikipedia.org/wiki/Uruguayan_Air_Force_Flight_571
+tags: Andes 1972, sinh tồn, Flight 571, chuyện có thật, tai nạn máy bay, nghị lực, lịch sử
+short: 15-20 | Đài báo tin: / ngừng tìm kiếm | Họ còn sống, và nghe đài nói rằng không ai tìm mình nữa
+short: 45-50 | Leo 3 ngày / để thấy thêm núi | Họ tưởng bên kia đỉnh núi là thung lũng xanh
+short: 57-64 | Bức thư / cột vào hòn đá | Người chăn bò bên kia sông và mẩu giấy cứu 14 mạng người
+== Chuyến bay của những người bạn | happy
+@ sun : ✈️ 40 y40 s2.0 float ; "13 / 10 / 1972" 50 y14 s1.1 ; "45 người" 76 y60 s1.2 +1
+Bạn hai mươi tuổi. Bạn đang ngồi trên máy bay cùng những người bạn thân nhất. Cả đội bóng bầu dục từ Uruguay sang Chile thi đấu, có người dẫn theo mẹ, theo em gái.
+Có bốn mươi lăm người trên khoang. Mọi người chuyền nhau quả bóng dọc lối đi, đùa giỡn ầm ĩ. Ngoài cửa sổ là dãy Andes trắng xóa.
+@ grey fog shake : ✈️ 50 y44 s2.0 shake ; "Có nên thấy núi gần vậy không?" 50 y80 s0.9 +1
+Máy bay chui vào mây. Rồi nó tụt xuống mấy trăm mét trong tích tắc. Một lần. Hai lần. Có người còn hô lên vui vẻ như đang xem bò tót.
+Rồi mây tách ra. Và có người chỉ tay ra cửa sổ, hỏi nhỏ: có bình thường không, khi mình bay gần núi như thế này?
+@ mountain shake snowing : ✈️ 40 y34 s1.8 r20 ; 💥 54 y40 s1.2 +1 ; "Sai vị trí" 78 y16 s1.0 +1
+Phi công tính nhầm vị trí. Anh tưởng đã qua khỏi dãy núi, nên xin phép hạ độ cao, trong khi vẫn còn đang ở ngay giữa.
+Đuôi máy bay đập vào đỉnh núi, gãy rời. Rồi tới hai cánh. Phần thân còn lại, giống như một chiếc xe trượt tuyết khổng lồ, lao xuống sườn dốc với tốc độ vài trăm cây số một giờ.
+@ ice snowing : ✈️ 60 y58 s2.4 r-10 ; man 20 crawl scared c=red ; "3.600 m" 24 y18 s1.1 +1
+Nó dừng lại trong tuyết, ở độ cao khoảng ba nghìn sáu trăm mét. Mười hai người chết ngay hoặc trong đêm đầu tiên. Những người còn lại chui ra, mặc áo sơ mi mỏng, giày thể thao.
+Phần lớn họ chưa từng nhìn thấy tuyết bao giờ. Và chiếc máy bay thì màu trắng.
+== Đêm âm ba mươi độ | tense
+@ dark snowing : ✈️ 70 y46 s2.2 ; man 16 shiver cold c=red ; man 28 shiver cold ; man 40 shiver cold c=green ; "-30°" 30 y20 s1.4 c=blue +1
+Đêm xuống, nhiệt độ rơi xuống âm ba mươi. Họ lấy vali, ghế và tuyết bịt cái lỗ hổng phía sau thân máy bay. Rồi nằm chồng lên nhau, đấm vào lưng nhau cho máu chạy.
+Ai cũng sợ ngủ. Vì có người ngủ rồi không dậy nữa.
+@ ice clear : man 26 think c=red ; 🪑 48 y60 s1.2 ; 💧 66 y64 s0.8 +1 ; "Tuyết tan thành nước" 56 y18 s0.9 +1
+Sáng ra, họ bắt đầu phát minh. Khát nước mà ăn tuyết thì rát miệng, lại càng lạnh hơn. Một người tháo tấm nhôm ở lưng ghế, bẻ thành cái máng, hứng nắng cho tuyết tan nhỏ giọt vào chai.
+Vỏ nệm ghế thành chăn. Đệm ghế buộc vào chân thành giày đi tuyết. Kính râm thì cắt từ tấm nhựa trong buồng lái, để khỏi bị mù vì tuyết.
+@ paper : 🍫 24 y44 s1.2 ; 🍷 44 y44 s1.2 ; 🥜 64 y44 s1.2 ; "cho 28 người" 46 y74 s1.1 +1
+Còn đồ ăn? Tám thanh sô cô la, ít kẹo, vài hũ mứt, vài chai rượu. Mỗi người mỗi ngày được một miếng sô cô la bằng đầu ngón tay, và một nắp rượu.
+Nando Parrado, người vừa tỉnh lại sau ba ngày hôn mê, kể rằng anh có một hạt đậu phộng bọc sô cô la. Ngày đầu anh mút lớp sô cô la. Ngày thứ hai anh ăn nửa hạt. Ngày thứ ba, ăn nửa còn lại.
+== Chiếc đài bán dẫn | sad
+@ ice clear : man 30 lie c=red ; ✈️ 72 y20 s0.8 float ; man 50 up happy ; man 62 up happy c=green ; "Ở ĐÂY! Ở ĐÂY!" 40 y30 s1.1 +1
+Mấy lần họ nghe tiếng máy bay tìm kiếm. Họ gào lên, vẫy tay, lấy son môi viết chữ SOS lên nóc máy bay. Nhưng son không đủ.
+Từ trên cao nhìn xuống, một chiếc máy bay trắng nằm trên nền tuyết trắng. Không ai thấy gì hết.
+@ ice : man 34 sit c=red ; 📻 50 y62 s1.2 ; man 66 sit shock c=green ; man 78 sit cry ; "Đã ngừng tìm kiếm" 50 y20 s1.1 +1
+Họ sửa được một chiếc đài nhỏ. Ngày thứ mười hay mười một, vài người áp tai vào nghe tin tức.
+Bản tin nói: cuộc tìm kiếm chuyến bay của Uruguay đã chấm dứt. Mọi người trên máy bay coi như đã chết.
+@ ice : man 30 stand happy c=red ; man 62 shock ; man 74 angry c=green ; "Tin tốt đây!" 30 y18 s1.1 ; "Mình sẽ tự ra khỏi đây" 56 y32 s0.9 +1
+Có người khóc. Có người cầu nguyện. Rồi một cậu tên Gustavo Nicolich chui vào thân máy bay và nói: này các cậu, có tin tốt đây. Họ ngừng tìm rồi.
+Mọi người gào lên: sao lại là tin tốt? Cậu đáp: vì như vậy nghĩa là, chúng ta sẽ tự mình ra khỏi chỗ này.
+== Quyết định không ai muốn nghĩ tới | sad
+@ grey : man 26 sit sad c=red ; man 42 sit sad ; man 58 sit sad c=green ; man 74 sit sad c=brown ; "Không có gì để ăn" 50 y20 s1.1 +1
+Ở độ cao đó không có cây cỏ, không có con vật nào. Họ đã thử ăn da vali, thử nhai rơm trong nệm, mà bên trong chỉ toàn mút xốp. Mỗi ngày cơ thể họ tự đốt chính mình.
+Và có một điều mà ai cũng đã nghĩ tới, nhưng không ai dám nói ra. Xung quanh họ, trong tuyết, là những người bạn đã mất.
+@ grey : 🙏 50 y44 s2.0 ; "Nếu tôi chết, hãy dùng tôi" 50 y78 s1.0 +1
+Họ bàn với nhau suốt nhiều giờ. Họ đều theo đạo, và nhiều người coi đó như bữa tiệc thánh. Rồi họ nắm tay nhau và cùng hứa: nếu tôi chết, các bạn được phép dùng thân thể tôi để sống.
+Đó là cách mà mười sáu người đã sống sót. Về sau họ kể lại chuyện đó một cách thẳng thắn, và gia đình của những người đã mất nói rằng họ hiểu.
+== Luật của những người ở lại | calm
+@ ice clear : man 20 dig c=red ; man 36 carry c=green ; man 52 sit ; man 72 write c=brown ; "Ai cũng có việc" 50 y16 s1.1 +1
+Họ sống được không chỉ nhờ đồ ăn. Họ sống được nhờ là một đội. Người khỏe thì xúc tuyết. Người khéo tay thì khâu vá. Hai sinh viên y khoa mới học năm nhất, năm hai thì lo cho người bị thương, bằng nước hoa thay cho thuốc sát trùng.
+Ngay cả người bị gãy chân cũng có việc: nằm đó mà canh cho tuyết tan thành nước. Không ai bị coi là gánh nặng.
+@ ice dusk : man 30 stand c=brown ; man 46 kneel pray c=red ; man 60 kneel pray ; man 74 kneel pray c=green ; "Mỗi tối" 50 y18 s1.0
+Tối nào họ cũng đọc kinh, rồi kể chuyện. Kể thật chi tiết về món ăn ở nhà, về quán quen, về bạn gái. Có hôm họ lập hẳn một danh sách gần một trăm nhà hàng ở Montevideo.
+Có một luật bất thành văn: ban ngày được khóc, nhưng tối đến thì không. Vì chỉ cần một người gục xuống trong bóng tối, là cả nhóm sẽ gục theo.
+== Đêm tuyết lở | tense
+@ dark shake snowing : ❄️ 20 y30 s1.4 ; ❄️ 44 y22 s1.8 ; ❄️ 70 y30 s1.6 ; ✈️ 50 y64 s2.0 ; "29 / 10" 84 y12 s1.0 +1
+Rồi khi tưởng không thể tệ hơn, thì đêm ngày 29 tháng 10, họ đang ngủ. Không ai nghe thấy gì, chỉ có một tiếng rung khẽ.
+Tuyết lở từ trên núi tràn vào thân máy bay, lấp đầy trong vài giây, và cứng lại như xi măng. Hai mươi mấy người bị chôn ngay chỗ nằm.
+@ dark : man 34 dig c=red ; man 50 dig c=green ; ✋ 68 y64 s1.0 ; "Còn 19 người" 50 y18 s1.1 +1
+Một người may mắn đang đứng dậy lúc đó. Anh lấy tay không mà đào, tìm mặt từng người. Ai được kéo ra thì quay lại đào người tiếp theo.
+Tám người không qua khỏi. Mười chín người còn lại bị kẹt trong khoảng trống cao chưa tới một mét, suốt ba ngày, trong khi ngoài kia bão tuyết gào. Họ chọc một thanh sắt xuyên qua tuyết để có không khí mà thở.
+@ dark dim : man 40 sit c=red ; 🎂 60 y60 s1.0 ; "Sinh nhật 23? 24?" 50 y20 s0.9 +1
+Trong ba ngày đó, có người đến ngày sinh nhật. Các bạn nặn cho anh một cái bánh bằng tuyết bẩn, cắm một điếu thuốc thay cho nến.
+Có những lúc, để không phát điên, việc duy nhất ta làm được là hát mừng sinh nhật.
+== Chiếc đuôi và cái radio | tense
+@ ice : man 24 walk c=red ; man 38 walk c=green ; ✈️ 74 y60 s1.4 r30 ; "Phần đuôi!" 74 y22 s1.0 +1
+Giữa tháng 11, một nhóm nhỏ đi thăm dò và tìm thấy phần đuôi máy bay, cách đó vài cây số. Trong đó có vali, quần áo ấm, thuốc lá, một ít kẹo, và một thứ quý hơn tất cả: những bình ắc quy.
+Họ nảy ra ý định: tháo chiếc radio trong buồng lái, đem tới đây nối vào ắc quy, và gọi cầu cứu.
+@ ice : man 30 sit think c=red ; man 46 sit think c=green ; 📻 64 y60 s1.2 ; ⚡ 78 y44 s1.0 ; ❌ 64 y60 s1.2 +1
+Họ mất nhiều ngày hì hục với hàng chục sợi dây, dù trong nhóm chẳng ai là thợ điện. Radio chỉ kêu rè rè rồi im. Sau này họ mới biết nó cần loại điện khác, nên có nối đúng hết cũng vô ích.
+Trên đường quay về, bão tuyết ập tới. Đêm đó họ suýt chết cóng ngoài trời. Nhờ vậy họ hiểu ra: muốn đi xa, trước hết phải có thứ gì đó giữ cho mình ấm.
+== Tấm chăn may bằng dây đồng | calm
+@ ice clear : man 26 think c=red ; man 40 think c=green ; "Phía tây là Chile" 70 y24 s1.0 ; arrow 60 44 84 44 c=red +1
+Trước khi mất, phi công có nói: chúng ta đã qua Curicó rồi. Curicó nằm ở Chile. Tức là theo lời anh, cứ đi về phía tây một chút là tới những cánh đồng xanh.
+Anh đã nhầm. Họ thật ra đang ở phía Argentina, giữa lòng dãy núi. Nếu đi về phía đông, thì chỉ vài chục cây số là có đường. Nhưng làm sao họ biết được.
+@ ice : man 30 sit write c=red ; 🧵 50 y60 s1.0 ; 🛏️ 70 y60 s1.4 ; "Túi ngủ cho 3 người" 56 y18 s1.0 +1
+Muốn qua núi thì phải sống được qua đêm ngoài trời. Họ lấy lớp vải cách nhiệt trong đuôi máy bay, dùng dây đồng làm chỉ, và may thành một cái túi ngủ cho ba người.
+Cả nhóm chia nhau may ngày may đêm. Có người từng được mẹ dạy khâu hồi nhỏ, giờ đi dạy lại cho mấy anh cầu thủ to xác.
+@ ice clear : man 24 walk c=red ; man 36 walk c=green ; man 48 walk ; 🏔️ 78 y44 s2.4 ; "Ngày 12 / 12" 40 y14 s1.0
+Ngày 12 tháng 12, sau hai tháng, tuyết bắt đầu cứng. Ba người lên đường: Nando Parrado, Roberto Canessa và Antonio Vizintín. Không dây, không móc, không bản đồ. Đồ leo núi là giày đá bóng, ba lớp quần.
+Mẹ và em gái của Nando đã mất trên núi. Anh nghĩ tới cha ở nhà, người đang tin rằng mình đã mất tất cả. Anh phải về để nói với ông: con còn đây.
+== Bên kia đỉnh núi | epic
+@ mountain clear : man 40 crawl c=red y40 ; man 28 crawl c=green y56 ; man 18 crawl y70 ; "3 ngày" 78 y16 s1.2
+Họ tưởng leo mất một ngày. Họ leo mất ba. Dốc đứng như thang, mỗi bước chân lún tới đùi, không khí loãng tới mức cứ vài bước lại phải dừng để thở.
+Nando lên tới đỉnh đầu tiên. Anh tin rằng ngay khi nhô đầu lên, anh sẽ thấy những thung lũng xanh của Chile.
+@ mountain : man 24 shock c=red ; 🏔️ 50 y48 s1.6 ; 🏔️ 66 y44 s1.8 ; 🏔️ 84 y48 s1.6 ; "Núi. Toàn là núi." 54 y16 s1.1 +1
+Anh nhô đầu lên. Và anh thấy núi. Núi, núi, và núi, trắng xóa, kéo dài tới tận chân trời.
+Về sau anh kể rằng, lúc đó anh biết chắc là mình đã chết rồi. Chỉ còn một câu hỏi: anh sẽ chết ở đây, hay là chết trong lúc đang bước đi?
+@ mountain dusk : man 34 point c=red ; man 60 think c=green ; "Mình đi cùng nhau nhé?" 40 y18 s1.0 +1
+Anh quay sang Canessa: tớ không thể quay về chỗ cũ để ngồi chờ chết. Tớ sẽ đi tới. Cậu có đi cùng tớ không?
+Canessa nhìn dãy núi rất lâu, rồi nói: chúng ta đã cùng nhau trải qua bao nhiêu chuyện. Thôi thì thêm một chuyện nữa.Họ để Vizintín quay về, để hai người còn lại có đủ đồ ăn.
+@ ice : man 34 walk c=red ; man 48 walk c=green ; count 0 10 74 24 "ngày" ; "≈ 54 km" 74 y44 s1.0 +1
+Họ đi. Xuống dốc, lại lên dốc. Giày rách, môi nứt toác. Canessa bị đau bụng, có lúc không bước nổi. Nando đeo luôn ba lô của bạn.
+Hơn năm mươi cây số, mười ngày. Có một mẹo mà Nando tự nghĩ ra: đừng nhìn đỉnh núi. Chỉ nhìn bước chân tiếp theo. Rồi bước tiếp theo nữa.
+== Người trượt tuyết về nhà | calm
+@ ice clear : man 30 sit happy y50 to60 ; 🛷 30 y56 s1.2 to60 ; "3 ngày → 1 giờ" 30 y14 s1.0 +1
+Còn Vizintín thì sao? Anh ngồi lên một tấm đệm ghế máy bay, và trượt xuống. Quãng đường leo lên mất ba ngày, anh trượt về chỉ mất chưa tới một tiếng. Anh kể lại cho cả nhóm: hai cậu ấy đã đi tiếp rồi.
+Từ đó, mỗi sáng, mười bốn người nằm phơi nắng cạnh chiếc máy bay, và nghe đài. Đồ ăn chỉ còn đủ cho vài ngày. Không ai nói ra, nhưng ai cũng thầm đếm: một ngày, ba ngày, bảy ngày.
+== Dấu hiệu của sự sống | happy
+@ field clear : man 26 shock c=red ; 🥫 46 y70 s0.8 ; 🐄 72 y60 s1.4 +1 ; "Một vỏ lon!" 46 y30 s1.0
+Rồi tuyết thưa dần. Một dòng suối. Một bụi cỏ. Họ nhìn thấy một vỏ lon súp gỉ sét nằm dưới đất, và mừng như tìm thấy vàng. Có vỏ lon nghĩa là có người.
+Rồi một cái móng ngựa. Rồi những con bò. Canessa ngồi bệt xuống nhìn con bò, và thấy đó là sinh vật đẹp nhất trên đời.
+@ river dusk : man 14 up c=red ; man 24 kneel c=green ; 🐎 78 y56 s1.0 ; farmer 88 stand ; "MAÑANA!" 78 y20 s1.2 +1
+Tối ngày 20 tháng 12, bên kia một con sông chảy xiết, có ba người cưỡi ngựa. Họ hét lên, nhưng tiếng nước át hết.
+Một người đàn ông ở bờ bên kia chỉ hét lại được một chữ, và họ nghe rõ: ngày mai! Tên ông là Sergio Catalán, một người chăn bò.
+@ river : farmer 80 stand ; 🪨 50 y30 s0.8 ; 📄 50 y24 s0.6 ; arrow 74 34 28 34 c=red ; man 16 stand c=red
+Sáng hôm sau ông quay lại thật. Ông lấy giấy và bút, buộc vào một hòn đá, rồi ném qua sông.
+Tay run run, Nando viết. Có lẽ đó là bức thư quan trọng nhất đời anh.
+@ paper : "Tôi đến từ chiếc máy bay" 50 y22 s1.0 ; "rơi trên núi." 50 y36 s1.0 ; "Chúng tôi đi bộ đã 10 ngày." 50 y52 s1.0 +1 ; "Trên đó còn 14 người." 50 y68 s1.1 c=red +1
+Tôi đến từ chiếc máy bay rơi trên núi. Tôi là người Uruguay. Chúng tôi đã đi bộ mười ngày.
+Bạn tôi bị thương. Trên máy bay còn mười bốn người nữa. Chúng tôi không có gì ăn. Chúng tôi đang ở đâu vậy?
+@ field : farmer 40 run ; 🐎 58 y60 s1.4 ; 🍞 16 y40 s1.0 +1 ; "≈ 10 tiếng cưỡi ngựa" 50 y16 s1.0 +1
+Ông Catalán đọc xong thì tái mặt. Ông ném qua sông mấy ổ bánh mì, ra hiệu đã hiểu, rồi nhảy lên ngựa.
+Ông phi gần mười tiếng đồng hồ tới đồn cảnh sát gần nhất.Người lính trực tưởng ông say rượu.
+== Mùa Giáng sinh | epic
+@ ice : man 30 sit c=green ; 📻 46 y62 s1.0 ; man 62 shock ; man 76 cry ; "Parrado... Canessa..." 50 y18 s1.0 +1
+Trên núi, mười bốn người còn lại mở đài như mọi sáng. Và họ nghe thấy tên: Nando Parrado, Roberto Canessa. Còn sống.
+Họ ôm nhau, chải tóc, đánh răng bằng kem đánh răng cuối cùng. Vì sắp có khách tới.
+@ ice snowing : 🚁 60 y28 s2.0 float ; man 24 up happy c=green ; man 38 up happy ; man 86 point c=red ; "22 / 12 / 1972" 30 y14 s1.0
+Trưa ngày 22 tháng 12, họ nghe tiếng trực thăng. Nando, dù gần như kiệt sức, đã ngồi lên đó để chỉ đường, vì không có anh thì không ai tin nổi là có người ở trên cao như thế.
+Trực thăng chở được một nửa. Nửa còn lại ở thêm một đêm, cùng mấy người cứu hộ. Đêm cuối cùng, và lần đầu tiên, có đồ ăn nóng.
+@ hospital : man 24 sit happy c=red ; doctor 44 shock ; "Sụt 30 - 40 kg" 60 y20 s1.0 ; oldman 76 cry ; "Con còn đây" 30 y32 s0.9 +1
+Có người sụt tới bốn chục ký. Bác sĩ không tin vào các kết quả đo được. Cả thế giới gọi đó là phép màu trên dãy Andes.
+Còn Nando thì gặp lại cha. Ông già đứng sững, không nói được câu nào. Bốn mươi lăm người đã bay lên. Mười sáu người trở về.
+== Câu hỏi khó nhất | sad
+@ stage : man 24 stand sad c=red ; man 36 stand sad c=green ; reporter 62 point ; reporter 76 point ; "Các anh đã ăn gì?" 66 y18 s1.0 +1
+Vài ngày sau, tin đồn lan ra. Có những tờ báo đăng tít giật gân, và phóng viên hỏi những câu tàn nhẫn. Ngày 28 tháng 12, cả nhóm tổ chức họp báo ở ngôi trường cũ, và kể hết sự thật.
+Khi họ nói xong, cả hội trường im lặng. Rồi những người có con không trở về đứng dậy. Và họ vỗ tay.
+@ grave clear : woman 26 stand sad c=dark ; man 44 stand sad c=red ; "Chúng tôi hiểu" 34 y18 s1.0 +1 ; 🌹 62 y70 s0.8
+Một người cha mất con trong tai nạn nói rằng: may mà các cháu có tới bốn mươi lăm người trên chuyến bay đó, nhờ vậy mà mười sáu người đã về được với chúng tôi.
+Những người đã khuất được chôn ngay tại nơi đó, dưới một cây thánh giá bằng sắt, gần chỗ chiếc máy bay. Mỗi mùa hè, vẫn có những đoàn người leo lên tận nơi để đặt hoa.
+== Năm mươi năm sau | calm
+@ hospital clear : doctor 30 happy ; 💗 50 y48 s1.4 beat ; kid 70 happy ; "Bác sĩ tim nhi" 50 y16 s1.0 +1
+Roberto Canessa trở thành bác sĩ tim cho trẻ em, một trong những người giỏi nhất Nam Mỹ. Ông nói rằng khi nhìn vào quả tim bé xíu trên màn hình siêu âm, ông nhớ tới cái cửa sổ tròn của máy bay, và mình nợ ai cơ hội này.
+Nando Parrado thành doanh nhân, tay đua xe, có hai con gái. Hai người vẫn là bạn thân.
+@ field dusk : man 26 happy c=red ; man 38 happy c=green ; oldman 54 happy hat=straw c=brown ; 🐎 78 y60 s1.4 ; "Ông Catalán" 54 y18 s1.0 +1
+Họ không bao giờ quên người chăn bò. Họ giữ liên lạc với ông Catalán suốt gần năm mươi năm, dự đám cưới vàng của ông, và khi khớp háng ông đau, họ góp tiền cho ông đi mổ.
+Ông mất năm 2020, chín mươi mốt tuổi. Nhiều người trong số họ gọi ông là người cha thứ hai.
+@ mountain dawn : you 30 think ; 👣 50 y70 s1.0 ; 👣 62 y64 s0.9 ; 👣 72 y58 s0.8 ; "Bước tiếp theo" 60 y18 s1.1 +1
+Hầu hết chúng ta sẽ không bao giờ phải leo qua dãy Andes bằng giày đá bóng. Nhưng ai rồi cũng có một ngọn núi, và có lúc trèo lên tới đỉnh thì chỉ thấy thêm nhiều núi nữa.
+Khi đó, hãy nhớ cái mẹo của Nando. Đừng nhìn đỉnh núi. Chỉ nhìn bước tiếp theo thôi. Rồi bước tiếp theo nữa.

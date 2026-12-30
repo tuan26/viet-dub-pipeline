@@ -1,0 +1,151 @@
+title: Ông bị coi là điên vì bảo bác sĩ... rửa tay
+about: Vienna năm 1847: một bác sĩ tìm ra cách cứu hàng nghìn bà mẹ, và bị cả ngành y quay lưng.
+source: PMC: Ignaz Semmelweis and the birth of infection control | https://pmc.ncbi.nlm.nih.gov/articles/PMC3807776
+source: Science History Institute: Ignaz Semmelweis | https://www.sciencehistory.org/education/scientific-biographies/ignaz-semmelweis/
+source: EBSCO: Semmelweis Develops Antiseptic Procedures | https://ebsco.com/research-starters/history/semmelweis-develops-antiseptic-procedures
+source: Wikipedia: Historical mortality rates of puerperal fever | https://en.wikipedia.org/wiki/Historical_mortality_rates_of_puerperal_fever
+tags: Semmelweis, rửa tay, lịch sử y học, bác sĩ, khoa học, chuyện có thật
+short: 3-8 | Đừng đưa tôi / vào khoa số 1! | Vì sao các bà mẹ thà sinh con ngoài đường còn hơn vào bệnh viện?
+short: 27-32 | Từ 18% / xuống 2% | Một chậu nước có mùi thuốc tẩy đã cứu hàng nghìn bà mẹ
+short: 67-72 | Biết sự thật / 20 năm quá sớm | Người chứng minh ông đúng xuất hiện khi ông vừa qua đời
+== Hai cánh cửa | mystery
+@ hospital : woman 24 scared ; 🚪 52 y55 s1.6 ; "Khoa 1" 52 y20 s1.1 ; 🚪 78 y55 s1.6 ; "Khoa 2" 78 y20 s1.1
+Vienna, nước Áo, năm 1846. Bạn sắp sinh con, và bạn đứng trước bệnh viện lớn nhất châu Âu. Có hai khoa sản, nằm sát cạnh nhau, giống nhau như đúc.
+Bạn vào khoa nào là do hôm nay thứ mấy. Hôm nay là ngày của khoa số một. Và chân bạn bắt đầu run.
+@ street : woman 40 kneel cry ; doctor 64 shrug ; "Xin đừng đưa tôi vào đó!" 40 y18 s0.9 +1
+Bạn quỳ xuống. Bạn nắm áo bác sĩ mà van xin: làm ơn cho tôi sang khoa số hai.
+Bạn không điên đâu. Ở Vienna, bà bán rau cũng biết điều này: vào khoa một để sinh con, thì rất có thể bạn sẽ không ra nữa.
+@ paper : bars "Khoa 1=10,Khoa 2=4"
+Các con số khi ấy đúng là như vậy. Ở khoa số một, trung bình cứ mười bà mẹ thì một người chết sau khi sinh. Có tháng còn gần tới hai người.
+Ở khoa số hai, chỉ khoảng bốn phần trăm. Cùng một tòa nhà. Cùng một loại giường. Cùng một nồi cháo.
+@ street night snowing : woman 40 lie sad ; 👶 56 y72 s0.8 ; 🏥 80 y48 s1.6
+Có những người mẹ cố tình sinh con ngay trên đường tới bệnh viện, giữa trời lạnh, rồi mới bước vào, chỉ để không phải sinh ở trong đó.
+Và đây là chỗ kỳ lạ nhất: những người đẻ rơi ngoài đường ấy lại sống nhiều hơn những người được bác sĩ chăm sóc.
+@ yellow : doctor 34 think c=dark ; "Ignaz Semmelweis" 66 y30 s1.1 ; "28 tuổi" 66 y52 s1.1 +1
+Có một bác sĩ trẻ không chịu nổi điều đó. Anh tên là Ignaz Semmelweis, người Hungary, 28 tuổi, vừa nhận việc ở khoa số một.
+Anh sẽ tìm ra câu trả lời. Nó đơn giản tới nỗi bây giờ một đứa trẻ ba tuổi cũng biết. Và nó sẽ hủy hoại đời anh.
+== Căn bệnh không ai hiểu | sad
+@ hospital : woman 40 lie sick ; 🌡️ 58 y40 s1.0 ; monk 78 walk to66 pray c=black ; 🔔 80 y30 s0.8 bob
+Căn bệnh tên là sốt hậu sản. Bà mẹ sinh xong khỏe mạnh, cười, bế con. Một hai ngày sau thì sốt cao, bụng đau dữ dội, và vài hôm sau thì mất.
+Mỗi lần có người hấp hối, một vị linh mục đi dọc hành lang, phía trước có người rung chuông. Chuông rung suốt ngày. Các bà mẹ nằm đó, nghe tiếng chuông đi tới gần mình.
+@ stage : doctor 30 point c=dark ; ☁️ 54 y35 s1.4 ; 🪐 76 y35 s1.2 ; "Khí độc?" 48 y62 s0.9 ; "Vì sao xấu?" 80 y62 s0.9 +1
+Hỏi các giáo sư, ai cũng có lời giải thích. Do khí độc bốc lên từ lòng đất. Do thời tiết. Do sao chiếu mệnh. Do sữa mẹ đi lạc vào máu.
+Có người còn nói: do các bà mẹ sợ quá. Khí độc hay thời tiết ư? Semmelweis nghĩ. Chẳng lẽ khí độc biết đọc bảng tên, và chỉ bay vào khoa số một?
+@ office night : doctor 30 write c=dark ; "Đông người?" 64 y20 s0.9 ; "Thức ăn?" 64 y36 s0.9 ; "Tư thế nằm?" 64 y52 s0.9 ; "Tiếng chuông?" 64 y68 s0.9 ; ❌ 88 y20 s0.6 +1 ; ❌ 88 y36 s0.6 +1 ; ❌ 88 y52 s0.6 +1 ; ❌ 88 y68 s0.6 +1
+Anh làm một việc mà thời đó hầu như chẳng ai làm: lập danh sách mọi điểm khác nhau, rồi thử gạch từng cái một.
+Đông hơn? Không, khoa hai còn đông hơn. Đồ ăn? Giống nhau. Khoa hai cho nằm nghiêng khi sinh, anh cũng đổi sang nằm nghiêng. Vẫn chết. Anh xin linh mục đi đường khác, bỏ tiếng chuông. Vẫn chết.
+@ paper : doctor 26 stand c=dark ; "Khoa 1: bác sĩ, sinh viên y" 64 y35 s0.9 ; nurse 26 ; "Khoa 2: các bà đỡ" 64 y60 s0.9 +1
+Cuối cùng chỉ còn lại một điểm khác biệt. Ở khoa hai, người đỡ đẻ là các bà đỡ. Ở khoa một, là bác sĩ và sinh viên y khoa.
+Những người có học thức nhất lại làm chết nhiều người nhất. Anh không hiểu tại sao. Anh mất ngủ. Anh sụt cân.
+== Vết cắt nhỏ trên ngón tay | tense
+@ lab : doctor 30 stand c=dark ; doctor 48 shock ; 🔪 58 y50 s0.7 ; 🩸 64 y58 s0.7 +1
+Mùa xuân năm 1847, anh đi nghỉ vài hôm cho khuây khỏa. Khi trở về, anh nhận một tin dữ. Người bạn thân của anh, giáo sư Jakob Kolletschka, đã chết.
+Trong một buổi khám nghiệm tử thi, dao của một sinh viên lỡ quẹt vào ngón tay ông. Chỉ là một vết cắt nhỏ xíu.
+@ office : doctor 34 think c=dark ; 📄 62 y46 s1.8 ; "Giống hệt nhau" 62 y82 s1.0 c=red +1
+Semmelweis đọc bản mô tả cái chết của bạn mình. Sốt cao. Bụng đầy mủ. Các cơ quan viêm tấy. Anh đọc lại lần nữa, và tay anh lạnh toát.
+Anh đã đọc những dòng đó hàng trăm lần rồi. Đó chính là căn bệnh đang giết các bà mẹ. Nhưng bạn anh thì làm sao mà sinh con được?
+@ blue : 💀 16 y45 s1.2 ; arrow 24 45 38 45 ; ✋ 46 y45 s1.4 ; arrow 56 45 70 45 +1 ; 🤰 80 y45 s1.4 +1
+Vậy là thứ gì đó đã đi từ xác chết, qua con dao, vào máu của bạn anh. Rồi anh nhìn xuống đôi tay của chính mình.
+Mỗi sáng, bác sĩ và sinh viên khoa một xuống nhà xác, mổ tử thi để học. Rồi họ đi thẳng lên phòng sinh. Các bà đỡ ở khoa hai thì không bao giờ mổ xác.
+@ dark : doctor 40 shock c=dark ; ✋ 66 y48 s2.0 ; "Chính là chúng tôi" 50 y16 s1.1 +1
+Họ có rửa tay không? Có, qua loa bằng xà phòng. Tay vẫn còn nguyên mùi. Thời đó, mùi ấy còn được coi là niềm tự hào: ông bác sĩ này chăm chỉ lắm đây.
+Và Semmelweis hiểu ra. Không phải khí độc. Không phải các vì sao. Chính là chúng tôi. Tôi, mỗi ngày, bằng đôi tay này.
+== Chậu nước có mùi | epic
+@ hospital : doctor 26 point c=dark ; 🪣 50 y62 s1.4 ; "Clo" 50 y40 s1.0 ; student 70 think ; student 82 shrug
+Giữa tháng 5 năm 1847, anh đặt một chậu nước ngay trước cửa khoa. Trong đó pha vôi clo, cùng họ hàng với thuốc tẩy ngày nay. Anh chọn nó chỉ vì nó khử sạch được cái mùi kia.
+Quy định mới: ai vừa ở nhà xác lên, phải ngâm và chà tay ở đây, cho tới khi hết mùi. Không có ngoại lệ, kể cả giáo sư.
+@ paper : count 18 2 50 40 "% tử vong" s1.8 ; "Tháng 4 → Tháng 6" 50 y70 s1.1 +1
+Tháng 4, trước khi có cái chậu, hơn mười tám phần trăm số bà mẹ ở khoa một đã chết. Tháng 6, con số ấy là khoảng hai phần trăm.
+Tháng 7, còn hơn một phần trăm. Và năm sau, có hai tháng liền, không một bà mẹ nào chết vì sốt hậu sản. Không một ai.
+@ hospital : woman 24 happy ; 👶 34 y60 s0.6 ; woman 48 happy ; 👶 58 y60 s0.6 ; woman 72 happy ; 👶 82 y60 s0.6
+Không có thuốc mới. Không có máy móc gì. Chỉ là một chậu nước rẻ tiền có mùi khó chịu.
+Bạn nghĩ bây giờ cả nước Áo sẽ khiêng anh lên vai, tung hô chứ gì? Không đâu.
+== Mười hai chiếc giường | mystery
+@ hospital : woman 16 lie sick ; woman 44 lie ; woman 72 lie ; doctor 34 walk to60 c=dark ; "Giường 1... 12" 50 y16 s1.0
+Tới tháng 10 năm đó, có một chuyện suýt đánh gục anh. Sáng hôm ấy, bác sĩ đi khám một dãy mười hai sản phụ. Ở giường số một là một người bệnh ung thư, có vết loét chảy mủ.
+Khám xong giường một, họ chỉ rửa tay bằng xà phòng, vì nghĩ: bà ấy còn sống, đâu phải xác chết. Rồi họ khám tiếp mười một người còn lại.
+@ dark : 🕯️ 14 y45 s0.8 ; 🕯️ 24 y45 s0.8 ; 🕯️ 34 y45 s0.8 ; 🕯️ 44 y45 s0.8 ; 🕯️ 54 y45 s0.8 ; 🕯️ 64 y45 s0.8 ; 🕯️ 74 y45 s0.8 ; "Gần như tất cả" 50 y76 s1.1 +1
+Vài ngày sau, gần như toàn bộ mười một người mẹ khỏe mạnh ấy đều mất.
+Semmelweis choáng váng, và hiểu thêm một điều. Không chỉ xác chết mới nguy hiểm. Bất cứ thứ gì đang thối rữa, kể cả trên cơ thể người còn sống, cũng có thể truyền bệnh.
+@ hospital : doctor 30 point c=dark ; 🪣 52 y62 s1.2 ; student 74 think ; "Sau MỖI bệnh nhân" 50 y16 s1.1 c=red +1
+Từ hôm đó, luật của anh còn gắt hơn: phải rửa tay bằng nước clo sau mỗi một bệnh nhân, không chỉ khi vừa ở nhà xác lên. Dụng cụ cũng phải ngâm.
+Da tay ai cũng khô nứt, rát bỏng. Sinh viên than phiền, gọi anh là bạo chúa. Nhưng các con số lại đi xuống.
+== Vì sao không ai tin | tense
+@ hall : doctor 20 point angry ; doctor 36 laugh ; doctor 52 angry ; doctor 80 sad c=dark ; "Tay quý ông luôn sạch!" 36 y14 s0.9 +1
+Các bác sĩ lớn tuổi nổi giận. Anh ta đang nói rằng chính chúng tôi, những quý ông có học, đã giết bệnh nhân sao? Thật là xúc phạm.
+Một bác sĩ nổi tiếng ở Mỹ thời đó từng tuyên bố: bác sĩ là quý ông, mà tay của quý ông thì luôn luôn sạch.
+@ lab : doctor 26 shrug c=dark ; 🔬 54 y50 s1.4 ; "Cái gì truyền bệnh?" 60 y20 s1.0 ; "???" 78 y48 s1.6 +1
+Còn một vấn đề nữa. Khi người ta hỏi: vậy thì thứ gì trên tay gây bệnh? Anh không trả lời được. Anh chỉ gọi đó là những hạt nhỏ từ xác chết.
+Chưa ai biết vi khuẩn gây bệnh cả. Với họ, anh giống như một người nói rằng: cứ làm vậy đi, nó có tác dụng, tôi không biết vì sao.
+@ office : doctor 34 sit sad c=dark ; ✍️ 60 y45 s1.2 ; ❌ 60 y45 s1.2 ; "Tôi ghét viết lách" 34 y18 s0.9 +1
+Và anh tự làm hại mình theo cách rất con người. Bạn bè giục anh viết ra, công bố đi. Anh lần lữa. Anh nói anh ghét viết lách.
+Phải tới mười bốn năm sau, anh mới in sách. Trong thời gian đó, nhiều người nghe tin đồn méo mó về ý tưởng của anh, và phản đối một thứ mà anh chưa từng nói.
+@ hospital : doctor 30 angry c=dark ; doctor 66 point angry L ; 🪣 50 y64 s1.2 ; ❌ 50 y64 s1.2 +1
+Năm 1849, bệnh viện không gia hạn hợp đồng cho anh. Có cả chuyện chính trị: anh là người Hungary, mà Hungary vừa nổi dậy chống lại nước Áo.
+Anh ra đi. Người thay thế anh không mấy nghiêm khắc với cái chậu. Và tiếng chuông của linh mục lại vang lên trong hành lang.
+== Những người đã nói trước anh | sad
+@ office : doctor 26 write c=brown ; 📋 50 y46 s1.4 ; "Scotland, 1795" 26 y16 s0.9 ; "Chính tôi đã mang bệnh tới" 68 y24 s0.8 +1
+Thật ra, Semmelweis không phải người đầu tiên. Từ hơn năm mươi năm trước, một bác sĩ ở Scotland tên Alexander Gordon đã lập danh sách từng ca sốt hậu sản, ghi rõ ai là người đỡ đẻ.
+Ông nhận ra bệnh đi theo người đỡ đẻ, và dũng cảm viết: chính tôi cũng đã mang bệnh tới cho nhiều bà mẹ. Kết quả là dân trong vùng nổi giận, và ông phải bỏ đi.
+@ stage : doctor 30 point c=navy ; "Mỹ, 1843" 30 y16 s0.9 ; man 64 laugh ; man 78 angry
+Ở Mỹ, năm 1843, bác sĩ Oliver Wendell Holmes cũng nói điều tương tự: bác sĩ đang truyền bệnh này từ nhà này qua nhà khác. Ông bị các đồng nghiệp lớn tuổi chế giễu là nói lời trẻ con.
+Ba người, ở ba nơi, không hề quen biết nhau, cùng nhìn vào những con số và thấy cùng một sự thật. Cả ba đều được đáp lại bằng tiếng cười.
+== Trở về Budapest | calm
+@ hospital : doctor 34 point c=dark ; nurse 54 ; 🪣 70 y62 s1.2 ; "Budapest" 50 y14 s1.1
+Anh bỏ về quê, thành phố Pest, nay là một nửa của Budapest. Đột ngột tới mức không kịp chào bạn bè. Ở đó, anh nhận chăm sóc khoa sản của một bệnh viện nhỏ, không lương.
+Anh lại đặt chậu nước trước cửa. Và một lần nữa, bệnh gần như biến mất. Trong sáu năm, chưa tới một phần trăm bà mẹ tử vong ở đó.
+@ room : doctor 34 happy c=dark ; woman 50 happy ; 👶 62 y64 s0.6 ; 👶 70 y64 s0.6 ; 💒 84 y40 s1.0
+Anh lấy vợ, có con, có bệnh nhân riêng, được phong giáo sư. Lẽ ra câu chuyện có thể kết thúc ở đây, bình yên.
+Nhưng mỗi ngày, anh vẫn nhận được tin từ khắp châu Âu. Berlin. Praha. Paris. Ở đâu các bà mẹ cũng vẫn đang chết. Vì một thứ mà anh biết cách ngăn lại.
+@ office night : doctor 34 write angry c=dark ; ✉️ 60 y30 s0.9 float ; ✉️ 74 y40 s0.9 float ; "Đồ sát nhân!" 66 y64 s1.3 c=red +1
+Anh không chịu nổi nữa. Anh bắt đầu viết thư ngỏ gửi các giáo sư nổi tiếng, và gửi cả lên báo.
+Lời lẽ mỗi ngày một dữ dội. Thưa ngài giáo sư, nếu ngài tiếp tục dạy sinh viên như vậy, tôi tuyên bố trước Chúa và trước thế giới rằng ngài là kẻ sát nhân.
+@ street : doctor 40 point angry c=dark ; man 64 shock ; woman 76 shock ; "Hãy bắt bác sĩ rửa tay!" 40 y18 s0.9
+Có lần, anh chặn những cặp đôi trên phố, và dặn: nếu có con, nhớ bắt bác sĩ phải rửa tay bằng nước clo.
+Người ta tránh anh. Trong mắt cả thành phố, anh đã trở thành một ông già lẩm cẩm chỉ biết nói về một chuyện. Lúc ấy anh mới ngoài bốn mươi.
+== Mùa hè cuối cùng | sad
+@ room : doctor 34 sit crazy c=dark ; woman 58 cry ; 📄 74 y44 s1.2 ; "1865" 14 y14 s1.2
+Tới năm 1865, anh thay đổi hẳn. Quên trước quên sau, giận dữ thất thường, uống rượu nhiều. Tới giờ vẫn không ai biết chắc đó là bệnh gì. Có thể là một dạng sa sút trí tuệ sớm.
+Gia đình và bạn bè họp lại, và đi tới một quyết định đau lòng.
+@ hall : doctor 30 walk to44 c=dark ; doctor 20 walk to34 c=grey ; 🏥 78 y50 s2.0 ; "Đi xem viện mới nhé" 34 y16 s0.9 +1
+Một người bạn mời anh cùng đi Vienna, bảo là để tham quan một bệnh viện mới. Anh vui vẻ đi theo.
+Đó là một nhà thương điên. Khi anh nhận ra và muốn quay về, cửa đã đóng lại phía sau lưng.
+@ prison dim : doctor 45 lie sad c=dark ; "14 ngày" 50 y20 s1.4 +1
+Theo những tài liệu còn lại, anh bị nhân viên ở đó khống chế và đánh. Trên người anh có vết thương. Vết thương bị nhiễm trùng.
+Mười bốn ngày sau, ngày 13 tháng 8 năm 1865, Ignaz Semmelweis qua đời. Anh 47 tuổi. Người ta còn tranh cãi vết thương ấy từ đâu ra. Nhưng hồ sơ ghi anh chết vì nhiễm trùng máu. Gần như đúng căn bệnh mà anh đã dành cả đời để chống lại.
+@ grave raining : 🪦 50 y64 s1.4 ; 🪣 66 y74 s0.6 ; "Rất ít người đến" 50 y20 s1.0 +1
+Đám tang có rất ít người đến. Vài tạp chí y khoa đăng một mẩu tin ngắn. Hội bác sĩ Hungary có lệ đọc điếu văn cho mỗi thành viên qua đời.
+Riêng với anh, họ không đọc.
+== Muộn mất vài năm | epic
+@ lab : scientist 26 think c=dark ; 🔬 50 y50 s1.4 ; 🦠 74 y45 s1.6 bob ; "Pasteur" 26 y16 s1.0
+Và ngay trong những năm đó, ở Paris, một nhà hóa học tên Louis Pasteur đang chứng minh rằng không khí và mọi thứ quanh ta đầy những sinh vật nhỏ li ti.
+Ở Scotland, bác sĩ phẫu thuật Joseph Lister đọc được, và nghĩ: vậy phải giết chúng đi, trước khi chúng vào vết mổ.
+@ hospital : doctor 34 happy ; 🧴 54 y48 s1.2 ; man 74 sit happy ; "12 tháng 8, 1865" 50 y14 s1.0 +1
+Ngày 12 tháng 8 năm 1865, Lister lần đầu dùng chất khử trùng để cứu cái chân của một cậu bé. Cậu bé bình phục hoàn toàn. Kỷ nguyên phẫu thuật sạch bắt đầu.
+Bạn nhìn lại ngày tháng xem. Semmelweis mất ngày 13 tháng 8. Đúng một ngày sau đó.
+@ stage : scientist 30 point c=dark ; "o-o-o-o" 66 y40 s1.6 ; "liên cầu khuẩn" 66 y62 s0.9 +1
+Năm 1879, trong một cuộc họp ở Paris, có bác sĩ đang say sưa giải thích sốt hậu sản là do khí xấu. Pasteur, ngồi phía dưới, đứng dậy cắt ngang.
+Ông nói: không phải, chính các bác sĩ đã mang vi trùng từ người bệnh sang người khỏe. Rồi ông đi lên bảng, và vẽ hình con vi khuẩn. Đó là thứ mà Semmelweis cả đời không gọi được tên.
+@ city : 🏛️ 60 y48 s2.2 ; doctor 26 stand happy c=dark ; "Đại học Semmelweis" 60 y18 s1.0 +1
+Ngày nay, trường đại học y lớn nhất Hungary mang tên anh. Có tượng, có tem, có đồng tiền vàng in hình anh.
+Còn ở bệnh viện, câu đầu tiên người ta dạy sinh viên y trên toàn thế giới chính là câu mà anh đã bị đuổi việc vì nó.
+== Phản xạ Semmelweis | mystery
+@ yellow : 🧠 34 y46 s2.0 ; 🛡️ 68 y46 s1.8 ; "Phản xạ Semmelweis" 50 y84 s1.1 +1
+Có một khái niệm mang tên anh: phản xạ Semmelweis. Đó là khi người ta gạt phăng một bằng chứng mới, chỉ vì nó không hợp với điều họ vẫn tin.
+Nghe thì tưởng chuyện của mấy ông bác sĩ râu dài thời xưa. Nhưng hãy thử thành thật một chút.
+@ room : you 34 angry ; man 60 point c=green ; "Cậu làm sai rồi" 60 y18 s0.9
+Lần gần nhất có ai nói với bạn rằng: chính bạn là nguyên nhân của vấn đề, phản ứng đầu tiên của bạn là gì? Lắng nghe? Hay là giận?
+Các giáo sư đó không ngu, cũng không ác. Họ cả đời cứu người. Chính vì vậy mà họ không thể nghe nổi câu ấy.
+@ dark : doctor 30 sad c=dark ; ⚖️ 62 y42 s1.6 ; "Đúng" 46 y72 s1.0 ; "Khiến người ta tin" 78 y72 s0.8 +1
+Và Semmelweis cũng cho ta một bài học khác, buồn hơn. Đúng thôi thì chưa đủ. Anh có con số, nhưng anh không chịu giải thích. Rồi anh chọn cách mắng chửi.
+Sự thật cần có người nói nó ra một cách mà người khác có thể nghe được.
+== Hai mươi giây | calm
+@ kitchen : kid 34 happy ; 🚰 54 y52 s1.2 ; 🧼 68 y50 s1.0 ; "20 giây" 80 y25 s1.2 +1
+Hôm nay, bạn rửa tay trước bữa ăn mà không nghĩ gì. Hai mươi giây, một ít xà phòng. Theo Tổ chức Y tế Thế giới, rửa tay vẫn là một trong những cách rẻ nhất để cứu mạng người.
+Vậy mà ngay cả ngày nay, nhiều khảo sát cho thấy không phải lúc nào nhân viên y tế cũng rửa tay đủ. Cuộc chiến của anh vẫn chưa xong hẳn đâu.
+@ hospital clear : woman 34 happy ; 👶 46 y60 s0.7 ; nurse 64 happy ; 🪟 84 y40 s1.4
+Nhưng hãy nghĩ tới con số này: trong mấy tháng đầu ở khoa số một, chậu nước của anh đã cứu hàng trăm bà mẹ. Rồi hàng triệu người, khi thế giới cuối cùng cũng chịu nghe.
+Rất có thể trong số đó có bà của bà của bạn. Và nếu vậy, bạn có mặt ở đây là nhờ một người đã chết mà không biết là mình đúng.
+@ kitchen dusk : you 34 think ; 🚰 56 y52 s1.2 ; 🧼 70 y50 s1.0 ; doctor 86 happy c=dark
+Tối nay, trước khi ăn cơm, khi vặn vòi nước lên, bạn hãy dành cho anh một giây.
+Rồi rửa cho kỹ vào. Kẽ ngón tay nữa.

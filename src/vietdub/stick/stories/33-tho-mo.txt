@@ -1,0 +1,142 @@
+title: 33 người bị chôn sống ở độ sâu 700 mét, và tờ giấy chữ đỏ
+about: Chile, 2010: mười bảy ngày im lặng tuyệt đối, rồi mũi khoan kéo lên một mẩu giấy buộc bằng dây cao su.
+source: History: Chilean miners are rescued after 69 days | https://www.history.com/this-day-in-history/october-13/chilean-miners-are-rescued-after-69-days-underground
+source: Smithsonian: The Capsule That Saved the Chilean Miners | https://www.smithsonianmag.com/innovation/the-capsule-that-saved-the-chilean-miners-5620851/
+source: Maclean's: Miracle men | https://macleans.ca/news/world/miracle-men/
+source: Wikipedia: 2010 Copiapó mining accident | https://en.wikipedia.org/wiki/2010_Copiap%C3%B3_mining_accident
+tags: 33 thợ mỏ, Chile 2010, giải cứu, sinh tồn, chuyện có thật, nghị lực
+short: 13-18 | Hai muỗng cá ngừ / mỗi 48 tiếng | 33 người đàn ông chia nhau đồ ăn chỉ đủ cho vài ngày
+short: 33-40 | 7 chữ mực đỏ / làm cả nước khóc | Mũi khoan kéo lên một tờ giấy mà không ai dám tin
+short: 61-66 | Ống sắt 54 cm / 700 mét đi lên | Bạn có dám chui vào chiếc lồng này không?
+== Tiếng nổ trong lòng núi | tense
+@ desert : 🚛 60 y60 s1.8 ; man 24 walk hat=hardhat c=orange ; "Mỏ San José, Chile" 50 y14 s1.0
+Ngày 5 tháng 8 năm 2010, sa mạc Atacama, Chile. Nơi khô hạn bậc nhất thế giới. Bạn là thợ mỏ. Sáng nay bạn hôn vợ, đội mũ có đèn, và theo xe tải đi xuống lòng đất.
+Con đường hầm xoắn ốc như lò xo, dài mấy cây số. Càng xuống càng nóng. Mấy hôm nay, ngọn núi cứ kêu răng rắc. Ai cũng nghe thấy.
+@ cave shake : man 30 shock hat=hardhat c=orange ; man 44 shock hat=hardhat c=red ; 🪨 66 y30 s1.6 drop ; "Núi đang khóc" 40 y18 s1.0 +1
+Thợ mỏ có câu: khi núi kêu, là núi đang khóc. Sáng hôm đó, có người đã xin cho mọi người lên mặt đất. Người ta bảo cứ làm tiếp đi.
+Hai giờ chiều. Một tiếng nổ như cả trái đất gãy làm đôi. Không khí đập vào người bạn, hất bạn ngã nhào. Rồi bụi. Bụi dày tới mức sáu tiếng sau mới lắng xuống.
+@ dark : 🪨 50 y44 s3.6 ; man 14 shock hat=hardhat c=orange ; "700.000 tấn" 50 y86 s1.3 +1
+Khi nhìn thấy được, các bạn bò ngược lên theo đường hầm. Và gặp một bức tường. Không phải đá vụn. Mà là một khối đá nguyên, phẳng lì, to bằng cả một tòa nhà cao tầng, chắn ngang đường.
+Nó nặng khoảng bảy trăm nghìn tấn. Gấp đôi tòa nhà Empire State. Người trưởng ca nhìn nó, và im lặng rất lâu.
+@ cave dim : man 40 point hat=hardhat c=white ; man 16 stand hat=hardhat c=orange ; man 64 stand hat=hardhat c=red ; man 78 stand hat=hardhat ; "33 người" 50 y16 s1.3 +1
+Tên ông là Luis Urzúa. Ông đếm. Ba mươi mốt, ba mươi hai, ba mươi ba. Đủ cả ba mươi ba người, không ai chết. Đó là tin tốt.
+Tin xấu là phía trên đầu họ có bảy trăm mét đá. Bạn cứ hình dung hai tòa tháp Landmark 81 chồng lên nhau, chưa tới đỉnh.
+== Cái thang không có ở đó | mystery
+@ cave : man 24 crawl hat=hardhat c=orange ; line 60 10 60 74 s3 c=grey ; line 68 10 68 74 s3 c=grey ; line 60 40 68 40 s3 c=grey ; line 60 52 68 52 s3 c=grey ; line 60 64 68 64 s3 c=grey ; "Thang... dừng ở đây" 40 y16 s1.0 c=red +1
+Khoan đã. Vẫn còn một lối thoát. Mỏ nào cũng phải có ống thông gió, và trong ống phải có thang để leo lên khi có chuyện. Vài người lập tức chui vào, bám lấy những bậc thang mà trèo.
+Họ trèo trong bóng tối, đá rơi lộp bộp xuống mũ. Rồi tay với lên, và không còn bậc nào nữa. Cái thang chỉ làm được có một đoạn. Người ta đã hẹn sẽ làm nốt sau.
+@ cave dim : man 30 sit sad hat=hardhat c=orange ; man 46 sit sad hat=hardhat c=red ; 🚪 74 y54 s1.4 ; "2 ngày sau: sập nốt" 50 y16 s1.0 +1
+Hai ngày sau, đá sập tiếp, bịt luôn cả ống thông gió đó. Giờ thì không còn lối nào nữa. Chỉ còn hơn hai cây số đường hầm, một căn phòng nhỏ, và ba mươi ba người.
+Người trẻ nhất mới mười chín tuổi. Người già nhất sáu mươi ba, xuống mỏ từ hồi mười hai tuổi, và chỉ còn ít lâu nữa là về hưu. Có một người mới đi làm được đúng năm ngày.
+== Cái tủ đồ ăn | tense
+@ cave : 🚪 24 y56 s1.4 ; 🥫 46 y58 s0.9 ; 🥫 54 y58 s0.9 ; 🥛 66 y58 s0.9 ; 🍪 78 y58 s0.9 ; "Cho 2 ngày" 60 y26 s1.2 c=red +1
+Dưới đó có một phòng trú ẩn, rộng cỡ một căn phòng khách. Trong tủ có chừng hai chục hộp cá ngừ, vài hộp cá hồi, ít sữa, ít bánh quy.
+Người ta tính số đó đủ cho mười mấy người ăn trong hai ngày. Mà ở đây có ba mươi ba người.
+@ cave : "2 muỗng cá ngừ" 50 y20 s1.1 ; "1 ngụm sữa" 50 y38 s1.1 +1 ; "nửa cái bánh" 50 y56 s1.1 +1 ; "mỗi 48 giờ" 50 y76 s1.3 c=red +1
+Họ họp lại, và quyết định: từ giờ không ai được tự mở tủ. Mỗi người hai muỗng cá ngừ, một ngụm sữa, nửa cái bánh quy.
+Một ngày một lần. Rồi hai ngày một lần. Rồi ba ngày một lần. Và không ai được ăn trước khi cả ba mươi ba người đều đã có phần của mình.
+@ cave dim : man 30 lie hat=hardhat c=orange ; man 56 sit hat=hardhat c=red ; 💧 72 y56 s1.2 ; "Nước trong máy xúc" 60 y20 s0.9 +1
+Nước uống thì lấy ở đâu? Từ bình làm mát của mấy chiếc máy xúc. Nước có vị dầu nhớt, lềnh bềnh váng. Họ vẫn uống.
+Dưới đó nóng hơn ba mươi độ, ẩm như phòng tắm hơi. Mỗi người sụt trung bình gần chục ký. Họ ngủ trên đá ướt, trên bìa các tông.
+@ cave dim : man 30 pray kneel c=brown hat=hardhat ; man 46 kneel hat=hardhat c=orange ; man 60 kneel hat=hardhat c=red ; man 74 kneel hat=hardhat ; "12 giờ trưa" 50 y18 s1.0
+Cứ mười hai giờ trưa, họ cầu nguyện. Một người tên José Henríquez trở thành linh mục của cả nhóm. Sau đó là họp. Mọi việc đều đem ra bỏ phiếu, mỗi người một lá, trưởng ca cũng chỉ có một lá.
+Đèn trên mũ thì bật luân phiên, và họ bật đèn xe để giả làm ban ngày, tắt đi để giả làm ban đêm.
+== Mỗi người một nhiệm vụ | calm
+@ cave : man 18 write c=brown hat=hardhat ; man 34 stand c=red hat=hardhat ; man 50 point hat=hardhat ; man 66 hold c=green hat=hardhat hold=💊 ; "Nhà văn" 18 y22 s0.8 ; "Đội khoan" 42 y22 s0.8 +1 ; "Bác sĩ" 68 y22 s0.8 +1
+Ở một mình trong bóng tối, con người ta gục rất nhanh. Vì vậy ai cũng phải có việc. Víctor Segovia ghi nhật ký mỗi ngày. Nhóm khác đi lắng nghe tiếng đá, nhóm khác nữa lo dọn dẹp.
+Yonni Barrios từng học lỏm cách tiêm thuốc cho mẹ hồi còn nhỏ, nên bỗng nhiên trở thành bác sĩ của ba mươi ba người.
+@ cave : man 40 happy up hat=hardhat c=orange ; man 16 sit hat=hardhat c=red ; man 70 sit hat=hardhat ; man 84 sit hat=hardhat c=green ; "Super Mario" 40 y16 s1.1 +1
+Còn có một người đóng vai trò không ai phân công: chọc cười. Mario Sepúlveda kể chuyện, diễn kịch, bắt chước giọng mọi người. Về sau báo chí gọi anh là Super Mario.
+Có hôm chính anh cũng quay mặt vào vách mà khóc. Rồi anh lau mặt, quay lại, và kể tiếp câu chuyện dở dang.
+== Trên mặt đất | sad
+@ desert dusk : woman 24 cry ; woman 38 point angry c=purple ; 🏕️ 60 y60 s1.4 ; 🚩 78 y56 s1.0 ; 🚩 86 y56 s1.0 ; "Trại Hy Vọng" 50 y16 s1.2 +1
+Trên kia, các gia đình kéo tới. Vợ, mẹ, con, anh chị em. Họ dựng lều ngay giữa sa mạc, cắm ba mươi ba lá cờ, và nhất định không chịu về.
+Họ gọi nơi đó là Trại Hy Vọng. Ban ngày cháy da, ban đêm lạnh cóng. Một người chị tên María Segovia được mọi người gọi là bà thị trưởng, vì bà quát được cả ông bộ trưởng.
+@ desert : man 26 think c=white hat=none ; 🗺️ 50 y48 s1.4 ; ❌ 50 y48 s1.0 +1 ; "Bản đồ sai" 74 y30 s1.1 +1
+Người ta quyết định khoan những cái lỗ nhỏ, chỉ rộng cỡ quả bưởi, để dò tìm. Giống như bịt mắt, đứng trên nóc tòa nhà bảy trăm mét, rồi thả một cây kim xuống trúng cái ly.
+Và tấm bản đồ của khu mỏ thì bị sai. Mũi khoan lệch đi, trúng đá cứng, lệch tiếp. Ngày thứ bảy. Ngày thứ mười.
+@ cave dim : man 26 shock hat=hardhat c=orange ; man 42 up hat=hardhat c=red ; "rrrrrr..." 66 y24 s1.2 ; "rồi im bặt" 66 y50 s1.0 +1
+Dưới hầm, họ nghe được. Tiếng mũi khoan rì rì, lúc gần lúc xa. Có một mũi tới sát lắm rồi, ngay cạnh vách. Họ reo lên. Rồi tiếng khoan đi qua, xuống sâu hơn, và tắt hẳn.
+Có người bắt đầu viết thư từ biệt cho vợ con. Có người đùa rằng nếu chết, ai sẽ bị ăn trước. Họ cười, rồi sau đó không ai cười nữa.
+@ grey : "Tủ đồ ăn" 30 y22 s1.0 ; 🥫 30 y48 s1.6 ; "1 hộp" 30 y78 s1.0 +1 ; "Khả năng sống" 72 y22 s1.0 ; "2 %" 72 y50 s2.0 c=red +1
+Tới ngày thứ mười sáu, tủ đồ ăn gần như trống rỗng. Muỗng cá cuối cùng cũng đã chia xong.
+Trên mặt đất, có quan chức đã nói với báo chí rằng khả năng còn ai sống sót chỉ khoảng hai phần trăm. Người ta bàn nhau có nên dựng một cây thánh giá trên núi hay không.
+== Tờ giấy | epic
+@ cave shake : 🔩 50 y26 s1.6 drop ; man 20 shock hat=hardhat c=orange ; man 76 shock hat=hardhat c=red ; "Ngày thứ 17" 50 y82 s1.1
+Sáu giờ sáng ngày 22 tháng 8. Trần hầm nứt ra. Một mũi khoan chui xuống, ngay trên con dốc, cách phòng trú ẩn mấy chục mét.
+Họ lấy cờ lê gõ như điên vào ống thép, xịt sơn đỏ lên mũi khoan, rồi buộc vào đó những mẩu giấy.
+@ desert : man 26 shock c=white hat=hardhat ; line 50 10 50 74 s4 c=grey ; man 72 shock c=orange hat=hardhat ; "tong... tong... tong" 50 y84 s1.0 +1
+Trên mặt đất, người thợ khoan áp tai vào ống. Tiếng gõ. Đều đặn. Đá thì không biết gõ đều như vậy.
+Phải mất nhiều giờ mới kéo hết ống lên, tay ai cũng run. Đầu mũi khoan có sơn đỏ, và một cái túi ni lông buộc bằng dây cao su.
+@ white : "ESTAMOS BIEN EN EL REFUGIO" 50 y34 s1.1 c=red ; "LOS 33" 50 y54 s1.6 c=red ; "Chúng tôi ổn trong hầm trú, cả 33" 50 y80 s0.9 +1
+Trong đó là một mẩu giấy, viết bằng mực đỏ, chữ in hoa. Estamos bien en el refugio, los treinta y tres.
+Nghĩa là: chúng tôi vẫn ổn trong hầm trú ẩn, cả ba mươi ba người.
+@ desert : man 40 up happy c=dark ; 📄 54 y30 s1.0 ; woman 16 cry ; woman 28 cry c=purple ; man 74 up happy ; man 86 up happy c=green
+Tổng thống Chile cầm mẩu giấy giơ lên trước các gia đình. Người ta quỳ xuống, gào khóc. Ở thủ đô, xe cộ bấm còi, người lạ ôm lấy người lạ.
+Cả nước hát quốc ca. Chỉ vì một mẩu giấy nhỏ hơn lòng bàn tay.
+== Cuộc sống qua một cái ống | happy
+@ paper : line 50 10 50 74 s14 c=grey ; "8 cm" 66 y24 s1.1 ; 🍲 24 y36 s0.9 ; ✉️ 24 y58 s0.9 ; 👕 78 y50 s0.9 ; 💊 78 y70 s0.8 ; "Bồ câu" 50 y88 s1.0 +1
+Nhưng tìm thấy không có nghĩa là cứu được. Cái lỗ chỉ rộng hơn tám phân. Người ta đưa đồ xuống qua đó, trong những ống nhựa dài mà họ gọi là bồ câu.
+Đầu tiên là nước đường và thuốc, từng chút một, vì người đói lâu mà ăn no ngay có thể chết. Rồi tới súp, áo quần, thư từ, cả kinh thánh nhỏ xíu và bộ bài.
+@ cave : man 26 think hat=hardhat c=orange ; 📞 46 y52 s1.0 ; "Tới Giáng sinh" 60 y20 s1.1 c=red +1 ; man 78 shock hat=hardhat c=red
+Người ta đắn đo mãi mới dám nói thật với họ: để khoan một cái lỗ đủ lớn cho người chui lọt, có thể phải mất tới bốn tháng. Tức là tới Giáng sinh.
+Mà lúc đó mới là tháng 8. Đầu dây bên kia im lặng. Rồi một giọng trả lời: được thôi. Miễn là đừng bỏ rơi chúng tôi.
+@ lab : scientist 24 point ; 🚀 50 y44 s1.4 ; "NASA" 50 y18 s1.2 ; 😴 72 y40 s1.0 +1 ; 🏃 84 y40 s1.0 +1
+Chile nhờ tới NASA, nơi có nhiều kinh nghiệm nhất về chuyện giữ cho một nhóm người bị nhốt lâu ngày không phát điên.
+Lời khuyên của họ: giữ ngày ra ngày, đêm ra đêm. Giao cho mỗi người một việc. Bắt tập thể dục, vì tới lúc ra, eo phải nhỏ hơn chín mươi phân mới chui lọt.
+@ cave : man 24 happy hat=hardhat c=red ; 📺 48 y46 s1.4 ; ⚽ 48 y46 s0.6 ; man 74 happy hat=hardhat ; 💌 74 y24 s0.8 +1
+Họ xem bóng đá qua một sợi cáp quang. Edison Peña, một người trong nhóm, chạy bộ mỗi ngày gần mười cây số trong đường hầm tối om, chân đi ủng cắt cụt.
+Ariel Ticona thì được xem con gái mới chào đời qua video. Vợ chồng anh định đặt tên khác, nhưng rồi quyết định gọi cô bé là Esperanza. Nghĩa là Hy Vọng.
+@ cave dim : man 24 angry hat=hardhat c=orange ; man 40 angry L hat=hardhat c=red ; man 70 sit sad hat=hardhat ; "Không phải lúc nào cũng đẹp" 50 y18 s0.9 +1
+Đừng nghĩ dưới đó lúc nào cũng cảm động như phim. Có những trận cãi nhau. Có người nấm mọc đầy da. Có người mơ thấy đá rơi và hét lên giữa đêm, làm cả hầm choàng dậy.
+Càng gần tới ngày được cứu, họ lại càng căng thẳng. Vì giờ họ có thứ để mất.
+== Ba mũi khoan chạy đua | epic
+@ desert : 🏗️ 24 y54 s1.6 ; 🏗️ 50 y54 s1.6 ; 🏗️ 76 y54 s1.6 ; "A" 24 y18 s1.4 ; "B" 50 y18 s1.4 ; "C" 76 y18 s1.4
+Người ta không đặt cược vào một cách. Họ khoan ba cái lỗ cùng một lúc, bằng ba loại máy khác nhau, và gọi là kế hoạch A, B và C.
+A thì chắc nhưng chậm. C là giàn khoan dầu khổng lồ, nhanh nhưng khó nhắm. Còn B là ý tưởng của một nhóm nhỏ: lấy luôn cái lỗ có sẵn, rồi khoét rộng dần ra.
+@ cave : 🔩 50 y30 s1.8 shake ; "Gãy!" 72 y30 s1.2 c=red ; man 22 shock hat=hardhat c=orange ; "Nhện sắt" 72 y60 s1.0 +1
+Giữa chừng, mũi khoan B đâm trúng những thanh sắt gia cố của hầm cũ, và gãy. Mảnh kim loại kẹt cứng ở độ sâu gần ba trăm mét.
+Người ta chế ra một thứ gọi là con nhện: một ống sắt có răng, thả xuống, ép mạnh cho răng cụp lại, cắp lấy mảnh gãy. Mất mấy ngày. Được.
+@ desert dawn : man 24 up happy hat=hardhat c=orange ; man 38 up happy hat=hardhat c=white ; 🏗️ 66 y52 s2.0 ; "9 / 10 : xuyên thủng!" 50 y14 s1.0 ; "sớm hơn 2 tháng" 66 y84 s0.9 +1
+Ngày 9 tháng 10, lúc tám giờ sáng, mũi khoan B chọc thủng trần hầm. Người điều khiển nó là Jeff Hart, một thợ khoan nước người Mỹ, vừa bay từ Afghanistan sang.
+Cả Trại Hy Vọng rung chuông. Không phải Giáng sinh. Là bây giờ, giữa tháng 10.
+== Tranh nhau đi sau cùng | calm
+@ cave : man 20 point hat=hardhat c=orange ; man 36 point L hat=hardhat c=red ; man 60 shrug hat=hardhat ; man 76 shrug hat=hardhat c=green ; "Cậu lên trước đi!" 28 y18 s1.0 ; "Không, cậu trước!" 66 y30 s1.0 +1
+Còn một chuyện phải bàn: ai lên trước? Theo bộ trưởng y tế Chile kể lại, đã có tranh cãi thật. Nhưng không phải là tranh nhau lên trước. Mà là tranh nhau được lên sau cùng.
+Cuối cùng các bác sĩ quyết định. Vài người khỏe và khéo nhất đi đầu, để nếu lồng bị kẹt thì còn biết xoay xở. Rồi tới người già và người bệnh. Sau cùng là những người vững tinh thần nhất.
+@ lab : 🕶️ 26 y44 s1.6 ; 👕 50 y44 s1.6 ; 🥤 74 y44 s1.4 ; "Kính râm" 24 y72 s0.8 ; "Áo mới" 50 y72 s0.8 +1 ; "Chống buồn nôn" 76 y72 s0.8 +1
+Người ta gửi xuống cho mỗi người một cặp kính râm đặc biệt, vì sau hơn hai tháng trong bóng tối, ánh sáng bình thường cũng có thể làm hỏng mắt.
+Mỗi người được may một bộ đồ vừa khít, có tên trên ngực. Sáu tiếng trước khi lên, họ chỉ được uống một loại nước ngọt do NASA pha, để khỏi nôn khi cái lồng xoay tròn trên đường đi.
+== Phượng Hoàng | tense
+@ paper : line 38 14 38 78 s6 c=red ; line 54 14 54 78 s6 c=blue ; line 38 14 54 14 s6 c=grey ; line 38 78 54 78 s6 c=grey ; man 46 stand hat=hardhat c=green ; "54 cm" 72 y34 s1.4 ; "FÉNIX" 72 y58 s1.3 +1
+Chiếc lồng được sơn màu cờ Chile, rộng năm mươi bốn phân. Bạn thử khoanh hai tay trước ngực xem, chỉ vừa đúng như thế. Bên trong có bình oxy, có tai nghe.
+Người ta đặt tên nó là Phượng Hoàng, loài chim sống lại từ đống tro tàn.
+@ dark : line 50 0 50 90 s16 c=brown ; man 50 stand hat=hardhat c=orange ; arrow 66 30 66 78 c=red ; "Người đầu tiên đi XUỐNG" 50 y12 s0.9 +1
+Trước khi có ai được lên, phải có người dám đi xuống. Đêm 12 tháng 10, một nhân viên cứu hộ tên Manuel González bước vào lồng. Bảy trăm mét, một mình, trong bóng tối.
+Mười bảy phút sau, cửa lồng mở ra. Ba mươi ba người đàn ông cởi trần đứng nhìn anh như nhìn thấy người ngoài hành tinh. Rồi họ ôm chầm lấy anh.
+@ desert night : man 40 up happy hat=hardhat c=green ; kid 58 run cry L c=red ; "0 giờ 11 phút" 50 y14 s1.1 ; 🎉 80 y36 s1.0 +1
+Quá nửa đêm, mười một phút. Người đầu tiên bước ra là Florencio Ávalos. Cậu con trai bảy tuổi của anh khóc òa, lao vào lòng bố.
+Người thứ hai, Mario Sepúlveda, chui ra với một túi đầy đá, và đem tặng cho tổng thống. Quà lưu niệm đấy ạ.Cả thế giới cười và khóc cùng một lúc.
+@ city night : 📺 30 y44 s1.6 ; 📺 52 y44 s1.6 ; 📺 74 y44 s1.6 ; "1 tỷ người xem" 50 y82 s1.2 +1
+Từng người một, cứ khoảng bốn mươi phút một chuyến. Người ta ước tính có khoảng một tỷ người trên khắp thế giới đã xem trực tiếp.
+Hai mươi hai tiếng rưỡi. Ba mươi ba lần cái bánh xe quay. Ba mươi ba lần cánh cửa mở ra.
+@ desert night stars : man 40 stand happy hat=hardhat c=white ; man 62 stand happy c=dark ; "Tôi bàn giao ca làm việc" 46 y18 s1.0 +1
+Người cuối cùng là Luis Urzúa, trưởng ca. Ông đã nói từ ngày đầu tiên: tôi sẽ lên sau cùng.
+Bước ra khỏi lồng, ông bắt tay tổng thống và nói: thưa ngài, tôi xin bàn giao lại ca làm việc của tôi. Ca làm việc bình thường dài mười hai tiếng. Ca của ông dài sáu mươi chín ngày.
+== Lời hứa với một cuốn sách | calm
+@ room : man 22 sit c=orange ; man 38 sit c=red ; man 54 sit c=green ; 📖 78 y46 s1.4 ; "Một câu chuyện, chia đều 33" 50 y16 s0.9 +1
+Ngay từ khi còn ở dưới hầm, họ đã ký với nhau một lời hứa: không ai được bán riêng câu chuyện của mười bảy ngày đầu tiên. Đó là câu chuyện chung, và nếu có tiền thì chia đều.
+Nhà văn Héctor Tobar được chọn để viết lại. Sau đó Hollywood làm thành phim, và người đóng vai Super Mario là Antonio Banderas. Còn tờ giấy chữ đỏ thì nay nằm trong viện bảo tàng.
+== Sau khi máy quay tắt | sad
+@ stage : man 34 stand sad c=orange ; 📷 56 y40 s1.0 ; 📷 70 y34 s1.0 ; 📷 82 y42 s1.0 ; "Rồi ai cũng quên" 34 y18 s1.0 +1
+Họ được mời đi khắp nơi. Đi công viên Disney, đi Hy Lạp, và Edison Peña thì đi chạy marathon ở New York thật, với cái đầu gối đau, về đích sau gần sáu tiếng. Rồi máy quay tắt dần.
+Nhiều người gặp ác mộng, mất việc, nghiện rượu. Không ai muốn thuê một người thợ mỏ nổi tiếng. Có người nói: tôi đã ra khỏi hầm, nhưng cái hầm thì chưa ra khỏi tôi.
+@ court : police 26 stand ; judge 50 shrug ; man 76 sad c=orange ; "Không ai có tội?" 50 y16 s1.0 +1
+Công ty mỏ từng bị phạt nhiều lần vì mất an toàn. Lối thoát hiểm phải có thang, nhưng thang thì chưa làm xong. Vậy mà sau ba năm điều tra, không ai bị truy tố.
+Nhiều người trong số họ nói đó là điều đau nhất. Đau hơn cả sáu mươi chín ngày kia.
+@ cave dawn : man 20 stand c=orange hat=hardhat ; man 32 stand c=red hat=hardhat ; man 44 stand hat=hardhat ; man 56 stand c=green hat=hardhat ; man 68 stand c=purple hat=hardhat ; "Không ai ăn trước" 50 y16 s1.1 +1
+Nhưng hãy quay lại cái đêm thứ ba, khi chưa ai biết có ai đang tìm mình hay không. Ba mươi ba người đói lả, đứng quanh một hộp cá ngừ.
+Hai muỗng cho mỗi người. Và không ai ăn, cho tới khi người cuối cùng cầm phần của mình trên tay.
+@ desert dawn : you 30 think ; 🥫 54 y60 s1.2 ; ☀️ 76 y34 s1.4 ; "Chúng tôi ổn. Cả 33." 50 y14 s1.0 +1
+Trên mẩu giấy đó, họ đã có thể viết rất nhiều thứ. Cứu với. Chúng tôi đói. Nhanh lên.
+Nhưng họ lại viết: chúng tôi ổn. Cả ba mươi ba. Có lẽ đó chính là lý do vì sao họ ổn.

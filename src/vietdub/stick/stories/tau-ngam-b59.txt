@@ -1,0 +1,143 @@
+title: Người đàn ông nói "không" và cứu cả thế giới khỏi chiến tranh hạt nhân
+about: Tháng 10 năm 1962, dưới đáy biển gần Cuba, ba sĩ quan phải quyết định có phóng ngư lôi hạt nhân hay không.
+source: National Security Archive: The Submarines of October | https://nsarchive.gwu.edu/node/4005
+source: National Geographic: You (and almost everyone you know) owe your life to this man | https://www.nationalgeographic.com/culture/article/you-and-almost-everyone-you-know-owe-your-life-to-this-man
+source: History Hit: Vasili Arkhipov | https://www.historyhit.com/vasili-arkhipov-the-soviet-officer-who-averted-nuclear-war/
+source: Wikipedia: Soviet submarine B-59 | https://en.wikipedia.org/wiki/Soviet_submarine_B-59
+tags: Arkhipov, khủng hoảng Cuba, tàu ngầm, chiến tranh lạnh, hạt nhân, lịch sử
+short: 27-32 | 50 độ C / và bom nổ quanh tàu | Bạn chịu được bao lâu trong chiếc hộp sắt này?
+short: 33-38 | Hai người gật / một người lắc | Một chữ "không" và cả thế giới vẫn còn đây
+short: 59-64 | Con tàu trước đó / đã giết chết bạn anh | Vì sao chỉ mình ông ấy giữ được bình tĩnh?
+== Ba cái gật đầu | mystery
+@ abyss : %submarine 50 y46 s3.0 float ; "27 / 10 / 1962" 50 y14 s1.1 ; "Biển Sargasso" 50 y80 s1.0 +1
+Dưới biển sâu, gần Cuba, có một chiếc tàu ngầm Liên Xô. Bên trong là gần tám mươi người đàn ông, chỉ mặc quần đùi, mồ hôi chảy thành dòng.
+Phía trên họ là cả một hạm đội Mỹ. Và những tiếng nổ. Mỗi lúc một gần.
+@ dark : 🚀 50 y44 s2.4 r45 ; ☢️ 50 y44 s1.0 ; "Người Mỹ không biết" 50 y82 s1.0 c=red +1
+Người Mỹ đang cố ép con tàu nổi lên. Nhưng có một chuyện mà họ không hề biết. Trong ống phóng của nó có một quả ngư lôi rất đặc biệt.
+Nó mang đầu đạn hạt nhân, sức nổ gần bằng quả bom đã rơi xuống Hiroshima.
+@ bunker : captain 26 angry point c=navy ; officer 50 angry c=dark ; officer 74 think c=navy ; "PHÓNG!" 24 y18 s1.0 c=red ; "PHÓNG!" 52 y18 s1.0 c=red ; "..." 74 y18 s1.4 +1
+Để phóng nó, cần các sĩ quan cao nhất trên tàu cùng đồng ý. Người thứ nhất nói: phóng. Người thứ hai nói: phóng.
+Tất cả quay sang nhìn người thứ ba. Mạng sống của bạn, của bố mẹ bạn, của ông bà bạn, phụ thuộc vào câu trả lời của ông ấy.
+== Hai đứa trẻ cầm diêm | tense
+@ map : "MỸ" 26 y26 s1.4 c=blue ; "LIÊN XÔ" 66 y24 s1.4 c=red ; ☢️ 26 y44 s1.0 ; ☢️ 66 y42 s1.0 ; "Cuba" 34 y66 s1.0 +1
+Lùi lại một chút. Năm 1962, Mỹ và Liên Xô có trong tay hàng chục nghìn quả bom hạt nhân, và ghét nhau đến tận xương. Giống như hai đứa trẻ đứng trong căn phòng ngập xăng, mỗi đứa cầm một que diêm.
+Liên Xô lén chở tên lửa hạt nhân sang Cuba, chỉ cách nước Mỹ chừng một trăm năm mươi cây số. Vì trước đó Mỹ cũng đã đặt tên lửa ở Thổ Nhĩ Kỳ, ngay sát nách Liên Xô.
+@ office : man 30 point c=dark ; 📸 54 y44 s1.4 ; 🚀 74 y46 s1.0 ; "Bay từ Cuba: 13 phút" 60 y16 s1.0 c=red +1
+Ngày 14 tháng 10, máy bay do thám Mỹ chụp được ảnh. Tổng thống Kennedy nhìn tấm ảnh, và hiểu rằng những tên lửa đó có thể rơi xuống Washington trong vòng chưa đầy một khắc đồng hồ.
+Các tướng lĩnh muốn ném bom ngay lập tức. Kennedy chọn cách khác: cho tàu chiến vây quanh hòn đảo. Không ai được vào.
+@ room night : woman 24 scared ; kid 38 scared ; 📺 62 y50 s1.6 ; 🥫 82 y62 s1.0 +1 ; "Mẹ ơi, mai có đi học không?" 40 y16 s0.9 +1
+Cả thế giới nín thở suốt mười ba ngày. Người Mỹ vét sạch siêu thị, đào hầm trong vườn. Trường học dạy trẻ con chui xuống gầm bàn.
+Có người kể rằng tối thứ bảy hôm đó, họ nhìn hoàng hôn, và tự hỏi liệu mình có còn được thấy thêm một cái nữa hay không.
+== Chuyến đi của bốn con tàu | mystery
+@ harbor night snowing : %submarine 60 y62 s1.8 ; sailor 20 walk ; sailor 32 walk ; sailor 44 walk ; "Đi đâu vậy?" 30 y20 s1.0 +1
+Ngày 1 tháng 10, bốn chiếc tàu ngầm rời căn cứ ở vùng Bắc Cực, trong đêm tối. Thủy thủ được phát áo ấm. Không ai nói cho họ biết là đi đâu.
+Ngay cả thuyền trưởng cũng chỉ được mở phong bì khi đã ra tới biển. Trong đó ghi: Cuba.
+@ bunker : 🚀 34 y56 s1.8 r90 ; officer 62 guard c=navy ; "Đầu đạn sơn màu tím" 50 y18 s1.0 +1
+Mỗi tàu chở hai mươi hai quả ngư lôi. Hai mươi mốt quả bình thường. Quả còn lại có đầu sơn màu tím, và một sĩ quan riêng, ngày đêm ngủ ngay bên cạnh.
+Các thuyền trưởng hỏi: khi nào thì được dùng nó? Câu trả lời của cấp trên rất mơ hồ. Có người còn nhớ một vị đô đốc nói: nếu chúng đánh vào mặt trái các anh, đừng để chúng đánh nốt mặt phải.
+@ sea storm : %submarine 50 y60 s1.8 shake ; 🌊 24 y66 s1.6 ; 🌊 78 y66 s1.6
+Tàu chạy bằng dầu và ắc quy, chế tạo cho vùng biển Bắc Cực lạnh giá. Mỗi ngày nó phải nổi lên một lần để lấy không khí và sạc điện.
+Nhưng khi tới vùng biển ấm Caribe, ở trên kia, đâu đâu cũng là tàu và máy bay Mỹ. Cứ ló đầu lên là bị thấy. Vậy là họ phải lặn, lặn mãi.
+== Trò mèo vờn chuột | tense
+@ sea : 🚢 16 y54 s1.2 ; 🚢 38 y54 s1.2 ; 🚢 60 y54 s1.2 ; ✈️ 70 y20 s1.0 to90 ; %submarine 82 y82 s1.0 ; "Vòng vây" 40 y16 s1.1 +1
+Phía trên, hải quân Mỹ giăng ra một cái lưới khổng lồ: gần hai trăm tàu chiến, máy bay tuần tra ngày đêm, và những chiếc máy nghe đặt dọc đáy biển có thể nghe được cả tiếng chân vịt.
+Lính Mỹ coi đây là cuộc tập dượt hay nhất đời mình. Họ đã luyện săn tàu ngầm nhiều năm, giờ mới được săn thật. Có tàu còn treo giải một thùng rượu cho ai ép được con tàu Liên Xô nổi lên trước.
+Họ cứ nghĩ những con tàu kia chỉ có ngư lôi thường. Nếu biết sự thật, chắc chẳng ai dám lại gần.
+@ deep : %submarine 40 y50 s2.2 ; "ping" 66 y30 s1.0 ; "ping" 76 y44 s1.2 +1 ; "ping" 66 y60 s1.4 +2
+Trong tàu, thủy thủ nghe được tiếng dò tìm của họ. Một tiếng ping, trong trẻo, như ai gõ vào ly thủy tinh.
+Ping. Rồi im lặng. Ping. Mỗi lần nghe thấy, là biết họ đã tìm ra mình. Có những người lính về già vẫn giật mình khi nghe tiếng chuông gió.
+Từng chiếc một, ba trong bốn con tàu bị ép phải nổi lên trong những ngày đó. B-59 là chiếc bị vây chặt nhất.
+@ bunker dim hot : sailor 24 write hot ; ✉️ 46 y54 s1.0 ; sailor 66 sit sad hot ; sailor 80 lie hot ; "Gửi mẹ..." 24 y20 s1.0 +1
+Một người lính trên một trong bốn con tàu đó ghi lại trong nhật ký, đại ý: một nửa số người đang nằm trần truồng, mồ hôi chảy ròng. Không ai còn muốn ăn. Ai cũng chỉ thèm nước.
+Người ta mơ thấy tuyết ở quê nhà. Có người viết thư cho mẹ, biết rằng sẽ không gửi được.
+== Trong chiếc hộp sắt | tense
+@ bunker hot : sailor 20 sit hot ; sailor 36 lie hot ; sailor 62 sit hot ; count 30 50 80 24 "độ C" s1.4
+Hệ thống làm mát hỏng. Con tàu vốn được làm ra để giữ nhiệt. Nhiệt độ bên trong tăng lên bốn mươi, rồi gần năm mươi độ. Trong phòng máy còn hơn thế nữa.
+Nước ngọt chỉ còn mỗi người một ly. Da ai cũng nổi mẩn đỏ. Họ ngất đi, người nọ ngã đè lên người kia như những quân đô mi nô.
+@ bunker dim : officer 30 sit hot c=navy ; "CO2" 60 y30 s1.6 c=red ; 🪫 78 y56 s1.2 +1
+Không khí đặc quánh, đầy khí cacbonic. Nhức đầu, choáng váng. Bình điện thì sắp cạn, đèn lờ mờ.
+Và suốt nhiều ngày, họ không liên lạc được với Moskva. Không ai biết trên kia đang có hòa bình hay đã nổ ra chiến tranh.
+@ deep shake : %submarine 50 y54 s2.2 shake ; 💥 24 y34 s1.2 ; 💥 76 y30 s1.2 ; 💥 50 y20 s1.0 +1
+Rồi những tiếng nổ bắt đầu. Bên trái. Bên phải. Ngay trên nóc. Một sĩ quan tình báo trên tàu kể lại: giống như bạn ngồi trong một cái thùng phuy, và có người cầm búa tạ đập liên tục từ bên ngoài.
+Đó là bom nhỏ của Mỹ, chỉ để báo hiệu: hãy nổi lên đi.Người Mỹ có gửi thông báo về cách báo hiệu này cho Moskva. Nhưng con tàu chưa bao giờ nhận được.
+== Khoảnh khắc | epic
+@ bunker shake : captain 30 angry up c=navy ; "Có khi trên đó chiến tranh rồi!" 50 y14 s0.9 ; officer 70 shock c=dark
+Thuyền trưởng là Valentin Savitsky. Ông đã thức nhiều đêm liền, kiệt sức, và rồi ông nổ tung. Theo lời kể của người sĩ quan tình báo, ông hét lên: có khi trên đó chiến tranh đã nổ ra rồi, còn chúng ta thì nằm đây lộn nhào!
+Chúng ta sẽ chết, nhưng sẽ nhấn chìm hết bọn chúng! Chúng ta sẽ không làm nhục hải quân!
+@ bunker : captain 24 point c=navy angry ; officer 46 stand c=dark ; 🚀 74 y54 s1.6 r90 ; ☢️ 74 y40 s0.8 ; "Nạp ngư lôi tím" 40 y16 s1.0 c=red +1
+Ông ra lệnh chuẩn bị quả ngư lôi đặc biệt. Chính trị viên trên tàu đồng ý.
+Trên một con tàu bình thường, vậy là đủ. Hai chữ ký, hai chiếc chìa khóa. Nhưng chiếc tàu này thì khác. Trên tàu còn có thêm một người nữa.
+@ bunker : officer 50 stand c=navy ; captain 20 angry c=navy ; officer 82 angry L c=dark ; "Không." 50 y20 s2.0 +1
+Tên ông là Vasili Arkhipov, 36 tuổi, tham mưu trưởng của cả đội tàu, cấp bậc ngang với thuyền trưởng. Ông tình cờ đi nhờ trên đúng con tàu này.
+Và ông nói: không.
+@ bunker : officer 40 point c=navy ; captain 66 think c=navy ; "Họ thả bom LỆCH" 40 y16 s0.9 ; "tức là họ đang gọi mình" 60 y30 s0.9 +1
+Ông không hét. Ông phân tích, từng chút một. Bom nổ hết bên trái lại sang bên phải, mà chưa quả nào trúng. Người Mỹ đâu có kém tới như vậy. Họ không định giết ta. Họ đang gọi ta.
+Nếu chiến tranh thật sự đã nổ ra, thì họ đánh trúng ta từ lâu rồi. Hãy nổi lên, và hỏi Moskva đã.
+@ dark : ⏳ 50 y46 s2.4
+Không ai biết chính xác cuộc nói chuyện đó kéo dài bao lâu. Chỉ biết rằng cuối cùng, thuyền trưởng Savitsky hít một hơi, và bình tĩnh trở lại.
+Ông ra lệnh: chuẩn bị nổi lên.
+== Ngày thứ bảy đen tối | tense
+@ paper : "27 / 10 / 1962" 50 y14 s1.2 ; ✈️ 22 y44 s1.2 ; "Cuba: máy bay Mỹ bị bắn rơi" 60 y40 s0.8 ; ✈️ 22 y70 s1.2 ; "Siberia: máy bay Mỹ bay lạc" 60 y66 s0.8 +1
+Bạn phải biết hôm đó là ngày gì. Đúng ngày 27 tháng 10 ấy, một máy bay do thám Mỹ bị bắn rơi trên bầu trời Cuba, phi công thiệt mạng. Các tướng Mỹ đòi đánh trả ngay.
+Cũng trong ngày, một chiếc máy bay Mỹ khác bay lạc vào không phận Liên Xô, gần Bắc Cực. Máy bay chiến đấu hai bên cùng cất cánh. Phi công Mỹ mang theo tên lửa có đầu đạn hạt nhân.
+Người trong Nhà Trắng gọi hôm đó là ngày thứ bảy đen tối. Và họ còn chưa biết gì về chiếc tàu ngầm.
+@ hall night : man 28 sit c=dark ; man 44 sit sad c=dark ; ✉️ 64 y44 s1.2 ; "Đừng thắt chặt nút dây" 50 y16 s1.0 +1
+Tối hôm trước, nhà lãnh đạo Liên Xô Khrushchev viết cho Kennedy một bức thư dài. Ông ví chiến tranh như một sợi dây mà hai bên cùng kéo, càng kéo thì cái nút ở giữa càng chặt.
+Tới một lúc nào đó, ngay cả người đã thắt nút cũng không gỡ ra được nữa. Khi ấy thì chỉ còn cách chặt đứt sợi dây.
+Hai người đứng đầu đều muốn dừng lại. Nhưng cái nút thì đang nằm trong tay một ông thuyền trưởng mất ngủ, dưới đáy biển, không nghe được tin tức gì.
+== Mặt biển sáng rực | calm
+@ sea night : %submarine 50 y60 s1.8 ; 🚢 16 y54 s1.2 ; 🚢 84 y54 s1.2 ; 🚁 60 y20 s1.0 float
+Con tàu nhô lên giữa đêm, và bị rọi đèn pha từ mọi phía. Tàu khu trục, trực thăng, máy bay lượn sát trên đầu. Thủy thủ Liên Xô ùa lên boong, hớp lấy hớp để không khí mát.
+Và trên một chiếc tàu Mỹ, có một ban nhạc jazz đang chơi. Có người lính Mỹ đứng nhún nhảy trên boong. Nếu là chiến tranh, thì chắc chẳng ai nhảy nhót làm gì.
+@ sea dawn : captain 30 stand c=navy ; sailor 72 stand hat=beanie c=white ; "Cần gì không?" 72 y18 s0.8 ; "Bánh mì, thuốc lá?" 72 y30 s0.8 ; "Không. Cảm ơn." 30 y20 s0.8 +1
+Người Mỹ ra hiệu hỏi: các anh có cần giúp gì không, bánh mì, thuốc lá? Phía bên kia trả lời: không, cảm ơn.
+Con tàu sạc đầy bình điện, rồi quay đầu, lặng lẽ đi về nhà. Ngày hôm sau, hai nhà lãnh đạo đạt được thỏa thuận. Tên lửa rời khỏi Cuba. Thế giới thở phào, và không hề hay biết chuyện gì đã suýt xảy ra dưới biển.
+== Nếu ông ấy gật đầu | tense
+@ sea flash shake : 💥 56 y40 s3.0 ; 🚢 22 y56 s1.0 r30 ; 🚢 86 y56 s1.0 r-30 ; "Phút thứ nhất" 50 y86 s1.0
+Hãy thử hình dung ông ấy gật đầu. Phút thứ nhất: một tia chớp trên biển, cả nhóm tàu chiến Mỹ biến mất, hàng nghìn thủy thủ chết.
+Con tàu ngầm có lẽ cũng không thoát nổi. Nhưng chuyện đó giờ không còn quan trọng nữa.
+@ map : 🚀 26 y36 s1.0 ; arrow 32 36 60 34 c=red ; 🚀 72 y44 s1.0 ; arrow 66 48 38 48 c=red +1 ; "Giờ thứ nhất" 50 y80 s1.1
+Washington nhận tin: Liên Xô vừa dùng vũ khí hạt nhân. Kennedy đã từng tuyên bố trước cả nước rằng, một quả tên lửa bắn từ Cuba sẽ bị coi là cuộc tấn công của Liên Xô, và sẽ bị đáp trả toàn diện.
+Kế hoạch chiến tranh của Mỹ lúc đó là phóng đi gần như tất cả, cùng một lúc. Hàng nghìn quả bom, vào Liên Xô, và cả vào Trung Quốc, dù Trung Quốc không hề liên quan.
+@ grey snowing : 🌍 50 y44 s2.4 c=grey ; "Mùa đông hạt nhân" 50 y84 s1.1 +1
+Theo ước tính khi đó của chính quân đội Mỹ, hàng trăm triệu người sẽ chết trong những tuần đầu. Rồi khói từ các thành phố cháy che kín mặt trời, mùa màng thất bát khắp nơi, kể cả ở những nước chưa từng nghe tên Cuba.
+Bạn sẽ không ngồi đây xem video này. Có lẽ cũng chẳng có ai để làm ra nó.
+== Vì sao lại là ông ấy? | sad
+@ deep : %submarine 50 y50 s2.6 ; ☢️ 50 y28 s1.2 ; "K-19, tháng 7 năm 1961" 50 y84 s1.0
+Vì sao giữa bấy nhiêu người đang hoảng loạn, chỉ có một người giữ được cái đầu lạnh? Câu trả lời có lẽ nằm ở một năm trước đó, trên một con tàu ngầm khác, chiếc K-19.
+Giữa biển, hệ thống làm mát lò phản ứng hạt nhân bị vỡ. Nếu không làm gì, lò sẽ tan chảy.
+@ bunker red : sailor 24 walk c=white ; sailor 38 walk c=white ; sailor 52 walk c=white ; ☢️ 80 y48 s2.0 ; "Họ chỉ có áo mưa" 40 y18 s1.0 +1
+Một nhóm thủy thủ trẻ thay nhau chui vào khoang lò, hàn một đường ống mới. Họ không có đồ bảo hộ phóng xạ. Họ chỉ có áo mưa. Họ cứu được con tàu.
+Tám người chết trong vòng ba tuần. Hơn mười người nữa chết trong những năm sau.
+@ hospital : officer 34 sad c=navy ; sailor 60 lie sick ; "Ông đã thấy phóng xạ giết người" 50 y18 s0.9 +1
+Arkhipov là sĩ quan trên chiếc tàu đó. Ông đứng nhìn những người lính của mình sưng phồng, bỏng rộp, rồi lịm dần.
+Khi người khác nói hai chữ hạt nhân, họ nghĩ tới sức mạnh, tới chiến thắng, tới danh dự. Còn ông thì nhìn thấy những khuôn mặt.
+== Người con trai nhà nông | calm
+@ village : kid 26 happy ; woman 42 stand c=brown ; 🌾 64 y64 s1.2 ; %submarine 82 y40 s1.0 +1 ; "Gần Moskva, 1926" 50 y14 s1.0
+Vasili Arkhipov sinh ra trong một gia đình nông dân nghèo gần Moskva. Mười mấy tuổi vào trường hải quân. Ông tham gia những ngày cuối của thế chiến thứ hai trên một chiếc tàu quét mìn, rồi chuyển sang tàu ngầm.
+Bạn bè tả ông là người ít nói, khiêm tốn, hơi nhút nhát. Không phải kiểu người mà bạn sẽ chú ý khi bước vào một căn phòng.
+Trên chiếc K-19, khi có nguy cơ thủy thủ nổi loạn, thuyền trưởng đã cho ném gần hết súng xuống biển, chỉ giữ lại vài khẩu, giao cho những người mà ông tin nhất. Arkhipov là một trong số đó.
+@ bunker : officer 34 stand c=navy ; captain 58 stand c=navy ; "Nói nhỏ" 34 y20 s1.0 ; "Có lý lẽ" 58 y20 s1.0 +1 ; "Không làm ai mất mặt" 50 y82 s1.0 c=blue +2
+Điều đó giải thích vì sao thuyền trưởng Savitsky chịu nghe ông. Ai trên hạm đội cũng biết chuyện chiếc K-19. Lời nói của một người như vậy có sức nặng.
+Ông cũng không mắng thuyền trưởng trước mặt mọi người. Ông không nói: anh điên rồi à. Ông chỉ đưa ra lý lẽ, và cho người kia một lối thoát.
+Đôi khi, cứu thế giới không phải là đánh bại ai đó. Mà là giúp họ bình tĩnh lại, mà không làm họ mất mặt.
+== Người hùng không ai biết tên | sad
+@ hall : officer 30 stand sad c=navy ; man 60 angry point L c=dark ; "Thà chìm còn hơn nổi lên!" 60 y18 s0.9 +1
+Trở về nhà, họ không được chào đón như những người hùng. Cấp trên nổi giận vì họ đã để người Mỹ nhìn thấy. Có vị chỉ huy nói rằng: thà các anh chìm luôn dưới đó còn hơn.
+Arkhipov im lặng. Ông tiếp tục phục vụ, lên tới phó đô đốc, rồi về hưu.
+@ room : oldman 34 sit c=navy ; woman 54 stand happy ; "Bí mật" 34 y20 s1.1 ; "1998" 80 y20 s1.2 +1 ; 🪦 80 y56 s1.2 +1
+Ông gần như không kể với ai. Vợ ông nhớ rằng ông có lần nói về chuyện đó, và ông không thích nói nhiều.
+Ông mất năm 1998, có thể vì di chứng của lượng phóng xạ trên chiếc K-19. Lúc đó, vẫn chưa ai ở phương Tây biết trên con tàu kia có vũ khí hạt nhân.
+@ stage : man 24 shock c=dark ; man 38 shock c=blue ; man 52 shock c=green ; "Các ông có CÁI GÌ trên tàu?" 40 y16 s0.9 ; "Havana, 2002" 80 y40 s0.9 +1
+Bốn năm sau, tại một cuộc hội thảo ở Havana, những cựu thù ngồi lại cùng nhau. Và phía Nga kể ra câu chuyện. Người Mỹ trong phòng chết lặng. Họ đã thả bom lên đầu một quả bom hạt nhân.
+Một nhà nghiên cứu Mỹ tóm lại bằng một câu: bài học ở đây là, một người tên Vasili Arkhipov đã cứu thế giới.
+@ paper : 🏅 40 y46 s2.0 ; "Giải Tương lai Sự sống, 2017" 50 y82 s1.0 +1 ; woman 76 happy
+Năm 2017, ông được trao một giải thưởng mới lập ra, dành cho những người đã làm điều vĩ đại vì nhân loại mà không được ghi nhận lúc còn sống. Con gái ông đứng lên nhận thay cha.
+Giải thưởng tới trễ năm mươi lăm năm. Nhưng ít ra vẫn còn có người để mà trao, và người để mà nhận.
+== Sức mạnh của một chữ | calm
+@ office : man 24 point angry c=red ; man 40 point angry c=green ; man 56 point angry ; you 82 think ; "Làm luôn đi!" 40 y18 s1.0 ; "Khoan đã" 82 y22 s1.0 +1
+Chắc bạn sẽ không bao giờ phải ngồi cạnh một quả ngư lôi hạt nhân. Nhưng rồi sẽ có lúc cả phòng cùng nóng lên, ai cũng hét, ai cũng muốn làm ngay một điều gì đó không thể rút lại.
+Lúc ấy, người có ích nhất không phải là người hét to nhất. Mà là người dám nói: khoan đã.
+@ sea dawn : officer 36 stand c=navy ; ☀️ 66 y44 s1.6 ; "28 / 10 / 1962" 50 y14 s1.1 +1
+Sáng hôm sau, ngày 28 tháng 10, mặt trời vẫn mọc. Hàng tỷ người thức dậy, đánh răng, cãi nhau với vợ, trễ giờ làm. Một ngày chủ nhật hoàn toàn bình thường.
+Đó là món quà mà Vasili Arkhipov đã tặng cho thế giới. Một ngày bình thường nữa.

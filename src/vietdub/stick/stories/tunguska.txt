@@ -1,0 +1,140 @@
+title: Vụ nổ san phẳng 80 triệu cây, nhưng không để lại một cái hố nào
+about: Siberia, sáng 30 tháng 6 năm 1908: bầu trời tách làm đôi, và suốt 19 năm không ai tới xem.
+source: Wikipedia: Tunguska event | https://en.wikipedia.org/wiki/Tunguska_event
+source: History Today: The Tunguska Event | https://www.historytoday.com/archive/months-past/tunguska-event
+source: APS News: June 30, 1908 | https://aps.org/apsnews/2018/06/tunguska-event
+source: EarthSky: What is the Tunguska explosion? | https://earthsky.org/space/what-is-the-tunguska-explosion/
+tags: Tunguska, thiên thạch, Siberia, bí ẩn, vũ trụ, khoa học, lịch sử
+short: 3-8 | Trời tách đôi / nóng như cháy áo | Người đàn ông bị vụ nổ cách 65 km hất văng khỏi hiên nhà
+short: 25-30 | 80 triệu cây ngã / không có hố | Khu rừng ngã rạp theo hình con bướm, và cái hố không hề tồn tại
+short: 58-63 | Trễ 5 tiếng / là mất một thành phố | Nếu nó tới trễ vài tiếng thì sao?
+== Buổi sáng trên hiên nhà | mystery
+@ forest clear : man 34 sit c=brown ; 🏠 72 y54 s1.8 ; "Siberia, 30 / 6 / 1908" 50 y14 s1.0
+Bảy giờ sáng, giữa rừng Siberia. Bạn ngồi trên bậc thềm nhà, chờ bữa sáng. Trạm buôn nhỏ của bạn tên là Vanavara. Xung quanh là rừng, rừng, và rừng, kéo dài hàng trăm cây số.
+Trời trong veo. Có tiếng chim. Đây là một trong những nơi vắng vẻ nhất trên trái đất. Và nó sắp trở thành nơi ồn ào nhất.
+@ red shake : man 24 shock c=brown ; 🔥 66 y30 s2.4 ; line 40 6 92 6 s8 c=red ; "Trời tách làm đôi" 50 y88 s1.1 +1
+Theo lời kể của một người đàn ông tên Semenov, bầu trời phía bắc bỗng tách ra làm đôi. Và phía trên cánh rừng, cả nửa bầu trời phủ đầy lửa.
+Ông thấy nóng tới mức tưởng áo mình đang cháy. Ông định giật áo ra ném đi. Nhưng đúng lúc đó, bầu trời khép lại, và một tiếng nổ khủng khiếp vang lên.
+@ forest shake flash : man 34 fall shock c=brown to20 y60 ; 🪟 74 y44 s1.6 r20 ; 💥 74 y44 s0.9 +1
+Ông bị hất văng xa mấy mét, ngất đi. Vợ ông chạy ra kéo vào nhà. Rồi mặt đất rung lên, tiếng ầm ầm như đá rơi, như đại bác bắn, hết đợt này tới đợt khác.
+Kính cửa sổ vỡ. Một luồng gió nóng như thổi ra từ miệng đại bác chạy qua giữa các ngôi nhà, để lại dấu trên mặt đất.
+@ paper : 💥 20 y46 s1.8 ; arrow 32 46 70 46 c=red ; man 84 shock c=brown ; "65 km" 51 y34 s1.4 +1
+Và đây là điều bạn cần biết: ông Semenov ngồi cách tâm vụ nổ khoảng sáu mươi lăm cây số. Tức là gần bằng khoảng cách từ Hà Nội xuống tới Nam Định.
+Vậy thì ngay bên dưới nó, chuyện gì đã xảy ra?Phải mười chín năm sau mới có người tới đó để xem.
+== Cả thế giới nghe thấy | tense
+@ field : 🚂 50 y60 s1.8 ; man 20 shock c=navy ; "Dừng tàu lại!" 24 y18 s1.0 +1
+Cách đó sáu trăm cây số, trên tuyến đường sắt xuyên Siberia, một người lái tàu thấy đường ray rung lên, nghe tiếng nổ lớn. Ông tưởng chính đoàn tàu của mình vừa phát nổ.
+Ông phanh gấp, dừng tàu giữa đồng, bắt mọi người xuống kiểm tra. Chẳng có gì hỏng cả. Hành khách nhìn nhau, không hiểu chuyện gì.
+@ lab : scientist 26 think ; 📈 56 y48 s1.6 ; "Động đất?" 56 y18 s1.0 ; "2 vòng quanh Trái Đất" 62 y78 s0.8 +1
+Máy đo động đất ở nhiều thành phố giật lên. Máy đo khí áp ở tận nước Anh cũng ghi được một đợt sóng lạ chạy qua, rồi một lần nữa.
+Sóng không khí từ vụ nổ đã chạy vòng quanh trái đất. Nhưng những người nhìn vào máy chỉ gãi đầu, ghi vài dòng vào sổ, rồi thôi.
+@ street dusk : man 30 think c=dark hold=📰 ; "0 giờ đêm" 30 y16 s1.1 ; man 58 happy c=green ; "Chơi golf luôn!" 66 y32 s0.9 +1
+Rồi tới chuyện lạ hơn. Mấy đêm liền sau đó, ở châu Âu, trời không tối. Ở London, người ta đứng ngoài phố lúc nửa đêm mà vẫn đọc được báo.
+Có người viết thư hỏi tờ Times chuyện gì vậy. Có người thì tranh thủ đi chơi golf lúc nửa đêm. Không ai nối chuyện đó với một khu rừng ở Siberia.
+@ map : "Siberia" 66 y26 s1.0 ; 💥 70 y42 s1.0 ; "Báo địa phương: vài dòng" 40 y70 s0.9 +1 ; ⚔️ 20 y40 s1.0 +1
+Báo địa phương đăng vài dòng. Rồi nước Nga có quá nhiều chuyện khác: chiến tranh thế giới, cách mạng, nội chiến, nạn đói.
+Vụ nổ lớn nhất trong lịch sử được ghi chép của loài người, tính trên đất liền, từ một vật thể ngoài vũ trụ. Và nó bị quên mất.
+== Người không chịu quên | calm
+@ office : scientist 28 think hat=beret c=brown ; 📰 54 y48 s1.4 ; "Leonid Kulik, 1921" 50 y14 s1.0
+Năm 1921, một nhà khoa học tên Leonid Kulik được giao đi thu thập thiên thạch khắp nước Nga. Có người đưa cho ông một tờ lịch cũ, mặt sau có in một mẩu báo từ mười mấy năm trước.
+Mẩu báo kể rằng có một khối đá trời khổng lồ rơi xuống Siberia. Kulik đọc xong, và từ đó không nghĩ được gì khác nữa.
+@ snow snowing : scientist 20 walk hat=furcap c=brown to40 ; 🐎 54 y62 s1.2 ; 🛷 72 y66 s1.2 ; "1927" 50 y14 s1.3
+Phải tới năm 1927 ông mới xin được tiền. Đi tàu hỏa, rồi xe trượt tuyết, rồi ngựa, rồi thuyền. Băng tuyết, muỗi, bệnh tật, đói.
+Ông hứa với cấp trên rằng sẽ tìm được một cục sắt khổng lồ, đủ để trả lại chi phí cho chuyến đi. Ông tin chắc là vậy.
+@ forest grey : scientist 24 think hat=furcap c=brown ; oldman 48 shrug hat=furcap c=dark ; "Thần sấm Ogdy" 60 y18 s1.0 +1
+Những người Evenki, dân chăn tuần lộc sống trong vùng, không muốn dẫn đường. Họ nói nơi đó bị thần sấm Ogdy nguyền rủa.
+Họ kể rằng hôm đó lều của họ bay lên trời, và cả đàn tuần lộc của một người trong họ đã cháy thành than. Ai mà dám quay lại chứ?
+@ grey : scientist 30 shock hat=furcap c=brown ; line 46 74 60 40 s4 c=brown ; line 56 74 70 40 s4 c=brown ; line 66 74 80 40 s4 c=brown ; line 76 74 90 40 s4 c=brown ; "Tới tận chân trời" 60 y20 s1.0 +1
+Rồi một ngày tháng 4, Kulik leo lên một ngọn đồi, và nhìn xuống. Ông không nói được gì.
+Cây ngã. Tất cả các cây. Hàng triệu cây, nằm rạp xuống đất, đều tăm tắp như que diêm, gốc hướng về cùng một phía. Kéo dài tới tận chân trời.
+== Cái hố không tồn tại | mystery
+@ paper : circle 50 y46 s3.4 c=red ; arrow 50 38 50 16 c=brown ; arrow 50 54 50 76 c=brown ; arrow 44 46 24 46 c=brown ; arrow 56 46 76 46 c=brown ; "80 triệu cây" 82 y84 s1.0 +1
+Ông lần theo hướng cây đổ, vì gốc cây nào cũng chỉ về tâm vụ nổ. Khoảng tám mươi triệu cây, trên một vùng rộng hơn hai nghìn cây số vuông. Rộng hơn cả thành phố Hồ Chí Minh.
+Vậy thì ở giữa chắc phải có một cái hố khổng lồ, và cục sắt của ông nằm dưới đáy.
+@ forest grey : 🌲 40 y56 s1.4 ; 🌲 60 y56 s1.4 ; scientist 20 shock hat=furcap c=brown ; "Vẫn đứng?" 50 y20 s1.2 +1
+Ông tới đúng tâm. Và ở đó, không có cái hố nào. Lạ hơn nữa: ngay chính giữa, cây cối vẫn còn đứng.
+Chúng đứng thẳng, trơ trụi, không còn một cành lá nào. Như một rừng cột điện bằng gỗ cháy đen.
+@ camp raining : scientist 34 dig hat=furcap c=brown ; 💧 60 y70 s1.0 ; "1927, 1928, 1929..." 50 y16 s1.0 ; "0 gram" 76 y40 s1.3 c=red +1
+Ông không bỏ cuộc. Ông quay lại nhiều lần, tát cạn đầm lầy, khoan xuống đất, sống bằng bánh khô. Bạn đồng hành bỏ về gần hết.
+Ông không tìm thấy một mẩu thiên thạch nào. Không một gram. Vụ nổ lớn như vậy mà thủ phạm biến mất, không để lại gì.
+@ camp grey : scientist 40 sad hat=furcap c=brown ; soldier 66 guard ; "1942" 50 y16 s1.3
+Kulik không bao giờ biết được câu trả lời. Khi Đức tấn công Liên Xô, ông đã gần sáu mươi mà vẫn xung phong ra trận. Ông bị thương, bị bắt, và mất vì bệnh sốt phát ban trong trại tù binh năm 1942.
+Hai mươi năm đời ông dành cho một thứ mà ông chưa bao giờ nhìn thấy.
+== Cái hồ hình tròn | mystery
+@ river : scientist 26 think ; 🛶 58 y64 s1.2 ; "Hồ Cheko" 60 y18 s1.1 ; "Sâu 50 mét" 78 y40 s0.9 +1
+Có một manh mối làm nhiều người mất ngủ. Cách tâm vụ nổ khoảng tám cây số, có một cái hồ nhỏ tên là Cheko. Nó hình bầu dục, và đáy hồ có dạng cái phễu, sâu khoảng năm mươi mét.
+Các hồ khác trong vùng thì nông và phẳng. Một nhóm nhà khoa học Ý cho rằng một mảnh vỡ của tảng đá đã rơi xuống đây, tạo thành hố, rồi nước tràn vào thành hồ.
+@ lab : scientist 24 point ; scientist 76 angry c=green ; 🧪 50 y52 s1.0 ; "Bùn 280 năm tuổi" 50 y18 s1.0 +1
+Các nhà khoa học Nga thì không chịu. Họ khoan lấy bùn dưới đáy hồ, đếm từng lớp như đếm vòng cây, và nói: lớp bùn này có tuổi ít nhất hai trăm tám mươi năm. Vậy hồ phải có từ trước vụ nổ rất lâu.
+Hai bên vẫn chưa ai thuyết phục được ai. Hồ Cheko vẫn nằm đó, lặng yên, đẹp, và không thèm trả lời câu nào.
+== Cuộc thi của những giả thuyết | happy
+@ stage : 🛸 24 y34 s1.4 ; "Tàu vũ trụ?" 24 y58 s0.8 ; 🕳️ 52 y36 s1.4 +1 ; "Hố đen?" 52 y58 s0.8 +1 ; 🦟 78 y36 s1.4 +2 ; "Muỗi?" 78 y58 s0.8 +2
+Khi không có bằng chứng, trí tưởng tượng sẽ làm việc. Năm 1946, một nhà văn Nga viết truyện về con tàu ngoài hành tinh chạy bằng năng lượng hạt nhân, tới lấy nước hồ Baikal thì phát nổ. Nhiều người đọc xong tin luôn.
+Có nhà vật lý đề xuất rằng đó là một hố đen tí hon chui xuyên qua trái đất. Có người nói là phản vật chất.
+Và có một giả thuyết nửa đùa nửa thật: có quá nhiều muỗi, năm triệu mét khối muỗi, tụ lại một chỗ rồi bốc cháy. Ai từng tới Siberia mùa hè thì thấy cũng có lý đấy.
+@ lab : scientist 26 point ; 💣 50 y40 s1.2 ; 🌲 66 y56 s0.8 ; 🌲 76 y56 s0.8 ; 🌲 86 y56 s0.8 ; "Nổ TRÊN KHÔNG" 60 y16 s1.1 c=red +1
+Câu trả lời tới từ một nơi không ai ngờ: Hiroshima. Sau năm 1945, các nhà khoa học nhìn ảnh chụp thành phố, và thấy ngay bên dưới quả bom, có những cái cây vẫn đứng.
+Vì quả bom nổ trên không. Sóng nổ ép thẳng từ trên xuống, tước hết cành lá, nhưng thân cây không đổ. Chỉ những cây ở xa mới bị thổi nằm ngang. Y hệt Tunguska.
+@ lab : scientist 24 happy ; 🔥 52 y30 s0.8 drop ; 🌿 46 y60 s0.6 ; 🌿 54 y60 s0.6 ; 🌿 62 y60 s0.6 ; 🦋 80 y44 s1.6 +1
+Những năm 1960, các nhà khoa học Liên Xô làm một mô hình: cắm hàng trăm que diêm nhỏ làm rừng, rồi cho thuốc nổ trượt xuống theo dây, và nổ ở trên cao.
+Các que diêm ngã thành một hình rất lạ, hình con bướm. Họ đặt nó lên bản đồ Tunguska. Khớp hoàn toàn.
+== Mười giây cuối của một tảng đá | epic
+@ space stars : 🪨 30 y40 s1.6 spin ; 🌍 80 y60 s2.2 ; arrow 40 42 62 52 c=red ; "50 - 60 mét" 30 y70 s1.1 +1
+Hãy đi cùng nó một chút. Bạn là một tảng đá, to cỡ một tòa nhà mười mấy tầng, trôi trong bóng tối hàng triệu năm. Không ai biết bạn tồn tại.
+Rồi một hành tinh màu xanh hiện ra ngay trên đường đi. Bạn lao vào bầu khí quyển với tốc độ khoảng mười lăm cây số mỗi giây, có lẽ còn hơn. Từ Hà Nội vào Sài Gòn chưa tới hai phút.
+@ red shake sparks : 🪨 50 y36 s1.8 shake ; 🔥 62 y20 s2.0 ; arrow 34 70 44 52 c=blue ; arrow 66 70 56 52 c=blue ; "Không khí cứng như tường" 50 y86 s1.0 +1
+Không khí phía trước không kịp dạt ra. Nó bị ép lại, nóng lên hàng chục nghìn độ, sáng hơn cả mặt trời.
+Ở tốc độ đó, không khí không còn mềm nữa. Nó cứng như một bức tường. Bạn bị ép từ phía trước, trong khi phía sau gần như trống không. Bạn bắt đầu nứt.
+@ white flash shake : 💥 50 y44 s3.6 ; "5 - 10 km trên mặt đất" 50 y88 s1.0 +1
+Và ở độ cao khoảng năm tới mười cây số, trong chưa đầy một giây, cả tảng đá vỡ tan rồi bốc hơi. Toàn bộ năng lượng của nó thoát ra cùng một lúc.
+Mạnh cỡ mười tới mười lăm triệu tấn thuốc nổ. Gần một nghìn quả bom Hiroshima. Tảng đá trở thành bụi. Đó là lý do Kulik không tìm thấy gì cả.
+@ sun : 🌫️ 30 y36 s1.4 float ; 🌫️ 60 y30 s1.4 float ; "Bụi + băng trên cao" 50 y66 s1.1 +1
+Bụi và hơi nước bay lên rất cao, tạo thành những đám mây băng mỏng, bắt được ánh mặt trời từ phía bên kia trái đất. Và người London đọc báo lúc nửa đêm.
+Tới giờ người ta vẫn cãi nhau nó là tiểu hành tinh bằng đá hay là một mảnh sao chổi bằng băng. Phần đông nghiêng về đá.
+== Nếu bạn đứng ngay bên dưới | tense
+@ forest hot : you 30 shock ; ☀️ 66 y26 s2.4 grow ; "3 giây đầu: ánh sáng" 50 y88 s1.0 +1
+Giả sử sáng hôm đó bạn đứng ngay dưới tâm vụ nổ. Đầu tiên là ánh sáng. Bạn chưa nghe thấy gì cả. Chỉ có một mặt trời thứ hai xuất hiện, và nó to dần lên.
+Sức nóng tới cùng lúc với ánh sáng. Lá khô dưới chân bạn bốc khói. Lông mày bạn cháy xém trước khi bạn kịp chớp mắt lần nữa.
+@ forest storm shake : 🌲 30 y56 s1.4 r-10 ; 🌲 70 y56 s1.4 r10 ; arrow 50 10 50 60 c=red ; "20 giây sau: gió" 50 y86 s1.0 +1
+Rồi im lặng, chừng hai chục giây. Đó là thời gian để sóng nổ đi từ trên cao xuống tới chỗ bạn. Có lẽ là hai chục giây lạ lùng nhất đời bạn.
+Sau đó không khí đập xuống như một bàn tay khổng lồ, bẻ gãy hết cành cây, dập tắt luôn cả đám cháy vừa mới bùng lên. Nhờ vậy mà rừng không cháy trụi. Nhưng bạn thì chắc chắn không còn đứng đó để ngạc nhiên về chuyện này nữa.
+@ paper : circle 30 y48 s1.2 c=red ; circle 30 y48 s2.4 c=orange ; circle 30 y48 s3.8 c=gold ; "15 km: cháy" 74 y30 s0.9 c=red ; "40 km: gãy cây" 74 y46 s0.9 c=orange +1 ; "65 km: ngã khỏi hiên" 74 y62 s0.9 +1
+Lùi ra mười lăm cây số, bạn vẫn bỏng nặng. Lùi ra bốn mươi cây số, cây cối quanh bạn vẫn đổ.
+Phải lùi ra tới sáu mươi lăm cây số như ông Semenov, bạn mới sống được để kể lại, với một cánh tay đau và một câu chuyện mà chẳng mấy ai chịu tin.
+== Trễ năm tiếng | tense
+@ blue : 🌍 50 y46 s2.6 spin ; 🪨 12 y22 s0.8 ; arrow 18 26 34 36 c=red ; "Trái Đất tự quay" 50 y86 s1.0 +1
+Giờ tới phần đáng sợ. Trái đất quay một vòng trong hai mươi bốn tiếng. Tảng đá thì cứ bay thẳng. Nó rơi trúng đâu chỉ phụ thuộc vào việc nó tới lúc mấy giờ.
+Bảy giờ sáng, nằm dưới nó là một cánh rừng gần như không có người.
+@ city night flash : 💥 50 y26 s2.4 +1 ; "St. Petersburg" 50 y84 s1.1 +1
+Nếu nó đến trễ chừng năm tiếng, theo nhiều tính toán, thì trái đất đã quay thêm một đoạn, và nằm ngay bên dưới là thành phố St. Petersburg, thủ đô nước Nga lúc bấy giờ.
+Hơn một triệu người. Hoàng đế Nga. Và có cả những người mà về sau sẽ làm nên cuộc cách mạng. Cả thế kỷ hai mươi đã khác hoàn toàn, chỉ vì năm tiếng.
+@ forest : 🦌 40 y62 s1.2 ; 🌲 60 y56 s1.2 ; man 80 sad hat=furcap c=dark ; "Rất ít người chết" 50 y16 s1.0 +1
+Thực tế thì sao? Không ai chắc có bao nhiêu người chết ở Tunguska. Lời kể của người Evenki nhắc tới vài người, có thể là ba.
+Vụ nổ lớn nhất, ở nơi vắng nhất. Loài người vừa trúng số độc đắc, và không hề biết mình đã mua vé.
+== Chelyabinsk | tense
+@ city snowing : 🔥 60 y20 s1.4 float ; line 14 10 56 19 s5 c=white ; 📱 24 y56 s1.0 ; "15 / 2 / 2013" 50 y88 s1.1
+Bạn nghĩ chuyện đó chỉ có thời xưa? Sáng ngày 15 tháng 2 năm 2013, cũng ở nước Nga, thành phố Chelyabinsk. Một quả cầu lửa sáng hơn mặt trời bay ngang bầu trời.
+Lần này thì ai cũng có camera trên xe. Cả thế giới cùng xem được. Nhưng có một sai lầm mà rất nhiều người đã mắc phải.
+@ room flash : you 34 stand think ; 🪟 60 y42 s2.2 ; 💥 60 y42 s1.4 +1
+Thấy ánh chớp, họ chạy ra cửa sổ để nhìn. Một phút. Hai phút. Rồi sóng nổ mới tới nơi, vì âm thanh đi chậm hơn ánh sáng nhiều. Kính vỡ tung vào mặt.
+Khoảng một nghìn năm trăm người bị thương, đa phần do kính. Có một cô giáo tên Yulia Karbysheva bảo bốn mươi mấy đứa học trò chui hết xuống gầm bàn. Không em nào bị thương. Riêng cô thì bị kính cắt vào tay.
+@ yellow : ⚡ 26 y42 s1.4 ; arrow 36 42 46 42 ; 🙈 56 y42 s1.2 ; "Nằm xuống. Tránh xa kính." 50 y74 s1.1 +1
+Nên nhớ lấy điều này, biết đâu có lúc cần: nếu bạn thấy một ánh chớp khổng lồ trên trời, đừng chạy ra cửa sổ.
+Nằm xuống, tránh xa cửa kính, che đầu, và đếm tới một trăm tám mươi. Tảng đá ở Chelyabinsk chỉ dài chừng hai mươi mét. Còn nhỏ hơn Tunguska rất nhiều.
+== Những người gác trời | calm
+@ mountain night stars : 🔭 40 y56 s1.6 ; scientist 22 stand ; 🪨 74 y24 s0.6 spin ; circle 74 y24 s1.0 c=red +1
+Ngày nay, mỗi đêm, có những chiếc kính thiên văn quét bầu trời chỉ để tìm những tảng đá như vậy. Loại lớn cỡ con khủng long gặp phải thì gần như đã tìm ra hết, và không có hòn nào nhắm vào ta trong trăm năm tới.
+Nhưng loại cỡ Tunguska thì sao? Có hàng trăm nghìn hòn, và chúng ta mới chỉ tìm được một phần nhỏ. Trung bình, vài trăm tới một nghìn năm lại có một hòn rơi xuống.
+@ space stars : 🛰️ 26 y40 s1.0 to52 ; 🪨 68 y46 s1.6 ; 💥 60 y46 s0.8 +1 ; "DART, 2022" 50 y82 s1.1 +1
+Khủng long không có chương trình không gian. Chúng ta thì có. Năm 2022, NASA cho một con tàu nặng nửa tấn đâm thẳng vào một tiểu hành tinh cách trái đất mười một triệu cây số, chỉ để xem có đẩy được nó không.
+Được. Quỹ đạo của nó thay đổi thấy rõ. Lần đầu tiên trong lịch sử, một sinh vật trên trái đất đã xê dịch được một thiên thể.
+@ paper : "30 / 6" 40 y48 s2.4 ; "Ngày Tiểu hành tinh" 40 y82 s1.0 +1 ; 🌍 76 y46 s1.4
+Liên Hợp Quốc chọn một ngày để nhắc mọi người nhớ về mối nguy đó. Ngày Tiểu hành tinh Quốc tế. Bạn đoán thử xem là ngày nào?
+Ba mươi tháng sáu. Ngày mà ông Semenov ngồi trên bậc thềm chờ bữa sáng.
+== Khu rừng hôm nay | calm
+@ forest clear : 🌲 30 y54 s1.6 ; 🌲 50 y54 s1.6 ; 🌲 70 y54 s1.6 ; 🦌 86 y64 s1.0 ; "Mọc nhanh hơn" 50 y14 s1.0 +1
+Rừng đã mọc lại. Lạ một điều là cây non sau vụ nổ còn mọc nhanh hơn bình thường, có lẽ vì có nhiều ánh sáng và đất đai màu mỡ hơn.
+Nhưng nếu bạn tới đó, gạt lớp rêu ra, bạn vẫn thấy những thân cây cũ nằm dưới đất. Vẫn xếp hàng ngay ngắn, vẫn chỉ về cùng một điểm trên bầu trời trống không.
+@ field night stars : you 34 sit think ; 🌠 70 y26 s1.4 ; "Ước gì?" 34 y30 s1.0 +1
+Tối nay, nếu thấy một ngôi sao băng, bạn cứ ước đi. Nó chỉ to bằng hạt cát thôi, và nó sẽ cháy hết trước khi bạn kịp ước xong.
+Còn nếu ngôi sao băng đó càng lúc càng to, càng lúc càng sáng, và bầu trời bắt đầu tách ra làm đôi... thì bạn biết phải làm gì rồi đấy. Tránh xa cái cửa sổ ra.

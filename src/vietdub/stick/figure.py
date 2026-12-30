@@ -537,4 +537,16 @@ def _hat(pen, g, poly, r, edge, hat, t):
         poly([(-0.85, 0.8), (-0.5, 1.4), (0, 1.75), (0.5, 1.4), (0.85, 0.8)], "red")
         for k in range(7):
             pen.oval(*g(-0.95 + k * 0.32, 0.7), 0.25 * r, fill="brown", width=edge * 0.7)
-HATS = ("crown straw nonla beak beret mirror nurse plume visor laurel slouch cap police beanie dive top bowler fedora vhelm hanhelm furcap hood furhood death none").split()
+    elif hat in ("hardhat", "helmet"):
+        poly([(-1.0, 0.5), (-0.9, 1.05), (-0.35, 1.42), (0.35, 1.42), (0.9, 1.05), (1.0, 0.5)], "yellow" if hat == "hardhat" else "khaki")
+        pen.line([g(-1.12, 0.52), g(1.3, 0.52)], edge * 2)
+        if hat == "hardhat":
+            pen.oval(*g(0.55, 0.92), 0.22 * r, fill="white", width=edge * 0.8)
+    elif hat == "topknot":
+        poly([(-0.95, 0.35), (-0.85, 0.95), (-0.35, 1.05), (-0.45, 0.4)], "black")
+        poly([(-0.35, 0.98), (-0.3, 1.5), (0.25, 1.35), (0.05, 1.0)], "black")
+    elif hat == "turban":
+        poly([(-1.0, 0.45), (-1.05, 1.05), (-0.4, 1.55), (0.45, 1.55), (1.05, 1.05), (1.0, 0.45)], "white")
+        pen.line([g(-0.95, 0.6), g(0.5, 1.45)], edge * 0.8)
+        pen.line([g(-0.5, 0.5), g(0.95, 1.1)], edge * 0.8)
+HATS = ("crown straw nonla beak beret mirror nurse plume visor laurel slouch cap police beanie dive top bowler fedora vhelm hanhelm furcap hardhat helmet topknot turban hood furhood death none").split()

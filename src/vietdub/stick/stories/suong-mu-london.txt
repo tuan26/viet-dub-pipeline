@@ -1,0 +1,139 @@
+title: Màn sương 5 ngày giết 12.000 người giữa London
+about: Tháng 12 năm 1952, London chìm trong màn sương vàng. Người ta vẫn đi làm, và không biết mình đang ngộ độc.
+source: National Geographic: The Great Smog of London | https://www.nationalgeographic.com/history/article/great-smog-of-london-1952-coal-air-pollution-environmental-disaster
+source: Met Office: The Great Smog of 1952 | https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog
+source: History: The Killer Fog That Blanketed London | https://www.history.com/articles/the-killer-fog-that-blanketed-london-60-years-ago
+source: London Museum: The Great Smog of 1952 | https://londonmuseum.org.uk/collections/london-stories/the-great-smog-of-1952
+tags: sương mù London, Great Smog 1952, ô nhiễm không khí, lịch sử, môi trường, chuyện có thật
+short: 3-8 | Không thấy được / bàn chân mình | Màn sương dày tới mức người ta lạc ngay trước cửa nhà
+short: 53-58 | Hết quan tài / mới biết có thảm họa | Không ai nhận ra, cho tới khi các tiệm hoa hết sạch hoa
+short: 23-28 | Sương + than / = axit | Cái gì ở trong màn sương vàng ấy?
+== Bước ra khỏi cửa | mystery
+@ street fog grey : man 34 walk c=dark hat=bowler to46 ; 🚪 14 y56 s1.4 ; "5 / 12 / 1952" 50 y14 s1.1
+Sáng thứ sáu, London. Trời lạnh cắt da cắt thịt. Bạn đội mũ, quàng khăn, bước ra khỏi cửa để đi làm. Có sương. Ở London thì sương là chuyện thường, còn được người ta đặt tên là súp đậu.
+Nhưng hôm nay có gì đó hơi lạ. Sương màu vàng nhạt. Và nó có mùi trứng thối.
+@ grey fog : man 40 shock c=dark hat=bowler ; "Bàn chân mình đâu rồi?" 50 y18 s1.0 +1
+Tới chiều thì bạn không còn thấy cuối phố nữa. Tới tối thì không thấy bên kia đường. Bạn cúi xuống nhìn, và không thấy chân mình đâu.
+Ở vài nơi, tầm nhìn chỉ còn khoảng ba mươi phân. Bạn duỗi tay ra, và bàn tay của chính bạn biến mất.
+@ street night fog : 🚌 62 y56 s1.8 ; man 26 walk c=navy hat=police hold=🔦 ; "Đi theo tôi!" 26 y18 s1.0 +1
+Xe buýt vẫn chạy, nhưng người soát vé phải xuống đi bộ phía trước, cầm đuốc soi đường cho tài xế. Mỗi giờ đi được chừng vài cây số.
+Rồi xe buýt cũng ngừng. Người ta bỏ ô tô lại giữa đường, và lần theo tường nhà mà đi.
+@ street night fog : man 30 armsout scared c=brown ; 🚪 62 y56 s1.4 ; woman 80 shock ; "Đây là nhà tôi mà?" 30 y18 s0.9 ; "Không, nhà TÔI." 78 y30 s0.9 +1
+Có người mở cửa vào nhà, cởi áo khoác, rồi mới phát hiện ra đó là nhà hàng xóm. Có người đi lạc cả tiếng đồng hồ trên con phố mà mình đã sống hai mươi năm.
+Người mù bỗng trở thành người dẫn đường giỏi nhất London. Vì với họ thì hôm nay cũng chẳng khác gì mọi ngày.
+@ stage fog : woman 46 armsout c=purple ; "Tôi không thấy sân khấu!" 50 y18 s1.0 +1
+Ở nhà hát Sadler's Wells, đang diễn vở La Traviata. Hết màn đầu, buổi diễn phải dừng lại. Sương đã tràn vào trong, khán giả ho sặc sụa, và không còn ai nhìn thấy sân khấu nữa.
+Rạp chiếu phim thì đóng cửa, vì không ai thấy màn hình. Ai cũng thấy bất tiện. Không ai thấy sợ.
+== Thành phố tự hào về khói | calm
+@ river dusk fog : man 26 stand hat=beret c=brown hold=🖌️ ; 🎨 46 y56 s1.0 ; ☀️ 74 y36 s1.4 ; "Monet, 1900" 26 y18 s1.0 +1
+Phải nói rằng London và sương khói là bạn cũ. Họa sĩ Claude Monet từ Pháp sang chỉ để vẽ nó. Ông viết: không có sương thì London đâu còn là một thành phố đẹp nữa.
+Thám tử Sherlock Holmes đuổi tội phạm trong sương. Trong truyện, trong phim, sương lúc nào cũng lãng mạn, bí ẩn, và hoàn toàn vô hại.
+@ street : man 30 point c=dark hat=top ; "sm-oke + f-og = SMOG" 60 y20 s1.1 +1 ; 🏭 70 y56 s1.4
+Từ năm 1905, một bác sĩ đã đặt ra một từ mới: ghép chữ smoke, nghĩa là khói, với chữ fog, nghĩa là sương. Thành smog. Ông muốn cảnh báo rằng đây không phải là sương thật đâu.
+Người ta thích cái từ đó, và dùng nó mỗi ngày. Còn lời cảnh báo thì không ai để ý. Nhà nào có nhiều khói nghĩa là nhà đó ấm, và nhà máy nào nhiều khói nghĩa là có việc làm.
+@ paper : "1873" 20 y26 s1.2 ; "1880" 50 y26 s1.2 ; "1892" 80 y26 s1.2 ; 🪦 20 y54 s1.2 ; 🪦 50 y54 s1.2 ; 🪦 80 y54 s1.2 ; "Đã có người chết từ lâu" 50 y84 s1.0 +1
+Thật ra đã có những lần trước đó. Năm 1873, 1880, 1892, mỗi lần sương dày kéo dài vài ngày là số người chết lại nhảy vọt lên hàng trăm. Có người đã ghi lại, có người đã viết báo cáo.
+Rồi báo cáo được cất vào ngăn kéo. Người ta tin rằng thứ gì đã luôn luôn ở đó, thì không thể nào nguy hiểm được.
+== Cái nắp vung khổng lồ | calm
+@ blue : 🏭 24 y62 s1.4 ; 🏠 46 y64 s1.0 ; 🏠 58 y64 s1.0 ; 🏠 70 y64 s1.0 ; line 8 34 92 34 s10 c=orange +1 ; "Không khí ấm" 50 y20 s1.0 c=orange +1 ; "Không khí lạnh" 50 y46 s0.9 c=blue +1
+Vậy chuyện gì đang diễn ra? Bình thường, khói bếp bay lên cao rồi gió thổi đi mất. Vì không khí gần mặt đất ấm hơn, mà khí ấm thì bay lên.
+Nhưng tuần đó, một khối khí lạnh nằm yên trên London, và phía trên nó là một lớp không khí ấm. Giống như đậy cái nắp vung lên nồi canh. Không có gió. Khói bốc lên, đụng cái nắp, và quay trở xuống.
+@ village snowing : 🏠 30 y56 s1.4 ; 🏠 54 y56 s1.4 ; 🏠 78 y56 s1.4 ; ☁️ 30 y26 s0.8 rise ; ☁️ 54 y26 s0.8 rise ; ☁️ 78 y26 s0.8 rise
+Và năm đó lạnh kinh khủng. Tám triệu người làm đúng cái việc mà ai cũng làm khi trời lạnh: cho thêm than vào lò sưởi.
+Mỗi ngôi nhà một ống khói. Hàng triệu ống khói. Cộng thêm các nhà máy điện nằm ngay trong lòng thành phố, và những chiếc xe buýt chạy dầu mới toanh vừa thay cho tàu điện.
+@ office : man 30 smug c=dark hat=top ; "Than tốt: bán ra nước ngoài" 67 y28 s0.9 ; "Than xấu: dân mình đốt" 70 y48 s0.9 c=red +1
+Còn một chi tiết mà ít người biết. Nước Anh sau chiến tranh đang nợ ngập đầu. Than tốt, ít khói, thì đem bán sang nước khác lấy tiền.
+Dân trong nước được khuyến khích mua loại than vụn rẻ tiền gọi là than hạt. Nhiều khói, nhiều lưu huỳnh. Họ đốt nó để giữ ấm cho con mình.
+== Nồi axit lơ lửng | tense
+@ lab : scientist 24 point ; ☁️ 48 y40 s1.2 ; 💧 62 y42 s0.9 ; "=" 72 y42 s1.4 ; 🧪 84 y42 s1.2 +1 ; "AXIT" 84 y66 s1.1 c=red +1
+Vậy thứ màu vàng đó là gì? Mỗi ngày trong màn sương ấy có thêm một nghìn tấn hạt khói, và mấy trăm tấn khí lưu huỳnh.
+Khí lưu huỳnh gặp những giọt sương li ti thì biến thành axit. Axit sulfuric. Cùng loại với chất trong bình ắc quy xe hơi.
+@ paper : 🫁 56 y44 s2.4 ; arrow 30 44 44 44 c=gold ; "800 tấn axit" 56 y84 s1.1 +1
+Theo ước tính, mỗi ngày có khoảng tám trăm tấn axit lơ lửng trong không khí London. Và tám triệu người hít nó vào.
+Phổi bị bỏng, sưng lên, tiết ra chất nhầy để tự bảo vệ. Càng nhiều nhầy thì càng khó thở. Người ta chết đuối, ngay trên cạn, ngay trong phòng ngủ của mình.
+@ lab : scientist 28 think ; "2016" 60 y18 s1.3 ; 🌏 60 y48 s1.6 ; "Vì sao là axit mạnh?" 60 y78 s0.9 +1
+Kỳ lạ là các nhà khoa học mãi không hiểu vì sao nó lại thành axit nhanh như vậy. Phải tới năm 2016, một nhóm nghiên cứu mới tìm ra: một loại khí khác, cũng từ than, đã giúp phản ứng đó xảy ra.
+Họ tìm ra bằng cách nào? Bằng cách nghiên cứu sương mù ở Bắc Kinh và Tây An, ngày nay.
+== Một thị trấn bên kia đại dương | sad
+@ village fog : 🏭 70 y50 s2.0 ; man 24 walk c=brown to34 ; woman 44 stand ; "Donora, Mỹ, 1948" 40 y14 s1.0
+Bốn năm trước đó, ở nước Mỹ, có một thị trấn nhỏ tên Donora, nằm trong thung lũng, sống nhờ nhà máy luyện kẽm. Tháng 10 năm 1948, cái nắp vung cũng úp xuống đúng ở đó.
+Trong năm ngày, hai mươi người chết, và khoảng sáu nghìn người đổ bệnh, tức là gần nửa thị trấn. Người ta vẫn tổ chức diễu hành Halloween, dù chẳng ai nhìn thấy ai.
+@ office : 📄 40 y46 s1.6 ; 🗄️ 70 y54 s1.6 ; arrow 48 46 60 50 c=red +1 ; "Bài học bị cất đi" 50 y16 s1.0 +1
+Đó là một lời cảnh báo rõ ràng như tiếng chuông. Khói, cộng thung lũng, cộng không có gió, bằng chết người.
+Các bác sĩ ở London có đọc về vụ Donora. Có người còn viết: nếu chuyện này xảy ra ở London, sẽ có hàng nghìn người chết. Người đó tính đúng, gần như không sai một chút nào.
+== Những con bò biết trước | sad
+@ hall fog : 🐄 30 y60 s1.6 ; 🐄 54 y60 s1.6 ; 🐄 78 y60 s1.6 r80 +1 ; "Triển lãm Smithfield" 50 y16 s1.0
+Nạn nhân đầu tiên được ghi lại không phải là người. Tuần đó có một hội chợ gia súc lớn ở London. Những con bò khỏe nhất nước Anh được đưa tới để thi hoa hậu bò.
+Rồi chúng bắt đầu thở hổn hển, lè lưỡi, gục xuống. Hơn chục con chết hoặc phải giết đi.
+@ hall fog : farmer 26 hold hold=🥃 ; 🐄 54 y58 s1.6 ; "Khẩu trang whisky" 50 y16 s1.0 +1
+Mấy người nông dân nhanh trí lấy bao tải nhúng rượu whisky, bịt lên mũi bò làm khẩu trang. Và những con bò đó sống.
+Còn có một chi tiết cay đắng: những con bò được giải, được dọn chuồng sạch sẽ nhất, lại chết trước. Vì chất thải trong những cái chuồng bẩn bốc ra amoniac, và amoniac trung hòa bớt axit.
+@ street fog : 🗞️ 34 y46 s1.4 ; "BÒ BỊ ỐM" 34 y76 s1.0 ; "NGƯỜI: ?" 70 y46 s1.3 c=red +1
+Báo chí đăng tin về mấy con bò. Đó là tin lớn. Còn người thì sao?
+Không ai nói gì cả. Không phải vì họ giấu. Mà vì chưa ai biết.
+== Những ngày trong bóng tối | tense
+@ hospital fog : man 24 lie sick ; oldman 50 sit sick ; kid 66 sit sick ; nurse 84 shock ; "Hết giường" 50 y14 s1.2 +1
+Trong bệnh viện, người ta kéo tới mỗi lúc một đông. Môi tím tái, thở rít lên. Đa số là người già, em bé, và những người đã có bệnh phổi.
+Y tá kể rằng sương lọt vào cả phòng bệnh, dày tới mức đứng ở đầu này không thấy được đầu kia. Hết giường, họ xếp bệnh nhân nam vào khoa nữ, xếp cả ra hành lang.
+@ street night fog : 🚑 60 y58 s1.6 ; man 28 walk c=navy hold=🔦 ; "Xe cứu thương đi bộ" 50 y14 s1.0 +1
+Gọi xe cứu thương ư? Xe không chạy được. Phải có một người đi bộ đằng trước rọi đèn. Có chuyến mất mấy tiếng đồng hồ. Nhiều người không đợi nổi.
+Phần lớn những người chết đã chết ở nhà, lặng lẽ, trên ghế bành cạnh lò sưởi. Cái lò sưởi vẫn đang cháy, và vẫn đang nhả thêm khói.
+@ street night fog : conman 30 smug hold=👜 ; woman 64 shock ; "Thiên đường kẻ trộm" 50 y16 s1.0 +1
+Còn trộm cướp thì có mấy ngày làm ăn phát đạt nhất đời. Giật túi xong, chỉ cần bước lùi hai bước là biến mất.
+Cảnh sát tuần tra nắm dây thừng mà đi cho khỏi lạc nhau. Gần như mọi trận bóng đá cuối tuần đều phải hủy, vì cầu thủ không thấy bóng, mà trọng tài thì không thấy cầu thủ.
+@ river fog : 🚢 40 y56 s1.4 ; 🦆 70 y40 s1.0 r120 drop ; "Vịt đâm vào nhà" 60 y16 s1.0 +1
+Trên sông Thames, tàu thuyền nằm im tại chỗ. Vịt trời bay lạc, đâm sầm vào mái nhà rồi rơi xuống đường.
+Mọi thứ đều phủ một lớp muội đen nhớp nháp. Tay vịn, rèm cửa, mặt người. Khạc ra, đờm cũng màu đen. Người ta nhún vai: mùa đông mà.
+== Bên trong một căn phòng | sad
+@ room dim fog : granny 30 sit sick ; kid 48 stand sad ; 🔥 70 y64 s1.0 ; "Bà ơi, mở cửa sổ nhé?" 50 y16 s0.9 +1
+Hãy tưởng tượng một căn phòng nhỏ ở khu phía đông. Bà ngoại ho từ sáng tới giờ. Cửa đóng kín, khe cửa đã nhét giẻ ướt, mà sương vẫn len vào, vẽ thành một quầng vàng quanh bóng đèn.
+Đứa cháu muốn mở cửa sổ cho bà dễ thở. Mẹ nó gạt đi: không được, ngoài kia còn tệ hơn. Rồi mẹ nó cho thêm một xẻng than vào lò, để bà đỡ lạnh.
+@ room night dim : granny 30 sit sleep ; 🕯️ 60 y60 s0.8 ; "Tuổi già mà" 60 y24 s0.9 +1
+Sáng hôm sau, bà không dậy nữa. Bác sĩ tới, ghi vào giấy: viêm phế quản. Không ai ghi chữ sương. Không ai ghi chữ khói.
+Cùng lúc đó, ở hàng nghìn căn phòng khác, hàng nghìn bác sĩ khác cũng đang viết đúng ba chữ đó. Mỗi người đều nghĩ rằng, mình chỉ gặp một ca bình thường.
+== Ngày thứ năm | calm
+@ city clear : ☀️ 70 y24 s1.4 ; arrow 14 40 44 40 c=blue ; woman 26 happy ; man 40 happy c=dark hat=bowler ; "9 / 12: gió tới" 50 y14 s1.0
+Rồi thứ ba, ngày 9 tháng 12, gió từ phía tây thổi tới. Chỉ vài giờ, màn sương bay ra biển, như chưa từng có mặt.
+Bầu trời xanh. Người ta phủi áo, cười với nhau, kể những câu chuyện đi lạc buồn cười. Cuộc sống trở lại như cũ.
+@ shop : ⚰️ 26 y58 s1.4 ; ❌ 26 y58 s1.0 +1 ; 💐 60 y56 s1.2 ; ❌ 60 y56 s1.0 +1 ; man 84 shock c=dark ; "Hết sạch?" 50 y16 s1.2 +1
+Người đầu tiên thấy có gì không ổn là những người làm nghề mai táng. Họ hết quan tài. Rồi tới những người bán hoa. Họ hết hoa để làm vòng hoa viếng.
+Bình thường không bao giờ hết như vậy, kể cả vào mùa cúm.
+@ paper : bars "Bình thường=1900,Tuần sương=4700" ; "người chết mỗi tuần" 50 y12 s0.9
+Rồi các cơ quan mới bắt đầu cộng sổ. Một tuần bình thường ở London có khoảng gần hai nghìn người mất. Tuần đó, bốn nghìn bảy trăm.
+Ở khu East End, nơi có nhiều nhà máy và nhà nghèo, tỷ lệ chết tăng gấp chín lần. Còn hơn cả trận dịch tả gần một trăm năm trước.
+@ grey : count 0 4000 30 40 "" s1.8 ; "ước tính năm 1953" 30 y64 s0.8 ; count 4000 12000 74 40 "" s1.8 +1 ; "nghiên cứu sau này" 74 y64 s0.8 +1
+Bốn nghìn người chết trong năm ngày. Và chưa dừng lại, vì trong những tháng sau đó, con số vẫn cao bất thường. Các nghiên cứu về sau tính ra có thể tới mười hai nghìn người.
+Nhiều hơn số người London chết trong bất kỳ tháng ném bom nào của thế chiến thứ hai. Mà không có một tiếng còi báo động nào.
+== Người ngồi cộng những con số | calm
+@ office : scientist 28 think c=dark ; 🧮 50 y48 s1.4 ; 📈 74 y44 s1.6 ; "Hai đường trùng nhau" 60 y16 s1.0 +1
+Có những người lặng lẽ ngồi cộng lại các tờ giấy báo tử. Họ vẽ hai đường trên cùng một trang giấy. Đường thứ nhất là lượng khói trong không khí mỗi ngày. Đường thứ hai là số người chết mỗi ngày.
+Hai đường lên cùng nhau, xuống cùng nhau, như hai bước chân của cùng một người. Không cần phải giải thích gì thêm.
+@ hospital : kid 30 sick sit ; woman 46 sad ; "Trẻ sinh năm 1952" 40 y16 s1.0 ; "Hen suyễn nhiều hơn" 70 y32 s0.9 +1
+Và hậu quả còn kéo dài hơn nhiều. Hơn sáu mươi năm sau, các nhà nghiên cứu tìm lại những người là em bé ở London vào đúng tháng 12 năm đó.
+So với những người sinh ra ở nơi khác, họ bị hen suyễn nhiều hơn hẳn. Năm ngày hít thở lúc mới lọt lòng, và lá phổi vẫn còn nhớ cho tới tận lúc về già. Đó là thứ mà không một bản báo cáo nào hồi năm 1952 kịp ghi vào.
+== Lỗi tại bệnh cúm | tense
+@ court : man 40 shrug c=dark hat=top ; woman 16 angry ; man 72 angry c=brown ; "Tại dịch cúm thôi mà" 42 y18 s1.0 +1
+Chính phủ phản ứng thế nào? Đầu tiên là phủ nhận. Họ nói số người chết thêm trong mấy tháng sau là do bệnh cúm. Sau này các nhà nghiên cứu xem lại, thì phải có một trận cúm cực lớn mới giải thích nổi. Mà không hề có.
+Có vị bộ trưởng còn than phiền rằng người dân cứ đòi chính phủ phải làm gì đó về thời tiết.
+@ shop : man 26 point c=dark ; 😷 54 y44 s1.8 ; "Khẩu trang miễn phí" 54 y16 s1.0 ; "không có tác dụng" 54 y76 s1.0 c=red +1
+Để cho có, họ phát ba triệu chiếc khẩu trang vải. Các chuyên gia của chính họ biết rõ rằng nó hầu như không ngăn được khí axit.
+Nhưng ít ra trông cũng như là có ai đó đang làm gì đó. Có mẹo còn buồn cười hơn: báo khuyên người ta quấn khăn len ướt quanh mặt, rồi cứ thế mà đi làm.
+@ hall : man 30 point angry c=brown ; "Dập lò sưởi của dân?" 64 y24 s1.0 ; 🔥 64 y50 s1.4 +1
+Cái khó là ở chỗ này. Thủ phạm không phải là một nhà máy độc ác nào. Thủ phạm là hàng triệu cái lò sưởi ấm cúng trong phòng khách. Là chính các nạn nhân.
+Với người Anh, ngọn lửa than là biểu tượng của gia đình. Ai dám tới từng nhà mà bảo người ta tắt nó đi?
+@ court : man 40 happy up c=navy ; 📜 62 y44 s1.8 ; "Luật Không khí sạch, 1956" 50 y16 s1.0 +1
+Phải mất bốn năm, với sự thúc ép của các nghị sĩ, bác sĩ và báo chí. Năm 1956, nước Anh thông qua Luật Không khí sạch. Một trong những luật đầu tiên trên thế giới thuộc loại này.
+Có những khu vực cấm khói. Người dân được trợ tiền để đổi lò sưởi. Nhà máy điện dời ra ngoài thành phố. Và dần dần, súp đậu biến mất khỏi London.
+== Màn sương vô hình | mystery
+@ city : you 26 think ; 📱 44 y48 s1.4 ; "AQI 180" 70 y34 s1.4 c=red +1 ; 😷 70 y60 s1.2 +1
+Chuyện xưa rồi, bạn có thể nghĩ vậy. Nhưng sáng nay bạn có mở ứng dụng xem chất lượng không khí không? Có những sáng mùa đông ở Hà Nội, con số ấy chuyển sang màu đỏ, màu tím.
+Lý do cũng gần giống hệt: trời lạnh, không gió, và một lớp khí ấm nằm phía trên như cái nắp vung.
+@ paper : ⚪ 24 y44 s2.0 ; "Sợi tóc" 24 y76 s0.9 ; 🔴 58 y44 s0.3 +1 ; "Bụi mịn" 58 y76 s0.9 +1 ; "nhỏ hơn 30 lần" 82 y44 s0.9 +1
+Khác một điều: màn sương năm 1952 có màu vàng, có mùi, nhìn là thấy. Còn bụi mịn ngày nay thì nhỏ hơn sợi tóc khoảng ba mươi lần. Bạn không ngửi thấy, không nhìn thấy, và nó đi thẳng từ phổi vào máu.
+Theo Tổ chức Y tế Thế giới, mỗi năm ô nhiễm không khí góp phần vào khoảng bảy triệu cái chết sớm. Mỗi ngày, trên thế giới lại có hơn một màn sương London.
+@ yellow : 😷 22 y42 s1.4 ; 🪟 50 y42 s1.4 +1 ; 🌳 78 y42 s1.4 +1 ; "N95" 22 y72 s1.0 ; "Đóng cửa" 50 y72 s0.8 +1 ; "Đừng chạy bộ" 80 y72 s0.8 +1
+Vậy bạn làm được gì? Ngày không khí xấu, đeo khẩu trang loại lọc được bụi mịn, chứ khẩu trang vải thì cũng như ba triệu chiếc hồi đó thôi.
+Đóng cửa sổ, đừng chạy bộ ngoài đường lúc sáng sớm, và đừng đốt rác, đốt rơm. Người già và em bé là những người chịu ảnh hưởng trước tiên. Hôm đó cũng vậy, mà bây giờ cũng vậy.
+@ street dawn : man 34 walk c=dark hat=bowler ; ☀️ 70 y34 s1.4 ; "Hít vào..." 34 y18 s1.0 ; "thở ra." 60 y18 s1.0 +1
+London mất mười hai nghìn người để học được một điều: thứ nguy hiểm nhất không phải lúc nào cũng đi kèm tiếng nổ. Đôi khi nó đến rất êm, và ai cũng bảo rằng, chuyện thường ấy mà.
+Bạn hít vào một hơi đi. Thở ra. Mỗi ngày bạn làm việc đó hơn hai mươi nghìn lần. Lần này, thử để ý một chút xem.
