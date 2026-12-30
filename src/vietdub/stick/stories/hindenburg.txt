@@ -1,0 +1,124 @@
+title: 34 giây thiêu rụi khách sạn bay lớn nhất thế giới: thảm họa Hindenburg
+about: Dài gần bằng tàu Titanic, có đàn piano và cả phòng hút thuốc, bên dưới 200.000 mét khối khí dễ cháy.
+source: History: The Hindenburg Disaster, 9 Surprising Facts | https://www.history.com/articles/the-hindenburg-disaster-9-surprising-facts
+source: World History Encyclopedia: The Hindenburg Disaster | https://www.worldhistory.org/article/2755/the-hindenburg-disaster/
+source: Wikipedia: Hindenburg disaster | https://en.wikipedia.org/wiki/Hindenburg_disaster
+source: Smithsonian Air and Space: Following the Hindenburg | https://airandspace.si.edu/stories/editorial/following-hindenburg
+tags: Hindenburg, khinh khí cầu, thảm họa, 1937, hàng không, lịch sử, chuyện có thật
+short: 11-14 | Hút thuốc dưới / 200.000 m³ khí cháy | Căn phòng liều lĩnh nhất thế giới
+short: 33-38 | 34 giây | Chuyện gì xảy ra trên bầu trời New Jersey?
+short: 45-48 | Cậu bé 14 tuổi / được nước cứu | Người phục vụ nhỏ nhất trên Hindenburg
+== Con cá voi trên trời | epic
+@ city clear : %khicau 54 y34 s4.0 float ; man 14 up shock c=brown hat=bowler ; woman 88 up happy c=pink ; "6 / 5 / 1937" 50 y88 s1.0
+Ngày 6 tháng 5 năm 1937, người dân New York chạy ra đường, trèo lên mái nhà, ngước nhìn. Một thứ khổng lồ màu bạc đang lặng lẽ trôi qua trên đầu, che cả nắng.
+Tên nó là Hindenburg. Nó vừa bay qua Đại Tây Dương, từ nước Đức. Chỉ còn vài tiếng nữa là nó hạ cánh. Và nó sẽ không bao giờ bay nữa.
+@ paper : bars "Boeing 747=71,Hindenburg=245,Titanic=269" ; "Chiều dài (mét)" 50 y12 s1.0
+Nó lớn cỡ nào? Hai trăm bốn mươi lăm mét. Gấp hơn ba lần một chiếc Boeing 747, chỉ ngắn hơn tàu Titanic có hai chục mét. Tới giờ, nó vẫn là một trong những vật bay lớn nhất mà con người từng làm ra.
+Vậy mà nó nhẹ hơn không khí. Hơn hai trăm tấn, lơ lửng như một cái bong bóng.
+@ sea clear : %khicau 34 y34 s2.0 float ; %titanic 70 y60 s1.4 ; "Tàu thủy: 5 tới 7 ngày" 72 y84 s0.8 ; "Hindenburg: 2 ngày rưỡi" 36 y12 s0.8 +1
+Hồi đó, chưa có máy bay nào chở khách qua Đại Tây Dương được. Muốn từ châu Âu sang Mỹ thì phải đi tàu thủy, say sóng gần một tuần. Hindenburg chỉ cần hai ngày rưỡi, mà êm tới mức người ta kể có thể dựng đứng cây bút trên bàn suốt chuyến đi.
+Năm 1936, nó bay ba mươi mấy chuyến, không ai trầy một miếng da. Cả thế giới tin rằng đây là tương lai.
+== Khách sạn trên mây | happy
+@ room : woman 24 happy c=purple ; rich 42 happy ; 🎹 68 y56 s1.6 ; "Đàn piano bằng nhôm" 50 y12 s1.0 +1
+Giá vé bốn trăm năm mươi đô la, thời đó gần bằng giá một chiếc xe hơi. Đổi lại, bạn có phòng riêng, có phòng ăn trải khăn trắng, có phòng đọc sách, có cả một cây đàn piano làm bằng nhôm, bọc da heo màu vàng.
+Hai bên hông là dãy cửa sổ nghiêng, mở ra được. Bạn tựa lan can, nhìn xuống những con cá voi bơi bên dưới.
+@ kitchen : man 28 hold c=white ; 🍗 48 y54 s1.0 ; 🍷 62 y54 s1.0 ; 🥚 76 y56 s0.8 ; "Bếp điện, không có lửa" 50 y12 s1.0
+Mỗi chuyến, bếp mang theo hàng trăm ký thịt tươi, tám trăm quả trứng, hai trăm năm chục chai rượu ngon. Bánh mì nướng mới mỗi sáng. Và toàn bộ bếp chạy bằng điện, không được có một ngọn lửa nào.
+Vì ngay phía trên đầu người đầu bếp là mười sáu cái túi khổng lồ, chứa hai trăm nghìn mét khối khí hydro. Loại khí dễ cháy bậc nhất trên đời.
+@ room : rich 26 happy hold=🚬 ; man 44 stand c=white ; 🚪 72 y52 s1.8 ; "Phòng hút thuốc, có thật" 50 y12 s1.0
+Bây giờ mới tới chỗ khó tin nhất. Trên con tàu ấy có một phòng hút thuốc. Bạn không nghe lầm đâu. Khách thời đó mà không được hút thuốc hai ngày rưỡi thì họ không chịu đi.
+Lúc lên tàu, ai cũng phải nộp lại hết diêm và bật lửa. Trong phòng hút thuốc chỉ có đúng một cái bật lửa điện, xích vào tường.
+@ room : man 28 guard c=white ; 🚪 48 y52 s1.6 ; 🚪 64 y52 s1.6 ; "Cửa đôi như tàu ngầm" 50 y12 s1.0 ; arrow 90 40 74 48 c=blue +1
+Muốn vào phải qua hai lớp cửa, như trong tàu ngầm. Không khí bên trong được bơm cho căng hơn bên ngoài, để khí hydro không lọt vào. Có một nhân viên đứng canh, không cho ai cầm điếu thuốc đang cháy đi ra.
+Nghe thì điên. Nhưng nó an toàn thật. Căn phòng ấy không phải là thủ phạm.
+== Ông bá tước cứng đầu | happy
+@ harbor : elder 24 happy c=navy hat=cap ; %khicau 62 y36 s2.6 float ; "Bá tước Zeppelin" 26 y12 s1.0
+Chuyện khinh khí cầu bắt đầu từ một ông già cứng đầu. Bá tước Ferdinand von Zeppelin, một vị tướng về hưu, tuổi đã ngoài sáu mươi, bán hết tài sản để làm tàu bay. Hàng xóm gọi ông là ông bá tước điên.
+Tàu đầu tiên bay được mười tám phút thì hỏng. Tàu thứ hai bị gió xé nát. Ông vẫn làm tiếp.
+@ field storm : elder 24 cry c=navy hat=cap ; 🔥 60 y46 s2.0 ; ✉️ 40 y34 s0.7 +1 ; 💰 82 y60 s1.0 +1 ; "Cả nước gửi tiền tới" 50 y12 s1.0 +1
+Năm 1908, giữa lúc cả nước Đức đang háo hức, tàu thứ tư bị gió giật đứt dây, và bốc cháy trước mặt hàng chục nghìn người. Ông bá tước, bảy mươi tuổi, trắng tay.
+Rồi thư bắt đầu tới. Trẻ con gửi tiền ống heo. Bà cụ gửi tiền dưỡng già. Người ta gửi cả xúc xích. Chỉ trong ít tuần, dân Đức góp cho ông sáu triệu mác. Từ đó mới có một hãng tàu bay.
+@ city : %khicau 34 y24 s1.4 float ; 🏙️ 66 y50 s2.0 ; arrow 46 26 60 30 c=red ; "Bến đỗ trên nóc nhà 102 tầng?" 50 y88 s0.9 +1
+Có một thời, người ta mê khinh khí cầu tới mức, khi xây tòa nhà Empire State ở New York, họ nói rằng cái chóp nhọn trên cùng sẽ là chỗ để tàu bay cập bến.
+Hành khách sẽ bước xuống bằng một cái cầu nhỏ, ở độ cao gần bốn trăm mét, giữa gió. Người ta thử vài lần, rồi thôi. May quá. Nhưng cái chóp thì tới giờ vẫn còn đó.
+== Vì sao lại dùng thứ khí đó? | tense
+@ lab : 🎈 28 y44 s1.6 float ; 🎈 70 y44 s1.6 float ; "Heli: không cháy" 28 y78 s0.9 ; "Hydro: cháy" 70 y78 s0.9 c=red ; "Chọn cái nào?" 50 y12 s1.0
+Ai mà chẳng biết hydro thì cháy. Người Đức cũng biết. Lúc thiết kế, họ đã định dùng khí heli, thứ khí trong bong bóng sinh nhật, không cháy được.
+Nhưng heli hiếm lắm. Cả thế giới lúc ấy hầu như chỉ có nước Mỹ có.
+@ office : rich 26 stand c=navy ; ❌ 50 y44 s1.4 +1 ; 🎈 50 y40 s1.0 ; man 76 sad c=grey ; "Mỹ: không bán" 50 y12 s1.1 +1
+Và nước Mỹ có luật cấm bán heli ra nước ngoài. Người ta sợ nó bị dùng cho quân sự. Vậy là các kỹ sư đành sửa lại, chuyển sang dùng hydro. Được cái nó nhẹ hơn, nên chở được nhiều khách hơn, họ còn thêm mấy phòng ngủ.
+Người Đức cũng rất tự tin. Họ bay bằng hydro mấy chục năm, và chưa từng có một hành khách nào thiệt mạng.
+@ street grey : %khicau 50 y34 s2.8 ; man 20 sad c=brown ; 📃 70 y62 s0.8 drop ; "Tấm biển quảng cáo của Hitler" 50 y12 s0.9 +1
+Nhưng con tàu ấy còn mang một thứ khác. Trên đuôi nó là chữ thập ngoặc rất to. Chính quyền Quốc xã bỏ tiền ra, và bắt nó bay khắp nước Đức, rải truyền đơn, phát loa ca ngợi Hitler.
+Ông Hugo Eckener, người đứng đầu hãng tàu, ghét Quốc xã ra mặt. Ông bị cấm nhắc tên trên báo. Người ta kể có lúc được gợi ý đặt tên tàu là Hitler, ông tảng lờ đi. Nghĩ lại thì hơi tiếc.
+== Chuyến bay cuối | mystery
+@ field dusk : %khicau 54 y32 s3.0 ; man 16 stand c=grey hat=cap ; woman 30 walk c=blue ; kid 40 walk ; "Frankfurt, 3 / 5 / 1937" 50 y86 s0.9
+Tối mùng 3 tháng 5, chuyến bay đầu tiên của mùa mới sang Mỹ cất cánh từ Frankfurt. Tàu chỉ có ba mươi sáu hành khách, còn trống một nửa. Chuyến về thì đã bán hết vé, vì nhiều người muốn sang London xem lễ đăng quang của vua Anh.
+Tổng cộng chín mươi bảy người trên tàu.
+@ sea storm : %khicau 50 y36 s2.4 L ; ⚡ 82 y30 s1.0 ; "Trễ 12 tiếng vì gió ngược" 50 y12 s0.9 +1
+Có một lá thư nặc danh cảnh báo có bom trên tàu. Hành lý được lục soát kỹ. Không có gì. Một ông làm xiếc tên Joseph Späh đi lại một mình xuống khoang sau để cho con chó cưng của mình ăn. Sau này ông bị nghi ngờ suốt nhiều năm.
+Gió ngược làm tàu trễ nửa ngày. Tới nơi, thì trên sân lại đang có giông. Thuyền trưởng Max Pruss quyết định bay lòng vòng chờ.
+@ field storm : %khicau 60 y30 s2.4 ; man 16 up c=blue ; man 28 up c=navy ; man 40 up c=grey ; "Lakehurst, New Jersey" 50 y12 s0.9
+Hơn bảy giờ tối, trời ngớt mưa. Dưới sân bay Lakehurst có hơn hai trăm người đứng chờ, để nắm dây kéo con tàu xuống. Có người nhà đi đón. Có các nhà báo, mà thật ra cũng không háo hức lắm. Chuyện này đã thành bình thường rồi.
+Một anh phát thanh viên trẻ, tên Herbert Morrison, đang thử một cái máy ghi âm mới.
+== 34 giây | tense
+@ field dusk : %khicau 54 y34 s3.0 ; line 40 48 36 80 s2 c=brown ; line 66 48 70 80 s2 c=brown ; man 20 up c=blue ; man 86 up c=navy ; "19 giờ 21: thả dây" 50 y12 s0.9
+Bảy giờ hai mươi mốt phút, hai sợi dây neo được thả xuống. Tàu còn cách mặt đất chừng chín chục mét. Hành khách đứng bên cửa sổ, vẫy tay. Có người đã nhìn thấy vợ mình ở dưới.
+Bốn phút sau, vài người trên sân thấy lớp vải gần đuôi tàu phập phồng, như có ai thở ở bên trong.
+@ field dusk shake flash : %khicau 54 y40 s3.0 r-14 ; 🔥 76 y30 s2.2 ; 🔥 64 y28 s1.8 +1 ; man 18 run scared L c=blue ; "19 giờ 25" 28 y12 s1.0 c=red
+Rồi một tiếng bụp, như ai vừa bật bếp ga. Một đốm lửa xanh, rồi vàng, rồi cả cái đuôi bùng lên. Lửa chạy dọc thân tàu nhanh hơn người chạy.
+Đuôi rơi xuống trước. Mũi tàu chổng lên trời, và lửa phụt ra từ mũi như từ ống khói.
+@ field dusk : 🔥 40 y50 s2.4 ; 🔥 62 y52 s2.8 ; 🔥 82 y56 s2.0 ; count 0 34 22 24 "giây" s1.4 c=red +1
+Ba mươi bốn giây. Tính từ đốm lửa đầu tiên, tới khi chỉ còn bộ xương sắt nằm trên cỏ. Bạn nghe tôi nói đoạn này lâu hơn chừng đó.
+Con tàu hai trăm bốn mươi lăm mét, mấy năm trời để xây, biến mất trong thời gian mà bạn cột một đôi dây giày.
+@ field night : man 28 cry c=grey hold=🎤 ; 🔥 70 y56 s2.0 ; "Ôi, nhân loại ơi!" 50 y12 s1.2 +1
+Anh Morrison vẫn cầm micro. Giọng anh vỡ ra: nó cháy rồi, nó rơi rồi, ôi, nhân loại ơi. Anh vừa khóc vừa nói tiếp, rồi xin lỗi, và phải chạy vào trong nhà để thở.
+Đoạn ghi âm ấy được phát trên khắp nước Mỹ ngày hôm sau. Đó là một trong những lần đầu tiên, người ở nhà được nghe một thảm họa bằng tai của người đang có mặt ở đó.
+== Người treo mình bên cửa sổ | tense
+@ field dusk : %khicau 60 y30 s3.0 r-10 ; man 48 armsout scared y60 c=grey ; 🔥 86 y22 s1.4 ; "Một diễn viên xiếc" 28 y12 s0.9
+Ông Joseph Späh, người làm xiếc mà lúc nãy tôi có nhắc, đập vỡ cửa sổ bằng chính cái máy quay phim của mình. Ông trèo ra ngoài, treo người trên bậu cửa, và chờ. Nghề của ông là giả làm người say đu trên cột đèn.
+Khi mặt đất còn cách chừng sáu, bảy mét, ông buông tay, lộn người như trên sân khấu, và chỉ bị trật mắt cá. Vợ con ông đang đứng nhìn ở dưới sân. Con chó của ông thì không thoát được.
+@ field dusk : man 30 run c=navy hat=cap ; 🔥 60 y52 s2.4 ; man 82 lie c=grey ; "Thuyền trưởng quay lại" 50 y12 s1.0 +1
+Các sĩ quan ở buồng lái phía trước là những người xuống sau cùng. Thuyền trưởng Max Pruss chạy ra được, rồi quay ngược vào trong để kéo đồng đội. Người ta phải giữ ông lại. Mặt ông bị bỏng nặng, để lại sẹo suốt đời.
+Thuyền trưởng Ernst Lehmann, người đi cùng chuyến với tư cách quan sát, tự bước ra được, nhưng mất ngày hôm sau. Ông cứ nhắc đi nhắc lại một câu: tôi không hiểu.
+== Những người bước ra từ lửa | sad
+@ field night : kid 34 run scared c=white ; 💦 34 y34 s1.6 +1 ; 🔥 66 y50 s2.4 ; "Werner Franz, 14 tuổi" 50 y12 s0.9
+Trên tàu có một cậu bé mười bốn tuổi, tên Werner Franz, làm phụ bếp. Lúc đó cậu đang cất chén đĩa. Lửa ập tới, và cậu đứng chết trân. Đúng lúc ấy, bồn nước ở ngay trên đầu cậu vỡ tung.
+Nước dội xuống, ướt sũng từ đầu tới chân. Cậu tỉnh ra.
+@ field night : kid 30 run c=white ; 🚪 14 y60 s1.2 ; arrow 40 60 80 60 c=red +1 ; "Đá cửa, chờ, rồi nhảy" 50 y12 s1.0
+Cậu đá tung cái cửa dùng để đưa thức ăn lên tàu, nhìn xuống, chờ cho mặt đất tới gần, rồi nhảy. Thân tàu nẩy lên một cái, vừa đủ cho cậu chạy ra. Cậu chạy ngược gió, để lửa không đuổi kịp.
+Hôm sau, cậu quay lại đống đổ nát, xin tìm chiếc đồng hồ của ông nội cho. Và tìm thấy thật. Cậu sống tới chín mươi hai tuổi.
+@ field night : woman 26 push scared c=blue ; kid 44 fall c=green ; kid 56 fall c=red ; 🔥 80 y40 s2.0 ; "Bà mẹ ném con ra cửa sổ" 50 y12 s0.9 +1
+Bà Matilde Doehner đi cùng ba đứa con. Lửa tràn tới, bà bế từng đứa con trai, ném qua cửa sổ cho người ở dưới đỡ. Đứa đầu đập vào khung rơi trở lại, bà ném lần nữa.
+Hai cậu bé sống. Cô con gái lớn mười bốn tuổi thì không qua khỏi, cha các em cũng vậy. Cậu út Werner Doehner, tám tuổi khi đó, là người sống sót cuối cùng. Ông mất năm 2019.
+@ paper : count 0 62 30 44 "sống" s1.4 ; count 0 36 72 44 "mất" s1.4 c=red +1 ; "Nhiều người không ngờ" 50 y12 s1.0
+Xem cuốn phim đó, ai cũng nghĩ là không ai sống nổi. Nhưng sáu mươi hai trong số chín mươi bảy người đã sống. Ba mươi lăm người trên tàu qua đời, cùng một người thợ ở dưới đất.
+Vì hydro nhẹ, nên lửa bốc thẳng lên trời. Ai ở gần cửa sổ, nhảy đúng lúc, thì có cơ hội. Nhiều nhân viên mặt đất đã quay ngược lại, chạy vào trong lửa để kéo người ra.
+== Những lá thư cháy sém | sad
+@ field grey : ✉️ 30 y58 s1.0 ; ✉️ 46 y64 s0.8 ; ✉️ 62 y58 s0.9 ; police 80 stand ; "17.000 lá thư" 46 y12 s1.0
+Trên tàu có khoảng mười bảy nghìn lá thư. Mấy ngày sau, người ta bới trong tro, nhặt lại được hơn ba trăm lá, mép cháy đen, nhưng vẫn còn đọc được địa chỉ.
+Bưu điện bỏ từng lá vào một cái bao trong suốt, đóng dấu, rồi đem giao tận nơi. Hãy tưởng tượng người đưa thư gõ cửa, và đưa cho bạn một lá thư mùi khói.
+@ room : woman 28 sad c=blue ; ✉️ 50 y50 s1.2 ; 💰 76 y56 s1.2 ; "Lá thư đắt nhất" 50 y12 s1.0 +1
+Bây giờ, mỗi lá thư ấy là một báu vật của người sưu tầm, có lá bán được mấy chục nghìn đô la. Người gửi chỉ muốn nói những chuyện rất thường: con khỏe, thời tiết đẹp, mẹ nhớ giữ gìn.
+Những câu như vậy, chúng ta gửi đi mỗi ngày, và chẳng bao giờ nghĩ nó sẽ thành lịch sử.
+== Ai đốt nó? | mystery
+@ office : police 26 think ; "Bom?" 50 y28 s1.2 ; "Sét?" 74 y28 s1.2 ; "Tia lửa tĩnh điện?" 62 y48 s1.0 c=red +1 ; "Điều tra" 40 y10 s0.8
+Rốt cuộc là vì sao? Người ta nghi bom, nghi người, nghi sét. Không ai tìm được bằng chứng nào cho chuyện phá hoại. Cả hai cuộc điều tra của Mỹ và của Đức đều đi tới một điều đơn giản hơn nhiều.
+Có một chỗ bị rò khí ở gần đuôi. Có thể vì một sợi dây thép đứt, quất rách túi khí khi tàu quẹo gấp.
+@ field storm : %khicau 54 y32 s2.4 ; ⚡ 70 y26 s0.7 +1 ; line 40 44 38 80 s2 c=brown ; "Như lúc bạn cởi áo len" 50 y88 s0.9 +1
+Con tàu vừa bay qua cơn giông, mang đầy điện tĩnh. Sợi dây ướt chạm xuống đất, điện chạy đi. Khung sắt thì xả hết, lớp vải bọc thì chưa. Giữa hai thứ đó, nhảy ra một tia lửa bé xíu.
+Đúng loại tia lửa mà bạn thấy khi cởi áo len mùa đông. Nó gặp chỗ rò khí. Và thế là hết. Dù vậy, tới nay vẫn còn người chưa đồng ý hoàn toàn.
+== Có phải lỗi của lớp sơn? | calm
+@ lab : scientist 26 think ; 🎨 52 y54 s1.4 ; 🔥 76 y54 s1.4 ; "Sơn bằng thuốc phóng tên lửa?" 50 y12 s0.8 ; "Không hẳn" 64 y30 s1.0 c=red +1
+Có một giả thuyết lan rất rộng trên mạng: rằng khí hydro bị oan, thủ phạm là lớp sơn, vì trong đó có bột nhôm và ôxít sắt, giống như thuốc phóng tên lửa.
+Nghe rất hay. Nhưng khi người ta lấy vải cùng loại ra đốt thử, thì lớp sơn đó cháy chậm rì. Phải mất cả mấy chục tiếng mới cháy hết một con tàu. Vậy nên không: thủ phạm vẫn là hydro. Câu chuyện càng bất ngờ thì càng phải kiểm tra lại.
+== Cái chết của một giấc mơ | calm
+@ village grey : %khicau 50 y40 s2.4 ; 🔨 24 y56 s1.0 ; ✈️ 80 y30 s1.0 +1 ; "Đem nấu chảy" 50 y12 s1.0
+Con tàu chị em với nó, Graf Zeppelin hai, gần như chưa kịp chở khách. Ba năm sau, Quốc xã ra lệnh phá hết, lấy nhôm đi làm máy bay chiến đấu. Thời của những con cá voi bạc chấm dứt.
+Điều lạ là, trước đó đã có những tai nạn khí cầu còn chết nhiều người hơn. Nhưng chỉ có tai nạn này là có người quay phim.
+@ street : woman 24 shock c=pink ; man 40 shock c=brown hat=bowler ; 🎥 70 y50 s1.6 ; "Hai năm an toàn, 34 giây trong phim" 50 y12 s0.8 +1
+Người ta ngồi trong rạp, nhìn thấy nó cháy, và không ai muốn mua vé nữa. Một giấc mơ có thể chịu được những con số xấu. Nhưng nó không chịu nổi một đoạn phim.
+Chỉ hai năm sau, máy bay chở khách bắt đầu bay qua Đại Tây Dương. Nhanh hơn, ồn hơn, chật hơn. Không có đàn piano.
+@ field clear : you 24 up happy ; %khicau 64 y32 s2.0 float ; "Bơm heli, đang thử lại" 50 y86 s0.9 +1
+Bây giờ, có vài công ty đang làm lại những con tàu như vậy, lần này bơm bằng heli. Nó chậm, êm, ít tốn nhiên liệu, và không cần đường băng.
+Biết đâu, có ngày bạn sẽ được tựa vào một khung cửa sổ mở, nhìn xuống những con cá voi, và uống một ly cà phê, trên trời, thật chậm. Chỉ có điều, đừng xin phòng hút thuốc.

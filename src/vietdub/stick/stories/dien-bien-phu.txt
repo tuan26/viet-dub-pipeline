@@ -6,8 +6,8 @@ source: VietnamPlus: Toàn cảnh 56 ngày đêm Điện Biên Phủ | https://w
 source: Wikipedia: Battle of Dien Bien Phu | https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu
 tags: Điện Biên Phủ, Võ Nguyên Giáp, lịch sử Việt Nam, 1954, xe đạp thồ, chuyện có thật
 short: 9-12 | 1 chiếc xe đạp / chở hơn 300 ký | Vũ khí bí mật làm người Pháp không tin nổi
-short: 21-26 | Kéo pháo vào / rồi... kéo pháo ra | Quyết định khó khăn nhất đời tướng Giáp
-short: 27-29 | Bịt khẩu pháo / bằng cả thân mình | Những người lính trẻ trên đường kéo pháo
+short: 23-28 | Kéo pháo vào / rồi... kéo pháo ra | Quyết định khó khăn nhất đời tướng Giáp
+short: 29-31 | Bịt khẩu pháo / bằng cả thân mình | Những người lính trẻ trên đường kéo pháo
 == Cái bẫy trong thung lũng | mystery
 @ mountain clear : general 26 smug c=khaki hat=police ; "Cứ để họ tới đây!" 34 y12 s1.0 ; 🪂 54 y30 s1.0 drop ; 🪂 68 y24 s1.0 drop ; 🪂 82 y32 s1.0 drop
 Tháng 11 năm 1953, hàng nghìn lính dù Pháp nhảy xuống một thung lũng ở tận cùng Tây Bắc Việt Nam. Nó tên là Điện Biên Phủ. Dài gần hai chục cây số, bốn bề là núi, và rất xa.
@@ -31,6 +31,10 @@ Nhiều chiếc xe ấy là hiệu Peugeot, làm tại nước Pháp. Sau này c
 @ forest : woman 24 carry c=black hat=nonla ; woman 38 carry c=brown hat=nonla ; viet 54 carry hat=nonla ; count 0 260000 72 20 "người" s1.2 +1 ; "Dân công" 30 y30 s1.0
 Hơn hai trăm sáu mươi nghìn dân công. Nông dân, phụ nữ, thanh niên, đồng bào Thái, Mông, Tày. Họ góp gạo, góp rau, góp cả con trâu cày của nhà mình.
 Có chị vừa đi vừa hát, gánh gạo qua đèo Pha Đin. Có người đi mãi không về. Không ai trong số họ mặc quân phục.
+== Con đường không tên trên bản đồ | tense
+@ forest night : viet 22 dig c=green hat=vhat ; woman 38 dig c=brown hat=nonla ; 💥 66 y60 s1.4 ; ✈️ 80 y22 s1.0 ; "Ban ngày bom phá, ban đêm người lấp" 50 y12 s0.8 +1
+Muốn đi tới Điện Biên thì phải có đường. Máy bay Pháp ngày nào cũng ném bom xuống mấy con đèo, mấy ngã ba. Họ tính rằng chỉ cần cắt đường, thì đối phương đói, và tự rút.
+Nhưng cứ tối xuống, hàng nghìn người từ trong rừng bước ra, với cuốc và rổ. Họ lấp hố bom, bắc lại cầu, có chỗ đặt cầu chìm dưới mặt nước mấy phân để máy bay không nhìn thấy. Tới nửa đêm, đoàn xe lại chạy.
 == Dốc cao hơn cả lòng gan | tense
 @ mountain night : viet 14 pull c=green hat=vhat ; viet 26 pull c=green hat=vhat ; viet 38 pull c=green hat=vhat ; line 44 56 60 60 s3 c=brown ; %phao 74 y60 s2.0 ; "2,4 tấn, kéo bằng tay" 50 y12 s1.0
 Còn đại bác thì sao? Mỗi khẩu pháo nặng hơn hai tấn. Xe kéo tới bìa rừng là hết đường. Từ đó, mười mấy cây số, dốc có chỗ dựng đứng sáu mươi độ. Cả trăm người bám vào dây rừng mà kéo.

@@ -1,0 +1,119 @@
+title: Con tàu bay suốt gần 50 năm, xa nhà hơn 24 tỉ cây số, và vẫn còn gọi về
+about: Voyager 1 mạnh không bằng cái chìa khóa xe hơi của bạn. Nó đang ở nơi chưa vật nào do con người làm ra từng tới.
+source: NASA: Voyager | https://science.nasa.gov/mission/voyager/
+source: NASA JPL: Voyager mission status | https://voyager.jpl.nasa.gov/mission/status/
+source: NASA: The Golden Record | https://science.nasa.gov/mission/voyager/voyager-golden-record-overview/
+source: Planetary Society: Pale Blue Dot | https://www.planetary.org/worlds/pale-blue-dot
+tags: Voyager, NASA, vũ trụ, Đĩa vàng, Carl Sagan, chấm xanh mờ, thiên văn, chuyện có thật
+short: 1-6 | Con tàu gọi về / bằng tiếng vô nghĩa | 5 tháng sửa máy tính cách 24 tỉ km
+short: 35-40 | Bức ảnh mà / mọi người đều có mặt | Chấm xanh mờ chụp từ 6 tỉ km
+short: 41-44 | Thư gửi / người ngoài hành tinh | Có gì bên trong chiếc đĩa vàng?
+== Cuộc gọi vô nghĩa | mystery
+@ lab : scientist 28 shock ; 💻 52 y54 s1.4 ; "010101010101" 70 y26 s1.0 c=red ; "14 / 11 / 2023" 34 y12 s0.9
+Tháng 11 năm 2023, ở California, một kỹ sư nhìn vào màn hình và thấy lạnh sống lưng. Con tàu già nhất, xa nhất của loài người vừa gửi về một tin nhắn. Nhưng tin nhắn đó hoàn toàn vô nghĩa. Số không, số một, số không, số một.
+Như bà nội gọi điện cho bạn, mà bên kia chỉ có tiếng tút tút.
+@ space stars : 🛰️ 76 y40 s1.4 ; 🌍 16 y60 s0.6 ; arrow 24 58 66 42 c=blue ; "22 tiếng rưỡi mới tới nơi" 50 y12 s0.9 +1
+Con tàu tên là Voyager 1. Lúc đó nó cách ta hơn hai mươi bốn tỉ cây số. Bạn nói một câu, câu đó bay với tốc độ ánh sáng, thì hai mươi hai tiếng rưỡi sau nó mới nghe thấy. Rồi phải chờ thêm chừng đó nữa để nghe nó trả lời.
+Hỏi thăm một câu, mất gần hai ngày.
+@ office : oldman 26 think c=white ; 📚 46 y58 s1.4 ; scientist 72 write ; "Hướng dẫn sử dụng năm 1977" 50 y12 s0.9 +1
+Máy tính của nó có bộ nhớ chưa tới bảy mươi ki lô bai, nhỏ hơn cả một tấm hình mờ trong điện thoại của bạn. Những người thiết kế ra nó, nhiều người đã mất. Kỹ sư phải lục lại những tập giấy đã ngả vàng.
+Họ tìm ra: một con chip bộ nhớ đã chết. Chỉ một con thôi.
+@ lab : scientist 24 happy ; scientist 40 happy ; scientist 56 cry ; "Nó tỉnh lại rồi!" 50 y12 s1.2 c=red +1 ; 💻 80 y56 s1.2
+Không thể bay tới đó để thay. Vậy nên họ cắt đoạn chương trình bị hỏng ra thành nhiều khúc, và nhét vào những chỗ trống khác nhau. Như dọn đồ qua mấy cái ngăn kéo còn dư, khi cái tủ chính bị sập.
+Ngày 20 tháng 4 năm 2024, sau năm tháng, tin nhắn tới. Nó nói chuyện bình thường trở lại. Cả căn phòng vỡ òa.
+== Cơ hội 176 năm mới có một lần | happy
+@ paper : circle 14 y50 s0.8 c=gold ; circle 36 y44 s0.6 c=brown ; circle 54 y50 s0.6 c=gold ; circle 72 y42 s0.5 c=blue ; circle 90 y50 s0.5 c=navy ; "Sao Mộc, Thổ, Thiên Vương, Hải Vương" 50 y12 s0.8 ; line 14 50 90 50 s2 c=red +1
+Chuyện bắt đầu từ một anh thực tập sinh. Mùa hè năm 1965, Gary Flandro ngồi vẽ đường đi của các hành tinh, và nhận ra: vào cuối những năm bảy mươi, bốn hành tinh khổng lồ sẽ nằm về cùng một phía.
+Nghĩa là một con tàu có thể ghé thăm cả bốn, trong một chuyến. Dịp như vậy, một trăm bảy mươi sáu năm mới có một lần. Lần trước, người ta còn đi bằng xe ngựa.
+@ space : circle 50 y52 s1.6 c=brown ; 🛰️ 20 y74 s0.9 ; arrow 28 70 60 78 c=blue ; arrow 66 70 88 28 c=red +1 ; "Bám nhờ xe tải" 50 y12 s1.0 +1
+Nhưng đi xa vậy thì xăng đâu cho đủ? Mẹo là ăn ké. Con tàu bay sát sau lưng một hành tinh, bị nó kéo theo, rồi văng ra, nhanh hơn hẳn lúc tới. Giống như bạn trượt patin, nắm nhẹ vào đuôi một chiếc xe tải đang chạy.
+Còn sao Mộc thì chậm lại một chút. Chậm rất ít, khoảng ba mươi phân sau một nghìn tỉ năm. Nó chưa thấy phàn nàn gì.
+@ office : rich 28 shrug ; scientist 60 smug ; "Chỉ cho tiền đi 2 hành tinh thôi" 40 y12 s0.8 ; "Dạ..." 66 y28 s1.0 +1
+Quốc hội Mỹ không chịu chi cho cả bốn hành tinh. Chỉ duyệt tiền đi sao Mộc và sao Thổ, năm năm là xong. Các kỹ sư gật đầu dạ vâng.
+Rồi họ âm thầm làm con tàu thật chắc, thừa sức bay xa hơn nhiều. Có người sau này cười, bảo rằng: chúng tôi chỉ quên không báo lại thôi.
+@ lab : scientist 30 hold ; woman 48 hold c=pink ; "Giấy bạc gói đồ ăn" 50 y12 s1.0 +1 ; 🛰️ 76 y50 s1.6
+Còn mấy tuần nữa là phóng, họ mới biết sao Mộc có vùng phóng xạ mạnh hơn dự tính rất nhiều. Dây điện bên ngoài cần bọc thêm một lớp kim loại. Không kịp đặt hàng nữa.
+Vậy là có người chạy ra siêu thị, mua giấy bạc loại để gói đồ ăn, lau sạch bằng cồn, rồi quấn vào dây cáp. Con tàu xa nhất của loài người đang mặc một lớp giấy gói gà nướng.
+== Hai anh em sinh đôi | happy
+@ paper : 🛰️ 34 y48 s1.8 ; 🚗 74 y54 s1.6 ; "Nặng 722 ký" 34 y80 s0.9 ; "Bằng một chiếc xe hơi nhỏ" 72 y80 s0.8 +1 ; "Voyager 1 và 2" 50 y12 s1.0
+Hai con tàu giống hệt nhau, mỗi chiếc nặng khoảng bảy trăm ký, bằng một chiếc xe hơi nhỏ. Trên đầu là một cái chảo ăng ten rộng gần bốn mét. Bên hông là một cánh tay dài mười ba mét để đo từ trường.
+Tại sao lại phóng tới hai chiếc? Vì thời đó, tàu vũ trụ hỏng là chuyện bình thường. Gửi hai thì may ra còn một. Không ai ngờ là cả hai đều không chịu chết.
+@ lab : scientist 26 think ; 💻 48 y56 s1.0 ; 📱 72 y50 s1.4 ; "Điện thoại bạn mạnh hơn cả triệu lần" 50 y12 s0.8 +1
+Máy tính của chúng chậm tới mức buồn cười. Điện thoại trong túi bạn mạnh hơn nó hàng triệu lần. Nó ghi dữ liệu vào một cuộn băng từ, giống hệt cái máy cát xét của ba mẹ bạn ngày xưa.
+Mà cuộn băng đó chạy hàng nghìn cây số băng, suốt mấy chục năm, vẫn không đứt. Cái điện thoại của bạn thì được mấy năm?
+== Đi rồi | epic
+@ sea shake : 🚀 50 y52 s2.0 float ; "Mùa hè 1977" 50 y12 s1.0
+Voyager 2 bay lên trước, ngày 20 tháng 8 năm 1977. Voyager 1 bay sau hai tuần, nhưng đi đường tắt nên vượt lên trước, vì vậy mới mang số một. Ai đã từng ra khỏi nhà sau mà tới nơi trước thì chắc hiểu cảm giác đó.
+Voyager 1 suýt nữa không đi được. Tên lửa bị rò nhiên liệu, và khi tắt máy, nó chỉ còn đủ xăng cho hơn ba giây nữa.
+@ space : circle 60 y50 s2.4 c=brown ; 🔴 66 y60 s0.7 ; 🛰️ 20 y34 s1.0 ; "Sao Mộc, 1979" 34 y12 s1.0
+Hai năm sau, sao Mộc hiện ra. Vết đỏ to hơn cả trái đất, một cơn bão đã xoáy suốt mấy trăm năm. Các nhà khoa học đứng chen nhau trước màn hình, mỗi vài phút lại có một tấm ảnh mà chưa ai trong lịch sử từng nhìn thấy.
+Rồi họ nhìn sang một mặt trăng nhỏ của nó, tên là Io.
+@ office night : woman 30 shock c=blue ; 💻 52 y56 s1.0 ; 🌋 76 y46 s1.6 +1 ; "Linda Morabito" 34 y12 s1.0
+Linda Morabito, một kỹ sư dẫn đường, đang làm việc rất chán: tăng độ sáng tấm ảnh để tìm vị trí mấy ngôi sao. Cô thấy có một cái quầng kỳ lạ bên rìa Io. Lúc đầu cô tưởng là có một mặt trăng khác nấp ở sau.
+Đó là khói của một ngọn núi lửa đang phun, cao gần ba trăm cây số. Lần đầu tiên con người nhìn thấy núi lửa hoạt động ngoài trái đất.
+@ space : 🪐 56 y50 s2.6 ; 🛰️ 18 y32 s1.0 ; "Sao Thổ, 1980" 32 y12 s1.0
+Rồi tới sao Thổ. Những cái vành mà nhìn từ xa tưởng trơn tru, hóa ra là hàng nghìn vòng nhỏ, như rãnh của một cái đĩa nhạc.
+Ở đây Voyager 1 phải chọn. Đi tiếp để ghé sao Diêm Vương, hay ngoặt sang xem Titan, mặt trăng có khí quyển dày. Người ta chọn Titan. Cú ngoặt ấy hất nó văng lên trên, rời khỏi mặt phẳng của các hành tinh, mãi mãi.
+@ space : 🔵 34 y50 s1.6 ; 🔵 72 y50 s1.6 ; "Thiên Vương, 1986" 30 y80 s0.8 ; "Hải Vương, 1989" 74 y80 s0.8 ; "Chỉ một vị khách từng ghé" 50 y12 s0.9 +1
+Còn Voyager 2 thì đi tiếp một mình. Sao Thiên Vương, năm 1986. Sao Hải Vương, năm 1989, với những cơn gió hai nghìn cây số một giờ, và một mặt trăng phun ra những cột khí lạnh.
+Tới giờ, đó vẫn là con tàu duy nhất từng ghé hai nơi này. Mọi tấm ảnh chụp gần của chúng trong sách giáo khoa của con bạn, là do nó chụp.
+== Lần suýt mất Voyager 2 | tense
+@ office night : scientist 26 scared ; 📻 48 y56 s1.0 ; "Quên gọi cho nó..." 50 y12 s1.0 +1 ; 🛰️ 80 y34 s1.0
+Voyager 2 suýt nữa đã không đi được tới đâu cả. Tháng 4 năm 1978, mọi người mải lo cho Voyager 1 mà quên gửi lệnh cho nó suốt một tuần. Nó tưởng máy thu của mình hỏng, nên tự động chuyển sang máy dự phòng.
+Máy dự phòng thì bị lỗi. Quay lại máy chính, thì máy chính chết luôn. Từ đó, nó chỉ còn một bên tai, mà lại là bên tai lãng.
+@ lab : scientist 28 point ; "Nghe được đúng 1 tần số" 50 y12 s0.9 ; bars "Trước=100,Sau=1" +1
+Cái máy thu còn lại chỉ nghe được một dải tần rất hẹp, và dải đó cứ trôi đi mỗi khi nhiệt độ thay đổi. Kỹ sư phải đoán xem hôm nay nó đang nghe ở đâu, rồi nói đúng vào chỗ đó.
+Họ đoán như vậy, mỗi tuần, từ năm 1978 tới bây giờ. Sao Thiên Vương và sao Hải Vương, tất cả những gì ta biết từ gần, đều đi qua bên tai lãng ấy.
+== Chấm xanh mờ | sad
+@ space : 🛰️ 24 y44 s1.4 ; "Quay đầu lại đi" 50 y12 s1.0 +1 ; ☀️ 86 y48 s0.4
+Ngày 14 tháng 2 năm 1990, đúng ngày lễ tình nhân. Voyager 1 đã xong việc. Máy ảnh sắp bị tắt vĩnh viễn, để tiết kiệm điện. Nhà thiên văn Carl Sagan xin một điều cuối cùng: cho nó quay đầu lại, chụp nhà một tấm.
+Nhiều người phản đối: ảnh đó chẳng có giá trị khoa học gì. Ông xin suốt gần mười năm.
+@ dark : line 30 0 62 100 s6 c=brown ; 🔵 47 y52 s0.1 ; circle 47 y52 s0.4 c=blue +1 ; "Mình ở đây" 70 y52 s1.0 +1
+Từ sáu tỉ cây số, trái đất chỉ là một chấm xanh, chưa bằng một điểm ảnh, lơ lửng trong một vệt nắng.
+Sagan viết: trên cái chấm đó là tất cả những người bạn yêu, tất cả những người bạn biết, mọi vị vua và mọi người nông dân, mọi cặp tình nhân, từng sống từ trước tới giờ. Trên một hạt bụi, treo trong một tia nắng.
+@ dark : you 30 up ; 🔵 70 y30 s0.15 ; "Mọi cuộc chiến, vì một góc của cái chấm" 50 y12 s0.8 +1
+Ông nói: hãy nghĩ tới những dòng sông máu mà các vị tướng đã làm đổ ra, chỉ để làm chủ, trong một lát, một phần nhỏ của cái chấm ấy.
+Ba mươi bốn phút sau tấm ảnh đó, máy ảnh của Voyager 1 tắt. Nó chưa bao giờ mở mắt lại nữa.
+== Chiếc đĩa vàng | happy
+@ room : scientist 28 happy ; woman 46 happy c=pink ; 📀 74 y48 s1.8 ; "Nếu có ai nhặt được thì sao?" 50 y12 s0.9
+Trên mỗi con tàu có gắn một chiếc đĩa bằng đồng mạ vàng. Trong đó là lời chào của trái đất, phòng khi có ai đó ngoài kia nhặt được. Có một nhóm nhỏ chỉ được cho chưa tới một năm để trả lời câu hỏi: loài người là gì?
+Họ chọn một trăm mười mấy tấm hình. Tiếng mưa, tiếng dế, tiếng voi, tiếng một nụ hôn, tiếng mẹ dỗ con.
+@ paper : "Xin chào!" 26 y24 s1.0 ; "Hello" 70 y20 s1.0 ; "Bonjour" 24 y48 s1.0 ; "Namaste" 74 y44 s1.0 ; "55 thứ tiếng" 50 y76 s1.3 c=red +1
+Có lời chào bằng năm mươi lăm thứ tiếng, trong đó có cả tiếng Việt. Có lời chào tiếng Hạ Môn hỏi rất dễ thương: các bạn ở ngoài đó khỏe không, ăn cơm chưa? Rảnh thì ghé chơi nha.
+Đúng là người châu Á. Gặp ai cũng hỏi ăn cơm chưa, kể cả người ngoài hành tinh.
+@ stage : man 26 happy c=black hold=🎸 ; 🎵 46 y34 s1.0 float ; 👽 76 y54 s1.4 ; "Gửi thêm Chuck Berry đi!" 50 y12 s0.9 +1
+Nhạc thì có Bach, Beethoven, trống châu Phi, và một bài rock của Chuck Berry. Có người chê: nhạc đó trẻ con quá. Sagan đáp: thì trái đất cũng có nhiều trẻ con mà.
+Một chương trình hài sau đó đùa rằng: người ngoài hành tinh đã trả lời rồi. Họ nhắn đúng bốn chữ: gửi thêm Chuck Berry.
+@ hospital : woman 40 lie happy c=pink ; ❤️ 60 y40 s1.4 beat ; "Sóng não của người đang yêu" 50 y12 s0.9 +1
+Có một chi tiết ít ai biết. Cô Ann Druyan, người phụ trách chiếc đĩa, đã cho ghi lại sóng não và nhịp tim của mình vào đó. Vài ngày trước, qua điện thoại, cô và Carl Sagan vừa nói với nhau rằng họ sẽ cưới.
+Vậy là trên con tàu ấy có nhịp tim của một người phụ nữ hai mươi bảy tuổi vừa mới biết yêu. Ông mất năm 1996. Còn nhịp tim đó thì vẫn đang bay.
+== Bản đồ nhà mình | mystery
+@ paper : circle 34 y50 s0.3 c=gold ; line 34 50 76 22 s2 c=dark ; line 34 50 84 48 s2 c=dark ; line 34 50 70 78 s2 c=dark ; line 34 50 12 24 s2 c=dark ; line 34 50 10 74 s2 c=dark ; "Địa chỉ: Mặt Trời" 50 y10 s1.0
+Trên vỏ hộp của chiếc đĩa có một hình vẽ lạ, trông như ngôi sao nhiều cánh. Đó là bản đồ. Nó chỉ chỗ của mặt trời, dựa vào mười bốn ngôi sao chết, mỗi ngôi nhấp nháy theo một nhịp riêng, như mười bốn ngọn hải đăng.
+Có người lo lắng: ghi địa chỉ nhà ra như vậy, lỡ gặp kẻ xấu thì sao? Cũng có lý. Nhưng để tìm được chiếc đĩa bé tí ấy giữa bóng tối, thì họ phải giỏi tới mức đã biết chỗ của ta từ lâu rồi.
+@ room : man 26 point c=navy ; woman 44 point c=red ; "Kèm theo cả đầu kim để nghe" 50 y12 s0.9 +1 ; 📀 74 y50 s1.6
+Người ta còn gửi kèm một cái kim đọc đĩa, và hình vẽ hướng dẫn cách quay cho đúng tốc độ. Vì chắc gì người ngoài hành tinh còn giữ máy hát.
+Trong đĩa có cả lời của tổng thống Mỹ lúc ấy, ông Jimmy Carter. Ông viết: đây là món quà từ một thế giới nhỏ bé, xa xôi. Chúng tôi đang cố sống sót qua thời của mình, để có thể sống tới thời của các bạn.
+== Ra khỏi nhà | epic
+@ space : circle 24 y52 s2.0 c=gold ; ☀️ 24 y52 s0.8 ; 🛰️ 78 y40 s1.2 ; "25 / 8 / 2012" 50 y12 s1.0 ; "Khoảng giữa các vì sao" 62 y80 s0.8 +1
+Mặt trời thổi ra một luồng gió, tạo thành một cái bong bóng khổng lồ bao quanh tất cả các hành tinh. Ngày 25 tháng 8 năm 2012, Voyager 1 chui ra khỏi bong bóng đó. Vật đầu tiên do con người làm ra, bước vào khoảng không giữa các vì sao.
+Voyager 2 theo sau, năm 2018. Ở ngoài đó, nó nghe được một tiếng ngân rất khẽ, đều đều. Là tiếng của khí loãng giữa các ngôi sao.
+@ paper : bars "Bóng đèn nhà bạn=9,Đài phát Voyager=23" ; "Công suất (watt)" 50 y12 s1.0
+Đài phát của nó mạnh khoảng hai mươi ba watt, cỡ cái bóng đèn trong tủ lạnh. Tới được trái đất, tín hiệu yếu hơn cả tỉ tỉ lần, phải dùng những cái chảo ăng ten rộng bảy mươi mét mới bắt được.
+Năm 2023, có người gõ nhầm một lệnh, làm ăng ten của Voyager 2 lệch đi hai độ. Mất liên lạc hai tuần. Người ta phải hét thật to vào vũ trụ, bằng cái ăng ten mạnh nhất, và nó nghe thấy.
+@ space : 🛰️ 46 y46 s1.6 ; 🔋 72 y40 s1.0 ; "Mỗi năm mất 4 watt" 50 y12 s1.0 +1
+Điện của nó tới từ một cục chất phóng xạ nguội dần, mỗi năm yếu đi bốn watt. Vậy nên cứ vài năm, các kỹ sư lại phải họp, và chọn xem sẽ tắt thứ gì. Máy sưởi. Rồi từng dụng cụ một.
+Có lúc máy đẩy nhỏ dùng để giữ thăng bằng bị mòn, họ thử bật lại bộ máy dự phòng đã ngủ yên suốt ba mươi bảy năm. Nó nổ máy ngay lần đầu tiên. Có những thiết bị bị tắt sưởi, lạnh tới âm mấy chục độ, đáng lẽ phải hỏng, mà vẫn chạy. Các kỹ sư nói: chúng tôi không hiểu sao, nhưng cảm ơn nó.
+@ office : oldman 28 happy c=white ; 🎂 50 y60 s1.0 ; scientist 70 happy ; "Sinh sau cả con tàu mình lái" 50 y12 s0.8 +1
+Người đứng đầu dự án, ông Ed Stone, bắt đầu làm từ năm 1972, và chỉ nghỉ khi đã tám mươi sáu tuổi. Trong đội bây giờ, có những kỹ sư còn chưa ra đời khi con tàu được phóng.
+Họ lái một chiếc xe cổ, từ cách xa hai mươi mấy tỉ cây số, không bao giờ được chạm vào nó. Mà vẫn thương nó như thương một người già trong nhà, lẩm cẩm nhưng chưa bao giờ sai hẹn.
+== Tương lai rất dài | calm
+@ space : 🛰️ 40 y48 s1.2 ; ⭐ 78 y36 s0.8 ; "40.000 năm nữa" 50 y12 s1.0 +1
+Chẳng bao lâu nữa, có lẽ trong những năm 2030, nó sẽ không còn đủ điện để gọi về. Sẽ có một ngày, người ta gửi lời hỏi thăm, chờ hai ngày, và không có ai trả lời.
+Nhưng nó vẫn bay. Bốn mươi nghìn năm nữa, nó sẽ đi ngang qua gần một ngôi sao khác. Gần, nghĩa là cách một năm rưỡi ánh sáng.
+@ space : 📀 50 y46 s2.0 ; "Đọc được sau 1 tỉ năm" 50 y12 s1.0 +1 ; ⏳ 80 y60 s1.0
+Ở ngoài đó không có gió, không có mưa, gần như không có gì để làm nó hư. Chiếc đĩa vàng có thể vẫn còn nghe được sau một tỉ năm. Kim tự tháp khi ấy đã là cát. Mọi thành phố của chúng ta cũng vậy.
+Có thể tới lúc đó, bằng chứng cuối cùng cho thấy từng có loài người, sẽ là một cái đĩa nhạc, một tiếng hôn, và một nhịp tim đang yêu.
+@ field night stars : you 26 up ; 🛰️ 78 y22 s0.5 ; "Đi đường bình an" 50 y88 s1.0 +1
+Trong lúc bạn nghe câu này, nó vừa đi thêm được chừng một trăm cây số nữa. Nó đi một mình, trong bóng tối, bọc giấy gói đồ ăn, mang theo câu hỏi: các bạn ăn cơm chưa?
+Có khi sẽ không ai trả lời. Nhưng tôi thích cái ý nghĩ rằng, trước khi biết có ai ở ngoài đó hay không, loài người đã gửi đi một lời chào trước. Lịch sự như vậy, cũng đáng tự hào chứ.

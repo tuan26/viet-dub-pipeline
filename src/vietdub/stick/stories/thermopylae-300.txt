@@ -1,0 +1,130 @@
+title: 300 chiến binh Sparta chặn cả một đế quốc: sự thật khác phim thế nào?
+about: Mùa hè năm 480 trước Công nguyên, tại một con đèo hẹp ven biển, vua Leonidas quyết định ở lại.
+source: History: Battle of Thermopylae | https://www.history.com/articles/leonidas
+source: World History Encyclopedia: Thermopylae | https://www.worldhistory.org/thermopylae/
+source: Britannica: Battle of Thermopylae | https://www.britannica.com/event/Battle-of-Thermopylae-Greek-history-480-BC
+source: Wikipedia: Battle of Thermopylae | https://en.wikipedia.org/wiki/Battle_of_Thermopylae
+tags: Sparta, Thermopylae, Leonidas, 300, Hy Lạp cổ đại, Ba Tư, lịch sử, chuyện có thật
+short: 1-4 | Ngồi chải tóc / trước giờ chết | Điều làm vua Ba Tư tưởng họ bị điên
+short: 33-36 | "Bỏ vũ khí xuống" / "Tới mà lấy" | Câu trả lời hai chữ nổi tiếng nhất lịch sử
+short: 29-30 | Không phải 300 / mà là 7.000 | Những người bị phim ảnh bỏ quên
+== Họ đang chải tóc | mystery
+@ mountain clear : man 16 kneel c=purple hat=turban ; roman 50 sit happy c=red ; roman 66 stand happy c=red ; roman 82 dance happy c=red ; "Họ đang... chải tóc?" 40 y12 s1.0 +1
+Tháng 8 năm 480 trước Công nguyên, ở miền bắc Hy Lạp. Một trinh sát Ba Tư cưỡi ngựa lên đồi, nhìn xuống con đèo hẹp ven biển, để xem quân địch đang làm gì trước trận đánh.
+Anh thấy có mấy trăm người. Người thì tập thể dục, cởi trần. Người thì ngồi, thong thả chải mái tóc dài của mình. Anh đếm, rồi quay về, không ai thèm đuổi theo.
+@ tent : king 30 laugh ; man 54 kneel c=purple hat=turban ; elder 76 stand sad c=red ; "Chúng nó bị điên à?" 30 y12 s1.0 ; "Không. Họ sắp chết đấy" 66 y28 s0.8 +1
+Vua Ba Tư Xerxes nghe xong thì cười. Ông gọi một người Sparta lưu vong tới hỏi. Người ấy nói: thưa bệ hạ, đó là phong tục của họ. Người Sparta chải tóc thật đẹp khi họ chuẩn bị liều mạng.
+Bệ hạ sắp đánh với những người dũng cảm nhất Hy Lạp. Nhà vua không tin.Ông ngồi chờ bốn ngày, cho họ có thời gian bỏ chạy.
+== Đế quốc và hai thành phố lì lợm | calm
+@ map : "BA TƯ" 72 y40 s1.6 c=red ; "HY LẠP" 24 y44 s0.9 ; arrow 58 46 36 48 c=red +1 ; "Đế quốc lớn nhất thế giới" 50 y84 s0.9
+Để hiểu vì sao họ ở đó, ta lùi lại một chút. Ba Tư lúc ấy là đế quốc lớn nhất thế giới, trải từ Ấn Độ tới Ai Cập. Có nhà sử học ước tính cứ mười người trên trái đất thì có bốn người là dân của vua Ba Tư.
+Còn Hy Lạp thì chưa phải là một nước. Đó là mấy trăm thành phố nhỏ xíu, nói chung một thứ tiếng, và ghét nhau như hàng xóm tranh đất.
+@ hall : man 20 stand c=purple hat=turban ; roman 46 angry point c=red ; ⚫ 74 y68 s1.6 ; "Cho xin ít đất và nước" 26 y12 s0.9 ; "Xuống giếng mà lấy!" 62 y28 s1.0 c=red +1
+Mười mấy năm trước, vua Ba Tư gửi sứ giả tới từng thành phố, xin một ít đất và nước. Nghe thì nhỏ, nhưng nghĩa là: hãy đầu hàng đi. Nhiều nơi đưa.
+Còn Sparta thì ném sứ giả xuống giếng, và bảo: dưới đó có cả đất lẫn nước, xuống mà lấy. Athens thì ném sứ giả xuống hố. Đối xử với khách như vậy thì đúng là hơi quá, và chính người Sparta sau này cũng thấy hối hận.
+@ sea clear : %ship 20 y56 s1.0 ; %ship 36 y56 s1.0 ; %ship 52 y56 s1.0 ; %ship 68 y56 s1.0 ; line 8 50 92 50 s5 c=brown ; king 84 stand angry ; "Đánh đòn biển 300 roi" 46 y12 s1.0 +1
+Xerxes chuẩn bị suốt bốn năm. Ông cho nối gần bảy trăm chiếc thuyền lại thành hai cây cầu, để quân đội đi bộ từ châu Á sang châu Âu. Bão đánh sập cây cầu đầu tiên.
+Ông giận tới mức ra lệnh đánh biển ba trăm roi, và ném một cặp cùm xuống nước. Rồi ông xây lại cầu. Quân đi qua suốt bảy ngày bảy đêm mới hết.
+@ paper : bars "Herodotus kể=2600,Ngày nay ước tính=200" ; "Quân Ba Tư (nghìn người)" 50 y12 s1.0
+Có bao nhiêu người? Nhà sử học Herodotus viết: hơn hai triệu sáu trăm nghìn lính. Ông kể rằng họ uống cạn cả mấy con sông. Các nhà nghiên cứu ngày nay thì nói: chắc khoảng một trăm hai chục tới ba trăm nghìn.
+Vậy là ông kể hơi quá một chút, gấp mười lần thôi. Nhưng ba trăm nghìn người thì vẫn là đội quân đông nhất mà Hy Lạp từng nhìn thấy.
+== Mối thù mười năm | tense
+@ shore : roman 22 run c=blue ; roman 36 run c=blue ; man 66 run scared c=purple hat=turban ; man 80 run scared c=purple hat=turban ; "Marathon, 490 TCN" 46 y12 s1.0
+Thật ra đây là lần thứ hai. Mười năm trước, cha của Xerxes là vua Darius đã đưa quân tới, đổ bộ lên bãi biển Marathon, cách Athens bốn mươi cây số. Ai cũng nghĩ Athens xong rồi.
+Nhưng quân Athens chạy thẳng vào quân Ba Tư, và thắng. Darius tức tới mức sai một người hầu, cứ mỗi bữa ăn lại nhắc ông ba lần: thưa ngài, hãy nhớ tới người Athens. Ông mất trước khi kịp trả thù. Món nợ ấy, ông để lại cho con trai.
+== Thành phố của những người lính | tense
+@ village : kid 24 stand sad c=red ; kid 36 stand sad c=red ; roman 62 point angry c=red ; "7 tuổi: rời nhà" 40 y12 s1.0
+Sparta là nơi như thế nào? Con trai bảy tuổi phải rời khỏi mẹ, vào sống trong trại lính. Ngủ trên giường bằng cây sậy tự tay bẻ. Mỗi năm được phát đúng một cái áo choàng. Đồ ăn thì cố ý cho thiếu, để tụi nhỏ phải tập ăn trộm.
+Bị bắt thì bị đòn. Không phải vì tội ăn trộm, mà vì tội để cho bị bắt.
+@ village : woman 28 point c=red ; roman 54 stand c=red ; 🛡️ 74 y54 s1.6 ; "Mang khiên về, hoặc nằm trên khiên về" 50 y12 s0.8 +1
+Phụ nữ Sparta cũng khác. Họ được học, được tập thể thao, được sở hữu đất đai, chuyện rất lạ ở Hy Lạp thời ấy. Người ta kể rằng khi tiễn con ra trận, bà mẹ đưa cho con cái khiên, và nói: hãy mang nó về, hoặc nằm trên nó mà về.
+Cái khiên nặng, muốn bỏ chạy thì phải vứt nó đi đầu tiên. Bà mẹ biết rất rõ điều đó.
+@ field grey : man 22 dig sad c=brown ; man 38 dig sad c=brown ; roman 70 stand c=red ; "7 nô lệ cho mỗi 1 người Sparta" 50 y12 s0.8 +1
+Nhưng phải nói cho hết. Người Sparta có thì giờ tập võ cả ngày là vì có người khác cày ruộng cho họ. Những người đó gọi là helot, bị bắt làm nô lệ đời này qua đời khác, đông gấp mấy lần chủ.
+Một xã hội sống trong nỗi sợ nô lệ nổi dậy. Vậy nên khi ta khen họ yêu tự do, thì cũng nên nhớ hỏi: tự do của ai?
+== Nói ít thôi | happy
+@ hall : man 24 point angry c=purple ; roman 62 stand smug c=red ; "Ta tới, ta sẽ san bằng Sparta!" 46 y12 s0.8 ; "NẾU" 66 y30 s1.6 c=red +1
+Người Sparta còn nổi tiếng vì một thứ nữa: họ nói rất ngắn. Người ta kể rằng vua xứ Macedonia gửi thư dọa: nếu ta kéo quân vào xứ các ngươi, ta sẽ san bằng thành phố. Người Sparta gửi lại đúng một chữ: nếu.
+Vùng quê của họ tên là Laconia. Tới giờ, trong tiếng Anh, ai nói ngắn gọn mà sắc thì vẫn được gọi là nói kiểu laconic.
+@ village : man 26 think c=blue ; roman 60 stand c=red ; 🧱 80 y60 s1.4 ; "Tường thành đâu?" 28 y12 s1.0 ; "Đây này" 62 y28 s1.0 +1
+Khách tới Sparta hay hỏi: sao thành phố của các ông không có tường bao quanh? Nhà vua chỉ vào đám lính của mình: tường của chúng tôi đó.
+Có người lại hỏi: sao kiếm của các ông ngắn vậy? Trả lời: thì bước tới gần thêm một bước.
+== Đi vào chỗ chết | sad
+@ hall : woman 24 up c=white hat=laurel ; roman 58 think c=red ; "Thành phố mất, hoặc vua mất" 50 y12 s0.9 +1
+Khi quân Ba Tư kéo tới, Sparta đi hỏi thần ở đền Delphi. Nữ tư tế trả lời: hoặc thành phố của các ngươi bị hủy diệt, hoặc các ngươi phải khóc cho một vị vua.
+Vua Leonidas lúc đó khoảng sáu mươi tuổi. Ông nghe, và hiểu.
+@ village dawn : roman 20 walk c=red ; roman 34 walk c=red ; roman 48 walk c=red ; woman 72 sad c=red ; kid 82 sad ; "Chỉ chọn người đã có con trai" 50 y12 s0.9 +1
+Đang lúc lễ hội tôn giáo, luật cấm Sparta ra trận. Leonidas chỉ được mang theo đội cận vệ ba trăm người. Và ông chọn toàn những người đã có con trai, để dòng họ của họ không bị mất.
+Vợ ông, bà Gorgo, hỏi: em phải làm gì? Ông trả lời: hãy lấy một người chồng tốt, và sinh những đứa con ngoan.
+@ mountain : roman 16 stand c=red ; roman 26 stand c=blue ; roman 36 stand c=green ; roman 46 stand c=brown ; roman 56 stand c=purple ; count 0 7000 74 20 "người" s1.2 +1
+Vậy là chỉ có ba trăm người? Không. Đây là chỗ mà phim ảnh bỏ quên. Trên đường đi, các thành phố khác gửi quân tới nhập vào. Thespiae, Thebes, Phocis, Corinth. Tổng cộng khoảng bảy nghìn người.
+Bảy trăm người Thespiae đã đưa ra trận gần như toàn bộ đàn ông của thành phố mình. Hãy nhớ tên họ nhé, vì lát nữa, họ sẽ làm một điều phi thường.
+== Con đèo Cổng Nóng | tense
+@ mountain : ⛰️ 24 y46 s2.4 ; 🌊 84 y60 s1.6 ; "Núi" 24 y82 s0.9 ; "Biển" 84 y82 s0.9 ; "15 mét" 54 y50 s1.2 c=red +1 ; arrow 44 62 66 62 c=red +1
+Thermopylae nghĩa là Cổng Nóng, vì ở đó có suối nước nóng. Một bên là vách núi dựng đứng, một bên là biển. Lối đi ở giữa chỉ rộng chừng mười lăm mét, có chỗ chỉ vừa một chiếc xe.
+Ở chỗ đó, ba trăm nghìn người hay ba nghìn người thì cũng vậy. Mỗi lần chỉ có vài chục người đánh được thôi. Giống như cả sân vận động cùng chen ra một cái cửa.
+@ mountain : man 18 stand c=purple hat=turban ; roman 60 smug c=red ; "Giao nộp vũ khí!" 24 y12 s1.0 ; "TỚI MÀ LẤY" 60 y28 s1.4 c=red +1
+Xerxes gửi thư tới: hãy bỏ vũ khí xuống, các ngươi sẽ được tha. Leonidas trả lời đúng hai chữ Hy Lạp: molon labe. Tới mà lấy.
+Có người dọa: khi quân Ba Tư bắn cung, tên bay che kín cả mặt trời. Một người lính Sparta tên Dienekes gật đầu: hay quá, vậy là chúng ta được đánh trong bóng mát.
+@ mountain hot : roman 44 guard c=red ; roman 54 guard c=red ; roman 64 guard c=red ; man 14 fight scared c=purple hat=turban ; man 26 fall c=purple hat=turban ; "Ngày thứ nhất" 50 y12 s1.0
+Ngày thứ năm, nhà vua hết kiên nhẫn. Đợt này tới đợt khác xông lên. Quân Ba Tư đánh nhẹ, khiên đan bằng liễu gai, giáo ngắn. Bên kia là một bức tường khiên đồng, giáo dài hơn hai mét.
+Bức tường ấy không nhúc nhích.
+@ mountain : king 20 up shock ; man 44 run scared L c=gold hat=turban ; man 58 run scared L c=gold hat=turban ; "Đội quân Bất Tử" 50 y12 s1.0 +1
+Chiều hôm đó, Xerxes tung ra đội giỏi nhất: mười nghìn người, gọi là đội quân Bất Tử, vì hễ một người ngã xuống là có người khác thế ngay vào chỗ. Kết quả thì vẫn vậy.
+Herodotus kể rằng nhà vua ngồi trên ngai xem trận đánh, ba lần nhảy dựng lên vì lo cho quân của mình.
+@ mountain : roman 60 run L c=red ; roman 72 run L c=red ; roman 84 run L c=red ; man 20 run c=purple hat=turban ; man 34 run c=purple hat=turban ; "Giả vờ bỏ chạy..." 50 y12 s1.0 +1
+Người Sparta còn có một mẹo rất hiểm. Họ giả vờ hoảng loạn, quay lưng chạy. Quân địch reo hò đuổi theo, đội hình rối tung. Rồi tất cả cùng quay phắt lại, thành một bức tường.
+Muốn làm được trò đó giữa chiến trường thì phải tập với nhau từ năm bảy tuổi. Họ thay phiên từng thành phố ra trước để ai cũng được nghỉ. Hết ngày thứ hai, con đèo vẫn còn nguyên.
+== Trận đánh ở ngoài khơi | epic
+@ sea storm : %ship 22 y54 s1.4 ; %ship 50 y56 s1.0 r20 ; %ship 74 y54 s1.0 r-24 ; "Mũi Artemisium" 50 y12 s1.0
+Cũng trong ba ngày đó, có một trận đánh khác mà ít người nhắc tới. Ở ngoài khơi gần đấy, gần ba trăm tàu Hy Lạp chặn cả hạm đội Ba Tư, để chúng không đổ quân ra phía sau lưng Leonidas.
+Trời giúp một tay. Bão lớn đánh chìm hàng trăm tàu Ba Tư. Người Athens sau đó xây hẳn một ngôi đền cho thần gió bấc, để cảm ơn.
+@ sea : %ship 36 y56 s1.6 ; roman 70 up c=blue ; "Đèo giữ, thì biển giữ" 50 y12 s1.0 +1
+Hai cánh tay cùng giữ một cánh cửa. Con đèo mà mất, thì đội tàu phải rút. Đội tàu mà thua, thì con đèo bị vây. Suốt ba ngày, một chiếc thuyền nhỏ chờ sẵn, chỉ để đưa tin qua lại.
+Và người chỉ huy những con tàu Athens, ông Themistocles, đang nghĩ tới một eo biển hẹp khác, ở phía nam.
+== Con đường của kẻ phản bội | mystery
+@ mountain night : man 24 point c=brown ; king 54 happy ; 💰 76 y60 s1.2 ; "Có một đường mòn..." 34 y12 s1.0 +1
+Tối hôm đó, có một người dân địa phương tên Ephialtes xin gặp nhà vua. Ông ta muốn tiền. Ông ta nói: có một đường mòn dê đi, vòng qua sau lưng núi.
+Từ đó, trong tiếng Hy Lạp, tên của ông có nghĩa là cơn ác mộng. Tới giờ vẫn vậy. Có lẽ không có ai bán mình rẻ mà mang tiếng lâu tới thế.
+@ forest night : man 18 walk c=gold hat=turban ; man 30 walk c=gold hat=turban ; man 42 walk c=gold hat=turban ; roman 76 shock c=blue ; 🍂 58 y70 s0.8 ; "Tiếng lá sồi khô" 50 y12 s1.0 +1
+Cả đêm, đội quân Bất Tử đi trong bóng tối. Trên núi có một nghìn lính Phocis canh gác. Họ giật mình tỉnh dậy vì tiếng chân giẫm lên lá sồi khô.
+Họ tưởng quân Ba Tư tới đánh mình, bèn rút lên đỉnh đồi để cố thủ. Quân Ba Tư chẳng thèm để ý, cứ thế đi thẳng qua.
+== Người đọc được cái chết | sad
+@ mountain night : elder 28 kneel sad c=white ; 🔥 46 y62 s1.0 ; roman 66 stand c=red ; "Bình minh, cái chết sẽ tới" 50 y12 s0.9 +1
+Trong đội quân ấy có một ông thầy bói tên Megistias. Tối hôm đó, ông nhìn vào lễ vật, rồi nói: sáng mai, tất cả chúng ta sẽ chết. Leonidas bảo ông về nhà đi, ông không phải là người Sparta.
+Ông không chịu về. Ông chỉ gọi người con trai duy nhất của mình, đang làm lính ở đó, và bắt cậu phải đi. Rồi ông ở lại.
+@ mountain night : roman 26 stand c=red ; roman 60 stand angry c=red ; ✉️ 42 y50 s0.9 ; "Tôi tới để đánh, không phải đưa thư" 50 y12 s0.8 +1
+Người ta kể rằng Leonidas còn muốn cứu thêm vài người trẻ. Ông gọi từng cậu, đưa cho một lá thư, nhờ mang về Sparta. Có cậu trả lại lá thư: tôi theo ngài tới đây để đánh nhau, chứ không phải để đưa thư.
+Cậu khác thì nói: tôi ở lại thì làm được nhiều việc hơn. Nhà vua không hỏi thêm ai nữa.
+== Ngày cuối cùng | epic
+@ mountain dawn : roman 26 stand c=red ; roman 44 stand sad c=blue ; roman 58 stand sad c=green ; "Các anh về đi" 34 y12 s1.0 ; "Còn ông?" 62 y28 s1.0 +1
+Gần sáng, tin báo về: bị vây rồi. Leonidas cho phần lớn quân đội rút lui, để giữ mạng mà đánh tiếp. Ông và người Sparta thì ở lại, chặn hậu.
+Ông nói với họ: ăn sáng cho ngon nhé, vì tối nay ta sẽ ăn tối ở dưới địa ngục.
+@ mountain dawn : roman 18 stand c=red ; roman 30 stand c=red ; roman 50 stand happy c=blue ; roman 62 stand happy c=blue ; roman 74 stand happy c=blue ; "700 người Thespiae: chúng tôi ở lại" 50 y12 s0.8 +1
+Rồi bảy trăm người Thespiae bước ra. Không ai bắt họ. Không có luật nào, không có thần nào đòi họ. Tướng Demophilus của họ nói: chúng tôi không bỏ các anh lại đâu.
+Họ biết chắc là sẽ chết. Và họ biết người ta sẽ chỉ nhớ tới người Sparta. Ngoài ra còn có vài trăm người Thebes, và những nô lệ helot mà không ai buồn ghi lại con số.
+@ mountain hot shake : roman 34 fight c=red ; roman 48 fight c=blue ; roman 62 lie dead c=red ; man 14 fight c=purple hat=turban ; man 88 fight L c=gold hat=turban ; "Gãy giáo, dùng kiếm" 50 y12 s1.0 ; "gãy kiếm, dùng tay" 50 y26 s0.9 +1
+Sáng hôm đó họ không nấp sau bức tường nữa. Họ bước ra chỗ rộng, đánh như những người không còn gì để giữ. Giáo gãy thì rút kiếm. Kiếm gãy thì dùng tay, dùng răng. Leonidas ngã xuống giữa trận.
+Bốn lần quân Ba Tư giành được xác ông, bốn lần người Hy Lạp giật lại. Cuối cùng, họ rút lên một ngọn đồi nhỏ, và ở lại đó. Tên bay tới như mưa. Dienekes đã nói đúng: họ đánh trong bóng mát.
+== Hai người trở về | sad
+@ village grey : roman 34 stand sad c=red ; woman 60 stand angry ; kid 72 point ; "Aristodemus, kẻ run sợ" 50 y12 s0.9 +1
+Trong ba trăm người, có người sống sót. Aristodemus bị đau mắt nặng, gần như mù, nên được cho về trước. Có một người khác cũng đau mắt như ông, tên Eurytus, thì bắt người hầu dắt mình quay lại trận, và chết.
+Về tới Sparta, không ai nói chuyện với Aristodemus. Không ai cho ông xin lửa. Trẻ con gọi ông là kẻ run sợ.
+@ field : roman 40 run angry c=red ; man 70 fall c=purple hat=turban ; "Plataea, 479 TCN" 50 y12 s1.0
+Một năm sau, ở trận Plataea, ông xông ra khỏi hàng, một mình lao vào quân địch như điên, và ngã xuống. Mọi người đều nói ông là người dũng cảm nhất hôm đó.
+Nhưng Sparta không trao vinh dự cho ông. Họ nói: anh ta muốn chết. Người dũng cảm là người muốn sống, mà vẫn ở lại.
+== Cơn giận của nhà vua | tense
+@ mountain dusk : king 30 angry point ; man 54 bow c=purple hat=turban ; ❓ 80 y44 s1.2 ; "Còn bao nhiêu người như vậy?" 50 y12 s0.9 +1
+Trận đánh xong, Xerxes đi giữa bãi chiến trường. Ông vốn nổi tiếng là người kính trọng những kẻ thù dũng cảm. Nhưng hôm đó ông giận tới mức ra lệnh xúc phạm thi thể của Leonidas. Herodotus viết: có lẽ chưa ai trên đời làm nhà vua tức như vậy.
+Rồi ông hỏi người Sparta lưu vong: ở nhà còn bao nhiêu người như thế này? Người ấy đáp: thưa bệ hạ, khoảng tám nghìn. Và tất cả đều ngang với những người nằm ở đây.
+Bốn mươi năm sau, người Sparta mang được hài cốt của vua mình về. Và mỗi năm, họ mở một cuộc thi thể thao bên ngôi mộ ấy.
+== Họ thua, vậy họ được gì? | calm
+@ sea storm : %ship 24 y54 s1.4 ; %ship 74 y54 s1.6 r14 ; 🔥 74 y42 s1.0 ; "Salamis, một tháng sau" 50 y12 s1.0 +1
+Nói thẳng ra, trận đó người Hy Lạp thua. Con đèo chỉ giữ được ba ngày. Quân Ba Tư đi tiếp, và đốt cháy Athens.
+Nhưng dân Athens đã kịp lên thuyền chạy đi. Một tháng sau, ở eo biển hẹp Salamis, hải quân Hy Lạp đánh tan hạm đội Ba Tư. Năm sau nữa thì quân Ba Tư phải rút hẳn về nhà.
+@ mountain clear : 🪨 50 y58 s1.8 ; you 24 stand ; "Hỡi người qua đường..." 54 y14 s1.0 +1
+Ở con đèo ấy, người ta khắc lên đá hai câu thơ. Hỡi người qua đường, hãy về nói với dân Sparta rằng, chúng tôi nằm lại nơi đây, vì đã làm đúng lời họ dặn.
+Mãi tới năm 1997, người ta mới dựng một tượng đài riêng cho bảy trăm người Thespiae. Trễ mất hai nghìn bốn trăm bảy mươi bảy năm.
+@ shore : 🌊 86 y60 s1.0 ; you 26 think ; 🚗 60 y62 s1.2 ; "Con đèo hẹp đã biến mất" 46 y12 s0.9 +1
+Nếu bạn tới Thermopylae hôm nay, bạn sẽ không nhận ra. Phù sa đã bồi biển ra xa mấy cây số. Con đèo mười lăm mét ngày xưa giờ là một cánh đồng, với một con đường cao tốc chạy ngang qua.
+Nhưng suối nước nóng thì vẫn còn. Và ở những nơi rất xa, mỗi khi có một nhóm người nhỏ quyết định đứng lại, để những người khác kịp chạy đi, thì con đèo ấy lại hiện ra.

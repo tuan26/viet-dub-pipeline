@@ -1,0 +1,126 @@
+title: Đêm bầu trời bốc cháy: cơn bão Mặt Trời 1859 và chuyện gì xảy ra nếu nó quay lại
+about: Máy điện báo chạy không cần pin, chim hót lúc nửa đêm. Nếu cơn bão ấy tới hôm nay thì bạn còn gì?
+source: History: A Perfect Solar Superstorm, the 1859 Carrington Event | https://www.history.com/articles/a-perfect-solar-superstorm-the-1859-carrington-event
+source: Wikipedia: Carrington Event | https://en.wikipedia.org/wiki/Carrington_Event
+source: NOAA Research: Independent astronomer records massive solar storm in 1859 | https://research.noaa.gov/?p=22740
+source: NASA: Near Miss, the Solar Superstorm of July 2012 | https://science.nasa.gov/science-research/planetary-science/23jul_superstorm/
+tags: bão Mặt Trời, Carrington, cực quang, mất điện, vũ trụ, khoa học, chuyện có thật
+short: 11-14 | Máy chạy / không cần pin | Cuộc trò chuyện kỳ lạ nhất lịch sử điện báo
+short: 39-42 | 92 giây / 6 triệu người mất điện | Cú tát của Mặt Trời năm 1989
+short: 49-54 | Nếu nó tới / vào tối nay | 24 giờ đầu tiên không có điện
+== Nửa đêm mà trời sáng | mystery
+@ camp red : man 24 up shock c=brown hat=slouch ; man 40 up happy c=blue hat=slouch ; 🍳 58 y62 s1.0 ; "1 giờ sáng: nấu bữa sáng?" 50 y12 s0.9
+Đêm mùng 1 rạng sáng mùng 2 tháng 9 năm 1859. Trên dãy núi Rocky ở nước Mỹ, một nhóm thợ đào vàng thức dậy. Trời sáng trưng. Họ nhóm bếp, chiên thịt, pha cà phê, chuẩn bị đi làm.
+Có người nhìn đồng hồ: một giờ sáng.
+@ city red : man 20 up scared c=navy hat=bowler ; woman 36 up scared c=purple ; 🐦 58 y30 s0.9 ; 🐦 72 y24 s0.7 ; "Cháy ở đâu vậy?" 40 y12 s1.0
+Ở Boston, chim bắt đầu hót. Công nhân tưởng trễ giờ, vội vã mặc áo. Lính cứu hỏa chạy theo cái quầng đỏ trên trời mà không thấy đám cháy nào cả. Người ta kể có thể đọc báo ngoài đường, lúc nửa đêm, không cần đèn.
+Nhiều người quỳ xuống cầu nguyện. Họ tin là ngày tận thế đã tới.
+@ sea red : sailor 26 up shock ; %ship 60 y56 s1.4 ; "Tới tận Cuba, Hawaii" 50 y12 s1.0 +1
+Ánh sáng ấy là cực quang. Bình thường, muốn xem nó bạn phải lên gần Bắc Cực, mặc năm lớp áo. Đêm đó, người ta nhìn thấy nó ở Cuba, ở Hawaii, ở miền trung Mexico.
+Đỏ, tím, xanh, vặn vẹo như những tấm màn khổng lồ. Đẹp tới nghẹt thở. Và cùng lúc đó, trong các bưu điện khắp thế giới, có những chuyện rất đáng sợ đang xảy ra.
+== Cái máy bị ma nhập | tense
+@ office night : man 28 sit scared c=brown ; ⚡ 50 y50 s1.4 ; 🔥 70 y62 s1.0 ; "Điện báo = Internet năm 1859" 50 y12 s0.9
+Năm 1859, thứ hiện đại nhất trên đời là điện báo. Hơn một trăm nghìn cây số dây đồng, nối các thành phố lại với nhau. Tin tức trước kia đi mất hai tuần, giờ chỉ vài phút. Đó chính là Internet của thời ấy.
+Đêm hôm đó, dây điện báo bắt đầu tóe lửa. Giấy cuộn trong máy tự bốc cháy.
+@ office night flash : man 34 fall shock c=grey ; ⚡ 54 y42 s1.6 ; "Tia lửa phóng ra từ trán" 50 y12 s0.9 +1
+Ở Washington, một nhân viên tên Frederick Royce lỡ tựa trán gần sợi dây đất. Một tia lửa nhảy từ trán ông sang cái máy. Đồng nghiệp đứng ngay đó nhìn thấy hết. Ông bị choáng nặng, may mà không chết.
+Nhiều nơi, máy hoàn toàn không gửi được chữ nào. Nhiều nơi khác thì nó hoạt động tốt hơn cả bình thường.
+@ office night : man 24 sit c=brown ; man 76 sit c=blue ; 🔋 24 y34 s0.8 ; 🔋 76 y34 s0.8 ; ❌ 24 y34 s0.8 +1 ; ❌ 76 y34 s0.8 +1 ; "Boston" 24 y88 s0.9 ; "Portland" 76 y88 s0.9
+Và đây là cuộc trò chuyện nổi tiếng nhất. Anh ở Boston nhắn: anh ngắt hết pin ra khỏi đường dây trong mười lăm phút đi. Anh ở Portland trả lời: được, ngắt rồi đó.
+Boston nhắn tiếp: tôi cũng ngắt pin của tôi rồi. Anh nhận chữ của tôi thế nào?
+@ office night sparks : man 24 sit shock c=brown ; man 76 sit happy c=blue ; line 34 50 66 50 s3 c=gold ; "Không có pin mà vẫn chạy!" 50 y12 s1.0 +1
+Portland đáp: còn rõ hơn cả lúc có pin nữa. Boston: dòng điện của tôi lúc thì mạnh, lúc thì yếu. Hay là ta cứ làm việc như vậy đi, đừng cắm pin lại vội.
+Và họ nói chuyện với nhau như thế, suốt hai tiếng đồng hồ. Không pin, không máy phát. Chạy bằng cực quang.
+== Người nhìn thẳng vào Mặt Trời | calm
+@ room : scientist 28 sit write ; ☀️ 74 y44 s2.0 ; ⚫ 70 y42 s0.4 ; ⚫ 78 y48 s0.3 ; "Richard Carrington, 33 tuổi" 50 y12 s0.9
+Điện đó ở đâu ra? Người có câu trả lời là một anh nhà giàu ở ngoại ô London. Richard Carrington, ba mươi ba tuổi, con của một ông chủ nhà máy bia. Anh dùng tiền của cha để xây hẳn một đài thiên văn trong vườn.
+Mỗi ngày trời nắng, anh chiếu hình mặt trời lên một tấm kính, rồi tỉ mỉ vẽ lại từng vết đen. Bạn đừng nhìn thẳng vào mặt trời nhé. Anh cũng không làm vậy.
+@ room : scientist 26 shock ; ☀️ 70 y46 s2.4 ; ✨ 66 y44 s0.9 +1 ; ✨ 74 y50 s0.9 +1 ; "11 giờ 18 phút sáng, 1 / 9" 50 y12 s0.9
+Mười một giờ mười tám phút sáng mùng 1 tháng 9. Anh đang vẽ một nhóm vết đen khổng lồ, thì bỗng có hai đốm sáng trắng, chói lòa, bùng lên ngay giữa đó.
+Anh tưởng có ánh sáng lọt qua lỗ thủng nào. Anh dịch cái kính đi. Hai đốm sáng cũng dịch theo. Vậy là nó nằm trên mặt trời thật.
+@ room : scientist 60 run L ; ☀️ 80 y40 s1.4 ; "Có ai không?! Ra coi nè!" 36 y12 s1.0 +1
+Anh chạy đi tìm người làm chứng. Chưa tới một phút sau quay lại thì nó đã mờ gần hết. Năm phút là xong. Có lẽ không có cảm giác nào tức hơn thế.
+May cho anh, một người khác ở Anh, ông Hodgson, cũng nhìn thấy đúng lúc đó. Hai người đầu tiên trong lịch sử nhìn thấy một vụ nổ trên mặt trời.
+@ paper : ☀️ 16 y50 s1.6 ; 🌍 84 y50 s1.0 ; arrow 28 50 74 50 c=red ; "17 giờ 40 phút" 50 y38 s1.1 +1 ; "Thường thì mất 3 ngày" 50 y70 s0.8 +1
+Mười bảy tiếng rưỡi sau, bầu trời bốc cháy. Carrington nối hai chuyện đó lại với nhau. Nhưng anh rất cẩn thận. Anh nói: một con én không làm nên mùa xuân.
+Nhiều nhà bác học lớn thời đó cười. Mặt trời ở xa một trăm năm mươi triệu cây số, làm sao mà đụng tới cái máy điện báo nhà ta được? Phải mấy chục năm sau, người ta mới tin anh.
+== Mặt Trời ợ hơi | happy
+@ space : ☀️ 22 y50 s2.6 ; 🔥 48 y40 s1.0 ; 🔥 54 y56 s0.8 ; 🌍 86 y50 s0.9 ; "Hàng tỉ tấn khí nóng" 56 y12 s1.0 +1
+Chuyện đã xảy ra là thế này. Mặt trời là một quả cầu khí sôi sùng sục, có từ trường xoắn vào nhau như một mớ dây tai nghe trong túi quần. Thỉnh thoảng, dây bị xoắn quá, thì nó đứt phựt.
+Khi đó, nó ợ ra hàng tỉ tấn khí nóng mang điện, bay với tốc độ mấy triệu cây số một giờ. Thường thì cục khí đó bay đi hướng khác. Lần này, nó nhắm trúng ta.
+@ space : 🌍 60 y50 s1.6 ; circle 60 y50 s2.4 c=blue ; arrow 14 40 36 44 c=red ; arrow 14 60 36 56 c=red ; "Cái khiên bị móp" 50 y12 s1.0 +1
+Trái đất có từ trường che chở, như một cái khiên vô hình. Cục khí đập vào, cái khiên rung lên bần bật. Mà từ trường rung ở gần dây đồng thì sinh ra điện. Cái đinamô trên xe đạp của bạn cũng chạy đúng như vậy.
+Thế nên bỗng nhiên, cả trăm nghìn cây số dây điện báo có điện, mà không ai cắm gì cả.
+@ snow black : you 26 up happy ; line 40 20 52 44 s6 c=green ; line 54 16 64 42 s6 c=green ; line 68 20 80 44 s6 c=purple ; "Bầu khí quyển phát sáng" 50 y88 s0.9 +1
+Còn những tấm màn màu trên trời? Đó là hạt mang điện đâm vào không khí ở độ cao cả trăm cây số. Ôxy thì phát ra màu xanh lá và đỏ. Nitơ thì xanh dương và tím. Giống hệt cái đèn nê ông của tiệm phở.
+Mỗi lần nhìn thấy cực quang, là bạn đang nhìn cái khiên của trái đất làm việc.
+== Những trái mìn tự nổ ngoài khơi Việt Nam | mystery
+@ sea : ✈️ 34 y26 s1.2 ; 💣 26 y70 s0.8 ; 💣 46 y74 s0.8 ; 💣 66 y70 s0.8 ; "Ngoài khơi Hòn La, 4 / 8 / 1972" 50 y12 s0.9
+Có một chuyện liên quan tới chính nước mình, mà bị giấu kín suốt mấy chục năm. Năm 1972, Mỹ thả hàng nghìn trái mìn xuống vùng biển miền Bắc. Loại mìn này không cần đụng vào. Nó chờ một chiếc tàu sắt đi ngang, làm từ trường thay đổi, thì nó nổ.
+Ngày 4 tháng 8, phi công Mỹ bay ngang vùng Hòn La, Quảng Bình, và sững người.
+@ sea shake : 💥 24 y58 s1.2 ; 💥 46 y54 s1.4 ; 💥 68 y60 s1.2 ; "Không có chiếc tàu nào cả" 50 y12 s1.0 +1
+Hơn hai chục trái mìn nổ, liên tiếp, chỉ trong nửa phút. Mà ngoài đó không có một chiếc tàu nào. Hải quân Mỹ điều tra rất lâu, rồi đưa ra kết luận: thủ phạm là mặt trời.
+Một cơn bão cực mạnh vừa ập tới, làm từ trường trái đất rung lên. Mìn tưởng là có tàu. Tài liệu này mãi tới năm 2018 mới được các nhà khoa học kể lại cho mọi người.
+@ space : astronaut 24 stand ; 🌕 78 y44 s1.4 ; "Apollo 16: tháng 4" 28 y14 s0.8 ; "Apollo 17: tháng 12" 74 y80 s0.8 ; "Bão: tháng 8" 50 y30 s1.0 c=red +1
+Cơn bão ấy còn đáng sợ ở một chỗ khác. Nó tới vào tháng 8 năm 1972. Hồi tháng 4, có người đang đi trên mặt trăng. Tháng 12, lại có người đi trên mặt trăng.
+Nếu nó tới đúng lúc họ đang ở ngoài đó, chỉ mặc bộ đồ vải, thì họ có thể đã bị bệnh phóng xạ rất nặng. Lệch nhau có mấy tháng. Đôi khi lịch sử chỉ là may mắn.
+== Suýt chiến tranh vì Mặt Trời | tense
+@ bunker : general 26 shock c=khaki hat=police ; 📡 54 y48 s1.4 ; ❌ 54 y48 s1.0 +1 ; "23 / 5 / 1967: cả 3 radar tắt" 50 y12 s0.9
+Tháng 5 năm 1967, giữa lúc Mỹ và Liên Xô đang chĩa tên lửa vào nhau. Cả ba trạm radar canh tên lửa của Mỹ ở miền cực bắc cùng lúc bị nhiễu, mù tịt. Phá radar của người ta thì chẳng khác gì tuyên chiến.
+Máy bay ném bom hạt nhân được lệnh nổ máy, sẵn sàng cất cánh.
+@ bunker : scientist 28 run ; general 60 stand c=khaki hat=police ; ☀️ 84 y34 s1.2 +1 ; "Khoan! Là Mặt Trời!" 44 y12 s1.0 +1
+May là mấy năm trước đó, quân đội Mỹ vừa lập một nhóm nhỏ chuyên theo dõi mặt trời, mà nhiều người chê là tốn tiền. Họ gọi điện báo: khoan đã, sáng nay có vụ nổ lớn lắm, radar bị chói nắng thôi.
+Máy bay ở lại trên mặt đất. Có lẽ đó là bản tin thời tiết quan trọng nhất trong lịch sử.
+== 92 giây ở Quebec | tense
+@ city night : man 24 stand c=brown ; 💡 48 y40 s1.0 ; 💡 62 y40 s1.0 ; 💡 76 y40 s1.0 ; "13 / 3 / 1989, 2 giờ 44 sáng" 50 y12 s0.9
+Năm 1859, người ta mất mấy cái máy điện báo. Còn bây giờ? Ta đã được nếm thử một chút rồi. Tháng 3 năm 1989, một cơn bão yếu hơn nhiều đã tới Canada.
+Mùa đông, hai giờ bốn mươi bốn phút sáng, cả tỉnh Quebec đang ngủ. Bảy thiết bị bảo vệ trên lưới điện lần lượt ngắt.
+@ city black : man 24 shiver c=brown ; woman 40 shiver c=red ; "92 giây: 6 triệu người mất điện" 50 y12 s0.9 c=red +1 ; ❄️ 74 y40 s1.0
+Chín mươi hai giây sau, toàn bộ tỉnh tối om. Sáu triệu người, giữa trời lạnh. Tàu điện ngầm đứng lại, thang máy kẹt, máy sưởi tắt. Mất chín tiếng mới có điện trở lại.
+Có người lúc đầu nhìn lên bầu trời đỏ rực, và tưởng là chiến tranh hạt nhân đã nổ ra.
+@ space : 🛰️ 30 y36 s0.9 drop ; 🛰️ 52 y30 s0.9 drop ; 🛰️ 74 y38 s0.9 drop ; 🌍 50 y92 s2.4 ; "Tháng 2 / 2022: rơi 38 chiếc" 50 y12 s0.9 +1
+Tháng 2 năm 2022, công ty SpaceX phóng lên bốn mươi chín vệ tinh Internet mới tinh. Hôm sau, một cơn bão từ nhỏ, chẳng ai trên mặt đất để ý, làm khí quyển phồng lên một chút. Không khí đặc hơn, và nó kéo vệ tinh xuống.
+Khoảng ba mươi tám chiếc rơi, cháy thành sao băng. Đắt nhất trong lịch sử những lần ngắm sao băng.
+@ space : 🌍 24 y62 s1.0 ; ☀️ 50 y40 s1.4 ; arrow 60 34 88 18 c=red ; "23 / 7 / 2012: trượt" 50 y12 s1.0 +1 ; "Chỉ lệch 1 tuần" 74 y76 s0.9 +1
+Còn ngày 23 tháng 7 năm 2012, mặt trời đã ném ra một cục to cỡ năm 1859. Nó bay ngang qua đúng quỹ đạo của trái đất. Nhưng lúc đó, trái đất đang ở chỗ khác.
+Nếu nó nổ sớm hơn khoảng một tuần, thì nó trúng. Các nhà khoa học công bố điều đó hai năm sau. Còn ngày hôm đó, bạn đang làm gì? Chắc là lướt điện thoại, và không biết gì hết.
+== Vì sao bây giờ ta lại yếu hơn? | calm
+@ paper : 📜 26 y44 s1.4 ; 📱 72 y44 s1.6 ; "Năm 1859: sống bằng nến" 26 y78 s0.8 ; "Hôm nay: sống bằng pin" 74 y78 s0.8 ; "Ai mạnh hơn?" 50 y12 s1.1 +1
+Hãy nghĩ kỹ một chút. Năm 1859, hầu hết mọi người mất đi đúng một thứ: giấc ngủ. Họ vẫn có giếng nước, bếp củi, con ngựa ngoài chuồng. Sáng hôm sau, cuộc sống y như cũ.
+Còn chúng ta giỏi hơn họ gấp nghìn lần, và cũng mong manh hơn họ gấp nghìn lần. Chỉ một sợi dây điện đứt, là ta không biết nấu cơm bằng gì, về nhà bằng đường nào, và số điện thoại của mẹ là số mấy.
+== Nếu là tối nay | tense
+@ lab : scientist 26 shock ; 💻 50 y56 s1.0 ; "Còn 15 tới 60 phút" 50 y12 s1.0 c=red +1 ; 🛰️ 80 y30 s0.9
+Giờ thử tưởng tượng là tối nay. Các vệ tinh canh gác nhìn thấy vụ nổ. Ta có chừng mười mấy tiếng để lo. Nhưng nó mạnh hay nhẹ, thì chỉ biết chắc khi nó đã tới sát bên, mười lăm phút tới một tiếng trước khi va.
+Các công ty điện phải quyết định: có nên tự tắt điện của cả nước không?
+@ street black : you 24 phone sad ; "Không có mạng" 50 y12 s1.1 ; 📵 48 y44 s1.0 +1 ; 🚗 74 y62 s1.2
+Giờ đầu tiên, trời đẹp vô cùng. Người Sài Gòn có thể nhìn thấy cực quang. Ai cũng giơ điện thoại lên quay. Rồi định vị chạy sai. Rồi mất sóng. Rồi đèn đường tắt.
+Máy bay trên trời phải đổi đường. Cây ATM thành cái tủ sắt. Bạn có bao nhiêu tiền mặt trong ví?
+@ kitchen black : woman 26 sad c=pink ; 🚰 48 y50 s1.2 ; ❌ 48 y50 s1.0 +1 ; 🧊 72 y58 s1.0 ; "Ngày thứ hai" 50 y12 s1.0
+Tới hôm sau, nước máy yếu dần, vì bơm cần điện. Tủ lạnh chảy nước. Trạm xăng có xăng mà không bơm lên được. Bệnh viện chạy máy phát, được vài ngày.
+Bao lâu thì có điện lại? Ở nhiều nơi, vài ngày. Còn nơi xui xẻo, thì có thể là nhiều tháng.
+@ lab : ⚡ 26 y44 s1.4 ; 🏭 62 y50 s2.0 ; "Máy biến thế: 100 tấn, chờ 1 năm" 50 y12 s0.8 +1
+Vì cái dễ hỏng nhất là những máy biến thế khổng lồ, nặng cả trăm tấn. Chúng không có sẵn ngoài tiệm. Đặt làm một cái mới có khi phải chờ hơn một năm. Mà nhà máy làm ra nó thì cũng cần điện.
+Có báo cáo tính rằng thiệt hại riêng cho nước Mỹ có thể tới một, hai nghìn tỉ đô la. Cũng có chuyên gia nói con số đó bi quan quá. Không ai muốn thử để biết.
+@ paper : bars "Có xảy ra=12,Không=88" ; "Trong 10 năm tới? Khoảng 1 tới 12%" 50 y12 s0.8 +1
+Khả năng xảy ra là bao nhiêu? Có người tính ra tới mười hai phần trăm trong mỗi mười năm. Người khác thì nói chỉ khoảng một, hai phần trăm. Nghe thì nhỏ. Nhưng nếu bạn được báo là chiếc xe bạn đi mỗi năm có một phần trăm khả năng nổ, thì chắc bạn đã đổi xe.
+Trong gỗ của những cây cổ thụ, người ta còn tìm thấy dấu vết của một cơn bão năm 774, mạnh gấp hơn mười lần năm 1859.
+== Cuốn nhật ký trong thân cây | calm
+@ forest : scientist 26 point ; 🪵 54 y58 s2.0 ; "Năm 774" 74 y34 s1.2 c=red +1 ; "Vòng gỗ biết kể chuyện" 46 y12 s0.9
+Làm sao ta biết được chuyện của hơn một nghìn năm trước? Cô Fusa Miyake, lúc ấy còn là nghiên cứu sinh ở Nhật, đếm từng vòng của những cây tuyết tùng già. Mỗi vòng là một năm. Trong vòng gỗ của năm 774 và 775, cô thấy lượng các bon phóng xạ tăng vọt lên.
+Người ta tìm lại trong gỗ ở Đức, ở Nga, ở Mỹ, ở New Zealand. Cây nào cũng ghi đúng như vậy.
+@ field dusk : monk 26 up ; ✝️ 70 y26 s1.4 c=red ; "Dấu thập đỏ trên trời" 46 y12 s1.0 +1
+Một cuốn biên niên sử của nước Anh thời đó cũng chép lại rằng, có một cây thập tự đỏ hiện ra trên bầu trời sau khi mặt trời lặn.
+Vị tu sĩ ấy không biết là mình đang ghi lại một trong những cơn bão mặt trời mạnh nhất mà con người từng sống qua. Ông chỉ thấy lạ, nên chép. Cảm ơn những người thấy lạ thì chép.
+== Những người canh trời | calm
+@ office night : woman 26 sit c=blue ; 💻 44 y58 s1.0 ; ☀️ 74 y40 s1.4 ; "Dự báo thời tiết... vũ trụ" 50 y12 s1.0 +1
+Tin tốt là có người đang canh. Hai mươi bốn giờ một ngày, trong những căn phòng ở Mỹ, ở Anh, có những người ngồi nhìn mặt trời. Họ làm nghề dự báo thời tiết vũ trụ.
+Canada sau vụ năm 1989 đã chi hơn một tỉ đô la để gia cố lưới điện. Nhiều nước đã tập dượt cách tắt điện từng phần, để giữ cho máy khỏi cháy. Mất điện một ngày thì khó chịu, nhưng vẫn hơn là mất điện một năm.
+@ field dusk stars : you 22 up happy ; woman 36 up happy c=pink ; kid 48 up happy ; "Tháng 5 / 2024" 50 y12 s1.0 ; line 62 20 74 44 s6 c=pink ; line 76 18 88 42 s6 c=purple
+Tháng 5 năm 2024, cơn bão mạnh nhất trong hai mươi năm ập tới. Vì được báo trước, lưới điện đứng vững. Còn người dân từ châu Âu tới Mexico thì kéo nhau ra đường, ngước lên nhìn bầu trời màu hồng.
+Nhiều người lớn khóc. Lần đầu tiên trong đời, họ thấy thứ mà mấy người thợ đào vàng năm xưa đã thấy.
+@ grave : 🪦 60 y60 s1.2 ; ☀️ 80 y28 s1.2 ; scientist 26 stand sad ; "Ông mất năm 49 tuổi" 50 y12 s0.9 +1
+Còn Carrington? Cuộc đời ông về sau khá buồn. Ông phải bỏ thiên văn để trông coi nhà máy bia, rồi bệnh tật, vợ mất, và chỉ ít ngày sau ông cũng qua đời, bốn mươi chín tuổi. Không để lại một tấm hình nào mà người ta dám chắc là ông.
+Nhưng cơn bão lớn nhất từng được ghi lại thì mang tên ông. Sự kiện Carrington.
+@ field : you 26 happy ; 🔦 46 y60 s1.0 ; 💧 58 y60 s1.0 ; 🔋 70 y60 s1.0 ; 📻 84 y60 s1.0 ; "Mấy thứ nên có sẵn" 50 y12 s1.0 +1
+Bạn có cần sợ không? Không. Chỉ cần làm đúng những thứ mà người ta vẫn dặn khi mùa bão tới: cái đèn pin, ít nước uống, cục pin sạc, chút tiền mặt, và biết đường tới nhà hàng xóm.
+Mặt trời nuôi ta suốt bốn tỉ rưỡi năm. Lâu lâu nó ợ một cái thì cũng nên thông cảm. Có điều, lần sau nếu thấy trời đỏ rực lúc một giờ sáng, thì bạn khoan hãy chiên trứng.
