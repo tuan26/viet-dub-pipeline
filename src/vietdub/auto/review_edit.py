@@ -15,7 +15,7 @@ import time
 from pathlib import Path
 
 from .. import languages
-from ..engines import casting, tts
+from ..engines import casting, tts, voices
 from ..engines.translate import _suspect
 from ..models import VietdubError
 
@@ -38,6 +38,9 @@ def voice_catalog(target: str = "vi") -> list[dict]:
             label += " (gốc)" if n == 0 else f" biến thể {n} ({pitch}, {rate})"
             out.append({"id": voice_id(name, pitch, rate), "name": name, "pitch": pitch, "rate": rate,
                         "gender": gender, "label": label})
+    for n in voices.available() if target == "vi" else ():
+        if n.id.startswith(voices.LOCAL):
+            out.append({"id": voice_id(n.id), "name": n.id, "pitch": "+0Hz", "rate": "+0%", "gender": n.gender, "label": n.label})
     return out
 
 
@@ -193,13 +196,13 @@ def preview(out_dir: Path, dubbing: dict, text: str, vid: str | None) -> Path:
         raise VietdubError(f"Câu nghe thử phải có từ 1 đến {MAX_TEXT} ký tự.")
     folder = out_dir / "work" / "previews"
     folder.mkdir(parents=True, exist_ok=True)
-    key = hashlib.sha1(f"{vid}|{text}|{dubbing.get('tts')}".encode()).hexdigest()[:16]
+    key = hashlib.sha1(f"{vid}|{text}|{dubbing.get('tts')}|{dubbing.get('voice')}".encode()).hexdigest()[:16]
     found = list(folder.glob(f"{key}.*"))
     if found:
         return found[0]
     if dubbing.get("tts") == "edge" and vid:
         v = _voice(vid, target_of(out_dir))
-        synth = tts.edge(v["name"], pitch=v["pitch"], rate=v["rate"], retries=3)  # someone is waiting for the page
+        synth = tts.speak(v["name"], v["pitch"], v["rate"], retries=3)  # someone is waiting for the page
     else:
         synth = tts.get(dubbing.get("tts") or "edge", dubbing.get("voice"), target_of(out_dir), retries=3)
     return synth(text, folder / key)

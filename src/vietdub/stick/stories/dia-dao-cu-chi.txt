@@ -1,0 +1,126 @@
+title: Thành phố dưới lòng đất Củ Chi: 250 km đào bằng tay không
+about: Người ta đã đào, nấu ăn, mổ xẻ, xem văn công và sinh con dưới lòng đất như thế nào, ngay bên dưới căn cứ của đối phương.
+source: History: Cu Chi Tunnels | https://www.history.com/articles/cu-chi-tunnels
+source: Wikipedia: Củ Chi tunnels | https://en.wikipedia.org/wiki/C%E1%BB%A7_Chi_tunnels
+source: Atlas Obscura: Cu Chi Tunnels | https://www.atlasobscura.com/places/cu-chi-tunnels
+source: Rough Guides: The Cu Chi tunnels | https://roughguides.com/vietnam/ho-chi-minh-city-and-around/the-cu-chi-tunnels
+tags: địa đạo Củ Chi, lịch sử Việt Nam, chiến tranh, chuyện có thật, kỳ quan, bếp Hoàng Cầm
+short: 19-24 | Nấu cơm dưới lòng đất / mà không ai thấy khói | Cái bếp thiên tài của một anh nuôi quân
+short: 27-30 | Chó nghiệp vụ / bị đánh lừa bằng xà phòng | Mẹo nhỏ xíu làm bó tay đội chó săn
+short: 35-39 | Căn cứ Mỹ mất đồ / vì xây ngay trên địa đạo | Mỗi đêm có người chui lên từ dưới chân họ
+== Mặt đất biết thở | mystery
+@ forest : soldier 26 walk c=green hat=helmet ; soldier 42 walk c=green hat=helmet ; "Không có ai cả..." 36 y16 s1.0 ; 👀 72 y80 s1.0 +1
+Giữa thập niên sáu mươi, ở vùng Củ Chi, cách Sài Gòn chừng ba, bốn chục cây số. Một đội lính Mỹ đang đi qua khu rừng cao su vắng tanh. Có tiếng súng. Một phát, hai phát. Rồi im lặng.
+Họ lùng sục từng bụi cây. Không có ai. Không có dấu chân, không có vỏ đạn. Cứ như thể khu rừng vừa tự bắn vào họ vậy.
+@ cave dim : viet 24 sit happy hat=nonla ; viet 40 sit hat=nonla c=green ; woman 56 sit c=black ; 🍚 72 y62 s1.0 ; "Ngay bên dưới, 3 mét" 50 y14 s1.0 +1
+Trong khi đó, ngay dưới chân họ ba mét, có vài người đang ngồi ăn khoai mì chấm muối, và nghe rõ từng bước chân.
+Dưới mảnh đất ấy là cả một thành phố. Có nhà bếp, có bệnh viện, có phòng họp, có xưởng vũ khí, có cả chỗ chiếu phim. Tổng cộng, vào lúc dài nhất, là khoảng hai trăm năm mươi cây số đường hầm. Đào bằng tay.
+@ paper : bars "Địa đạo Củ Chi=250,Sài Gòn - Vũng Tàu=100" ; "Kilômét" 50 y12 s1.0
+Hai trăm năm mươi cây số dài cỡ nào? Từ Sài Gòn đi Vũng Tàu, quay về, rồi đi thêm nửa đường nữa. Mà bạn phải bò, chứ không phải chạy xe.
+Làm sao người ta làm được chuyện đó? Và làm sao người ta sống được ở dưới đó? Hôm nay, mời bạn chui xuống với tôi. Nhớ cúi đầu xuống nhé.
+== Cuốc cùn, ki tre | calm
+@ village night : viet 24 dig hat=nonla ; viet 42 dig hat=nonla c=brown ; 🧺 60 y64 s1.2 ; "Từ cuối những năm 1940" 50 y14 s1.0 +1
+Mọi chuyện bắt đầu từ thời đánh Pháp, cuối thập niên bốn mươi. Ban đầu chỉ là những cái hầm bí mật, mỗi hầm cho một hai người trốn. Nhưng hầm chỉ có một cửa. Bị tìm ra là hết đường.
+Vậy là có người nghĩ: hay ta đào thông hầm nhà này sang hầm nhà kia. Rồi xóm này nối sang xóm nọ. Cứ thế, mạng nhện lớn dần dưới lòng đất.
+@ cave : viet 24 dig ; viet 44 crawl c=green ; 🧺 62 y66 s1.2 ; count 0 1 78 24 "mét / ngày" s1.0 +1 ; "một tổ 3-4 người" 74 y40 s0.8 +1
+Dụng cụ là cái cuốc chim cán ngắn và cái ki xúc đất bằng tre. Đất ở đây là đất sét pha đá ong, lúc ướt thì mềm, khô lại thì cứng gần như xi măng.
+Đào trong bóng tối, thiếu không khí, mỗi tổ mỗi ngày nhích thêm được chừng một mét. Cứ đào một cái giếng xuống, rồi từ đáy giếng đào ngang, cho tới khi gặp tổ bên kia.
+@ river night : viet 28 carry hat=nonla ; 🧺 48 y60 s1.2 ; 🛶 70 y60 s1.4 ; "Đất thừa giấu ở đâu?" 50 y14 s1.0 +1
+Nhưng đào thì phải có đất thừa. Hàng nghìn mét khối đất đỏ mới tinh. Máy bay mà nhìn thấy một đống là lộ hết.
+Nên đất được chở đi trong đêm. Đổ xuống sông. Đổ xuống hố bom cho giống như bom mới đào lên. Đắp thành ụ mối. Trộn vào ruộng rồi trồng khoai mì lên trên. Sáng ra, không còn dấu vết gì.
+@ paper : line 10 20 90 20 s6 c=green ; "Tầng 1: 3 mét" 40 y32 s0.9 ; line 14 42 86 42 s4 c=brown ; "Tầng 2: 6 mét" 46 y54 s0.9 +1 ; line 14 64 86 64 s4 c=brown ; "Tầng 3: 8 - 10 mét" 50 y76 s0.9 +1
+Có ba tầng. Tầng trên cùng sâu ba mét, chịu được đạn pháo. Tầng giữa sâu sáu mét, chịu được bom nhỏ. Tầng cuối sâu tám tới mười mét, gần như không gì chạm tới.
+Giữa các tầng là những cái nắp bí mật. Có chỗ hầm hẹp tới mức chỉ người gầy mới lọt qua được. Mà thời đó thì ở đây, ai cũng gầy.
+== Nắp hầm biến mất | mystery
+@ forest : viet 26 up happy hat=nonla ; 🍂 44 y68 s1.0 ; 🍂 58 y70 s1.0 ; 🍂 72 y68 s1.0 ; "Đâu là cái nắp?" 50 y16 s1.0 +1
+Cái nắp hầm là cả một nghệ thuật. Nó làm bằng mấy lớp gỗ mỏng, ở giữa có lớp ni lông chống thấm, cạnh vát xiên để đứng lên trên cũng không bị sụp. Rắc lá khô lên là xong. Bạn đứng ngay trên đó mà vẫn hỏi: ủa, cái nắp đâu?
+Bây giờ ở Củ Chi, các anh hướng dẫn viên rất thích đố khách tìm. Cả nhóm hai chục người đi vòng vòng năm phút, không ai tìm ra. Rồi anh lấy chân gạt đám lá, nhấc lên, và chui xuống mất.
+@ river : viet 26 swim ; 🌊 52 y66 s1.2 ; arrow 60 60 80 52 c=red ; "Lối ra dưới mặt nước" 50 y14 s1.0 +1
+Có những lối thoát mở thẳng ra bờ sông Sài Gòn, nằm bên dưới mặt nước. Nếu bị dồn vào đường cùng, người ta lặn ra, rồi bơi sang bờ bên kia.
+Hãy tưởng tượng bạn canh kỹ một cái hang suốt ba ngày ba đêm. Còn người bên trong thì đang ngồi hong áo ở tận xã khác.
+== Cái bếp không khói | happy
+@ cave : viet 26 kneel c=black hat=nonla ; 🔥 46 y64 s1.2 ; ☁️ 46 y40 s1.2 rise ; ✈️ 80 y18 s1.0 ; "Khói = bom" 60 y18 s1.0 c=red +1
+Ở dưới đất thì vẫn phải ăn cơm. Mà nấu cơm thì phải có khói. Khói bay lên là máy bay thấy. Máy bay thấy là bom rơi xuống đúng cái nồi của bạn.
+Có một thời gian, bộ đội chỉ dám nấu ban đêm, rồi ăn cơm nguội cả ngày.
+@ cave : viet 20 happy c=black hat=nonla ; 🔥 36 y64 s1.2 ; line 42 66 82 56 s5 c=grey ; ☁️ 54 y52 s0.5 ; ☁️ 68 y48 s0.4 ; ☁️ 82 y44 s0.3 ; "Bếp Hoàng Cầm" 50 y14 s1.1 +1
+Rồi có một anh nuôi tên là Hoàng Cầm. Anh đào từ bếp ra nhiều cái rãnh dài, đậy cành cây và đất ẩm lên trên. Khói đi qua rãnh, nguội dần, tản dần. Tới khi ra khỏi mặt đất thì chỉ còn là một làn hơi mỏng, nhìn y như sương sớm.
+Ở Củ Chi, người ta còn dẫn khói đi qua mấy cái buồng chứa, thoát ra ở một chỗ cách bếp rất xa. Máy bay bay ngay trên đầu, mà chẳng thấy gì.
+@ cave : viet 26 sit happy ; viet 42 sit happy c=green ; 🍠 60 y62 s1.2 ; ☕ 76 y62 s1.0 ; "Khoai mì chấm muối đậu" 50 y14 s0.9 +1
+Bữa ăn thường là khoai mì luộc chấm muối đậu phộng. Bây giờ du khách tới Củ Chi vẫn được mời món đó. Ai cũng khen ngon.
+Còn những người đã ăn nó mỗi ngày trong mấy năm trời thì chỉ cười.
+== Thở bằng cách nào? | mystery
+@ forest : circle 40 y66 s1.0 c=brown ; circle 48 y64 s1.4 c=brown ; circle 56 y66 s1.0 c=brown ; "Ụ mối?" 48 y34 s1.1 ; "Không, là lỗ thở" 56 y16 s1.0 +1
+Mấy chục người trong một cái hầm kín thì lấy đâu ra không khí? Người ta khoét những lỗ nhỏ, xiên theo hướng gió, thông lên mặt đất. Miệng lỗ được giấu trong ụ mối, trong gốc cây, trong bụi rậm.
+Trong rừng thì ụ mối nhiều vô kể. Cái nào có mối, cái nào có người, đứng ngoài nhìn thì chịu.
+@ forest : soldier 26 point c=green hat=helmet ; 🐕 48 y62 s1.4 ; "Đánh hơi đi!" 28 y16 s1.0 ; ❓ 48 y36 s1.0 +1
+Nhưng có một thứ không nhìn bằng mắt: chó nghiệp vụ. Lính Mỹ đưa chó béc giê tới, và lũ chó nhanh chóng ngửi ra mùi người bốc lên từ mấy cái lỗ ấy.
+Ban đầu, người ta rắc ớt bột với tiêu lên miệng lỗ. Chó hít vào, hắt hơi liên tục. Nhưng chó hắt hơi thì lính lại biết: à, vậy là hầm ở đây chứ đâu.
+@ forest : 🧼 40 y64 s1.4 ; 👕 60 y60 s1.4 ; 🐕 82 y62 s1.4 ; "Xà phòng Mỹ + áo lính Mỹ" 50 y14 s0.9 +1 ; ❤️ 82 y40 s0.7 +1
+Vậy là có người nghĩ ra một cách hay hơn hẳn. Họ lấy xà phòng thơm mà lính Mỹ hay dùng, cắt ra đặt ở miệng lỗ thông hơi. Lấy áo cũ của lính Mỹ nhét vào.
+Con chó đi tới, ngửi ngửi. Thơm quá. Mùi của ông chủ mình mà. Nó vẫy đuôi, rồi đi thẳng.
+== Xưởng làm lại quả bom | tense
+@ cave dim : viet 26 sit ; 💣 46 y60 s1.6 ; 🔧 64 y58 s1.0 ; 🔥 82 y62 s0.8 ; "Bom không nổ = thuốc nổ miễn phí" 50 y14 s0.8 +1
+Trong số bom đạn dội xuống, có một phần không nổ. Với người khác thì đó là cái chết đang ngủ. Với xưởng quân giới dưới lòng đất, thì đó là một kho nguyên liệu.
+Ban đêm họ bò ra, đem quả bom về, cưa đôi. Vâng, cưa bằng tay, một người cưa, một người rót nước cho nguội. Thuốc nổ bên trong lấy ra làm mìn. Vỏ thép thì rèn thành cuốc, để đào hầm tiếp.
+@ cave : 🥫 26 y56 s1.4 ; 🛞 50 y56 s1.4 ; 🩴 74 y56 s1.4 ; "Lon đồ hộp -> đèn dầu" 28 y82 s0.7 ; "Lốp xe -> dép" 68 y82 s0.8 +1 ; "Không bỏ phí thứ gì" 50 y16 s1.0
+Lon đồ hộp thì thành cái đèn dầu. Vải dù thì thành mái trần nhà mổ. Lốp xe cũ thì thành đôi dép cao su.
+Mà đôi dép đó còn có một mẹo nữa, người ta hay kể cho du khách nghe: có người mang ngược dép lại, để dấu chân chỉ về hướng ngược với hướng mình đi. Người đuổi theo cứ thế mà đi xa dần, xa dần.
+== Đêm ở căn cứ Đồng Dù | tense
+@ camp : soldier 24 armsout happy c=green hat=helmet ; ⛺ 50 y58 s1.4 ; ⛺ 72 y58 s1.4 ; "Chỗ này đẹp đấy, đóng trại thôi!" 50 y14 s0.9
+Năm 1966, sư đoàn 25 của Mỹ tới Củ Chi, chọn một bãi đất cao ráo, bằng phẳng, và dựng lên một căn cứ khổng lồ. Có nhà tắm, có sân bóng, có quán ăn, có rạp chiếu phim.
+Chỉ có một điều mà không ai nói cho họ biết. Bên dưới có địa đạo.
+@ camp night : soldier 24 lie sleep c=green ; viet 52 up happy ; 🥫 66 y60 s1.0 ; 🔫 78 y60 s1.0 ; "Đồ hộp đâu mất rồi?" 40 y14 s1.0 +1
+Đêm xuống, một cái nắp đất nhỏ xíu mở ra ngay trong hàng rào. Có người chui lên, đi lại, lấy đồ, đặt mìn, rồi biến mất như chưa từng có mặt ở đó. Sáng ra, lính gác đếm lại: thiếu.
+Họ tăng gác ngoài hàng rào. Tăng đèn pha. Tăng dây kẽm gai. Đêm sau vẫn mất. Nhiều tháng trời, họ không hiểu người ta vượt qua hàng rào bằng cách nào.
+Có vượt đâu. Người ta đã ở bên trong từ trước khi có hàng rào.
+== Chuột cống và chuột chũi | tense
+@ forest : soldier 30 kneel c=green hat=helmet ; circle 52 y72 s0.8 c=black ; "40 x 30 cm" 60 y40 s1.0 +1 ; "cỡ tờ báo gập đôi" 60 y54 s0.8 +1
+Cửa hầm chỉ rộng hơn một tờ giấy lớn một chút, đậy bằng nắp gỗ phủ lá khô. Một người lính Mỹ to cao mà tìm ra được, thì cũng kẹt vai ngay ở miệng.
+Vậy là họ tìm những người lính nhỏ con nhất, gan lì nhất. Người ta gọi họ là chuột cống. Trang bị: một cái đèn pin, một khẩu súng ngắn, và một con dao.
+@ cave dim : soldier 26 crawl scared c=green ; 🔦 42 y62 s1.0 ; 🦂 62 y66 s1.0 ; 🐍 76 y64 s1.0 ; "Tiếng tim đập nghe rõ" 50 y14 s1.0 +1
+Hãy thử hình dung mình là anh lính đó. Tối đen như mực. Phải bò, không quay đầu lại được. Trên trần có dơi, có nhện, có bọ cạp. Có khi có một cái ống tre, bên trong là con rắn độc.
+Và ở khúc quanh phía trước, có thể có một người đang ngồi yên trong bóng tối, chờ bạn. Người đó thì biết rõ từng tấc đất ở đây. Có nhiều anh chuột cống, sau này về nhà, mấy chục năm vẫn phải để đèn mà ngủ.
+@ cave : 🪤 30 y58 s1.4 ; 💧 52 y52 s1.4 ; 🚪 74 y56 s1.4 ; "Bẫy chông" 30 y80 s0.9 ; "Ngăn nước" 52 y34 s0.9 +1 ; "Cửa giả" 74 y80 s0.9 +1
+Đường hầm không bao giờ thẳng. Nó gấp khúc liên tục, để đạn không bay được xa. Có ngõ cụt, có cửa giả, có hố chông. Có chỗ hầm thắt lại hình chữ U, và chứa nước ở đáy, giống hệt cái ống dưới bồn rửa của nhà bạn.
+Để làm gì? Để khi đối phương bơm khói độc, bơm nước vào, thì tất cả dừng lại ở đó. Ống nước nhà bạn chặn mùi hôi. Cái ống này thì chặn cái chết.
+== Những người đi vào bóng tối | mystery
+@ cave dim : soldier 24 crawl scared c=green ; viet 74 crawl c=black ; ❓ 50 y46 s1.2 ; "Cách nhau 2 mét" 50 y14 s1.0 +1
+Có những lần, hai người ở hai phe bò tới gần nhau tới mức nghe được hơi thở của nhau, trong bóng tối tuyệt đối. Không ai dám bật đèn. Bật đèn là chết.
+Một người lính Mỹ kể rằng sau vài tuần, anh học được cách ngửi. Mùi nước mắm, mùi thuốc lá, mùi mồ hôi. Người ta gọi cảm giác ở dưới đó bằng một cái tên rất ám ảnh: tiếng vọng đen.
+@ cave : soldier 30 up c=green ; viet 62 stand hold=🔦 ; "Chỉ bắn 3 phát thôi" 50 y14 s1.0 +1
+Luật của những người chuột cống: không bao giờ bắn quá ba phát liền. Vì súng có sáu viên, và người ở đầu bên kia thì cũng biết đếm.
+Huy hiệu của họ có in dòng chữ La tinh nửa đùa nửa thật, nghĩa là: chẳng đáng một cục phân chuột. Phía bên kia đường hầm, có lẽ cũng có người đang tự cười mình như vậy.
+== Sống dưới lòng đất | sad
+@ cave dim : woman 24 sit sad c=black ; viet 44 lie sick ; 🦟 64 y44 s0.8 float ; 🐀 80 y66 s0.8 ; "Nóng, đói, sốt rét" 50 y14 s1.0 +1
+Tôi kể nghe vui vậy thôi, chứ cuộc sống dưới đó khủng khiếp lắm. Nóng, ẩm, tối. Không khí đặc quánh. Ngày bị ném bom thì mấy ngày liền không được lên mặt đất, mọi thứ, kể cả vệ sinh, đều ở tại chỗ.
+Một báo cáo thu được cho thấy có lúc phân nửa quân số trong một đơn vị bị sốt rét, và gần như ai cũng có giun sán. Bệnh tật là kẻ giết người đứng thứ hai, chỉ sau bom đạn.
+@ cave dim : doctor 28 stand ; man 48 lie sick ; 💡 60 y34 s1.0 ; 🚲 78 y58 s1.4 ; "Đạp xe để có điện mổ" 50 y14 s1.0 +1
+Bệnh viện là một căn hầm lót vải dù cho đất khỏi rơi vào vết thương. Bác sĩ mổ dưới ánh đèn, mà điện thì do một người ngồi đạp xe đạp tạo ra. Đạp chậm lại là đèn tối đi.
+Thiếu máu thì có khi họ lấy chính máu của người bệnh, lọc sạch, rồi truyền ngược lại cho người đó. Dưới lòng đất ấy, có những em bé đã cất tiếng khóc chào đời.
+@ cave : woman 26 dance happy c=pink ; viet 46 sit happy ; viet 58 sit happy c=green ; 🎵 72 y40 s1.0 float ; "Văn công dưới lòng đất" 50 y14 s1.0 +1
+Và họ vẫn hát. Có những đoàn văn công đi khắp các đường hầm, sân khấu rộng bằng cái chiếu, khán giả ngồi co chân sát vào nhau. Phải hát nhỏ thôi.
+Có người kể rằng, đôi khi bên trên bom nổ, đất rơi xuống đầu, đèn tắt. Người ta thắp lại đèn, phủi đất trên tóc, và hát tiếp từ đúng câu đang bỏ dở.
+== Dội bom | epic
+@ field shake ash : ✈️ 30 y22 s1.4 ; ✈️ 60 y18 s1.4 ; 💣 34 y44 s1.0 drop ; 💣 64 y42 s1.0 drop ; 💥 50 y64 s1.4 +1 ; "Chiến dịch Crimp, Cedar Falls" 50 y10 s0.8
+Năm 1966, rồi 1967, Mỹ mở những cuộc hành quân lớn. Tám nghìn lính, rồi ba mươi nghìn lính. Xe ủi san phẳng cả những ngôi làng. Dân bị đưa đi hết. Chất độc hóa học rải xuống cho cây trụi lá.
+Sau đó máy bay B52 thả bom, mỗi quả đào ra cái hố to bằng cả ngôi nhà. Người ta gọi Củ Chi là vùng đất bị tàn phá nặng nhất trong lịch sử chiến tranh.
+@ field grey : soldier 26 shock c=green hat=helmet ; viet 60 up hat=nonla ; "Họ... vẫn còn đó?!" 34 y16 s1.0 +1
+Quân Mỹ tuyên bố thắng lợi rồi rút đi. Vài tháng sau, tiếng súng lại vang lên ở đúng chỗ đó. Vì hai trăm năm mươi cây số thì làm sao phá cho hết được.
+Bom lớn cuối cùng cũng làm sập được nhiều đoạn, vào khoảng năm 1969. Nhưng lúc ấy thì cuộc chiến đã rẽ sang một hướng khác rồi.
+@ grave dusk : 🕯️ 30 y64 s1.0 ; 🕯️ 50 y64 s1.0 ; 🕯️ 70 y64 s1.0 ; woman 16 bow c=black ; "Hàng chục nghìn người nằm lại" 50 y14 s0.9 +1
+Cái giá thì không ai nên quên. Trong số khoảng mười sáu nghìn người từng chiến đấu ở vùng địa đạo này, người ta ước tính chỉ có chừng sáu nghìn người còn sống tới cuối.
+Ở đền Bến Dược ngày nay, trên những bức tường đá khắc tên hơn bốn mươi bốn nghìn liệt sĩ. Bạn cứ đi mãi, đọc mãi, tên này nối tiếp tên kia, mà vẫn chưa hết một bức tường. Ở phía bên kia đại dương, cũng có một bức tường đá đen dài đầy tên người như thế.
+== Em bé tên là Hầm | happy
+@ cave dim : woman 28 sit happy c=black ; 👶 44 y60 s1.0 ; 🕯️ 62 y60 s1.0 ; granny 80 happy ; "Oa oa... suỵt!" 50 y14 s1.1 +1
+Giữa tất cả những thứ đó, người ta vẫn yêu nhau. Vẫn có đám cưới, cô dâu mặc áo bà ba, tiệc cưới là một nồi khoai mì và gói kẹo chia đôi. Và rồi có em bé.
+Mỗi khi có tiếng chân ở trên đầu, cả hầm nín thở, còn người mẹ thì cho con bú để bé khỏi khóc. Những đứa trẻ ấy học bò trong đường hầm, đúng như nghĩa đen của nó. Chúng quen với ánh đèn dầu trước khi quen với ánh mặt trời, và lớn lên cùng những câu chuyện kể thật khẽ.
+== Đường hầm hôm nay | calm
+@ forest : you 24 crawl ; 📷 46 y52 s1.0 ; man 72 shrug c=blue ; "Đã đào rộng thêm cho khách" 50 y14 s0.9 +1
+Bây giờ, mỗi năm có cả triệu người tới thăm Củ Chi. Nhiều người là cựu binh, của cả hai phía. Có một đoạn hầm cho khách chui thử, dài chừng một trăm mét.
+Đoạn đó đã được đào rộng thêm rồi đấy. Vậy mà phần lớn khách chui được hai chục mét là tìm đường lên, mồ hôi ướt đầm, thở hổn hển, và cười gượng.
+@ cave : viet 28 stand happy ; soldier 48 stand happy c=green ; 🤝 38 y40 s1.2 ; "Ngày xưa anh ở đâu?" 34 y14 s0.9 ; "Ngay trên đầu ông" 70 y28 s0.8 +1
+Người ta kể lại rằng có những ông già từng ở hai đầu của một đường hầm, nay ngồi uống trà với nhau. Ngày xưa anh ở đâu? Tôi ở ngay trên đầu ông.
+Họ lấy tay vẽ lên bàn, chỉ cho nhau xem khúc quanh nào, cái nắp nào. Rồi im lặng một lúc lâu.
+@ village dawn : you 26 think ; 🌾 50 y62 s1.4 ; 🌾 66 y62 s1.4 ; 🌾 82 y62 s1.4 ; "1 mét mỗi ngày" 50 y16 s1.1 +1
+Một thành phố được đào bằng cái cuốc cùn và cái ki tre. Không có bản vẽ, không có máy móc. Mỗi ngày một mét, bởi những người bình thường nhất.
+Nên lần tới, khi bạn nhìn vào một việc to tới mức không biết bắt đầu từ đâu, thì cứ nhớ tới Củ Chi. Hôm nay, đào một mét thôi.

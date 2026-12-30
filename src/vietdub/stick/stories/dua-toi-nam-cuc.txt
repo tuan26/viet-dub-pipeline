@@ -1,0 +1,131 @@
+title: Cuộc đua tới Nam Cực: kẻ thắng thì tăng cân, người thua thì không về
+about: Amundsen và Scott cùng lên đường năm 1911. Một bên có chó, một bên có ngựa. Và 18 cây số cuối cùng.
+source: Royal Museums Greenwich: Race to the South Pole | https://www.rmg.co.uk/stories/topics/race-south-pole-scott-amundsen
+source: History: The Treacherous Race to the South Pole | https://history.com/news/the-treacherous-race-to-the-south-pole
+source: National Geographic: The Man Who Took the Prize | https://www.nationalgeographic.com/magazine/article/amundsen
+source: Wikipedia: Comparison of the Amundsen and Scott expeditions | https://en.wikipedia.org/wiki/Comparison_of_the_Amundsen_and_Scott_expeditions
+tags: Nam Cực, Amundsen, Scott, thám hiểm, chuyện có thật, lịch sử
+short: 3-8 | "Xin báo cho ông biết / tôi đi Nam Cực" | Bức điện một dòng mở màn cuộc đua chết người
+short: 39-44 | Đi bộ 1.300 km / để thấy lá cờ của người khác | Khoảnh khắc đau lòng nhất lịch sử thám hiểm
+short: 53-57 | "Tôi ra ngoài một lát" / và không quay lại | Câu nói cuối cùng của đại úy Oates
+== Bức điện một dòng | tense
+@ paper : 🌍 34 y48 s2.4 ; arrow 34 84 34 72 c=red ; "Nam Cực" 34 y12 s1.1 ; ❓ 74 y44 s2.0 ; "Chưa ai từng tới" 74 y78 s0.9
+Năm 1910, trên bản đồ thế giới còn đúng một chỗ trống to nhất mà chưa ai đặt chân tới: điểm cực Nam của trái đất. Một sa mạc băng, cao gần ba nghìn mét, lạnh âm ba bốn chục độ ngay giữa mùa hè.
+Không có gì ở đó cả. Không vàng, không dầu, không một ngọn cỏ. Vậy mà có hai người đàn ông sẵn sàng chết để được đứng ở đó trước tiên.
+@ harbor clear : captain 26 stand c=navy ; %ship 72 y50 s1.8 ; 🇬🇧 46 y34 s1.0 ; "Robert Falcon Scott" 36 y14 s1.0
+Người thứ nhất là Robert Scott, sĩ quan hải quân Anh. Cả nước Anh đứng sau lưng ông. Đám đông vẫy cờ, nhà vua gửi lời chúc. Ông mang theo ngựa, xe máy trượt tuyết, và mười mấy nhà khoa học.
+Ông đi với phong thái của một người biết chắc rằng mình sẽ là người đầu tiên.
+@ harbor : man 26 smug c=dark ; %ship 72 y50 s1.6 ; 🇳🇴 46 y34 s1.0 ; "Roald Amundsen" 34 y14 s1.0 ; "đi Bắc Cực?" 72 y22 s0.9 +1
+Người thứ hai là Roald Amundsen, người Na Uy. Ông xin tiền, mượn tàu, nói với tất cả mọi người rằng mình đi Bắc Cực. Nhưng rồi có tin: người Mỹ đã tới Bắc Cực mất rồi.
+Tới thứ hai thì còn ai nhớ? Vậy là ông âm thầm quay đầu con tàu, từ cực này sang cực kia của trái đất. Tới giữa đường ông mới dám nói cho thủy thủ của mình biết.
+@ office : captain 28 shock c=navy ; 📜 54 y46 s1.6 ; "Xin báo cho ông biết:" 60 y14 s0.9 ; "TÔI ĐI NAM CỰC. AMUNDSEN" 60 y28 s0.9 c=red +1
+Scott đang ghé ở Úc thì nhận được một bức điện. Vỏn vẹn một dòng: xin báo để ông biết, tôi đang đi Nam Cực. Ký tên, Amundsen.
+Không xin lỗi. Không giải thích. Cuộc thám hiểm khoa học của Scott, chỉ sau một dòng chữ, đã biến thành một cuộc đua.
+== Người học từ người Inuit | calm
+@ ice : man 24 think c=dark hat=furcap ; elder 44 happy c=brown hat=furcap ; 🦭 66 y62 s1.2 ; 🧥 82 y50 s1.4 ; "Học từ người bản xứ" 50 y14 s1.0 +1
+Vì sao Amundsen dám làm vậy? Vì mấy năm trước, ông từng sống hai mùa đông liền với người Inuit ở vùng cực Bắc. Người ta cười những người mặc da thú. Còn ông thì ngồi xuống và học.
+Ông học cách mặc áo lông tuần lộc rộng rãi để mồ hôi không đóng băng. Học cách dựng lều tuyết. Học cách lái chó. Ông ghi lại hết, không bỏ sót một mẹo nào.
+@ ice : 🐕 22 y62 s1.0 ; 🐕 36 y62 s1.0 ; 🐕 50 y62 s1.0 ; 🐕 64 y62 s1.0 ; %sledge 82 y60 s1.2 ; "97 con chó" 42 y18 s1.1
+Ông mang theo chín mươi bảy con chó kéo xe. Chó không đổ mồ hôi qua da, ngủ được ngoài tuyết, và ăn được hải cẩu, chim cánh cụt, thứ mà ở Nam Cực có sẵn.
+Và có một chuyện nghe rất tàn nhẫn, mà ông tính sẵn từ đầu: càng đi, xe càng nhẹ, càng cần ít chó. Những con chó yếu nhất sẽ thành thức ăn cho những con còn lại.
+@ ice : 🐴 26 y56 s1.8 ; soldier 46 sad c=brown ; 🛻 74 y58 s1.6 ; "Ngựa đổ mồ hôi..." 28 y18 s0.8 +1 ; "Xe chết máy" 74 y24 s0.8 +1
+Còn Scott thì chọn ngựa lùn, vì chuyến trước ông không hài lòng với lũ chó. Nhưng ngựa thì đổ mồ hôi, mồ hôi đóng băng trên da. Chân ngựa lún sâu xuống tuyết. Cỏ khô thì phải chở theo từng ký.
+Ông còn mang ba chiếc xe trượt máy, loại mới tinh. Một chiếc rơi xuống biển ngay lúc dỡ hàng. Hai chiếc kia thì chết máy sau vài ngày. Người thợ máy giỏi nhất thì bị bỏ lại ở nhà.
+@ ice dim : soldier 28 angry c=brown ; captain 52 sad c=navy ; 🐴 76 y58 s1.4 ; "Ông sẽ hối hận đấy" 32 y16 s0.9 +1
+Người lo cho lũ ngựa là đại úy Lawrence Oates. Nhìn chúng, ông viết: một đám ngựa già què quặt. Trong chuyến đi đặt kho lương thực, ông khuyên Scott: cứ đi tiếp, ngựa nào gục thì làm thịt, để đặt kho cho xa.
+Scott thương ngựa, nên quay lại sớm. Kho lương thực lớn nhất, gọi là kho Một Tấn, vì vậy mà nằm gần hơn dự tính năm mươi cây số. Oates nói: thưa ngài, tôi sợ rằng ngài sẽ hối hận. Bạn hãy nhớ con số này.
+== Mùa đông bốn tháng không mặt trời | calm
+@ tent dim : man 24 sit c=dark ; man 40 sit c=navy ; man 56 sit c=brown ; 🧵 72 y56 s1.0 ; 🥞 86 y56 s1.0 ; "Trại Framheim" 50 y14 s1.0
+Trước khi đua, cả hai đội phải chờ qua mùa đông Nam Cực. Bốn tháng trời không thấy mặt trời. Đội Na Uy đào những căn phòng dưới tuyết, và ngồi trong đó sửa đồ suốt cả ngày.
+Họ bào mỏng xe trượt cho tới khi nhẹ đi hai phần ba. Khâu lại ủng tới bốn lần. Mỗi sáng, ông đầu bếp làm bánh kếp nóng ăn với mứt. Nghe nhàn nhã, nhưng họ đang thắng cuộc đua, ngay trong căn phòng ấy.
+@ tent dim : captain 24 sit c=navy ; doctor 42 sit c=grey ; soldier 60 sit c=brown ; 🎹 82 y58 s1.2 ; "Trại Cape Evans" 50 y14 s1.0
+Đội Anh thì có đàn, có máy chiếu, có cả tờ báo tự làm. Buổi tối, các nhà khoa học thay nhau giảng bài về chim, về đá, về nghệ thuật Nhật Bản.
+Giữa mùa đông, có ba người còn đi bộ một trăm cây số trong bóng tối, ở âm sáu mươi độ, chỉ để lấy trứng chim cánh cụt cho khoa học. Họ dũng cảm phi thường. Nhưng lòng dũng cảm không giữ ấm được đôi chân.
+== Xuất phát | epic
+@ ice storm : man 24 shiver c=dark hat=furcap ; 🐕 48 y64 s1.0 ; 🌡️ 74 y46 s1.4 ; "âm 56 độ" 74 y18 s1.1 c=blue +1
+Amundsen cũng có lúc sai. Ông nóng ruột tới mức lên đường quá sớm, đầu tháng 9, khi mùa đông chưa hết. Nhiệt độ tụt xuống âm năm mươi sáu độ. Chất lỏng trong la bàn đóng băng. Chó chết cóng ngay trong giấc ngủ.
+Ông phải quay đầu bỏ chạy về trại, có người suýt cụt chân. Một người bạn cũ đã mắng ông trước mặt mọi người. Ông gạch tên người đó ra khỏi chuyến đi tiếp theo.
+@ ice clear : man 20 walk c=dark hat=furcap ; man 32 walk c=navy hat=furcap ; man 44 walk c=brown hat=furcap ; 🐕 62 y64 s0.9 ; 🐕 74 y64 s0.9 ; "19 / 10 / 1911" 50 y14 s1.0
+Ngày 19 tháng 10 năm 1911, ông đi lại. Năm người, bốn chiếc xe trượt, năm mươi hai con chó. Mỗi ngày họ chỉ đi năm, sáu tiếng, đúng ngần ấy cây số, rồi dừng lại nghỉ.
+Trời đẹp cũng nghỉ. Chưa mệt cũng nghỉ. Ông không cần ai phải làm anh hùng. Ông cần tất cả còn sức cho ngày mai.
+@ ice : 🚩 20 y56 s0.8 ; 🚩 32 y56 s0.8 ; 🚩 44 y56 s1.0 ; 📦 50 y64 s1.2 ; 🚩 56 y56 s1.0 ; 🚩 68 y56 s0.8 ; 🚩 80 y56 s0.8 ; "Kho đồ ăn: 20 lá cờ hai bên" 50 y16 s0.9 +1
+Cứ mỗi kho lương thực, ông cắm một hàng cờ hai bên, kéo dài cả chục cây số. Nếu lúc về có đi lạc sang trái hay sang phải, họ sẽ gặp một lá cờ, và trên cờ có ghi: kho nằm hướng này.
+Còn kho của Scott? Có đúng một lá cờ. Đi lệch vài trăm mét trong sương mù, là bạn đi qua luôn mà không hề hay biết.
+@ ice : captain 18 pull c=navy hat=beanie ; soldier 32 pull c=brown hat=beanie ; sailor 46 pull hat=beanie ; %sledge 70 y62 s1.6 ; "90 ký mỗi người" 50 y14 s1.0 +1
+Scott xuất phát sau gần hai tuần, vì ngựa không chịu nổi cái lạnh tháng 10. Từng con ngựa gục xuống. Con cuối cùng bị bắn dưới chân sông băng. Và từ đó, người ta tự tròng dây vào ngực mà kéo.
+Mỗi người kéo gần chín mươi ký, leo ngược lên một dòng sông băng dài hai trăm cây số. Theo Scott, tự kéo bằng sức mình thì mới là cao quý.
+== Kính, ván trượt và cái bụng | tense
+@ ice clear : man 22 run c=dark hat=furcap ; ⛷️ 48 y56 s1.6 ; "Trượt tuyết từ lúc biết đi" 50 y14 s0.9 ; soldier 80 fall c=brown +1
+Người Na Uy trượt tuyết từ khi mới biết đi. Trong đội có cả một nhà vô địch quốc gia. Còn đội Anh thì phần lớn chưa bao giờ đứng trên ván trượt. Họ có mang theo một thầy dạy, nhưng ai muốn học thì học.
+Tới đoạn quan trọng nhất, có người trong đội Anh còn bỏ ván lại, đi bộ, chân lún sâu tới mắt cá.
+@ paper : bars "Kho của Amundsen=3000,Kho của Scott=1000" ; "Ký lương thực đặt sẵn" 50 y12 s1.0
+Về đồ ăn thì sao? Amundsen có năm người, và đặt sẵn khoảng ba tấn lương thực dọc đường. Scott có mười bảy người khởi hành, và đặt sẵn một tấn.
+Rồi vào phút chót, Scott quyết định đưa năm người đi tới cực Nam, thay vì bốn như kế hoạch. Lều thì cho bốn người. Đồ ăn chia gói cho bốn người. Một quyết định nhỏ, vì ông không nỡ bỏ ai lại.
+== 3 giờ chiều, 14 tháng 12 | happy
+@ mountain : man 22 walk c=dark hat=furcap ; 🐕 38 y64 s0.8 ; 🐕 48 y64 s0.8 ; "Sông băng Axel Heiberg" 50 y14 s0.9
+Amundsen thì phải tìm một con đường hoàn toàn mới qua dãy núi. Ông tìm ra một sông băng dốc đứng, đầy khe nứt, và leo lên đó chỉ trong bốn ngày.
+Trên đỉnh, họ dừng lại ở nơi gọi là Lò Mổ. Hơn hai chục con chó đã kéo họ lên tới đó bị bắn chết. Những người đàn ông cứng rắn ấy, tối hôm đó, ngồi trong lều không ai nói với ai câu nào.
+@ ice clear : man 20 stand happy c=dark hat=furcap ; man 32 stand happy c=navy hat=furcap ; man 44 stand happy c=brown hat=furcap ; man 56 stand happy c=green hat=furcap ; man 68 stand happy c=grey hat=furcap ; 🇳🇴 84 y44 s1.6 ; "14 / 12 / 1911, 3 giờ chiều" 50 y14 s1.0
+Ngày 14 tháng 12 năm 1911, ba giờ chiều. Cả năm người cùng hô: dừng! Họ đã đứng ở cực Nam của trái đất.
+Amundsen bắt cả năm bàn tay cùng nắm một cán cờ mà cắm xuống. Rồi ông viết một câu rất lạ: chưa có ai lại đứng ở nơi trái ngược với giấc mơ của mình như tôi. Cả đời tôi mơ về Bắc Cực, và giờ thì tôi ở Nam Cực.
+@ ice : ⛺ 60 y58 s1.8 ; ✉️ 78 y48 s1.0 ; man 24 write c=dark hat=furcap ; "Gửi ông Scott" 50 y14 s1.0 +1
+Họ ở lại ba ngày, đi vòng quanh đo đạc để không ai cãi được. Rồi dựng một cái lều nhỏ, để lại trong đó một lá thư gửi vua Na Uy, và một mẩu giấy nhờ Scott chuyển giùm.
+Nghe như chọc tức, nhưng cũng rất thực tế: lỡ chúng tôi chết trên đường về, thì ông sẽ là người chứng minh rằng chúng tôi đã tới.
+== Chấm đen trên tuyết | sad
+@ ice grey : sailor 20 point hat=beanie ; captain 34 shock c=navy hat=beanie ; "Cái gì đen đen kia?" 36 y16 s1.0 ; 🚩 82 y58 s0.7 +1
+Hơn một tháng sau, ngày 16 tháng 1 năm 1912. Năm người Anh đang kéo xe, chỉ còn cách cực Nam một ngày đường. Rồi trung úy Bowers dừng lại. Anh thấy một chấm đen ở phía xa.
+Một cục tuyết chăng? Một cái bóng? Trên cao nguyên trắng xóa này, không có thứ gì màu đen cả.
+@ ice grey : 🚩 50 y52 s1.8 ; 🐾 66 y70 s0.8 ; 🐾 78 y70 s0.8 ; captain 24 sad c=navy hat=beanie ; "Lá cờ. Và dấu chân chó." 50 y14 s1.0 +1
+Tới gần, họ nhìn thấy một lá cờ đen buộc vào thanh xe trượt. Xung quanh là dấu chân chó. Rất nhiều chó.
+Đi bộ một nghìn ba trăm cây số. Kéo xe bằng chính ngực mình. Để thấy lá cờ của người khác.
+@ ice grey : captain 24 sad c=navy hat=beanie ; soldier 36 sad c=brown hat=beanie ; doctor 48 sad c=grey hat=beanie ; sailor 60 sad hat=beanie ; sailor 72 sad c=green hat=beanie ; 🇬🇧 88 y48 s1.0 ; "Lạy Chúa, đây là một nơi khủng khiếp" 50 y14 s0.8 +1
+Hôm sau họ tới nơi. Trong bức ảnh chụp ngày hôm đó, không một ai mỉm cười. Scott viết vào nhật ký: Lạy Chúa, đây là một nơi khủng khiếp.
+Rồi ông viết tiếp: bây giờ là chạy về nhà. Tôi không biết chúng tôi có làm được không.
+== Đường về | tense
+@ ice : captain 18 pull sick c=navy hat=beanie ; soldier 32 pull sick c=brown hat=beanie ; %sledge 56 y62 s1.4 ; 🪨 72 y62 s1.0 ; 🪨 82 y64 s1.0 ; "+ 16 ký đá" 77 y40 s1.0 +1
+Họ đói. Khẩu phần mỗi ngày bốn nghìn rưỡi ca lo, trong khi kéo xe thì tốn sáu nghìn. Tức là ngày nào cũng thiếu một bữa ăn lớn, suốt mấy tháng trời.
+Vậy mà giữa đường, họ vẫn dừng lại nhặt đá. Mười sáu ký đá, vì họ là những nhà khoa học. Và họ kéo theo số đá đó cho tới tận cuối cùng.
+@ ice storm : sailor 40 lie sick hat=beanie ; captain 64 sad c=navy hat=beanie ; "Edgar Evans" 40 y20 s1.0 ; "17 / 2" 40 y34 s0.9 +1
+Người to khỏe nhất đoàn, anh Edgar Evans, là người gục đầu tiên. Khẩu phần ai cũng bằng nhau, nên người to nhất lại đói nhất. Tay anh bị cắt, không lành. Anh ngã, đập đầu, rồi lú lẫn dần.
+Ngày 17 tháng 2, họ thấy anh quỳ trên tuyết, quần áo mở tung, mắt nhìn hoang dại. Đêm đó anh mất. Còn sáu trăm cây số nữa.
+@ ice storm : 🛢️ 34 y56 s1.8 ; 💧 48 y66 s0.8 drop ; "Dầu đâu mất rồi?" 60 y18 s1.0 +1 ; captain 78 shock c=navy hat=beanie
+Tới mỗi kho, họ lại thấy mấy can dầu vơi đi một nửa. Không ai ăn trộm cả. Cái lạnh làm vòng đệm da ở nắp co lại, và dầu cứ thế mà bay hơi.
+Không có dầu thì không nấu được tuyết thành nước, không sưởi được, không hong khô được tất. Rồi trời trở lạnh khác thường, xuống dưới âm bốn mươi độ. Tuyết cứng như cát, xe trượt không chịu trượt nữa.
+== Người ngồi chờ ở kho Một Tấn | sad
+@ ice storm : man 26 stand sad c=green hat=furcap ; 🐕 48 y64 s1.0 ; 📦 72 y60 s1.4 ; "Chờ 7 ngày" 50 y14 s1.1 +1
+Có một chi tiết làm người ta day dứt mãi. Đầu tháng 3, một chàng trai tên Cherry Garrard cùng một người lái chó đã tới kho Một Tấn. Họ mang đồ ăn, và ngồi chờ bảy ngày trong bão.
+Anh được lệnh không được đi tiếp, và anh cận nặng, không biết tìm đường. Lúc đó, nhóm của Scott chỉ còn cách chừng một trăm cây số. Anh quay về. Suốt phần đời còn lại, anh tự hỏi: giá như mình đi tiếp thêm một ngày.
+== Ông Oates đi ra ngoài | sad
+@ tent dim : soldier 30 sit sick c=brown ; captain 54 sit sad c=navy ; doctor 70 sit sad c=grey ; "Các anh cứ để tôi lại" 34 y16 s0.9 +1
+Chân của đại úy Oates đã đen lại vì hoại tử. Mỗi sáng, ông mất hai tiếng chỉ để xỏ chân vào ủng. Ông biết mình đang làm mọi người chậm lại. Và chậm nghĩa là chết.
+Ông xin họ để ông lại trong túi ngủ. Không ai chịu cả. Đêm đó ông đi ngủ, mong sáng mai mình đừng thức dậy.
+@ ice storm : soldier 50 walk c=brown ; "Tôi ra ngoài một lát" 50 y14 s1.1 +1 ; "có thể hơi lâu" 50 y28 s0.9 +2
+Nhưng ông vẫn thức dậy. Ngoài kia là bão tuyết. Hôm đó là khoảng ngày sinh nhật thứ ba mươi hai của ông.
+Ông đứng lên, không xỏ ủng, và nói với ba người bạn một câu mà cả nước Anh sẽ thuộc lòng: tôi ra ngoài một lát, có thể hơi lâu đấy.
+Rồi ông bước ra giữa cơn bão. Không ai nhìn thấy ông nữa.
+@ tent dim : captain 26 write c=navy ; doctor 48 lie sick c=grey ; sailor 72 lie sick ; "Còn 18 km" 50 y16 s1.3 c=red +1
+Ba người còn lại đi thêm được vài ngày nữa. Rồi bão ập tới. Họ chui vào lều, còn hai ngày đồ ăn. Kho Một Tấn chỉ còn cách mười tám cây số.
+Mười tám cây số. Bạn còn nhớ ông Oates đã khuyên gì về cái kho đó không? Nếu nó được đặt đúng chỗ như dự định, thì họ đã đi qua nó từ mấy ngày trước rồi.
+@ tent dim : captain 34 write sad c=navy ; 📖 58 y56 s1.2 ; "Vì Chúa, hãy chăm sóc gia đình chúng tôi" 50 y14 s0.8 +1
+Bão kéo dài, hoặc là họ đã không còn sức. Scott ngồi viết thư. Cho mẹ của Bowers, cho vợ của Wilson, cho vợ mình. Ông dặn vợ: hãy làm cho con trai thích thiên nhiên, em nhé.
+Dòng cuối cùng, ngày 29 tháng 3: thật đáng tiếc, nhưng tôi không nghĩ mình còn viết được nữa. Vì Chúa, xin hãy chăm sóc gia đình của chúng tôi.
+== Kẻ thắng và người thua | calm
+@ ice clear : man 20 happy c=dark hat=furcap ; man 34 happy c=navy hat=furcap ; 🐕 50 y64 s1.0 ; 🐕 62 y64 s1.0 ; ☕ 80 y56 s1.2 ; "Còn dư đồ ăn. Còn tăng cân." 50 y14 s0.9 +1
+Còn Amundsen? Ông về tới trại lúc bốn giờ sáng ngày 25 tháng 1, đi ba nghìn cây số trong chín mươi chín ngày. Năm người, mười một con chó, tất cả đều khỏe. Có người còn lên cân.
+Ông bước vào lều, đánh thức người đang ngủ và hỏi: cà phê đâu rồi? Xong. Vậy thôi. Không có bi kịch nào cả.
+@ ice : ⛺ 50 y58 s1.6 ; sailor 20 sad ; sailor 76 sad c=brown ; "12 / 11 / 1912" 50 y14 s1.0
+Tám tháng sau, một đội tìm kiếm thấy một chỏm lều nhô lên khỏi tuyết. Bên trong, ba người nằm trong túi ngủ. Scott ở giữa, một tay vắt qua người bạn Wilson.
+Họ lấy nhật ký, thư từ, và mười sáu ký đá. Rồi hạ lều xuống phủ lên ba người, đắp lên trên một gò tuyết. Tới giờ họ vẫn nằm đó, trong băng, trôi chậm chậm ra phía biển.
+@ lab : 🪨 34 y48 s1.4 ; 🍃 54 y46 s1.6 ; scientist 76 happy ; "Nam Cực từng có RỪNG" 50 y14 s1.0 +1
+Và mấy hòn đá mà ai cũng cho là ngu ngốc? Trong đó có hóa thạch của một loài cây cổ. Loài cây này cũng có ở Ấn Độ, châu Phi, Nam Mỹ, và Úc.
+Chúng góp phần chứng minh rằng ngày xưa các lục địa từng dính liền với nhau, và rằng Nam Cực từng có rừng. Người thua cuộc đua đã mang về một thứ còn lớn hơn là lá cờ.
+== Bài học dưới lớp băng | calm
+@ paper : man 26 stand c=dark hat=furcap ; captain 74 stand c=navy ; "Chuẩn bị" 26 y18 s1.1 ; "Chịu đựng" 74 y18 s1.1 ; "không có gì để kể" 27 y84 s0.7 +1 ; "ai cũng nhớ" 74 y84 s0.8 +1
+Suốt nhiều năm, thế giới khóc cho Scott, và gần như quên mất Amundsen. Có người còn chê ông thắng không đẹp, vì ăn thịt chó. Ông viết một câu, nghe hơi lạnh lùng, nhưng rất đáng nhớ.
+Chiến thắng chờ đợi người đã chuẩn bị mọi thứ sẵn sàng, và người ta gọi đó là may mắn. Thất bại chắc chắn tới với người không lo trước, và người ta gọi đó là xui xẻo.
+@ sea grey : man 24 stand c=dark hat=furcap ; ✈️ 66 y36 s1.6 ; "18 / 6 / 1928" 50 y14 s1.0 ; "bay đi cứu người, mất tích" 50 y84 s0.8 +1
+Nhưng đừng vội nghĩ ông là người máu lạnh. Mười sáu năm sau, một nhà thám hiểm người Ý, người mà ông từng cãi nhau rất dữ, bị rơi khinh khí cầu ở Bắc Cực.
+Nghe tin, Amundsen lập tức lên máy bay đi cứu. Chiếc máy bay không bao giờ trở về. Người ta chỉ vớt được một cái phao. Ông đã nằm lại ở đúng nơi mà cả đời ông mơ ước.
+@ ice clear : 🏠 60 y54 s1.8 ; 🚩 82 y48 s1.2 ; you 28 shiver ; "Trạm Amundsen - Scott" 50 y14 s1.0 +1
+Ngày nay, ngay tại cực Nam có một trạm nghiên cứu, có người ở quanh năm, có cả phòng tập thể dục và nhà kính trồng rau. Người ta đặt tên cho nó là trạm Amundsen Scott. Tên hai người, đứng cạnh nhau, mãi mãi.
+Còn bạn, lần tới khi chuẩn bị cho một việc khó, hãy tự hỏi: mình đang cắm hai mươi lá cờ, hay chỉ có một?

@@ -1,0 +1,149 @@
+title: 1816: năm mùa hè biến mất, tuyết rơi giữa tháng 6
+about: Một ngọn núi ở Indonesia nổ tung, và một năm sau cả thế giới đói lạnh mà không hiểu vì sao.
+source: Scientific American: 1816, The Year without Summer | https://www.scientificamerican.com/article/1816-the-year-without-summer-excerpt/
+source: Scientific American: April 10, 1815, The Eruption that Shook the World | https://www.scientificamerican.com/blog/history-of-geology/april-10-1815-the-eruption-that-shook-the-world/
+source: EarthSky: The year without a summer | https://earthsky.org/earth/the-year-without-a-summer-1816-tambora/
+source: EBSCO: Environmental impact of the Mount Tambora eruption | https://www.ebsco.com/research-starters/science/environmental-impact-mount-tambora-eruption
+tags: Tambora, núi lửa, năm không mùa hè, 1816, Frankenstein, lịch sử, khoa học
+short: 3-8 | Tháng 6 / tuyết dày 30 cm | Tuyết rơi giữa mùa hè, và không ai hiểu vì sao
+short: 41-48 | Mưa suốt hè / sinh ra quái vật | Frankenstein ra đời vì... trời mưa quá lâu
+short: 53-58 | Ngựa chết đói / xe đạp ra đời | Chiếc xe đạp có thể đã ra đời vì một ngọn núi lửa
+== Tuyết tháng sáu | mystery
+@ wheat clear : farmer 30 happy ; kid 46 run happy ; 🐑 68 y66 s1.0 ; "5 / 6 / 1816" 50 y14 s1.1
+Bang Vermont, nước Mỹ, đầu tháng 6 năm 1816. Bạn là nông dân. Lúa ngô đã lên xanh, cừu vừa xén lông. Hôm nay trời nóng gần ba mươi độ, bạn mặc áo cộc tay.
+Tới chiều, gió đổi hướng. Bạn thấy hơi lạnh.
+@ snow snowing grey : farmer 30 shock ; kid 46 shiver cold ; 🐑 68 y66 s1.0 ; "6 / 6 / 1816" 50 y14 s1.1
+Sáng hôm sau, bạn mở cửa. Và tuyết đang rơi.
+Không phải vài bông cho vui đâu. Có nơi tuyết phủ dày tới ba mươi phân. Nước trong thùng đóng băng.
+@ snow snowing : woman 26 run ; 🧥 44 y50 s1.0 ; 🐑 66 y66 s1.2 ; "Buộc lại lông cừu!" 50 y18 s1.0 +1
+Đàn cừu mới xén lông đứng run lẩy bẩy ngoài đồng. Có gia đình cuống tới mức đem đống lông vừa cắt ra, buộc ngược trở lại lên mình chúng.
+Vô ích. Phần lớn đàn cừu không qua nổi.
+@ wheat grey : farmer 34 kneel sad ; 🌽 60 y66 s1.0 r90 ; "Tháng 6" 24 y20 ; "Tháng 7" 50 y20 +1 ; "Tháng 8" 76 y20 +1
+Tuyết tan, bạn gieo lại. Tháng 7, sương giá giết sạch. Gieo lần thứ ba. Tháng 8, lại sương giá.
+Năm đó người ta gọi là năm không có mùa hè. Và không một ai biết tại sao.
+@ map : "Vermont" 24 y24 s0.9 ; "14 tháng trước" 72 y34 s1.0 +1 ; 🌋 78 y60 s1.6 +1 ; arrow 72 54 34 32 c=red +1
+Câu trả lời nằm cách đó mười sáu nghìn cây số, và mười bốn tháng trước.
+Trên một hòn đảo mà bạn chưa bao giờ nghe tên.
+== Ngọn núi thức giấc | tense
+@ sea clear : 🌋 60 y48 s3.0 ; 🏝️ 24 y62 s1.0 ; "Tambora" 60 y14 s1.2
+Đảo Sumbawa, ngày nay thuộc Indonesia. Ở đó có ngọn núi Tambora, cao hơn bốn nghìn mét, phủ đầy rừng. Người dân quanh núi trồng lúa, nuôi ngựa, buôn mật ong.
+Núi đã ngủ gần một nghìn năm. Không ai còn nhớ rằng nó là núi lửa.
+@ sea night : 💥 70 y40 s1.4 ; sailor 24 shock ; officer 38 point ; "Tiếng đại bác?" 34 y18 s1.0 +1
+Chiều ngày 5 tháng 4 năm 1815, có những tiếng nổ vang tới tận đảo Java, cách đó hơn một nghìn cây số. Quân Anh ở đó tưởng là đại bác, tưởng tàu mình bị cướp biển tấn công.
+Họ cho quân ra khơi đi cứu. Không thấy tàu nào cả. Chỉ có tro, rơi nhẹ như bột mì.
+@ red shake sparks : 🌋 50 y52 s3.8 ; 🔥 36 y24 s1.4 float ; 🔥 50 y16 s1.8 float ; 🔥 64 y24 s1.4 float ; "10 / 4 / 1815" 50 y90 s1.0
+Rồi tới bảy giờ tối ngày 10 tháng 4. Người sống sót kể rằng ba cột lửa phóng thẳng lên trời, và nhập lại làm một ở tít trên cao.
+Sau đó, theo lời ông vua của vùng ấy, cả ngọn núi trông như một khối lửa lỏng, tràn ra mọi phía.
+@ village storm shake ash : 🏠 30 y40 s1.0 r20 to50 spin ; 🌳 60 y30 s1.0 r40 to80 spin ; man 24 run scared ; woman 38 run scared
+Một cơn lốc nóng bốc lên. Nó nhổ bật cây cối, cuốn theo nhà cửa, người, ngựa, trâu bò, tất cả những gì nó chạm phải.
+Rồi những dòng tro và khí nóng hàng trăm độ lao xuống sườn núi, nhanh hơn ngựa phi, chạy ra tận biển. Những ngôi làng dưới chân núi biến mất. Cả một ngôn ngữ biến mất theo, vì không còn ai để nói nó nữa.
+@ paper : line 20 80 42 30 s5 c=grey ; line 42 30 50 18 s5 c=grey ; line 50 18 58 30 s5 c=grey ; line 58 30 80 80 s5 c=grey ; "4.300 m" 72 y20 s1.0 ; line 34 48 66 48 s6 c=red +1 ; "2.850 m" 82 y48 s1.0 c=red +1
+Khi khói tan, ngọn núi đã thấp đi gần một cây số rưỡi. Phần đỉnh không còn nữa. Thay vào đó là một cái hố rộng sáu cây số.
+Đó là vụ phun trào lớn nhất mà con người từng ghi chép lại. Mạnh gấp khoảng một trăm lần vụ núi St. Helens năm 1980.
+@ village grey ash : woman 26 sad ; kid 38 sad ; 🍚 58 y60 s1.0 ; ❌ 58 y60 s1.0 +1 ; 💧 74 y60 s0.8 +1 ; ❌ 74 y60 s0.8 +1
+Khoảng mười nghìn người chết ngay trong đêm. Nhưng cái đói theo sau còn tàn nhẫn hơn. Tro lấp ruộng, đầu độc nguồn nước. Trên Sumbawa và đảo Lombok bên cạnh, hàng chục nghìn người chết trong những tháng tiếp theo.
+Thế giới gần như không hay biết. Thời ấy chưa có điện báo. Báo ở London đăng vài dòng, rồi thôi. Năm đó người ta bận nói về Napoleon và trận Waterloo.
+== Người sĩ quan chở gạo | sad
+@ shore grey ash : officer 30 stand shock ; 🚢 74 y56 s1.6 ; 🍚 48 y68 s1.0 ; "Trung úy Owen Phillips" 40 y14 s0.9
+Vài tháng sau, chính quyền Anh ở Java cử một sĩ quan tên Owen Phillips chở gạo tới giúp. Báo cáo của ông là một trong những ghi chép hiếm hoi còn lại từ nơi đó.
+Tàu của ông phải len qua những hòn đảo trôi lềnh bềnh trên biển, có hòn rộng mấy cây số. Đó là đá bọt, thứ đá nhẹ đến mức nổi được trên nước, lẫn với những thân cây cháy đen.
+@ village grey ash : king 40 sad hat=none c=gold ; officer 66 sad ; 🍚 53 y64 s0.8 ; "Một nắm gạo" 53 y18 s1.0 +1
+Ông viết rằng hai bên đường vẫn còn xác người chưa kịp chôn, làng mạc hầu như vắng tanh, người sống tản đi khắp nơi tìm cái ăn. Họ phải ăn thân chuối, ăn lá cọ, bán cả ngựa quý chỉ để đổi lấy vài ký gạo.
+Ông gặp vua của vùng Sanggar, người đã nhìn thấy ba cột lửa. Nhà vua kể rằng chính con gái ông cũng đã chết đói. Ông Phillips đưa cho nhà vua phần gạo của mình. Đó là tất cả những gì ông có thể làm.
+== Tấm màn vô hình | calm
+@ blue : 🌋 20 y74 s1.6 ; arrow 20 58 20 18 c=red ; line 8 20 94 20 s5 c=grey +1 ; "43 km" 34 y40 s1.1 ; "Tầng bình lưu" 66 y12 s0.8 +1
+Cột khói của Tambora vọt lên tới hơn bốn mươi cây số, cao gấp bốn lần đường bay của máy bay ngày nay.
+Ở độ cao ấy không có mưa. Bụi ở thấp thì mưa rửa trôi sau vài ngày. Còn thứ gì đã lên tới đó, sẽ ở lại nhiều năm.
+@ space stars : 🌍 50 y52 s3.0 ; circle 50 y52 s3.0 c=grey +1 ; ☀️ 10 y24 s1.6 ; arrow 20 30 34 40 c=gold ; arrow 34 36 20 22 c=gold +1
+Và thứ lên tới đó không phải là tro, mà là khí lưu huỳnh. Hàng chục triệu tấn. Nó gặp hơi nước, biến thành những giọt axit li ti, rồi gió trải chúng ra khắp quả đất, như một tấm màn mỏng.
+Tấm màn ấy hắt một phần ánh nắng trở lại không gian. Không nhiều đâu. Trái đất chỉ lạnh đi chưa tới một độ.
+@ yellow : you 24 shrug ; "Chưa tới 1 độ?" 62 y30 s1.2 ; 🌾 48 y62 s1.0 ; 🌧️ 64 y58 s1.0 +1 ; ❄️ 80 y60 s1.0 +1
+Chưa tới một độ thì có gì to tát? Nhưng đó là trung bình cả hành tinh. Ở vài nơi, nhiệt độ mùa hè tụt ba, bốn độ, gió mùa lệch hướng, mưa đổ sai chỗ.
+Với một cây lúa, chỉ cần một đêm sương giá trong tháng 7 là đủ. Nó không quan tâm tới con số trung bình.
+@ field dusk : man 30 write c=dark hold=🖌️ ; 🎨 50 y56 s1.0 ; ☀️ 74 y42 s1.4 ; "Đỏ. Cam. Tím." 74 y18 s1.0 +1
+Có một thứ đẹp duy nhất. Những giọt li ti ấy làm hoàng hôn rực lên màu đỏ, cam, tím, chưa từng thấy. Ở London, người ta ra đường chỉ để ngắm trời chiều.
+Họa sĩ người Anh William Turner vẽ những bầu trời như bốc cháy vào đúng những năm đó. Nhiều người tin rằng ông không hề phóng đại chút nào.
+== Châu Âu ngập trong mưa | sad
+@ village raining storm : peasant 26 sad ; peasant 40 sad c=green ; 🌾 64 y70 s1.0 r80 ; count 0 130 50 18 "ngày mưa"
+Ở châu Âu thì không phải tuyết, mà là mưa. Mưa không dứt. Có nơi, từ tháng 4 tới tháng 9, mưa rơi tới một trăm ba mươi ngày.
+Nho không chín. Lúa mục ngay trên thân. Khoai thối trong đất. Và châu Âu thì vừa mới kiệt quệ sau hai mươi năm chiến tranh với Napoleon.
+@ street grey raining : woman 24 cry ; man 40 angry up ; man 52 angry up c=brown ; 🍞 74 y46 s1.4 ; "x 3 giá" 74 y72 s1.1 c=red +1
+Giá bánh mì tăng gấp đôi, gấp ba. Ở Anh, Pháp, Đức, dân đói đập cửa hàng bánh, chặn xe chở lúa. Ở Thụy Sĩ, có người phải ăn cỏ, ăn mèo.
+Có nơi, chính quyền phải in tờ hướng dẫn cho dân biết loại cây dại nào ăn được, loại nào độc.
+@ hall : king 30 think ; 🍞 52 y60 s1.0 ; "Lễ hội Cannstatt" 66 y20 s1.0 +1 ; 🎡 78 y52 s1.6 +1
+Ở vùng Württemberg nước Đức, vua mới lên ngôi phát lương thực, rồi lập một hội chợ để giúp nông dân học cách trồng trọt tốt hơn.
+Hội chợ đó vẫn còn tới hôm nay. Nó là một trong những lễ hội bia lớn nhất thế giới. Mỗi năm hàng triệu người nâng ly, và ít ai nhớ rằng nó bắt đầu từ một nạn đói.
+== con quái vật sinh ra từ mưa | mystery
+@ room night raining : woman 26 sit c=dark ; man 42 sit c=purple ; man 56 sit c=black ; 🕯️ 70 y58 s0.8 ; "Hồ Geneva, 6/1816" 50 y14 s0.9
+Mùa hè năm đó, một nhóm bạn trẻ người Anh thuê biệt thự bên hồ Geneva, Thụy Sĩ. Họ tính bơi thuyền, dạo chơi, tắm nắng.
+Trời mưa suốt. Sấm chớp hết đêm này tới đêm khác. Họ kẹt trong nhà, đọc truyện ma cho nhau nghe.
+@ room night flash : man 34 point c=purple ; "Mỗi người viết một truyện ma!" 50 y16 s0.9 +1 ; woman 70 think c=dark
+Trong nhóm có nhà thơ nổi tiếng Lord Byron. Chán quá, ông đề nghị: hay mỗi người chúng ta tự viết một truyện ma đi.
+Các thi sĩ hì hục rồi bỏ cuộc. Còn một cô gái mười tám tuổi thì mấy ngày liền không nghĩ ra được gì.
+@ bedroom night flash : woman 30 sit shock c=dark ; ⚡ 60 y30 s1.4 ; 🧟 78 y50 s1.6 +1
+Rồi một đêm, cô thấy trong đầu hình ảnh một sinh viên quỳ bên cái thứ anh ta vừa ghép lại. Và cái thứ đó mở mắt ra.
+Cô gái ấy là Mary Shelley. Câu chuyện ấy là Frankenstein.
+@ castle night : 🧛 60 y48 s1.8 ; man 26 write c=black ; "Ma cà rồng, 1819" 60 y16 s1.0 +1
+Chưa hết. Bác sĩ riêng của Byron cũng viết từ cuộc thi đó ra một truyện về ma cà rồng quý tộc, mở đường cho cả Dracula sau này.
+Hai con quái vật nổi tiếng nhất văn học, sinh ra từ cùng một cơn mưa. Mà cơn mưa ấy là do một ngọn núi.
+== Cậu bé và những thửa ruộng chết | calm
+@ village grey : kid 34 sad ; peasant 54 kneel sad ; 🌾 72 y68 s1.0 r80 ; "Darmstadt, Đức" 50 y14 s1.0
+Ở thành phố Darmstadt nước Đức, có một cậu bé mười ba tuổi tên là Justus Liebig. Năm đó cậu chứng kiến người ta ngã xuống ngay ngoài phố vì đói. Cậu không bao giờ quên được cảnh ấy.
+Lớn lên, cậu trở thành nhà hóa học, và dành nhiều năm trời để trả lời một câu hỏi: cây cối thật ra ăn gì?
+@ lab : scientist 28 point ; 🌱 50 y54 s1.2 ; "N + P + K" 72 y30 s1.4 +1 ; 🌾 72 y56 s1.2 +1
+Câu trả lời của ông mở đường cho phân bón hiện đại. Nitơ, phốt pho, kali. Ba chữ cái ấy tới giờ vẫn in trên từng bao phân mà nhà nông nào cũng biết.
+Hàng tỷ người ngày nay có cơm ăn nhờ vào phân bón. Một phần của câu chuyện đó, có lẽ, bắt đầu từ ký ức của một cậu bé về mùa hè không có nắng.
+== Khi con ngựa quá đắt | happy
+@ field grey : 🐴 36 y58 s1.6 ; 🌾 58 y64 s1.0 ; ❌ 58 y64 s1.0 +1 ; man 78 sad c=green
+Thời đó, ngựa là ô tô. Và yến mạch là xăng. Mất mùa, giá yến mạch tăng vọt, người ta không nuôi nổi ngựa nữa. Nhiều con chết đói, nhiều con bị làm thịt.
+Vậy thì đi lại bằng gì?
+@ street : man 34 think c=green ; 🚲 62 y62 s1.8 ; "Karl Drais, 1817" 50 y16 s1.0 +1
+Tháng 6 năm 1817, ở thành phố Mannheim, một nam tước người Đức tên Karl Drais dắt ra đường một cỗ máy kỳ lạ. Hai bánh xe gỗ, một cái yên, một cái tay lái. Không có bàn đạp.
+Bạn ngồi lên, rồi lấy chân đẩy xuống đất, chạy lấy đà mà lướt đi.
+@ street : man 40 run happy c=green to70 ; count 0 13 60 20 "km trong chưa tới 1 giờ" s0.9 ; granny 14 laugh
+Ông đi được mười ba cây số trong chưa tới một tiếng, nhanh hơn cả xe ngựa đưa thư. Đó là tổ tiên của xe đạp.
+Có phải đúng là vì thiếu ngựa mà ông nghĩ ra nó không? Một số nhà sử học tin như vậy, số khác cho rằng chỉ là trùng hợp. Nhưng thời điểm thì khớp tới mức khó mà làm ngơ.
+== Nếu là bạn, bạn sẽ ăn gì? | tense
+@ kitchen night : woman 28 think ; kid 42 sad ; 🥣 60 y58 s1.0 ; 🌿 74 y56 s0.9 +1 ; 🐟 88 y56 s0.9 +1
+Hãy thử sống qua mùa đông năm đó. Trong kho của bạn còn ít ngô, nhưng đã bị sương giá làm mốc. Bạn nấu cháo thật loãng. Bạn ra rừng đào củ dại, hái cây tầm ma. Dân gần biển thì sống nhờ cá thu, nên họ còn gọi năm ấy là năm cá thu.
+Bò của bạn không có cỏ khô. Bạn phải chọn: giết nó để ăn hôm nay, hay giữ nó lại để cày ruộng sang năm? Chọn cái nào cũng thấy sai.
+@ street night : man 30 stand sad c=brown ; 📢 52 y45 s1.0 ; "BÁNH MÌ HAY MÁU" 60 y20 s1.2 c=red +1
+Ở vài thị trấn nước Anh, đám đông vác gậy gộc xuống đường, giương lên một lá cờ có dòng chữ: bánh mì hay là máu. Quân đội được điều tới. Có người bị treo cổ vì đã cướp bột mì.
+Và ngay cả những người giàu có nhất cũng không thoát. Ở Virginia, vườn ngô của cựu tổng thống Mỹ Thomas Jefferson mất trắng, và ông chìm sâu thêm vào nợ nần cho tới cuối đời.
+== Cuộc di cư lớn | epic
+@ snow grey : farmer 24 walk to40 ; woman 36 walk to52 ; kid 46 walk to62 ; 🐂 74 y62 s1.4 ; "Đi về phía tây" 50 y16 s1.0 +1
+Quay lại với bạn, ở Vermont. Mùa thu, bạn gần như không có gì để gặt. Mùa đông tới, bạn phải lấy hạt giống ra ăn. Hàng xóm kháo nhau: ở miền tây đất đai màu mỡ, trời ấm hơn.
+Hàng nghìn gia đình bán nhà, chất đồ lên xe bò, và đi. Có những thị trấn gần như trống không.
+@ forest : man 34 stand happy c=brown ; 📖 60 y48 s1.4 ; "Joseph Smith, 10 tuổi" 50 y16 s0.9 +1
+Trong số đó có gia đình Smith, mất mùa liền mấy năm, dọn tới bang New York. Cậu con trai tên Joseph, mười tuổi, về sau lập ra một tôn giáo mới: đạo Mormon.
+Nếu mùa hè năm đó bình thường, họ có lẽ đã ở lại. Và lịch sử nước Mỹ đã khác đi một chút.
+@ village grey raining : peasant 24 kneel sad ; 🌾 44 y68 s1.0 r80 ; "Vân Nam, Trung Quốc" 50 y14 s1.0 ; woman 66 cry ; 🌸 82 y64 s0.8 +1
+Ở Vân Nam, Trung Quốc, mùa hè lạnh tới mức lúa không trổ bông, ba năm liền. Có những bài thơ thời đó kể chuyện cha mẹ phải bán con lấy gạo.
+Về sau, nhiều nông dân chuyển sang trồng thuốc phiện vì nó chịu rét tốt và bán được giá. Một vết thương khác, kéo dài cả trăm năm.
+@ hospital : woman 40 lie sick ; doctor 64 think ; 🦠 82 y40 s1.0 ; "Bengal, 1817" 50 y14 s1.0
+Còn ở vịnh Bengal, Ấn Độ, gió mùa rối loạn, hết hạn hán tới lũ lụt. Năm 1817, bệnh tả bùng lên từ đó, rồi theo tàu thuyền đi khắp thế giới.
+Nhiều nhà nghiên cứu nghĩ rằng thời tiết bất thường đã góp phần vào việc này. Một ngọn núi, và cả hành tinh hắt hơi.
+== Một trăm năm để tìm ra thủ phạm | calm
+@ stage : man 24 point c=dark ; "Vết đen mặt trời?" 62 y24 s0.9 ; "Băng trôi?" 62 y42 s0.9 +1 ; "Cột thu lôi?" 62 y60 s0.9 +1
+Người đương thời giải thích thế nào? Họ thấy mặt trời mờ đi, nhìn bằng mắt thường cũng thấy vết đen trên đó, nên cho là mặt trời sắp tắt. Có nơi, người ta quỳ gối chờ ngày tận thế.
+Có người đổ cho băng trôi. Có người đổ cho cột thu lôi của ông Franklin, bảo nó hút hết hơi ấm của trái đất.
+@ lab : scientist 26 write ; 🧊 50 y48 s1.6 ; 🔎 68 y46 s1.4 ; "Axit từ năm 1815" 60 y18 s0.9 +1
+Phải tới khoảng một trăm năm sau, một nhà khoa học mới nối hai chuyện lại với nhau: ngọn núi, và mùa hè biến mất.
+Bằng chứng nằm trong băng ở Greenland và Nam Cực. Mỗi năm một lớp tuyết. Khoan xuống tới lớp của năm 1815, người ta tìm thấy axit lưu huỳnh. Dấu vân tay của Tambora.
+@ cave : scientist 30 dig ; 🏺 54 y68 s1.0 ; 🏠 74 y66 s1.0 ; "Pompeii của phương Đông" 50 y16 s0.9 +1
+Năm 2004, các nhà khảo cổ đào dưới ba mét tro ở chân núi. Họ tìm thấy một ngôi nhà, đồ đồng, bát sứ, và hai người. Một người phụ nữ vẫn nằm trong bếp, tay còn cầm con dao.
+Họ gọi nơi đó là Pompeii của phương Đông. Phần lớn nó vẫn còn nằm dưới đất, chưa ai đụng tới.
+== Những vụ nổ khác | tense
+@ paper : bars "Pinatubo 1991=10,Krakatoa 1883=20,Tambora 1815=150" ; "km khối tro và đá" 50 y12 s0.9
+Để bạn dễ hình dung: năm 1991, núi Pinatubo ở Philippines phun trào, và cả trái đất lạnh đi khoảng nửa độ. Vụ Krakatoa nổi tiếng năm 1883 thì lớn hơn thế.
+Còn Tambora thì lớn hơn Krakatoa nhiều lần. Vậy mà hỏi mười người, chín người biết tên Krakatoa, và hầu như không ai biết Tambora. Lý do rất đơn giản: năm 1883 đã có điện báo, tin tức chạy vòng quanh thế giới chỉ trong một ngày.
+== Sợi chỉ nối mọi thứ | epic
+@ paper : 🌋 12 y45 s1.0 ; arrow 19 45 27 45 ; ❄️ 33 y45 s1.0 ; arrow 40 45 48 45 ; 🧟 54 y45 s1.0 +1 ; arrow 61 45 69 45 +1 ; 🚲 77 y45 s1.0 +1 ; "?" 92 y45 s1.4 +1
+Hãy nhìn lại chuỗi này. Một ngọn núi nổ. Tuyết rơi trong tháng 6. Một cô gái viết ra con quái vật. Một nam tước chế ra xe hai bánh. Một gia đình dọn nhà.
+Không ai trong số họ biết những người kia tồn tại. Không ai biết tên ngọn núi. Họ chỉ biết năm đó trời lạnh quá, và họ phải làm một điều gì đó khác đi.
+@ city : you 24 think ; 📱 44 y50 s1.0 ; 🌋 72 y45 s1.8 ; "1 / 6 mỗi thế kỷ" 72 y18 s0.9 +1
+Chuyện này có thể xảy ra lần nữa không? Chắc chắn có. Các nhà khoa học ước tính, khả năng có một vụ phun trào cỡ ấy trong thế kỷ này là khoảng một phần sáu. Bằng với việc tung xúc xắc.
+Chỉ khác là lần này chúng ta có vệ tinh, có kho lương thực, có điện thoại để báo cho nhau. Có thể ta sẽ làm tốt hơn. Có thể.
+@ field dusk stars : farmer 26 think ; kid 38 happy ; ☀️ 72 y40 s1.4 ; "Cảm ơn mùa hè" 60 y16 s1.0 +1
+Nên lần tới, khi trời nóng ba mươi tám độ, mồ hôi chảy ròng ròng, và bạn định than thở về mùa hè...
+Hãy nhớ tới năm 1816, khi cả thế giới ngước nhìn lên trời, và ước gì mình được nóng một chút.

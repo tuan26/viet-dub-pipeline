@@ -1,0 +1,119 @@
+title: 129 người, 2 con tàu, biến mất ở Bắc Cực: bí ẩn 170 năm mới có lời giải
+about: Đoàn thám hiểm Franklin mang đồ ăn đủ 3 năm, thư viện 1.200 cuốn sách. Không một ai trở về.
+source: Parks Canada: The Franklin Expedition | https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/histoire-history/expedition
+source: Royal Museums Greenwich: HMS Terror and Erebus | https://www.rmg.co.uk/stories/maritime-history/hms-terror-erebus-history-franklin-lost-expedition
+source: National Geographic: HMS Terror found | https://www.nationalgeographic.com/history/article/shipwreck-discovered-hms-terror-franklin-arctic-canada
+source: Wikipedia: Franklin's lost expedition | https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition
+tags: Franklin, Bắc Cực, Erebus, Terror, thám hiểm, bí ẩn, Inuit, chuyện có thật
+short: 1-6 | 129 người / biến mất không dấu vết | Chuyến đi hoàn hảo nhất nước Anh
+short: 34-37 | Tờ giấy / trong đống đá | Lá thư duy nhất họ để lại
+short: 22-27 | Người Inuit đã nói đúng / suốt 170 năm | Không ai chịu tin họ
+== Chuyến đi hoàn hảo | epic
+@ harbor clear : %ship 60 y54 s2.0 ; %ship 86 y56 s1.4 ; woman 16 happy c=pink ; man 28 happy c=brown hat=bowler ; "19 / 5 / 1845" 34 y12 s1.0
+Ngày 19 tháng 5 năm 1845, hai con tàu rời nước Anh giữa tiếng reo hò. Tên chúng là Erebus và Terror. Bóng tối và Kinh hoàng.
+Trên tàu là một trăm mấy chục người, giỏi nhất của hải quân mạnh nhất thế giới. Họ đi tìm một con đường biển tắt qua Bắc Cực, để sang châu Á.
+@ room : captain 26 happy ; 📚 44 y58 s1.2 ; 🎹 62 y56 s1.2 ; 🥫 80 y60 s1.0 ; "Đồ ăn đủ 3 năm" 50 y12 s1.0 +1
+Chưa có đoàn nào được chuẩn bị kỹ như vậy. Tám nghìn hộp thịt, súp và rau. Một nghìn hai trăm cuốn sách. Đàn organ, thìa bạc khắc tên. Vỏ tàu bọc sắt, có cả máy hơi nước.
+Thuyền trưởng là ngài John Franklin, năm mươi chín tuổi, từng đi Bắc Cực ba lần. Người ta gọi ông là người đã ăn giày của mình. Đó là chuyện có thật, và là một lời khen.
+@ sea grey : %ship 30 y56 s1.4 ; %ship 50 y56 s1.4 ; %ship 84 y56 s0.8 ; "Lần cuối có người nhìn thấy họ" 50 y12 s0.9 +1 ; 🧊 68 y60 s0.8
+Cuối tháng 7, hai tàu săn cá voi gặp họ ở gần Greenland, đang chờ băng tan. Rồi trời đẹp, họ đi.
+Đó là lần cuối cùng người châu Âu nhìn thấy họ còn sống. Sau đó, một trăm hai mươi chín người bước vào một tấm bản đồ trắng, và biến mất.
+== Người đã ăn giày của mình | tense
+@ ice : captain 28 sit sad c=navy ; 👢 50 y62 s1.2 ; 🔥 66 y64 s0.8 ; "1821: bữa tối là đôi giày" 50 y12 s0.9 +1
+Chuyện đôi giày là thế này. Hai mươi mấy năm trước, Franklin dẫn một đoàn đi bộ vẽ bản đồ miền bắc Canada. Hết đồ ăn. Họ cạo rêu trên đá mà ăn, rồi tới da thú mục, rồi tới da của chính đôi giày đang mang.
+Mười một người trong hai chục người đã chết. Những người còn lại được cứu sống nhờ người bản địa mang thịt tới. Về tới Anh, ông nổi tiếng khắp nước. Người ta nhớ đôi giày. Ít ai nhắc tới những người mang thịt.
+@ deck : captain 26 happy ; 🐕 46 y64 s1.0 ; 🐒 60 y60 s0.9 ; sailor 80 happy ; "Chó Neptune và khỉ Jacko" 50 y12 s0.9
+Trên tàu lần này còn có một con chó tên Neptune, một con mèo, và một con khỉ tên Jacko, do bà Jane tặng. Các thủy thủ may cho con khỉ một bộ đồ nhỏ xíu. Có cả lớp dạy chữ cho ai chưa biết đọc.
+Thư gửi về nhà từ Greenland toàn chuyện vui. Một sĩ quan viết: ngài Franklin dễ thương lắm, ai cũng quý ông. Đó là những lá thư cuối cùng.
+== Phu nhân Jane | sad
+@ room : woman 28 sad c=navy ; ✉️ 48 y56 s0.9 ; ⏳ 72 y52 s1.4 ; "Một năm. Hai năm. Ba năm." 50 y12 s0.9
+Năm đầu tiên không có tin, người ta nói: bình thường thôi. Năm thứ hai, bình thường thôi. Tới năm thứ ba, đồ ăn trên tàu đáng lẽ đã hết. Hải quân vẫn chưa vội.
+Người vội là bà Jane Franklin, vợ của thuyền trưởng. Bà gõ cửa từng nơi. Bà viết thư cho cả tổng thống Mỹ, cho Nga hoàng.
+@ sea snowing : %ship 20 y56 s1.0 ; %ship 38 y56 s1.0 ; %ship 56 y56 s1.0 ; %ship 74 y56 s1.0 ; "Hơn 30 đoàn đi tìm" 50 y12 s1.0 +1
+Phần thưởng hai chục nghìn bảng, bằng cả một gia tài. Trong mười mấy năm, hơn ba chục đoàn đi tìm. Có lúc, mười con tàu cùng tìm một lượt. Họ sơn chữ lên vách đá, thả bóng bay có gắn thư, thậm chí đeo thư vào cổ những con cáo rồi thả ra.
+Người chết trong khi đi tìm, tính ra, có lẽ còn nhiều hơn người bị lạc. Và nhờ họ đi tìm mà bản đồ Bắc Cực mới được vẽ ra.
+@ ice : 🪦 40 y62 s1.0 ; 🪦 54 y62 s1.0 ; 🪦 68 y62 s1.0 ; man 20 stand sad c=navy ; 🥫 84 y66 s0.8 ; "Đảo Beechey: 3 ngôi mộ" 50 y12 s1.0
+Năm 1850, họ tìm thấy dấu vết đầu tiên. Trên một hòn đảo trơ trụi tên là Beechey, có ba ngôi mộ, và một đống vỏ đồ hộp xếp gọn gàng. Franklin đã trú mùa đông đầu tiên ở đây.
+Ba thủy thủ trẻ mất trong mùa đông ấy: John Torrington, hai mươi tuổi. John Hartnell. William Braine. Không ai để lại lời nào cho biết sẽ đi tiếp hướng nào.
+@ ice dim : man 50 lie dead c=blue ; scientist 24 shock ; "1984: gương mặt còn nguyên" 50 y12 s0.9 +1
+Hơn một trăm ba chục năm sau, các nhà khoa học được phép mở ba ngôi mộ ấy. Đất đóng băng đã giữ họ gần như nguyên vẹn. Mắt của Torrington vẫn còn mở, xanh nhạt, như thể anh vừa mới thức dậy.
+Anh nặng chưa tới bốn chục ký. Nhiều người nhìn tấm hình đó một lần, và nhớ suốt đời.
+== Những dấu vết lạ | mystery
+@ ice : man 24 think c=navy hat=furcap ; 🥫 48 y64 s0.9 ; 🥫 58 y64 s0.9 ; 🥫 53 y54 s0.9 ; 🧤 76 y64 s0.9 ; "Đôi găng tay phơi trên đá" 50 y12 s0.9 +1
+Trên đảo Beechey, còn vài thứ làm người ta suy nghĩ mãi. Hơn sáu trăm vỏ đồ hộp chất thành đống, bên trong đổ đầy sỏi. Một mảnh vườn nhỏ, có người đã thử trồng rêu và hoa cho vui mắt.
+Và một đôi găng tay, trải ra phơi trên đá, có hai hòn sỏi chặn lên cho khỏi bay. Có lẽ chủ của nó đã đi vội, và quên quay lại lấy. Đôi găng cứ nằm đợi ở đó, giữa gió tuyết, suốt bốn năm trời.
+Có điều, không ai tìm thấy tờ giấy nào. Đoàn thám hiểm nào cũng để lại lời nhắn: chúng tôi sẽ đi về hướng này. Lần này thì không. Những người đi tìm phải đoán, và phần lớn đã đoán sai, đi về phía bắc, trong khi Franklin đã đi xuống phía nam.
+== Người Inuit biết | mystery
+@ ice : elder 26 point c=brown hat=furhood ; man 60 write c=navy hat=furcap ; "John Rae, 1854" 50 y12 s1.0
+Năm 1854, một bác sĩ người Scotland tên John Rae đi bộ xuyên Bắc Cực, sống như người bản địa. Ông gặp những người Inuit. Họ kể: mấy mùa đông trước, có khoảng bốn chục người da trắng đi về phía nam, kéo theo một chiếc thuyền, gầy như que củi.
+Họ còn đưa cho ông thìa bạc, có khắc tên Franklin.
+@ office : man 26 stand sad c=navy ; rich 54 angry point c=black ; rich 70 angry c=grey ; "Người Anh không làm chuyện đó!" 56 y12 s0.8 c=red +1
+Và họ kể thêm một điều kinh khủng: trong những ngày cuối cùng, những người đó đã phải ăn thịt bạn mình. Rae báo cáo lại đúng như vậy. Nước Anh nổi giận. Nhà văn Charles Dickens viết báo, chửi thẳng: đừng tin lời của bọn mọi rợ.
+Tên tuổi của Rae bị vùi dập suốt đời. Còn người Inuit thì không ai thèm hỏi lại nữa.
+@ lab : scientist 26 sad ; 🦴 50 y54 s1.2 ; 🔍 68 y46 s1.4 ; "Vết dao trên xương" 50 y12 s1.0 +1
+Hơn một trăm ba mươi năm sau, các nhà khảo cổ tìm thấy xương của thủy thủ, và soi dưới kính hiển vi. Trên đó có vết dao. Người Inuit đã nói thật, từng chữ một.
+Đói tới mức đó, thì không còn ai có quyền phán xét ai nữa.Chỉ là, giá như người ta chịu nghe sớm hơn.
+== Hai mùa đông trong băng | tense
+@ ice black : %ship 50 y52 s2.0 ; "2 tháng không có mặt trời" 50 y12 s0.9 +1 ; ❄️ 22 y40 s1.0 ; ❄️ 78 y36 s1.0
+Bạn thử hình dung cuộc sống trên con tàu bị kẹt. Từ tháng mười một, mặt trời lặn, và hai tháng sau mới mọc lại. Lạnh bốn chục độ âm. Băng ép vào vỏ gỗ, kêu cót két suốt đêm, có lúc rít lên như tiếng người.
+Hơi thở đóng băng trên mền. Mỗi sáng, họ phải cạo tuyết ở trần nhà ngay phía trên giường mình.
+@ stage night : sailor 26 dance happy ; sailor 44 happy c=red ; captain 72 stand ; 🎭 86 y40 s1.0 ; "Diễn kịch cho đỡ điên" 50 y12 s1.0 +1
+Hải quân Anh có kinh nghiệm chống lại bóng tối. Họ diễn kịch, mặc đồ giả gái, in báo tường, mở lớp học, đi vòng quanh boong tàu theo tiếng nhạc. Ai cũng phải bận rộn.
+Vì kẻ nguy hiểm nhất trên một con tàu kẹt băng không phải là gấu trắng. Đó là sự buồn chán, và những người bắt đầu nằm im, quay mặt vào tường.
+@ ice dusk : sailor 24 stand sad ; sailor 38 stand sad ; captain 52 stand sad ; 🪦 76 y60 s1.0 ; "11 / 6 / 1847" 50 y12 s1.0
+Tháng 6 năm 1847, ngài Franklin mất, có lẽ vì bệnh, vì tuổi già. Mộ ông ở đâu, tới giờ vẫn không ai biết. Người thay ông là thuyền trưởng Francis Crozier, một người Ireland ít nói, rất giỏi, từng đi cả hai cực.
+Trước chuyến đi, ông viết thư cho bạn: tôi không có ai thật sự để tâm sự trên tàu này. Tôi thấy cô đơn.
+== Tờ giấy trong đống đá | tense
+@ ice : man 26 kneel shock c=navy hat=furcap ; 🪨 46 y66 s1.0 ; 🪨 54 y62 s1.0 ; 📜 72 y44 s1.6 +1 ; "Mũi Victory, 1859" 50 y12 s1.0
+Bà Jane không bỏ cuộc. Năm 1857, bà dùng hết tiền của mình mua một con tàu nhỏ, tên là Fox, nhờ thuyền trưởng McClintock đi thêm một chuyến. Hai năm sau, người của ông tìm thấy một đống đá trên đảo King William. Bên trong có một cái ống thiếc.
+Trong ống có một tờ giấy. Đó là lá thư duy nhất mà đoàn Franklin để lại.
+@ paper : "28 / 5 / 1847" 28 y26 s0.9 ; "Tất cả đều khỏe" 68 y26 s1.0 ; "25 / 4 / 1848" 28 y56 s0.9 c=red +1 ; "Bỏ tàu. 24 người chết" 72 y56 s0.8 c=red +1
+Trên cùng một tờ giấy, có hai lá thư. Lá thứ nhất, tháng 5 năm 1847: mọi người đều khỏe. Lá thứ hai, viết chen chúc quanh lề, một năm sau: hai con tàu đã kẹt trong băng suốt mười chín tháng. Ngài Franklin mất ngày 11 tháng 6 năm 1847.
+Hai mươi bốn người đã chết. Một trăm lẻ năm người còn lại bỏ tàu, ngày mai đi bộ về phía sông Back. Hết.
+@ ice snowing : man 16 pull c=navy hat=furcap ; man 28 pull c=brown hat=furcap ; man 40 pull c=grey hat=furcap ; ⛵ 66 y58 s1.6 ; "Kéo theo 600 ký... lược, sách, xà bông" 50 y12 s0.7 +1
+Họ còn cách nơi có người gần nhất hơn một nghìn cây số. Họ kéo những chiếc thuyền nặng đặt trên xe trượt. Trong một chiếc thuyền tìm lại được, có hai bộ xương, và bên cạnh là lược, khăn lụa, dép đi trong nhà, sách cầu kinh, xà bông thơm.
+Và sô cô la còn ăn dở. Có lẽ khi người ta quá mệt, quá lạnh, thì người ta mang theo những thứ làm mình nhớ rằng mình vẫn là con người.
+== Những mảnh giấy viết ngược | mystery
+@ ice : man 24 lie dead c=navy ; 📜 48 y58 s1.0 ; man 76 think c=brown ; "Viết ngược từ phải sang trái" 50 y12 s0.9 +1
+Có một chi tiết làm người ta lạnh gáy. Bên cạnh một bộ xương nằm úp mặt xuống tuyết, McClintock nhặt được cái ví, trong đó có mấy tờ giấy của một thủy thủ. Chữ được viết ngược, từ phải sang trái.
+Người ta giải được vài câu: bài hát về rùa biển, chuyện một bữa tiệc, và một dòng: chúng ta có ít đất, để đào mồ cho họ. Phần lớn còn lại, tới nay vẫn chưa ai hiểu nổi.
+@ ice snowing : elder 24 stand sad c=brown hat=furhood ; man 52 walk sad c=navy ; man 64 walk sad c=grey ; man 76 lie dead c=brown ; "Vừa đi, vừa ngã xuống" 50 y12 s1.0 +1
+Một bà cụ Inuit kể lại cho những người đi tìm: họ gầy lắm, môi khô đen, không có thịt. Họ vừa đi vừa ngã xuống, và chết trong lúc đang đi. Có nhóm Inuit đã cho họ một con hải cẩu, dựng lều ngủ bên cạnh một đêm.
+Rồi sáng hôm sau, họ lặng lẽ bỏ đi trước. Vì cả nhóm chỉ đủ ăn cho mình. Mấy chục người đói thì không gia đình nào nuôi nổi. Suốt đời, bà cụ vẫn nhớ người đàn ông đứng vẫy tay gọi lại.
+== Vì sao? | mystery
+@ ice night : %ship 50 y52 s2.0 ; 🧊 26 y62 s1.4 ; 🧊 76 y62 s1.4 ; "2 mùa hè băng không tan" 50 y88 s0.9 +1
+Vì sao một đoàn mạnh như vậy lại chết hết? Lý do đầu tiên rất đơn giản: xui. Họ chọn đi bên trái của đảo King William, vì bản đồ vẽ sai, tưởng bên phải là ngõ cụt. Bên trái là nơi băng từ cực bắc dồn xuống, dày tới năm mét.
+Mà mấy năm đó là những năm lạnh nhất trong suốt mấy trăm năm. Mùa hè năm 1847, băng không tan. Mùa hè năm 1848 cũng không.
+@ kitchen : 🥫 30 y56 s1.6 ; ☠️ 30 y38 s0.8 +1 ; scientist 60 think ; "Đồ hộp hàn bằng chì" 50 y12 s1.0
+Lý do thứ hai là đồ hộp. Người nhận thầu là kẻ ra giá rẻ nhất, và nhận đơn chỉ vài tuần trước ngày đi. Ông ta làm vội, chì hàn chảy cả vào bên trong. Trong xương của các thủy thủ có rất nhiều chì.
+Trước đây người ta tin rằng họ điên vì ngộ độc chì. Nghiên cứu mới hơn thì nói: chưa chắc, thời đó ai cũng nhiễm nhiều chì cả. Còn có bệnh phổi, thiếu vitamin, và cái lạnh.
+@ ice : elder 24 happy c=brown hat=furhood ; 🐟 42 y60 s1.0 ; 🦭 58 y62 s1.2 ; captain 82 shrug ; "Có người vẫn sống ở đó mà" 50 y12 s0.9 +1
+Nhưng có lẽ lý do buồn nhất là lý do thứ ba. Người Inuit đã sống ở vùng đó hàng nghìn năm. Họ biết săn hải cẩu, biết ăn thịt sống để khỏi bệnh, biết may áo lông, biết xây nhà bằng tuyết.
+Đoàn thám hiểm thì mặc áo len, ăn bằng thìa bạc. Họ gặp người bản địa, mà không nghĩ rằng mình cần phải học. Họ mang theo cả nước Anh tới Bắc Cực, và nước Anh thì quá nặng.
+== Đáy biển trong veo | epic
+@ ice : elder 26 point c=brown hat=furhood ; "Tàu chìm ở chỗ này" 50 y12 s1.0 ; "Kể lại, suốt 160 năm" 60 y30 s0.8 +1 ; 🌊 80 y62 s1.0
+Người Inuit không có chữ viết để ghi lại, nên họ kể. Bà kể cho cháu, cháu kể cho chắt: một con tàu chìm ở đây, có một người chết rất to nằm trong đó, răng dài. Ông Louie Kamookak, một thầy giáo Inuit, dành ba chục năm để đi hỏi từng người già, và vẽ lại.
+Lần này, thì người ta nghe.
+@ deep : diver 26 shock ; %ship 64 y64 s2.6 ; "Erebus, 2 / 9 / 2014" 50 y12 s1.0
+Tháng 9 năm 2014, tàu tìm kiếm của Canada quét đáy biển đúng vùng mà người Inuit đã chỉ. Trên màn hình hiện ra bóng một con tàu, đứng thẳng, sâu có mười một mét. Đó là Erebus.
+Thủ tướng Canada đích thân ra báo tin. Còn các cụ già Inuit thì chắc chỉ gật đầu: tụi tôi nói rồi mà.
+@ sea : man 24 point c=red hat=furhood ; line 60 40 60 60 s4 c=brown ; "Sammy Kogvik" 50 y12 s1.0 ; "Vịnh... Terror" 70 y30 s0.9 +1
+Hai năm sau, tới lượt Terror. Một người Inuit tên Sammy Kogvik kể với đoàn tìm kiếm: mấy năm trước tôi đi câu, thấy một khúc gỗ to thò lên khỏi mặt băng, giống như cột buồm. Tôi có chụp hình, mà làm mất máy ảnh rồi. Tôi sợ người ta không tin nên không kể.
+Họ tin. Họ đi thẳng tới đó, và hai tiếng rưỡi sau thì tìm thấy. Cái vịnh ấy, từ lâu trên bản đồ, đã tên là vịnh Terror.
+@ deep : diver 24 up ; 🍽️ 50 y60 s1.0 ; 🍾 64 y60 s1.0 ; 🚪 80 y56 s1.4 ; "Đĩa vẫn xếp trên kệ" 50 y12 s1.0 +1
+Con tàu Terror nằm ở độ sâu hai mươi mấy mét, đẹp tới mức làm người ta nín thở. Kính cửa sổ còn nguyên. Đĩa vẫn xếp trên kệ. Giường, bàn, ngăn kéo vẫn đóng.
+Chỉ có một cánh cửa duy nhất trong tàu bị kẹt chưa mở được: phòng của thuyền trưởng Crozier. Nếu có nhật ký, thì nó nằm ở đó. Trong bùn lạnh, giấy có thể vẫn còn đọc được.
+== Lời xin lỗi | calm
+@ street grey : woman 28 stand sad c=navy ; 🪦 56 y56 s1.8 ; "Bà Jane chờ tới năm 83 tuổi" 50 y12 s0.9 +1
+Bà Jane sống tới tám mươi ba tuổi. Bà dành ba chục năm để người ta khắc tên chồng mình lên tượng đài, là người tìm ra con đường tây bắc. Ông không thật sự tìm ra nó. Nhưng bà đã yêu, và bà rất cứng đầu.
+Còn bác sĩ John Rae, người thật sự tìm ra mảnh ghép cuối cùng của con đường ấy, thì mất trong im lặng. Mãi tới năm 2014, ông mới có một tấm bia trong tu viện Westminster.
+@ ice clear : man 26 bow c=red ; elder 60 stand happy c=brown hat=furhood ; kid 74 stand hat=furhood ; ✉️ 44 y48 s0.8 ; "Chắt của Dickens xin lỗi" 50 y12 s0.9 +1
+Và có một chuyện nhỏ rất đẹp. Mấy năm trước, trong lúc quay một bộ phim, cháu mấy đời của nhà văn Charles Dickens gặp một người lãnh đạo Inuit. Ông nói: tôi xin lỗi, vì những lời mà cụ tổ của tôi đã viết về dân tộc ông.
+Người đàn ông Inuit nhìn ông một lúc, rồi nhận lời xin lỗi, và ôm lấy ông. Chỉ mất có hơn một trăm năm mươi năm.
+== Con đường | calm
+@ sea clear : %titanic 50 y54 s2.4 ; "2016: tàu du lịch 1.000 khách" 50 y12 s0.8 +1 ; ☀️ 84 y24 s1.0
+Con đường mà Franklin đi tìm, có thật. Người đầu tiên đi hết bằng tàu là Amundsen, năm 1906, với một chiếc thuyền nhỏ và sáu người bạn. Ông đã dừng lại gần hai năm, chỉ để học cách sống của người Inuit.
+Còn bây giờ, băng tan nhiều tới mức, năm 2016, một chiếc tàu du lịch chở hơn một nghìn khách, có hồ bơi, có quán rượu, đã đi qua đó. Khách đứng trên boong, chụp hình tự sướng.
+@ ice dusk stars : 🪦 60 y62 s1.0 ; elder 26 stand c=brown hat=furhood ; kid 40 stand hat=furhood ; "Nghe người đã sống ở đó" 50 y12 s0.9 +1
+Câu chuyện này thường được kể như một bí ẩn. Nhưng nghĩ lại, nó đâu có bí ẩn. Suốt một trăm bảy mươi năm, lời giải vẫn nằm đó, trong những câu chuyện mà người bà kể cho cháu nghe bên bếp lửa.
+Người ta chỉ quên hỏi. Hay đúng hơn, người ta có hỏi, mà không tin câu trả lời. Có khi, bí ẩn lớn nhất không phải là hai con tàu biến mất ở đâu. Mà là vì sao ta lại khó nghe nhau tới vậy.

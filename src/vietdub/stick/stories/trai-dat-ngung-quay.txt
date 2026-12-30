@@ -1,0 +1,127 @@
+title: Nếu Trái Đất ngừng quay trong 1 giây, chuyện gì sẽ xảy ra với bạn?
+about: Bạn đang lao đi với tốc độ hơn 1.600 km/giờ mà không biết. Chuyện gì xảy ra khi ai đó đạp phanh cả hành tinh?
+source: Space.com: What would happen if Earth stopped spinning? | https://www.space.com/what-would-happen-if-earth-stopped-spinning
+source: Live Science: What would happen if Earth suddenly stopped spinning? | https://www.livescience.com/what-if-earth-stopped-spinning.html
+source: Astronomy: What would happen if Earth stopped spinning? | https://www.astronomy.com/science/what-would-happen-if-earth-stopped-spinning/
+source: BBC Science Focus: The thought experiment | https://www.sciencefocus.com/science/the-thought-experiment-what-would-happen-if-the-earth-stopped-spinning/
+tags: Trái Đất, điều gì xảy ra nếu, khoa học, vũ trụ, khoa học vui, thiên văn
+short: 11-16 | 1 giây đạp phanh / cả hành tinh | Bạn sẽ bay về hướng đông, nhanh hơn viên đạn súng ngắn
+short: 33-38 | Biển bỏ xích đạo / chạy về hai cực | Bản đồ thế giới mới, và Việt Nam nằm ở đâu?
+short: 49-54 | 1 năm từng có 400 ngày / san hô kể lại | Trái Đất đang quay chậm lại thật đấy
+== Bạn đang bay ngay lúc này | calm
+@ room : you 34 sit happy ; ☕ 54 y60 s0.9 ; "Mình đang ngồi yên mà?" 50 y12 s1.0
+Bạn đang ngồi yên đúng không? Sai rồi. Ngay lúc này, bạn đang lao về phía đông với tốc độ gần một nghìn sáu trăm cây số một giờ. Nhanh hơn máy bay chở khách. Nhanh hơn cả tiếng động.
+Vì trái đất đang quay, và bạn thì dính vào nó. Căn nhà của bạn cũng vậy, ly cà phê cũng vậy, không khí quanh bạn cũng vậy. Tất cả đi cùng nhau, nên không ai cảm thấy gì hết.
+@ space : 🌍 50 y48 s2.4 spin ; arrow 22 48 34 48 c=red ; "Xích đạo: 1.670 km/giờ" 50 y12 s1.0 ; "Hai cực: 0 km/giờ" 50 y88 s0.9 +1
+Người sống ở xích đạo thì đi nhanh nhất, một nghìn sáu trăm bảy mươi cây số một giờ. Càng lên gần hai cực thì càng chậm. Nếu bạn đứng ngay trên cực Bắc, thì cả ngày bạn chỉ xoay tại chỗ đúng một vòng, như miếng thịt nướng.
+Việt Nam mình gần xích đạo, nên thuộc hạng nhanh. Sài Gòn chạy khoảng một nghìn sáu trăm rưỡi.
+@ paper : 🚌 40 y54 s2.0 ; you 40 y40 s0.7 ; "Xe buýt đang chạy êm..." 70 y30 s1.0 ; "thì tài xế đạp phanh" 60 y84 s1.0 c=red +1
+Giống như bạn đang đứng trên một chiếc xe buýt chạy rất êm. Mọi thứ đều ổn. Cho tới khi bác tài đạp phanh.
+Hôm nay, chúng ta sẽ thử đạp phanh cả hành tinh. Trong trí tưởng tượng thôi, và tôi khuyên bạn nên ngồi cho vững.
+== Ai chứng minh là nó quay? | happy
+@ hall : man 24 point c=dark ; line 60 8 66 62 s2 c=dark ; 🔴 66 y64 s0.8 ; "Paris, 1851" 36 y12 s1.0
+Mà khoan, làm sao biết là trái đất đang quay thật? Suốt mấy nghìn năm, người ta tin rằng nó đứng yên, vì có ai thấy gì đâu. Tới năm 1851, ở Paris, một người tên Léon Foucault treo một quả cầu nặng hai mươi tám ký vào sợi dây dài sáu mươi bảy mét, dưới mái vòm của điện Panthéon.
+Rồi ông thả cho nó đung đưa, và mời cả thành phố tới xem.
+@ hall : woman 20 shock c=pink ; man 34 shock c=brown ; line 66 8 58 62 s2 c=dark ; 🔴 58 y64 s0.8 ; arrow 50 76 76 76 c=red +1 ; "Con lắc tự đổi hướng?" 44 y12 s1.0 +1
+Quả cầu cứ đưa qua đưa lại, vạch lên lớp cát. Một giờ sau, vệt cát đã lệch đi. Không ai đụng vào nó cả. Không phải con lắc đổi hướng. Chính là sàn nhà, cùng với cả Paris, đang xoay ở bên dưới.
+Có người kể rằng mấy quý bà nhìn thấy cảnh đó thì vịn tay vào nhau vì chóng mặt. Lần đầu tiên trong lịch sử, con người nhìn thấy trái đất quay, bằng chính mắt mình.
+== Giây đầu tiên | epic
+@ city shake : you 24 fall ; 🚗 44 y42 s1.2 r30 ; 🐄 60 y36 s1.0 r60 ; 🏠 78 y46 s1.4 r40 ; arrow 20 84 84 84 c=red ; "ĐÔNG" 90 y76 s0.8
+Ba, hai, một. Trái đất dừng lại. Nhưng không ai báo cho bạn cả. Mặt đất dưới chân thì đứng yên, còn bạn thì vẫn đi tiếp, với tốc độ cũ, về hướng đông.
+Một nghìn sáu trăm cây số một giờ. Nhanh hơn viên đạn của nhiều loại súng ngắn. Cùng bay với bạn là xe máy, con bò, cái tủ lạnh, và tòa nhà bên cạnh.
+@ blue : you 30 float shock ; "Có bay ra vũ trụ không?" 50 y14 s1.0 ; 🌍 76 y72 s1.8 ; "Không. Cần 40.000 km/giờ" 50 y30 s0.9 +1
+Tin vui: bạn sẽ không bay ra ngoài vũ trụ. Muốn thoát khỏi trái đất thì phải nhanh gấp hai mươi lăm lần như vậy. Trọng lực vẫn còn đó.
+Tin buồn: vì trọng lực vẫn còn đó, nên bạn sẽ rơi xuống.
+@ field ash shake : 🌪️ 34 y46 s2.2 ; 🌪️ 70 y46 s2.4 ; "Gió 1.600 km/giờ" 50 y12 s1.2 c=red +1
+Còn nếu bạn đang ôm chặt một cây cột bê tông thì sao? Không khí cũng không biết là phải dừng. Cả bầu khí quyển tiếp tục lao đi, thành một trận gió một nghìn sáu trăm cây số một giờ.
+Cơn bão mạnh nhất từng ghi lại được trên trái đất chỉ hơn bốn trăm. Trận gió này mạnh như luồng khí ngay sau một vụ nổ hạt nhân, mà ở khắp mọi nơi, cùng một lúc.
+@ sea storm : 🌊 24 y44 s2.4 ; 🌊 54 y38 s3.0 ; 🌊 84 y44 s2.4 ; "Biển cũng không chịu dừng" 50 y12 s1.0 +1
+Rồi tới lượt biển. Hãy cầm một tô canh đầy chạy thật nhanh, rồi dừng phắt lại. Canh tạt ra ngoài. Giờ thay tô canh bằng Thái Bình Dương.
+Những con sóng cao hàng cây số dâng lên, tràn qua các lục địa về phía đông. Philippines bị Biển Đông tràn vào. Còn Việt Nam thì hứng nước từ vịnh Thái Lan.
+@ red shake : 🌍 50 y48 s2.4 ; 🔥 34 y40 s0.8 ; 🔥 60 y56 s0.8 ; 🔥 56 y32 s0.8 ; "Vỏ trái đất nứt ra" 50 y12 s1.0 +1
+Chưa hết. Năng lượng của cả một hành tinh đang quay phải đi đâu đó. Vỏ trái đất xô lệch, động đất và núi lửa nổ ra khắp nơi. Đá nóng lên.
+Vậy ai sống sót? Có lẽ chỉ có mấy nhà khoa học ở trạm Nam Cực, vì ở đó mặt đất gần như không chạy. Họ sẽ ngẩng đầu lên và hỏi: ủa, sao wifi mất rồi?
+== Làm lại, từ từ thôi | calm
+@ paper : you 26 think ; 🌍 60 y48 s1.8 ; ⏳ 84 y46 s1.2 ; "Phanh từ từ, trong 1.000 năm" 50 y12 s1.0 +1
+Được rồi, thí nghiệm hơi mạnh tay. Mình tua lại, và làm nhẹ nhàng hơn. Giả sử trái đất quay chậm dần, chậm dần, trong suốt một nghìn năm, rồi dừng hẳn. Không ai bị hất đi đâu cả.
+Nghe có vẻ dễ thở hơn. Vậy sống trên một hành tinh đứng yên thì như thế nào? Lạ hơn bạn nghĩ rất nhiều.
+@ desert hot : ☀️ 50 y24 s2.0 ; man 26 fall c=brown ; 🌡️ 80 y50 s1.6 ; "Ngày dài 6 tháng" 50 y88 s1.0 +1
+Đầu tiên là ngày và đêm. Trái đất không quay nữa, nhưng nó vẫn đi vòng quanh mặt trời. Nên một ngày sẽ dài bằng cả năm. Sáu tháng nắng, rồi sáu tháng tối.
+Buổi trưa kéo dài hàng tuần. Mặt trời đứng một chỗ, đốt mặt đất lên tới mức nước ao hồ cạn khô, cây cháy vàng.
+@ snow night : man 28 shiver c=brown ; 🧊 56 y58 s1.6 ; ⭐ 76 y24 s0.8 ; "Đêm dài 6 tháng" 50 y88 s1.0 +1
+Rồi mặt trời lặn. Chậm kinh khủng, mất cả nửa ngày mới chìm hết. Và nó sẽ không mọc lại trong sáu tháng nữa. Tuyết rơi ở Sài Gòn. Sông Cửu Long đóng băng.
+Bạn mà hẹn ai: thôi sáng mai gặp nhé, thì nhớ mang theo quà, vì đó là chuyện của năm sau.
+@ field dawn : man 18 walk c=brown ; woman 30 walk ; kid 40 walk ; 🐘 58 y58 s1.2 ; 🐄 76 y60 s1.0 ; "Đi bộ theo hoàng hôn" 50 y12 s1.0 +1
+Chỗ dễ chịu duy nhất là ở ranh giới giữa sáng và tối, nơi trời luôn là lúc hoàng hôn. Mà ranh giới đó thì cứ dịch chuyển dần. Ở xích đạo, nó đi khoảng một trăm mười cây số mỗi ngày.
+Vậy là loài người sẽ trở lại làm du mục. Cả thành phố đặt trên bánh xe, chạy mãi về phía tây, đuổi theo một buổi chiều không bao giờ tắt.
+== Trời không còn gió bão | mystery
+@ space : 🌍 34 y48 s1.8 ; 🌀 34 y44 s0.8 spin ; ❌ 34 y44 s0.7 +1 ; "Hết bão xoáy" 72 y30 s1.0 +1 ; "Gió thổi thẳng" 72 y50 s1.0 +1
+Thời tiết cũng khác hẳn. Bão xoáy tròn là nhờ trái đất quay. Không quay nữa thì không còn bão nhiệt đới. Bà con miền Trung nghe tới đây chắc sẽ mừng.
+Nhưng đổi lại, gió sẽ thổi thẳng một mạch, từ nửa trái đất đang cháy nắng sang nửa đang đóng băng. Ngày này qua ngày khác, không đổi hướng, không ngừng nghỉ.
+@ field : 🌾 28 y60 s1.4 ; 🌾 44 y60 s1.4 ; ❌ 36 y56 s1.4 +1 ; 🦇 64 y34 s1.0 ; 🐓 80 y60 s1.0 ; "Cây lúa không ngủ được" 50 y12 s0.9 +1
+Còn cây cối? Cây lúa cần ngày và đêm để biết khi nào trổ bông. Con gà cần bình minh để biết khi nào gáy. Trong cơ thể bạn cũng có một cái đồng hồ, được lên dây suốt hàng triệu năm theo nhịp hai mươi bốn tiếng.
+Người ta từng cho tình nguyện viên sống nhiều tuần trong hang tối, không đồng hồ. Cơ thể họ vẫn cứ ngủ, thức theo nhịp gần đúng một ngày. Bạn mang nhịp quay của trái đất ở bên trong mình.
+== Bản đồ mới của thế giới | mystery
+@ space : 🌍 28 y48 s1.8 ; "Trái đất hơi... mập bụng" 50 y12 s1.0 ; circle 72 y48 s1.6 c=blue ; line 58 48 86 48 s4 c=red +1 ; "+43 km" 72 y80 s1.0 c=red +1
+Có một điều ít người biết: trái đất không tròn. Nó mập ở bụng. Vì quay suốt mấy tỉ năm, nên bụng phình ra tới bốn mươi ba cây số.
+Nước biển cũng bị lực quay kéo dồn về đó. 
+@ map : arrow 50 44 50 16 c=blue ; arrow 50 56 50 84 c=blue ; "BIỂN BẮC" 24 y16 s1.0 +1 ; "BIỂN NAM" 24 y84 s1.0 +1
+Khi trái đất ngừng quay, không còn gì giữ nước ở đó nữa. Biển từ từ bỏ xích đạo mà đi, chảy về hai cực. Cuối cùng chỉ còn hai đại dương khổng lồ, một ở trên đầu, một ở dưới chân.
+Ở giữa là một vành đai đất liền duy nhất, quấn quanh cả trái đất. Bạn có thể đi bộ từ Sài Gòn sang châu Phi, qua Nam Mỹ, rồi về lại Sài Gòn, chân không hề chạm nước.
+@ paper : 🇻🇳 30 y42 s1.4 ; "Việt Nam: trên cạn" 26 y74 s0.8 ; 🇷🇺 72 y42 s1.4 ; "Nga, Canada: chìm" 74 y74 s0.8 +1 ; "Ai còn, ai mất?" 50 y12 s1.0
+Nga, Canada, Bắc Âu thì chìm sâu dưới đáy biển. Còn Việt Nam mình nằm gần vành đai ở giữa, nên vẫn ở trên cạn. Chỉ có điều, Nha Trang sẽ không còn biển.
+Nghe thì hên. Nhưng đừng vội mừng: không khí cũng dồn về hai cực. Ở lại giữa thì khó thở, như sống trên đỉnh núi cao.
+@ mountain : woman 26 fall sick ; ☁️ 60 y30 s1.0 ; "Không khí loãng dần" 50 y12 s1.0 +1 ; 🎈 80 y40 s1.2 +1
+Có đất mà không có hơi thở, có hơi thở thì lại không có đất. Người ta sẽ phải dồn về hai dải hẹp ven bờ của hai đại dương mới, chen chúc nhau ở đó.
+Giá nhà đất chỗ ấy thì tôi không dám tưởng tượng.
+== Bạn nặng thêm bao nhiêu? | happy
+@ room : woman 28 shock c=pink ; ⚖️ 50 y58 s1.2 ; "+0,3%" 72 y40 s1.4 c=red +1 ; "Không phải tại trà sữa đâu" 50 y12 s0.9
+Có một thứ nho nhỏ nữa: cái cân. Trái đất quay thì nó hơi hất bạn ra ngoài, nên bạn nhẹ hơn thực tế một chút. Ngừng quay, bạn sẽ nặng thêm khoảng ba phần nghìn. Người năm chục ký thì thêm chừng một lạng rưỡi.
+Vì lý do đó mà bây giờ, cùng một người, cân ở xích đạo thì nhẹ hơn cân ở Bắc Cực khoảng một phần hai trăm. Muốn giảm cân nhanh nhất thế giới thì cứ dọn nhà xuống phía nam.
+@ field : 🚀 60 y44 s2.0 rise ; 🌍 24 y66 s1.4 ; "Phóng từ gần xích đạo cho đỡ xăng" 50 y12 s0.8 +1
+Người ta lợi dụng chuyện này lâu rồi. Các bãi phóng tên lửa lớn đều đặt càng gần xích đạo càng tốt, và phóng về hướng đông. Vì ở đó, mặt đất đã đẩy giúp cho bạn cả nghìn rưỡi cây số một giờ, hoàn toàn miễn phí.
+Trái đất mà đứng yên, thì mỗi chuyến bay vào vũ trụ sẽ tốn nhiên liệu hơn hẳn, và chắc là vé cũng đắt hơn hẳn. Bạn đang được cho đi nhờ mỗi ngày mà không biết đấy.
+== Cái khiên biến mất | tense
+@ space : 🌍 60 y48 s2.0 ; circle 60 y48 s2.8 c=blue ; ☀️ 10 y48 s1.4 ; arrow 20 48 36 48 c=orange ; "Từ trường" 60 y12 s1.0
+Bây giờ tới thứ mà bạn không nhìn thấy. Dưới chân ta ba nghìn cây số là một đại dương sắt lỏng nóng chảy. Nhờ trái đất quay, nó cuộn xoáy, và tạo ra một cái nam châm khổng lồ bọc quanh hành tinh.
+Cái khiên đó chặn bớt những hạt mang điện mà mặt trời bắn về phía ta, ngày cũng như đêm.
+@ space dim : 🌍 60 y48 s2.0 ; ☀️ 10 y48 s1.6 ; arrow 20 40 44 42 c=red ; arrow 20 56 44 54 c=red ; "Khiên tắt" 60 y12 s1.1 c=red +1
+Ngừng quay, cái khiên yếu dần, rồi có thể tắt hẳn. Vệ tinh hỏng, lưới điện chập chờn. Tia vũ trụ rơi xuống nhiều hơn. Chim di cư lạc đường, vì chúng tìm đường bằng từ trường.
+Sao Hỏa ngày xưa có lẽ cũng từng có một cái khiên như vậy. Rồi nó mất. Rồi gió mặt trời thổi bay dần khí quyển của nó. Bạn thấy sao Hỏa bây giờ rồi đấy.
+== Nó đang chậm lại thật | mystery
+@ sea night : 🌕 70 y28 s1.8 ; arrow 66 44 58 60 c=blue ; "Thủ phạm: Mặt Trăng" 40 y12 s1.0 +1 ; 🌊 50 y64 s1.4
+Trái đất đang quay chậm lại thật. Không phải tưởng tượng. Mỗi ngày, mặt trăng kéo nước biển lên xuống, và nước cọ vào đáy biển như một cái phanh tay kéo hờ.
+Mỗi thế kỷ, một ngày dài thêm khoảng hai phần nghìn của một giây. Bé tí. Nhưng cứ cộng lại hàng trăm triệu năm thử xem.
+@ seabed : 🪸 30 y60 s1.4 ; 🪸 46 y62 s1.2 ; scientist 74 think ; "San hô ghi nhật ký" 50 y12 s1.0 ; "1 năm = 400 ngày" 66 y30 s0.9 +1
+San hô mỗi ngày mọc thêm một lớp mỏng, giống như vòng gỗ trong thân cây. Người ta đếm những lớp đó trên san hô hóa thạch bốn trăm triệu năm tuổi. Một năm hồi ấy có tới bốn trăm ngày.
+Vì mỗi ngày chỉ dài chừng hai mươi hai tiếng. Khủng long thì có ngày hai mươi ba tiếng rưỡi.
+@ desert : man 26 write c=white hat=straw ; ☀️ 60 y26 s1.4 ; circle 60 y26 s1.4 c=black ; "Nhật thực ở Babylon" 60 y88 s0.9 ; "136 TCN" 60 y50 s1.0 +1
+Người Babylon khắc lên đất sét chính xác ngày giờ của một lần nhật thực, hơn hai nghìn một trăm năm trước. Nếu trái đất luôn quay đều, thì nhật thực đó phải rơi vào một nơi khác, cách cả nghìn cây số.
+Nó chỉ khớp nếu ngày xưa trái đất quay nhanh hơn. Một tảng đất sét bằng bàn tay đã chứng minh được điều đó.
+@ lab : scientist 26 point ; ⏰ 52 y50 s1.6 ; "+1 giây" 76 y40 s1.2 c=red +1 ; "27 lần kể từ 1972" 76 y56 s0.8 +1
+Vì vậy mà từ năm 1972, thỉnh thoảng người ta phải cộng thêm một giây vào đồng hồ của cả thế giới, gọi là giây nhuận. Tới giờ đã cộng hai mươi bảy lần. Dân lập trình rất ghét chuyện này, vì máy tính hay bị đơ khi thấy giây thứ sáu mươi mốt.
+Gần đây trái đất lại bỗng quay nhanh hơn một chút, không ai chắc vì sao. Có khi sắp tới, lần đầu tiên, người ta lại phải trừ đi một giây.
+== Những hành tinh quay kỳ cục | happy
+@ space : 🟡 26 y48 s2.0 ; "Sao Kim" 26 y80 s1.0 ; "1 ngày = 243 ngày" 26 y16 s0.8 ; 🪐 74 y48 s2.0 ; "Sao Mộc: 10 tiếng" 74 y80 s0.8 +1
+Hàng xóm của ta thì sao? Sao Kim quay chậm tới mức xoay xong một vòng phải mất hai trăm bốn mươi ba ngày, lâu hơn cả một năm của chính nó. Mà lại còn quay ngược. Ở đó, mặt trời mọc đằng tây.
+Ngược lại, sao Mộc to gấp hơn một nghìn ba trăm lần trái đất, mà xoay một vòng chỉ mất gần mười tiếng. Còn có những ngôi sao chết quay bảy trăm vòng mỗi giây, nhanh hơn cả máy xay sinh tố nhà bạn.
+@ space : 🔵 50 y48 s2.2 r90 ; arrow 24 48 34 48 c=blue ; "Sao Thiên Vương: nằm lăn" 50 y12 s0.9
+Sao Thiên Vương thì nằm nghiêng hẳn sang một bên, lăn quanh mặt trời như một trái banh. Có lẽ ngày xưa nó từng bị một thứ gì đó rất to tông vào.
+Trái đất cũng từng bị tông như vậy, hồi mới ra đời. Cú tông đó làm nó quay nhanh hơn, làm nó hơi nghiêng, và văng ra một đám mảnh vụn. Đám mảnh vụn ấy gom lại, thành mặt trăng. Vậy là kẻ đã lên dây cót cho trái đất, và kẻ đang đạp phanh nó, là cùng một nhà.
+== Những thứ làm lệch con quay | happy
+@ sea shake : 🌊 60 y52 s2.0 ; 🌍 26 y48 s1.4 ; "Nhật Bản, 2011" 60 y12 s1.0 ; "-1,8 phần triệu giây" 50 y84 s0.8 +1
+Trái đất quay giống như một cô vận động viên trượt băng. Co tay lại thì quay nhanh lên, dang tay ra thì chậm lại. Trận động đất ở Nhật năm 2011 làm một mảng đất tụt vào trong một chút, và ngày ngắn đi gần hai phần triệu giây.
+Con người cũng làm được. Đập Tam Hiệp ở Trung Quốc chứa nhiều nước tới mức, theo tính toán của NASA, có thể làm ngày dài thêm sáu phần trăm triệu giây.
+@ city : you 24 up happy ; man 36 up happy c=green ; woman 48 up happy c=pink ; man 60 up happy c=brown ; "Cả thế giới cùng nhảy?" 50 y12 s1.0 ; "Không ăn thua" 50 y88 s0.9 +1
+Vậy nếu tám tỉ người cùng chạy về hướng tây thì có đẩy trái đất quay nhanh hơn không? Về lý thuyết là có. Nhưng ít tới mức không có đồng hồ nào trên đời đo nổi.
+Và khi mọi người dừng lại vì mệt, thì trái đất trở về y như cũ. Vậy nên cứ ngồi nghỉ đi.
+== Khi nào thì nó dừng? | calm
+@ space : 🌍 34 y50 s1.8 ; 🌕 74 y40 s1.0 ; arrow 48 48 66 42 c=blue ; "Mặt Trăng đi xa 3,8 cm mỗi năm" 50 y12 s0.9
+Trái đất chậm lại bao nhiêu, thì mặt trăng nhận lấy phần năng lượng đó, và đi xa ta bấy nhiêu. Mỗi năm ba phân tám, đúng bằng tốc độ móng tay bạn mọc ra. Người ta đo được, vì các phi hành gia Apollo có để lại gương trên đó cho ta chiếu tia laser lên.
+Vậy có ngày nào trái đất dừng hẳn không? Sẽ mất hàng chục tỉ năm, để cho ngày dài bằng tháng.
+@ red : ☀️ 50 y48 s3.6 ; 🌍 86 y70 s0.6 ; "5 tỉ năm nữa: Mặt Trời phình to" 50 y12 s0.8 +1
+Mà mặt trời thì không chờ được lâu như vậy. Chừng năm tỉ năm nữa, nó sẽ phình to ra, và có thể nuốt luôn trái đất. Nên trái đất của chúng ta sẽ vẫn đang quay cho tới tận giây phút cuối cùng.
+Không ai đạp phanh được nó cả, dù muốn hay không. Bạn có thể thở phào rồi.
+@ village dawn : you 26 stand happy ; ☀️ 70 y40 s1.6 ; 🐓 86 y62 s0.8 ; "Lại một vòng nữa" 50 y12 s1.0 +1
+Sáng mai, khi bạn thấy mặt trời mọc, thì thật ra nó có mọc lên đâu. Chính là bạn, cùng với cả hành tinh này, vừa quay xong một vòng bốn chục nghìn cây số để gặp lại nó.
+Đúng giờ, êm ru, không rơi một giọt cà phê nào. Suốt bốn tỉ rưỡi năm rồi. Chuyến xe đáng tin nhất vũ trụ đấy. Mà vé thì miễn phí.

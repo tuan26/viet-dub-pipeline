@@ -34,4 +34,14 @@
     video đã làm hoặc đã xếp hàng đăng giữ nguyên. {{ 'Đang dùng cài đặt trên trang này.' if options.saved else 'Đang theo pipeline.toml.' }}
     {% if not admin %}Chỉ quản trị viên sửa được.{% endif %}</p>
 </form>
+<section class="card stack" id="voice"><h2>Giọng đọc tiếng Việt</h2>
+  <form method="post" action="/settings/voice" class="stack"><input type="hidden" name="csrf" value="{{ csrf }}">
+    <fieldset class="stack" style="border: 0; padding: 0; margin: 0; min-width: 0" {{ 'disabled' if not admin }}>
+    <label>Giọng cho video mới <select name="voice" required>{% if not voice %}<option value="">Theo pipeline.toml</option>{% endif %}
+      {% if local_voices %}<option value="{{ ROTATE }}" {{ 'selected' if voice == ROTATE }}>Xoay vòng: mỗi video một giọng</option>{% endif %}
+      {% for region in ('Bắc', 'Trung', 'Nam') %}<optgroup label="Miền {{ region }}">{% for n in voices if n.region == region %}<option value="{{ n.id }}" {{ 'selected' if voice == n.id }}>{{ n.label }}</option>{% endfor %}</optgroup>{% endfor %}</select></label>
+    {% if admin %}<div><button class="primary">Lưu giọng đọc</button></div>{% endif %}</fieldset></form>
+  {% if local_voices %}<p class="muted small" style="margin: 0">Xoay vòng gồm: {{ rotation|join(', ') }}. Giọng chạy ngay trên máy, miễn phí; lần đầu dùng tải khoảng 600 MB. Mỗi video giữ một giọng từ đầu tới cuối, video đã đọc dở giữ giọng cũ. Bản tiếng Anh và tiếng Nhật không đổi.</p>
+  {% else %}<p class="warnc" style="margin: 0">Chưa cài bộ giọng ba miền. Dừng chương trình, chạy <code>pip install -e '.[all]'</code> rồi mở lại.</p>{% endif %}
+  <div class="scroll"><table><tr><th>Giọng</th><th>Nghe thử</th></tr>{% for n in voices %}<tr><td>{{ n.label }}</td><td><audio controls preload="none" src="/static/voices/{{ n.sample }}.mp3" aria-label="Nghe thử {{ n.label }}"></audio></td></tr>{% endfor %}</table></div></section>
 {% endblock %}

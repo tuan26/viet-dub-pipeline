@@ -1,0 +1,127 @@
+title: Cái đĩa quên rửa đã cứu hàng trăm triệu người
+about: Từ một cái đĩa mốc năm 1928 tới những cái bô bệnh viện năm 1940: penicillin suýt nữa thì không bao giờ ra đời.
+source: PBS: The Real Story Behind Penicillin | https://www.pbs.org/newshour/health/the-real-story-behind-the-worlds-first-antibiotic
+source: World History Encyclopedia: Discovery of Penicillin | https://www.worldhistory.org/article/2490/discovery-of-penicillin/
+source: University of Oxford, Dunn School: The Discovery of Penicillin | https://www.path.ox.ac.uk/centenary/our-history/the-discovery-of-penicillin
+source: Wikipedia: History of penicillin | https://en.wikipedia.org/wiki/History_of_penicillin
+tags: penicillin, Fleming, kháng sinh, lịch sử y học, khoa học, chuyện có thật
+short: 15-18 | Đi nghỉ mát / quên rửa đĩa | Sự bừa bộn vĩ đại nhất lịch sử
+short: 37-42 | Nuôi thuốc trong / BÔ bệnh viện | Cách làm ra kháng sinh đầu tiên giữa thời bom đạn
+short: 43-50 | Thuốc thần có thật / nhưng chỉ đủ 5 ngày | Người cảnh sát đầu tiên được chữa bằng penicillin
+== Bị gai hoa hồng cào, rồi chết | sad
+@ field : man 26 stand c=blue ; 🌹 46 y58 s1.4 ; 🩸 62 y50 s0.8 ; "Chỉ là một vết xước" 50 y12 s1.0
+Trước năm 1940, một cái gai hoa hồng có thể giết bạn. Một vết xước nhỏ khi làm vườn. Một cái mụn bị nặn. Một cái răng sâu. Một ca sinh con bình thường. Vi trùng lọt vào máu, và bác sĩ giỏi nhất thế giới cũng chỉ biết đứng cạnh giường, nắm tay bạn.
+Con trai của một tổng thống Mỹ từng mất vì một vết phồng rộp ở ngón chân, khi chơi quần vợt.
+@ hospital : doctor 26 shrug sad ; man 50 lie sick ; man 74 lie sick ; "Viêm phổi: 3 người, 1 người chết" 50 y12 s0.9
+Viêm phổi thì cứ ba người có một người chết. Phòng bệnh nào cũng có những người trẻ, khỏe, vừa mới tuần trước còn đi làm. Người ta cắt tay, cắt chân của bệnh nhân để chặn nhiễm trùng, và cầu nguyện.
+Vậy mà thứ thuốc cứu họ đã ở sẵn đó, từ rất lâu, trên miếng bánh mì mốc mà ai cũng vứt đi. Chỉ là chưa có ai nhìn kỹ.
+@ kitchen : 🍞 34 y52 s1.8 ; 🦠 34 y46 s0.6 ; you 70 think ; "Eo ôi, mốc rồi" 66 y14 s1.0
+Hôm nay tôi kể cho bạn nghe về một người bừa bộn, một người khéo tay, một ông sếp khó tính, một người tị nạn, và một viên cảnh sát.
+Thiếu bất kỳ ai trong số họ, thì rất có thể bạn đã không ngồi đây để nghe chuyện này. Hoặc là bà nội của bạn đã không kịp sinh ra ba của bạn.
+== Bệnh viện dã chiến | sad
+@ tent dim : doctor 26 sad ; soldier 48 lie sick ; soldier 72 lie sick ; "Pháp, 1917" 50 y14 s1.0
+Fleming biết rất rõ cảnh đó. Trong thế chiến thứ nhất, ông làm bác sĩ ở một bệnh viện dã chiến bên Pháp. Ông thấy những người lính bị thương nhẹ, được băng bó cẩn thận, rồi vài ngày sau vẫn chết vì nhiễm trùng.
+Bác sĩ đổ thuốc sát trùng thật mạnh vào vết thương. Ông làm thí nghiệm, và chứng minh rằng thuốc đó giết bạch cầu của người lính nhanh hơn là giết vi trùng. Ông nói ra. Các bác sĩ cấp trên thì vẫn cứ đổ.
+@ paper : 🦠 28 y46 s1.8 bob ; ❤️ 72 y46 s1.8 ; "Giết cái này" 28 y78 s0.9 ; "mà không hại cái này" 72 y78 s0.8 ; "Viên đạn thần kỳ?" 50 y14 s1.1 +1
+Từ hôm đó, ông tìm một thứ gì giống như viên đạn thần kỳ: chỉ bắn chết vi trùng, mà không đụng tới người. Đa số đồng nghiệp cho rằng thứ đó không tồn tại.
+Ông tìm suốt mười năm. Cuối cùng, nó lại tự bay vào phòng ông.
+== Phòng thí nghiệm bừa bộn nhất London | happy
+@ lab : man 24 happy c=white ; 🧫 46 y54 s1.0 ; 🧫 54 y60 s1.0 ; 🧫 62 y54 s1.0 ; 🧫 70 y60 s1.0 ; "Alexander Fleming" 36 y12 s1.0
+Alexander Fleming là con của một nông dân Scotland, ít nói, và rất giỏi. Nhưng phòng thí nghiệm của ông thì là một thảm họa. Đĩa nuôi vi trùng chất đống trên bàn, có cái để mấy tuần không rửa.
+Ông còn có một thú vui lạ: dùng vi trùng nhiều màu để vẽ tranh. Lính gác, vũ công, lá cờ. Hôm sau vi trùng mọc lên, thế là bức tranh hiện ra.
+@ lab : man 26 sick c=white ; 💧 40 y46 s0.6 drop ; 🧫 48 y64 s1.2 ; "Hắt xì!" 26 y14 s1.2
+Có lần ông bị sổ mũi, và một giọt nước mũi rơi vào đĩa vi trùng. Người bình thường thì đem vứt. Ông thì ngồi xem. Và thấy vi trùng quanh giọt nước mũi tan ra.
+Ông tìm ra được một chất diệt khuẩn yếu có trong nước mũi, nước mắt, nước bọt. Suốt mấy tuần, ông trả tiền cho trẻ con trong bệnh viện để xin nước mắt. Nhớ chuyện này nhé, vì nó dạy cho ông cách nhìn.
+@ shore clear : man 26 happy c=white ; woman 40 happy c=pink ; kid 50 happy ; ⛱️ 74 y54 s1.8 ; "Tháng 8 / 1928: đi nghỉ" 50 y12 s1.0
+Tháng 8 năm 1928, nhà khoa học Fleming cùng gia đình đi nghỉ mát. Trước khi đi, ông gom hết đống đĩa đang nuôi tụ cầu khuẩn, xếp vào một góc bàn. Rửa thì để về tính.
+Trong lúc ông nằm phơi nắng, có một bào tử nấm mốc nhỏ xíu, có lẽ bay lên từ phòng thí nghiệm ở tầng dưới, đáp xuống một cái đĩa.
+@ lab : man 24 think c=white ; circle 60 y50 s2.0 c=dark ; 🦠 48 y50 s0.5 ; 🦠 56 y34 s0.5 ; 🦠 70 y40 s0.5 ; ☁️ 66 y58 s1.0 ; "Buồn cười thật đấy" 34 y12 s1.0 +1
+Ngày 3 tháng 9, ông trở về, ngồi dọn đĩa. Rồi ông cầm một cái lên, nhìn, và nói: buồn cười thật đấy. Trong đĩa có một cục mốc. Và xung quanh cục mốc, vi trùng chết sạch, thành một vòng tròn trong veo.
+Người khác thì đã đem rửa từ lâu rồi. Đúng là có những lúc, lười rửa chén cũng cứu được nhân loại.
+@ paper : 🌡️ 24 y46 s1.4 ; ☁️ 50 y46 s1.4 ; 🪟 76 y46 s1.4 ; "9 ngày trời lạnh" 24 y76 s0.8 ; "Đúng loại nấm" 50 y88 s0.8 ; "Đúng loại vi trùng" 76 y76 s0.8 ; "May mắn cỡ nào?" 50 y14 s1.0
+Sau này có người thử làm lại, và không được. Phải đúng loại nấm rất hiếm. Phải rơi vào đĩa trước khi vi trùng mọc. Rồi trời phải lạnh chín ngày cho nấm lớn trước, sau đó ấm lên cho vi trùng mọc sau.
+Người ta tra lại thời tiết London cuối tháng 7, đầu tháng 8 năm 1928. Đúng y như vậy. Trúng số có khi còn dễ hơn.
+== Mười năm bị bỏ quên | sad
+@ hall : man 26 stand c=white ; scientist 54 sleepy ; scientist 66 sleepy ; scientist 78 sleepy ; "Có ai hỏi gì không?" 40 y12 s1.0 ; "..." 66 y30 s1.2 +1
+Fleming gọi nó là nước mốc, rồi đổi thành cái tên sang hơn: penicillin. Năm 1929 ông đứng lên trình bày trước các đồng nghiệp. Ông nói nhỏ, nói đều đều, khá là chán.
+Nói xong, không ai hỏi một câu nào cả. Bài báo ông viết ra gần như không ai trích dẫn.
+@ lab : man 26 sad c=white ; 🧪 50 y50 s1.6 ; ❌ 50 y50 s1.2 +1 ; "Để vài hôm là hỏng" 60 y14 s1.0 +1
+Mà ông cũng bí. Ông không phải nhà hóa học. Cái chất trong nước mốc đó cứ tách ra là hỏng. Để vài hôm thì hết tác dụng. Ông thử vài năm, rồi bỏ cuộc.
+Nhưng ông có làm một việc rất quan trọng: ông giữ cho cái giống nấm đó sống, và gửi tặng cho bất kỳ ai xin. Mười năm trôi qua. Hàng triệu người chết vì nhiễm trùng. Còn thuốc thì nằm im trong tủ, có dán nhãn đàng hoàng.
+== Ba người ở Oxford | tense
+@ office : man 24 point c=dark ; scientist 46 stand ; man 68 stand c=white ; "Florey" 24 y14 s0.9 ; "Chain" 46 y14 s0.9 ; "Heatley" 68 y14 s0.9
+Năm 1939, ở đại học Oxford, có ba người gặp nhau. Howard Florey, ông sếp người Úc, thẳng tính tới mức làm người ta khóc. Ernst Chain, nhà hóa học Do Thái trốn khỏi nước Đức của Hitler với mười bảng Anh trong túi. Mẹ và em gái ông còn kẹt lại, và không bao giờ thoát ra được.
+Và Norman Heatley, một chàng trai trẻ rụt rè, khéo tay tới mức cái gì cũng sửa được.
+@ office : scientist 28 shock ; 📚 50 y54 s1.4 ; 📄 70 y46 s1.4 ; "Bài báo năm 1929" 60 y14 s1.0 +1
+Chain lục đống báo cũ, và đọc được bài của Fleming. Hay là cái này nhỉ? Ông ngỡ là phải đi xin giống nấm ở đâu xa.
+Hóa ra, nó đang nằm ngay ở cuối hành lang. Nhiều năm trước, có người trong trường đã xin giống nấm của Fleming, và vẫn nuôi cho tới giờ, chỉ vì tiếc không nỡ vứt.
+@ lab : 🐁 20 y58 s0.9 ; 🐁 32 y58 s0.9 ; 🐁 44 y58 s0.9 ; 🐁 56 y58 s0.9 ; 🐁 68 y58 s0.9 ; 🐁 80 y58 s0.9 ; "8 con chuột, 25 / 5 / 1940" 50 y12 s1.0
+Ngày 25 tháng 5 năm 1940. Họ tiêm vi trùng cực độc vào tám con chuột. Bốn con được chữa bằng penicillin. Bốn con thì không.
+Heatley thức trắng đêm ngồi canh. Tới ba rưỡi sáng, bốn con không có thuốc đều chết. Bốn con kia thì đang rửa mặt, ăn hạt. Anh đạp xe về nhà trong đêm tối thui, vì đang có lệnh tắt đèn, và cười một mình.
+@ office : man 26 happy c=dark ; scientist 46 dance happy ; man 66 happy c=white ; "Đây là một phép màu!" 50 y12 s1.1
+Sáng hôm sau, Chain nhảy múa khắp phòng. Florey, người không bao giờ khen ai, thì nói: trông có vẻ là một phép màu.
+Nhưng cũng chính sáng hôm đó, bên kia eo biển, quân Đức đang dồn quân Anh ra bãi biển Dunkirk. Nước Anh có thể thua bất kỳ lúc nào.
+@ room night : man 26 think c=dark ; man 44 stand c=white ; 🧥 66 y52 s1.6 ; ☁️ 66 y52 s0.5 ; "Bôi nấm vào áo khoác" 50 y12 s1.0 +1
+Họ bàn với nhau: nếu quân Đức đổ bộ thì sao? Phải đốt hết giấy tờ, phá hết máy móc. Nhưng giống nấm thì không thể mất được.
+Vậy là họ lấy bào tử nấm, xoa vào lớp vải lót bên trong áo khoác của mình. Nếu phải chạy, thì chỉ cần một người thoát được, với đúng cái áo đó, là đủ để bắt đầu lại từ đầu.
+== Xin tiền | tense
+@ office : man 26 angry c=dark ; rich 60 shrug ; 💷 82 y50 s1.0 ; "25 bảng. Hết." 60 y14 s1.0 +1
+Bạn đoán xem chính phủ Anh cho họ bao nhiêu tiền để làm ra thứ thuốc quan trọng nhất thế kỷ? Lúc đầu là hai mươi lăm bảng. Florey viết thư đi khắp nơi, giọng rất bực.
+Cuối cùng một quỹ ở Mỹ gửi cho họ năm nghìn đô la mỗi năm. Vì vậy mà có người nói đùa: penicillin được người Scotland tìm ra, người Úc quản lý, người Đức phân tích, và người Mỹ trả tiền.
+== Nhà máy trong bô bệnh viện | happy
+@ hospital : man 24 think c=white ; %bo 46 y60 s1.2 ; %bo 62 y60 s1.2 ; %bo 78 y60 s1.2 ; "Đựng bằng cái gì đây?" 40 y12 s1.0 ; "Bô!" 70 y28 s1.2 +1
+Muốn chữa cho một người thì phải cần hàng nghìn lít nước mốc. Mà đang chiến tranh, không ai có tiền cho họ.
+Nấm thì chỉ mọc trên mặt nước, nên cần cái gì đó nông, rộng, và nhiều. Heatley nhìn quanh, và thấy: cái bô. Mười sáu cái bô bệnh viện trở thành nhà máy kháng sinh đầu tiên trên thế giới.
+@ lab : 🛁 26 y60 s1.4 ; 🥛 46 y58 s1.2 ; 🔔 62 y54 s1.0 ; 📚 80 y58 s1.4 ; "Bồn tắm + bình sữa + chuông cửa" 50 y12 s0.9 +1
+Rồi họ dùng hộp bánh quy, can xăng, bình sữa, bồn tắm cũ. Heatley ráp máy lọc từ chuông cửa, ống thủy tinh, và một cái kệ sách bỏ đi.
+Khách tới thăm tưởng là đống ve chai. Nhưng cái đống ve chai đó tách được penicillin.
+@ lab : woman 18 stand c=white ; woman 32 stand c=white ; woman 46 stand c=white ; woman 60 stand c=white ; %bo 80 y58 s1.2 ; "Các cô gái penicillin" 50 y12 s1.0
+Sau đó Heatley tự vẽ kiểu một loại chậu bằng sứ, đặt làm năm trăm cái, và mượn xe chở về trong tuyết. Sáu cô gái trẻ được thuê để chăm nấm mỗi ngày, lương hai bảng một tuần. Họ được gọi là các cô gái penicillin, những công nhân làm kháng sinh đầu tiên.
+Hai nghìn lít nước mốc, sau bao nhiêu công sức, thì được một nhúm bột màu nâu, đủ chữa cho đúng một người.
+== Người cảnh sát | sad
+@ hospital : man 40 lie sick c=blue ; doctor 66 sad ; police 86 stand ; "Albert Alexander, 43 tuổi" 50 y12 s1.0
+Đầu năm 1941, bệnh viện Oxford có một viên cảnh sát tên Albert Alexander. Ông bị một vết xước ở mặt. Vi trùng ăn lan ra khắp đầu, vào tới phổi.
+Ông nằm đó, chờ chết. Các bác sĩ nói: hay ta thử thứ này cho ông ấy.
+@ hospital : man 36 happy c=blue ; doctor 60 happy ; 🍽️ 80 y54 s1.0 ; "Ngày 12 / 2 / 1941" 50 y12 s1.0 ; "Đòi ăn!" 36 y28 s1.0 +1
+Họ tiêm penicillin. Trong vòng một ngày, sốt hạ. Mủ khô dần. Ngày thứ tư, ông ngồi dậy, và đòi ăn. Cả bệnh viện chạy tới xem.
+Chưa từng có ai nhìn thấy một người như vậy quay trở về từ cửa tử.
+@ lab night : man 26 run c=white ; 🚲 46 y60 s1.2 ; 🧪 66 y50 s1.2 ; "Lọc thuốc từ... nước tiểu" 50 y12 s1.0 +1
+Nhưng thuốc sắp hết. Cả nước Anh chỉ có bấy nhiêu. Họ bèn gom nước tiểu của ông, đạp xe chở về phòng thí nghiệm, lọc lấy lại từng chút penicillin, rồi đạp xe quay lại tiêm tiếp.
+Tới ngày thứ năm thì không còn một hạt nào.
+@ hospital grey : man 40 lie sick c=blue ; doctor 66 cry ; "Chỉ thiếu vài ngày thuốc" 50 y12 s1.0 +1
+Vi trùng bùng lên trở lại. Ngày 15 tháng 3, Albert Alexander qua đời. Các bác sĩ biết chính xác thứ gì có thể cứu ông, và biết rằng mình không có đủ.
+Từ hôm đó họ chỉ dám chữa cho trẻ em, vì trẻ em cần ít thuốc hơn.
+== Quả dưa ở Peoria | happy
+@ city : man 26 walk c=dark ; man 40 walk c=white ; ✈️ 66 y36 s1.6 ; "Tháng 7 / 1941: sang Mỹ" 50 y12 s1.0
+Nước Anh đang bị ném bom mỗi đêm, không hãng thuốc nào giúp nổi. Florey và Heatley bay sang Mỹ, mang theo giống nấm trong một cái cặp. Trời nóng, họ phải giữ cho cặp mát suốt cả chuyến đi vì sợ nấm chết.
+Họ được đưa tới một thành phố nhỏ giữa đồng ngô, tên là Peoria. Ở đó có một phòng thí nghiệm của bộ nông nghiệp, và rất nhiều nước ngâm ngô bỏ đi.
+@ lab : 🌽 28 y54 s1.6 ; arrow 40 54 54 54 c=green ; 🧪 66 y50 s1.6 ; "x 10" 66 y20 s1.4 c=green +1
+Người Mỹ thử đổ nước ngâm ngô đó vào cho nấm ăn. Penicillin tăng lên hơn mười lần. Rồi họ dạy cho nấm sống chìm trong những cái bồn khổng lồ, chứ không chỉ mọc trên mặt.
+Nhưng họ vẫn cần một loại nấm khỏe hơn. Vậy là lời kêu gọi được gửi đi khắp nơi: hễ thấy cái gì mốc đẹp, xin gửi về Peoria.
+@ street : woman 26 happy c=green ; 🍈 48 y56 s1.6 ; ☁️ 48 y50 s0.4 ; "Mary Mốc" 26 y14 s1.0 ; "Quả dưa giá vài xu" 64 y26 s0.9 +1
+Phi công gửi đất về từ khắp thế giới. Bà nội trợ gửi bánh mì mốc. Và rồi, thứ tốt nhất lại nằm ngay ở chợ Peoria: một quả dưa vàng bị mốc.
+Người ta kể rằng cô nhân viên tìm ra nó tên Mary, và cô bị đặt biệt danh là Mary Mốc. Mọi người cạo lớp mốc ra, rồi ăn luôn phần dưa còn lại. Con cháu của cục mốc trên quả dưa ấy là tổ tiên của gần như toàn bộ penicillin trên thế giới.
+== Đắt hơn vàng | mystery
+@ street night : conman 28 smug c=dark ; 💊 48 y54 s1.0 ; 💰 66 y56 s1.2 ; man 84 scared c=brown ; "Vienna, chợ đen" 46 y14 s1.0 +1
+Sau chiến tranh, ở châu Âu đổ nát, penicillin đắt hơn vàng. Ở Vienna, bọn buôn lậu ăn cắp thuốc của bệnh viện quân đội, pha loãng ra, rồi bán cho những người mẹ có con đang ốm.
+Có cả một bộ phim nổi tiếng dựa trên chuyện này, tên là Người thứ ba. Thứ thuốc cứu người, khi bị pha loãng, lại thành thứ giết người.
+@ shop : woman 26 happy ; 💊 50 y54 s1.4 ; count 20 1 74 22 "đô / liều" s1.1 +1 ; "1943 -> 1946" 50 y12 s1.0
+Nhưng rồi các nhà máy chạy hết công suất. Một liều thuốc năm 1943 giá hai mươi đô la. Ba năm sau chỉ còn hơn nửa đô, rẻ hơn cả cái hộp đựng nó.
+Nhóm Oxford đã từng được khuyên đăng ký bằng sáng chế để làm giàu. Cấp trên của họ gạt đi: thầy thuốc mà đi giữ bản quyền thuốc cứu người thì coi không được.
+== Kịp cho ngày đổ bộ | epic
+@ paper : bars "Năm 1943=0.4,Tháng 6-1944=2.3" ; "Triệu liều penicillin" 50 y12 s1.0
+Tháng 3 năm 1942, bệnh nhân đầu tiên ở Mỹ được cứu sống, một người phụ nữ sốt hơn bốn mươi độ sau khi sảy thai. Riêng cô đã dùng hết một nửa số penicillin của cả nước Mỹ. Cô sống tới chín mươi tuổi.
+Các hãng thuốc Mỹ chia nhau làm ngày làm đêm. Hai năm sau, tới ngày quân Đồng minh đổ bộ lên Normandy, họ có trong tay hai triệu ba trăm nghìn liều.
+@ hospital : soldier 26 happy ; soldier 42 sit happy ; nurse 62 happy ; 💉 80 y48 s1.2 ; "Từ 18% xuống còn 1%" 50 y12 s1.0 +1
+Trong thế chiến thứ nhất, cứ một trăm người lính bị viêm phổi thì có mười tám người chết. Trong thế chiến thứ hai, chỉ còn một.
+Vết thương nhiễm trùng không còn là án tử nữa. Có những tấm bảng dán ở bệnh viện: nhờ penicillin, anh ấy sẽ được về nhà.
+== Ai được nhớ tên? | calm
+@ hall : man 20 stand c=white ; man 38 stand c=dark ; scientist 56 stand ; 🏅 38 y34 s1.0 ; man 84 stand sad c=white ; "Nobel 1945" 38 y12 s1.0 ; "Heatley" 84 y22 s0.9 +1
+Năm 1945, giải Nobel y học được trao cho Fleming, Florey và Chain. Luật chỉ cho tối đa ba người. Người thứ tư, Heatley, người với cái máy bằng chuông cửa, không có tên.
+Mãi bốn mươi lăm năm sau, trường Oxford trao cho anh, lúc này là một ông cụ, bằng tiến sĩ y khoa danh dự. Trong tám trăm năm của trường, đó là lần đầu tiên bằng ấy được trao cho một người không phải bác sĩ. Người ta nói một câu rất gọn: không có Fleming thì không có Florey. Không có Florey thì không có Heatley. Mà không có Heatley, thì không có penicillin.
+@ stage : man 34 stand c=white ; "Cẩn thận!" 34 y16 s1.1 c=red ; 💊 60 y48 s1.4 ; 🦠 80 y44 s1.4 bob +1 ; "Uống thiếu liều = dạy vi trùng đánh trả" 50 y84 s0.8 +1
+Khi nhận giải, Fleming không khoe. Ông cảnh báo. Ông nói: sẽ có ngày ai cũng mua được penicillin ở tiệm thuốc. Khi đó, người ta sẽ tự uống, uống không đủ liều, và vô tình dạy cho vi trùng cách chống lại thuốc.
+Ông nói điều đó vào năm 1945. Ngày nay, mỗi năm có hơn một triệu người chết vì vi trùng kháng thuốc. Trúng từng chữ một.
+@ room : you 26 sit ; 💊 48 y60 s1.0 ; 🧫 66 y60 s1.0 ; "Uống cho hết đơn thuốc nhé" 50 y12 s1.0 +1
+Không ai đếm nổi chính xác, nhưng người ta ước tính penicillin và những người anh em của nó đã cứu cho tới nay hàng trăm triệu mạng người trên khắp thế giới. Có thể trong đó có ông bà của bạn, có mẹ của bạn, hoặc là chính bạn.
+Vậy nên lần tới, khi bác sĩ dặn uống đủ bảy ngày, thì đừng dừng lại ở ngày thứ ba, chỉ vì đã thấy khỏe. Có một viên cảnh sát ở Oxford, đã từng chỉ thiếu đúng vài ngày như vậy. Nếu ông có thêm vài ngày thuốc, thì có lẽ ông đã được về nhà với vườn hồng của mình.

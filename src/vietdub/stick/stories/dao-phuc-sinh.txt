@@ -1,0 +1,121 @@
+title: Gần 1.000 người khổng lồ trên hòn đảo cô đơn nhất thế giới: đảo Phục Sinh đã giấu gì?
+about: Ai cũng nói họ tự hủy diệt mình. Khoa học mới nhất kể một câu chuyện khác hẳn.
+source: Wikipedia: Easter Island | https://en.wikipedia.org/wiki/Easter_Island
+source: Nature: Easter Island statues walked out of quarry | https://www.nature.com/articles/nature.2012.11613
+source: Scientific American: Easter Island Statues Might Have Been Walked | https://www.scientificamerican.com/article/easter-island-statues-might-have-been-walked-out-of-quarry
+source: ScienceAlert: Moai may have walked into place | https://www.sciencealert.com/rapa-nuis-famous-moai-statues-really-may-have-walked-into-place
+source: Archaeology Magazine: The Statues That Walked | https://archive.archaeology.org/1107/reviews/statues_that_walked_rapanui_easter_island.html
+tags: đảo Phục Sinh, tượng Moai, Rapa Nui, bí ẩn, khảo cổ, Polynesia, chuyện có thật
+short: 25-28 | Tượng đá 80 tấn / biết đi bộ? | Bí mật di chuyển tượng Moai
+short: 51-56 | Còn đúng / 111 người | Chuyện thật ở đảo Phục Sinh
+short: 45-49 | Cuộc thi trứng chim / để làm vua | Môn thể thao nguy hiểm nhất đảo
+== Sáng Chủ nhật Phục Sinh | mystery
+@ sea dawn : %ship 24 y56 s1.6 ; captain 48 point ; 🗿 74 y50 s1.0 ; 🗿 84 y50 s1.0 ; "5 / 4 / 1722" 50 y12 s1.0
+Ngày 5 tháng 4 năm 1722, một thuyền trưởng Hà Lan tên Jacob Roggeveen đi giữa Thái Bình Dương thì thấy một hòn đảo không có trên bản đồ. Hôm đó là lễ Phục Sinh, nên ông đặt luôn tên đảo như vậy.
+Ông nhìn qua ống nhòm, và tưởng mình thấy người khổng lồ. Hàng trăm người khổng lồ, đứng im, quay lưng ra biển.
+@ field : 🗿 20 y52 s2.0 ; 🗿 40 y52 s2.0 ; 🗿 60 y52 s2.0 ; you 84 up shock ; "Gần 1.000 bức tượng" 50 y12 s1.0 +1
+Đó là những bức tượng đá, cao trung bình bốn mét, nặng mười mấy tấn. Có bức nặng hơn tám chục tấn, bằng mười mấy con voi. Trên đảo không có voi, không có trâu, không có sắt, không có bánh xe.
+Chỉ có vài nghìn người, và rất nhiều gà.
+@ sea : 🏝️ 50 y56 s1.0 ; arrow 44 60 10 60 c=red ; arrow 56 60 92 60 c=red ; "2.000 cây số" 22 y48 s0.8 ; "3.500 cây số" 80 y48 s0.8 +1 ; "Chung quanh toàn là nước" 50 y12 s0.9
+Hòn đảo này nhỏ bằng một huyện, và là một trong những nơi xa xôi nhất có người ở. Hàng xóm gần nhất cách hai nghìn cây số, mà bên đó ngày nay cũng chỉ có vài chục người. Muốn tới đất liền thì ba nghìn rưỡi cây số.
+Vậy những người này tới bằng cách nào? Ai làm tượng? Và rồi chuyện gì đã xảy ra?
+== Những người đọc sóng | epic
+@ sea night stars : man 26 point c=brown ; woman 40 sit c=red ; ⛵ 64 y60 s2.0 ; 🐔 84 y64 s0.7 ; "Khoảng năm 1200" 50 y12 s1.0
+Họ là người Polynesia, những nhà đi biển giỏi nhất mọi thời đại. Họ đi trên hai chiếc thuyền gỗ ghép lại, chở theo gà, khoai lang, chuối, mía. Không la bàn, không bản đồ.
+Họ đọc sao. Họ đọc hình dáng của sóng, nằm dài xuống sàn thuyền để cảm nhận nó. Họ nhìn chim: chiều về, chim bay hướng nào thì đất ở hướng đó.
+@ shore clear : king 26 happy c=red ; woman 42 happy ; 🌴 66 y50 s1.8 ; 🌴 80 y50 s1.8 ; "Vua Hotu Matua" 34 y12 s1.0
+Truyền thuyết kể rằng vị vua đầu tiên, Hotu Matua, nằm mơ thấy một hòn đảo, rồi sai bảy người đi tìm trước. Cả gia tộc theo sau, lên bờ ở một bãi cát trắng, bây giờ vẫn là bãi tắm đẹp nhất đảo.
+Lúc đó, đảo đầy cọ, hàng triệu cây. Họ gọi nơi này là Te Pito o te Henua: cái rốn của trái đất.
+@ sea dawn : 🍠 28 y50 s1.6 ; arrow 74 50 42 50 c=red ; "Nam Mỹ" 84 y50 s0.9 ; "Củ khoai biết đi biển" 50 y12 s0.9 +1
+Có một chuyện lạ: khoai lang vốn chỉ có ở Nam Mỹ. Vậy mà họ có, mà còn gọi bằng cái tên gần giống tên của người da đỏ trên núi Andes. Nghĩa là có người đã qua lại, trước Colombo mấy trăm năm.
+Năm 2024, các nhà khoa học đọc gien của mười lăm người Rapa Nui ngày xưa, và tìm thấy khoảng một phần mười đến từ châu Mỹ. Củ khoai đã nói thật.
+== Khuôn mặt của ông bà | calm
+@ mountain : man 24 dig c=brown ; man 40 dig c=red ; 🗿 66 y56 s2.4 r60 ; "Xưởng tượng Rano Raraku" 50 y12 s0.9
+Gần như tất cả các bức tượng đều được đẽo từ một ngọn núi lửa duy nhất, Rano Raraku. Đá ở đó là tro núi lửa nén lại, khá mềm. Mỗi đội vài người, dùng rìu đá cứng, đẽo thẳng vào vách núi.
+Một bức mất khoảng một năm. Tới giờ, gần bốn trăm bức vẫn còn nằm ở đó, đang đẽo dở. Có bức cao hai mươi mốt mét, bằng căn nhà bảy tầng, chưa bao giờ đứng dậy được.
+@ village : 🗿 28 y50 s2.0 ; 🗿 46 y50 s2.0 ; kid 66 up ; woman 80 stand happy ; "Đứng nhìn về phía làng" 50 y12 s1.0 +1
+Tượng không phải là thần. Đó là ông bà. Mỗi khi một thủ lĩnh mất, con cháu làm một bức để giữ lại linh hồn của ông. Vì vậy, tượng không nhìn ra biển. Chúng quay lưng lại với đại dương, nhìn vào làng, canh cho con cháu ngủ.
+Khi đã đặt xong, người ta mới gắn mắt cho tượng: tròng trắng bằng san hô, con ngươi bằng đá đỏ. Lúc đó, ông bà mới thức dậy.
+@ field : 🗿 34 y42 s1.8 ; line 20 62 48 62 s4 c=brown ; "Nửa trên" 66 y40 s0.9 ; "Nửa dưới, chôn trong đất" 72 y74 s0.8 +1 ; "Không chỉ có cái đầu" 50 y12 s0.9
+Nhiều người tưởng chúng chỉ có cái đầu. Không phải. Đất cát trôi xuống qua mấy trăm năm, chôn tượng tới cổ. Đào xuống thì có đủ vai, tay, bụng, và cả hình xăm sau lưng.
+Có bức còn đội mũ đá đỏ, nặng cả chục tấn. Nhiều người nghĩ đó không phải mũ, mà là búi tóc.
+== Một ngày làm tượng | happy
+@ mountain clear : man 22 fight c=red ; man 36 fight c=brown ; woman 56 hold c=red hold=🍠 ; woman 70 hold c=brown hold=🐟 ; "Thợ đẽo được trả bằng cá, khoai, gà" 50 y12 s0.7 +1
+Thử hình dung một ngày ở xưởng tượng. Sáng sớm, tiếng gõ đá vang khắp sườn núi, lách cách, lách cách. Thợ đẽo là nghề được kính trọng nhất đảo, cha truyền con nối. Họ không phải ra đồng. Người khác nuôi họ bằng cá, khoai, gà nướng.
+Họ tạt nước lên đá cho mềm, rồi gõ từng nhát. Phần mặt làm trước, lưng thì để dính vào núi, như một con tàu còn nằm trên giá. Cuối cùng mới cắt rời cái sống lưng, và từ từ thả bức tượng trượt xuống dốc bằng dây.
+@ mountain dusk : 🗿 50 y56 s1.8 r-20 ; man 22 sad c=red ; man 80 shrug c=brown ; "Lỡ gãy thì sao?" 50 y12 s1.0 ; "Thì làm lại." 74 y30 s0.9 +1
+Nhiều bức bị gãy giữa chừng, hoặc gặp phải cục đá cứng bên trong. Vậy là bỏ, một năm công sức. Họ không đục đẽo cố cho xong. Có lẽ một ông bà bị nứt thì không còn linh thiêng nữa.
+Khắp sườn núi bây giờ vẫn còn những khuôn mặt làm dở, ngước nhìn trời. Người đi giữa chúng thường tự nhiên nói nhỏ lại, dù không ai yêu cầu.
+@ shore night : woman 26 hold c=red hold=💧 ; 🗿 58 y50 s2.0 ; 🗿 78 y50 s2.0 ; "Tượng chỉ chỗ có nước ngọt?" 50 y12 s0.9 +1
+Còn một câu hỏi nữa: vì sao đặt tượng ở đúng những chỗ đó? Trên đảo không có một con sông nào. Năm 2019, các nhà nghiên cứu đối chiếu bản đồ, và thấy điều lạ: hầu hết bệ tượng nằm ngay cạnh những mạch nước ngọt chảy ra ở mép biển.
+Vậy là ông bà không chỉ canh con cháu ngủ. Có thể ông bà còn đứng đó, canh luôn cả giếng nước của làng.
+== Tượng biết đi | mystery
+@ field : 🗿 50 y50 s2.4 ; ❓ 24 y44 s1.4 ; ❓ 76 y44 s1.4 ; "18 cây số, đường núi" 50 y12 s1.0
+Câu hỏi lớn nhất: làm sao đưa một khối đá mười mấy tấn đi xa tới mười tám cây số? Có người nói dùng con lăn bằng thân cây. Có người nói xe trượt. Có người thì nói: người ngoài hành tinh.
+Hỏi người trên đảo, thì họ luôn trả lời một câu y hệt, từ đời này sang đời khác: các ông ấy tự đi bộ. Khách nghe xong thì cười.
+@ field clear : man 14 pull c=red ; 🗿 48 y50 s2.2 r8 spin ; man 84 pull L c=blue ; line 20 50 42 40 s2 ; line 78 50 54 40 s2 ; "Lắc trái, lắc phải" 50 y12 s1.0 +1
+Năm 2012, hai nhà khảo cổ Terry Hunt và Carl Lipo thử tin họ. Họ làm một bức tượng giống hệt, nặng bốn tấn rưỡi, cột ba sợi dây. Mười tám người. Kéo bên trái, kéo bên phải, bên sau ghìm lại.
+Và bức tượng bước đi. Lắc lư, lắc lư, như người ta xê dịch cái tủ lạnh. Trong chưa tới một giờ, nó đi được một trăm mét.
+@ paper : 🗿 30 y50 s2.0 r8 ; 🗿 70 y50 s2.0 ; "Dọc đường: chúi" 30 y84 s0.7 ; "Đã đặt: thẳng" 72 y84 s0.7 +1 ; "Đáy cong, để lắc cho dễ" 50 y12 s0.9
+Nhìn lại những bức tượng bị bỏ dọc đường, người ta thấy chúng khác hẳn: bụng to, đáy cong, hơi chúi tới trước. Đó là dáng để đi. Tới nơi, họ mới đẽo lại cho đứng thẳng.
+Vẫn có nhà khoa học không đồng ý, và họ còn cãi nhau. Nhưng nhiều khi, câu trả lời đã nằm sẵn trong lời của người bản xứ, chỉ là không ai chịu nghe.
+== Câu chuyện ai cũng tin | sad
+@ field grey : 🪵 26 y66 s1.2 ; 🪵 42 y66 s1.2 ; man 62 fight ; man 78 fight L c=red ; "Chặt cây cuối cùng?" 50 y12 s1.0
+Suốt nhiều năm, sách vở kể như thế này. Người trên đảo mê làm tượng quá, chặt hết cây để làm con lăn. Hết cây thì hết thuyền, hết cá, đất trôi đi. Rồi họ đánh nhau, ăn thịt nhau, từ hơn mười nghìn người còn vài nghìn.
+Bài học rất gọn: hãy nhìn họ mà lo cho trái đất. Câu chuyện hay tới mức ai cũng muốn nó là thật.
+@ forest : 🐀 26 y64 s1.2 ; 🐀 42 y66 s1.0 ; 🐀 56 y64 s1.2 ; 🥥 74 y62 s1.0 ; "Thủ phạm nhỏ xíu" 50 y12 s1.0 +1
+Nhưng khi người ta đào lên những hạt cọ cổ, thì gần như hạt nào cũng có dấu răng. Răng chuột. Chuột theo thuyền tới, không có con gì ăn thịt chúng, nên sinh ra hàng triệu con, ăn hết hạt giống.
+Con người cũng có đốt rừng để trồng khoai. Rừng mất, đúng. Nhưng mất từ từ, qua mấy trăm năm. Không có ai đứng đó chặt cái cây cuối cùng cả.
+@ field clear : woman 24 dig c=red ; man 40 dig ; 🪨 58 y68 s0.8 ; 🪨 68 y68 s0.8 ; 🍠 82 y64 s1.0 ; "Trồng khoai trong đá" 50 y12 s1.0 +1
+Hết rừng, gió biển thổi khô đất. Họ bèn rải đá lên khắp ruộng. Hàng tỉ hòn đá, vác bằng tay. Đá chắn gió, giữ ẩm, ban đêm nhả hơi ấm, từ từ cho đất thêm chất khoáng.
+Họ xây tường tròn bằng đá để che cho cây chuối. Đó không phải là một dân tộc đang tự sát. Đó là những người nông dân thông minh.
+@ lab : scientist 24 point happy ; 🧬 46 y48 s1.4 ; 🙂 66 y56 s1.0 +1 ; 📈 82 y52 s1.4 +1 ; "ADN: không hề sụp đổ" 50 y12 s0.9
+Và năm 2024, gien của những người Rapa Nui ngày xưa kể nốt phần còn lại. Nếu dân số từng tụt mạnh, thì trong gien sẽ có dấu vết. Người ta tìm, và không thấy. Dân số nhỏ, tăng đều đều, cho tới khi người châu Âu tới.
+Có lẽ trên đảo chưa bao giờ có hơn vài nghìn người. Khi ông Roggeveen gặp họ, họ khỏe mạnh, răng trắng, và rất vui tính. Họ lấy trộm nón của thủy thủ, cười ầm lên.
+== Những vị khách | tense
+@ shore : %ship 78 y54 s1.6 ; captain 54 shock ; soldier 40 shock ; man 18 fall c=brown ; "Ngày đầu tiên đã có tiếng súng" 50 y12 s0.8 c=red +1
+Lần gặp đầu tiên ấy, năm 1722, đã kết thúc rất tệ. Hơn trăm người Hà Lan lên bờ. Dân đảo vây quanh, tò mò, sờ áo, sờ súng. Có người lính hoảng sợ, bóp cò. Khoảng mười mấy người dân ngã xuống, trong đó có người đã bơi ra tàu làm quen hôm trước.
+Vậy mà dân đảo vẫn mang gà, mang chuối ra tặng, để xin hòa. Ông Roggeveen ở lại có một ngày, rồi đi luôn.
+@ shore clear : captain 26 think ; man 46 happy c=red hold=🍠 ; man 60 smug c=brown hat=top ; "Bán bao khoai, dưới toàn là đá" 50 y12 s0.8 +1
+Năm mươi mấy năm sau, thuyền trưởng Cook ghé qua, đói và bệnh. Ông đổi được mấy giỏ khoai. Mở ra, bên trên là khoai, bên dưới là đá. Ông tức, nhưng cũng phải cười.
+Trong đoàn có một người Tahiti đi theo. Anh nghe người trên đảo nói, và nhận ra: ủa, mình hiểu. Hai dân tộc cách nhau bốn nghìn cây số biển, mấy trăm năm chưa gặp, mà vẫn đếm từ một tới mười y như nhau.
+@ field grey : 🗿 30 y64 s1.6 r90 ; 🗿 58 y64 s1.6 r90 ; elder 84 sad c=brown ; "Cook, 1774: tượng bắt đầu ngã" 50 y12 s0.8 +1
+Cook cũng để ý thấy một điều buồn. Nhiều bức tượng đã nằm úp mặt xuống đất, chung quanh có xương người. Không ai còn chăm sóc nữa. Các bộ tộc giận nhau thì xô ngã ông bà của nhau.
+Tới giữa thế kỷ mười chín, trên bờ biển không còn bức nào đứng. Có lẽ khi những con tàu lạ cứ tới, mang theo súng, bệnh tật và hàng hóa, thì người ta bắt đầu hỏi: ông bà mình có còn che chở được cho mình nữa không?
+== Người chim | epic
+@ mountain clear : man 24 stand c=red ; man 38 stand c=blue ; man 52 stand c=green ; 🥚 78 y46 s1.4 ; "Mỗi năm một cuộc thi" 50 y12 s1.0
+Sau này, họ bớt làm tượng, và có một phong tục mới. Mỗi mùa xuân, mỗi bộ tộc cử một chàng trai khỏe nhất tới mép núi lửa Orongo. Phía dưới là vách đá dựng đứng ba trăm mét. Ngoài khơi là một hòn đảo nhỏ, nơi chim nhạn biển về đẻ trứng.
+Luật chơi đơn giản: ai mang về được quả trứng đầu tiên thì thắng.
+@ sea : man 26 swim c=red ; man 44 swim c=blue ; 🦈 66 y68 s1.6 ; 🏝️ 86 y56 s1.0 ; "Leo xuống, bơi, chờ, bơi về" 50 y12 s0.9 +1
+Họ leo xuống vách đá, ôm bó sậy bơi hơn một cây số giữa cá mập. Rồi ngồi trong hang, đợi, có khi mấy tuần. Người đầu tiên tìm được trứng thì hét lên: cạo đầu đi, thủ lĩnh ơi!
+Rồi buộc quả trứng lên trán, bơi về, leo lên lại. Không được làm vỡ.
+@ village clear : king 28 happy c=red ; 🥚 44 y48 s1.0 ; man 62 bow ; woman 78 dance happy ; "Tangata Manu: Người Chim" 50 y12 s0.9 +1
+Thủ lĩnh của người thắng được gọi là Người Chim, được coi là linh thiêng suốt một năm. Người đó phải cạo đầu, ở một mình, để móng tay mọc dài.Còn chàng trai đã liều mạng đi lấy trứng thì về nhà ngủ bù.
+Thay vì đánh nhau để giành quyền, họ thi lấy trứng. Nghĩ kỹ thì, cũng văn minh đó chứ.
+== Chuyện thật sự đã xảy ra | sad
+@ shore grey : %ship 74 y54 s1.8 ; man 22 pull sad c=brown ; man 34 walk sad c=brown ; rich 50 point angry c=black ; "1862: tàu bắt nô lệ" 50 y12 s1.0
+Vậy cái gì đã làm hòn đảo gần như tắt thở? Tháng 12 năm 1862, tàu từ Peru tới. Họ rải quà xuống đất, đợi người dân cúi xuống nhặt, rồi trói lại. Khoảng một nghìn rưỡi người bị bắt đi, làm việc trong các đồn điền.
+Trong đó có nhà vua, con trai vua, và hầu hết những người biết đọc chữ của đảo.
+@ harbor grey : man 24 sick c=brown ; man 38 sick c=brown ; 🦠 60 y40 s1.2 ; 🦠 76 y46 s1.0 ; "15 người về, mang theo đậu mùa" 50 y12 s0.8 +1
+Cả thế giới phản đối, Peru phải trả người về. Nhưng tới lúc đó phần lớn đã chết. Trên đường về, đậu mùa lan khắp tàu. Chỉ còn khoảng mười lăm người bước xuống được bến, và mang theo căn bệnh cho những người còn lại.
+Năm 1877, người ta đếm lại dân số cả hòn đảo. Một trăm mười một người.
+@ cave : 📜 46 y48 s1.6 ; elder 24 sad ; ❓ 72 y44 s1.4 +1 ; "Rongorongo" 50 y12 s1.1
+Họ có một thứ chữ riêng, tên là Rongorongo, khắc trên gỗ, hình chim, cá, người, cây. Có thể họ đã tự nghĩ ra nó từ đầu.
+Những người đọc được nó, đã nằm lại ở Peru. Ngày nay chỉ còn hơn hai chục tấm gỗ, nằm trong các bảo tàng xa lắc. Không ai trên đời này đọc được.
+@ field grey : 🐑 30 y62 s1.2 ; 🐑 46 y62 s1.2 ; 🐑 62 y62 s1.2 ; man 86 sad c=brown ; line 74 40 74 84 s4 c=grey ; "Cả đảo thành trại cừu" 50 y12 s1.0 +1
+Chưa hết. Suốt nửa thế kỷ sau, đảo được cho một công ty thuê để nuôi cừu. Bảy chục nghìn con. Còn chủ của hòn đảo thì bị nhốt trong một ngôi làng, có tường bao quanh, muốn ra ngoài thì phải xin phép.
+Mãi tới năm 1966, họ mới được công nhận là công dân, được đi bầu cử. Ông bà của nhiều người trên đảo bây giờ vẫn còn nhớ bức tường đó.
+== Người phụ nữ đi hỏi chuyện | calm
+@ village : woman 26 write c=white hat=straw ; elder 50 sit c=brown ; elder 68 sit c=red ; 📓 38 y50 s0.8 ; "Katherine Routledge, 1914" 50 y12 s0.9 +1
+May là có người đã đi hỏi. Năm 1914, một phụ nữ Anh tên Katherine Routledge đi thuyền buồm tới đảo, ở lại hơn một năm. Trong khi người khác đo tượng, thì bà ngồi với các cụ già cuối cùng còn nhớ chuyện cũ, trong đó có người từng coi cuộc thi Người Chim.
+Có cụ đang bệnh nặng, bà vẫn tới ngồi bên giường, ghi từng lời. Vài tuần sau thì cụ mất. Phần lớn những gì chúng ta biết hôm nay về các thị tộc, về nghi lễ, về tên của từng bức tượng, là nhờ những cuốn sổ tay đó. Đôi khi, cứu một nền văn hóa chỉ cần một người chịu ngồi xuống và lắng nghe, trước khi người cuối cùng còn nhớ chuyện cũ ra đi mất.
+== Ông bà vẫn đứng đó | calm
+@ field dusk : 🗿 20 y50 s1.8 ; 🗿 36 y50 s1.8 ; 🗿 52 y50 s1.8 ; 🗿 68 y50 s1.8 ; kid 86 happy c=red ; "Dựng ông bà dậy" 50 y12 s1.0 +1
+Tượng ngày xưa bị ngã hết, vì chiến tranh, vì động đất, vì sóng thần. Từ những năm 1950, người ta dựng chúng lên lại, từng bức một. Ở Tongariki, mười lăm ông bà đứng thành một hàng, đón mặt trời mọc.
+Bây giờ đảo có mấy nghìn người Rapa Nui. Trẻ con học tiếng của mình trong trường. Mỗi tháng hai, họ vẽ mình, nhảy múa, trượt xuống núi trên thân cây chuối.
+@ city grey : 🗿 30 y50 s2.0 ; woman 56 sad c=red ; "Người bạn bị lấy cắp" 50 y12 s1.0 +1
+Có một bức tượng rất đẹp, tên là Hoa Hakananai'a, đang ở bảo tàng Anh, từ năm 1868. Năm 2018, một đoàn người Rapa Nui bay sang Luân Đôn, xin đưa ông về. Họ đặt tay lên đá và khóc.
+Một người nói: các vị giữ linh hồn của chúng tôi. Với các vị, đây là hiện vật. Với chúng tôi, đó là ông nội. Tới giờ, ông vẫn chưa được về nhà.
+@ field night stars : 🗿 34 y50 s2.4 ; you 66 sit think ; "Hỏi người ở đó trước" 50 y12 s1.0 +1
+Suốt ba trăm năm, người ta tới hòn đảo này và hỏi: sao họ tự hủy diệt mình? Hóa ra họ không tự hủy diệt. Họ còn ở đó. Họ đã sống sót qua mọi thứ mà phần còn lại của thế giới mang tới.
+Và khi có ai hỏi tượng làm sao tới được đây, thì họ vẫn mỉm cười, trả lời như ông bà đã dạy: các ông ấy tự đi bộ thôi mà.

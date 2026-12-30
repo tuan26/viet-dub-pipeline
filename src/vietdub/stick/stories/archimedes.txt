@@ -1,0 +1,119 @@
+title: Một ông già 75 tuổi chặn cả hải quân La Mã suốt 2 năm: chuyện của Archimedes
+about: Móng vuốt nhấc bổng tàu chiến, vụ án vương miện vàng, và cuốn sách bị cạo mất 700 năm.
+source: Britannica: Archimedes | https://www.britannica.com/biography/Archimedes
+source: NYU: The Siege of Syracuse | https://math.nyu.edu/Archimedes/Siege/Summary.html
+source: Warfare History Network: The Siege of Syracuse | https://warfarehistorynetwork.com/article/the-siege-of-syracuse/
+source: Wikipedia: Archimedes Palimpsest | https://en.wikipedia.org/wiki/Archimedes_Palimpsest
+tags: Archimedes, Syracuse, La Mã, Hy Lạp cổ đại, Eureka, toán học, lịch sử khoa học
+short: 1-6 | Móng vuốt nhấc bổng / tàu chiến La Mã | Vũ khí của một ông già 75 tuổi
+short: 25-30 | Tắm một cái / phá được vụ án | Vương miện của nhà vua có bị gian không?
+short: 59-62 | Cuốn sách bị cạo / 700 năm sau hiện chữ | Bí mật dưới những lời cầu nguyện
+== Bàn tay từ trên trời | epic
+@ sea clear : %ship 26 y56 s1.4 ; %ship 50 y56 s1.4 ; %ship 74 y56 s1.4 ; roman 88 smug c=red ; "Syracuse, 213 TCN" 46 y12 s1.0
+Mùa xuân năm 213 trước Công nguyên. Sáu mươi chiến thuyền La Mã tiến vào hải cảng Syracuse, trên đảo Sicily. Đội quân mạnh nhất thế giới. Tướng Marcellus nói: năm ngày là xong.
+Trên tường thành, có một ông già bảy mươi mấy tuổi đứng nhìn xuống. Ông không cầm kiếm.
+@ sea storm shake : line 14 20 60 14 s6 c=brown ; line 60 14 60 36 s3 c=dark ; %ship 60 y48 s1.6 r50 ; roman 34 fall shock y78 c=red ; roman 82 fall shock y78 c=red ; "Móng vuốt" 26 y88 s1.1 +1
+Từ sau bức tường, những cánh tay gỗ khổng lồ vươn ra. Ở đầu là một cái móc sắt. Nó chụp lấy mũi tàu, nhấc bổng cả chiếc thuyền lên khỏi mặt nước, lắc qua lắc lại cho lính rơi xuống như trái cây, rồi thả ra.
+Tàu đập xuống, chìm. Quân La Mã chưa từng nhìn thấy thứ gì như vậy.
+@ sea : roman 26 run scared c=red ; roman 40 run scared c=red ; line 60 20 60 50 s3 c=brown ; "Một khúc dây thò ra" 60 y12 s0.9 ; "Chạy!!!" 28 y30 s1.2 c=red +1
+Về sau, người ta kể lại, lính La Mã sợ tới mức chỉ cần thấy một sợi dây hay một khúc gỗ thò ra khỏi tường thành, là họ hét lên: ông ta lại sắp làm gì nữa rồi! Và quay đầu chạy.
+Marcellus vừa tức vừa buồn cười. Ông nói: ta đang đánh nhau với một nhà toán học, và hắn lấy tàu của ta để múc nước biển.
+@ paper : elder 30 stand c=white ; "Archimedes" 60 y30 s1.4 c=red ; "Không phải tướng, không phải lính" 64 y72 s0.7 +1
+Nhà toán học đó tên là Archimedes. Bạn từng gặp ông trong sách vật lý lớp tám. Nhưng sách không kể rằng ông là một trong những bộ óc lạ lùng nhất từng sống.
+Và câu chuyện của ông có một cái vương miện, một cái bồn tắm, một tên lính vô danh, và một cuốn sách bị cạo mất chữ suốt bảy trăm năm.
+== Cậu bé vẽ lên cát | calm
+@ shore clear : kid 26 kneel happy c=white ; circle 52 y78 s0.8 c=brown ; line 66 82 80 70 s2 c=brown ; line 66 82 82 82 s2 c=brown ; line 80 70 82 82 s2 c=brown ; "Vẽ lên cát, lên tro, lên... bụng" 50 y12 s0.8 +1
+Archimedes sinh khoảng năm 287 trước Công nguyên, con của một nhà thiên văn. Hồi đó giấy đắt lắm, nên ông vẽ ở bất cứ chỗ nào vẽ được: trên cát, trên tro bếp. Người ta kể rằng khi bị lôi đi tắm và xoa dầu ô liu, ông lấy ngón tay vẽ hình tròn lên bụng mình.
+Ông quên ăn, quên tắm. Người hầu phải dắt ông đi như dắt một đứa trẻ.
+@ hall : elder 26 point c=white ; circle 56 y46 s1.8 c=dark ; line 38 46 74 46 s2 c=red ; "3,1408 < π < 3,1429" 56 y12 s1.0 +1
+Ông muốn biết một vòng tròn dài gấp mấy lần đường kính của nó. Ông vẽ một hình sáu cạnh bên trong, một hình sáu cạnh bên ngoài. Rồi mười hai cạnh. Hai mươi bốn. Bốn mươi tám. Chín mươi sáu cạnh.
+Tính tay, không có số không, không có dấu phẩy, không có máy tính. Kết quả đúng tới hai chữ số thập phân. Suốt mấy trăm năm sau, không ai làm tốt hơn.
+@ harbor : elder 24 pull happy c=white ; line 34 58 62 62 s2 c=brown ; %ship 78 y56 s2.0 ; king 48 shock ; "Một tay kéo cả con tàu" 46 y12 s1.0 +1
+Nhà vua Hieron là bạn của ông, có thể còn là họ hàng. Có lần Archimedes nói: cho tôi một điểm tựa, tôi sẽ nhấc bổng cả trái đất. Nhà vua cười: vậy thử kéo giùm ta chiếc tàu kia coi.
+Tàu chở đầy hàng, đầy khách, nằm trên bãi. Ông già ngồi xa xa, tay cầm đầu một sợi dây chạy qua một hệ ròng rọc, thong thả kéo. Con tàu trượt đi êm ru. Nhà vua ra lệnh: từ nay, Archimedes nói gì cũng phải tin.
+== Đếm cát của cả vũ trụ | mystery
+@ shore stars : elder 26 think c=white ; "Có bao nhiêu hạt cát?" 50 y12 s1.0 ; "Vô số?" 70 y34 s1.0 ; "Không. Đếm được." 70 y50 s0.9 c=red +1
+Thời đó, khi thứ gì nhiều quá, người ta nói: nhiều như cát, không đếm nổi. Archimedes nghe mà khó chịu. Ông viết hẳn một cuốn sách cho nhà vua, tên là Người đếm cát.
+Ông nói: thưa ngài, đừng nói là đếm hết cát trên bãi biển này. Tôi sẽ đếm xem phải bao nhiêu hạt cát mới lấp đầy cả vũ trụ.
+@ paper : "1" 14 y44 s1.4 ; "000000000000000000000" 56 y44 s1.0 ; "...63 số 0" 74 y64 s1.0 c=red +1 ; "Đáp án" 50 y12 s1.0
+Chỉ có một vấn đề. Người Hy Lạp viết số bằng chữ cái, và chữ số lớn nhất họ có tên là mười nghìn. Vậy nên ông phải tự nghĩ ra cả một cách đếm mới, tầng này chồng lên tầng kia.
+Kết quả của ông, viết theo kiểu bây giờ, là số một với sáu mươi ba số không. Trong sách, ông còn tính theo giả thuyết trái đất quay quanh mặt trời. Đó là hơn một nghìn bảy trăm năm trước Copernicus.
+== Trò đùa của thiên tài | happy
+@ room : elder 26 write smug c=white ; ✉️ 50 y50 s1.2 ; man 76 angry c=blue ; "Vài câu trong này là... sai" 50 y12 s0.8 +1
+Ông hay gửi những kết quả mới của mình cho các nhà toán học ở Alexandria bên Ai Cập. Ông nhận ra rằng có mấy người trong số đó cứ nói: à, cái này tôi cũng tìm ra rồi.
+Vậy là lần sau, ông cố ý gài vào vài điều sai bét. Rồi ông viết thư: những ai khoe rằng đã tự chứng minh được hết, thì vừa nhận là mình chứng minh được chuyện không thể có. Hai nghìn hai trăm năm trước, mà đã biết gài bẫy kẻ chép bài.
+@ field : 🐄 24 y60 s1.4 ; 🐄 42 y62 s1.2 ; 🐂 60 y60 s1.4 ; 🐂 78 y62 s1.2 ; "Bài toán đàn bò" 50 y12 s1.0 ; "Đáp số: 206.545 chữ số" 50 y84 s0.9 c=red +1
+Có một bài toán về đàn bò của thần mặt trời được cho là của ông, gửi tặng các đồng nghiệp. Đọc qua thì tưởng của học sinh lớp năm: bao nhiêu con trắng, con đen, con đốm.
+Mãi tới năm 1965, có máy tính, người ta mới viết ra được đáp số đầy đủ. Nó dài hơn hai trăm nghìn chữ số. Nếu có đàn bò như vậy thật, thì cả vũ trụ cũng không đủ chỗ cho chúng đứng.
+@ field clear : line 26 78 66 50 s8 c=brown ; elder 74 push L c=white ; 💧 24 y82 s0.8 ; 💧 64 y44 s0.8 +1 ; "Đinh ốc bơm nước" 46 y12 s1.0
+Nhưng ông không chỉ chơi với những con số. Người ta gọi tên ông cho một cái máy rất đơn giản: một cái đinh ốc to, đặt nghiêng trong cái ống. Quay nó, nước sẽ leo ngược lên dốc.
+Nông dân Ai Cập dùng nó tưới ruộng suốt hai nghìn năm. Ngày nay, nhà máy xử lý nước thải vẫn dùng. Cái máy hút lúa, và cái máy xay thịt trong bếp của bạn, bên trong cũng có một cái đinh ốc như thế.
+== Vụ án cái vương miện | happy
+@ hall : king 24 think hold=👑 ; merchant 50 smug ; ❓ 74 y40 s1.4 ; "Vàng thật, hay pha bạc?" 46 y12 s1.0
+Nhà vua đưa một khối vàng cho thợ, đặt làm cái vương miện. Làm xong, cân đúng y như cũ. Nhưng có người xì xầm: hắn đã ăn bớt vàng, và trộn bạc vào cho đủ ký.
+Nhà vua hỏi Archimedes: ngươi kiểm tra cho ta, nhưng không được làm trầy cái vương miện.
+@ room : elder 34 sit happy c=white ; 🛁 38 y62 s2.0 ; 💦 66 y50 s1.0 +1 ; "Khoan đã..." 60 y12 s1.1 +1
+Ông nghĩ mãi không ra. Rồi một hôm ông đi tắm. Bồn đầy nước. Ông bước vào, nước tràn ra ngoài. Ông ngồi xuống thêm một chút, nước tràn thêm một chút.
+Ai cũng từng thấy chuyện đó. Cả tỉ người, cả triệu năm. Nhưng chỉ có ông là đứng bật dậy.
+@ street : elder 34 run laugh c=white ; woman 66 shock c=pink ; man 82 shock c=blue ; "EUREKA!" 34 y12 s1.6 c=red
+Bạc nhẹ hơn vàng, nên cùng một ký thì bạc to hơn, và sẽ đẩy ra nhiều nước hơn. Ông mừng tới mức chạy thẳng ra đường, quên cả mặc đồ, vừa chạy vừa hét: Eureka! Tôi tìm ra rồi!
+Người thợ kim hoàn thì chắc là không vui bằng.
+@ lab : ⚖️ 36 y46 s2.0 ; 👑 66 y44 s1.0 ; 💧 66 y62 s1.2 ; "Có lẽ ông đã làm khéo hơn" 50 y12 s0.9 +1
+Thật ra chuyện chạy ngoài đường được một người khác ghi lại hai trăm năm sau, nên có thể đã được thêm mắm thêm muối. Nhiều nhà khoa học còn chỉ ra: lượng nước tràn ra khác nhau quá ít, khó mà đo được.
+Có lẽ ông đã làm khéo hơn: treo vương miện và khối vàng lên hai đầu cân, rồi nhúng cả hai xuống nước. Bên nào gian thì bên đó nổi lên. Đó chính là lực đẩy Archimedes trong sách của bạn.
+@ sea : %titanic 50 y56 s2.2 ; "Vì sao sắt mà nổi?" 50 y12 s1.0 ; arrow 50 86 50 72 c=blue +1
+Và nhờ nó mà ta hiểu vì sao một cục đinh thì chìm, còn một chiếc tàu sắt năm chục nghìn tấn thì nổi. Tàu rỗng, nên nó đẩy đi được nhiều nước. Nước bị đẩy đi thì đẩy ngược trở lại.
+Tàu ngầm, khinh khí cầu, áo phao của con bạn, tất cả đều dựa vào một buổi tắm cách đây hai nghìn hai trăm năm.
+== Một người bạn ở xa | sad
+@ room : elder 28 write c=white ; ✉️ 50 y48 s1.0 ; "Gửi Conon..." 50 y12 s1.0 ; "đã mất" 70 y30 s1.0 +1
+Ông không có nhiều người để nói chuyện. Người hiểu ông nhất là Conon, sống ở Ai Cập. Hai người gửi cho nhau những bài toán, như người ta gửi bánh trái. Rồi một ngày, ông nhận tin Conon qua đời.
+Trong lá thư gửi cho học trò của bạn, ông viết: tôi buồn, vì mất một người bạn, và một nhà toán học tuyệt vời. Rồi ông gửi kèm luôn những phát minh mới nhất của mình. Vì đã quen tay gửi tới đó mất rồi.
+== Cỗ máy chiến tranh | tense
+@ castle clear : elder 24 point c=white ; man 44 push c=brown ; 🪨 58 y60 s1.2 ; 🏹 74 y50 s1.4 ; "Xa: đá lớn. Gần: tên nhỏ" 50 y12 s0.9 +1
+Archimedes không thích chiến tranh. Ông coi máy móc chỉ là trò chơi của hình học. Nhưng vua Hieron đã nhờ ông chuẩn bị sẵn, từ hồi còn hòa bình. Rồi nhà vua mất, cháu của ông theo phe Carthage, chống lại La Mã. Và người La Mã tới.
+Máy bắn đá của ông có đủ cỡ. Tàu ở xa thì ăn đá nặng mấy trăm ký. Chạy lại gần thì gặp máy nhỏ hơn. Tới sát chân tường thì những lỗ nhỏ mở ra, và tên bay ra như ong vỡ tổ.
+@ sea night : %ship 40 y56 s1.4 ; %ship 60 y56 s1.4 ; line 50 30 50 58 s4 c=brown ; "Ban đêm, đi sát vào tường?" 50 y12 s0.9 ; 🪨 50 y26 s1.0 drop +1
+Marcellus nghĩ: vậy thì ta đi ban đêm, áp sát vào chân tường, máy bắn đá sẽ bắn qua đầu. Ông ghép tám chiếc thuyền lại, trên đó dựng một cái thang khổng lồ, trông như cây đàn hạc.
+Chưa kịp dựng thang, thì những tảng đá nặng mấy trăm ký rơi thẳng xuống từ trên đầu. Ông già đã nghĩ tới chuyện đó trước rồi.
+@ sea hot : elder 20 point c=white ; circle 34 y40 s0.9 c=gold ; line 40 40 70 56 s5 c=gold +1 ; %ship 78 y56 s1.4 ; 🔥 78 y44 s1.0 +1 ; "Gương đốt tàu?" 50 y12 s1.0
+Còn chuyện ông dùng gương hội tụ ánh nắng, đốt cháy tàu từ xa? Rất nổi tiếng. Nhưng những người viết sử gần thời đó nhất không ai nhắc một chữ. Nó xuất hiện mấy trăm năm sau.
+Có người thử lại. Năm 2005, sinh viên trường MIT xếp một trăm hai mươi bảy tấm gương, đốt được một chiếc tàu gỗ giả, nhưng nó phải đứng yên và trời phải thật trong. Chương trình truyền hình thì thử, và kết luận: chuyện bịa. Dùng tên lửa thì nhanh hơn nhiều.
+@ camp dusk : roman 26 sit sad c=red ; roman 42 sit sad c=red ; roman 70 think c=purple ; "Thôi, vây cho đói vậy" 50 y12 s1.0 +1
+Cuối cùng, La Mã bỏ cuộc. Không đánh nữa. Họ bao vây, và chờ. Năm ngày biến thành tám tháng, rồi thành hai năm. Một ông già đã giữ chân mấy chục nghìn quân.
+Nhà sử học Polybius viết: đôi khi, trí óc của một người còn mạnh hơn rất nhiều bàn tay.
+== Hai năm bên trong bức tường | sad
+@ castle grey : woman 24 sad c=pink ; kid 36 sad ; elder 56 think c=white ; man 74 sit sad c=brown ; "Bên trong thành phố" 50 y12 s1.0
+Trong lúc bên ngoài sợ ông, thì bên trong thành phố, người ta nhìn ông với đôi mắt khác. Bánh mì ít dần. Mùa thu, một trận dịch tràn qua, quân Carthage tới cứu thì chết gần hết trong đầm lầy.
+Ông già ấy có thể giữ chân kẻ thù. Nhưng ông không làm ra được bánh mì.
+@ room night : elder 30 sit write c=white ; 🕯️ 48 y60 s0.7 ; ⚪ 72 y46 s1.6 ; "Quả cầu có cả bầu trời" 50 y12 s0.9 +1
+Ban đêm, ông vẫn làm việc. Ông có một cỗ máy bằng đồng hình quả cầu: xoay tay cầm, thì mặt trời, mặt trăng, năm hành tinh cùng chạy, đúng như trên trời. Suốt một thời gian dài, người ta tưởng chuyện này chỉ là lời đồn.
+Tới năm 1901, thợ lặn vớt được ở gần đảo Antikythera một cục đồng gỉ. Bên trong có hơn ba chục bánh răng, và nó làm được đúng những việc như thế. Biết đâu, nó là cháu chắt của quả cầu ấy.
+@ camp : roman 28 hold c=purple ; ⚪ 48 y54 s1.0 ; "Thứ duy nhất ông ta giữ cho mình" 50 y12 s0.8 +1
+Khi thành phố bị cướp phá, vàng bạc, tượng, tranh được chở về La Mã nhiều không kể xiết. Tướng Marcellus thì chỉ giữ lại cho riêng gia đình mình đúng một thứ.
+Đó là quả cầu của Archimedes. Hơn một trăm năm sau, khách tới nhà con cháu ông vẫn còn được xem nó quay.
+== Đừng đụng vào vòng tròn của ta | sad
+@ castle night : roman 24 crawl c=red ; roman 40 crawl c=red ; 🍷 66 y56 s1.0 ; man 80 sleep c=blue ; "Đêm lễ hội" 50 y12 s1.0
+Năm 212. Người La Mã để ý thấy có một cái tháp mà tường thấp hơn chỗ khác. Họ đếm từng hàng gạch để tính chiều cao. Hình học, lần này, đứng về phía họ. Họ chờ tới một đêm lễ hội, khi cả thành phố uống say.
+Quân lính trèo vào. Thành phố thất thủ từng khu một. Marcellus đứng trên đồi nhìn xuống, và người ta kể rằng ông đã khóc, vì thành phố đẹp quá.
+@ room : elder 40 kneel think c=white ; circle 62 y82 s0.9 c=brown ; roman 82 angry L c=red hold=🗡️ ; "Đừng đụng vào vòng tròn của ta" 50 y12 s0.8 +1
+Ông ra lệnh rất rõ: không ai được đụng tới Archimedes. Nhưng một người lính bước vào một căn nhà, và thấy một ông già đang cúi xuống nhìn những hình vẽ trên cát. Người lính bảo: đi theo ta. Ông già nói: chờ chút, để ta giải xong đã.
+Câu nói nổi tiếng nhất, đừng đụng vào vòng tròn của ta, thì được viết lại về sau. Có thể ông không nói đúng như vậy. Nhưng kết cục thì chắc chắn là một.
+@ grave dusk : roman 28 bow sad c=purple ; 🪦 62 y60 s1.4 ; "Marcellus lo đám tang" 50 y12 s0.9 +1
+Archimedes mất, khoảng bảy mươi lăm tuổi. Marcellus đau lòng thật sự. Ông không thèm nhìn mặt người lính kia, cho tìm gia đình của Archimedes, và lo đám tang tử tế.
+Trên mộ, theo ý ông, người ta khắc một hình cầu nằm gọn trong một hình trụ. Đó là điều ông tự hào nhất trong đời: quả cầu bằng đúng hai phần ba hình trụ. Không phải móng vuốt. Không phải máy bắn đá. Chỉ là hai hình, và một con số đẹp.
+@ field : roman 26 point c=white hat=none ; 🌿 50 y60 s1.4 ; 🌿 64 y62 s1.2 ; 🪦 57 y58 s0.9 ; "Cicero tìm lại ngôi mộ" 50 y12 s1.0
+Một trăm ba mươi mấy năm sau, ông Cicero, quan La Mã ở Sicily, đi tìm ngôi mộ. Người dân Syracuse nói: làm gì có mộ nào. Ông tìm giữa bụi gai, và thấy ló lên một hình cầu với hình trụ.
+Người thành phố đã quên mất người từng cứu mình. Rồi sau đó, ngôi mộ lại bị quên lần nữa. Tới giờ không ai biết nó ở đâu.
+== Cuốn sách bị cạo | mystery
+@ room dim : monk 28 write ; 📖 52 y56 s1.4 ; "Năm 1229: thiếu giấy" 50 y12 s1.0 ; 🔪 72 y56 s0.9 +1
+Chưa hết đâu. Năm 1229, có một nhà tu cần viết một cuốn sách cầu kinh. Da thú để viết thì đắt. Ông lấy mấy cuốn sách cũ, cạo sạch chữ, xoay ngang, gấp đôi, rồi viết kinh đè lên.
+Ông không biết mình vừa cạo mất bản sao duy nhất còn lại trên đời của mấy tác phẩm Archimedes.
+@ lab : scientist 26 shock ; 📖 50 y54 s1.4 ; arrow 74 34 58 48 c=red ; "Tia X" 80 y28 s1.0 c=red ; "Chữ cũ hiện ra" 50 y12 s1.0 +1
+Cuốn kinh trôi nổi bảy trăm năm. Năm 1906, một học giả nhìn thấy những dòng mờ mờ bên dưới, và nhận ra đó là ai. Rồi nó lại biến mất. Năm 1998, nó được bán đấu giá hai triệu đô la, mốc meo, cháy sém.
+Người mua giấu tên, nhưng trao nó cho các nhà khoa học. Mười năm trời, họ dùng tia X soi từng trang, đọc chất sắt trong mực cũ.
+@ paper : elder 26 smug c=white ; "Gần chạm tới phép tính vi tích phân" 50 y12 s0.7 +1 ; "Sớm hơn Newton 1.900 năm" 62 y44 s0.8 c=red +1
+Và họ đọc được những điều làm ai cũng nổi da gà. Ông già ấy đã biết cộng những lát mỏng vô cùng để tính thể tích, đã dám làm việc với cái vô hạn. Ông đứng ngay trước ngưỡng cửa của môn toán mà một nghìn chín trăm năm sau, Newton mới bước qua.
+Có người hỏi: nếu cuốn sách đó không bị cạo, nếu người lính kia bước vào nhầm nhà, thì hôm nay ta đã đi tới đâu rồi?
+@ shore dusk : you 28 kneel happy ; circle 52 y78 s0.8 c=brown ; 🌊 84 y66 s0.8 ; "Vẽ một vòng tròn trên cát" 46 y12 s0.9 +1
+Không ai trả lời được. Đế quốc La Mã đã mất từ lâu. Marcellus thì chỉ còn được nhớ tới, vì ông là người đã đánh nhau với Archimedes.
+Lần tới ra biển, bạn thử lấy ngón tay vẽ một vòng tròn lên cát. Rồi vẽ thêm một đường thẳng đi ngang qua giữa, như ông đã từng vẽ. Sóng sẽ xóa nó ngay thôi. Nhưng con số nằm trong vòng tròn ấy thì không đế quốc nào, không người lính nào, không lưỡi dao nào xóa được.

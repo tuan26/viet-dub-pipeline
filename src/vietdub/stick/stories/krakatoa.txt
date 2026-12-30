@@ -1,0 +1,124 @@
+title: Tiếng nổ to nhất lịch sử: cách 4.800 km vẫn nghe thấy
+about: Tháng 8 năm 1883, núi lửa Krakatoa nổ tung. Tiếng nổ vòng quanh trái đất, và cả thế giới có hoàng hôn màu máu.
+source: Wikipedia: 1883 eruption of Krakatoa | https://en.wikipedia.org/wiki/1883_eruption_of_Krakatoa
+source: NOAA: The Historic Krakatau Eruption of 1883 | https://www.ncei.noaa.gov/news/day-historic-krakatau-eruption-1883
+source: History: Krakatoa | https://www.history.com/articles/krakatoa
+source: Mental Floss: 10 Facts About Krakatoa's 1883 Eruption | https://www.mentalfloss.com/science/geology/10-facts-about-krakatoas-1883-eruption
+tags: Krakatoa, núi lửa, sóng thần, Indonesia, thảm họa, chuyện có thật, khoa học
+short: 1-5 | Nghe thấy tiếng nổ / từ cách 4.800 km | Như ngồi ở Hà Nội mà nghe tiếng nổ ở... Ấn Độ Dương
+short: 33-36 | Sóng cao 30 mét / ném tàu sắt vào rừng | Con tàu nằm giữa rừng, cách biển gần 3 cây số
+short: 51-54 | Vì sao trời / đỏ như máu? | Lính cứu hỏa Mỹ chạy đi dập tắt... hoàng hôn
+== Viên cảnh sát trên hòn đảo xa | mystery
+@ shore : police 28 think c=khaki ; 👂 28 y20 s0.9 ; ⛵ 70 y52 s1.0 ; "Đảo Rodrigues, 27 / 8 / 1883" 54 y12 s0.9
+Sáng ngày 27 tháng 8 năm 1883. Trên đảo Rodrigues, một chấm nhỏ xíu giữa Ấn Độ Dương, viên cảnh sát trưởng James Wallis nghe thấy một tiếng động lạ từ phía đông. Rồi lại một tiếng nữa.
+Ông ghi vào sổ trực: nghe như tiếng đại bác từ xa. Ông nghĩ có con tàu nào đó gặp nạn, đang bắn súng cầu cứu.
+@ map : 🏝️ 18 y60 s0.9 ; 🌋 80 y56 s1.4 ; arrow 70 50 28 56 c=red +1 ; count 0 4800 50 18 "km" s1.4 +1
+Không có con tàu nào cả. Tiếng động đó tới từ một ngọn núi lửa ở Indonesia. Cách ông bốn nghìn tám trăm cây số. Nó đã nổ từ bốn tiếng đồng hồ trước đó.
+Bạn thử nghĩ xem: đó là quãng đường bay thẳng từ Hà Nội sang tận Trung Đông. Có một thứ gì đó nổ ở đó, và bạn ngồi ở nhà mình nghe thấy.
+@ red shake : 🌋 50 y52 s2.6 ; 👂 14 y50 s1.0 ; 👂 86 y50 s1.0 ; "Tiếng động to nhất từng được ghi lại" 50 y10 s0.8
+Chưa có âm thanh nào trong lịch sử thành văn được nghe thấy từ xa hơn thế. Nó được nghe ở Úc, ở Ấn Độ, ở Việt Nam, ở Philippines.
+Nhưng đối với những người sống ngay bên cạnh, thì tiếng động chưa phải là thứ tệ nhất của ngày hôm đó.
+== Hòn đảo ai cũng biết | calm
+@ sea clear : 🌋 50 y48 s2.0 ; ⛵ 18 y60 s1.0 ; ⛵ 84 y60 s1.0 ; "Eo biển Sunda" 50 y12 s1.0
+Krakatoa là một hòn đảo xanh um, không người ở, nằm ngay giữa eo biển Sunda, giữa đảo Java và đảo Sumatra. Hồi đó, đây là một trong những con đường biển đông đúc nhất thế giới. Tàu chở trà, cà phê, hồ tiêu đi về châu Âu đều qua đây.
+Người trên tàu thường chỉ tay: kia là Krakatoa. Nó đã ngủ hơn hai trăm năm rồi. Chẳng ai để ý tới nó nữa.
+@ paper : line 8 36 48 40 s8 c=blue ; line 92 40 52 48 s8 c=brown ; arrow 48 42 66 72 c=blue +1 ; 🔥 70 y76 s1.0 +1 ; "Mảng này chui xuống dưới mảng kia" 50 y14 s0.8
+Bên dưới thì không hề ngủ. Ở đó, một mảng vỏ trái đất đang chui xuống dưới một mảng khác, mỗi năm vài phân, bằng tốc độ móng tay bạn mọc ra. Đá bị nung chảy, trộn với nước và khí, rồi dồn lại.
+Hãy hình dung một chai nước ngọt bị lắc suốt hai trăm năm. Và cái nắp thì đang bắt đầu lỏng ra.
+@ shore clear : 🌋 70 y48 s1.6 ; ☁️ 70 y26 s1.2 rise ; woman 24 happy c=pink ; man 38 happy c=brown ; "20 / 5 / 1883" 40 y12 s1.0
+Ngày 20 tháng 5, nó thức dậy. Một cột khói trắng cao mười một cây số bốc lên. Cửa sổ ở thành phố cách đó một trăm sáu mươi cây số rung bần bật.
+Vậy mọi người có bỏ chạy không? Không hề. Họ tổ chức đi tham quan.
+@ sea : 🚢 34 y56 s1.8 ; 🌋 76 y46 s1.8 ; ☁️ 76 y22 s1.0 rise ; "Tour ngắm núi lửa: 25 đồng" 44 y12 s0.9 +1
+Một công ty tàu biển quảng cáo chuyến du ngoạn ngắm núi lửa. Tám mươi sáu vị khách ăn mặc đẹp, bước lên đảo, tro ngập tới mắt cá chân, leo lên tận miệng núi để nhìn vào. Có người còn chụp ảnh.
+Ở mấy thị trấn ven bờ, người ta mở tiệc, có đoàn xiếc tới diễn. Suốt ba tháng, ngọn núi cứ ầm ì như vậy. Riết rồi cũng quen.
+== Lời các cụ già | mystery
+@ village : elder 26 point hat=turban ; man 50 shrug c=white hat=straw ; 🌋 78 y44 s1.2 ; "Thần Orang Aljeh giận rồi" 46 y12 s0.9 +1
+Người dân sống quanh eo biển thì không cười nổi. Các cụ già kể về một vị thần sống trong núi, thở ra lửa mỗi khi nổi giận. Có người đã dọn vào sâu trong đất liền từ tháng 5.
+Những ông chủ đồn điền người Hà Lan nghe vậy thì phẩy tay: mê tín! Họ có đồng hồ đo, có sách, có khoa học. Nhưng không có quyển sách nào của họ ghi rằng chuyện này đã từng xảy ra ở đây.
+@ shore ash : kid 26 up happy ; kid 38 up happy c=red ; ☁️ 60 y20 s1.6 c=grey ; "Tuyết rơi à?" 32 y12 s1.0 +1 ; 🐘 82 y58 s1.4 +1
+Tháng 8, tro mịn bắt đầu rơi xuống các bãi biển, trắng xóa. Bọn trẻ chưa từng thấy tuyết bao giờ, nên chạy ra chơi đùa.
+Trong đoàn xiếc đang ghé thủ đô có một con voi nhỏ. Mấy hôm đó tự nhiên nó phát điên, phá tan cả phòng khách sạn nơi người ta nhốt nó. Người lớn mắng con voi. Không ai hỏi xem nó đã nghe thấy gì dưới lòng đất.
+== Chủ nhật, 26 tháng 8 | tense
+@ shore dim ash : 🌋 72 y46 s2.0 ; ☁️ 72 y18 s2.0 ; woman 22 shock c=pink ; man 36 shock c=brown ; "13 giờ: bùm" 40 y12 s1.1 +1
+Một giờ chiều chủ nhật, 26 tháng 8. Một tiếng nổ lớn. Rồi cứ mười phút lại một tiếng. Cột tro đen bốc cao hai mươi bảy cây số, gấp gần ba lần độ cao máy bay chở khách ngày nay.
+Ban ngày biến thành ban đêm. Đá bọt nóng rơi xuống như mưa, to bằng nắm tay.
+@ deck night ash sparks : captain 26 scared ; sailor 46 cower ; ⚡ 70 y30 s1.6 ; "Tàu Charles Bal" 40 y12 s1.0
+Con tàu Charles Bal bị kẹt ngay trong eo biển, cách núi lửa có hai chục cây số. Suốt đêm, họ phải xúc tro nóng đổ xuống biển để tàu khỏi chìm. Trên đỉnh cột buồm có những quả cầu lửa màu xanh, do điện trong không khí.
+Thuyền trưởng ghi lại: trời tối đen, gió nghẹt thở toàn mùi lưu huỳnh, chớp giật liên hồi. Thủy thủ tin rằng ngày tận thế đã tới.
+@ office night : man 28 write scared c=dark ; ⚡ 60 y40 s1.0 ; "Anjer gọi Batavia:" 36 y12 s0.9 ; "Không thấy cả bàn tay mình" 56 y26 s0.8 +1
+Ở thị trấn ven biển Anjer, anh nhân viên điện tín vẫn ngồi gõ máy báo tin về thủ đô. Anh gõ: tối tới mức không nhìn thấy bàn tay mình. Đá rơi trên mái nhà.
+Trong đêm đã có vài con sóng ập vào, đánh đắm mấy chiếc thuyền. Nhưng người ta vẫn ở lại. Đi đâu bây giờ, khi trời tối như mực?
+== 10 giờ 02 phút | epic
+@ red shake flash : 🌋 50 y56 s2.8 ; 💥 50 y30 s2.6 ; "10 giờ 02 phút sáng" 50 y88 s1.1 +1
+Sáng thứ hai, ngày 27 tháng 8. Năm rưỡi sáng, một vụ nổ. Sáu giờ bốn mươi, vụ nữa. Tám giờ hai mươi, vụ nữa. Rồi mười giờ hai phút.
+Hai phần ba hòn đảo biến mất. Hai mươi cây số khối đất đá bị thổi lên trời. Sức nổ bằng khoảng hai trăm triệu tấn thuốc nổ, gấp hơn mười nghìn lần quả bom ném xuống Hiroshima.
+@ deck : sailor 26 lie ; captain 46 cower ; 👂 66 y40 s1.4 ; "Nửa thủy thủ đoàn thủng màng nhĩ" 50 y12 s0.8 +1
+Trên một con tàu cách đó sáu mươi lăm cây số, thuyền trưởng viết vào nhật ký: tiếng nổ dữ dội tới mức hơn nửa thủy thủ của tôi bị thủng màng nhĩ. Lòng tôi nghĩ tới vợ thân yêu của tôi. Tôi tin chắc rằng ngày phán xét đã đến.
+Xa như từ Sài Gòn ra tới Vũng Tàu, mà vẫn thủng màng nhĩ.
+@ paper : bars "Máy khoan=100,Phản lực=140,Krakatoa=172" ; "Độ ồn (decibel)" 50 y12 s1.0
+Tại một nhà máy khí đốt cách đó một trăm sáu mươi cây số, đồng hồ đo ghi lại áp suất tương đương một trăm bảy mươi hai decibel. Đứng cạnh động cơ máy bay phản lực thì chừng một trăm bốn mươi.
+Vượt qua mức nào đó, đó không còn là âm thanh nữa. Không khí bị xé ra, và nó đánh bạn như một bức tường.
+@ space : 🌍 50 y48 s2.4 ; circle 50 y48 s2.4 c=red ; circle 50 y48 s3.0 c=red +1 ; "7 lần qua mỗi thành phố" 50 y12 s0.9 +1
+Rồi sóng áp suất đó chạy vòng quanh trái đất. Đồng hồ đo khí áp ở Calcutta giật lên. Rồi ở London, ở New York. Ba mươi tư giờ sau, nó giật lên lần nữa. Sóng đã đi hết một vòng, và quay lại.
+Nó đi qua mỗi thành phố tới bảy lần, trong năm ngày. Cả hành tinh rung lên như một cái chuông vừa bị gõ.
+== Bức tường nước | tense
+@ sea grey : 🌊 34 y48 s2.8 ; 🌊 62 y44 s3.2 ; "Cao 30 mét" 50 y10 s1.3 c=red ; 🏠 88 y70 s0.6
+Khi cả một ngọn núi đổ sập xuống biển, thì nước phải đi đâu đó. Những con sóng cao tới ba mươi mét, có nơi hơn bốn mươi, lao vào hai bên bờ eo biển. Bằng tòa nhà mười tầng.
+Thị trấn Anjer, Merak, Telok Betong. Một trăm sáu mươi lăm ngôi làng và thị trấn bị xóa khỏi bản đồ, chỉ trong vài phút.
+@ forest : 🚢 52 y54 s2.2 r10 ; 🐒 84 y40 s0.8 ; "Cách biển gần 3 km" 50 y12 s1.0 +1
+Con tàu hơi nước Berouw, làm bằng sắt, nặng sáu trăm tấn, bị sóng nhấc lên, và ném vào trong rừng. Nó nằm ở đó, gần như nguyên vẹn, cách bờ biển gần ba cây số.
+Tất cả hai mươi tám người trên tàu đều mất. Nhiều chục năm sau, khách du lịch vẫn tới xem con tàu nằm giữa rừng, dây leo mọc trong ống khói, và khỉ ngồi trên boong.
+@ sea grey : man 26 swim scared ; 🪵 46 y60 s1.4 ; 🌴 80 y60 s1.6 ; "Ông hoa tiêu của Anjer" 50 y12 s0.9 +1
+Một ông hoa tiêu già ở Anjer kể lại: tôi nhìn ra biển, và thấy một dãy đồi đen đang tiến vào. Nhưng ở đó làm gì có đồi. Rồi tôi hiểu ra.
+Ông bị cuốn đi, và ôm được vào ngọn một cây dừa. Ông nhìn xuống. Nơi vừa mới là thị trấn của mình, giờ chỉ là nước.
+@ sea hot ash : ☁️ 30 y52 s2.0 c=grey ; ☁️ 56 y50 s2.4 c=grey ; arrow 24 74 84 74 c=red ; "Chạy trên mặt biển 40 km" 50 y12 s0.9 +1
+Còn ở phía đảo Sumatra, có một thứ khác tới. Một đám mây khí và tro nóng hàng trăm độ, lướt trên mặt nước, đi được tới bốn chục cây số. Người ta nghĩ nước sẽ chặn được nó. Không.
+Một gia đình người Hà Lan trốn trong một căn nhà gỗ trên đồi. Bà mẹ kể rằng tro nóng phun lên qua từng kẽ ván sàn, như nước phun. Bà sống, với những vết bỏng khắp người. Đứa con nhỏ nhất của bà thì không.
+@ grave ash : 🪦 26 y60 s1.0 ; 🪦 42 y60 s1.0 ; 🪦 58 y60 s1.0 ; 🪦 74 y60 s1.0 ; count 0 36417 50 16 "người" s1.4 +1
+Con số chính thức là ba mươi sáu nghìn bốn trăm mười bảy người. Có người tin rằng con số thật còn cao hơn nhiều. Chín phần mười là do sóng thần.
+Nhiều tháng sau, những tảng đá bọt khổng lồ vẫn trôi trên Ấn Độ Dương như những hòn đảo nổi. Có tảng dạt tới tận bờ biển châu Phi, mang theo những bộ xương người.
+== Sóng đi tới tận nước Anh | epic
+@ map : 🌊 78 y56 s1.0 ; arrow 72 60 30 70 c=blue ; arrow 30 68 24 34 c=blue +1 ; "Tới tận eo biển Manche" 50 y12 s0.9 +1
+Những con sóng ấy không dừng lại ở Indonesia. Chúng chạy qua Ấn Độ Dương, vòng xuống mũi cực nam châu Phi, rồi đi lên phía bắc. Đồng hồ đo thủy triều ở eo biển Manche, giữa Anh và Pháp, có nhúc nhích vài phân.
+Ở Sri Lanka, cách ba nghìn cây số, nước rút khỏi cảng làm tàu thuyền nằm trơ dưới bùn, cá nhảy lách tách. Người ta chạy ra nhặt cá. Rồi nước quay lại. Một người phụ nữ đã bị cuốn đi.
+@ sea ash : 🪨 30 y60 s1.4 ; 🪨 48 y60 s1.8 ; 🪨 68 y60 s1.4 ; ⛵ 86 y56 s1.0 ; "Đá biết nổi" 48 y14 s1.1 +1
+Eo biển Sunda bị lấp đầy đá bọt, thứ đá nhẹ tới mức nổi trên mặt nước. Lớp đá dày hai, ba mét, trải dài tới tận chân trời. Có những con tàu không chạy nổi, thủy thủ phải bước xuống, đứng ngay trên mặt biển mà đẩy.
+Bản đồ hàng hải của cả vùng trở thành giấy vụn. Chỗ trước kia là núi cao tám trăm mét, giờ là biển sâu hai trăm năm mươi mét.
+== Tin nhanh nhất thế giới | calm
+@ office : man 28 write c=dark ; ⚡ 50 y44 s1.0 ; 🌍 74 y48 s1.6 ; "Internet của năm 1883" 50 y12 s1.0 +1
+Lạ thay, chỉ vài tiếng sau, người dân ở London, ở Boston đã đọc được tin trên báo. Vì vừa mới đó, người ta đã rải xong dây cáp điện tín ngầm dưới đáy các đại dương.
+Lần đầu tiên trong lịch sử, cả hành tinh cùng biết về một thảm họa, gần như cùng một lúc. Trong bữa sáng, có người ở Mỹ lo lắng cho những người ở một hòn đảo mà họ chưa từng nghe tên.
+== Người chạy kịp | mystery
+@ field ash : man 28 lie shock c=brown ; 🌊 72 y52 s2.0 ; "Đang cày ruộng" 34 y14 s1.0 +1
+Có một người nông dân kể lại rằng anh đang cày ruộng, cách biển mấy cây số, thì nghe tiếng ầm ầm. Anh quay lại và thấy một thứ màu đen, cao ngất, đang tới. Mọi người chạy lên đồi, chen nhau, kẹt lại ở con đường dốc.
+Người ở dưới cắn vào gót chân người ở trên để họ bước nhanh lên. Anh leo tới nơi, ngoảnh lại, và nước đã liếm tới ngay dưới chân mình. Anh nói: sau đó, chúng tôi ngồi khóc, và không ai nhận ra ai nữa, vì ai cũng phủ đầy bùn.
+== Hoàng hôn màu máu | mystery
+@ city red : police 24 run ; police 38 run c=red ; 🚒 66 y60 s1.6 ; "Cháy to quá!" 40 y12 s1.0 +1
+Rồi bầu trời thay đổi. Hàng triệu tấn bụi và khí lưu huỳnh bay lên tầng cao, và loang ra khắp thế giới. Ở đâu, hoàng hôn cũng đỏ rực như máu.
+Tháng 11 năm đó, ở thành phố Poughkeepsie và New Haven bên Mỹ, lính cứu hỏa kéo xe chạy hết tốc lực về phía chân trời. Họ tưởng có đám cháy khổng lồ. Họ đang đuổi theo mặt trời lặn.
+@ sea red : man 34 armsout scared c=black ; 🎨 74 y54 s1.4 ; "Bức tranh Tiếng Thét?" 50 y12 s1.0 +1
+Ở Na Uy, họa sĩ Edvard Munch đi dạo lúc chiều tối. Ông viết: bầu trời bỗng đỏ như máu, tôi đứng đó run rẩy, và nghe thấy một tiếng thét vô tận xuyên qua thiên nhiên.
+Mười năm sau, ông vẽ bức Tiếng Thét. Có những nhà khoa học tin rằng bầu trời đỏ trong tranh, chính là bầu trời của Krakatoa. Người khác thì không đồng ý. Nhưng nghĩ tới cũng đủ nổi da gà.
+@ field night : 🌕 60 y34 s2.0 c=blue ; circle 60 y34 s2.0 c=blue ; you 26 up ; "Mặt trăng màu XANH" 36 y12 s1.0 +1 ; 🌡️ 86 y60 s1.0 +1
+Có những nơi người ta thấy mặt trăng màu xanh dương, mặt trời màu xanh lá, suốt mấy tháng liền. Lớp bụi che bớt nắng, và cả trái đất lạnh đi. Mùa hè năm sau ở Bắc bán cầu mát hơn hẳn. Thời tiết lộn xộn mất mấy năm.
+Một hòn đảo nhỏ, chỉ to bằng một quận của Sài Gòn, đã làm thay đổi màu của bầu trời trên cả hành tinh.
+== Nhưng nó chưa phải là lớn nhất | tense
+@ paper : bars "Krakatoa 1883=20,Tambora 1815=150" ; "Kilômét khối đất đá" 50 y12 s1.0
+Bạn có tin không, Krakatoa chưa phải là vụ lớn nhất, kể cả ở chính Indonesia. Bảy mươi năm trước đó, ngọn Tambora phun ra nhiều gấp bảy lần, và làm cho cả thế giới có một năm không có mùa hè.
+Vậy sao ai cũng nhớ Krakatoa, mà ít người nhớ Tambora? Vì năm 1815 chưa có điện tín. Tin tức đi bằng thuyền buồm, mất nửa năm mới tới châu Âu. Một thảm họa mà không ai kịp nghe kể, thì gần như chưa từng xảy ra.
+@ office : scientist 24 write ; scientist 42 point ; 📖 66 y48 s1.6 ; "494 trang" 66 y80 s0.9 +1 ; "Hội Hoàng gia London" 44 y12 s0.9
+Còn với Krakatoa, các nhà khoa học đi khắp thế giới xin số liệu. Họ hỏi các thuyền trưởng, những người gác hải đăng, và cả viên cảnh sát trên đảo Rodrigues. Năm năm sau, họ in ra một cuốn sách dày gần năm trăm trang.
+Nhờ lớp bụi bay vòng quanh trái đất, họ phát hiện ra trên cao có một dòng gió mạnh, thổi mãi về một hướng. Họ gọi nó là dòng khói xích đạo. Ngày nay, phi công gọi những dòng gió như vậy là dòng tia. Chuyến bay của bạn tới sớm hay trễ, là nhờ nó.
+== Đứa con của Krakatoa | epic
+@ sea : scientist 26 point ; 🕷️ 62 y54 s1.2 ; "Sinh vật đầu tiên: 1 con nhện" 50 y12 s0.9 +1
+Chín tháng sau, các nhà khoa học lên phần đảo còn sót lại. Không còn một ngọn cỏ. Họ tìm khắp nơi, và chỉ thấy đúng một sinh vật sống: một con nhện nhỏ xíu, đang giăng tơ.
+Nó bay tới bằng một sợi tơ theo gió, và ngồi chờ, trên một hòn đảo không có lấy một con ruồi. Đúng là lạc quan. Vậy mà nó đúng. Ba năm sau có dương xỉ. Bốn chục năm sau, đảo đã lại là rừng.
+@ sea : 🌋 56 y50 s1.6 ; ☁️ 56 y26 s1.0 rise ; "Anak Krakatau" 50 y12 s1.1 ; "= Con của Krakatoa, 1927" 50 y84 s0.8 +1
+Rồi năm 1927, mấy người đánh cá thấy hơi nước bốc lên từ mặt biển, đúng ngay chỗ hòn đảo cũ. Một ngọn núi lửa mới đang nhô lên. Người ta gọi nó là Anak Krakatau, nghĩa là đứa con của Krakatoa.
+Mỗi năm nó cao thêm mấy mét. Tới giờ nó vẫn đang lớn.
+@ shore night : 🌋 72 y48 s1.4 r12 ; 🌊 46 y60 s1.8 ; woman 20 run scared c=red ; "22 / 12 / 2018" 44 y12 s1.1 c=red +1
+Tối ngày 22 tháng 12 năm 2018, một mảng sườn của đứa con ấy sụp xuống biển. Không có động đất, nên không có còi báo động nào kêu lên. Trên bãi biển, một ban nhạc đang biểu diễn thì sóng ập vào ngay sau lưng họ.
+Hơn bốn trăm người chết. Một trăm ba mươi lăm năm sau, eo biển ấy vẫn chưa an toàn.
+@ shore dusk : you 28 think ; 🌋 72 y50 s1.6 ; ☁️ 72 y28 s0.8 rise ; "Nó chỉ đang ngủ thôi" 44 y12 s1.0 +1
+Có khoảng một nghìn rưỡi ngọn núi lửa có thể hoạt động trên trái đất. Phần lớn đang im lặng. Có những ngọn, người ta trồng rau trên sườn, xây nhà dưới chân, và đưa khách tới tham quan.
+Krakatoa đã báo trước ba tháng. Người ta mua vé tới xem. Vậy nên nếu có một ngày, mặt đất dưới chân bạn khẽ hắng giọng, thì làm ơn đừng mở tiệc.

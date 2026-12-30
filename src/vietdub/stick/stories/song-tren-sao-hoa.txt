@@ -1,0 +1,121 @@
+title: Nếu ngày mai bạn thức dậy trên sao Hỏa: bạn sống được bao lâu?
+about: Từ 2 phút không áo giáp tới năm thứ hai trong hang đá: từng bước để sống ở hành tinh đỏ.
+source: NASA: 5 Hazards of Human Spaceflight | https://www.nasa.gov/hrp/hazards
+source: NASA: CHAPEA, mô phỏng sống trên sao Hỏa | https://www.nasa.gov/humans-in-space/chapea/
+source: Wikipedia: Mars Oxygen ISRU Experiment | https://en.wikipedia.org/wiki/Mars_Oxygen_ISRU_Experiment
+source: Wikipedia: Human mission to Mars | https://en.wikipedia.org/wiki/Human_mission_to_Mars
+source: BBC Sky at Night: What will humans do on Mars? | https://www.skyatnightmagazine.com/space-missions/what-will-humans-do-on-mars
+tags: sao Hỏa, vũ trụ, NASA, khoa học, nếu như, phi hành gia, định cư sao Hỏa
+short: 1-5 | 2 phút trên sao Hỏa / không áo giáp | Cơ thể bạn sẽ ra sao?
+short: 33-36 | Trồng khoai / bằng phân của mình? | Ăn gì khi sống trên sao Hỏa
+short: 55-59 | 378 ngày / trong căn nhà sao Hỏa | Bốn người tự nhốt mình
+== Hai phút đầu tiên | tense
+@ mars dawn : you 40 shock ; "Chào buổi sáng" 50 y12 s1.1 ; "Đây là sao Hỏa" 66 y30 s1.0 +1
+Bạn mở mắt ra. Trời màu hồng. Đất màu gỉ sắt. Yên lặng tuyệt đối. Bạn đang mặc đồ ngủ. Chúc mừng, bạn là người đầu tiên đặt chân lên sao Hỏa. Và bạn còn khoảng hai phút.
+Hít một hơi đi. À, không có gì để hít cả. Không khí ở đây loãng chỉ bằng chưa tới một phần trăm của trái đất, và gần như toàn là khí các bô níc.
+@ mars dawn shake : you 40 scared cower ; 💧 56 y40 s0.9 ; "Nước bọt sôi trên lưỡi" 50 y12 s1.0 c=red +1
+Áp suất thấp tới mức nước sôi ngay ở nhiệt độ cơ thể. Nước mắt, nước bọt của bạn sủi bọt. Nghe ghê, nhưng bạn không nổ tung như trong phim đâu. Da người chắc lắm.
+Sau khoảng mười lăm giây, máu lên não hết oxy, bạn ngất. Bạn không kịp thấy lạnh, dù ngoài kia trung bình là âm sáu mươi độ.
+@ mars dawn : you 34 lie sleep ; astronaut 66 run ; "Còn kịp, nếu có người kéo vào" 50 y12 s0.8 +1
+Nếu trong vòng một hai phút, có ai kéo bạn vào chỗ có không khí, thì bạn có thể tỉnh lại. Quá lâu hơn thì thôi.
+Vậy bài học đầu tiên: trên sao Hỏa, bạn không bao giờ ra khỏi nhà mà quên thứ gì. Mình làm lại từ đầu nhé, lần này đi cho đàng hoàng.
+== Bảy tháng trong cái lon | tense
+@ space : 🚀 50 y50 s1.8 r45 ; 🌍 14 y56 s1.4 ; 🔴 86 y44 s1.0 ; "7 tháng" 50 y12 s1.2
+Đường tới sao Hỏa mất khoảng bảy tháng. Mà không phải muốn đi lúc nào thì đi. Hai hành tinh chạy quanh mặt trời với tốc độ khác nhau, cứ hai mươi sáu tháng mới có một dịp thẳng hàng cho tiện đường.
+Trễ chuyến thì đợi hơn hai năm nữa. Và một khi động cơ đã đốt lên, thì không có quay đầu.
+@ space : astronaut 24 float ; astronaut 44 float c=red ; astronaut 64 float c=blue ; astronaut 82 angry float ; "4 người, 1 phòng, 7 tháng" 50 y12 s0.9 +1
+Bạn đi cùng ba người khác, trong không gian rộng cỡ một chiếc xe buýt nhỏ. Ai cũng nghe người kia nhai. Tuần đầu vui lắm. Tới tháng thứ tư, bạn bắt đầu ghét cách một người nào đó gõ bàn.
+Nghe đùa vậy thôi, mà NASA xếp chuyện ở chung và cô đơn vào năm mối nguy lớn nhất, ngang hàng với phóng xạ.
+@ space : astronaut 40 run ; 🦴 66 y44 s1.4 ; "Mỗi tháng mất 1% xương" 50 y12 s1.0 c=red +1
+Không có trọng lực, cơ thể nghĩ rằng bạn không cần xương nữa. Mỗi tháng, xương hông mất chừng một phần trăm. Cơ teo đi. Mặt sưng lên, chân nhỏ lại như chân gà.
+Vậy nên mỗi ngày phải tập hai tiếng, cột người vào máy chạy bằng dây thun. Không phải cho đẹp. Để còn đứng nổi khi tới nơi.
+@ space flash : ☀️ 14 y44 s2.4 ; ⚡ 44 y44 s1.0 ; astronaut 76 cower scared ; 💧 90 y56 s1.2 +1 ; "Trốn bão mặt trời sau thùng nước" 50 y12 s0.8
+Rồi còn phóng xạ. Trên trái đất, có từ trường và bầu khí quyển che cho mình. Ở ngoài này thì không. Mỗi ngày bạn nhận lượng tia bằng mấy tuần ở nhà cộng lại.
+Khi mặt trời nổi bão, cả nhóm chui vào một góc nhỏ, chất nước uống và đồ ăn chung quanh làm tường. Nước chặn tia khá tốt. Bạn ngồi đó, ôm gối, sau một bức tường bằng mì gói.
+== Bảy phút kinh hoàng | epic
+@ space red : 🔥 50 y64 s1.8 ; ⬇️ 72 y44 s1.0 ; 🚀 50 y46 s1.4 r180 ; "20.000 km/h xuống 0" 50 y12 s1.0
+Tới nơi rồi. Giờ thì phải đáp. Tàu lao vào với tốc độ hai mươi nghìn cây số một giờ. Khí quyển ở đây rất khó chịu: đủ dày để đốt cháy bạn, mà lại quá mỏng để dù hãm được bạn.
+Các kỹ sư gọi đoạn này là bảy phút kinh hoàng.
+@ earth : 📡 26 y52 s1.4 ; scientist 48 scared ; scientist 64 scared ; "Tin tới trễ từ 3 tới 22 phút" 50 y12 s0.9 +1
+Mà đừng mong ai ở nhà giúp. Tín hiệu bay từ sao Hỏa về trái đất mất từ ba tới hai mươi hai phút. Khi dưới đất nhận được tin bạn bắt đầu đáp, thì bạn đã đáp xong rồi. Hoặc là đã không xong.
+Vì vậy, sẽ không có câu nào nổi tiếng kiểu Houston, chúng ta gặp vấn đề. Đợi Houston trả lời thì hết phim.
+@ mars dawn : 🚀 74 y48 s1.8 ; astronaut 30 happy up ; "Đã đáp!" 40 y12 s1.2 +1
+Rầm. Bụi đỏ bay mù mịt. Rồi yên. Bạn còn sống. Bạn bước xuống thang, và thấy mình nhẹ hẫng. Trọng lực ở đây chỉ hơn một phần ba. Bạn nặng sáu mươi ký, thì giờ còn hai mươi ba.
+Nhảy một cái, cao gấp gần ba lần ở nhà. Bạn cười như con nít. Rồi bạn nhớ ra: chuyến về sớm nhất là một năm rưỡi nữa.
+== Không khí, nước, nhà | calm
+@ mars dawn : 📦 28 y58 s1.4 ; "CO2" 14 y44 s0.9 ; "O2" 46 y44 s1.0 c=green +1 ; astronaut 76 point L ; "MOXIE: cái máy làm oxy" 50 y12 s1.0
+Việc đầu tiên: thở. Mang oxy theo thì quá nặng. May là có người đã thử rồi. Trên xe tự hành Perseverance có một cái hộp cỡ cái lò vi sóng, tên là MOXIE. Nó hút khí các bô níc của sao Hỏa, tách ra lấy oxy.
+Trong hai năm, nó làm ra được một trăm hai mươi hai gam. Đủ cho một con chó nhỏ thở mười tiếng. Ít, nhưng là lần đầu tiên con người làm ra không khí trên một hành tinh khác.
+@ mars dusk : astronaut 26 dig ; 🧊 48 y66 s1.4 ; 💧 70 y50 s1.2 +1 ; "Nước: có, mà đông cứng" 50 y12 s1.0
+Thứ hai: nước. Sao Hỏa có rất nhiều băng, nằm ngay dưới lớp đất ở những vùng gần cực. Đào lên, đun chảy, lọc cho sạch muối độc. Vậy là có nước uống.
+Tách nước ra thì có thêm oxy để thở, và hydro để làm nhiên liệu bay về. Người ta sẽ không chọn nơi đẹp nhất để ở. Người ta chọn nơi có băng.
+@ cave : astronaut 26 happy ; 🛖 52 y58 s1.8 ; 💡 78 y40 s0.9 ; "Người sao Hỏa = người hang động" 50 y12 s0.8 +1
+Thứ ba: nhà. Quên mấy cái nhà kính trong suốt trong phim đi. Ở đó, phóng xạ sẽ nướng bạn từ từ. Bạn cần mấy mét đất đá che trên đầu. Hoặc ở luôn trong ống dung nham, những cái hang khổng lồ do núi lửa để lại.
+Vậy là con người bay hai trăm triệu cây số, tới tương lai, để rồi lại sống trong hang.
+== Ngày dài hơn một chút | happy
+@ mars dawn : astronaut 28 sleepy ; ⏰ 56 y50 s1.6 ; "Một ngày = 24 giờ 39 phút" 50 y12 s1.0 +1
+Tin vui: một ngày trên sao Hỏa dài gần bằng ngày của chúng ta, chỉ hơn ba mươi chín phút. Nghĩa là sáng nào bạn cũng được ngủ nướng thêm ba mươi chín phút. Nghe sướng không?
+Các kỹ sư điều khiển xe tự hành từng sống theo giờ sao Hỏa. Mỗi ngày đi làm trễ hơn hôm qua bốn chục phút. Sau vài tuần, họ ăn sáng lúc nửa đêm, con cái thì tưởng cha mẹ bị điên. Có người còn đặt làm đồng hồ riêng, chạy chậm hơn.
+@ mars dawn : astronaut 24 up ; 🌋 66 y48 s2.6 ; "Cao gấp 2.5 lần Everest" 50 y12 s1.0 +1
+Cuối tuần, đi chơi ở đâu? Ở đây có ngọn núi lửa cao nhất hệ mặt trời, Olympus Mons, cao hơn hai chục cây số. Nó rộng tới mức đứng dưới chân, bạn không biết là mình đang ở trên núi.
+Rồi có cả một hẻm vực dài bốn nghìn cây số, sâu bảy cây số. Đem đặt ở nước mình, thì nó chạy từ Cà Mau lên tới tận Mông Cổ. Còn khách du lịch thì vắng, khỏi phải xếp hàng.
+@ mars dawn snowing : astronaut 28 shiver cold ; 🌡️ 50 y48 s1.4 ; "Trưa: 20 độ. Đêm: âm 80" 50 y12 s1.0 +1
+Nhớ mặc ấm. Buổi trưa mùa hè, gần xích đạo, mặt đất có thể lên tới hai chục độ, dễ chịu như Đà Lạt. Nhưng không khí loãng quá, không giữ được nhiệt. Đứng dưới nắng, chân bạn thì ấm, mà trên đầu đã là mùa đông.
+Mặt trời lặn cái là rớt xuống âm tám chục. Ở hai cực còn có tuyết, mà là tuyết bằng khí các bô níc. Có thể nặn người tuyết không? Không. Nó không dính.
+== Ăn gì hôm nay? | happy
+@ mars dawn : astronaut 26 think ; 🥔 48 y64 s1.2 ; 💩 64 y64 s1.0 ; ☠️ 82 y60 s1.0 +1 ; "Đất sao Hỏa có độc" 50 y12 s1.0
+Bạn đã xem phim người ta trồng khoai trên sao Hỏa rồi chứ? Ý tưởng đó có thật, mà không dễ. Đất ở đây có chất perchlorate, một loại muối độc, dùng trong thuốc phóng tên lửa. Ăn vào thì hại tuyến giáp.
+Phải rửa đất trước đã. Rồi trộn thêm chất hữu cơ. Mà trên sao Hỏa, chất hữu cơ duy nhất, là do chính bạn làm ra mỗi sáng. Vâng, đúng thứ đó đó.
+@ lab : scientist 24 happy ; 🥬 46 y54 s1.0 ; 🍅 58 y54 s1.0 ; 🌶️ 70 y54 s1.0 ; "Rau trồng trong nước" 50 y12 s1.0 +1
+Cách thực tế hơn là khỏi cần đất. Trồng rau trong nước có pha dinh dưỡng, dưới đèn màu hồng. Trên trạm vũ trụ, các phi hành gia đã trồng và ăn xà lách, cải, cả ớt nữa. Họ làm bánh taco với ớt vũ trụ.
+Ai cũng nói món đó ngon nhất chuyến đi. Không phải vì ngon. Vì nó tươi.
+@ kitchen : astronaut 28 sad sit ; 🥫 50 y58 s1.0 ; 🦗 66 y58 s1.0 +1 ; "Thịt? Có dế đây" 50 y12 s1.0
+Phần lớn thời gian, bạn ăn đồ khô, đồ hộp đã để hai ba năm. Vitamin trong đó mất dần. Bò thì không ai chở theo nổi. Nên nhiều người đề nghị nuôi dế, nuôi sâu bột: ít nước, ít chỗ, nhiều đạm.
+Người Việt mình thì chắc quen rồi. Chỉ thiếu chén nước mắm thôi. Mà nói thiệt, chai nước mắm, có lẽ sẽ là thứ quý nhất trên hành tinh đó.
+== Một ngày bình thường | calm
+@ mars dawn : astronaut 24 dig ; astronaut 42 carry c=red hold=🔧 ; 🔋 62 y62 s1.0 ; 📡 80 y54 s1.4 ; "Nhà khám phá = thợ sửa đồ" 50 y12 s0.9 +1
+Bạn tưởng một ngày trên sao Hỏa toàn là khám phá. Không đâu. Sáng: thay màng lọc khí. Trưa: lau pin mặt trời. Chiều: sửa cái máy lọc nước, vì nước uống hôm nay chính là nước tiểu hôm qua. Trên trạm vũ trụ, người ta đã làm vậy từ lâu, và nói nước đó sạch hơn nước máy.
+Mỗi lần ra ngoài, mặc áo giáp mất cả tiếng. Găng tay cứng tới mức móng tay bầm tím. Bạn nhặt một hòn đá bốn tỉ năm tuổi, chưa ai từng chạm vào. Rồi bạn quay vào nhà, vì tới phiên rửa chén.
+@ mars dusk : astronaut 26 kneel shock ; 🔍 46 y56 s1.0 ; 🦠 66 y52 s1.4 +1 ; "Có ai ở đây không?" 50 y12 s1.0
+Nhưng có một việc làm cho tất cả trở nên đáng giá. Mấy tỉ năm trước, sao Hỏa có sông, có hồ, có thể có cả biển. Trời ấm hơn, không khí dày hơn. Nghĩa là đã từng có chỗ cho sự sống. Biết đâu nó vẫn còn trốn dưới lòng đất.
+Robot đi mười mấy năm chỉ được vài chục cây số. Một người với cái búa và cặp mắt tò mò có thể làm việc đó trong vài tuần. Tưởng tượng bạn đập hòn đá ra, và thấy bên trong một dấu vết nhỏ xíu. Lúc đó, loài người sẽ biết rằng mình không cô đơn.
+@ room : astronaut 26 happy ; 🎵 44 y40 s1.2 ; 📷 64 y56 s1.0 ; 🧸 80 y60 s1.0 ; "Bạn được mang theo 1 ký đồ riêng" 50 y12 s0.9 +1
+Mỗi người chỉ được mang theo rất ít đồ riêng, cỡ chừng một hai ký. Bạn sẽ chọn gì? Các phi hành gia ngày trước mang hình gia đình, thú bông của con, một cây đàn nhỏ. Có người mang theo cả một nắm đất ở quê.
+Nghe thì tưởng vô ích, vì nó không giúp bạn thở, không giúp bạn ăn. Nhưng ai đã đi xa đều nói: những thứ vô ích đó, lại chính là thứ giữ cho bạn còn muốn thức dậy vào sáng hôm sau.
+== Mùa bụi | tense
+@ mars grey ash dim : astronaut 40 walk ; 🌪️ 74 y48 s2.0 ; "Bão bụi trùm cả hành tinh" 50 y12 s0.9 +1
+Rồi một ngày, trời tối lại. Trên sao Hỏa, có những trận bão bụi bao trùm cả hành tinh, kéo dài mấy tháng. Gió thì không mạnh như phim đâu, không khí loãng quá, thổi vào mặt chỉ như gió nhẹ.
+Nhưng bụi che hết mặt trời. Pin năng lượng tắt dần. Năm 2018, xe tự hành Opportunity, sau gần mười lăm năm làm việc, đã ngủ luôn trong một trận bão như thế.
+@ mars dusk : 🤖 36 y60 s1.4 ; "Pin yếu rồi, trời đang tối dần" 50 y12 s0.9 ; astronaut 74 sad +1
+Dữ liệu cuối cùng nó gửi về, được một nhà báo diễn lại thành câu: pin của tôi yếu, và trời đang tối dần. Cả đội ở trái đất đã khóc. Họ mở một bài hát cũ, gửi lên đó, làm lời chào tạm biệt.
+Nếu bạn có ở gần, nhớ ghé phủi bụi cho nó nhé. Biết đâu nó dậy.
+@ bedroom : astronaut 30 sick sit ; 🫁 56 y46 s1.4 ; "Bụi mịn, sắc, và bám khắp nơi" 50 y12 s0.9 +1
+Bụi đó rất mịn, lại tích điện, bám vào tất cả: áo giáp, máy lọc, khớp cửa, phổi. Hồi trên Mặt Trăng, các phi hành gia Apollo hít phải bụi, bị sổ mũi, ho cả ngày, giống như dị ứng.
+Bởi vậy, người ta thiết kế loại áo giáp treo ngoài vách nhà. Bạn chui vào từ sau lưng, bụi thì ở lại bên ngoài.
+== Khi có người đau răng | tense
+@ hospital : astronaut 26 sick sit ; astronaut 46 scared hold=🔧 ; 🦷 72 y48 s1.4 ; "Bác sĩ gần nhất: 200 triệu cây số" 50 y12 s0.8 +1
+Đau răng ở nhà thì ra đầu đường. Đau ruột thừa ở đây thì sao? Không có xe cấp cứu. Người mổ cho bạn có thể là anh thợ điện, vừa mổ vừa xem video hướng dẫn, mà hỏi lại câu nào thì đợi bốn chục phút mới có câu trả lời.
+Chuyện này không phải nói quá. Năm 1961, ở Nam Cực, bác sĩ Nga Leonid Rogozov bị đau ruột thừa giữa mùa đông. Ông là bác sĩ duy nhất trong trạm. Ông soi gương, và tự mổ cho mình. Hai tuần sau, ông đi làm lại.
+@ mars dawn : astronaut 22 point ; astronaut 40 angry c=red ; astronaut 58 think c=blue ; astronaut 78 shrug c=green ; "Ai làm sếp ở đây?" 50 y12 s1.0 +1
+Rồi còn chuyện con người. Nếu có người lấy trộm phần sô cô la, thì xử ai, theo luật nước nào? Nếu có người muốn về, mà chưa tới ngày? Nếu có em bé sinh ra ở đó, xương nó sẽ mềm, tim nó sẽ yếu, có thể nó không bao giờ về thăm trái đất được.
+Đứa bé đó sẽ nhìn lên chấm xanh trên trời, và hỏi: mẹ ơi, mưa là gì vậy? Không có cuốn sách nào của NASA trả lời sẵn câu này.
+== Bốn người tự nhốt mình | mystery
+@ room red : man 24 stand c=blue ; woman 40 stand c=blue ; man 56 stand c=blue ; woman 72 stand c=blue ; "Houston, 25 / 6 / 2023" 50 y12 s0.9
+Có bốn người đã thử sống trên sao Hỏa rồi. Ở Texas. Ngày 25 tháng 6 năm 2023, họ bước vào một ngôi nhà in bằng máy in 3D, rộng chưa tới một trăm sáu chục mét vuông, và đóng cửa lại.
+Suốt ba trăm bảy mươi tám ngày, họ giả vờ như cánh cửa đó không mở được.
+@ mars dawn : astronaut 24 walk ; astronaut 40 dig ; 🍅 62 y62 s1.0 ; ✉️ 82 y46 s1.0 ; "Nhắn tin về nhà: trễ 22 phút" 50 y12 s0.9 +1
+Họ trồng cà chua, đi bộ trên cát đỏ trong nhà kho, sửa máy hư. Nhắn một câu cho người nhà, thì hai mươi mấy phút sau mới tới, rồi hai mươi mấy phút nữa mới có trả lời. Mà không gọi điện được.
+Người ở nhà nói chuyện vui, họ nghe xong mới cười, thì ở nhà đã đi ngủ rồi.
+@ room : man 26 happy c=blue ; woman 44 happy c=blue ; 🚪 74 y52 s2.0 ; "6 / 7 / 2024: xin chào!" 44 y12 s1.0 +1
+Ngày 6 tháng 7 năm 2024, có tiếng gõ cửa ba cái. Cửa mở. Cô chỉ huy Kelly Haston bước ra, câu đầu tiên là: xin chào. Thật tuyệt khi được nói xin chào với mọi người.
+Hơn một năm, thứ họ thèm nhất không phải là món ăn nào hết. Đó là những khuôn mặt mới, gió, và màu xanh lá cây.
+== Chấm xanh nhỏ | calm
+@ mars dusk stars : astronaut 30 sit ; 🔵 72 y32 s0.4 ; "Hoàng hôn trên sao Hỏa màu xanh" 50 y12 s0.8 +1
+Có một điều đẹp mà ít người biết. Trên sao Hỏa, ban ngày trời màu hồng, còn hoàng hôn lại màu xanh dương. Ngược hẳn với chúng ta. Mặt trời nhỏ hơn, lặn xuống trong một vòng sáng xanh lạnh.
+Rồi trời tối, và bạn thấy một ngôi sao rất sáng, có một chấm nhỏ xíu bên cạnh. Đó là trái đất, và mặt trăng.
+@ space : 🌍 50 y50 s2.4 ; "Tất cả mọi người, đều ở đó" 50 y12 s0.9 +1
+Mẹ bạn, quán phở đầu ngõ, con chó nhà hàng xóm, mọi trận chiến, mọi bài hát, mọi người từng sống. Tất cả nằm trong cái chấm mà bạn có thể che đi bằng đầu ngón tay.
+Ở đây, muốn có một ly nước, bạn phải đào băng. Muốn có một hơi thở, bạn phải chạy máy. Ở kia, người ta được cho không tất cả những thứ đó, mà quên mất.
+@ field clear : you 30 happy up ; 🌳 56 y52 s1.8 ; 🐕 74 y64 s0.9 ; ☀️ 90 y22 s1.0 ; "Hít một hơi đi" 40 y12 s1.1 +1
+Có lẽ rồi sẽ có người đi thật, trong đời của chúng ta. Họ sẽ rất can đảm, và sẽ rất nhớ nhà. Họ sẽ cho cả nhân loại một căn nhà thứ hai, dù nhỏ, dù lạnh.
+Nhưng nếu ngày mai bạn thức dậy, và mở cửa ra mà thở được, không cần áo giáp, không cần máy móc, thì xin chúc mừng. Bạn đang ở hành tinh tốt nhất mà người ta từng tìm thấy.

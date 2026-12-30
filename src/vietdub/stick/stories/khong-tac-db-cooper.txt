@@ -1,0 +1,123 @@
+title: Người đàn ông mặc vest nhảy khỏi máy bay với 200.000 đô và biến mất
+about: Đêm trước lễ Tạ ơn năm 1971, D.B. Cooper nhảy dù vào cơn bão. 50 năm sau vẫn không ai biết ông ta là ai.
+source: Wikipedia: D. B. Cooper | https://en.wikipedia.org/wiki/D._B._Cooper
+source: History: Who Was D.B. Cooper? | https://www.history.com/articles/who-was-d-b-cooper
+source: Biography: Who Is D.B. Cooper? | https://www.biography.com/crime/db-cooper
+source: History Hit: The Unsolved Mystery of the Aeroplane Hijacking | https://www.historyhit.com/d-b-cooper-the-unsolved-mystery-of-the-aeroplane-hijacking/
+tags: D.B. Cooper, bí ẩn, không tặc, FBI, vụ án chưa có lời giải, chuyện có thật
+short: 5-10 | "Cô ơi, tôi có bom" / rồi gọi thêm ly rượu | Tên không tặc lịch sự nhất lịch sử hàng không
+short: 21-26 | Cửa mở ở 3.000 mét / trời âm độ, mưa bão | Ông ta mặc vest, đi giày lười, và nhảy
+short: 39-44 | Cậu bé 8 tuổi / đào được tiền chuộc | 5.800 đô mục nát trên bãi sông, và bí ẩn càng khó hơn
+== Hành khách ghế 18 | mystery
+@ office : man 30 stand c=black hat=fedora ; woman 60 stand c=navy ; 🎫 46 y44 s1.0 ; "20 đô la, tiền mặt" 50 y16 s1.0
+Chiều thứ tư, ngày 24 tháng 11 năm 1971, sân bay Portland, nước Mỹ. Ngày mai là lễ Tạ ơn. Có một người đàn ông chừng bốn mươi mấy tuổi bước tới quầy vé, mặc vest đen, thắt cà vạt đen, xách một cái cặp. Trông giống hệt một nhân viên văn phòng đang về quê ăn lễ.
+Ông mua vé một chiều đi Seattle, bay có ba mươi phút. Tên ông ghi trên vé là Dan Cooper. Hồi đó đi máy bay giống như đi xe buýt vậy, không ai soi hành lý, không ai hỏi giấy tờ.
+@ blue : ✈️ 50 y48 s2.0 float ; "Chuyến 305" 50 y12 s1.1 ; "36 hành khách" 50 y78 s1.0 +1
+Ông ngồi hàng ghế cuối, châm một điếu thuốc, gọi một ly rượu bourbon pha soda. Máy bay còn trống nhiều. Trời bên ngoài âm u, sắp mưa.
+Máy bay vừa cất cánh, ông đưa cho cô tiếp viên một mẩu giấy. Cô nhét luôn vào túi áo. Đàn ông đi công tác một mình vẫn hay đưa số điện thoại cho cô, cô quen rồi.
+@ room : man 30 smug c=black hat=none ; woman 54 stand shock c=navy ; "Cô nên đọc nó đi" 32 y16 s1.0 ; "Tôi có bom" 34 y32 s1.1 c=red +1
+Ông nghiêng người lại, nói rất nhỏ: cô ơi, cô nên đọc mẩu giấy đó đi. Tôi có bom.
+Cô ngồi xuống cạnh ông. Ông hé cái cặp ra. Bên trong có tám thỏi màu đỏ, dây điện, và một cục pin to. Rồi ông đóng lại, và bình tĩnh đọc yêu cầu của mình cho cô chép.
+@ paper : 💵 26 y44 s1.6 ; 🪂 74 y44 s1.6 ; "200.000 đô la" 26 y74 s1.0 ; "4 cái dù" 74 y74 s1.0 +1
+Hai trăm nghìn đô la tiền mặt. Bốn cái dù. Và xe tiếp nhiên liệu chờ sẵn ở Seattle.
+Vì sao lại bốn cái? Vì như vậy thì cảnh sát sẽ nghĩ rằng ông sẽ bắt con tin nhảy cùng, và không dám đưa dù hỏng. Thông minh đấy.
+@ room : man 30 sit happy c=black hat=none ; 🥃 50 y54 s1.2 ; woman 70 stand c=navy ; "Cô giữ tiền thừa nhé" 38 y16 s0.9 +1
+Máy bay lượn vòng trên trời hai tiếng để cảnh sát kịp gom tiền. Hành khách được báo là có trục trặc nhỏ. Còn Cooper gọi thêm một ly nữa, trả tiền đàng hoàng, và bảo cô tiếp viên cứ giữ tiền thừa.
+Cô kể lại: ông ấy không lo lắng gì cả, khá là lịch sự, và chưa bao giờ thô lỗ. Ông còn hỏi xem phi hành đoàn đã được ăn tối chưa.
+== Cuộc trao đổi ở Seattle | tense
+@ field night raining : ✈️ 60 y52 s2.4 ; man 20 carry c=navy hold=💰 ; "17 giờ 39 phút" 40 y14 s1.1
+Máy bay hạ cánh trong mưa, đậu ở một góc tối. Rèm cửa kéo kín hết để tay súng bắn tỉa không nhìn vào được. Một nhân viên hãng bay mang lên một túi vải nặng chín ký: mười nghìn tờ hai mươi đô la.
+FBI không đánh dấu, nhưng họ đã kịp chụp lại số của từng tờ một. Nhớ kỹ chi tiết này nhé.
+@ room : woman 24 run happy c=green ; man 36 run c=brown ; man 72 stand smug c=black hat=none ; "36 người được thả" 40 y16 s1.0 +1
+Cooper giữ lời. Ông thả hết ba mươi sáu hành khách, và hai cô tiếp viên. Nhiều người xuống tới sân bay rồi mới biết là mình vừa bị không tặc.
+Ông giữ lại hai phi công, một kỹ sư, và một cô tiếp viên hai mươi hai tuổi, Tina Mucklow. Rồi ông bàn với họ về kế hoạch bay, như một người thật sự hiểu chuyện.
+@ paper : ✈️ 50 y40 s2.2 ; "Dưới 3.000 mét" 24 y20 s0.8 ; "Bánh xe thả xuống" 26 y66 s0.8 ; "Cánh tà 15 độ" 76 y66 s0.8 ; "Hướng: Mexico" 76 y20 s0.8
+Bay về phía Mexico. Thấp dưới ba nghìn mét. Chậm hết mức có thể. Bánh xe cứ thả xuống. Cánh tà để mười lăm độ. Đừng tăng áp trong khoang.
+Phi công nhìn nhau. Mười lăm độ. Đó là chi tiết mà chỉ người trong nghề mới biết. Đó chính xác là những gì cần có, nếu bạn muốn mở cửa máy bay giữa trời mà không bị gió xé nát.
+== Hai tiếng chờ trên trời | tense
+@ room : man 26 sit c=black hat=none ; woman 48 sit c=navy ; ☁️ 76 y40 s1.4 ; "Kia là Tacoma nhỉ" 36 y16 s1.0 +1
+Trong lúc lượn vòng, ông nhìn qua cửa sổ và nói vu vơ: kia trông giống Tacoma nhỉ. Rồi ông nhắc rằng căn cứ không quân chỉ cách sân bay hai mươi phút lái xe. Đúng. Ông ta biết rõ vùng này.
+Cô Tina hỏi: ông có thù gì với hãng máy bay của chúng tôi à? Ông đáp: tôi không thù gì hãng của cô cả. Tôi chỉ có một mối thù thôi.
+@ office : rich 28 think ; police 50 phone ; police 66 stand ; "Cứ đưa tiền cho hắn" 40 y16 s1.0 +1
+Ở dưới đất, FBI muốn tấn công. Nhưng chủ tịch hãng hàng không nói không: cứ đưa hắn mọi thứ hắn cần. Trên máy bay là mạng người, còn tiền thì công ty có bảo hiểm.
+Cảnh sát định đưa dù của quân đội, loại tự động bung ra. Cooper từ chối ngay. Ông muốn loại dù dân sự, tự tay giật dây. Người ta phải chạy đi mượn ở một trường dạy nhảy dù gần đó.
+== Cú nhảy | epic
+@ room dim : man 34 stand c=black hat=none ; woman 64 stand scared c=navy ; "Cô về buồng lái đi" 36 y16 s0.9 ; "và đừng quay lại" 40 y30 s0.9 +1
+Bảy giờ bốn mươi tối, máy bay cất cánh trở lại. Trong khoang trống chỉ còn Cooper và Tina. Ông cắt dây dù, buộc túi tiền vào quanh bụng mình.
+Rồi ông bảo cô: cô về buồng lái đi. Cô ngoái lại nhìn. Ông đang đứng giữa lối đi, buộc một thứ gì đó vào hông. Cô là người cuối cùng nhìn thấy D.B. Cooper.
+@ dark : 🚨 50 y44 s1.8 ; "20 giờ 00: cửa đuôi MỞ" 50 y80 s1.0 c=red
+Tám giờ tối. Trong buồng lái, một cái đèn đỏ bật sáng. Loại máy bay này có một cái cầu thang ở dưới đuôi, và có người vừa thả nó xuống giữa trời.
+Cơ trưởng gọi qua loa: ông có cần giúp gì không? Đầu bên kia trả lời đúng một chữ: không!
+@ dark raining : ✈️ 24 y24 s1.4 ; man 56 fall c=black hat=none ; 💰 64 y52 s0.8 ; "20 giờ 13 phút" 50 y84 s1.1 +1
+Ngoài kia trời tối đen, mưa, gió ba trăm cây số một giờ, nhiệt độ cảm nhận được chừng âm hai chục độ, có khi còn lạnh hơn. Bên dưới là rừng thông, núi và sông.
+Tám giờ mười ba phút, đuôi máy bay nảy lên một cái, như khi có ai đó vừa nhảy khỏi tấm ván. Ông ta mặc áo vest, đi giày lười, và ôm chín ký tiền.
+@ field night : ✈️ 60 y54 s2.2 ; police 20 guard ; police 32 guard ; "Reno, 23 giờ" 34 y14 s1.0 ; "Không có ai" 76 y14 s1.0 +1
+Gần ba tiếng sau, máy bay hạ cánh xuống Reno, cái cầu thang kéo lê trên đường băng, tóe lửa. Cảnh sát ập lên. Không có ai cả.
+Trên ghế còn tám mẩu thuốc lá, hai cái dù, và một cái cà vạt đen, loại kẹp sẵn, giá một đô rưỡi. Hai máy bay chiến đấu bám theo phía sau suốt cả chuyến. Và họ không nhìn thấy gì hết.
+== Cuộc săn người | tense
+@ forest raining : police 20 walk ; police 32 walk ; soldier 44 walk ; soldier 56 walk ; 🐕 72 y66 s1.0 ; "1.000 lính, 6 tuần" 50 y14 s1.0 +1
+FBI lùng sục khu rừng ở phía nam bang Washington. Trực thăng, chó nghiệp vụ, cả nghìn lính bộ binh dàn hàng ngang, mò từng bụi cây suốt mấy tuần. Họ còn lặn xuống hồ bằng tàu ngầm mini.
+Họ tìm thấy một bộ xương người, nhưng là của một vụ án khác. Còn cái dù, túi tiền, hay ông Cooper, thì không có một mảnh.
+@ office : reporter 30 phone ; reporter 60 write ; "Dan Cooper" 34 y16 s0.9 ; "D.B. Cooper" 64 y30 s1.0 c=red +1
+Còn cái tên? Một phóng viên vội vàng nghe nhầm, viết Dan thành D.B. Báo nào cũng chép theo. Và thế là một người không có thật, mang một cái tên không có thật, lại còn bị viết sai.
+Mà Dan Cooper thì hóa ra lại là tên của một nhân vật truyện tranh ở Bỉ. Một phi công giỏi nhảy dù. Trùng hợp, hay là ông ta có khiếu hài hước?
+@ stage : man 20 smug c=black hat=fedora ; man 40 smug c=black hat=fedora ; man 60 smug c=black hat=fedora ; man 80 smug c=black hat=fedora ; "Tôi là Cooper!" 50 y16 s1.1 +1
+FBI điều tra hơn một nghìn người. Có người vợ tố chồng. Có người lúc hấp hối thì thầm với vợ: anh là Dan Cooper đấy. Có cô cháu gái tố ông chú.
+Có cả một người tên Richard McCoy, bốn tháng sau, làm lại y hệt vụ này, và bị bắt. Nhưng cô tiếp viên nói: không phải ông ta. ADN trên cà vạt cũng không khớp với ai.
+== Mở cửa trên trời | epic
+@ blue : ✈️ 50 y34 s2.0 ; 📦 62 y62 s1.2 drop ; "Thử lại: thả một khối 90 ký" 50 y84 s0.9 +1
+Để biết chắc ông nhảy lúc nào, FBI dựng lại toàn bộ chuyến bay. Cùng chiếc máy bay đó, cùng tốc độ. Họ đẩy một khối nặng chín chục ký ra khỏi cầu thang.
+Cái đuôi nảy lên, y hệt như phi hành đoàn đã cảm thấy vào lúc tám giờ mười ba phút. Vậy là có giờ rồi. Mà có giờ thì tính ra được chỗ. Hay ít nhất là họ nghĩ như vậy.
+@ map : "Vùng A" 32 y34 s1.0 ; circle 32 y50 s1.4 c=red ; "Vùng B?" 68 y44 s1.0 +1 ; circle 68 y62 s1.4 c=blue +1
+Nhưng gió đêm đó thổi hướng nào? Phi công có bay đúng đường không? Chỉ cần lệch một phút, thì chỗ rơi đã lệch đi cả năm cây số rồi.
+Nhiều năm sau, người ta tính lại và nhận ra có thể họ đã tìm nhầm khu rừng ngay từ đầu. Một nghìn người lính, sáu tuần lễ, ở sai chỗ.
+== Cậu bé và bãi cát | mystery
+@ river clear : kid 30 kneel dig ; man 14 stand c=brown ; 💵 46 y70 s1.0 ; "10 / 2 / 1980" 50 y14 s1.1
+Tám năm trôi qua. Tháng 2 năm 1980, gia đình cậu bé Brian Ingram, tám tuổi, đi cắm trại bên bờ sông Columbia. Cậu bé cào cát lấy chỗ đốt lửa nướng xúc xích.
+Tay cậu chạm phải thứ gì đó. Ba cọc tiền, mục nát, vẫn còn nguyên sợi dây thun buộc bên ngoài.
+@ office : police 30 shock ; 💵 56 y48 s1.8 ; 🔎 72 y44 s1.2 ; "5.800 đô la: TRÙNG SỐ" 50 y16 s1.0 c=red +1
+Năm nghìn tám trăm đô la. FBI dò số. Trùng khớp. Đó chính là tiền của Cooper.
+Cuối cùng cũng có manh mối! Nhưng rồi các chuyên gia nhìn vào bản đồ, và mặt họ méo xệch. Chỗ này nằm cách nơi ông ta nhảy xuống rất xa, và không cùng một dòng nước.
+@ paper : "Dây thun mục sau 1 năm" 50 y20 s0.9 ; "mà vẫn còn nguyên?" 50 y34 s0.9 +1 ; "Bãi cát nạo vét năm 1974" 50 y54 s0.9 ; "mà tiền nằm TRÊN lớp cát đó?" 50 y68 s0.9 c=red +1
+Tệ hơn nữa: dây thun để ngoài trời thì chỉ một năm là mục nát, mà ở đây vẫn còn nguyên. Vậy là tiền được chôn sớm. Nhưng nó lại nằm trên lớp cát mới đổ lên từ năm 1974. Vậy là tiền được chôn muộn.
+Cả hai không thể cùng đúng được.Tìm thấy tiền rồi, mà vụ án lại càng khó hơn trước.
+@ lab : scientist 26 think ; 🔬 46 y50 s1.4 ; 🌿 66 y46 s1.2 ; "Tảo mùa HÈ" 66 y18 s1.0 +1
+Nhiều năm sau, một nhà khoa học soi tờ tiền dưới kính hiển vi, và tìm thấy những con tảo cát nhỏ xíu. Đó là loại tảo chỉ nở rộ vào mùa xuân và mùa hè. Mà Cooper thì nhảy vào tháng 11.
+Vậy tiền đã rơi xuống nước vào nhiều tháng sau đó. Trong mấy tháng ấy, nó ở đâu? Trong tay ai? Số tiền còn lại, một trăm chín mươi tư nghìn đô, tới giờ chưa có tờ nào được đem ra tiêu.
+== Ông ta có sống không? | tense
+@ paper : "SỐNG" 28 y18 s1.3 c=green ; "CHẾT" 74 y18 s1.3 c=red ; "Biết rõ máy bay" 25 y40 s0.8 ; "Không thấy xác" 25 y56 s0.8 ; "Không mũ, không ủng" 74 y40 s0.8 +1 ; "Chọn nhầm dù tập" 74 y56 s0.8 +1
+Người tin ông còn sống nói: ông ta biết quá rõ chiếc máy bay. Và nếu chết, thì cái xác, cái dù to bằng căn phòng, sao không ai thấy?
+Người tin ông đã chết nói: không có dân nhảy dù chuyên nghiệp nào lại nhảy đêm, trong mưa, đi giày lười, không mũ. Trong bốn cái dù, ông còn chọn một cái dù phụ dùng để dạy học, đã bị khâu kín, không mở được. Người trong nghề thì phải nhìn ra ngay.
+@ forest night raining : 🪂 60 y30 s2.0 drop ; 🌲 40 y56 s1.6 ; 🌲 60 y56 s1.6 ; 🌲 80 y56 s1.6 ; "Năm sau: 5 người bắt chước" 50 y88 s0.8 ; "cả 5 đều sống" 50 y14 s1.0 +1
+FBI nghiêng về phía ông ta đã chết ngay đêm đó. Nhưng khoan. Năm sau, có vài kẻ khác bắt chước y hệt, cũng nhảy khỏi máy bay cùng loại, cũng ôm theo tiền. Tất cả bọn họ đều xuống đất an toàn.
+Rồi họ đều bị bắt. Có lẽ nhảy xuống không phải là phần khó nhất. Phần khó nhất là sau đó, sống mà không kể cho ai nghe.
+@ lab : 👔 34 y46 s2.0 ; scientist 14 think ; "100.000 hạt bụi" 62 y18 s1.0 ; "titan nguyên chất" 66 y44 s1.0 +1 ; "nhà máy hàng không?" 66 y60 s0.8 +1
+Chiếc cà vạt thì vẫn đang kể chuyện. Trên đó, người ta tìm thấy hàng nghìn hạt bụi kim loại, trong đó có titan nguyên chất. Vào năm 1971, thứ này cực kỳ hiếm, hầu như chỉ có ở những nhà máy hóa chất và hàng không.
+Có thể Cooper từng là một kỹ sư, đeo cà vạt đi vào xưởng. Có thể ông vừa bị sa thải, vì ngành hàng không ở vùng đó, đúng năm ấy, đã cho hàng chục nghìn người nghỉ việc.
+== Lá thư từ kẻ giấu mặt | mystery
+@ office : ✉️ 30 y48 s1.4 ; ✉️ 48 y48 s1.4 ; ✉️ 66 y48 s1.4 ; police 84 think ; "Tôi không phải là Robin Hood" 48 y16 s0.9 +1
+Vài ngày sau vụ cướp, các tòa báo nhận được những lá thư ký tên D.B. Cooper. Có lá viết: tôi không phải Robin Hood thời nay. Tôi chỉ còn sống được mười bốn tháng nữa thôi.
+Là thật hay chỉ là trò đùa? Không ai biết. Hàng trăm người viết thư nhận mình là Cooper. Đó là một trong số ít vụ án mà số người tự nhận là thủ phạm còn đông hơn cả số cảnh sát.
+@ field : man 30 happy c=brown ; 📒 52 y52 s1.2 ; 💵 70 y52 s1.2 ; "Có ai có tờ nào không?" 50 y16 s0.9 +1
+Hai năm sau, FBI công khai toàn bộ số của những tờ tiền, để ai cũng có thể giúp một tay. Báo chí in ra. Có tờ báo treo thưởng năm nghìn đô cho ai tìm được chỉ một tờ hai mươi đô của Cooper. Khắp nước Mỹ, người ta mở ví ra dò.
+Không một tờ nào. Cho tới khi cậu bé tám tuổi kia đi nướng xúc xích. Và mấy tờ mục nát đó về sau được đem đấu giá, bán được hàng chục nghìn đô la.
+== Người thay đổi cách bạn đi máy bay | calm
+@ hall : police 30 stand ; man 48 armsout c=brown ; 🧳 66 y64 s1.2 ; 🚪 82 y54 s1.4 ; "Từ 1973: soi hết" 50 y16 s1.0 +1
+Dù ông là ai, thì ông vẫn đang ảnh hưởng tới bạn. Năm 1972, riêng nước Mỹ có hơn hai chục vụ không tặc. Tới đầu năm 1973, mọi hành khách, mọi hành lý đều phải qua máy soi.
+Vậy nên lần tới, khi bạn đứng chân đất trong hàng, tay cầm cái thắt lưng, bạn biết phải cảm ơn ai rồi đấy.
+@ paper : ✈️ 40 y44 s2.0 ; 🔧 62 y56 s1.2 ; "Cánh Cooper" 62 y80 s1.1 +1
+Mọi chiếc Boeing 727 sau đó đều phải gắn thêm một miếng kim loại nhỏ ở đuôi. Khi máy bay đang bay, gió đẩy miếng đó xoay ngang, chặn không cho cầu thang hạ xuống.
+Nó có tên chính thức hẳn hoi: cánh Cooper. Không mấy ai được đặt tên cho một bộ phận máy bay chỉ vì mình đã nhảy ra khỏi nó.
+@ office : police 34 shrug ; 📁 58 y50 s1.8 ; "1971 - 2016" 56 y16 s1.2 ; "Đóng hồ sơ" 58 y80 s1.1 c=red +1
+Năm 2016, sau bốn mươi lăm năm, với bộ hồ sơ dày cả chục mét, FBI chính thức ngừng điều tra. Họ nói: chúng tôi cần dùng người vào việc khác.
+Cho tới tận hôm nay, đây vẫn là vụ cướp máy bay duy nhất trong lịch sử nước Mỹ chưa có lời giải.
+== Người hùng hay kẻ cướp? | mystery
+@ tavern : man 26 happy c=black hat=fedora ; man 42 happy c=black hat=fedora ; woman 58 happy c=black hat=fedora ; 🍺 76 y54 s1.2 ; "Lễ hội Cooper mỗi năm" 50 y14 s1.0
+Ở thị trấn Ariel, gần chỗ người ta tin rằng ông rơi xuống, có những năm quán rượu tổ chức lễ hội Cooper. Người ta mặc vest đen, đeo kính râm, uống bourbon, và kể nhau nghe giả thuyết của mình.
+Người ta làm phim, viết nhạc về ông, bán cả áo thun in hình ông. Vì ông không giết ai, vì ông lịch sự, và vì ông đã đánh bại hệ thống. Hoặc có vẻ là như vậy.
+@ room night : woman 34 sad c=navy ; "Tina, 22 tuổi" 34 y18 s1.0 ; 💣 60 y50 s1.2 ; "5 tiếng ngồi cạnh quả bom" 60 y80 s0.8 +1
+Nhưng có một người không bao giờ thấy chuyện này vui. Cô Tina Mucklow, hai mươi hai tuổi, đã ngồi cạnh quả bom đó gần năm tiếng đồng hồ. Cô châm thuốc cho ông ta để ông khỏi phải rời tay khỏi sợi dây.
+Chính sự bình tĩnh của cô đã giữ cho mọi người sống sót. Về sau cô vào tu viện nhiều năm, và hầu như từ chối mọi cuộc phỏng vấn. Người ta nhớ tên kẻ cướp. Ít ai nhớ tên cô.
+@ forest dusk : you 26 think ; 🌲 54 y56 s1.6 ; 🌲 74 y56 s1.6 ; 💰 64 y72 s0.8 ; "Vẫn còn ở đó?" 60 y16 s1.1 +1
+Biết đâu, dưới lớp lá thông nào đó, trong khu rừng mà chưa ai nghĩ tới việc tìm, vẫn còn một túi vải với mấy nghìn tờ hai mươi đô la, và một bộ vest đen.
+Cũng có khi, đâu đó có một ông cụ gần trăm tuổi, mỗi năm tới đêm trước lễ Tạ ơn, lại rót cho mình một ly bourbon pha soda. Và mỉm cười. Bạn nghĩ sao: ông ta đã chạm đất an toàn, hay đêm đó chính là chuyến bay cuối cùng? Viết xuống dưới cho tôi biết nhé.

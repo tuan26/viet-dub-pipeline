@@ -223,7 +223,7 @@ def _job(args: argparse.Namespace, video: Path, out: Path, rights: Rights, srt: 
                     speakers[name]["gender"] = gender
             for info in speakers.values():
                 info["voice_basis"] = "người duyệt" if info.get("gender") or info.get("voice") else "máy gợi ý"
-            return {s: tts.edge(v.name, pitch=v.pitch, rate=v.rate) for s, v in casting.cast(speakers, target).items()}
+            return {s: tts.speak(v.name, v.pitch, v.rate) for s, v in casting.cast(speakers, target).items()}
 
     return pipeline.Job(
         diarize=diarize, cast=cast, review=bool(args.review and args.speakers),

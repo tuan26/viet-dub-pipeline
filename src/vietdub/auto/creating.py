@@ -11,8 +11,9 @@ from .. import create
 from ..stick import film as stick
 from ..ingest import trends
 from ..ingest.catalog import Item
-from ..models import VietdubError
+from ..models import VietdubError, VoiceBusy
 from ..rights import CREATED
+from . import narration
 from .config import Config
 from .store import Store
 
@@ -151,16 +152,29 @@ def trending(cfg: Config, store: Store, log: Callable[[str], None]) -> list[str]
 
 def build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) -> dict:
     """Takes the place of the download step. Returns fields for the video's row."""
+    try:
+        return _build(cfg, store, video, log)
+    except VoiceBusy:
+        voice = narration.leave_online(cfg, store, video)
+        if not voice:
+            raise
+        note = f"Giọng qua mạng không trả lời: đọc lại từ đầu bằng giọng trên máy ({voice.removeprefix('vieneu:')})"
+        store.log(video["id"], "create", "warning", note)
+        log(note)
+        return _build(cfg, store, video, log)
+
+
+def _build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) -> dict:
     from ..engines import tts
     from ..engines.translate import ChatConfig
 
     if key := store.setting(f"story:{video['id']}"):
-        slug, d = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug(), cfg.dubbing
+        slug, d = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug(), {**cfg.dubbing, "voice": narration.of(cfg, store, video)}
         film = cfg.library / "created" / f"{slug}.mp4"
         made = stick.build(key, cfg.library / "dubbed" / slug, film, tts.get(d["tts"], d["voice"]), log)
         return {"path": film, "title": made["title"], "attribution": made["credits"], "page_url": made["source"]}
     _ready(cfg)
-    d, c = cfg.dubbing, choices(cfg, store)
+    d, c = {**cfg.dubbing, "voice": narration.of(cfg, store, video)}, choices(cfg, store)
     slug = Item(id=video["id"], source=CREATED, title="", page_url="", license="owned").slug()
     film, topic = cfg.library / "created" / f"{slug}.mp4", video["title"] or ""
     made = create.make(cfg.library / "dubbed" / slug, film, ChatConfig.from_preset(d["translator"], d["model"], d["base_url"]).chat,

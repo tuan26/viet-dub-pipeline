@@ -1,0 +1,118 @@
+title: Cô đầu bếp khỏe mạnh đi tới đâu, người ta ngã bệnh tới đó
+about: New York năm 1907: một thám tử vệ sinh lần theo dấu vết của món kem đào, và một người chưa từng thấy mình ốm.
+source: History: 10 Things You May Not Know About Typhoid Mary | https://www.history.com/news/10-things-you-may-not-know-about-typhoid-mary
+source: National Geographic: Typhoid Mary's tragic tale | https://www.nationalgeographic.com/history/article/typhoid-mary-tragic-tale-exposed-health-impacts-super-spreaders
+source: PBS: Typhoid Mary's life sentence in quarantine | https://www.pbs.org/newshour/nation/typhoid-marys-life-sentence-quarantine
+source: Wellcome Collection: The cook who became a pariah | https://wellcomecollection.org/stories/outsiders-the-cook
+tags: Typhoid Mary, Mary Mallon, thương hàn, dịch bệnh, lịch sử y học, New York, chuyện có thật
+short: 7-12 | 8 nhà thuê cô / 7 nhà đổ bệnh | Thám tử vệ sinh và cô đầu bếp bí ẩn
+short: 21-24 | Cây dĩa nướng thịt / đuổi thám tử chạy | "Cô làm ơn cho tôi xin mẫu phân ạ"
+short: 45-48 | Đổi tên / quay lại nấu ăn | Cô đã hứa sẽ không bao giờ nấu nữa
+== Kỳ nghỉ hè ở biệt thự | mystery
+@ village clear : rich 24 happy ; woman 38 happy c=pink ; kid 50 happy ; kid 60 happy c=red ; 🏠 80 y54 s1.8 ; "Long Island, 1906" 40 y14 s1.0
+Mùa hè năm 1906, một gia đình chủ ngân hàng giàu có ở New York thuê một căn biệt thự bên biển để nghỉ mát. Nhà có bốn người con, năm người giúp việc, và một cô đầu bếp mới. Nắng đẹp, gió mát, đồ ăn thì ngon tuyệt.
+Rồi cô con gái nhỏ lên cơn sốt. Rồi tới mẹ. Rồi cô con gái khác. Rồi hai cô hầu phòng. Rồi người làm vườn. Sáu trên mười một người trong nhà ngã bệnh, chỉ trong một tuần.
+@ bedroom : woman 36 lie sick ; doctor 64 shock ; 🌡️ 82 y40 s1.2 ; "Thương hàn?!" 60 y16 s1.2 c=red +1
+Bác sĩ nói: thương hàn. Sốt cao, mê sảng, đau bụng. Thời đó chưa có thuốc kháng sinh, cứ mười người mắc thì có một người chết.
+Nhưng thương hàn là bệnh của khu ổ chuột, của nước bẩn, của nhà vệ sinh chung. Làm sao nó lọt được vào biệt thự của nhà giàu?
+@ village : man 26 think c=brown ; 🚰 46 y58 s1.0 ; 🥛 60 y58 s1.0 ; 🦪 74 y58 s1.0 ; ❌ 46 y58 s0.8 +1 ; ❌ 60 y58 s0.8 +1 ; ❌ 74 y58 s0.8 +1 ; "Chủ nhà lo lắng" 40 y16 s1.0
+Người chủ biệt thự lo sốt vó. Nếu không tìm ra nguyên nhân, sẽ chẳng ai thuê nhà của ông nữa. Ông cho kiểm tra nước giếng, nhà vệ sinh, sữa, cả mấy con sò mà một bà cụ bán ngoài bãi biển.
+Sạch. Tất cả đều sạch. Vậy là ông bỏ tiền ra thuê một người đặc biệt. Một thám tử. Nhưng không phải loại đi bắt trộm. Mà là loại đi bắt vi trùng.
+== Thám tử vệ sinh | calm
+@ office : man 26 think c=dark hat=bowler ; 🔎 50 y44 s1.6 ; 📒 72 y48 s1.4 ; "George Soper" 28 y16 s1.0
+Ông tên là George Soper, kỹ sư vệ sinh, chuyên săn lùng các ổ dịch. Ông hỏi cả nhà: trước khi có người ốm, trong nhà có gì thay đổi không?
+Có. Ba tuần trước đó, họ vừa đổi đầu bếp. Cô đầu bếp mới đã nghỉ việc ngay sau khi mọi người đổ bệnh, và không để lại địa chỉ.
+@ kitchen : woman 34 happy c=white ; 🍨 58 y50 s1.6 ; 🍑 74 y52 s1.2 ; "Món tủ: kem đào tươi" 50 y16 s1.0 +1
+Nhưng nấu chín thì vi trùng phải chết hết chứ? Đúng vậy. Trừ một món. Cả nhà nhớ rằng có một ngày chủ nhật, cô làm món tráng miệng mà ai cũng mê: kem lạnh, với những lát đào tươi cắt bằng tay.
+Không có cách nào tốt hơn để rửa sạch vi trùng trên tay mình, rồi mời cả nhà cùng ăn.
+@ paper : 🏠 14 y36 s1.0 ; 🏠 28 y36 s1.0 ; 🏠 42 y36 s1.0 ; 🏠 56 y36 s1.0 ; 🏠 70 y36 s1.0 ; 🏠 84 y36 s1.0 ; 🤒 14 y60 s0.8 +1 ; 🤒 28 y60 s0.8 +1 ; 🤒 42 y60 s0.8 +1 ; 🤒 56 y60 s0.8 +1 ; 🤒 70 y60 s0.8 +1 ; 🤒 84 y60 s0.8 +1 ; "8 nhà. 7 nhà có người bệnh." 50 y84 s0.9 +1
+Ông tìm tới công ty môi giới việc làm, và lần ngược lại những nơi cô từng nấu ăn. Tám gia đình. Bảy trong số đó đã có người mắc thương hàn. Hai mươi hai người bệnh. Có một cô bé đã chết.
+Và lần nào cũng vậy, cô đầu bếp chuyển đi, khỏe mạnh như thường. Tên cô là Mary Mallon.
+== Cô gái từ hòn đảo đói | calm
+@ field grey : kid 26 sad c=green ; 🥔 48 y66 s1.0 ; 🚢 78 y52 s1.4 ; "Ireland, 1869" 50 y14 s1.0
+Mary sinh năm 1869 ở Cookstown, một trong những vùng nghèo nhất của Ireland. Tuổi thơ của cô là khoai tây, mưa, và đói. Mười bốn, mười lăm tuổi, cô một mình lên tàu sang Mỹ, ở nhờ nhà dì, đi làm người ở.
+Có lẽ mẹ cô đã bị thương hàn lúc đang mang thai cô. Nếu vậy, cô đã mang vi trùng trong người từ trước khi chào đời.
+@ kitchen : woman 30 happy c=white ; 🍗 52 y50 s1.4 ; 🥧 70 y50 s1.4 ; "Lương gấp đôi hầu phòng" 50 y16 s0.9 +1
+Người ta phát hiện ra cô có tài nấu ăn. Mà trong một căn nhà giàu, đầu bếp là nữ hoàng của tầng dưới. Lương cao, được nể, và không phải quét nhà.
+Những gia đình từng thuê cô đều khen: cô ấy nấu ngon, thật thà, khỏe mạnh, và rất hay bế ẵm bọn trẻ. Có nhà đổ bệnh, cô còn ở lại chăm sóc tận tình, tới mức được ông chủ thưởng thêm năm mươi đô la.
+== Người khỏe mà mang bệnh | mystery
+@ blue : woman 30 happy c=white ; 🦠 30 y52 s0.6 bob ; "Khỏe re" 30 y16 s1.0 ; scientist 74 think ; "Người lành mang trùng" 70 y16 s0.8 +1
+Vào năm đó, đây là một ý tưởng gần như không ai tin nổi. Làm sao một người không ho, không sốt, chưa ốm ngày nào, lại có thể làm người khác bị bệnh?
+Nhưng Soper vừa đọc được nghiên cứu của nhà khoa học Đức Robert Koch. Có những người từng nhiễm bệnh rất nhẹ, tưởng là cảm xoàng, rồi khỏi. Nhưng vi trùng vẫn sống yên ổn trong túi mật của họ. Có khi là suốt đời.
+@ kitchen : woman 30 carry c=white ; 🍽️ 50 y48 s1.4 ; 🦠 66 y44 s0.8 float ; 🦠 78 y52 s0.8 float ; "Không ai hay biết" 50 y16 s1.0 +1
+Và họ không hề biết. Họ đi làm, nấu ăn, bế con. Mỗi lần đi vệ sinh mà rửa tay không kỹ, là họ lại vô tình gửi vi trùng đi.
+Nếu Soper đúng, thì Mary sẽ là người lành mang trùng đầu tiên được tìm thấy ở nước Mỹ. Ông vô cùng phấn khích. Bây giờ chỉ cần tìm ra cô, và xin một ít phân.
+== "Xin lỗi, cho tôi xin mẫu phân" | happy
+@ kitchen : woman 60 angry c=white ; man 26 stand c=dark hat=bowler ; "Cô đang gieo bệnh đấy" 32 y16 s0.9 ; "Làm ơn cho xin mẫu phân" 40 y30 s0.8 +1
+Tháng 3 năm 1907, ông tìm thấy cô đang nấu ăn cho một nhà giàu trên đại lộ Park. Trong nhà, một cô hầu đang ốm, và người con gái duy nhất của chủ nhà đang hấp hối.
+Ông bước vào bếp. Và sau này ông viết lại: tôi đã cố nói năng tế nhị hết mức có thể. Nhưng tôi phải nói rằng, tôi nghi cô làm người khác bị bệnh, và tôi cần mẫu nước tiểu, phân, và máu của cô.
+@ kitchen : woman 60 angry fight c=white to40 ; 🍴 48 y44 s1.2 ; man 20 run scared L c=dark hat=bowler ; "CÚT!" 62 y14 s1.6 c=red +1
+Bạn thử tưởng tượng xem. Có một ông lạ hoắc bước vào bếp nhà bạn, nói bạn là đồ bẩn thỉu, giết người, rồi xin phân của bạn.
+Mary vớ lấy cây dĩa xiên thịt, loại dài và nhọn, rồi xông tới. Soper viết: tôi phóng qua cái hành lang hẹp, qua cánh cổng sắt, ra tới vỉa hè, và thấy mình còn may mắn chán.
+@ street : woman 34 stand c=navy hat=mirror ; police 50 stand ; police 62 stand ; "Bác sĩ Josephine Baker" 40 y16 s0.9 +1 ; 🚑 84 y58 s1.4
+Lần sau, sở y tế cử một nữ bác sĩ tới, cùng năm người cảnh sát. Mary lại cầm dĩa xông ra, rồi biến mất. Họ tìm khắp nhà suốt ba tiếng.
+Rồi có người thấy một mẩu vải bông xanh kẹt ở cửa nhà kho phía sau. Cô bị khiêng ra, vừa đá, vừa cắn, vừa chửi. Nữ bác sĩ phải ngồi hẳn lên người cô suốt quãng đường tới bệnh viện. Bà kể: giống như bị nhốt chung lồng với một con sư tử đang giận.
+== Kẻ giết người trong ly nước | tense
+@ street : 🚰 30 y54 s1.6 ; 🥛 52 y54 s1.6 ; 🦠 30 y32 s0.8 bob ; 🦠 52 y32 s0.8 bob ; "35.000 người Mỹ mỗi năm" 60 y14 s0.9 +1 ; 🪦 78 y58 s1.4
+Bạn phải hiểu vì sao người ta sợ tới vậy. Vào những năm đó, thương hàn giết chết hàng chục nghìn người Mỹ mỗi năm. Nó nấp trong ly nước, trong cốc sữa, trong con sò.
+Nó từng giết chồng của nữ hoàng Anh, giết con trai của tổng thống Lincoln. Không ai được miễn cả. Và rồi báo chí nói rằng nó có một khuôn mặt, có một cái tên, và biết làm kem đào.
+@ hall : man 30 point c=dark ; man 46 write c=grey ; 📰 72 y46 s1.8 ; "Người phụ nữ nguy hiểm nhất nước Mỹ" 50 y14 s0.8 +1
+Một tờ báo gọi cô là người phụ nữ nguy hiểm nhất nước Mỹ. Không ai hỏi ý kiến cô. Có tạp chí y khoa còn in cả câu chuyện của cô kèm biệt danh, như thể cô là một con vi trùng, chứ không phải là một con người.
+George Soper thì đi khắp nơi kể lại vụ án, viết sách. Ông có lần tới đảo thăm cô, đề nghị viết chung một cuốn sách, chia tiền cho cô. Cô đứng dậy, đi vào phòng tắm, khóa cửa lại, và ở trong đó cho tới khi ông về.
+== Hòn đảo | sad
+@ lab : scientist 26 shock ; 🔬 48 y50 s1.4 ; 🦠 70 y44 s1.8 bob ; "Dương tính" 66 y16 s1.2 c=red +1
+Kết quả xét nghiệm: trong phân của cô đầy vi trùng thương hàn. Soper đã đúng. Báo chí phát cuồng. Họ gọi cô là Mary Thương Hàn, vẽ hình cô đập những cái đầu lâu vào chảo như đập trứng.
+Còn Mary thì nhất định không tin. Cả đời cô chưa từng bị thương hàn. Cô khỏe như vâm. Với cô, tất cả chỉ là một lũ người có học đang bắt nạt một cô hầu bếp.
+@ river grey : 🏝️ 60 y60 s2.4 ; 🏠 60 y44 s0.8 ; woman 20 sad c=grey ; "Đảo North Brother" 60 y16 s1.0 +1
+Người ta không đưa cô ra tòa. Không có luật sư, không có bản án. Họ chở cô ra một hòn đảo nhỏ giữa sông, nơi có bệnh viện cho người mắc bệnh truyền nhiễm, và cho cô ở trong một căn nhà gỗ một phòng, với một con chó.
+Từ đó, cô nhìn thấy cả thành phố New York sáng đèn mỗi đêm. Gần tới mức nghe được tiếng xe. Và cô không được bước chân sang.
+@ room : woman 26 angry c=grey ; doctor 54 point ; 🔪 74 y44 s1.0 ; "Cắt túi mật nhé?" 56 y16 s0.9 ; "Đồ sát nhân!" 26 y30 s0.9 +1
+Bác sĩ đề nghị mổ cắt bỏ túi mật. Thời đó, mổ là một canh bạc với mạng sống. Cô hét lên: không ai được động dao vào người tôi hết. Túi mật của tôi thì có liên quan gì?
+Họ thử đủ loại thuốc trên người cô, có loại làm cô run lẩy bẩy. Cô viết: tôi đã trở thành một trò cho người ta ngó. Ai tới đảo cũng muốn được nhìn thấy tôi, và hỏi những chuyện mà cả thế giới đã biết rồi.
+== Mary nói gì? | calm
+@ court : woman 34 stand c=dark ; judge 54 think ; "Tôi có tội gì?" 32 y16 s1.1 +1 ; 🧪 80 y50 s1.0
+Năm 1909, cô kiện sở y tế ra tòa. Cô còn tự bỏ tiền gửi mẫu của mình tới một phòng xét nghiệm tư, và phần lớn kết quả trả về là: không có vi trùng. Vì người mang trùng có lúc thải ra, có lúc không.
+Cô hỏi: tại sao tôi lại bị nhốt như một kẻ phung hủi, chỉ có một con chó làm bạn? Tòa thương cảm, nhưng vẫn cho đưa cô trở lại đảo.
+@ hall : man 24 stand happy c=brown hold=🥖 ; woman 44 stand sad c=grey ; "Tự do" 20 y18 s0.9 ; "Bị nhốt" 46 y18 s0.9 ; "Giống hệt nhau!" 74 y40 s0.9 +1
+Và phải công bằng mà nói, Mary có lý. Chỉ riêng ở New York, người ta ước tính mỗi năm có thêm hàng nghìn người lành mang trùng. Nhiều người đã bị phát hiện, có người còn làm lây nhiều hơn cô.
+Có một ông chủ tiệm bánh cũng mang trùng. Ông được cho về nhà, vì ông còn vợ con phải nuôi. Còn Mary là phụ nữ, độc thân, người nhập cư Ireland, nghèo, và nóng tính. Chỉ có mình cô là bị nhốt.
+@ street : woman 34 happy c=red ; ✍️ 56 y48 s1.2 ; "Tôi hứa không nấu ăn nữa" 50 y16 s1.0 +1 ; 🌷 80 y62 s1.0
+Đầu năm 1910, có một vị trưởng sở y tế mới lên, và ông mủi lòng. Ông thả cô ra, với một điều kiện: ký vào một bản cam kết rằng cô sẽ không bao giờ làm đầu bếp nữa.
+Cô ký ngay. Sau gần ba năm, cô được trở lại phố phường. Ai cũng nghĩ câu chuyện tới đây là hết.
+== Bà Brown | tense
+@ room : woman 30 sad c=grey ; 🧺 52 y62 s1.4 ; "Đầu bếp: 50 đô" 74 y24 s0.8 ; "Giặt ủi: 20 đô" 74 y38 s0.8 c=red +1
+Họ tìm cho cô việc giặt ủi. Việc nặng gấp đôi, còn lương thì chưa bằng một nửa. Nấu ăn là thứ duy nhất cô làm giỏi, là thứ đã đưa cô từ một cô hầu nghèo lên được những căn bếp sang nhất thành phố.
+Không ai dạy cô nghề mới. Không ai giải thích cho cô thật rõ ràng. Rồi cô bị đau tay, không làm được cả việc giặt. Và cô biến mất.
+@ hospital : woman 24 shock ; 👶 38 y60 s0.7 ; doctor 56 shock ; nurse 74 lie sick ; "Bệnh viện phụ sản, 1915" 50 y14 s0.9 ; "25 người" 80 y34 s1.1 c=red +1
+Năm năm sau khi cô hứa không nấu ăn nữa. Bệnh viện phụ sản Sloane, New York, bùng lên một ổ dịch. Hai mươi lăm người mắc thương hàn, phần lớn là bác sĩ, y tá. Hai người chết. Bác sĩ trưởng gọi cho George Soper: anh tới ngay đi.
+Ông kể rằng trong bệnh viện có một bà đầu bếp tên là Brown. Mấy cô y tá còn hay trêu bà: này, coi chừng bà là Mary Thương Hàn đấy nhé.
+@ office : man 30 shock c=dark hat=bowler ; ✉️ 56 y48 s1.4 ; "Nét chữ này..." 34 y16 s1.0 ; "Là cô ta" 66 y24 s1.1 c=red +1
+Người ta đưa cho Soper xem một mẩu giấy có chữ viết tay của bà đầu bếp. Ông nhìn, và nhận ra ngay lập tức.
+Mary đã đổi tên, và quay lại nấu ăn suốt mấy năm trời. Trong nhà hàng, khách sạn, và giờ là trong một bệnh viện đầy trẻ sơ sinh.Lần này, không còn ai thương cô nữa.
+== Lá thư không bao giờ được gửi | sad
+@ room night : woman 30 write c=grey ; ✉️ 54 y46 s1.4 ; 🐶 72 y66 s1.0 ; "Tôi vô tội" 50 y16 s1.1 +1
+Hồi còn chờ ra tòa, Mary có viết một bức thư dài sáu trang, kể hết nỗi lòng. Chữ viết rất đẹp, câu cú rõ ràng. Cô kể rằng khi mới tới đảo, cô hoảng loạn tới mức mí mắt trái bị liệt suốt sáu tháng, mà không ai thèm chữa cho cô.
+Bác sĩ nhãn khoa đi ngang qua đảo mỗi tuần ba lần, và chưa bao giờ ghé vào. Cô phải tự lấy tay giữ mắt mình, tối thì buộc băng lên.
+@ room : woman 30 think c=grey ; doctor 60 stand ; "Mỗi người nói một kiểu" 50 y16 s0.9 ; "Túi mật?" 52 y34 s0.8 +1 ; "Ruột?" 66 y34 s0.8 +1 ; "Dạ dày?" 80 y34 s0.8 +1
+Đọc thư, bạn sẽ hiểu tại sao cô không tin họ. Bác sĩ này nói vi trùng ở túi mật. Bác sĩ kia nói ở ruột. Người thứ ba hứa sẽ thả nếu cô chịu dọn sang bang khác ở, và đừng bao giờ quay lại.
+Với một người bị nhốt mà không có án, thì mỗi câu nói khác nhau ấy, nghe đều giống như nói dối.
+== 23 năm | sad
+@ river dusk : 🏝️ 62 y60 s2.4 ; 🏠 62 y44 s0.8 ; woman 20 sit sad c=grey ; count 0 23 20 20 "năm" s1.2 +1
+Cảnh sát tìm thấy cô ở nhà một người bạn. Họ phải bắc thang trèo qua cửa sổ tầng hai. Lần này cô không chống cự nữa. Cô bước ra, đi rất chậm.
+Họ đưa cô trở lại đúng hòn đảo cũ. Và lần này là mãi mãi. Hai mươi ba năm nữa. Cộng với lần đầu là hai mươi sáu năm bị cách ly, hơn một phần ba cuộc đời.
+@ lab : woman 30 stand c=white ; 🧪 50 y50 s1.2 ; nurse 70 happy ; "Trợ lý phòng thí nghiệm" 50 y16 s1.0 +1
+Dần dần, cô hiền lại. Cô làm việc trong phòng thí nghiệm của bệnh viện, rửa ống nghiệm, chuẩn bị tiêu bản. Cô được phép sang thành phố đi chơi trong ngày, và lần nào cũng tự quay về đúng giờ. Cô làm bánh đem bán cho nhân viên. Có người mua, có người lịch sự nói là mình không đói.
+Các cô y tá kể rằng có hai điều mà ai cũng biết không được nhắc tới trước mặt cô: chữ thương hàn, và câu hỏi, vì sao cô lại quay về bếp.
+@ church grey : ⚰️ 50 y62 s1.6 ; man 26 stand sad c=dark ; woman 74 stand sad c=dark ; "9 người đến tiễn" 50 y16 s1.0 +1
+Ngày 11 tháng 11 năm 1938, sau sáu năm nằm liệt vì đột quỵ, Mary Mallon qua đời, sáu mươi chín tuổi. Chỉ có chín người tới dự lễ tang. Không ai trong số họ chịu nói gì với phóng viên.
+Trên bia mộ, người ta khắc dòng chữ mà có lẽ chính cô đã chọn: xin Chúa Jesus thương xót.
+== Vậy cô có tội không? | mystery
+@ paper : bars "Ca bệnh=51,Người chết=3" ; "Con số chắc chắn về Mary" 50 y12 s0.9
+Con số chắc chắn được ghi lại là năm mươi mốt người bệnh, ba người chết. Con số thật có thể cao hơn, vì cô không bao giờ nói mình đã nấu ở những đâu.
+Trong khi đó, một người mang trùng khác tên Tony Labella làm lây cho hơn một trăm người, năm người chết. Ông ta bị giữ hai tuần rồi được thả. Bạn đã từng nghe tên ông ta chưa? Chưa ai từng nghe cả.
+@ stage : woman 30 stand c=grey ; "Lần 1: không biết" 66 y26 s0.9 ; "Lần 2: đã được báo trước" 70 y44 s0.9 c=red +1 ; "...nhưng cô có tin không?" 66 y62 s0.8 +1
+Lần thứ nhất, cô không thể biết. Lần thứ hai, cô đã được cảnh báo, và vẫn làm. Và có người đã chết vì điều đó.
+Nhưng có lẽ cô thật lòng không tin. Suốt đời, những người mặc áo trắng chỉ quát, bắt, và xin phân của cô. Không ai ngồi xuống, rót cho cô một tách trà, và chỉ cho cô xem vi trùng qua kính hiển vi.
+@ kitchen : you 28 think ; 😷 50 y42 s1.2 ; 🧼 66 y50 s1.2 ; 🚰 82 y50 s1.0 ; "Tôi khỏe mà, có sao đâu" 40 y14 s0.9 +1
+Một trăm năm sau, cả thế giới học lại đúng bài học đó. Khỏe không có nghĩa là không lây. Người gieo bệnh thường không phải kẻ ác, mà chỉ là một người đang đi làm như mọi ngày. Và khi ta bắt một người phải hy sinh vì những người khác, ta cũng nợ người đó một lời giải thích, một công việc, và một chút tử tế.
+Còn bây giờ, nếu bạn sắp vào bếp cắt đào làm kem cho cả nhà, thì bạn biết phải làm gì trước rồi đấy. Vâng. Xà phòng ở ngay kia kìa.

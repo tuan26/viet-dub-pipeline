@@ -1,0 +1,123 @@
+title: 76 tù binh đào 3 đường hầm dưới mũi lính Đức: cuộc đào thoát vĩ đại 1944
+about: 4.000 tấm ván giường, sữa bột, và những chiếc quần rải cát. Kế hoạch vượt ngục táo bạo nhất Thế chiến 2.
+source: History: The Great Escape from Stalag Luft III | https://www.history.com/articles/great-escape-wwii-nazi-stalag-luft-iii
+source: World History Encyclopedia: The Great Escape | https://www.worldhistory.org/article/3044/the-great-escape-from-stalag-luft-iii/
+source: RAF Benevolent Fund: About the Great Escape | https://www.rafbf.org/great-escape/about-the-great-escape
+source: The National Archives: Roger Bushell and the Great Escape | https://www.nationalarchives.gov.uk/explore-the-collection/stories/roger-bushell-and-the-great-escape/
+tags: Great Escape, vượt ngục, Thế chiến 2, tù binh, Stalag Luft III, chuyện có thật
+short: 13-16 | Đào 3 đường hầm / dưới mũi lính gác | Tom, Dick và Harry
+short: 25-28 | Giấu 200 tấn cát / trong... ống quần | Mẹo thông minh nhất của tù binh
+short: 43-46 | Thiếu 6 mét! | Khoảnh khắc nắp hầm mở ra sai chỗ
+== Nhà tù không thể trốn | tense
+@ camp snowing : soldier 24 stand sad c=blue hat=cap ; soldier 38 stand sad c=navy hat=cap ; line 56 40 56 86 s3 c=dark ; line 70 40 70 86 s3 c=dark ; line 84 40 84 86 s3 c=dark ; line 56 52 84 52 s2 c=dark ; line 56 66 84 66 s2 c=dark ; "Stalag Luft III, 1943" 46 y12 s1.0
+Năm 1943, giữa một rừng thông lạnh lẽo ở phía đông nước Đức, có một trại giam dành riêng cho phi công. Tên nó là Stalag Luft III. Trong đó có hàng nghìn người Anh, Mỹ, Canada, Úc, Ba Lan.
+Phần lớn họ đã từng trốn ở trại khác, và bị bắt lại. Nên người Đức xây trại này với một mục tiêu: không một ai được ra.
+@ paper : "Nhà sàn cách đất 60 cm" 50 y20 s0.9 ; "Cát vàng dưới lớp đất xám" 50 y38 s0.9 ; "Máy nghe chôn dưới đất" 50 y56 s0.9 +1 ; "Hàng rào đôi, tháp canh" 50 y74 s0.9 +1
+Họ nghĩ rất kỹ. Nhà gỗ dựng trên cột, cao khỏi mặt đất, để ai đào hầm là thấy ngay. Đất ở đây toàn cát, đào là sụp. Lớp trên màu xám, lớp dưới màu vàng tươi, rắc ra ngoài một nắm là lộ liền.
+Chưa hết, dọc theo hàng rào, họ chôn máy nghe dưới lòng đất, để bắt tiếng cuốc xẻng.
+@ bunker : man 30 point c=navy ; man 52 stand c=blue ; man 66 stand c=grey ; man 80 stand c=brown ; "Roger Bushell: Big X" 50 y12 s1.0
+Nhưng họ đã gom tất cả những tay trốn trại giỏi nhất vào cùng một chỗ. Giống như bạn nhốt tất cả thợ khóa của thành phố vào một căn phòng, rồi khóa cửa lại.
+Người cầm đầu là Roger Bushell, một luật sư, phi công, từng trốn hai lần. Lần trước, gia đình ở Tiệp Khắc giấu anh đã bị xử bắn cả nhà. Mật danh của anh là Big X. Anh nói: không phải hai chục người trốn. Hai trăm người. Trong một đêm.
+== Trò mèo vờn chuột | happy
+@ camp : soldier 26 walk c=grey hat=helmet ; man 52 sit c=blue ; 📋 64 y60 s0.8 ; man 80 shrug c=navy ; "Ghi sổ từng người ra vào" 50 y12 s0.9 +1
+Trong trại có một đội lính Đức mặc áo xanh, chuyên đi rình mò, chui xuống gầm nhà nghe lén. Tù binh gọi họ là lũ chồn. Để đối phó, ngày nào cũng có một người ngồi ngay cổng, ghi vào sổ từng tên chồn vào lúc mấy giờ, ra lúc mấy giờ.
+Ghi công khai, không thèm giấu. Có lần, viên sĩ quan Đức tới mượn cuốn sổ, coi thử lính của mình có trốn về sớm không. Có thật. Hai anh lính bị phạt.
+@ camp : man 22 stand c=blue ; 📖 40 y54 s1.0 ; man 60 walk c=grey ; "Gấp sách lại = nguy hiểm" 50 y12 s0.9 +1
+Khắp trại là những dấu hiệu bí mật. Một người đứng bên cửa sổ, tự nhiên gấp cuốn sách lại. Một người hỉ mũi. Một người chỉnh cánh cửa chớp. Chỉ vài giây sau, ở bên trong, mọi thứ biến mất, và chỉ còn mấy anh đang đánh bài.
+Hơn sáu trăm người biết về ba đường hầm. Suốt một năm. Không một ai nói lộ ra. Bạn thử kể một bí mật cho sáu trăm người xem.
+@ field clear : man 24 run c=blue ; man 40 run c=navy ; line 56 52 76 52 s8 c=brown ; line 58 52 54 86 s4 c=brown ; line 74 52 78 86 s4 c=brown ; "Con ngựa gỗ" 50 y12 s1.0 ; kid 66 dig c=white +1
+Ở khu bên cạnh, có ba anh còn nghĩ ra một mẹo khác. Mỗi ngày, bạn tù khiêng ra sân một cái ngựa gỗ để tập nhảy, đặt đúng một chỗ, gần hàng rào. Lính gác nhìn mãi thấy chán.
+Họ không biết là bên trong bụng ngựa có người đang đào. Tháng 10 năm 1943, cả ba anh chui ra, và về được tới nhà. Con ngựa thành Troy, phiên bản thể thao.
+== Tom, Dick và Harry | mystery
+@ paper : line 10 30 34 30 s8 c=brown ; line 10 50 34 50 s8 c=brown ; line 10 70 34 70 s8 c=brown ; "TOM" 56 y30 s1.1 ; "DICK" 56 y50 s1.1 ; "HARRY" 56 y70 s1.1 ; "Mất 1, còn 2" 80 y50 s0.8 c=red +1
+Kế hoạch của Bushell: đào ba đường hầm cùng một lúc. Nếu quân Đức tìm ra một cái, họ sẽ ăn mừng, và nghĩ là xong rồi. Không ai lại điên tới mức đào ba cái.
+Để giữ bí mật, không ai được nói chữ đường hầm. Chúng có tên người: Tom, Dick và Harry. Ai lỡ miệng thì bị phạt nặng.
+@ room : man 24 push c=blue ; 🔥 50 y58 s1.4 ; 🧱 50 y72 s1.0 ; "Dưới cái lò sưởi đang cháy" 50 y12 s0.9 +1
+Còn miệng hầm? Harry nằm dưới một cái lò sưởi. Lò lúc nào cũng cháy đỏ, để không anh lính nào muốn sờ vào. Muốn xuống thì phải nhấc cả cái lò đang nóng lên, bằng hai cây đòn. Mất chưa tới một phút.
+Dick thì nằm dưới cống nước nhà tắm, bên dưới lớp nước bẩn. Tới hết chiến tranh cũng không ai tìm ra.
+@ cave dim : man 40 crawl c=white ; line 6 60 94 60 s3 c=brown ; line 6 88 94 88 s3 c=brown ; 🕯️ 74 y70 s0.6 ; "Sâu 9 mét, rộng 60 cm" 50 y14 s1.0
+Họ đào thẳng xuống chín mét, sâu hơn tầm của máy nghe. Rồi mới đào ngang. Đường hầm chỉ rộng sáu chục phân, vừa một người nằm sấp mà bò. Cát có thể đổ ập xuống bất kỳ lúc nào.
+Có những anh bị chôn sống mấy lần trong một tuần. Đồng đội nắm chân kéo ra, phủi cát, cho uống miếng nước, rồi lại chui vào.
+@ bedroom : man 26 lie sad c=blue ; 🛏️ 60 y56 s2.0 ; ❌ 60 y64 s0.9 +1 ; "4.000 tấm ván giường" 50 y12 s1.0
+Muốn cát không sụp thì phải có gỗ chống. Gỗ ở đâu? Ở dưới lưng bạn đó. Mỗi cái giường ban đầu có hai chục tấm ván. Tới cuối thì còn tám tấm, nằm võng xuống như cái võng.
+Họ gom được khoảng bốn nghìn tấm ván giường, cộng thêm chín chục cái giường, năm chục cái bàn, một nghìn bảy trăm cái mền, và một nghìn cây đèn. Người Đức sau này lập danh sách, mà không tin vào mắt mình.
+== Nhà máy trong trại giam | happy
+@ cave : man 24 push c=white ; %pump 40 y60 s1.0 ; 🥫 56 y64 s1.0 ; 🥫 66 y64 s1.0 ; 🥫 76 y64 s1.0 ; "Ống dẫn khí từ lon sữa bột" 50 y14 s0.9 +1
+Dưới đó không có không khí. Vậy là họ lấy lon sữa bột do Hội Chữ thập đỏ gửi, cắt hai đầu, nối lại thành ống dài cả trăm mét. Bơm hơi thì làm từ ba lô và gậy khúc côn cầu.
+Đèn lúc đầu đốt bằng mỡ vớt từ nồi súp. Sau đó, có người chôm được ba trăm mét dây điện của mấy anh thợ Đức, và câu trộm điện của trại.
+@ cave : man 30 lie c=white ; line 8 86 92 86 s3 c=brown ; 📦 62 y78 s1.0 ; arrow 70 70 90 70 c=blue ; "Có cả đường ray xe goòng" 50 y14 s0.9
+Có cả một đường ray bằng gỗ, với xe goòng kéo bằng dây. Người nằm lên, ngoắc một cái, ở đầu kia có người kéo. Hai nhà ga dọc đường được đặt tên theo hai chỗ nổi tiếng ở London: Piccadilly và Leicester Square.
+Vậy là ở độ sâu chín mét dưới một trại giam Đức Quốc xã, có một tuyến tàu điện ngầm.
+@ field : man 26 walk c=blue ; man 42 walk c=navy ; man 58 walk c=grey ; "Chim cánh cụt" 50 y12 s1.1 ; line 24 84 28 88 s3 c=gold +1 ; line 40 84 44 88 s3 c=gold +1
+Giờ tới bài toán khó nhất: hai trăm tấn cát vàng thì giấu đi đâu? Họ may những cái túi dài từ quần lót cũ, đựng đầy cát, đeo bên trong ống quần. Có sợi dây nối lên túi áo.
+Ra sân, vừa đi vừa giật dây, cát rơi ra, người đi sau lấy chân đạp trộn vào đất. Vì đi lạch bạch, nên họ được gọi là chim cánh cụt.
+@ field : man 24 fight c=blue ; man 38 fight L c=red ; man 60 dig c=grey ; 🥕 74 y64 s0.8 ; "Tập võ cho bụi tung lên" 50 y12 s0.9 +1
+Có ngày, người ta tổ chức tập võ, tập nhảy, để đất tung lên cho dễ trộn. Có người trồng vườn rau rất chăm, với những luống đất ngày càng cao. Hơn hai trăm anh chim cánh cụt đã đi khoảng hai chục nghìn chuyến.
+Mùa đông tuyết trắng xóa, không rải được nữa, thì họ đổ hết xuống dưới hàng ghế của nhà hát trong trại.
+@ office night : man 26 write c=blue ; 📄 48 y54 s1.0 ; 🧥 64 y54 s1.2 ; 🧭 80 y56 s1.0 ; "Xưởng làm giấy tờ giả" 50 y12 s1.0
+Trốn ra rồi thì đi đâu? Phải có giấy tờ, quần áo, bản đồ. Họ mở hẳn một xưởng. Thợ may biến quân phục thành áo vest, nhuộm bằng xi đánh giày. La bàn làm từ đĩa hát nấu chảy, bên trong có miếng dao cạo nhiễm từ.
+Dưới đáy còn khắc chữ đàng hoàng: sản xuất tại Stalag Luft III, xin giữ bản quyền.
+@ office : man 26 smug c=blue ; ☕ 46 y56 s0.9 ; 🍫 58 y56 s0.9 ; soldier 78 happy c=grey hat=helmet ; "Đổi sô cô la lấy... thẻ căn cước" 50 y12 s0.8 +1
+Lấy mẫu giấy tờ ở đâu ra? Lính Đức cũng đói. Tù binh thì có cà phê thật, sô cô la thật trong thùng quà. Mời một điếu thuốc, một ly cà phê, nói chuyện vợ con. Rồi hôm sau nhờ mua giùm cuộn phim.
+Người lính đó sợ bị lộ, nên lần sau phải giúp tiếp. Vậy là họ có máy ảnh, có mẫu dấu, có cả giờ tàu chạy.
+== Tom bị lộ | tense
+@ forest : soldier 26 point c=grey hat=helmet ; 🪓 46 y56 s1.0 ; 🧱 64 y60 s1.4 ; "Tháng 9 / 1943: mất Tom" 50 y12 s0.9 c=red
+Mùa hè năm 1943, Tom sắp xong. Chỉ còn vài mét nữa là tới rừng. Đúng lúc đó, quân Đức đốn hết cây rừng, để xây thêm một khu trại mới. Rồi một anh lính lỡ tay làm rơi cái đục, và nó kêu một tiếng lạ.
+Họ tìm ra Tom. Họ mừng rỡ, chụp hình, rồi nhét thuốc nổ vào. Nổ mạnh quá, bay luôn cái nóc nhà và một tháp canh.
+@ room night : man 28 stand sad c=blue ; man 44 think c=navy ; 🔥 74 y58 s1.2 ; "Còn Harry" 50 y12 s1.1 +1
+Tù binh giả bộ buồn rầu. Mà cũng buồn thật. Rồi họ nghỉ đào vài tháng, cho người Đức yên tâm. Đúng như Bushell tính: tìm được cái hầm thứ chín mươi mấy từ trước tới giờ rồi, thì còn gì nữa mà tìm.
+Tháng Giêng năm 1944, giữa mùa đông, họ mở lại Harry.
+== Những thứ nhỏ xíu | calm
+@ cave night stars : man 34 up happy c=white ; "Thấy sao trời qua lỗ hầm" 50 y88 s0.9 +1
+Trong số những người đào hầm có những anh sợ chỗ chật. Mỗi ngày họ vẫn chui xuống, mồ hôi lạnh ướt hết áo. Có anh, tới đêm cuối cùng thì chân không chịu bước nữa. Anh nhường lại chỗ, và không ai nói một lời trách móc.
+Có những người đã góp sức suốt một năm, may hàng chục bộ đồ cho người khác, mà ngay từ đầu đã biết là mình không có tên.
+@ camp : man 24 bow sad c=blue ; man 44 stand c=navy ; ✋ 62 y46 s1.0 ; "Người Mỹ bị chuyển đi" 50 y12 s1.0 +1
+Nhiều người Mỹ cũng góp tay đào. Nhưng vài tháng trước đêm đó, quân Đức chuyển hết họ sang một khu khác. Họ đứng bên kia hàng rào, nhìn sang, và chúc may mắn bằng mắt.
+Vậy nên khi Hollywood làm phim, với tài tử Steve McQueen cưỡi xe máy bay qua hàng rào kẽm gai, các cựu tù binh xem xong thì cười. Đẹp thì đẹp thật. Nhưng hôm đó không có ai là người Mỹ, và cũng chẳng có chiếc xe máy nào.
+== Đêm 24 tháng 3 | epic
+@ camp night snowing : man 20 stand c=brown hat=fedora ; man 34 stand c=grey hat=bowler ; man 48 stand c=navy hat=fedora ; man 62 stand c=black hat=cap ; "200 người, rút thăm" 50 y12 s1.0
+Đêm 24 tháng 3 năm 1944, không trăng. Sáu trăm người đã góp sức, nhưng chỉ có hai trăm chỗ. Ai nói tiếng Đức giỏi thì đi trước. Còn lại thì rút thăm.
+Tối đó, trong căn nhà gỗ số 104, người ta ngồi chật cứng. Có người mặc áo công nhân, có người mặc như thương gia. Có một người mặc nguyên bộ quân phục Đức tự may, làm ai cũng giật thót.
+@ forest night snowing : man 30 crawl shock c=brown ; line 40 86 60 86 s4 c=red +1 ; "Thiếu 6 mét!" 50 y12 s1.3 c=red +1 ; soldier 82 stand c=grey
+Mười giờ rưỡi tối, người đầu tiên đẩy nắp hầm lên. Anh thò đầu ra, thấy sao trời, hít một hơi thật sâu. Rồi anh nhìn quanh, và lạnh cả người.
+Hầm bị ngắn. Miệng hầm không nằm trong rừng, mà ở ngay bãi đất trống, cách bìa rừng mấy mét. Tháp canh chỉ cách đó chừng mười lăm mét.
+@ forest night snowing : man 20 crawl c=grey ; line 28 84 66 80 s2 c=brown ; man 72 kneel c=brown ; "Giật dây 2 cái: chạy!" 50 y12 s1.0 +1
+Lùi lại cũng không được, vì giấy tờ đều đóng dấu ngày hôm nay. Vậy nên họ nghĩ ra một mẹo. Người ra trước núp ở bìa rừng, cầm một sợi dây. Lính gác đi qua, thì giật hai cái. Người sau bò lên và chạy.
+Thay vì mỗi phút một người, giờ thì mười phút mới được một người.
+@ cave black : man 34 crawl scared c=white ; "Còi báo động: cúp điện" 50 y14 s1.0 ; 🪨 66 y40 s1.0 drop +1
+Nửa đêm, máy bay Đồng minh tới ném bom Berlin. Cả trại cúp điện. Đường hầm tối đen. Rồi cát sụp một đoạn, phải đào lại. Có người mang vali to quá, bị kẹt cứng.
+Ở trên nhà 104, hơn một trăm người vẫn ngồi chờ, nhìn đồng hồ, và hiểu rằng sẽ không tới lượt mình.
+@ forest dawn snowing : man 24 armsout shock c=brown ; soldier 66 shock L c=grey hat=helmet ; count 0 76 44 20 "người đã ra" s1.0 +1
+Năm giờ kém sáng, một lính gác bước lệch khỏi đường quen, để đi vệ sinh. Anh ta suýt giẫm lên một người đang nằm trên tuyết, ngay miệng hầm. Tiếng súng nổ.
+Bảy mươi sáu người đã ra ngoài. Người thứ bảy mươi bảy giơ hai tay lên trời.
+== Buổi sáng ở căn nhà 104 | tense
+@ room dawn : man 24 sit sad c=blue ; man 38 sit sad c=navy ; 🔥 58 y60 s1.0 ; 📄 58 y44 s0.6 ; soldier 82 guard L c=grey hat=helmet ; "Đốt hết giấy tờ, thật nhanh" 50 y12 s0.9
+Trong căn nhà 104, những người còn lại vội vã đốt hết giấy tờ giả, ăn cho hết chỗ sô cô la dành dụm cả năm. Lính Đức bao vây bên ngoài. Trời lạnh dưới không, họ bắt từng người ra đứng trên tuyết.
+Viên chỉ huy trại, ông đại tá von Lindeiner, mặt trắng bệch. Ông vốn là người tử tế. Ông biết điều gì sẽ xảy ra với ông, và với những người kia.
+@ cave dim : soldier 40 crawl c=grey hat=helmet ; "Chui vào từ đầu bên kia" 50 y14 s0.9 +1
+Lính Đức tìm mãi không ra cửa hầm nằm ở đâu trong trại. Cuối cùng một tên chồn chui vào từ lỗ ngoài rừng, bò ngược cả trăm mét, rồi mắc kẹt ở dưới cái lò sưởi, gõ cửa rối rít xin ra.
+Mấy anh tù binh đứng nhìn nhau. Rồi, thương tình, họ nhấc lò sưởi lên và mở cửa cho anh ta.
+== Bảy mươi sáu người giữa nước Đức | tense
+@ village snowing : man 26 walk c=brown hat=fedora ; man 40 walk c=grey hat=cap ; soldier 66 stand c=grey hat=helmet ; soldier 80 stand c=grey hat=helmet ; "Cả nước Đức đi lùng" 50 y12 s1.0
+Đó là mùa đông lạnh nhất trong ba chục năm. Tuyết ngập tới đùi. Nhiều người lỡ chuyến tàu vì không tìm ra lối vào nhà ga trong bóng tối. Cả nước Đức được báo động. Mấy chục nghìn người bỏ việc để đi lùng họ.
+Có anh bị lộ chỉ vì một câu tiếng Anh. Lính Đức nói: chúc may mắn. Anh trả lời theo thói quen: cảm ơn. Bằng tiếng Anh.
+@ sea dawn : %ship 60 y56 s1.6 ; man 20 happy c=brown ; man 34 happy c=grey ; "2 người Na Uy" 26 y12 s0.9 ; "1 người Hà Lan" 72 y12 s0.9 +1
+Bảy mươi ba người bị bắt lại. Chỉ có ba người thoát. Hai anh người Na Uy, Per Bergsland và Jens Müller, trốn lên một chiếc tàu đi Thụy Điển. Anh người Hà Lan, Bram van der Stok, đi tàu hỏa, đi bộ, băng qua cả châu Âu, tới tận Tây Ban Nha.
+Cả ba đều giống nhau một điểm: họ nói tiếng Đức như người Đức.
+== Năm mươi | sad
+@ office grey : officer 30 angry point c=dark ; count 0 50 66 40 "người" s1.6 c=red +1 ; "Lệnh của Hitler" 50 y12 s1.0
+Hitler nổi điên. Lúc đầu ông ta đòi giết hết. Các tướng can, vì tù binh được luật quốc tế bảo vệ. Cuối cùng ông ta ra lệnh: hơn một nửa. Người ta ngồi chọn từng tấm thẻ. Ai còn trẻ quá thì bỏ qua. Ai có vợ con thì, đôi khi, cũng bỏ qua.
+Năm mươi người bị chở đi, từng nhóm nhỏ, dừng lại bên đường cho họ xuống nghỉ chân. Trong đó có Roger Bushell, ba mươi ba tuổi.
+@ camp grey : officer 26 bow sad c=grey ; man 56 stand angry c=blue ; "Bao nhiêu người bị thương?" 50 y12 s0.8 ; "Không ai cả" 34 y28 s0.9 +1
+Viên sĩ quan Đức coi trại đọc thông báo, mà không dám nhìn vào mắt ai: năm mươi người bị bắn vì chống cự. Sĩ quan Anh hỏi: vậy có bao nhiêu người chỉ bị thương? Im lặng. Rồi ông ta nói: không có ai.
+Cả trại hiểu. Nhiều lính gác trong trại cũng thấy xấu hổ. Họ cho tù binh ra ngoài, xây một đài tưởng niệm bằng đá cho bạn mình. Nó vẫn còn ở đó.
+@ court : judge 50 point ; soldier 20 sad c=grey hat=helmet ; police 82 stand ; "Truy tìm suốt 3 năm" 50 y12 s1.0 +1
+Sau chiến tranh, nước Anh cử người đi tìm từng tên đã bóp cò. Suốt ba năm, họ lục trong đống tro tàn của châu Âu. Hơn một chục tên phải đền tội.
+Còn đường hầm Harry thì bị quân Đức đổ nước thải và cát xuống, lấp kín lại. Nhưng ngay sau đó, trong trại, người ta bắt đầu đào một cái mới. Tên nó là George. Họ giấu cát dưới hàng ghế nhà hát.
+== Có đáng không? | calm
+@ field dusk : you 26 think ; 🪦 58 y60 s1.0 ; 🌲 80 y54 s1.6 ; "76 thoát, 3 tự do, 50 mất" 50 y12 s0.9
+Nhiều người đã hỏi như vậy. Ba người tự do, đổi bằng năm mươi mạng. Bushell không phải không biết. Anh từng nói rằng, dù không ai về tới nhà, thì việc làm cho kẻ thù phải điều hàng chục nghìn người đi tìm cũng đã là đánh trận rồi.
+Có người sống sót đồng ý với anh. Có người thì không. Cả hai đều đã ở đó, nên cả hai đều có quyền nói. Chúng ta thì chỉ có thể nghe.
+@ forest clear : elder 26 stand happy c=navy hat=beret ; line 44 84 90 84 s4 c=khaki ; "Con đường dài đúng 102 mét" 50 y12 s0.9 +1
+Bây giờ nơi đó thuộc về Ba Lan. Giữa rừng thông, có một lối đi bằng đá, hẹp sáu chục phân, dài hơn một trăm mét, chạy đúng phía trên đường hầm cũ. Trên đó khắc tên những người đã bò qua.
+Nếu bạn đi hết lối đó, tới cuối, bạn sẽ thấy nó dừng lại ngay trước hàng cây. Thiếu mất vài mét. Đôi khi, cả một đời người cũng vậy: chỉ thiếu có vài mét. Mà họ vẫn chạy.

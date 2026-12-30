@@ -220,6 +220,10 @@ Trang **Cài đặt** trên dashboard có một dòng cho mỗi ngôn ngữ: có
 sau khi duyệt. Lưu là có tác dụng ngay và được dùng thay cho `extra_languages`, `[shorts] auto`, `count` và `[youtube] auto`, `privacy`,
 `made_for_kids` trong `pipeline.toml`.
 
+**Giọng đọc tiếng Việt** (Cài đặt → Giọng đọc tiếng Việt): 14 giọng nam, nữ ba miền chạy ngay trên máy bằng
+[VieNeu-TTS](https://github.com/pnnbao97/VieNeu-TTS) (Apache 2.0, không tốn tiền, lần đầu tải khoảng 600 MB) và 2 giọng qua mạng của
+Microsoft. Mặc định xoay vòng, mỗi video một giọng; một video giữ một giọng từ đầu đến cuối. Nghe thử ngay trên trang.
+
 Dòng **Video gốc** giữ nguyên video và giọng thật, không lồng tiếng: vẫn cắt được Short có phụ đề, duyệt và đăng như các bản khác.
 Mặc định tắt. Bản này được làm sau khi bản tiếng Việt xong, vì dùng lại lời thoại đã nhận dạng. Muốn đăng thì chọn kênh cho
 "Video gốc" ở trang Phát hành.

@@ -1,0 +1,125 @@
+title: 9 người rạch lều chạy ra tuyết lúc nửa đêm: bí ẩn đèo Dyatlov
+about: Năm 1959, chín sinh viên giỏi leo núi rạch lều từ bên trong, chạy chân trần ra ngoài trời âm 25 độ.
+source: National Geographic: Has science solved history's greatest adventure mystery? | https://www.nationalgeographic.com/science/article/has-science-solved-history-greatest-adventure-mystery-dyatlov
+source: Nature: Communications Earth & Environment 2022, Dyatlov | https://www.nature.com/articles/s43247-022-00393-x
+source: EPFL: Using science to explore a 60-year-old Russian mystery | https://longread.epfl.ch/en/dossier/q
+source: Wikipedia: Dyatlov Pass incident | https://en.wikipedia.org/wiki/Dyatlov_Pass_incident
+tags: Dyatlov, bí ẩn, đèo Dyatlov, núi Ural, tuyết lở, chuyện có thật, khoa học
+short: 3-8 | Rạch lều từ BÊN TRONG / rồi chạy chân trần | Điều gì khiến 9 người bỏ hết áo ấm mà chạy?
+short: 25-29 | Xương gãy / mà da không trầy | Vết thương kỳ lạ khiến người ta tin có quái vật
+short: 52-57 | Phim hoạt hình Disney / giải mã bí ẩn 60 năm | Bông tuyết trong phim Frozen đã giúp tìm ra câu trả lời
+== Chiếc lều trống | mystery
+@ snow night snowing : ⛺ 60 y60 s2.0 ; police 24 think hat=furcap ; "26 / 2 / 1959" 50 y14 s1.1
+Dãy núi Ural, nước Nga, cuối tháng 2 năm 1959. Một nhóm tìm kiếm lội tuyết lên một sườn núi trọc. Họ đang tìm chín sinh viên mất tích đã gần ba tuần. Rồi họ thấy một chiếc lều, bị tuyết phủ một nửa.
+Họ gọi. Không ai trả lời. Bên trong lều, chín cái ba lô, chín chiếc áo ấm, chín đôi giày xếp ngay ngắn. Một đĩa thịt mỡ đã cắt sẵn, như thể ai đó sắp ăn tối.
+@ dark : ⛺ 36 y48 s2.4 ; ✂️ 62 y40 s1.0 ; arrow 48 48 66 56 c=red ; "Rạch từ BÊN TRONG" 60 y80 s1.1 c=red +1
+Nhưng có một thứ không bình thường chút nào. Vải lều bị rạch toạc. Soi từng sợi vải, người ta thấy vết dao đi từ bên trong ra ngoài.
+Tức là không ai xông vào cả. Chính những người trong lều đã rạch lều để thoát ra. Mà cửa lều thì vẫn ở đó. Họ thậm chí không có thời gian để mở cửa.
+@ snow night : 👣 30 y72 s0.8 ; 👣 42 y68 s0.8 ; 👣 54 y64 s0.8 ; 👣 66 y60 s0.8 ; arrow 28 54 74 40 c=blue ; "Chân trần. -25 °C" 50 y18 s1.1 +1
+Từ chiếc lều, dấu chân đi xuống dốc về phía khu rừng, kéo dài hơn năm trăm mét. Chín người. Có dấu chân đi tất, có dấu chân đi một chiếc giày, có dấu chân trần.
+Đêm đó khoảng âm hai mươi lăm độ, gió mạnh. Không áo ấm, bạn có chừng vài tiếng để sống.
+@ yellow : "9 người leo núi giỏi" 50 y24 s1.1 ; ❓ 50 y56 s2.4 ; "Sợ cái gì?" 80 y56 s1.1 +1
+Vì họ không phải là dân tay mơ. Họ là những người trượt tuyết đường dài giỏi nhất trường, đang đi chuyến khó nhất để lấy bằng cao nhất.
+Vậy thì cái gì ở trong bóng tối đáng sợ tới mức, chín người như thế thà chạy chân trần ra ngoài tuyết, còn hơn ở lại thêm một giây?
+== Những người trẻ cười rất tươi | happy
+@ snow clear : man 16 happy c=red hat=beanie ; man 28 happy c=green hat=beanie ; woman 40 happy c=purple hat=beanie ; man 52 happy hat=beanie ; woman 64 happy hat=beanie ; man 76 happy c=brown hat=beanie ; "Igor Dyatlov, 23 tuổi" 40 y14 s0.9
+Trưởng nhóm là Igor Dyatlov, hai mươi ba tuổi, sinh viên ngành vô tuyến, giỏi tới mức tự chế được cả cái bếp lò gấp gọn để sưởi trong lều. Đi cùng anh là bảy chàng trai và hai cô gái. Người lớn tuổi nhất ba mươi bảy tuổi, cựu chiến binh, xin đi theo vào phút chót, có mấy cái răng vàng và rất nhiều bài hát hay.
+Họ có máy ảnh, và có một cuốn nhật ký chung. Ảnh nào cũng cười. Họ ném tuyết, giả vờ ngã, đội mũ của nhau. Họ còn làm một tờ báo tường vui, kể chuyện người tuyết sống ở vùng Ural.
+@ village snowing : man 30 sad c=brown hat=beanie ; man 60 stand c=red hat=beanie ; "Đau khớp quá, tớ về đây" 34 y18 s0.9 +1
+Lúc đầu họ có mười người. Nhưng Yuri Yudin bị đau khớp dữ dội, và phải quay về ngay từ ngôi làng cuối cùng. Anh ôm từng người bạn, chia lại đồ trong ba lô cho họ, và hẹn gặp lại ở trường.
+Anh sống tới năm bảy mươi lăm tuổi. Suốt đời, anh nói rằng nếu có thể hỏi Chúa một câu duy nhất, anh sẽ hỏi: đêm đó, chuyện gì đã xảy ra với các bạn của con?
+@ mountain dusk snowing : man 20 walk c=red hat=beanie to34 ; man 32 walk c=green hat=beanie to46 ; woman 44 walk c=purple hat=beanie to58 ; "1 / 2 / 1959" 50 y14 s1.1 ; ⛺ 80 y60 s1.4 +1
+Ngày 1 tháng 2, họ lên đèo. Tuyết mù, gió thổi ngược, họ đi lệch hướng, lên tới sườn một ngọn núi. Người Mansi bản địa gọi nó là Kholat Syakhl. Dịch ra là núi chết, vì trên đó chẳng có con thú nào để săn.
+Thay vì quay xuống rừng, nơi có củi và khuất gió, Dyatlov quyết định dựng lều ngay trên sườn dốc. Họ đào vào lớp tuyết để có chỗ bằng phẳng mà nằm. Hãy nhớ kỹ chi tiết này.
+== Bữa tối cuối cùng | calm
+@ tent night : man 20 sit happy c=red hat=beanie ; man 36 sit happy c=green ; woman 52 sit write c=purple ; woman 68 sit happy ; 🕯️ 84 y58 s0.8 ; "Không ai đốt lò sưởi" 50 y14 s0.9 +1
+Hãy ghé vào chiếc lều đó một lát, lúc khoảng sáu, bảy giờ tối. Bên trong chật, ấm hơi người. Có người cởi giày, vắt tất ướt lên ba lô cho khô. Có người cắt thịt mỡ. Có tiếng đàn măng đô lin.
+Tối đó họ không đốt cái lò tự chế, vì trên núi không có củi. Vậy nên trong lều tối, chỉ có đèn pin. Họ mặc một nửa đồ, ai cũng lười xỏ giày trở lại.
+@ tent night : ❄️ 20 y20 s1.0 drop ; man 34 lie sleep c=red ; woman 62 lie sleep c=purple ; "Gió: 10 mét / giây" 50 y14 s1.0 +1
+Hai người ra ngoài đi vệ sinh, nên còn mặc đủ áo. Chi tiết nhỏ xíu đó, về sau, sẽ khiến người ta tranh cãi hàng chục năm trời.
+Những người khác nằm xuống, đầu hướng về phía đỉnh dốc, lưng đặt trên một lớp ván trượt. Ngoài kia gió thổi mỗi lúc một mạnh, và tuyết từ trên đỉnh cứ lặng lẽ trôi xuống. Họ ngủ thiếp đi.
+== Dưới gốc cây tuyết tùng | sad
+@ forest night snowing : 🌲 60 y50 s2.4 ; 🔥 40 y70 s0.8 ; "1,5 km cách lều" 50 y14 s1.0 +1
+Đội tìm kiếm lần theo dấu chân xuống tới bìa rừng. Dưới một gốc cây tuyết tùng cổ thụ có dấu vết của một đống lửa nhỏ. Cạnh đó là hai chàng trai, chỉ mặc đồ lót, đã chết cóng.
+Cành cây trên cao bị bẻ gãy, tới tận năm mét. Có ai đó đã trèo lên. Để lấy củi? Hay là để nhìn về phía cái lều, xem nó còn ở đó hay không?
+@ snow night snowing : man 24 lie c=red ; woman 48 lie c=purple ; man 72 lie c=green ; arrow 80 44 14 44 c=blue ; "Đang quay về lều" 50 y20 s1.1 +1
+Giữa gốc cây và chiếc lều, họ tìm thấy thêm ba người, trong đó có Dyatlov. Họ nằm cách nhau vài trăm mét, trong tư thế như đang cố bò lên dốc.
+Họ đang tìm cách quay về lều. Tức là cái thứ khiến họ sợ hãi, tới lúc đó, có lẽ đã không còn ở đó nữa. Nhưng cơ thể họ thì không còn đủ sức.
+@ river snowing : police 24 shock hat=furcap ; "Tháng 5" 24 y18 s1.1 ; ❄️ 60 y60 s1.8 ; "4 người còn lại" 64 y30 s1.0 +1
+Còn thiếu bốn người. Phải đợi tới tháng 5, khi tuyết bắt đầu tan, người ta mới tìm thấy họ dưới một khe suối, vùi trong bốn mét tuyết.
+Họ mặc ấm hơn những người kia. Họ mang trên mình quần áo cắt ra từ người những bạn đã chết trước. Và chính bốn cái xác này đã biến một tai nạn thành bí ẩn của thế kỷ.
+== Những vết thương không giải thích nổi | tense
+@ hospital dim : doctor 26 shock ; 🩻 60 y46 s2.2 ; "Như bị ô tô đâm" 56 y16 s1.1 c=red +1
+Bác sĩ khám nghiệm sững người. Một người bị vỡ hộp sọ. Hai người khác bị gãy một loạt xương sườn, dập nát cả lồng ngực. Ông nói lực gây ra chấn thương này phải ngang với một vụ tai nạn xe hơi.
+Vậy mà bên ngoài da, gần như không có vết bầm hay vết rách nào tương xứng. Giống như họ bị một thứ gì đó rất lớn, và rất mềm, ép xuống.
+@ dark : 👅 34 y44 s1.6 ; 👁️ 64 y44 s1.6 ; "Không còn" 50 y78 s1.2 +1
+Một cô gái không còn lưỡi. Hai người không còn mắt. Bạn có thể tưởng tượng người ta đã đồn đại những gì.
+Trên quần áo của vài người, máy đo còn thấy có phóng xạ. Và người trong vùng kể rằng, mùa đông năm đó, họ thấy những quả cầu lửa màu cam bay trên trời.
+@ office : police 30 write ; 📁 54 y50 s1.4 ; "Một sức mạnh tự nhiên" 60 y18 s0.9 ; "không thể chống lại" 60 y30 s0.9 +1
+Ba tháng sau, cuộc điều tra đột ngột đóng lại. Kết luận chỉ vỏn vẹn một câu: họ chết vì một sức mạnh tự nhiên không thể chống lại. Hồ sơ bị cất vào kho. Khu vực đó bị cấm lui tới ba năm.
+Nếu mục đích là để người ta thôi tò mò, thì đó là câu kết luận tệ nhất trong lịch sử loài người.
+== 75 giả thuyết | mystery
+@ stage : 👽 18 y40 s1.4 ; 🦍 38 y40 s1.4 ; 🚀 58 y40 s1.4 ; 🕵️ 78 y40 s1.4 ; "UFO" 18 y66 s0.8 ; "Người tuyết" 38 y66 s0.8 ; "Tên lửa" 60 y74 s0.8 ; "Gián điệp" 78 y66 s0.8
+Người ta đếm được cả thảy bảy mươi lăm giả thuyết. Người ngoài hành tinh. Người tuyết Yeti. Thử nghiệm tên lửa bí mật. Gián điệp Mỹ. Tù nhân vượt ngục. Nấm gây ảo giác. Hai chàng trai đánh nhau giành một cô gái.
+Lúc đầu, cảnh sát còn nghi người Mansi. Họ là dân tộc bản địa chăn tuần lộc quanh đó. Sau khi điều tra, chẳng tìm được dấu chân lạ nào. Mà chính người Mansi lại là những người đi tìm nhiệt tình nhất.
+@ lab : scientist 26 point ; 🎵 54 y40 s1.4 float ; 🌬️ 74 y42 s1.4 ; "Âm thanh gây hoảng loạn?" 60 y16 s0.9 +1
+Có một giả thuyết nghe rất khoa học: gió thổi qua đỉnh núi tròn tạo ra những dòng xoáy, phát ra âm thanh cực trầm mà tai người không nghe được, nhưng làm cho người ta thấy bồn chồn, khó thở, hoảng sợ vô cớ.
+Nghe hay thật. Nhưng gió thì đâu có làm gãy xương sườn.
+@ paper : 👅 20 y32 s1.0 ; arrow 28 32 42 32 ; "suối + thú nhỏ" 64 y32 s0.9 ; ☢️ 20 y52 s1.0 +1 ; arrow 28 52 42 52 +1 ; "nơi làm việc cũ" 64 y52 s0.9 +1 ; 🔥 20 y72 s1.0 +2 ; arrow 28 72 42 72 +2 ; "tên lửa... tháng sau" 66 y72 s0.9 +2
+Thật ra, nhiều chi tiết rùng rợn có lời giải khá buồn tẻ. Mắt và lưỡi? Bốn người đó nằm dưới dòng suối suốt ba tháng. Phần mềm thì phân hủy trước, và rừng thì có thú nhỏ.
+Phóng xạ? Có hai người trong nhóm từng làm việc ở cơ sở hạt nhân, một người từng tham gia dọn dẹp sau một tai nạn hạt nhân lớn.
+Còn quả cầu lửa thì có thật, nhưng phần lớn là tên lửa quân sự, được nhìn thấy vào khoảng nửa tháng tới hai tháng sau cái đêm hôm đó.
+== Kẻ tình nghi quá hiển nhiên | tense
+@ mountain snowing : ❄️ 30 y34 s2.0 ; "Tuyết lở?" 60 y20 s1.4 ; scientist 76 shrug c=dark ; "Dốc quá thoải!" 74 y36 s0.9 +1
+Vậy sao không phải là tuyết lở? Đó là thứ đầu tiên ai cũng nghĩ tới. Nhưng có bốn lý do khiến người ta gạt nó đi.
+Đội tìm kiếm không thấy dấu vết tuyết lở. Con dốc trông thoải quá, chưa tới ba mươi độ. Nếu có lở thì cũng phải là lúc họ vừa đào tuyết, chứ sao lại đợi tới nhiều tiếng sau? Và tuyết lở thường không gây ra kiểu vết thương như vậy.
+@ office : man 26 stand c=dark ; 📜 54 y46 s1.6 ; "2019: mở lại hồ sơ" 56 y16 s1.0 ; woman 80 angry ; "Chúng tôi không tin!" 72 y34 s0.8 +1
+Năm 2019, sáu mươi năm sau, nước Nga mở lại vụ án. Năm sau họ tuyên bố: là do tuyết lở. Hết.
+Gia đình các nạn nhân nổi giận. Nói thế thì ai nói chẳng được, bằng chứng đâu? Bốn câu hỏi kia vẫn nằm nguyên ở đó.
+@ office : scientist 28 phone c=dark ; "Zurich, 10/2019" 60 y20 s1.0 ; ⛺ 66 y50 s1.6 +1
+Cùng tháng đó, ở Thụy Sĩ, điện thoại của giáo sư Alexander Puzrin reo lên. Một nhà báo hỏi: thưa ông, ông nghĩ gì về vụ đèo Dyatlov?
+Ông là người gốc Nga, chuyên nghiên cứu về lở đất. Và ông chưa từng nghe tới cái tên đó. Ông hẹn hôm sau trả lời. Đêm đó ông đọc hồ sơ, và không ngủ được.
+== Ngọn núi ở Thụy Sĩ | calm
+@ lab : scientist 24 point ; scientist 40 think c=dark ; 📊 66 y46 s1.8 ; "Họ thử lại từ đầu" 50 y16 s1.0 +1
+Puzrin và Gaume bắt đầu theo cách của dân kỹ thuật: không hỏi ai có tội, mà hỏi từng con số. Dốc bao nhiêu độ? Tuyết nặng bao nhiêu ký? Gió thổi mấy tiếng?
+Vợ của Puzrin cũng là người Nga. Khi ông kể rằng mình đang nghiên cứu vụ Dyatlov, bà nhìn ông với một vẻ kính trọng chưa từng có. Ông bảo đó là phần thưởng đầu tiên của công trình này.
+== Tấm bẫy trong tuyết | epic
+@ paper : line 10 26 90 66 s4 c=grey ; line 10 34 90 74 s8 c=blue ; ⛺ 52 y44 s1.2 ; "Lớp tuyết yếu" 26 y62 s0.9 c=blue ; arrow 52 14 52 28 c=red +1 ; "Vết cắt" 64 y22 s0.9 c=red +1
+Ông rủ Johan Gaume, một chuyên gia về tuyết, cùng tính. Họ phát hiện ra điều thứ nhất: con dốc đó nhìn thì thoải, nhưng tuyết đã lấp phẳng mất hình dạng thật. Bên dưới, chỗ dựng lều dốc gần ba mươi độ. Vừa đủ nguy hiểm.
+Điều thứ hai: khi đào chỗ dựng lều, họ đã cắt ngang sườn tuyết. Giống như bạn rút bớt mấy cuốn sách ở chân một chồng sách nghiêng.
+@ mountain night snowing : ⛺ 60 y60 s1.6 ; arrow 14 30 46 44 c=blue ; count 0 9 30 60 "giờ sau" s1.2 +1
+Vậy sao nó không sập ngay? Vì gió. Đêm đó, gió từ trên đỉnh thổi xuống, mỗi giờ lại đem thêm một ít tuyết đắp lên phía trên lều.
+Mô hình của họ cho ra kết quả: tùy theo gió, phải mất từ bảy tiếng rưỡi tới mười ba tiếng rưỡi sau khi đào, tảng tuyết mới gãy. Vừa khớp với kết quả khám nghiệm: họ chết khoảng sáu tới tám tiếng sau bữa ăn cuối.
+@ paper : ❄️ 40 y40 s1.6 ; "chỉ dài 5 mét" 30 y70 s0.9 ; 🚙 74 y42 s1.4 ; "nặng cỡ xe SUV" 74 y70 s0.9 +1
+Điều thứ ba: đó không phải là một trận tuyết lở khổng lồ như trong phim. Chỉ là một tảng tuyết cứng, dài khoảng năm mét, cỡ một chiếc xe to.
+Nhỏ như vậy, thì ba tuần sau, gió và tuyết mới đã xóa sạch mọi dấu vết. Đó là lý do đội tìm kiếm không nhìn thấy gì.
+== Bông tuyết của Disney | happy
+@ stage : scientist 24 shock ; 📺 58 y44 s2.2 ; ❄️ 58 y44 s1.0 ; "Frozen, 2013" 58 y14 s1.0 +1
+Còn câu hỏi khó nhất: một tảng tuyết thì gãy xương người kiểu gì? Gaume nhớ tới một bộ phim hoạt hình. Nữ hoàng băng giá của Disney. Tuyết trong phim chuyển động thật quá.
+Ông bay sang Hollywood, gặp người viết ra phần mềm đó, và xin được sửa lại mã, để tính lực của tuyết đập vào cơ thể người.
+@ lab : 🚗 34 y56 s1.6 ; 💥 52 y50 s1.0 ; man 70 sit c=grey ; "Dữ liệu thử va chạm" 50 y16 s1.0 +1
+Nhưng cơ thể người thì chịu được bao nhiêu lực? Ông tìm được số liệu cũ của hãng xe General Motors. Hồi những năm 1970, để thiết kế dây an toàn, họ đã cho vật nặng đập vào ngực những thi thể hiến tặng.
+Tuyết của Disney, cộng với xe hơi của Mỹ, gặp nhau trên một ngọn núi ở nước Nga.
+@ tent night : man 40 lie shock c=red ; ❄️ 40 y40 s2.0 drop ; line 26 82 60 82 s6 c=brown ; "Ván trượt cứng ở dưới lưng" 50 y14 s0.9 +1
+Kết quả: nhóm Dyatlov đã trải ván trượt xuống làm sàn lều. Tảng tuyết rơi xuống từ trên cao, và họ bị kẹp ở giữa, như cái đinh giữa búa và đe.
+Xương sườn gãy, sọ nứt, mà da không rách. Đau đớn, nhưng chưa chết ngay.Lần đầu tiên sau sáu mươi năm, mọi mảnh ghép nằm vừa vào cùng một bức tranh.
+== Đêm đó, có lẽ là như thế này | sad
+@ tent night shake : man 26 shock c=red ; woman 60 shock c=purple ; 🔪 74 y40 s0.8 ; "Ra ngoài! Nhanh!" 40 y18 s1.1 +1
+Vậy hãy thử dựng lại. Gần nửa đêm. Họ đang ngủ. Một tiếng rắc. Nửa căn lều sập xuống. Có tiếng bạn mình rên trong bóng tối, không thở nổi. Cửa lều đã bị chôn.
+Bạn cầm dao, rạch vải, kéo bạn mình ra. Gió gào. Bạn không thấy gì hết. Và bạn biết rằng, sau lần lở thứ nhất, thường sẽ có lần thứ hai.
+@ snow night snowing : man 20 carry c=red ; man 34 lean c=green ; woman 48 walk c=purple cold ; 🌲 80 y52 s1.8 ; "Xuống rừng. Đốt lửa." 50 y16 s1.0 +1
+Vậy nên họ làm điều hợp lý nhất: rời khỏi sườn dốc ngay lập tức, dìu người bị thương xuống rừng. Dấu chân cho thấy họ đi bộ, chứ không chạy toán loạn. Họ đi cùng nhau.
+Dưới rừng, họ đốt lửa. Hai người giữ lửa tới lúc kiệt sức. Ba người quay lại lều để lấy áo ấm. Bốn người còn lại đào hang tuyết để trú, và hang bị sập, hoặc họ rơi xuống khe suối.
+@ snow night stars : man 40 stand cold c=red ; man 56 stand cold c=green ; "Áo của mình, cậu mặc đi" 48 y20 s1.0 +1
+Họ cởi áo của người đã mất để đắp cho người còn sống. Họ băng bó cho nhau trong bóng tối, giữa cái lạnh âm hai mươi lăm độ, suốt nhiều giờ đồng hồ.
+Giáo sư Gaume nói rằng, với ông, đây mới là phần quan trọng nhất của câu chuyện. Không có quái vật nào cả. Chỉ có những người bạn, và không ai bỏ ai lại.
+== Vẫn chưa hết | mystery
+@ mountain snowing : man 24 walk c=orange hat=furhood ; ❄️ 64 y40 s1.6 ; "2021: thấy tuyết lở thật" 50 y14 s1.0 +1
+Có phải mọi người đều tin không? Không. Hai nhà khoa học nhận được cả thư chửi. Có người nói: các ông vừa giết chết bí ẩn yêu thích của tôi.
+Chính họ cũng nói thẳng rằng, đây chỉ là một lời giải thích hợp lý, chứ chưa phải bằng chứng tuyệt đối. Nhưng sau đó, những đoàn thám hiểm quay lại vào mùa đông, và quay phim được tuyết lở ở đúng khu vực đó. Điều mà bao năm người ta nói là không thể.
+@ grave snowing : 🪦 50 y60 s1.8 ; 🌹 64 y74 s0.8 ; "Đèo Dyatlov" 50 y16 s1.1 +1
+Con đèo ngày nay mang tên anh trưởng nhóm. Trong máy ảnh của họ còn những tấm phim cuối cùng, chụp lúc chiều muộn: vài bóng người khom lưng đào tuyết trong gió trắng, để dựng lều.
+Bức ảnh ấy có đủ mọi thứ. Con dốc, vết cắt, những người đang đào. Câu trả lời đã nằm trong đó suốt sáu mươi năm.
+@ camp night stars : you 30 think ; ⛺ 60 y60 s1.8 ; 🔥 44 y70 s0.8 ; "Quái vật?" 70 y22 s1.0 ; "Chỉ là tuyết." 70 y38 s1.0 +1
+Lạ thật đấy. Chúng ta thích tin vào người tuyết, vào tên lửa bí mật, hơn là tin rằng một mảng tuyết dài năm mét có thể kết thúc chín cuộc đời.
+Có lẽ vì quái vật thì còn đánh lại được. Còn sự thật thì đơn giản, lặng lẽ, và rơi xuống lúc bạn đang ngủ.

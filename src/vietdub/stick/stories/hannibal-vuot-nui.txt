@@ -1,0 +1,144 @@
+title: Hannibal dắt 37 con voi vượt núi tuyết để đánh La Mã
+about: Năm 218 trước Công nguyên, một vị tướng 29 tuổi chọn con đường mà không ai tin là có thể đi được.
+source: History: How Did Hannibal Cross the Alps? | https://www.history.com/articles/hannibal-crosses-alps
+source: Livius: Hannibal in the Alps | https://www.livius.org/articles/person/hannibal-3-barca/hannibal-in-the-alps
+source: Discover: Hannibal's War Elephants and an Alpine Mystery | https://www.discovermagazine.com/hannibal-s-war-elephants-may-hold-the-key-to-a-2-000-year-old-alpine-mystery-and-why-they-outlasted-his-men-49337
+source: PBS: Hannibal in the Alps | https://www.pbs.org/wnet/secrets/hannibal-alps-film/3784
+tags: Hannibal, La Mã, Carthage, voi chiến, dãy Alps, lịch sử, chiến tranh
+short: 19-24 | Làm sao đưa voi / qua sông? | Cách đưa 37 con voi qua một con sông rộng nửa cây số
+short: 41-45 | Lửa và giấm / phá đá mở đường | Họ phá tảng đá chặn đường bằng... giấm
+short: 61-66 | Ít quân hơn / mà vây trọn | Trận đánh mà quân đội cả thế giới vẫn còn học
+== Con voi trên đỉnh núi | mystery
+@ mountain snowing : 🐘 60 y60 s2.0 ; you 30 shiver cold c=brown ; "Tháng 10, 218 TCN" 50 y14 s1.0
+Bạn đang đứng trên một dãy núi phủ tuyết, cao hơn hai nghìn mét. Gió cắt vào mặt. Chân bạn không còn cảm giác. Phía sau bạn là hàng chục nghìn người lính.
+Và ngay bên cạnh bạn, có một con voi. Nó cũng đang run.
+@ mountain snowing : 🐘 30 y60 s1.4 ; 🐘 50 y60 s1.4 ; 🐘 70 y60 s1.4 ; "Voi? Trên núi tuyết?" 50 y16 s1.1 +1
+Nếu bạn thấy cảnh này vô lý, thì bạn đang nghĩ giống hệt người La Mã hơn hai nghìn hai trăm năm trước.
+Họ đã tính tới mọi con đường mà kẻ thù có thể đi. Trừ con đường này, vì không ai điên tới mức đó.
+@ yellow : general 40 point smug hat=plume c=purple ; "Hannibal Barca" 68 y34 s1.2 ; "29 tuổi" 68 y55 s1.2 +1
+Người điên đó tên là Hannibal. Hai mươi chín tuổi. Và ông sắp khiến đế chế hùng mạnh nhất Địa Trung Hải sợ hãi suốt mười lăm năm.
+Nhiều thế kỷ sau, các bà mẹ La Mã vẫn dọa con nít: Hannibal đang đứng ngoài cổng đấy.
+== Lời thề của cậu bé chín tuổi | calm
+@ map : "La Mã" 60 y24 s1.1 c=red ; "Carthage" 46 y64 s1.1 c=purple ; ⚔️ 54 y44 s1.2 +1
+Thời đó có hai siêu cường nhìn nhau qua một vùng biển. La Mã ở phía bắc, giỏi đánh bộ. Carthage ở phía nam, nay là Tunisia, giàu có và giỏi đi biển.
+Họ đã đánh nhau một lần, suốt hai mươi ba năm. Carthage thua. Phải nộp cả núi bạc, và mất đảo Sicily.
+@ church night : general 34 stand hat=plume c=purple ; kid 54 stand c=gold ; 🔥 74 y62 s1.0 ; "Con thề" 54 y30 s1.1 +1
+Có một vị tướng không nuốt trôi nỗi nhục ấy. Trước khi lên đường sang Tây Ban Nha, ông dắt cậu con trai chín tuổi tới trước bàn thờ.
+Theo lời kể của chính Hannibal lúc về già, cha ông bắt ông đặt tay lên lễ vật và thề: không bao giờ làm bạn với La Mã.
+@ camp : kid 24 fight c=gold ; arrow 32 52 44 52 ; man 54 stand c=purple hat=plume ; soldier 72 happy hat=none c=brown ; soldier 84 happy hat=none
+Cậu bé lớn lên giữa trại lính. Ngủ trên đất, ăn như lính, nói được nhiều thứ tiếng của lính. Cha mất, rồi anh rể bị ám sát. Năm hai mươi sáu tuổi, cả quân đội hô vang tên ông, bầu ông làm tổng chỉ huy.
+Ba năm sau, ông đánh chiếm một thành phố là đồng minh của La Mã. La Mã tuyên chiến. Đúng như ông muốn.
+@ blue : "Đường biển" 26 y22 s1.0 ; ❌ 26 y42 s1.0 ; "Đường ven biển" 74 y22 s1.0 ; ❌ 74 y42 s1.0 ; "Qua dãy Alps" 50 y66 s1.3 c=red +1
+Nhưng đánh bằng cách nào? Đường biển thì hải quân La Mã đã chiếm hết. Đường bộ ven biển thì quân La Mã chờ sẵn.
+Hannibal nhìn bản đồ, và chỉ vào chỗ mà ai cũng bỏ qua. Một bức tường đá và băng khổng lồ, che chắn phía bắc nước Ý. Dãy Alps.
+== Đoàn quân kỳ lạ nhất thế giới | epic
+@ field clear : 🐘 72 y58 s1.8 ; soldier 14 walk hat=none c=brown ; soldier 26 walk hat=visor c=purple ; soldier 38 walk hat=none c=white ; 🐎 54 y62 s1.0 ; "37 voi" 74 y24 s1.2 +1
+Mùa xuân năm 218 trước Công nguyên, đoàn quân rời Tây Ban Nha. Không có con số nào chắc chắn. Sử sách nói từ năm chục nghìn tới gần một trăm nghìn người.
+Kỵ binh Numidia cưỡi ngựa không cần yên cương. Lính ném đá từ quần đảo Baleares. Lính Tây Ban Nha, lính Libya, lính Gaul. Và ba mươi bảy con voi.
+@ paper : 🐘 34 y48 s2.4 ; kid 62 ; "2,5 mét" 80 y34 s1.1 +1 ; "voi Bắc Phi" 80 y54 s0.9 +1
+Tại sao lại là voi? Chúng là xe tăng của thời cổ đại. Ngựa chưa từng gặp voi sẽ hoảng loạn vì cái mùi. Lính chưa từng gặp voi thì hoảng loạn vì mọi thứ.
+Phần lớn có lẽ là loài voi Bắc Phi, nhỏ hơn voi bạn thấy trong phim, nay đã tuyệt chủng. Nhưng nhỏ thì cũng vẫn là voi.
+@ river : general 24 think hat=plume c=purple ; 🐘 40 y56 s1.4 ; soldier 80 guard hat=visor c=green ; soldier 90 guard hat=visor c=green ; "Sông Rhône" 60 y18 s1.0
+Chướng ngại vật lớn đầu tiên là sông Rhône, nước xiết, rộng mấy trăm mét. Bờ bên kia có một bộ tộc đang vác giáo đứng chờ.
+Hannibal cho một cánh quân lặng lẽ đi vòng lên thượng nguồn, qua sông ban đêm, rồi đánh úp từ sau lưng. Bờ sông trống. Giờ tới lượt voi.
+@ river : 🟫 50 y66 s2.4 ; 🐘 50 y52 s1.4 float ; "Bè phủ đất" 50 y18 s1.1 +1
+Voi thì không chịu bước lên bè. Người ta đóng những chiếc bè thật rộng, rồi phủ đất và cỏ lên, để chúng tưởng vẫn đang đi trên đường.
+Cho hai con voi cái đi trước, và mấy con đực lập tức đi theo. Một số chuyện thì hai nghìn năm nay vẫn không đổi.
+@ river : 🐘 40 y66 s1.4 float ; 🐘 62 y70 s1.2 float ; "Vòi làm ống thở" 50 y18 s1.0 +1
+Ra tới giữa sông, vài con hoảng sợ, nhảy ùm xuống nước. Người quản tượng chết đuối. Còn voi thì sao?
+Chúng đi bộ dưới đáy sông, giơ vòi lên khỏi mặt nước để thở, và bình thản sang tới bờ bên kia.
+== Bức tường trắng | tense
+@ mountain : soldier 24 shock hat=none c=brown ; soldier 38 shock hat=visor c=purple ; general 62 point hat=plume c=purple ; "Đó cũng chỉ là đất thôi!" 62 y18 s0.9 +1
+Rồi núi hiện ra. Nhiều người lính lớn lên giữa sa mạc và bờ biển. Họ chưa bao giờ thấy tuyết. Họ nhìn lên và không bước nổi nữa.
+Hannibal đứng trước hàng quân, nói đại ý rằng: đỉnh Alps cũng chỉ là đất thôi. Không có chỗ đất nào chạm tới trời cả. Và có người vẫn đang sống ở trên đó đấy.
+@ mountain : 🪨 70 y24 s1.2 drop ; 🪨 56 y30 s1.0 drop ; soldier 30 cower hat=none c=brown ; 🐎 46 y62 s1.0 r-20 ; man 86 up angry c=green y40
+Đúng là có người đang sống ở đó. Và họ không thích khách. Khi đoàn quân lọt vào một hẻm núi hẹp, các bộ tộc trên cao lăn đá xuống.
+Ngựa bị thương lồng lên, xô vào nhau, kéo theo cả người lẫn hàng hóa rơi xuống vực. Đường hẹp tới mức ngã là không có gì để bám.
+@ mountain night : general 30 sit think hat=plume c=purple ; 🔥 46 y68 s0.8 ; "Ban đêm họ về nhà ngủ" 50 y16 s0.9 +1
+Hannibal cho do thám, và biết được một chi tiết nhỏ xíu. Các bộ tộc chỉ canh giữ vào ban ngày. Đêm đến, họ về nhà ngủ.
+Thế là ông đốt lửa trại thật nhiều cho giống như đang nghỉ. Rồi ông dẫn một nhóm lính nhẹ lặng lẽ leo lên, và chiếm luôn vị trí của họ trước khi trời sáng.
+@ mountain grey : man 24 happy c=green hold=🌿 ; man 36 happy c=green ; general 62 think hat=plume c=purple ; 🗡️ 30 y30 s0.8 +1
+Vài ngày sau, một nhóm khác tới, mang cành lá, xin làm bạn, xin dẫn đường. Hannibal mỉm cười cảm ơn. Và ông không tin một chữ nào.
+Ông xếp bộ binh nặng đi sau cùng. Quả nhiên, tới chỗ hiểm nhất, họ phản bội và tấn công từ phía sau. Nhờ vậy mà đoàn quân không bị xóa sổ, dù vẫn mất rất nhiều người.
+== Trên nóc nhà của châu Âu | epic
+@ mountain snowing : soldier 20 sit cold hat=none c=brown ; soldier 34 sit cold hat=visor c=purple ; 🐘 70 y60 s1.6 ; "Ngày thứ 9" 50 y14 s1.1
+Ngày thứ chín, họ lên tới đỉnh đèo. Lúc ấy đã cuối mùa thu, tuyết mới bắt đầu phủ lên tuyết cũ.
+Họ dừng lại hai ngày để chờ những người bị lạc. Có những con ngựa bị bỏ lại đã tự lần theo dấu chân mà tìm tới được.
+@ mountain dawn : general 34 point hat=plume c=purple ; soldier 16 stand think hat=none c=brown ; "Kia là nước Ý" 60 y22 s1.2 +1 ; 🌾 72 y60 s1.0 +1 ; 🌾 82 y60 s1.0 +1
+Binh lính ngồi im, kiệt sức, tuyệt vọng. Hannibal dẫn họ ra một mỏm đá, và chỉ xuống dưới. Phía xa là đồng bằng xanh mướt của nước Ý.
+Ông nói: các anh không phải đang trèo qua tường thành của nước Ý, mà là tường thành của chính La Mã. Từ đây chỉ còn xuống dốc thôi.
+@ mountain snowing : soldier 40 fall shock hat=none c=brown ; 🐎 60 y60 s1.0 r40 ; line 10 40 90 84 s6 c=white
+Nhưng xuống dốc hóa ra còn tệ hơn lên. Phía nước Ý, sườn núi ngắn và dựng đứng. Tuyết mới mềm mại nằm trên một lớp băng cũ trơn như kính.
+Ai trượt chân là trượt luôn, không gì giữ lại được. Ngựa thì đạp thủng lớp tuyết cứng, rồi mắc chân trong đó, đứng chôn tại chỗ.
+@ mountain : 🪨 64 y56 s3.2 ; general 30 think hat=plume c=purple ; 🐘 14 y62 s1.2 ; "Hết đường" 50 y14 s1.2 c=red +1
+Rồi họ tới một chỗ mà lối đi đã sạt mất hẳn, dài khoảng ba trăm mét. Người có thể bám mà bò qua. Voi thì không.
+Lùi lại cũng chết. Đứng yên cũng chết. Lương thực thì sắp cạn.
+@ mountain : 🪨 64 y56 s2.6 ; 🔥 64 y66 s1.4 float ; 🍶 40 y46 s1.2 +1 ; 💥 64 y50 s1.0 +1 ; soldier 24 dig hat=none c=brown
+Theo sử gia La Mã Livius, họ chặt cây, chất quanh tảng đá, đốt thành một đống lửa khổng lồ, cho tới khi đá nóng rực lên.
+Rồi họ đổ giấm lên. Đó là thứ rượu chua mà lính vẫn uống hằng ngày. Đá đang nóng gặp nước lạnh thì nứt toác, và họ lấy cuốc phá nó ra.
+@ lab : scientist 28 think ; 🍶 50 y52 s1.0 ; 🪨 70 y52 s1.2 ; "Thật không?" 60 y20 s1.2 +1
+Có thật không? Nhiều người từng cho là chuyện bịa. Nhưng khi làm thử, người ta thấy với đá vôi, nung nóng rồi dội giấm, đá đúng là vỡ dễ hơn.
+Còn chuyện có đủ giấm cho cả ngọn núi hay không, thì chắc nên hỏi lại ông Livius.
+@ mountain dusk : 🐘 40 y56 s1.2 ; 🐘 60 y60 s1.2 ; soldier 80 up happy hat=none c=brown ; "4 ngày" 50 y16 s1.3
+Dù bằng cách nào, thì mất một ngày họ làm xong lối cho ngựa. Và thêm ba ngày nữa cho voi. Những con voi đói lả, gầy trơ xương, chậm rãi bước qua từng con một.
+Khoảng mười lăm ngày sau khi bước vào núi, Hannibal đặt chân xuống đồng bằng nước Ý.
+== Cái giá phải trả | sad
+@ paper : bars "Qua sông Rhône=46,Tới nước Ý=26" ; "nghìn người" 50 y14 s1.0
+Ông đếm lại quân. Trước khi vào núi còn khoảng bốn mươi sáu nghìn người. Giờ còn hai mươi sáu nghìn. Theo sử gia Polybius, chính Hannibal cho khắc những con số này lên một tấm đồng.
+Nghĩa là cứ mười người thì hơn bốn người đã nằm lại, vì đá lở, vì vực sâu, vì lạnh, vì đói. Có người bỏ trốn. Chưa có trận đánh lớn nào với La Mã cả.
+@ grey : 🐘 50 y46 s2.6 ; "Hầu hết voi: còn sống" 50 y86 s1.1 +1
+Còn voi thì sao? Hầu hết các ghi chép và nghiên cứu mới đây đều cho rằng phần lớn đàn voi đã sang được. Voi có lớp mỡ dự trữ rất dày, chịu đói giỏi hơn người và ngựa.
+Loài vật mà ai cũng tin sẽ chết đầu tiên, hóa ra lại là loài dai sức nhất.
+@ castle : senator 26 shock ; senator 42 shock ; senator 58 shock ; "Hắn ở ĐÂU cơ?" 42 y18 s1.2 +1
+Ở La Mã, tin báo tới. Hannibal đang ở nước Ý. Các nghị sĩ hỏi lại lần nữa. Họ vừa gửi quân đi Tây Ban Nha để tìm ông.
+Quân đội phải quay ngược lại, đi bộ cả nghìn cây số để về bảo vệ chính nhà mình.
+== Con voi cuối cùng | sad
+@ snow snowing : 🐘 60 y58 s1.8 ; general 30 stand cold hat=plume c=purple ; "Surus" 60 y18 s1.2 +1
+Đàn voi sống sót qua núi, nhưng lại không qua nổi mùa đông nước Ý. Trong giá rét, chúng chết dần, cho tới khi chỉ còn lại một con duy nhất.
+Nhiều người cho rằng đó là con voi tên Surus, con voi dũng cảm nhất trong đàn, bị gãy mất một chiếc ngà. Và Hannibal cưỡi chính con voi ấy.
+@ river fog : 🐘 54 y66 s1.6 ; general 54 y56 sit hat=plume c=purple toy40 ; "4 ngày trong đầm lầy" 50 y12 s1.0 +1
+Mùa xuân, ông chọn đi xuyên qua một đầm lầy ngập nước, vì không ai ngờ tới. Bốn ngày ba đêm không có chỗ khô để nằm. Lính phải ngủ trên xác ngựa chết.
+Mắt ông bị nhiễm trùng nặng. Không có thời gian để dừng lại chữa. Khi ra khỏi đầm lầy, Hannibal đã hỏng một bên mắt. Ông đi tiếp.
+== Bậc thầy của những cái bẫy | tense
+@ river snowing : roman 20 walk cold ; roman 32 walk cold ; roman 44 walk cold ; 🌊 30 y80 s1.0 ; soldier 80 smug hat=visor c=purple ; "Sông Trebia" 50 y14 s1.0
+Tháng 12, bên dòng sông Trebia, Hannibal cho quân mình ăn sáng no nê, bôi dầu ô liu giữ ấm. Rồi ông sai kỵ binh tới chọc tức trại La Mã lúc trời vừa sáng.
+Người La Mã nổi nóng, chưa kịp ăn gì, lội qua con sông lạnh buốt ngập tới ngực để đuổi theo. Sang tới nơi, họ run tới mức cầm giáo không vững. Bẫy sập.
+@ shore fog : roman 24 walk ; roman 36 walk ; roman 48 walk ; soldier 74 guard hat=visor c=purple y60 ; soldier 86 guard hat=visor c=purple y60 ; "Hồ Trasimene" 50 y14 s1.0
+Mùa hè năm sau, bên hồ Trasimene, ông giấu cả một đội quân trên những ngọn đồi phủ sương. Quân La Mã đi thành hàng dài dọc bờ hồ, không cho do thám đi trước.
+Khi sương tan, họ bị kẹp giữa núi và nước. Mười lăm nghìn người chết chỉ trong khoảng ba tiếng. Đó là một trong những cuộc phục kích lớn nhất lịch sử.
+@ field hot : roman 20 guard ; roman 28 guard ; roman 36 guard ; roman 44 guard ; "86.000" 30 y20 s1.3 c=red ; soldier 74 guard hat=visor c=purple ; soldier 84 guard hat=visor c=purple ; "50.000" 78 y20 s1.3 c=purple +1
+Rồi tới ngày 2 tháng 8 năm 216 trước Công nguyên. La Mã đã chán bị lừa. Họ gom đội quân lớn nhất từ trước tới nay: tám chục nghìn người. Lần này, họ sẽ nghiền nát ông bằng số đông.
+Hannibal có khoảng năm mươi nghìn. Hai bên gặp nhau trên một cánh đồng bằng phẳng, không có chỗ nấp nào. Cánh đồng tên là Cannae.
+@ blue : line 20 30 80 30 s8 c=red ; line 30 60 50 42 s8 c=purple ; line 50 42 70 60 s8 c=purple ; arrow 50 32 50 38 c=red ; "La Mã" 50 y18 s1.0 c=red ; "Hannibal" 50 y76 s1.0 c=purple
+Hannibal xếp quân theo một hình rất lạ: phần giữa phình ra phía trước, như một cái cung. Và ở giữa đó là những người lính yếu nhất.
+Quân La Mã xông thẳng vào giữa. Phần giữa lùi lại. Lùi nữa. Người La Mã reo hò: chúng sắp vỡ rồi!
+@ blue : line 24 30 24 66 s8 c=purple ; line 24 66 76 66 s8 c=purple ; line 76 30 76 66 s8 c=purple ; line 24 30 76 30 s8 c=purple +1 ; line 34 42 66 42 s8 c=red ; line 34 52 66 52 s8 c=red ; "Khép lại" 50 y84 s1.2 +1
+Họ không vỡ. Họ đang kéo quân La Mã vào sâu trong một cái túi. Hai cánh của Hannibal khép lại từ hai bên. Rồi kỵ binh vòng ra sau lưng, và đóng nắp.
+Đội quân ít hơn đã vây trọn đội quân đông hơn. Bị ép chặt tới mức không giơ nổi kiếm lên, khoảng năm mươi nghìn người La Mã đã chết trong một buổi chiều.
+== Người thắng mọi trận, trừ trận cuối | calm
+@ camp night : man 30 point c=purple hat=plume ; general 60 think hat=plume c=purple ; "Anh biết thắng..." 30 y16 s0.9 ; "nhưng không biết dùng" 34 y30 s0.9 +1
+Đêm đó, viên tướng kỵ binh giục ông tiến thẳng về La Mã. Hannibal lắc đầu: quân đã kiệt sức, không có máy phá thành, tường thành thì quá dày.
+Viên tướng thở dài, và theo Livius, ông nói một câu còn lưu tới nay: Hannibal, anh biết cách chiến thắng, nhưng không biết cách dùng chiến thắng.
+@ castle : roman 24 guard ; roman 36 guard ; kid 48 stand c=red ; senator 64 point ; "Không đầu hàng" 50 y16 s1.1 +1
+Bất kỳ nước nào khác cũng đã đầu hàng rồi. La Mã thì không. Họ cấm khóc ngoài đường quá ba mươi ngày. Họ tuyển lính cả thiếu niên, cả nô lệ.
+Và họ học. Họ không đánh trận lớn với ông nữa. Họ đi theo, đốt kho lương, cắt tiếp tế, chờ đợi. Suốt mười lăm năm.
+@ desert : general 26 sad hat=plume c=purple ; roman 70 point ; 🐘 46 y60 s1.4 ; "Zama, 202 TCN" 50 y14 s1.1
+Rồi La Mã làm đúng điều mà Hannibal từng làm với họ: đánh thẳng vào nhà ông. Hannibal phải bỏ nước Ý để về cứu Carthage.
+Tại Zama, ông gặp Scipio, một tướng trẻ La Mã đã sống sót ở Cannae và học thuộc từng mánh của ông. Khi đàn voi lao tới, lính La Mã chỉ đơn giản đứng dạt ra, chừa lối cho chúng chạy qua. Hannibal thua trận lớn đầu tiên. Và cũng là trận cuối cùng.
+@ room night : oldman 40 sit sad c=purple ; 💍 60 y60 s0.7 ; "183 TCN" 50 y14 s1.1
+Ông sống lưu vong gần hai chục năm, đi từ nước này sang nước khác, luôn có người La Mã đuổi theo. Cuối cùng, ở ngoài sáu mươi tuổi, khi ngôi nhà bị bao vây, ông uống thuốc độc cất sẵn trong một chiếc nhẫn.
+Theo sử gia La Mã, câu cuối cùng của ông là: hãy giải thoát cho người La Mã khỏi nỗi lo lâu dài của họ, vì họ không đủ kiên nhẫn để chờ một ông già chết.
+== Kẻ thắng viết sử | calm
+@ paper : scientist 26 think hat=none c=dark ; 📚 54 y52 s1.4 ; "Ai kể chuyện này?" 60 y18 s1.0 +1
+Có một điều bạn nên nhớ. Hầu như mọi thứ ta biết về Hannibal đều do kẻ thù của ông viết lại. La Mã sau đó đốt sạch thành Carthage, và gần như không còn trang sách nào của phía ông.
+Vậy mà ngay trong lời kể của kẻ thù, ông vẫn hiện lên là một thiên tài. Bạn thử nghĩ xem, phải giỏi tới mức nào thì người ghét mình nhất cũng đành phải viết như vậy?
+== Họ đi qua chỗ nào? | mystery
+@ mountain : scientist 26 dig ; 🔬 48 y50 s1.0 ; 💩 66 y68 s1.0 +1 ; "Phân ngựa 2.200 năm" 60 y20 s0.9 +1
+Tới giờ, người ta vẫn cãi nhau xem chính xác ông đã đi qua đèo nào. Có tới bốn, năm ứng cử viên. Người ta tìm gì để làm bằng chứng? Kiếm? Tiền xu? Xương voi?
+Năm 2016, một nhóm khoa học đào ở đèo Traversette, và tìm thấy một lớp bùn xáo trộn, chứa đầy vi khuẩn từ ruột ngựa. Tuổi của nó: khoảng năm 200 trước Công nguyên. Vâng, là phân ngựa. Rất, rất nhiều phân ngựa.
+@ mountain clear : man 24 walk to40 happy c=blue ; 🐘 60 y60 s1.4 ; "1959: voi Jumbo" 50 y16 s1.0 +1
+Năm 1959, một sinh viên Anh muốn biết voi có qua nổi dãy Alps không. Anh mượn một con voi ở sở thú nước Ý, tên là Jumbo, cho nó đeo giày và mặc áo len.
+Jumbo đi qua đèo trong mười ngày, sút hơn hai tạ, và hoàn toàn khỏe mạnh. Vậy là được. Câu hỏi hai nghìn năm được trả lời bằng một con voi mặc áo len.
+@ mountain dawn : general 30 stand hat=plume c=purple ; 🐘 50 y60 s1.4 ; you 78 think ; "Tìm ra một con đường" 50 y16 s0.9 ; "hoặc tự mở một con đường" 50 y30 s0.9 +1
+Có câu nói vẫn được gán cho Hannibal: chúng ta sẽ tìm ra một con đường, hoặc tự mở ra một con đường. Không ai chắc ông đã thật sự nói vậy.
+Nhưng nhìn dấu chân voi in trên tuyết, thì có lẽ ông chẳng cần phải nói ra làm gì.

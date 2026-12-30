@@ -1,0 +1,122 @@
+title: Hai ông thợ sửa xe đạp đánh bại cả nước Mỹ để bay lên trời
+about: Không bằng đại học, không tiền tài trợ. Anh em Wright đã bay 12 giây, và suốt 5 năm sau không ai thèm tin.
+source: National Park Service: 1903, The First Flight | https://www.nps.gov/wrbr/learn/historyculture/thefirstflight.htm
+source: National Air and Space Museum: Wright Brothers Made History | https://www.airandspace.si.edu/stories/editorial/wright-brothers-made-history-kitty-hawk
+source: National Geographic: First Flight | https://www.nationalgeographic.com/science/article/air-travel-wright-brothers-history
+source: Wikipedia: Wright brothers | https://en.wikipedia.org/wiki/Wright_brothers
+tags: anh em Wright, máy bay, phát minh, Kitty Hawk, lịch sử hàng không, chuyện có thật
+short: 1-6 | 50.000 đô la / rơi tõm xuống sông | Nhà bác học giàu nhất thua hai ông thợ xe đạp
+short: 39-44 | Tung đồng xu / để giành ghế lái | 12 giây thay đổi cả thế giới
+short: 49-54 | "Bay á? / Chắc nói dối" | Vì sao 5 năm trời không ai tin họ
+== Tõm! | happy
+@ river : rich 24 happy c=dark hat=top ; reporter 42 write ; reporter 54 write ; %wright 80 y30 s1.4 drop ; "8 / 12 / 1903" 40 y12 s1.0
+Ngày 8 tháng 12 năm 1903, trên sông Potomac, thủ đô nước Mỹ. Giáo sư Samuel Langley, nhà khoa học nổi tiếng nhất nước, sắp cho bay cỗ máy của mình. Bộ chiến tranh đã rót cho ông năm mươi nghìn đô la. Phóng viên đứng đầy trên thuyền.
+Máy phóng kéo căng. Ba, hai, một. Cỗ máy lao ra khỏi mái nhà thuyền, và rơi thẳng xuống sông. Tõm.
+@ river : 💦 60 y60 s1.8 ; man 60 swim scared c=brown ; reporter 24 laugh ; "Bay như một nắm vữa!" 40 y12 s1.0 +1
+Người lái suýt chết đuối. Báo chí cười suốt cả tuần. Có tờ viết: để làm ra máy bay thật thì chắc loài người phải mất thêm từ một triệu tới mười triệu năm nữa.
+Họ hơi nhầm một chút. Không phải mười triệu năm. Mà là chín ngày.
+@ shore : man 28 push c=dark hat=bowler ; man 60 lie c=dark hat=bowler ; %wright 56 y56 s2.2 ; "Cùng lúc đó, trên một bãi cát" 50 y12 s0.9
+Vì cùng lúc đó, trên một bãi cát lộng gió không ai biết tên, có hai anh em làm nghề sửa xe đạp. Không có bằng đại học. Thậm chí còn chưa chính thức có bằng cấp ba.
+Họ đã tiêu hết chưa tới một nghìn đô la, tiền túi của mình. Và họ thì bay được.
+== Hai cậu bé và món đồ chơi | calm
+@ room : man 20 happy c=black ; kid 40 up happy ; kid 54 up happy c=blue ; %wright 62 y30 s0.5 float ; "1878: con dơi giấy" 50 y12 s1.0
+Mọi chuyện bắt đầu từ năm 1878. Ông mục sư Wright đi công tác về, tung lên trời một món đồ chơi bằng tre, giấy và dây thun. Thay vì rơi xuống, nó bay lên, chạm vào trần nhà.
+Hai cậu con trai, Wilbur mười một tuổi và Orville bảy tuổi, chơi cho tới khi nó nát ra. Rồi hai cậu tự làm cái khác, to hơn. Cái to hơn thì không chịu bay. Hai cậu gãi đầu. Câu hỏi đó sẽ theo họ hai mươi lăm năm.
+@ snow : man 30 lie sick c=dark ; 🏒 54 y60 s1.2 ; "Wilbur, 18 tuổi" 50 y12 s1.0 +1
+Wilbur học rất giỏi, định vào đại học Yale. Rồi một ngày chơi khúc côn cầu trên băng, cậu bị đập gậy vào mặt, gãy gần hết răng cửa. Vết thương lành, nhưng cậu rơi vào trầm cảm.
+Suốt ba năm, cậu gần như không ra khỏi nhà. Cậu chăm người mẹ đang bệnh lao, và đọc hết sách trong thư viện của ba. Nếu không có cây gậy hôm đó, có lẽ ta đã có thêm một ông giáo sư, và thiếu mất cái máy bay.
+@ shop : man 26 stand c=dark hat=bowler ; man 42 stand c=dark hat=bowler ; 🚲 62 y60 s1.4 ; 🚲 82 y60 s1.4 ; "Wright Cycle Company" 50 y12 s1.0
+Hai anh em mở nhà in, rồi mở tiệm bán và sửa xe đạp. Xe đạp hồi đó là cơn sốt mới, như điện thoại bây giờ. Họ tự làm xe mang nhãn hiệu riêng, và sống khá ổn.
+Và chính cái xe đạp đã dạy họ một điều mà các giáo sư không biết: một chiếc xe không cần tự đứng vững. Nó chỉ cần có một người biết giữ thăng bằng.
+@ paper : ✈️ 26 y44 s1.4 ; "Người khác: làm sao cho nó VỮNG?" 50 y14 s0.8 ; 🚲 74 y46 s1.4 ; "Hai anh em: làm sao để LÁI nó?" 50 y80 s0.8 +1
+Ai cũng nghĩ máy bay phải giống con tàu, tự nó phải vững. Người bay chỉ ngồi đó thôi. Còn hai anh em thì nghĩ: gió trên trời luôn thay đổi. Phải lái được nó, từng giây một.
+Nhiều người trước đó đã làm được cánh, làm được động cơ. Rồi họ chết, vì gió lật nghiêng mà không biết làm sao để cân lại. Ông Lilienthal người Đức, người mà họ hâm mộ nhất, bay lượn hơn hai nghìn lần, rồi cũng ngã như vậy.
+== Một lá thư lịch sự | calm
+@ room : man 30 write c=dark ; ✉️ 54 y48 s1.4 ; "Tôi không phải kẻ gàn dở" 50 y14 s0.9 +1 ; 📚 78 y54 s1.4
+Ngày 30 tháng 5 năm 1899, Wilbur viết một lá thư rất lễ phép gửi tới viện Smithsonian, viện khoa học lớn nhất nước Mỹ. Ông xin danh sách những cuốn sách về chuyện bay. Ông viết: tôi là người đam mê, nhưng không phải là kẻ gàn dở.
+Người ta gửi cho ông vài cuốn sách mỏng. Người đứng đầu cái viện đó, bạn biết là ai không? Chính là giáo sư Langley. Ông không hề biết rằng mình vừa mới gửi sách cho đối thủ.
+@ field : 🪁 58 y30 s2.0 float ; man 26 up c=dark hat=bowler ; line 28 48 54 34 s2 c=brown ; "Bắt đầu bằng một con diều" 50 y12 s0.9
+Mùa hè năm đó, ông làm một con diều hai tầng, rộng mét rưỡi, có bốn sợi dây để vặn cánh. Ông ra đồng, và mấy đứa trẻ trong xóm chạy theo xem.
+Khi ông giật dây, con diều nghiêng xuống ngay lập tức, nhanh tới mức bọn trẻ phải nằm rạp xuống cỏ. Vậy là lái được. Từ con diều, họ làm lên tàu lượn. Mỗi năm một chiếc, to dần.
+== Cái hộp giấy và con chim | mystery
+@ field clear : man 26 up c=dark hat=bowler ; 🦅 60 y26 s1.4 float ; "Nó xoắn đầu cánh!" 34 y14 s1.0 +1
+Wilbur nằm hàng giờ trên cỏ xem chim ó bay. Ông để ý thấy, khi muốn nghiêng, nó xoắn đầu cánh, một bên lên, một bên xuống.
+Nhưng làm sao mà xoắn được một cái cánh máy bay?
+@ shop : man 30 happy c=dark ; 📦 54 y48 s1.4 r20 ; 💡 30 y22 s1.0 +1 ; "Cái hộp ruột xe đạp" 60 y14 s1.0
+Một hôm trong tiệm, ông vừa nói chuyện với khách, vừa nghịch cái hộp giấy dài đựng ruột xe đạp. Ông vặn hai đầu hộp ngược chiều nhau, và nhìn xuống tay mình.
+Cái hộp xoắn lại, mà vẫn chắc. Đó chính là câu trả lời. Nguyên lý ấy, ngày nay chiếc máy bay chở bạn đi du lịch vẫn dùng để nghiêng cánh.
+@ shore : man 24 walk c=dark hat=bowler ; man 38 carry c=dark hat=bowler ; 🦟 60 y40 s0.8 float ; 🦟 72 y34 s0.8 float ; 🦟 82 y44 s0.8 float ; "Kitty Hawk: gió, cát, và muỗi" 50 y12 s0.9
+Họ viết thư cho sở thời tiết hỏi: ở đâu có gió đều và mạnh nhất? Câu trả lời là Kitty Hawk, một làng chài heo hút ở bang Bắc Carolina. Có gió, có cát mềm để ngã, và không có ai nhìn.
+Và có muỗi. Orville viết về nhà: chúng cắn xuyên qua cả quần áo lót và tất. Gió đêm thì thổi bay cả lều.
+@ shore grey : man 26 sad c=dark hat=bowler ; man 42 sad c=dark hat=bowler ; %wright 68 y58 s1.6 r12 ; "1.000 năm nữa cũng chưa bay được" 50 y12 s0.8 +1
+Chiếc tàu lượn năm 1901 to nhất thế giới lúc đó. Và nó bay tệ kinh khủng. Lực nâng chỉ bằng một phần ba so với tính toán. Nó xoay vòng, cắm đầu xuống cát.
+Trên chuyến tàu về nhà, Wilbur nản tới mức nói: phải một nghìn năm nữa con người mới bay được. Ai cũng tưởng họ sẽ bỏ cuộc.
+@ shop : man 24 think c=dark ; 📖 46 y50 s1.2 ; ❌ 46 y50 s1.0 +1 ; 📦 72 y54 s1.8 ; 🌬️ 90 y50 s1.0 ; "Sách sai!" 40 y14 s1.2 c=red +1
+Nhưng rồi họ hỏi một câu rất hỗn: lỡ như mình không sai, mà là sách sai? Tất cả bảng số liệu của các bậc thầy đều có thể sai thì sao?
+Họ đóng một cái hộp gỗ dài gần hai mét, gắn quạt ở một đầu. Bên trong là những cái cánh tí hon, cắt từ lưỡi cưa sắt, đo bằng nan hoa xe đạp. Hai tháng, họ thử tới hai trăm kiểu cánh. Và đúng là sách sai thật.
+@ shop : man 28 angry point c=dark ; man 60 angry point L c=dark ; woman 86 stand c=purple ; "Không phải!" 26 y14 s1.0 ; "Phải mà!" 62 y14 s1.0
+Hai anh em cãi nhau suốt ngày. Có lần cãi lâu tới mức cuối buổi, người này lại đang bảo vệ ý kiến của người kia, và ngược lại. Hàng xóm nghe hai ông la hét trên lầu mà lo.
+Cô em gái Katharine thì coi tiệm, viết thư động viên, và lo tiền nong. Cả ba người họ đều không lập gia đình khi còn làm chuyện này. Wilbur nói: tôi không có thì giờ vừa lo cho vợ, vừa lo cho máy bay.
+== Một nghìn lần lượn | epic
+@ shore clear : man 20 up happy c=dark hat=bowler ; %wright 60 y34 s2.0 float ; "1902: hơn 700 lần trong 5 tuần" 50 y12 s0.9
+Mùa thu năm 1902, họ trở lại bãi cát với một chiếc tàu lượn mới, làm theo số liệu của chính mình. Nó bay êm như trong mơ. Bảy trăm, rồi cả nghìn lần, họ khiêng nó lên đồi cát, rồi lao xuống. Mỗi lần khiêng là năm chục ký, leo dốc, ngược gió.
+Nhưng cứ khoảng năm chục lần thì có một lần nó bỗng xoay tròn rồi cắm xuống đất. Họ gọi đó là đào giếng.
+@ tent dim : man 26 think c=dark ; ☕ 44 y60 s0.8 ; %wright 72 y50 s1.6 ; "Cái đuôi phải BIẾT CỬ ĐỘNG" 50 y12 s0.9 +1
+Một đêm, Orville uống nhiều cà phê quá, không ngủ được. Anh nằm nghĩ, và tìm ra: cái đuôi đứng phải cử động được, chứ không cố định. Sáng ra anh nói với anh trai, và chờ bị cãi lại như mọi khi.
+Wilbur im lặng một chút, rồi nói: được, mà hay là nối luôn nó với dây vặn cánh. Vậy là xong. Lên, xuống, trái, phải, nghiêng. Lần đầu tiên con người thật sự lái được một thứ ở trên trời.
+== Động cơ và cánh quạt | tense
+@ shop : man 26 write c=dark hat=bowler ; ⚙️ 48 y52 s1.6 ; man 74 stand c=brown ; "Charlie Taylor" 74 y16 s0.9 ; "động cơ: 6 tuần" 56 y30 s0.8 +1
+Giờ thì cần động cơ. Họ hỏi hơn mười hãng xe hơi, không ai nhận làm. Thế là anh thợ trong tiệm, Charlie Taylor, tự làm luôn. Sáu tuần, bằng máy khoan và máy tiện, từ một khối nhôm.
+Anh chưa từng làm động cơ bao giờ. Mười hai mã lực, yếu hơn một chiếc xe máy ngày nay. Nhưng đủ.
+@ paper : 🌀 30 y46 s1.8 spin ; ✈️ 72 y46 s1.6 ; "Cánh quạt = cái cánh biết xoay" 50 y14 s0.9 +1
+Còn cánh quạt? Họ tưởng là dễ, cứ lấy công thức chân vịt tàu thủy. Hóa ra chẳng có công thức nào cả. Cả trăm năm người ta làm chân vịt bằng cách thử đại.
+Họ nghĩ mấy tháng trời, rồi hiểu ra: cánh quạt chỉ là một cái cánh máy bay đang xoay. Họ gọt nó bằng rìu và dao bào. Kỹ sư ngày nay đo lại, và thấy nó gần như tốt ngang cánh quạt gỗ hiện đại.
+== Tung đồng xu | tense
+@ shore : man 28 happy c=dark hat=bowler ; man 46 happy c=dark hat=bowler ; 🪙 37 y30 s0.9 spin ; %wright 76 y56 s1.6 ; "14 / 12 / 1903" 50 y12 s1.0
+Ngày 14 tháng 12 năm 1903. Máy đã sẵn sàng. Ai lái trước? Họ tung đồng xu. Wilbur thắng.
+Ông leo lên, nằm sấp trên cánh dưới. Máy trượt trên đường ray, nhấc lên, ngóc đầu quá cao, rồi rơi phịch xuống cát sau ba giây rưỡi. Gãy vài thanh gỗ. Tới lượt em nhé.
+@ shore grey : man 26 shiver c=dark hat=bowler ; man 40 shiver c=dark hat=bowler ; 🌬️ 66 y40 s1.4 ; "17 / 12: gió 40 km/giờ, nước đóng băng" 50 y12 s0.8
+Ba ngày sau, 17 tháng 12. Trời lạnh cắt da, vũng nước đóng băng. Gió thổi mạnh gần mức nguy hiểm. Nhưng họ đã hứa với gia đình là về nhà ăn Giáng sinh.
+Hai anh em bắt tay nhau thật lâu. Một người đứng xem kể lại: cứ như hai người sắp chia tay mà không chắc sẽ còn gặp lại.
+@ shore clear : man 20 run c=dark hat=bowler ; %wright 58 y38 s2.0 float ; count 0 12 58 14 "giây" s1.4 +1 ; "10 giờ 35 sáng" 24 y84 s0.8
+Mười giờ ba mươi lăm phút sáng. Orville nằm sấp trên cánh. Wilbur chạy theo bên cạnh, vịn đầu cánh cho thăng bằng. Rồi ông buông tay ra.
+Nó bay. Mười hai giây. Ba mươi sáu mét rưỡi. Nhưng là lần đầu tiên trong lịch sử, một cỗ máy có người lái tự mình bay lên, và đáp xuống an toàn.
+@ shore : sailor 24 shock ; 📷 40 y52 s1.2 ; %wright 74 y44 s1.6 ; "Anh cứ bóp cái này nhé" 40 y12 s0.9 +1
+Có năm người dân làng đứng xem. Orville đặt sẵn cái máy ảnh, và nhờ một anh ở trạm cứu hộ tên John Daniels: khi nào nó rời đường ray thì anh bóp cái này.
+Daniels chưa từng thấy máy ảnh trong đời. Anh sửng sốt quá, tới mức sau đó không nhớ là mình có bóp hay không. Có bóp. Đó là một trong những tấm ảnh nổi tiếng nhất mọi thời đại.
+@ shore : %wright 40 y54 s1.8 ; arrow 52 44 84 44 c=red ; "59 giây, 260 mét" 60 y14 s1.0 ; %wright 76 y66 s1.0 r160 +1
+Hôm đó họ bay bốn lần, thay phiên nhau. Lần cuối, Wilbur bay được năm mươi chín giây, hai trăm sáu mươi mét.
+Rồi trong lúc mọi người đang đứng tán chuyện, một cơn gió lật nhào chiếc máy bay. Anh Daniels bám theo giữ, bị cuốn lăn lông lốc cùng với nó. Anh bầm dập, và suốt đời tự hào khoe: tôi là nạn nhân tai nạn máy bay đầu tiên trên thế giới. Chiếc máy bay ấy không bao giờ bay lại nữa.
+== Không ai tin | sad
+@ office : reporter 28 shrug ; 📜 50 y46 s1.2 ; "57 giây? Phải 57 PHÚT mới đáng đăng" 50 y12 s0.8 +1
+Họ gửi điện về cho cha: thành công, bốn chuyến bay, báo cho báo chí nhé. Người anh cầm bức điện ra tòa soạn báo địa phương.
+Ông nhà báo đọc xong, nhún vai: năm mươi bảy giây à? Nếu là năm mươi bảy phút thì may ra mới đáng đăng.
+@ field : man 26 stand c=dark hat=bowler ; %wright 60 y36 s1.6 ; 🐄 80 y62 s1.2 ; "Đồng cỏ Huffman, 1905: bay 39 phút" 50 y12 s0.8 +1
+Họ về nhà, mượn một đồng cỏ đầy bò, và tiếp tục bay. Năm 1905, bay được ba mươi chín phút, vòng quanh cánh đồng ba chục vòng. Xe điện chở đầy khách chạy ngang qua đó.
+Vậy mà gần như không báo nào viết. Người đầu tiên viết bài tường thuật tử tế lại là chủ một tờ tạp chí nuôi ong.
+@ office : rich 28 shrug ; 📜 50 y46 s1.2 ; rich 76 laugh c=blue ; "Bay thật hay nói dóc?" 50 y12 s1.0
+Họ viết thư mời chính phủ Mỹ mua máy bay. Chính phủ trả lời bằng một lá thư mẫu: chúng tôi không tài trợ cho thí nghiệm. Báo ở Paris thì giật tít: người bay, hay là người nói dóc?
+Hai anh em sợ bị ăn cắp ý tưởng, nên nói: ký hợp đồng trước đã, rồi mới cho xem. Vậy là gần ba năm trời, họ không bay một lần nào.
+@ field clear : man 22 happy c=dark hat=bowler ; %wright 56 y34 s2.0 ; rich 76 up shock ; rich 88 up shock c=purple ; "Le Mans, Pháp, 8 / 8 / 1908" 50 y12 s0.9
+Rồi tới ngày 8 tháng 8 năm 1908, ở Le Mans, nước Pháp. Khán đài đầy những người tới để chờ xem ông Mỹ nói dóc bẽ mặt. Wilbur, mặc vest xám, đội mũ lưỡi trai, leo lên, và cất cánh.
+Ông lượn vòng. Nghiêng cánh. Vẽ một số tám trên trời, nhẹ như chim, rồi đáp xuống. Cả sân im phăng phắc một giây, rồi vỡ òa. Một phi công Pháp nổi tiếng thốt lên: chúng ta thua rồi. Chúng ta không hề tồn tại.
+== Chiếc máy bay lưu vong | mystery
+@ hall : %wright 56 y50 s2.4 ; man 20 angry c=dark ; "London, 1928 - 1948" 50 y12 s1.0
+Còn chiếc máy bay đầu tiên thì sao? Bạn sẽ ngạc nhiên. Suốt hai mươi năm, nó không ở nước Mỹ, mà nằm trong một viện bảo tàng ở London. Vì viện Smithsonian cứ khăng khăng ghi rằng chiếc máy của Langley mới là cái đầu tiên có khả năng bay.
+Orville giận, gửi luôn máy bay sang Anh. Mãi tới năm 1942, viện mới chịu xin lỗi công khai. Chiếc máy bay về tới nhà năm 1948. Lúc đó, Orville vừa mất được mấy tháng.
+== Cái giá và di sản | calm
+@ field grey : %wright 52 y58 s1.8 r25 ; man 24 lie sick c=dark ; soldier 78 lie dead ; "17 / 9 / 1908" 50 y12 s1.0
+Chỉ một tháng sau, ở Mỹ, Orville bay biểu diễn cùng trung úy Thomas Selfridge. Cánh quạt nứt, máy bay rơi. Selfridge trở thành người đầu tiên trên thế giới tử nạn trên máy bay có động cơ.
+Orville gãy chân, gãy xương sườn, đau tới hết đời. Cô em Katharine bỏ việc dạy học, tới ngồi bên giường anh suốt bảy tuần. Rồi ông lại bay tiếp.
+@ field : elder 30 happy c=black ; %wright 62 y32 s1.8 ; "Cao nữa lên, Orville!" 40 y12 s1.0 +1
+Ông cụ Wright từng bắt hai con hứa không bao giờ bay chung một chuyến, để lỡ có chuyện gì thì còn lại một người. Ông chỉ phá lệ đúng một lần, năm 1910.
+Hôm đó, chính ông cụ, tám mươi hai tuổi, cũng được Orville chở bay lần đầu tiên trong đời. Người ta tưởng ông sẽ sợ. Ông ghé sát vào tai con, và hét: cao nữa lên, Orville, cao nữa lên!
+@ hospital : man 40 lie sick c=dark ; man 66 sad c=dark ; "Wilbur, 1912, 45 tuổi" 50 y12 s1.0
+Nhưng những năm sau đó, thay vì bay, họ phải ngồi trong tòa án, kiện những người dùng chùa phát minh của mình. Wilbur kiệt sức. Năm 1912, ông mắc thương hàn, và mất ở tuổi bốn mươi lăm.
+Người cha viết trong nhật ký: một cuộc đời ngắn, đầy ắp thành quả. Trí tuệ không biết mệt, tính tình điềm đạm, khiêm tốn lớn lao. Nó sống như vậy, và nó mất như vậy.
+@ space : astronaut 30 float ; 🌕 72 y56 s2.4 ; "1903 -> 1969: 66 năm" 50 y12 s1.0 ; "mảnh vải cánh máy bay" 34 y82 s0.8 +1
+Orville sống tới năm 1948, đủ lâu để thấy máy bay ném bom xuống các thành phố, và thấy cả máy bay phản lực bay nhanh hơn tiếng động.
+Sáu mươi sáu năm sau chuyến bay mười hai giây ấy, Neil Armstrong bước lên mặt trăng. Trong túi đồ của ông có một miếng vải nhỏ và một mẩu gỗ. Chúng được lấy từ chiếc máy bay ở Kitty Hawk.
+@ field dawn : you 26 think ; ✈️ 70 y30 s1.4 ; 🚲 50 y62 s1.2 ; "Lỡ như sách sai thì sao?" 50 y12 s1.0 +1
+Hiện giờ, ngay lúc bạn đang nghe tôi nói, có khoảng một triệu người đang ngồi trên trời, ăn mì, xem phim, và phàn nàn rằng ghế hơi chật.
+Tất cả bắt đầu vì có hai ông thợ sửa xe đạp ở một thị trấn nhỏ, nghịch một cái hộp giấy, và dám hỏi một câu: lỡ như sách sai thì sao?

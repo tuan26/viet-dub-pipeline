@@ -1,0 +1,127 @@
+title: Một củ hoa đắt hơn cả căn biệt thự: cơn sốt tulip năm 1637
+about: Hà Lan, mùa đông 1637: người ta mua bán những bông hoa chưa nở, bằng tiền chưa có. Và sự thật thì còn lạ hơn lời đồn.
+source: Smithsonian: There Never Was a Real Tulip Fever | https://www.smithsonianmag.com/history/there-never-was-real-tulip-fever-180964915/
+source: Wikipedia: Tulip mania | https://en.wikipedia.org/wiki/Tulip_mania
+source: University of Chicago, Encyclopaedia Romana: Tulipomania | https://penelope.uchicago.edu/encyclopaedia_romana/aconite/tulipomania.html
+tags: hoa tulip, bong bóng kinh tế, Hà Lan, lịch sử tiền bạc, chuyện có thật
+short: 11-16 | 1 củ hoa = 1 biệt thự / kèm cả xe ngựa | Bông hoa đắt nhất lịch sử không ai chịu bán
+short: 17-20 | Sọc đẹp nhất / là do bị bệnh | Bí mật mà người mua hoa 1637 không hề biết
+short: 44-49 | "Ai trả 1.250?" / Im lặng | Buổi sáng thị trường tulip sụp đổ
+== Củ hành tây đắt nhất thế giới | happy
+@ harbor : sailor 26 happy hold=🧅 ; 🐟 46 y56 s1.2 ; rich 74 shock ; "Bữa sáng ngon quá!" 30 y12 s1.0 ; "CỦ HOA CỦA TÔI!!!" 68 y28 s1.0 c=red +1
+Có một câu chuyện nổi tiếng thế này. Một anh thủy thủ mang tin vui tới cho ông lái buôn giàu có. Ông thưởng cho anh một con cá trích. Trên đường ra, anh thấy trên quầy có một củ hành, bèn tiện tay bỏ túi, ăn kèm với cá.
+Lát sau cả nhà nháo nhào. Đó không phải củ hành. Đó là một củ hoa tulip hiếm, đủ tiền nuôi cả thủy thủ đoàn suốt một năm. Anh thủy thủ đi tù vì bữa sáng của mình.
+@ paper : 🌷 50 y44 s2.4 ; ❓ 74 y40 s1.4 ; "Chuyện này là BỊA" 50 y84 s1.0 c=red +1
+Chuyện hay, đúng không? Chỉ có điều, gần như chắc chắn là bịa. Nó được viết ra gần hai trăm năm sau, bởi một nhà báo người Scotland.
+Nhưng cơn sốt hoa tulip thì có thật. Có thật là một củ hoa từng đắt bằng cả căn nhà. Và chuyện thật, khi gỡ hết lời đồn ra, còn thú vị hơn nhiều. Mời bạn tới Hà Lan, mùa đông năm 1637.
+== Bông hoa đến từ phương xa | calm
+@ mountain clear : 🌷 30 y62 s1.0 ; 🌷 44 y64 s0.8 ; 🌷 58 y62 s1.0 ; man 80 stand c=red hat=turban ; "Dãy Thiên Sơn, Trung Á" 46 y12 s1.0
+Hoa tulip không phải của Hà Lan. Tổ tiên của nó mọc hoang trên những ngọn núi lộng gió ở Trung Á, bé tí, cánh nhọn. Người du mục đi ngang, thấy đẹp, mang củ theo về phía tây.
+Tới đế quốc Ottoman, nó trở thành hoa của vua chúa. Các ông vua thêu nó lên áo, vẽ nó lên gạch, và cài nó lên khăn trùm đầu. Nhiều người nói rằng chữ tulip bắt nguồn từ chữ khăn trùm đầu.
+@ field clear : scientist 28 dig ; 🌷 52 y60 s1.2 ; 🌷 66 y60 s1.2 ; "Clusius, đại học Leiden, 1593" 50 y12 s0.9 ; man 84 crawl c=black +1
+Năm 1593, nhà thực vật học Clusius trồng những củ tulip đầu tiên trong vườn trường đại học Leiden. Nhiều người tới xin mua. Ông ra giá thật cao, vì ông không muốn bán.
+Vậy là đêm đêm, có người trèo vào vườn đào trộm. Mất hết củ hoa, ông nản tới mức bỏ luôn việc làm vườn. Người ta nói đùa rằng cả ngành tulip Hà Lan bắt đầu từ một vụ ăn trộm.
+@ harbor clear : %ship 30 y50 s1.8 ; rich 58 happy ; rich 72 happy c=purple ; 💰 88 y62 s1.0 ; "Nước giàu nhất châu Âu" 50 y12 s1.0
+Hồi đó, Hà Lan là nước giàu nhất châu Âu. Tàu chở gia vị từ châu Á về, lời gấp mấy lần vốn. Những người buôn bán giàu lên rất nhanh, và họ gặp một vấn đề dễ thương: không biết khoe bằng cách nào.
+Đạo của họ dạy phải sống giản dị. Mặc vàng bạc đầy người thì hàng xóm nói xấu. Nhưng một bông hoa trong vườn thì ai nỡ nói gì?
+== Sọc lửa | mystery
+@ paper : 🌷 24 y46 s1.6 ; "Hoa thường" 24 y80 s0.9 ; %tuliplua 70 y44 s2.4 ; "Semper Augustus" 70 y84 s1.0 +1
+Đắt nhất không phải là hoa một màu. Đắt nhất là những bông có sọc, như ngọn lửa đỏ liếm trên nền tuyết trắng. Không bông nào giống bông nào.
+Nữ hoàng của tất cả tên là Semper Augustus, nghĩa là mãi mãi oai nghiêm. Người ta đồn cả nước Hà Lan chỉ có chừng mười hai củ, và gần hết nằm trong tay một người bí ẩn.
+@ hall : rich 26 shrug ; %tuliplua 50 y52 s1.6 ; rich 74 up c=purple hold=💰 ; "12.000 đồng cho 10 củ?" 62 y12 s0.9 ; "Không bán" 26 y26 s1.0 +1
+Có người trả một nghìn đồng một củ. Ông lắc đầu. Hai nghìn. Lắc đầu. Ba nghìn. Vẫn lắc đầu. Một người thợ giỏi, làm quần quật cả năm, được chừng ba trăm đồng.
+Tới lúc cao nhất, người ta nói giá của nó lên tới mười nghìn đồng một củ.
+@ street : 🏠 32 y48 s2.0 ; 🐎 58 y60 s1.0 ; 🌳 74 y56 s1.4 ; "= 1 củ hoa" 50 y12 s1.3 +1
+Mười nghìn đồng, vào thời đó, mua được một căn nhà lớn sang trọng nhất, nằm ngay bên bờ kênh Amsterdam, kèm theo cả xe ngựa, và một khu vườn dài hai mươi lăm mét.
+Tất cả những thứ đó. Hoặc là một củ hoa, nằm gọn trong lòng bàn tay bạn.
+@ lab : scientist 26 shock ; 🔬 48 y50 s1.4 ; 🦠 70 y42 s1.6 bob ; "Sọc = virus" 62 y12 s1.1 c=red +1
+Và đây là phần trớ trêu nhất. Những sọc lửa tuyệt đẹp ấy, thật ra là do hoa bị bệnh. Một loại virus làm cho màu của cánh hoa bị vỡ ra thành từng vệt.
+Củ hoa bị bệnh thì yếu dần, sinh con rất chậm, và mỗi năm mỗi hiếm hơn. Càng bệnh, càng đẹp. Càng đẹp, càng hiếm. Càng hiếm, càng đắt.
+@ field : 🐛 40 y60 s1.0 ; 🌷 56 y60 s1.4 ; 🌷 72 y60 s1.4 ; you 20 shrug ; "Thủ phạm: con rệp" 50 y12 s1.0 +1
+Mãi tới gần ba trăm năm sau, người ta mới biết nguyên nhân: một con rệp nhỏ xíu đi từ bông này sang bông kia, lây virus. Còn hồi năm 1637, người trồng hoa chịu thua. Họ thử rắc phân bồ câu, vôi tường cũ, cắt đôi hai củ khác màu rồi buộc lại.
+Người mua cũng không hiểu gì cả. Họ đang trả giá một căn nhà cho một củ hoa đang hấp hối.
+== Cân hoa bằng đơn vị của vàng | calm
+@ office : man 28 sit c=dark ; ⚖️ 52 y50 s1.6 ; 🧅 74 y56 s1.0 ; "1 aas = 0,05 gam" 50 y12 s1.0 +1
+Lúc đầu chỉ có những người sành chơi mua hoa với nhau. Họ yêu hoa thật, như bây giờ người ta yêu tranh, yêu đồng hồ cổ. Họ biết tên từng giống, từng ông trồng hoa. Có những giống được đặt tên rất kêu, theo tên các đô đốc và các vị tướng.
+Rồi khi giá lên, người ta không bán theo củ nữa, mà bán theo cân nặng. Đơn vị là aas, bằng một phần hai mươi của một gam. Đó là đơn vị thợ kim hoàn dùng để cân vàng.
+@ field : 🧅 28 y64 s0.8 ; 🧅 52 y62 s1.2 ; 🧅 78 y60 s1.6 ; arrow 34 60 44 60 c=green ; arrow 60 58 68 58 c=green ; "Nằm dưới đất mà vẫn nặng thêm" 50 y14 s0.9 +1
+Mà củ hoa thì có một điểm hơn hẳn vàng: để dưới đất, nó còn lớn thêm. Vàng chôn mười năm thì vẫn nặng bằng ấy. Củ hoa chôn tháng chín, tới tháng sáu có thể nặng gấp mấy lần, lại đẻ thêm vài củ con.
+Nghe hợp lý quá, đúng không? Cơn sốt nào cũng bắt đầu bằng một lý do nghe rất hợp lý.
+== Mua gió | tense
+@ snow : man 26 shrug c=brown ; 🧅 50 y74 s1.0 ; "Củ hoa đang nằm dưới đất" 50 y12 s0.9 ; "tới tháng 6 mới đào được" 50 y28 s0.8 +1
+Hoa tulip có một cái khó: nó chỉ đào lên được vào mùa hè. Từ tháng chín tới tháng sáu, củ nằm dưới đất, không ai thấy gì cả. Mà người mua thì sốt ruột.
+Vậy là người ta mua bán bằng giấy. Tôi viết: hè này tôi sẽ mua củ hoa kia với giá một trăm đồng. Rồi tôi bán tờ giấy đó cho bạn, lấy một trăm hai. Bạn bán lại cho người khác, lấy một trăm rưỡi.
+@ tavern : man 18 up happy c=brown ; man 32 up happy c=green ; rich 48 up happy ; man 62 up happy c=blue ; 🍺 78 y56 s1.2 ; "Mua! Bán! Mua!" 46 y12 s1.1 +1
+Họ tụ tập trong quán rượu, khói thuốc mù mịt, vừa uống bia vừa hét giá. Người mua thì chưa có tiền. Người bán thì chưa có hoa. Người Hà Lan có một cái tên rất hay cho kiểu làm ăn đó: windhandel. Buôn gió.
+Mỗi lần mua bán, người mua phải trả thêm một khoản nhỏ, gọi là tiền rượu. Nhờ vậy mà quán lúc nào cũng vui.
+@ paper : line 10 78 34 74 s5 c=red ; line 34 74 56 66 s5 c=red ; line 56 66 72 48 s5 c=red ; line 72 48 88 20 s5 c=red +1 ; "31 / 12: 125 đồng" 30 y60 s0.8 ; "1 / 2: 1.500 đồng" 66 y14 s0.8 +1
+Cuối tháng 12 năm 1636, một cân củ hoa loại thường có giá một trăm hai mươi lăm đồng. Ngày 1 tháng 2 năm 1637, một nghìn rưỡi đồng. Gấp mười hai lần, chỉ trong một tháng.
+Loại thường đấy nhé. Loại mà trước đó người ta tặng thêm cho đủ rổ.
+@ village : woman 24 sit c=purple ; man 42 happy c=brown ; 🌷 60 y60 s1.0 ; 💭 0 ; "Bán khung cửi, mua hoa" 50 y12 s0.9 +1 ; 💰 78 y40 s1.0 +1
+Thợ dệt, thợ mộc, chủ quán, người làm bánh, có người cũng nhảy vào. Anh hàng xóm hôm qua còn vá áo, hôm nay khoe mình vừa lời bằng cả năm làm việc.
+Bạn nhìn anh ấy. Bạn nhìn lại cái khung cửi của mình. Bốn trăm năm sau, ta chỉ thay củ hoa bằng một thứ khác, còn cái ánh mắt nhìn sang hàng xóm thì y nguyên như cũ.
+== Danh sách mua sắm kỳ lạ nhất | happy
+@ village : 🐂 18 y60 s1.0 ; 🐖 32 y62 s1.0 ; 🐑 46 y62 s1.0 ; 🍷 60 y60 s0.9 ; 🧀 72 y62 s1.0 ; 🛏️ 86 y60 s1.0 ; "Đổi lấy 1 củ Viceroy" 50 y14 s1.0 +1
+Có một tờ rơi thời đó liệt kê những thứ có thể mua được bằng giá của một củ hoa giống Viceroy, hai nghìn rưỡi đồng. Bạn nghe nhé.
+Bốn con bò mập. Tám con heo mập. Mười hai con cừu mập. Hai thùng rượu vang. Bốn thùng bia. Hai thùng bơ. Bốn trăm rưỡi ký phô mai. Một cái giường. Một bộ quần áo. Một cái cốc bằng bạc. Và lúa mì, lúa mạch thì chở bằng xe.
+Tác giả viết tờ rơi đó để chê cười, chứ không có ai thật sự dắt tám con heo đi đổi hoa cả. Nhưng nhiều cuốn sách sau này lại chép rằng đó là một vụ mua bán có thật.
+@ tavern : woman 24 think c=purple ; man 46 up happy c=brown ; ❓ 24 y22 s0.9 ; "Ai cũng lời. Vậy ai đang lỗ?" 56 y12 s0.9 +1
+Trong mọi cơn sốt, luôn có một câu hỏi rất đơn giản mà không ai muốn hỏi ở trong quán: nếu tất cả chúng ta đều đang lời, thì tiền đó từ đâu ra?
+Câu trả lời là: từ người vào sau. Và người vào sau cùng thì sẽ trả hóa đơn cho cả bàn tiệc.
+== Bảy đứa trẻ mồ côi | epic
+@ hall : kid 20 stand ; kid 28 stand c=red ; kid 36 stand c=green ; kid 44 stand c=pink ; 🌷 64 y52 s1.4 ; 🌷 78 y52 s1.4 ; "Alkmaar, 5 / 2 / 1637" 50 y12 s1.0
+Ngày 5 tháng 2 năm 1637, ở thị trấn Alkmaar, có một cuộc đấu giá. Ông chủ quán Wouter Winkel vừa qua đời, để lại bảy đứa con mồ côi, và một bộ sưu tập tulip.
+Các cháu đang ở trong trại trẻ mồ côi. Người giám hộ quyết định bán hết số hoa để nuôi các cháu.
+@ hall : man 20 up c=brown ; rich 34 up ; rich 48 up c=purple ; count 0 90000 62 14 "đồng" s1.4 ; kid 74 happy ; kid 84 happy c=red
+Người ta trả giá như lên đồng. Một củ duy nhất: hơn năm nghìn đồng. Rồi củ nữa, củ nữa. Tới cuối ngày, tổng cộng chín mươi nghìn đồng. Bảy đứa trẻ mồ côi bỗng trở thành những đứa trẻ giàu nhất vùng.
+Người ta in hẳn một tờ quảng cáo về buổi đấu giá đó. Đó là ngày rực rỡ nhất trong lịch sử của hoa tulip. Và có một điều mà ở Alkmaar hôm ấy chưa ai biết.
+@ dark : "Ở Haarlem, cách đó 30 km" 50 y24 s1.0 ; "mọi thứ đã sụp đổ" 50 y44 s1.3 c=red +1 ; "từ 2 ngày trước" 50 y64 s1.0 +1
+Cách đó ba chục cây số, ở Haarlem, thị trường đã sụp đổ. Từ hai ngày trước. Tin tức thời đó đi bằng chân người và chân ngựa.
+Những người ở Alkmaar đang trả giá của thiên đường, trong khi thiên đường đã cháy xong rồi.
+== Im lặng trong quán rượu | tense
+@ tavern : man 24 point c=brown ; 🌷 42 y52 s1.0 ; man 60 stand c=green ; man 74 stand c=blue ; "1.250 đồng! Ai mua?" 34 y12 s1.0 ; "..." 68 y30 s1.4 +1
+Ngày 3 tháng 2, Haarlem. Một quán rượu, như mọi ngày. Người bán đưa ra một cân củ hoa, ra giá: một nghìn hai trăm năm mươi đồng. Bình thường thì sẽ có cả chục cánh tay giơ lên.
+Hôm nay không ai giơ tay cả.
+@ tavern : man 24 scared c=brown ; man 60 think c=green ; man 74 scared c=blue ; "1.100?" 26 y12 s0.9 ; "1.000???" 50 y22 s1.0 +1
+Ông ta cười gượng. Một nghìn một. Vẫn im lặng. Một nghìn. Người ta bắt đầu nhìn nhau. Trong cái im lặng đó, từng người một hiểu ra cùng một điều.
+Họ mua không phải vì thích hoa. Họ mua vì tin rằng sẽ có một người khác trả cao hơn. Và người khác đó, hôm nay, không tới.
+@ street : man 20 run scared c=brown ; man 34 run scared c=green ; rich 48 run scared ; 📄 66 y50 s1.0 ; 📄 80 y44 s1.0 drop ; "Bán! Bán! BÁN!" 40 y12 s1.2 c=red +1
+Họ đứng dậy, chạy đi báo cho anh em, họ hàng. Chỉ vài ngày sau, ở khắp Hà Lan, ai cũng muốn bán, không ai muốn mua.
+Những củ hoa còn chưa kịp nhú lên khỏi mặt đất, mà đã mất tới chín mươi mấy phần trăm giá trị.
+@ paper : 😷 50 y44 s2.0 ; "Haarlem đang có dịch hạch" 50 y14 s1.0 ; "Có lẽ họ không còn sợ mất gì nữa" 50 y80 s0.8 +1
+Có một chi tiết mà người ta hay quên. Đúng những tháng đó, Haarlem đang có dịch hạch. Từ năm 1635 tới 1637, cứ tám người thì có một người chết.
+Có nhà sử học đoán rằng, khi mỗi sáng thức dậy bạn không biết mình có sống tới tối hay không, thì đánh cược cả gia tài vào một bông hoa, nghe cũng không điên cho lắm.
+== Vậy ai phá sản? | mystery
+@ river : man 34 shrug c=brown ; ❌ 34 y34 s1.4 +1 ; "Nhảy xuống kênh tự tử?" 50 y12 s1.0 ; "Không tìm thấy một ai" 60 y84 s0.8 +1
+Sách kể rằng sau đó cả nước Hà Lan phá sản, người ta nhảy xuống kênh tự tử, kinh tế suy sụp hàng chục năm. Bạn chắc đã từng nghe như vậy.
+Rồi có một nhà sử học tên Anne Goldgar bỏ ra nhiều năm lục tìm trong các kho lưu trữ, đọc từng tờ hợp đồng, từng vụ kiện. Bà đi tìm những người bị phá sản. Bà không tìm thấy một ai.
+@ paper : count 0 37 50 40 "người" s2.0 ; "trả hơn 300 đồng cho 1 củ hoa" 50 y70 s0.9
+Bà chỉ tìm được ba mươi bảy người từng trả hơn ba trăm đồng cho một củ hoa. Ba mươi bảy, trên cả một đất nước. Phần lớn là những nhà buôn giàu, quen biết nhau, và họ chịu lỗ được.
+Có một họa sĩ nổi tiếng tên Jan van Goyen mua hoa ngay trước ngày sụp đổ, và mắc nợ tới lúc chết. Nhưng ông còn đầu cơ cả đất đai nữa, nên cũng không thể đổ hết cho hoa được.
+@ court : judge 50 shrug ; man 24 angry c=brown ; rich 76 angry ; "Trả tiền!" 24 y12 s1.0 ; "Đưa hoa đây!" 76 y26 s1.0 ; "Đây là cờ bạc. Tự xử đi." 50 y88 s0.8 +1
+Vậy mọi chuyện kết thúc ra sao? Vì phần lớn là mua bán trên giấy, nên chưa ai giao tiền, cũng chưa ai giao hoa. Người bán kiện người mua. Tòa án nhìn vào, và nói: đây giống cờ bạc quá, chúng tôi không xử đâu.
+Cuối cùng, ở nhiều nơi, người ta thỏa thuận: trả ba phẩy rưỡi phần trăm giá trị, rồi xé hợp đồng. Mất tiền thì ít. Mất bạn thì nhiều.
+@ village : man 26 angry c=brown ; man 72 angry L c=green ; line 50 36 50 84 s4 c=dark ; "Anh đã hứa rồi mà" 40 y12 s1.0 +1
+Đó mới là thứ thật sự vỡ. Hà Lan là đất nước của những người buôn bán, nơi lời nói đáng giá hơn vàng. Giờ thì anh em, hàng xóm, bạn cùng nhà thờ nhìn nhau và nghĩ: người này đã nuốt lời với mình.
+Người ta mất một thứ không có giá niêm yết. Đó là lòng tin.
+== Đặt cọc thời nay | calm
+@ paper : 📄 24 y46 s1.6 ; arrow 36 46 60 46 c=blue ; 🏦 76 y46 s1.8 ; "Hợp đồng mua trước, giao sau" 50 y14 s0.9 ; "vẫn còn dùng tới bây giờ" 50 y82 s0.8 +1
+Nói cho công bằng, cái ý tưởng mua trước giao sau của họ không hề ngu ngốc. Ngày nay, nông dân bán cà phê, bán lúa khi còn chưa gặt, hãng máy bay mua xăng cho cả năm tới, cũng bằng những hợp đồng y như vậy.
+Người Hà Lan còn lập ra sàn chứng khoán đầu tiên trên thế giới, cũng ở Amsterdam. Họ là những người rất giỏi về tiền. Và chính những người rất giỏi về tiền vẫn có thể sai cùng một lúc. Đó mới là bài học đáng sợ.
+== Ai đã bịa ra chuyện đó? | happy
+@ hall : monk 24 angry point ; 📜 46 y50 s1.0 ; 📜 58 y46 s1.0 ; 📜 70 y50 s1.0 ; "Đồ tham lam!" 30 y12 s1.1 +1
+Ngay sau khi giá sụp, có hàng chục tờ rơi in thơ châm biếm được bán khắp nơi. Các ông thầy giảng đạo thì mừng lắm: thấy chưa, tham thì thâm! Họ thêm mắm thêm muối vào cho dễ nhớ.
+Có cả tranh vẽ những con khỉ mặc áo quý tộc đang mua bán hoa tulip, rồi đánh nhau, rồi ra tòa, rồi có con đi tiểu lên mấy bông hoa.
+@ office : man 28 write c=dark ; 📖 54 y50 s1.6 ; "1841: Mackay" 36 y12 s1.0 ; "Đám đông điên rồ" 66 y26 s0.8 +1
+Hai trăm năm sau, năm 1841, nhà báo Charles Mackay đọc những tờ rơi đó, tin sái cổ, và viết vào cuốn sách nổi tiếng về sự điên rồ của đám đông. Anh thủy thủ ăn củ hoa cũng từ đó mà ra.
+Rồi ai viết sách về tiền bạc cũng chép lại. Bạn thấy có vui không? Một cuốn sách dạy người ta đừng tin theo đám đông, lại làm cho cả đám đông tin theo một chuyện chưa kiểm chứng.
+== Bông hoa còn lại | calm
+@ field clear : 🌷 14 y66 s1.0 ; 🌷 26 y66 s1.0 ; 🌷 38 y66 s1.0 ; 🌷 50 y66 s1.0 ; 🌷 62 y66 s1.0 ; 🌷 74 y66 s1.0 ; 🌷 86 y66 s1.0 ; "2 tỉ củ mỗi năm" 50 y14 s1.1 +1
+Ngày nay, mỗi năm Hà Lan bán cho cả thế giới khoảng hai tỉ củ hoa tulip. Một bó mười bông ngoài chợ chỉ bằng tiền một ly cà phê. Họ không còn sốt nữa. Họ chỉ làm việc.
+Còn Semper Augustus? Nó đã tuyệt chủng từ lâu. Con virus làm cho nó đẹp cũng chính là thứ đã giết nó. Giờ ta chỉ còn thấy nó trong tranh.
+@ room : you 26 think ; 📱 46 y54 s1.0 ; 📈 68 y46 s1.8 ; "Lần này thì khác..." 50 y12 s1.0 +1
+Cứ vài năm, lại có một thứ gì đó mà ai cũng nói là phải mua ngay. Và lần nào cũng có một câu giống hệt nhau: lần này thì khác. Có khi nó khác thật.
+Nhưng trước khi giơ tay lên trong cái quán rượu ấy, bạn thử tự hỏi mình một câu thôi: nếu ngày mai không có ai mua lại, thì mình có vui khi giữ nó không?
+@ field dawn : 🌷 60 y58 s1.8 ; granny 28 happy c=purple ; "Đẹp quá" 30 y16 s1.0 +1
+Có những người mua tulip năm 1637, rồi khi giá sụp, họ đem củ hoa ra trồng ngoài vườn. Mùa xuân năm ấy nó vẫn nở, đỏ như lửa trên nền tuyết trắng.
+Bông hoa thì không hề biết mình từng giá bao nhiêu.

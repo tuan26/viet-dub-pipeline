@@ -392,11 +392,13 @@ class Scene:
         pen.paste(im, x + dx, i.get("y", 17) * 10.8 + dy, im.shape[0] * size * grow * k, turn)
 
     def _count(self, pen, i, t, size, n):
-        """count 0 5000 "km": a number that runs up."""
-        a, b = i["nums"][-2:] if len(i["nums"]) > 1 else (0, i["nums"][0])
+        """count 0 5000 "km": a number that runs up; two more numbers are where it stands: count 0 5000 50 18 "km"."""
+        nums = i["nums"]
+        a, b = nums[:2] if len(nums) > 1 else (0, nums[0])
+        place = {"x": nums[2] if len(nums) > 2 else 50, **({"y": nums[3]} if len(nums) > 3 else {})}
         k = 1 - (1 - min(1, max(0, t - max(0, i["at"])) / 1.6)) ** 3
         value = f"{round(a + (b - a) * k):,}".replace(",", ".")
-        self._text(pen, {**i, "x": 50 if len(i["nums"]) < 3 else i["nums"][0], "text": (value + " " + i.get("text", "")).strip()}, t, size, n)
+        self._text(pen, {**i, **place, "text": (value + " " + i.get("text", "")).strip()}, t, size, n)
 
     def _bars(self, pen, i, t, size, n):
         """bars "A=30,B=60": columns that grow."""

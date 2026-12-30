@@ -1,0 +1,122 @@
+title: Nếu đêm nay Mặt Trăng biến mất, ngày mai bạn có còn sống không?
+about: Thủy triều tắt, đêm tối gấp 400 lần, và một hành tinh bắt đầu lảo đảo. Chuyện gì xảy ra khi người bạn cũ bỏ đi?
+source: NASA: Moon Facts | https://science.nasa.gov/moon/facts/
+source: NASA: Tides | https://science.nasa.gov/moon/tides/
+source: Space.com: What would happen if the moon suddenly disappeared? | https://www.space.com/what-if-moon-disappeared.html
+source: Natural History Museum: How did the Moon form? | https://www.nhm.ac.uk/discover/how-did-the-moon-form.html
+tags: Mặt Trăng, thủy triều, điều gì xảy ra nếu, khoa học vui, vũ trụ, thiên văn
+short: 1-6 | Đêm nay / Mặt Trăng biến mất | Giờ đầu tiên, bạn sẽ thấy gì trên trời?
+short: 15-18 | Mặt Trăng từng to / gấp 15 lần trên trời | Ngày mà nó ra đời, sau cú tông khủng khiếp nhất
+short: 37-42 | Trái Đất say rượu / nghiêng ngả | Thứ đang giữ cho bạn có mùa xuân
+== Tắt đèn | mystery
+@ field black : you 26 up ; 🌕 70 y28 s1.8 ; "Một đêm rằm bình thường" 44 y88 s0.9
+Tối nay trăng tròn. Bạn ra sân hóng gió, ngước lên nhìn. Đẹp quá. Rồi có một tiếng bụp, rất nhỏ, và chỗ đó chỉ còn lại bầu trời đen.
+Không có vụ nổ nào. Không có mảnh vỡ. Mặt trăng chỉ đơn giản là biến mất, như có ai tắt công tắc.
+@ field black stars : you 26 shock up ; ❓ 70 y28 s1.2 ; ⭐ 48 y20 s0.5 ; ⭐ 86 y40 s0.5 ; "Tối hơn 400 lần" 50 y88 s1.0 +1
+Điều đầu tiên bạn thấy là tối. Đêm trăng rằm sáng gấp khoảng bốn trăm lần đêm không trăng. Đi trong vườn cũng vấp.
+Điều thứ hai bạn thấy là đẹp. Dải ngân hà hiện ra, rõ như một dòng sông sữa. Các nhà thiên văn nhảy cẫng lên vì sung sướng, trong khoảng năm phút.
+@ sea black : ⛵ 30 y60 s1.4 ; line 10 66 90 66 s4 c=blue ; "Biển xẹp xuống" 50 y14 s1.0 +1 ; arrow 70 48 70 62 c=red +1
+Rồi biển bắt đầu cử động. Bấy lâu nay, mặt trăng kéo nước dồn lên thành hai cái bướu lớn, một bên hướng về nó, một bên quay lưng lại. Bây giờ không còn ai kéo nữa.
+Hai cái bướu ấy sụp xuống, lắc lư qua lại như nước trong cái chậu vừa bị buông tay. Vài ngày sau thì êm dần.
+@ paper : you 24 think ; 🌕 50 y44 s1.4 ; ❌ 50 y44 s1.2 ; "Có chết không?" 50 y12 s1.1 ; "Không. Chưa." 76 y44 s1.0 +1
+Vậy sáng mai bạn có chết không? Không. Bạn vẫn thức dậy, đánh răng, đi làm, kẹt xe. Trái đất vẫn bay quanh mặt trời, đúng đường cũ.
+Nhưng một thứ gì đó đã bắt đầu lệch đi, rất chậm. Và để hiểu nó, ta phải quay lại hỏi: rốt cuộc mặt trăng ở đâu mà ra?
+== Cú tông | epic
+@ space : 🌍 40 y48 s2.0 ; 🔴 82 y26 s1.4 ; arrow 72 32 56 42 c=red ; "4,5 tỉ năm trước" 50 y12 s1.0 ; "Theia" 82 y48 s1.0 +1
+Bốn tỉ rưỡi năm trước, trái đất còn là một đứa bé, mềm nhũn và nóng đỏ. Trên cùng đường bay có một hành tinh nữa, to cỡ sao Hỏa. Các nhà khoa học đặt tên cho nó là Theia, theo tên mẹ của nữ thần mặt trăng.
+Hai đứa chạy quanh mặt trời, mỗi lúc một gần nhau hơn. Rồi chuyện phải tới đã tới.
+@ red shake flash : 💥 50 y48 s3.2 ; "Cú tông khủng khiếp nhất" 50 y88 s1.0
+Theia đâm vào trái đất, với tốc độ mấy chục nghìn cây số một giờ. Cả hai tan chảy. Hàng tỉ tỉ tấn đá nóng bắn tung lên trời, và quấn thành một cái vòng lửa quanh trái đất.
+Nếu lúc đó có ai đứng nhìn, thì đó là pháo hoa đẹp nhất từ trước tới giờ. Và cũng không ai kịp vỗ tay.
+@ space : 🌍 26 y50 s1.8 ; 🪨 54 y36 s0.5 ; 🪨 62 y46 s0.6 ; 🪨 58 y58 s0.5 ; 🌕 80 y48 s1.4 +1 ; "Gom lại thành Mặt Trăng" 50 y12 s1.0 +1
+Rồi những mảnh vụn trong cái vòng ấy hút lấy nhau, dính lại, to dần, và thành mặt trăng. Có những mô hình máy tính cho rằng chuyện đó chỉ mất vài tháng, hoặc thậm chí vài giờ.
+Làm sao ta biết? Vì các phi hành gia Apollo đã mang về gần bốn trăm ký đá. Đem ra soi, thì thấy đá mặt trăng và đá trái đất giống nhau như anh em ruột.
+@ shore black : 🌕 50 y40 s4.0 ; "To gấp 15 lần bây giờ" 50 y88 s1.0
+Khi mới ra đời, mặt trăng ở rất gần. Chỉ cách ta chừng hai, ba chục nghìn cây số, thay vì gần bốn trăm nghìn như bây giờ. Nhìn từ mặt đất, nó to gấp hơn mười lần, và đỏ rực vì còn nóng chảy.
+Ngày hồi đó thì chỉ dài chừng năm, sáu tiếng. Vừa ăn sáng xong là tới giờ đi ngủ.
+@ sea storm shake : 🌊 26 y44 s2.8 ; 🌊 70 y40 s3.2 ; "Thủy triều khổng lồ" 50 y10 s1.0
+Vì nó ở gần như vậy, nên khi có đại dương, thủy triều kinh khủng lắm. Nước dâng lên rút xuống hàng trăm mét, cứ vài tiếng một lần, chà nát đá thành bùn, rồi khuấy muối từ đất liền xuống biển.
+Biển mặn như bây giờ, một phần cũng là nhờ vậy.
+@ shore : 🪨 24 y62 s1.0 ; 💧 40 y60 s1.0 ; 🧬 62 y48 s1.4 ; "Vũng nước ấm" 40 y14 s1.0 ; "sự sống?" 64 y28 s1.0 +1
+Có những nhà khoa học nghĩ rằng chính những vũng nước ven bờ, lúc ngập lúc khô theo thủy triều, là nơi các phân tử đầu tiên dính lại với nhau và thành sự sống.
+Chưa ai chắc điều đó. Nhưng nếu họ đúng, thì không có mặt trăng, có khi sẽ không có ai ngồi đây để hỏi: nếu không có mặt trăng thì sao?
+== Kẻ kéo biển | mystery
+@ space : 🌍 34 y50 s1.8 ; 🌕 80 y50 s0.9 ; arrow 48 50 68 50 c=blue ; circle 34 y50 s2.2 c=blue ; "Vì sao có HAI lần nước lớn?" 50 y12 s0.9
+Có một điều mà nhiều người thắc mắc. Mặt trăng chỉ ở một bên, sao mỗi ngày lại có tới hai lần nước lớn? Bên gần thì dễ hiểu: nước bị kéo về phía trăng.
+Còn bên xa thì sao? Mặt trăng không chỉ kéo nước. Nó kéo cả trái đất, và kéo mạnh hơn phần nước ở tít phía sau lưng. Trái đất bị lôi đi, còn nước ở phía sau thì bị bỏ lại. Thế là có thêm một cái bướu nữa.
+@ paper : bars "Mặt Trăng=2.2,Mặt Trời=1" ; "Ai kéo biển mạnh hơn?" 50 y12 s1.0
+Mặt trời nặng gấp hai mươi bảy triệu lần mặt trăng, mà lại kéo biển yếu hơn một nửa. Vì nó ở quá xa. Ở đời cũng vậy thôi: người ở gần, dù nhỏ, vẫn ảnh hưởng tới bạn nhiều hơn người vĩ đại ở xa.
+Khi cả hai cùng kéo một hướng, lúc trăng tròn và lúc không trăng, thì ta có con nước lớn. Bà con miền Tây gọi là nước rong. Khi hai bên kéo chéo nhau, thì là nước kém.
+== Khi thủy triều ngủ | calm
+@ shore : 🦀 24 y64 s1.0 ; 🐚 40 y66 s0.8 ; 🐦 58 y56 s1.0 ; 🐢 78 y64 s1.2 ; "Bữa tiệc lúc nước rút" 50 y12 s1.0
+Thôi, quay lại với đêm nay. Vài tuần sau khi mặt trăng biến mất, bãi biển trở nên rất lạ. Thủy triều vẫn còn, nhưng chỉ còn chừng một phần ba, do mặt trời kéo. Nước lên một chút, xuống một chút, uể oải.
+Mỗi ngày trước đây, khi nước rút, cả một thế giới bày ra: cua, ốc, hàu, sao biển. Hàng triệu con chim bay nửa vòng trái đất chỉ để tới ăn bữa tiệc đó.
+@ shore grey : 🦀 24 y64 s1.0 ; 🐦 58 y56 s1.0 ; ❌ 42 y62 s1.2 ; "Đóng cửa" 50 y12 s1.1 c=red +1
+Bây giờ nhà hàng đóng cửa. Vùng đất ngập rồi lại khô ấy thu hẹp lại. Cua chết, rồi chim đói, rồi những con cá ăn trứng cua cũng đói. Rừng ngập mặn ở Cà Mau, ở Cần Giờ bắt đầu thay đổi.
+Nước biển cũng ít được khuấy lên hơn. Những dòng nước ấm đi về phía bắc yếu dần. Có những vùng lạnh hẳn, có những vùng nóng thêm.
+@ sea black : 🪸 26 y70 s1.4 ; 🪸 46 y72 s1.2 ; 🪸 66 y70 s1.4 ; 🌕 50 y24 s1.2 ; ❓ 74 y26 s1.0 +1 ; "Đêm hẹn hò của san hô" 50 y88 s0.9
+San hô ở rạn san hô lớn của Úc có một ngày hẹn mỗi năm. Vài đêm sau trăng tròn, cả nghìn cây số san hô đồng loạt thả trứng cùng một lúc, như một trận bão tuyết màu hồng dưới nước. Chúng canh giờ bằng ánh trăng.
+Không còn trăng, thì ai báo giờ? Đứa thả hôm nay, đứa thả tuần sau. Và không gặp nhau nữa.
+@ forest black : 🦁 26 y60 s1.4 ; 🦉 50 y34 s1.0 ; 🐁 74 y66 s0.8 ; "Ai lợi, ai hại?" 50 y12 s1.0 +1
+Trên cạn, sư tử thích đêm không trăng, vì con mồi không thấy nó tới. Vậy là vài tuần đầu, sư tử mập lên. Chuột thì có thể đi lại thoải mái hơn trong bóng tối. Cú thì khó săn hơn.
+Bọ hung châu Phi lăn viên phân của mình đi thẳng nhờ ánh trăng. Giờ thì chúng đi lòng vòng. Tôi biết bạn không quan tâm lắm, nhưng con bọ hung thì rất quan tâm.
+== Trăng tròn có làm bạn điên? | happy
+@ hospital : nurse 26 scared ; doctor 42 think ; 🐺 66 y56 s1.2 ; 🌕 86 y24 s1.0 ; "Đêm rằm, bệnh viện đông hơn?" 46 y12 s0.9
+Nhiều người tin rằng đêm trăng tròn thì bệnh viện đông hơn, người ta cãi nhau nhiều hơn, em bé ra đời nhiều hơn. Trong tiếng Anh, chữ điên khùng cũng xuất phát từ chữ mặt trăng.
+Các nhà khoa học đếm thử, hàng chục nghìn ca, suốt nhiều năm. Kết quả: không có gì khác cả. Chỉ là hôm nào đông mà có trăng tròn thì ta nhớ. Hôm nào đông mà không có trăng thì ta quên.
+@ bedroom : you 30 lie sad ; ⏰ 66 y50 s1.0 ; 🌕 86 y22 s1.0 ; "Nhưng ngủ thì có thật" 46 y12 s1.0 +1
+Tuy vậy, có một nghiên cứu cho người ta đeo máy đo giấc ngủ, ở cả làng quê không có điện lẫn thành phố lớn. Mấy đêm trước rằm, ai cũng ngủ trễ hơn và ngủ ít hơn, có người mất tới gần một tiếng rưỡi.
+Có lẽ đó là thói quen cũ còn sót lại. Suốt hàng trăm nghìn năm, mấy đêm trăng sáng là lúc tổ tiên ta được thức khuya thêm một chút, ngồi nói chuyện với nhau.
+== Hành tinh say rượu | tense
+@ space : 🌍 40 y50 s2.0 r23 ; line 28 82 52 18 s3 c=red ; "23,5 độ" 72 y30 s1.2 +1 ; "= mùa xuân, hạ, thu, đông" 60 y88 s0.8 +1
+Nhưng những chuyện đó chưa là gì cả. Chuyện lớn nhất diễn ra chậm tới mức không ai thấy. Trái đất của ta đang nghiêng, hai mươi ba độ rưỡi. Nhờ nghiêng như vậy mà ta có bốn mùa.
+Và ai giữ cho nó nghiêng đúng như vậy? Mặt trăng. Nó giống như bàn tay của người lớn, vịn vào lưng một đứa bé đang tập đi xe đạp.
+@ space : 🌍 26 y50 s1.4 r0 ; 🌍 50 y50 s1.4 r45 ; 🌍 74 y50 s1.4 r85 ; "0 độ" 26 y80 s0.9 ; "45 độ" 50 y80 s0.9 ; "85 độ" 74 y80 s0.9 ; "Buông tay ra" 50 y14 s1.1 c=red
+Buông tay ra, trái đất bắt đầu lảo đảo. Có tính toán cho thấy, qua hàng triệu năm, nó có thể nghiêng từ gần như đứng thẳng, tới gần như nằm bẹp xuống.
+Sao Hỏa không có mặt trăng lớn, chỉ có hai cục đá nhỏ xíu. Và nó đúng là như vậy: độ nghiêng của nó từng thay đổi tới mấy chục độ.
+@ snow : 🐫 34 y58 s1.6 ; ❄️ 60 y34 s1.0 ; "Tuyết ở Sahara" 34 y14 s1.0 ; "Nắng cháy ở Nam Cực" 66 y84 s0.9 +1
+Đứng thẳng, thì không còn mùa nào nữa, hai cực đóng băng vĩnh viễn. Nằm bẹp, thì mỗi cực có sáu tháng nắng cháy, rồi sáu tháng tối đen. Băng tan hết, rồi đóng lại, rồi tan hết.
+Tuyết rơi ở Sahara. Nắng cháy ở Nam Cực. Lúa không biết mùa nào mà trổ bông.
+@ paper : scientist 26 shrug ; "Có người không đồng ý" 50 y14 s1.0 ; "Có khi chỉ 10 độ thôi" 62 y40 s0.9 +1 ; "...trong vài trăm triệu năm" 62 y56 s0.8 +1
+Tôi phải nói cho công bằng: không phải ai cũng tin là tệ tới vậy. Có những nghiên cứu mới hơn tính lại, và thấy trái đất có thể chỉ lảo đảo chừng mười độ, trong hàng trăm triệu năm.
+Đó là điểm hay của khoa học. Không ai được quyền nói: tôi chắc chắn, nghỉ cãi. Dù sao thì cả hai bên đều đồng ý với nhau một điều: tốt nhất là đừng thử.
+== Trái Đất từng có hai Mặt Trăng? | mystery
+@ space : 🌕 38 y48 s1.8 ; 🌕 66 y48 s0.8 ; arrow 60 48 52 48 c=red +1 ; "Trăng anh, trăng em" 50 y12 s1.0
+Nếu bạn đi vòng ra phía sau lưng mặt trăng, bạn sẽ ngạc nhiên. Mặt trước thì phẳng, có những mảng tối mà ta tưởng tượng là chú Cuội. Mặt sau thì lởm chởm núi, vỏ dày hơn hẳn, cứ như là của một hành tinh khác.
+Có một giả thuyết rất dễ thương: ngày xưa ta có hai mặt trăng. Đứa em nhỏ bay theo đứa anh lớn suốt mấy chục triệu năm. Rồi một ngày, nó nhẹ nhàng đâm vào lưng anh, chậm tới mức không nổ tung, mà bẹp ra, dính luôn ở đó.
+@ space : 🛰️ 70 y34 s1.4 ; 🌕 40 y52 s2.2 ; "1959: lần đầu thấy mặt sau" 50 y12 s0.9 +1
+Mãi tới năm 1959, loài người mới nhìn thấy mặt sau của mặt trăng, nhờ một con tàu Liên Xô chụp ảnh gửi về. Bức ảnh mờ căm, mà ai cũng xúc động.
+Hãy nghĩ xem: suốt cả lịch sử, từ người tiền sử cho tới ông nội của bạn, chưa có một ai từng biết phía sau lưng người bạn ấy trông ra sao.
+@ field : 🌱 30 y62 s1.0 ; 🌳 54 y54 s1.8 ; astronaut 78 stand happy ; "Cây Mặt Trăng" 50 y12 s1.0 +1
+Còn đây là chuyện tôi thích nhất. Năm 1971, phi hành gia Stuart Roosa mang theo năm trăm hạt giống cây bay quanh mặt trăng. Về tới nhà, người ta đem gieo thử, và chúng mọc lên thật.
+Bây giờ có những cây thông, cây sồi, cây tiêu huyền to đùng ở nước Mỹ, dưới gốc có tấm biển nhỏ: cây này đã từng bay quanh mặt trăng. Chúng trông y như mọi cái cây khác. Và có lẽ đó mới là điều kỳ diệu.
+== Cái lịch treo trên trời | calm
+@ cave : caveman 26 sit ; 🦴 48 y60 s1.2 ; 🌙 70 y30 s1.2 ; "Cuốn lịch đầu tiên" 50 y12 s1.0 +1
+Từ rất lâu trước khi có đồng hồ, con người đã nhìn lên trăng để đếm ngày. Có những khúc xương mấy chục nghìn năm tuổi, trên đó khắc những vạch nhỏ mà nhiều người tin rằng là để đếm tuần trăng.
+Chữ tháng trong tiếng Việt cũng gắn với trăng. Trong tiếng Anh cũng vậy. Tết, rằm tháng giêng, trung thu, lễ Phục sinh, tháng chay Ramadan, đều do mặt trăng quyết định.
+@ river black : ngo 24 point ; 🪵 48 y64 s1.2 ; 🪵 60 y64 s1.2 ; 🪵 72 y64 s1.2 ; 🌕 84 y24 s1.2 ; "Bạch Đằng, 938" 46 y12 s1.0
+Người Việt mình thì mang ơn mặt trăng một chuyện rất lớn. Năm 938, Ngô Quyền cắm cọc nhọn xuống lòng sông Bạch Đằng, rồi chờ nước rút. Ba trăm năm sau, Trần Hưng Đạo lại làm như vậy một lần nữa.
+Cọc thì do người đẽo. Còn giờ nước lên, nước xuống, là do mặt trăng. Không có nó, có khi lịch sử nước mình đã khác.
+@ street black : kid 24 happy hold=🏮 ; kid 38 happy c=red hold=🏮 ; kid 52 happy c=green hold=🏮 ; you 74 sad ; "Trung thu không trăng?" 46 y12 s1.0 +1
+Và rồi tới rằm tháng tám. Trẻ con vẫn xách lồng đèn ra đường. Chúng ngước lên, và hỏi: chú Cuội đi đâu rồi hả ba?
+Không ai biết trả lời sao cả. Hàng nghìn bài thơ, bài hát, chuyện tình bỗng nói về một thứ không còn ở đó nữa. Có lẽ đây mới là chỗ trống to nhất.
+== Người đàn ông muốn cho nổ Mặt Trăng | happy
+@ office : scientist 26 point angry ; 💣 50 y54 s1.4 ; 🌕 76 y42 s1.8 ; "Cho nổ luôn đi!" 34 y12 s1.0 c=red +1
+Bạn tin không, đã từng có người đề nghị làm chuyện này thật. Một giáo sư toán ở Mỹ, ông Alexander Abian, năm 1991 nói rằng ta nên khoan vào mặt trăng, nhét bom hạt nhân vào, và cho nó nổ tung.
+Ông tin rằng làm vậy thì trái đất sẽ hết nghiêng, hết mùa đông, hết bão, quanh năm là mùa xuân. Các nhà khoa học trả lời rất lịch sự: thưa giáo sư, không ạ.
+@ space : 🌕 50 y44 s1.6 ; 🪨 26 y60 s0.8 drop ; 🪨 44 y72 s0.6 drop ; 🪨 66 y66 s0.9 drop ; 🌍 50 y98 s2.6 ; "Mưa đá, nhưng là đá thật" 50 y12 s0.9 +1
+Vì nếu mặt trăng nổ thật, thì mấy tỉ tỉ tấn đá sẽ bay về phía ta. Bầu trời nóng lên như cái lò nướng. Đó sẽ là mùa xuân cuối cùng.
+Năm 1958, quân đội Mỹ cũng từng bí mật tính chuyện cho nổ một quả bom trên mặt trăng, chỉ để cho Liên Xô nhìn thấy mà sợ. May là có người bình tĩnh lại, và họ quyết định đưa người lên đó thì hay hơn.
+== Nó đang đi thật | mystery
+@ field black : scientist 24 point ; line 32 56 72 28 s2 c=red ; 🌕 78 y24 s1.2 ; "2,5 giây khứ hồi" 46 y12 s1.0 ; "+3,8 cm mỗi năm" 46 y88 s1.0 +1
+Mặt trăng sẽ không biến mất trong một đêm. Nhưng nó đang bỏ đi thật. Các phi hành gia Apollo để lại trên đó mấy tấm gương. Từ trái đất, người ta bắn tia laser lên, và đếm xem bao lâu thì ánh sáng dội về.
+Kết quả: mỗi năm nó đi xa thêm ba phân tám. Từ lúc bạn sinh ra tới giờ, có lẽ nó đã đi được hơn một mét rồi.
+@ space : ☀️ 20 y48 s1.6 ; 🌕 50 y48 s0.7 ; 🌍 82 y48 s1.4 ; "600 triệu năm nữa" 50 y14 s1.0 ; "nhật thực toàn phần cuối cùng" 50 y86 s0.8 +1
+Hiện giờ có một sự trùng hợp kỳ lạ. Mặt trời to gấp bốn trăm lần mặt trăng, mà cũng ở xa hơn đúng bốn trăm lần. Vì vậy, trên trời, hai đứa trông to y như nhau, và ta có nhật thực toàn phần.
+Khoảng sáu trăm triệu năm nữa, mặt trăng sẽ ở xa quá, không che nổi mặt trời nữa. Sẽ có một lần nhật thực toàn phần cuối cùng. Bạn đang sống đúng vào thời mà nó vừa khít. Đẹp không?
+@ space : astronaut 30 stand happy ; 👣 48 y70 s1.0 ; 🌍 78 y30 s1.2 ; "12 người đã đặt chân tới" 46 y12 s0.9 +1
+Mười hai con người đã đặt chân lên đó. Dấu giày của họ vẫn còn nguyên, vì ở đó không có gió, không có mưa. Nó sẽ còn ở đó thêm hàng triệu năm nữa, lâu hơn mọi thành phố của chúng ta.
+Có người bay lên đó, quay lại nhìn, và lấy ngón tay cái che kín cả trái đất. Anh nói rằng lúc ấy, anh không thấy mình to lớn. Anh thấy mình rất, rất nhỏ.
+@ shore black : you 26 up happy ; 🌕 70 y28 s1.8 ; "Bụp. Nó trở lại rồi" 46 y88 s1.0 +1
+Thôi, bật đèn lại nhé. Bụp. Nó kia rồi. Vẫn ở đó, im lặng, kéo nước lên rồi thả nước xuống, giữ cho ta đứng vững, suốt bốn tỉ rưỡi năm, mà chưa từng xin một lời cảm ơn.
+Tối nay nếu có trăng, bạn ra ngoài nhìn nó một chút. Bà cố của bà cố bạn cũng đã nhìn đúng cái mặt ấy. Vì nó chỉ quay đúng một mặt về phía ta thôi. Như một người bạn cũ, đi giật lùi, vẫn cứ nhìn theo.

@@ -7,7 +7,7 @@ import time
 
 from .. import youtube
 from ..models import TransientError, VietdubError
-from . import creating, options, publishing
+from . import creating, narration, options, publishing
 from .config import Config
 from .store import Store
 
@@ -24,7 +24,7 @@ def _save(store: Store, video_id: str, plan: dict) -> None:
     store.set_setting(f"plan:{video_id}", json.dumps(plan))
 
 
-def start(cfg: Config, store: Store, keys: list[str], films, first, last, kids: str) -> list[str]:
+def start(cfg: Config, store: Store, keys: list[str], films, first, last, kids: str, voice: str = "") -> list[str]:
     """Queue the films. Everything that would stop them from being published later is refused now."""
     try:
         films, first, last = int(films), int(first), int(last)
@@ -55,11 +55,14 @@ def start(cfg: Config, store: Store, keys: list[str], films, first, last, kids: 
         raise VietdubError("Kênh chưa xác minh số điện thoại nên chưa đăng được video dài hơn 15 phút. Mở youtube.com/verify, xác minh xong rồi bấm lại.")
     if allowed == "disallowed":
         raise VietdubError("YouTube đang không cho kênh này đăng video dài hơn 15 phút. Xem lý do trong YouTube Studio.")
+    voice = voice or narration.chosen(cfg, store)
     made = []
     for key in keys:
         vid = f"created:{store.count_created() + 1:04d}"
         # before the film is queued: a quick worker must already see it
         _save(store, vid, {"films": films, "first": first, "last": last, "kids": kids == "yes", "at": None})
+        if voice:
+            narration.assign(store, vid, voice)
         if creating.add_story(store, key) != vid:
             raise VietdubError(f"Có video khác vừa được thêm nên mới xếp được {len(made)} phim. Hãy chọn lại các phim còn thiếu.")
         made.append(vid)

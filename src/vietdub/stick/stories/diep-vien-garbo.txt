@@ -1,0 +1,126 @@
+title: Điệp viên bịa ra 27 người bạn tưởng tượng và lừa được Hitler
+about: Một người nuôi gà Tây Ban Nha tự học làm gián điệp, bịa ra cả một mạng lưới, và giúp cứu ngày D.
+source: MI5: Agent GARBO | https://www.mi5.gov.uk/agent-garbo
+source: NPR: Agent Garbo, The Spy Who Lied About D-Day | https://www.npr.org/2012/07/07/156189716/agent-garbo-the-spy-who-lied-about-d-day
+source: History: This WWII Double Agent Faked His Own Death | https://www.history.com/articles/spy-double-agent-death-hoax-world-war-2
+source: National WWII Museum: The D-Day Misfit Spies | https://www.nationalww2museum.org/war/articles/d-day-spies
+tags: Garbo, điệp viên hai mang, ngày D, Normandy, thế chiến 2, gián điệp, lịch sử
+short: 15-20 | Chưa từng tới Anh / vẫn làm gián điệp ở Anh | Anh ta ngồi ở Lisbon và bịa ra cả nước Anh từ cuốn sách du lịch
+short: 41-46 | Xe tăng bơm hơi / và đội quân ma | Đội quân lớn nhất nước Anh hoàn toàn không tồn tại
+short: 47-52 | Báo tin thật / nhưng trễ vài tiếng | Cú lừa hoàn hảo nhất của thế chiến thứ hai
+== Người đàn ông có hai huân chương | mystery
+@ paper : man 50 stand smug c=dark hat=fedora ; 🏅 24 y44 s1.4 ; 🎖️ 76 y44 s1.4 ; "Từ nước Đức" 24 y74 s0.9 ; "Từ nước Anh" 76 y74 s0.9 +1
+Năm 1944, có một người đàn ông được nước Đức của Hitler trao tặng huân chương Chữ thập sắt, vì những đóng góp xuất sắc cho chiến thắng của họ. Vài tháng sau, chính người đó lại được nước Anh trao huân chương, vì đã giúp đánh bại nước Đức.
+Hai kẻ thù không đội trời chung cùng cảm ơn một người. Một trong hai bên đã bị lừa. Bị lừa thê thảm.
+@ village : man 34 shrug c=dark ; 🐔 56 y66 s1.0 ; 🐔 68 y66 s1.0 ; 🐔 80 y66 s1.0 ; "Nghề cũ: nuôi gà" 50 y14 s1.0
+Anh ta không phải là James Bond. Anh ta thấp, sắp hói đầu, đeo kính, từng nuôi gà và quản lý một cái khách sạn một sao ở Madrid. Anh ta không biết bắn súng cho ra hồn, và tới khi bắt đầu làm gián điệp thì cũng chưa hề nói được tiếng Anh.
+Vũ khí duy nhất của anh là một trí tưởng tượng không có nút tắt. Tên anh là Juan Pujol García. Nhưng lịch sử nhớ tới anh với cái tên Garbo.
+@ yellow : man 26 point c=dark hat=fedora ; man 48 stand c=grey ; man 60 stand c=grey ; man 72 stand c=grey ; man 84 stand c=grey ; "27 điệp viên" 66 y18 s1.2 ; "Không ai có thật" 66 y84 s1.0 c=red +1
+Anh dựng lên một mạng lưới hai mươi bảy điệp viên trên khắp nước Anh. Người Đức tin tưởng họ, trả lương cho họ, lo lắng cho sức khỏe của họ.
+Chỉ có một vấn đề nhỏ xíu. Không một ai trong số hai mươi bảy người đó tồn tại.
+== Kẻ trốn lính hai lần | calm
+@ street grey : man 30 cower c=brown ; soldier 60 guard ; soldier 74 guard ; "Tây Ban Nha, 1936" 50 y14 s1.0
+Juan sinh ra ở Barcelona. Khi nội chiến Tây Ban Nha nổ ra, anh không muốn bắn ai cả, nên trốn trong nhà hơn một năm trời. Khi buộc phải ra trận, anh đào ngũ từ phe này sang phe kia. Và phe kia thì cũng chẳng khá hơn.
+Sau này anh rất tự hào rằng, mình đã phục vụ trong cả hai quân đội, mà chưa bắn một viên đạn nào cho bên nào.
+@ room night : man 30 sit angry c=brown ; 📻 56 y56 s1.2 ; "Phải làm gì đó" 34 y18 s1.0 +1 ; "vì nhân loại" 60 y30 s1.0 +1
+Anh ghét chủ nghĩa cộng sản, và ghét phát xít còn hơn. Ngồi nghe đài kể về những gì Hitler đang làm ở châu Âu, anh nghĩ rằng mình phải đóng góp điều gì đó tốt đẹp cho nhân loại.
+Đa số chúng ta khi nghĩ như vậy thì sẽ đi ngủ, sáng mai quên mất. Còn anh thì quyết định trở thành gián điệp.
+@ office : man 24 point c=brown ; officer 50 shrug ; 🚪 78 y54 s1.4 ; "Không, cảm ơn" 48 y18 s0.9 +1 ; "x 3 lần" 80 y32 s1.0 +1
+Tháng 1 năm 1941, anh và vợ tới gõ cửa đại sứ quán Anh, xin làm gián điệp. Người Anh nhìn anh, và nói: không, cảm ơn. Anh thử lại. Không. Thử lần nữa. Vẫn không.
+Bạn sẽ làm gì khi bị từ chối ba lần? Anh nghĩ ra một kế hoạch điên rồ: nếu người Anh không chịu nhận, thì anh sẽ đi làm gián điệp cho người Đức trước đã. Rồi khi đã có giá, anh sẽ quay lại gõ cửa.
+== Gián điệp từ thư viện | happy
+@ office : man 26 smug c=dark ; officer 54 happy c=grey hat=cap ; "Heil!" 26 y18 s1.1 ; 💰 74 y54 s1.2 +1 ; 🧪 86 y54 s0.8 +1
+Anh tới gặp người Đức ở Madrid, đóng vai một kẻ cuồng Hitler, nói rằng mình sắp đi công tác ở London. Diễn hay tới mức họ mê luôn. Họ dạy cho anh cách viết mực tàng hình, đưa cho sáu trăm bảng Anh, và đặt mật danh là Arabel.
+Họ nói: hãy sang Anh, tuyển người, và gửi tin về cho chúng tôi. Anh gật đầu, xếp va li, và lên đường.
+@ street : man 34 stand c=dark hat=fedora ; "LISBON" 60 y18 s1.4 ; "(không phải London)" 60 y34 s0.9 +1 ; 🌴 80 y54 s1.4
+Nhưng anh không đi Anh. Anh đi Lisbon, nước Bồ Đào Nha. Ở đó trời nắng, và có một cái thư viện công cộng.
+Anh mượn một cuốn sách hướng dẫn du lịch nước Anh, một tấm bản đồ, một bảng giờ tàu hỏa, một quyển tạp chí. Rồi anh ngồi xuống, và bắt đầu viết báo cáo mật gửi cho người Đức, từ London.
+@ room : man 30 write smug c=dark ; 📖 56 y50 s1.2 ; 🗺️ 74 y48 s1.2 ; "Báo cáo từ Glasgow..." 50 y16 s1.0 +1
+Anh bịa ra tất cả. Đoàn tàu chở hàng này, trại lính kia. Để cho đáng tin, anh tuyển thêm trợ lý, cũng bịa nốt.
+Tất nhiên là có sai sót. Có lần anh viết rằng ở Glasgow, có những người sẵn sàng làm bất cứ điều gì để đổi lấy một lít rượu vang. Người Scotland uống bia và whisky.
+@ room : man 30 shock c=dark ; 💷 60 y46 s1.4 ; "1 bảng = 20 shilling = 240 xu" 56 y16 s0.8 +1
+Anh cũng không hiểu nổi tiền của nước Anh, vốn rắc rối kinh khủng, nên khi gửi hóa đơn công tác phí cho người Đức, anh cứ liệt kê từng khoản mà không dám cộng lại. Anh nói là sẽ cộng sau.
+Vậy mà người Đức tin sạch. Họ cũng có ai ở nước Anh để mà kiểm tra đâu.
+== Đoàn tàu không tồn tại | tense
+@ sea grey : %submarine 26 y64 s1.2 ; %submarine 50 y64 s1.2 ; %submarine 74 y64 s1.2 ; ✈️ 60 y24 s1.0 ; "Tàu đâu?" 50 y40 s1.2 +1
+Đầu năm 1942, anh báo rằng có một đoàn tàu lớn vừa rời Liverpool đi Malta. Hoàn toàn bịa. Hải quân Đức lập tức điều tàu ngầm và máy bay đi săn khắp Địa Trung Hải, tốn biết bao nhiêu là xăng dầu.
+Chẳng có con tàu nào hết. Nhưng thay vì nghi ngờ anh, họ lại trách nhau là tìm dở quá.
+@ office : man 26 shock c=navy ; man 42 shock c=dark ; 📄 62 y48 s1.4 ; "Tên này là ai vậy?" 34 y18 s1.0 +1
+Cùng lúc đó, ở nước Anh, các chuyên gia giải mã đang đọc trộm điện tín của Đức. Và họ hoảng hốt. Người Đức đang có một điệp viên ở ngay London, một điệp viên siêu hạng mà họ không hề biết!
+Họ lùng sục khắp nơi. Rồi họ đọc kỹ các báo cáo, và càng đọc càng bối rối. Toàn tin sai bét. Đường không có thật, đơn vị không có thật. Kẻ này đang làm trò gì vậy?
+@ office : man 24 smug c=dark hat=fedora ; officer 50 shock ; officer 66 happy c=navy ; "Là tôi đây ạ" 22 y18 s0.9 ; "Chào mừng, Garbo!" 66 y18 s0.9 +1
+Cuối cùng, hai câu chuyện gặp nhau. Tháng 4 năm 1942, người Anh bí mật đưa anh sang London. Lần đầu tiên trong đời, anh đặt chân tới đất nước mà mình đã làm gián điệp ở đó suốt chín tháng.
+Họ đặt cho anh mật danh mới, theo tên nữ minh tinh Greta Garbo. Vì họ nói, anh là diễn viên giỏi nhất thế giới.
+== Tiểu thuyết gia của chiến tranh | happy
+@ office : man 24 write c=dark ; man 40 write c=brown ; "Tomás Harris" 42 y18 s0.9 ; "315 bức thư" 74 y30 s1.1 +1 ; ✉️ 74 y54 s1.6 +1
+Người Anh ghép anh với một sĩ quan tên Tomás Harris, nói được tiếng Tây Ban Nha. Hai người ngồi với nhau mỗi ngày trong một văn phòng nhỏ, viết như hai nhà văn viết chung một bộ tiểu thuyết dài kỳ.
+Cả thảy ba trăm mười lăm bức thư mật, mỗi bức trung bình hai nghìn chữ. Sáng tác nhiều như vậy, có lẽ họ xứng đáng được một giải văn học hơn là huân chương.
+@ stage : sailor 16 stand ; woman 32 stand c=pink ; soldier 48 stand ; man 64 stand c=brown hat=beret ; "Mỗi người một cuộc đời" 50 y16 s1.0 +1
+Nhân vật nào cũng có tính cách riêng. Một anh thủy thủ người xứ Wales mê phát xít. Một cô thư ký ở bộ chiến tranh, hơi nhẹ dạ, bị một điệp viên bịa tán tỉnh. Một anh bồi bàn người Gibraltar. Một nhà thơ người Ấn Độ.
+Họ cãi nhau, đòi tăng lương, bị ốm, bị cảm lạnh. Vì người thật thì ai chẳng vậy.
+@ grave : 🪦 50 y62 s1.6 ; 📰 70 y48 s1.2 ; woman 26 sad c=dark ; "Điệp viên số 2 đã mất" 50 y16 s1.0 +1
+Có lần, một điệp viên ở Liverpool đáng lẽ phải nhìn thấy một hạm đội lớn rời cảng. Không báo thì lộ. Mà báo thì chết. Garbo giải quyết thế nào? Anh cho nhân vật đó ốm nặng, rồi qua đời.
+Anh còn cho đăng cáo phó lên tờ báo địa phương, làm bằng chứng. Người Đức xúc động, gửi lời chia buồn. Và họ trả tiền trợ cấp cho người vợ góa. Người vợ góa cũng là bịa nốt.
+@ paper : count 0 340000 50 38 "đô la" s1.4 ; "Đức trả tiền cho 27 người không có thật" 50 y70 s0.8 +1
+Trong cả cuộc chiến, người Đức đã gửi cho Garbo khoảng ba trăm bốn mươi nghìn đô la để nuôi mạng lưới của anh. Số tiền đó thì chạy thẳng vào túi của tình báo Anh.
+Tức là Hitler đã trả lương cho chính những người đang lừa mình.
+== Cô vợ nhớ nhà | sad
+@ room : woman 30 angry c=red ; man 60 shrug c=dark ; "Em muốn về nhà!" 30 y18 s1.1 +1
+Nhưng có một mối nguy hiểm mà không ai tính tới: vợ anh. Bà Araceli bị nhốt trong một ngôi nhà ở ngoại ô London, không biết tiếng, không có bạn, trời thì mưa suốt, còn món ăn Anh thì, theo lời bà, quá nhiều khoai tây và mì ống, quá ít cá.
+Bà muốn về thăm mẹ. Không được, vì lỡ lộ ra thì sao? Tháng 6 năm 1943, bà dọa sẽ tới đại sứ quán Tây Ban Nha và kể hết mọi chuyện.
+@ prison : man 40 sit sad c=grey ; woman 74 cry c=red ; "Vì em mà anh bị bắt" 44 y18 s0.9 +1
+Chỉ vì một trận cãi nhau trong bếp, cả kế hoạch đổ bộ lớn nhất lịch sử có thể sụp đổ. Garbo lại giải quyết theo cách của mình. Anh dựng một vở kịch.
+Anh cho người báo với vợ rằng, vì lời dọa của bà mà anh đã bị bắt vào tù. Họ đưa bà tới thăm, thấy anh mặc áo tù, râu ria lởm chởm. Bà khóc, hứa sẽ không bao giờ như vậy nữa. Lừa được Hitler thì cũng lừa được vợ. Nhưng tôi khuyên bạn đừng thử ở nhà.
+== Đội quân ma | epic
+@ map : "ANH" 24 y26 s1.2 ; "Calais" 58 y40 s1.0 ; "Normandy" 44 y70 s1.0 ; arrow 32 32 52 40 c=red ; "ngắn nhất" 46 y24 s0.8 c=red ; arrow 28 38 42 62 c=blue +1 ; "thật" 24 y56 s0.9 c=blue +1
+Năm 1944, ai cũng biết quân Đồng minh sắp đổ bộ vào nước Pháp. Câu hỏi là ở đâu? Chỗ gần nhất là Calais, chỉ cách nước Anh hơn ba mươi cây số. Hitler tin là Calais, và đặt những sư đoàn xe tăng mạnh nhất ở gần đó.
+Thật ra họ sẽ đổ bộ ở Normandy. Nhiệm vụ của Garbo và cả một đội ngũ lừa đảo tài ba: làm cho Hitler tiếp tục tin là Calais. Trước ngày đổ bộ, và quan trọng hơn, cả sau đó nữa.
+@ field : %xetang 26 y62 s1.4 ; %xetang 50 y62 s1.4 ; soldier 78 lift ; "Nặng 40 ký" 50 y20 s1.1 +1
+Để làm được vậy, họ dựng nên một đội quân ma, đóng ở đúng chỗ đối diện Calais. Một triệu người trên giấy, do vị tướng mà người Đức sợ nhất chỉ huy, tướng Patton.
+Xe tăng thì bằng cao su, bơm hơi lên. Vài người lính khiêng một chiếc xe tăng đi qua đồng cỏ là chuyện bình thường.
+@ harbor : 🚢 40 y56 s1.6 ; 🎬 70 y44 s1.4 ; man 18 point c=brown hat=beret ; "Đạo cụ phim trường" 50 y16 s1.0 +1
+Những con tàu đổ bộ làm bằng vải bạt và ống sắt, thả nổi trên mặt nước. Kho dầu thì do dân làm sân khấu dựng lên.
+Trên sóng vô tuyến, một nhóm nhỏ người giả làm cả một đạo quân, suốt ngày gọi nhau, xin thêm giày, than phiền về bánh mì.
+@ office : man 24 write c=dark ; 📡 48 y46 s1.4 ; "500 bức điện trong 5 tháng" 60 y16 s0.9 +1 ; ⚔️ 76 y54 s1.2
+Còn Garbo thì cho hai mươi bảy nhân vật của mình tình cờ đi ngang qua đó. Người này thấy một phù hiệu lạ. Người kia nghe lính Mỹ nói chuyện trong quán rượu.
+Anh không bao giờ nói thẳng: họ sẽ đánh vào Calais. Anh chỉ đưa ra từng mẩu nhỏ, để cho người Đức tự ghép lại, và tự thấy mình thông minh.Đó là nghệ thuật cao nhất của việc nói dối.
+== Đêm trước ngày D | tense
+@ sea night storm : 🚢 20 y56 s1.2 ; 🚢 42 y56 s1.2 ; 🚢 64 y56 s1.2 ; 🚢 86 y56 s1.2 ; "5 → 6 / 6 / 1944" 50 y14 s1.1
+Đêm mùng 5 rạng sáng ngày 6 tháng 6, gần bảy nghìn con tàu lặng lẽ tiến về Normandy. Và lúc đó, Garbo làm một việc mà ai nghe cũng tưởng điên: anh xin được báo trước cho người Đức.
+Đúng vậy. Báo tin thật. Rằng cuộc đổ bộ đang bắt đầu.
+@ room night : man 26 phone c=dark ; 📡 50 y46 s1.4 ; "Alô? Alô???" 28 y18 s1.0 ; 😴 78 y46 s1.4 +1
+Tướng Eisenhower đồng ý, nhưng chỉ cho báo vào lúc ba giờ sáng, khi đã quá trễ để làm gì. Ba giờ sáng, Garbo gọi. Không ai bắt máy. Người trực điện đài bên Đức đã đi ngủ.
+Mãi tới gần tám giờ sáng họ mới trả lời. Lính Đồng minh đã ở trên bãi biển rồi.
+@ room dawn : man 30 angry up c=dark ; "Nếu không vì lý tưởng" 50 y14 s0.9 ; "tôi đã bỏ việc!" 50 y26 s1.0 +1
+Và Garbo nổi trận lôi đình. Anh viết: tôi không thể chấp nhận những lời xin lỗi hay sự cẩu thả này! Nếu không vì lý tưởng, tôi đã bỏ việc rồi!
+Người Đức ríu rít xin lỗi. Từ giây phút đó, họ tin anh tuyệt đối. Vì anh đã báo tin chính xác nhất thế giới. Chỉ là họ ngủ quên mất.
+== Bức điện quan trọng nhất | epic
+@ office : man 26 write c=dark ; "9 / 6 / 1944" 26 y18 s1.0 ; "Normandy chỉ là ĐÒN NHỬ" 64 y34 s0.9 c=red +1
+Ba ngày sau, trận chiến ở Normandy đang ở thời điểm mong manh nhất. Hitler đã ra lệnh cho những sư đoàn xe tăng tinh nhuệ rời Calais, chạy tới bãi biển. Nếu họ tới nơi, quân đổ bộ có thể bị hất xuống biển.
+Nửa đêm ngày 9 tháng 6, Garbo gửi đi một bức điện, dài tới hai tiếng đồng hồ. Đại ý: tôi vừa hỏi ý kiến tất cả các điệp viên của mình. Cuộc đổ bộ ở Normandy là đòn nhử. Đòn thật sẽ đánh vào Calais. Đừng mắc bẫy.
+@ bunker : officer 26 point c=grey ; officer 50 think c=black ; %xetang 78 y60 s1.4 ; arrow 70 40 90 40 c=red ; ❌ 80 y40 s0.8 +1 ; "DỪNG LẠI" 40 y18 s1.2 c=red +1
+Bức điện được chuyển tới tận tổng hành dinh của Hitler. Trên tờ giấy vẫn còn dấu bút gạch dưới. Và ngay sáng hôm sau, những đoàn xe tăng đang trên đường thì nhận được lệnh: dừng lại. Quay về Calais.
+Họ ngồi ở đó, chờ một đội quân ma. Chờ hết tháng 6. Chờ tới tận tháng 7. Có tới hai mươi mốt sư đoàn nằm im, canh giữ một bãi biển trống không.
+@ stage : man 34 stand happy c=dark ; 🎖️ 56 y46 s1.4 ; "Chữ thập sắt" 56 y16 s1.0 ; "cảm ơn anh, Arabel" 56 y74 s0.9 +1
+Khi mọi chuyện đã ngã ngũ, người Đức có giận không? Không. Cuối tháng 7, họ báo cho Garbo biết rằng anh được trao Huân chương Chữ thập sắt, thứ vốn chỉ dành cho lính ngoài mặt trận.
+Garbo trả lời rằng anh vô cùng xúc động, và khiêm tốn cảm thấy mình không xứng đáng. Câu nói thật nhất mà anh từng gửi cho họ.
+== Cái chết cuối cùng | mystery
+@ desert : 🪦 50 y62 s1.4 ; "Angola, 1949" 50 y14 s1.1 ; "sốt rét" 50 y36 s0.9 +1
+Chiến tranh kết thúc. Garbo sợ bọn phát xít còn sót lại sẽ tìm tới trả thù. Và thế là anh làm việc mà anh giỏi nhất, thêm một lần nữa. Năm 1949, có tin báo rằng Juan Pujol đã chết vì sốt rét ở châu Phi.
+Vợ con anh ở Tây Ban Nha nhận được tin. Người bạn Harris thì biết sự thật, và giữ kín. Đó là điệp viên thứ hai mươi tám mà anh cho qua đời. Chỉ khác, lần này là chính mình.
+@ shop : man 30 happy c=green hat=straw ; 📚 58 y50 s1.4 ; 🎁 76 y54 s1.2 ; "Venezuela" 50 y14 s1.1 +1
+Thật ra anh đang ở Venezuela, để râu, đeo một cặp kính khác, mở một cửa hàng sách và quà lưu niệm nhỏ ven biển. Anh lấy vợ mới, có con. Hàng xóm chỉ biết có một ông già người Tây Ban Nha hiền lành.
+Suốt ba mươi sáu năm, không ai hay biết gì. Kể cả hai gia đình của anh cũng không biết về nhau.
+@ office : man 24 think c=blue ; 📞 48 y48 s1.2 ; oldman 74 shock c=green ; "Tên ông là Pujol?" 26 y18 s0.9 +1
+Có một nhà báo người Anh không tin vào cái chết đó. Ông ta gọi điện cho tất cả những người mang họ Pujol García trong danh bạ điện thoại ở Barcelona. Rồi một người cháu buột miệng: chú tôi à, chú đang ở Nam Mỹ mà.
+Năm 1984, ông già bảy mươi hai tuổi bước xuống máy bay ở London. Những người đồng nghiệp cũ, giờ tóc đã bạc phơ, nhìn thấy ông thì chết lặng. Có người nói: không thể nào, anh ấy chết lâu rồi mà.
+== Bãi biển Normandy | sad
+@ grave clear : oldman 34 kneel sad c=green ; 🪦 54 y64 s0.9 ; 🪦 66 y64 s0.9 ; 🪦 78 y64 s0.9 ; 🪦 90 y64 s0.9 ; "Tôi cứu chưa đủ" 40 y18 s1.0 +1
+Đúng bốn mươi năm sau ngày đổ bộ, họ đưa ông tới Normandy. Ông bước vào nghĩa trang, thấy hàng nghìn cây thánh giá trắng trải dài tới tận chân trời. Và ông quỳ xuống, khóc.
+Mọi người ở đó gọi ông là người hùng. Ông chỉ nói: tôi cứ nghĩ mình đã làm tốt việc của mình. Nhưng nhìn thấy những ngôi mộ này, tôi thấy mình làm vẫn chưa đủ.
+@ shore clear : oldman 26 stand happy c=green ; man 48 stand happy c=blue ; man 62 stand happy c=brown ; "Cảm ơn ông" 54 y18 s1.0 +1
+Có những người lính già bước tới, bắt tay ông, có người dẫn cả con cháu tới. Họ nói: ông ơi, đây là lý do tôi còn sống. Đây là các con tôi.
+Hai mươi bảy con người không có thật của ông, đã giữ cho hàng nghìn con người bằng xương bằng thịt được trở về nhà.
+@ yellow : you 28 think ; man 60 smug c=dark hat=fedora ; "Bị từ chối 3 lần" 50 y16 s1.0 ; "vẫn cứ làm" 50 y30 s1.0 +1
+Người ta hay nghĩ rằng muốn thay đổi thế giới thì phải mạnh, phải giàu, phải có súng. Người đàn ông này chỉ có một cái thẻ thư viện, một cuốn sách du lịch, và sự lì lợm không chịu nổi.
+Lần tới, nếu có ai bảo rằng bạn chỉ giỏi ngồi mà tưởng tượng, hãy kể cho họ nghe về ông chủ trại gà đã dắt mũi cả Hitler.

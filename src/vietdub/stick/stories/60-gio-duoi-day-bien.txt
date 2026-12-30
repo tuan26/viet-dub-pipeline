@@ -1,0 +1,159 @@
+title: Sống 60 giờ dưới đáy biển, trong một túi khí nhỏ xíu
+about: Tháng 5 năm 2013, tàu kéo chìm ngoài khơi Nigeria. Anh đầu bếp là người duy nhất còn sống, ở độ sâu 30 mét.
+source: National Geographic: The Science Behind Man Surviving Underwater for Three Days | https://www.nationalgeographic.com/adventure/article/131204-nigerian-air-bubble-survival-shipwreck-viral-video-science
+source: PBS NewsHour: Man survives at bottom of the ocean thanks to air pocket | https://www.pbs.org/newshour/nation/man-survives-72-hours-at-bottom-of-the-ocean-thanks-to-sunken-boats-air-pocket
+source: ABC News: Cook Survives 3 Days in Air Pocket | https://abcnews.go.com/blogs/headlines/2013/12/cook-survives-3-days-in-air-pocket-of-sunken-ship-off-nigerian-coast
+source: SCMP: Nigerian tugboat cook survives three days in air bubble | https://www.scmp.com/news/world/article/1260073/nigerian-tugboat-cook-survives-three-days-air-bubble
+tags: Harrison Okene, sinh tồn, đáy biển, đắm tàu, chuyện có thật, khoa học
+short: 53-60 | Thợ lặn nắm tay / và bàn tay nắm lại | Thợ lặn đi tìm thi thể, và một bàn tay nắm lấy anh
+short: 19-24 | Vì sao khí / không thoát ra? | Úp cái cốc xuống nước, bạn sẽ hiểu vì sao anh ấy còn sống
+short: 69-74 | Ngoi lên ngay / là chết | Cứu được rồi, nhưng nếu đưa lên ngay thì anh ấy sẽ chết
+== Phòng vệ sinh cứu mạng | mystery
+@ bedroom night : you 34 stand sleepy ; 🚪 60 y55 s1.6 ; "4:30" 12 y14 ; 🚽 82 y62 s0.9 +1
+Bốn giờ rưỡi sáng, ngày 26 tháng 5 năm 2013, ngoài khơi Nigeria. Bạn là đầu bếp trên một chiếc tàu kéo. Mọi người còn ngủ, còn bạn thì dậy sớm chuẩn bị bữa sáng.
+Trước khi vào bếp, bạn ghé phòng vệ sinh. Mặc mỗi chiếc quần đùi. Đó sẽ là chuyến đi vệ sinh may mắn nhất đời bạn.
+@ sea storm shake : %tug 50 y56 s2.4 r30 ; 🌊 26 y60 s1.8 to36 ; "RẦM" 76 y25 s1.4 +1
+Một con sóng lớn đập vào. Con tàu nghiêng. Không phải nghiêng rồi lắc lại như mọi khi. Nó cứ nghiêng tiếp.
+Sàn nhà thành bức tường. Bức tường thành trần nhà. Rồi đèn tắt, và nước ập vào.
+@ abyss : %tug 50 y60 s2.4 r180 ; ⚪ 50 y40 s0.4 rise ; ⚪ 56 y44 s0.3 rise ; count 0 30 82 18 "mét"
+Chưa đầy vài phút, chiếc tàu nằm lộn ngược dưới đáy Đại Tây Dương, ở độ sâu ba mươi mét.
+Trên tàu có mười hai người. Bạn là người duy nhất còn thở.
+== Con tàu tên Jascon | calm
+@ harbor clear : %tug 60 y54 s1.8 float ; man 26 happy c=white hold=🍳 ; "Harrison Okene" 26 y20 s1.0
+Người ấy tên là Harrison Okene, 29 tuổi. Anh nấu ăn cho thủy thủ đoàn tàu kéo Jascon số 4. Công việc vất vả, nhưng lương ổn, và anh mới lấy vợ.
+Con tàu của anh có nhiệm vụ giữ cho một tàu chở dầu khổng lồ đứng yên bên giàn khoan, cách bờ khoảng ba mươi cây số.
+@ sea : 🛢️ 74 y48 s1.4 ; %tug 30 y60 s1.4 float ; line 38 58 66 54 s4 ; 🌊 50 y74 s1.0 +1
+Hãy hình dung một con chó nhỏ bị buộc dây vào một con voi. Bình thường thì không sao. Nhưng khi voi bất ngờ giật mạnh, đúng lúc sóng lớn đánh ngang, con chó sẽ bị lật ngửa.
+Đó gần như là những gì đã xảy ra. Rất nhanh. Không ai kịp gọi cấp cứu.
+@ bedroom night : 🔒 40 y45 s1.6 ; man 74 lie sleep ; "Khóa từ bên trong" 40 y75 s0.9 +1
+Và có một chi tiết đau lòng. Vùng biển này nhiều cướp biển. Nên theo quy định an toàn, đêm nào thủy thủ cũng phải khóa chặt cửa phòng từ bên trong.
+Ổ khóa giữ cho họ an toàn trước cướp biển. Đêm đó, nó giữ họ lại trong tàu.
+== Trong bóng tối | tense
+@ abyss bubbles : man 44 swim scared c=orange ; 🚪 70 y50 s1.6 r90 ; ❌ 70 y50 s1.0 +1
+Okene lao ra khỏi phòng vệ sinh. Nước xiết như thác đẩy anh dọc hành lang. Anh thấy ba đồng đội phía trước bị cuốn đi, và không bao giờ gặp lại họ nữa.
+Anh cố mở cánh cửa thoát hiểm. Không nhúc nhích. Nước hất anh sang một phòng khác, một buồng vệ sinh nhỏ của sĩ quan.
+@ deep : %tug 50 y58 s3.0 r180 ; man 42 stand scared c=orange y60 toy60 s0.5 ; circle 42 y52 s0.5 c=yellow +1
+Rồi mọi thứ dừng lại. Tàu đã chạm đáy. Anh ngoi lên, và đầu anh chạm vào không khí.
+Một khoảng trống nhỏ, cao chừng hơn một mét, nằm sát sàn tàu, mà bây giờ là trần. Anh bám vào cái chậu rửa mặt lộn ngược, và nghe tiếng mình thở.
+@ abyss : 👀 50 y45 s1.6 ; "Tối hoàn toàn" 50 y75 s1.1 +1
+Hãy nhắm mắt lại một lát. Tối như vậy đó. Không có giờ giấc. Không biết trên hay dưới. Nước lạnh ngang ngực.
+Anh gọi tên các bạn. Không ai trả lời. Có những tiếng động, và anh hiểu ra đó là gì. Có cá đang vào tàu.
+== Tại sao có không khí ở đó? | happy
+@ kitchen : you 26 hold happy hold=🥛 ; 🥣 60 y58 s1.8 ; "Úp ngược" 60 y25 s1.1 +1
+Bạn tự làm thử được chuyện này ở nhà. Lấy một cái cốc, úp ngược, rồi ấn thẳng xuống chậu nước. Bên trong cốc vẫn khô.
+Không khí không có đường thoát, vì nó nhẹ hơn nước và chỉ biết đi lên. Mà phía trên thì là đáy cốc.
+@ blue : %tug 50 y52 s3.0 r180 ; arrow 50 60 50 36 c=blue +1 ; "Bẫy khí" 50 y20 s1.2 +1
+Con tàu úp ngược chính là cái cốc khổng lồ. Hầu hết không khí đã thoát qua cửa, qua khe. Nhưng ở vài góc kín, nó mắc lại.
+Okene đã trôi đúng vào một trong những góc như thế. Không phải vì anh giỏi. Vì may mắn.
+@ paper : 🎈 26 y42 s2.0 ; "Trên mặt biển" 26 y80 s0.9 ; 🎈 72 y50 s1.0 +1 ; "Sâu 30 mét: còn 1/4" 72 y80 s0.9 +1
+Ở độ sâu ba mươi mét, sức nước ép mọi thứ. Không khí bị nén nhỏ lại chỉ còn một phần tư. Nghe như tin xấu, nhưng lại là tin tốt.
+Bởi vì trong mỗi lít khí ấy có nhiều oxy gấp bốn lần bình thường. Một túi khí nhỏ, nhưng rất đậm đặc.
+== Ba mươi mét nước đè lên người | mystery
+@ blue : line 50 10 50 80 s4 c=blue ; man 30 stand c=orange ; "= 4 lần" 72 y30 s1.4 +1 ; 👂 72 y60 s1.2 +1
+Có một điều nữa mà mắt không thấy được. Ở độ sâu đó, không khí quanh anh ép vào người mạnh gấp bốn lần bình thường. Phổi, tai, xoang mũi, chỗ nào cũng bị ép.
+Con tàu chìm nhanh, nên tai anh chắc hẳn đau như bị dùi đâm. Nhưng cơ thể người chủ yếu là nước, và nước thì gần như không nén được. Nên bạn không bị bẹp dí như trong phim hoạt hình.
+@ lab : scientist 26 think ; 🐿️ 54 y50 s1.0 ; "Giọng nói cũng đổi" 60 y22 s1.0 +1
+Không khí đặc như thế cũng làm giọng nói của bạn nghe khác đi, mỗi hơi thở thì nặng nề hơn, còn đầu óc hơi lâng lâng, giống như người vừa uống chút rượu.
+Tức là, trong lúc phải đưa ra những quyết định quan trọng nhất đời mình, Okene vừa đói, vừa lạnh, vừa hơi say. Và anh vẫn đưa ra những quyết định đúng.
+== Kẻ giết người vô hình | tense
+@ lab : scientist 26 point ; 😮‍💨 50 y45 s1.4 ; "CO2" 74 y42 s1.8 c=red +1
+Bạn nghĩ anh sẽ chết khi hết oxy? Không. Thứ giết anh trước là khí CO2, chính là hơi mà anh thở ra.
+Bình thường nó chiếm chưa tới một phần nghìn không khí. Lên khoảng năm phần trăm, bạn thở dốc, đau đầu, hoảng loạn. Cao hơn nữa, bạn ngủ thiếp đi, và không tỉnh lại.
+@ yellow : "Cần khoảng 6 mét khối" 50 y26 s1.1 ; 📦 34 y58 s2.0 ; "Có: ?" 70 y58 s1.4 +1
+Một nhà vật lý đã ngồi tính lại. Để sống sáu mươi tiếng, Okene cần một khoảng khí tương đương khối vuông mỗi cạnh gần hai mét.
+Chỗ anh đứng có vẻ nhỏ hơn thế. Nên có lẽ nó thông với một túi khí khác, trong khoang bên cạnh, mà chính anh cũng không biết.
+@ deep : ⚪ 30 y50 s1.0 bob ; arrow 46 56 58 74 c=blue +1 ; "CO2 tan vào nước" 66 y30 s1.0 +1
+Và còn một đồng minh bất ngờ: chính là nước biển. CO2 rất dễ tan trong nước lạnh.
+Mỗi lần anh cựa quậy, vẫy nước, mặt nước hút bớt khí độc đi. Thứ đang tìm cách giết anh cũng đang lặng lẽ cứu anh.
+@ dark : 🌡️ 28 y45 s1.6 ; man 60 shiver cold c=orange ; "Mất nhiệt" 28 y78 s1.0 +1
+Nhưng nước vẫn là nước. Nó rút nhiệt khỏi cơ thể bạn nhanh hơn không khí hàng chục lần. Ngâm mình liên tục, chỉ vài giờ là thân nhiệt tụt.
+Nếu cứ ngâm nguyên người, anh sẽ không sống nổi tới ngày thứ hai. Anh phải lên khỏi mặt nước, bằng mọi giá.
+== Làm nhà dưới đáy biển | epic
+@ deep : man 34 crawl c=orange ; 🔦 54 y55 s0.8 ; 🥤 68 y55 s0.9 +1 ; 🐟 84 y40 s0.7 float
+Anh hít một hơi thật sâu, rồi lặn. Lần mò từng căn phòng trong bóng tối, đếm bước để biết đường về. Anh tìm được bộ quần áo thợ, vài dụng cụ, hai chiếc đèn pin nhỏ gắn trên áo phao.
+Và một lon nước ngọt. Trong ba ngày, đó gần như là tất cả những gì anh có.
+@ deep : man 44 sit c=orange y56 ; 🛏️ 44 y66 s1.6 ; line 20 74 76 74 s4 c=blue ; "Cái bè" 74 y55 s1.0 +1
+Anh gỡ ván ốp tường, ghép với một tấm nệm, làm thành một cái bệ nhỏ. Rồi anh leo lên ngồi, để nửa thân trên không bị ngâm nước nữa.
+Việc đơn giản ấy có lẽ đã cứu mạng anh. Giữa bóng tối tuyệt đối, bên cạnh cái chết, một người đàn ông ngồi đóng một món đồ nội thất.
+@ abyss : 🔦 40 y50 s1.2 ; "tắt" 60 y50 s1.2 +1 ; 🦈 78 y70 s0.8 +1
+Ngày thứ nhất trôi qua. Hai chiếc đèn lần lượt tắt. Từ đó anh chỉ còn đôi tai.
+Anh nghe tiếng cá lớn quẫy, tiếng chúng tranh nhau thứ gì đó. Anh cố không nghĩ xem đó là gì.
+@ dark : man 40 pray c=orange ; woman 70 happy ; 💭 56 y28 s1.0 ; "Vợ" 70 y18
+Nước mặn làm lột da lưỡi và da người anh. Anh đói, khát, lạnh. Anh cầu nguyện, đọc đi đọc lại mấy câu kinh mà vợ hay nhắn tin cho anh.
+Anh nhớ lại từng chuyện trong đời. Và anh hứa với chính mình: nếu ra được khỏi đây, tôi sẽ không bao giờ xuống biển nữa.
+== Ba ngày, theo từng giờ | mystery
+@ paper : "Giờ 1" 18 y25 ; "Giờ 12" 18 y45 +1 ; "Giờ 36" 18 y65 +1 ; "hoảng loạn, thở gấp" 62 y25 s0.9 ; "lạnh run, khát" 62 y45 s0.9 +1 ; "ảo giác, buồn ngủ" 62 y65 s0.9 +1
+Nếu bạn ngồi đó, chuyện gì sẽ xảy ra với bạn? Giờ đầu tiên là nguy hiểm nhất. Bạn hoảng sợ, thở gấp gáp, và mỗi phút hoảng sợ đốt mất phần không khí của nhiều phút sau.
+Sau mười hai tiếng, bạn run bần bật, và khát khủng khiếp, dù xung quanh toàn là nước. Uống nước biển thì càng khát hơn. Sau một ngày rưỡi, bạn bắt đầu nghe thấy tiếng người không có thật.
+@ dark : man 50 sit sleepy c=orange ; 💤 62 y30 s1.0 float ; ❗ 30 y35 s1.0 +1
+Tệ nhất là cơn buồn ngủ. Nó đến rất êm ái. Khí CO2 càng nhiều, bạn càng muốn nhắm mắt lại một chút thôi.
+Okene kể rằng anh cứ nghe ngóng liên tục, bắt mình nghĩ tới gia đình, bắt mình nhớ lại từng bài hát. Giữ cho cái đầu có việc làm cũng là một cách để thở.
+== Ở phía trên | sad
+@ sea grey : 🚁 26 y24 s1.2 float ; 🚢 60 y54 s1.6 ; "0 người sống sót" 60 y20 s1.1 +1
+Trên mặt biển, trực thăng và tàu cứu hộ đã tìm kiếm khắp nơi. Không thấy ai. Người ta đánh dấu vị trí tàu chìm bằng phao, rồi báo về cho các gia đình.
+Vợ Okene nhận được tin: chồng chị đã mất, cùng cả thủy thủ đoàn.
+@ sea : 🚢 50 y54 s1.8 ; diver 26 stand c=dark ; diver 74 stand c=dark ; "Vớt thi thể" 50 y18 s1.0
+Hai ngày rưỡi sau, một tàu lặn chuyên nghiệp tới. Họ không tới để cứu ai cả. Công việc của họ là đưa những người đã khuất về với gia đình.
+Các thợ lặn xuống tàu, cắt cửa, đi từng phòng. Trên mặt nước, người giám sát nhìn qua máy quay gắn trên mũ, và nói chuyện với họ qua dây liên lạc.
+== Bàn tay | epic
+@ abyss : man 40 sit shock c=orange ; "cộc... cộc..." 72 y35 s1.4 +1
+Trong bóng tối, Okene nghe tiếng gõ. Không phải tiếng cá. Tiếng kim loại chạm kim loại. Có người!
+Anh cầm búa gõ lại vào thành tàu. Gõ mãi. Không ai nghe thấy. Rồi anh thấy một thứ mà ba ngày nay anh không thấy: một vệt sáng lướt qua ngoài kia.
+@ deep bubbles : diver 66 swim c=dark hold=🔦 ; man 24 swim scared c=orange ; ✨ 60 y48 s0.8
+Ánh sáng đi qua, rồi mất. Họ bỏ đi mất! Okene lao xuống nước, bơi mò theo, trong khi túi khí của anh đã rất cạn.
+Anh không theo kịp. Anh phải quay về. Rồi ánh sáng trở lại. Lần này anh vươn tay ra trong làn nước đục.
+@ deep : ✋ 44 y55 s1.8 ; diver 74 stand c=dark ; "Một thi thể nữa" 70 y18 s0.9
+Thợ lặn nhìn thấy một bàn tay trôi lơ lửng trước mặt. Anh đã thấy bốn thi thể ngày hôm đó. Anh báo lên: tôi thấy một người nữa.
+Anh đưa tay ra nắm lấy nó, như vẫn làm với những người trước.
+@ deep shake : 🤝 50 y50 s2.6 beat ; "Còn sống! Anh ấy còn sống!" 50 y18 s1.0 +1
+Và bàn tay ấy nắm lại.
+Trong đoạn phim, bạn nghe tiếng người giám sát la lên: còn sống! Anh ấy còn sống! Người thợ lặn giật bắn cả mình. Đoạn phim ấy về sau được hàng chục triệu người xem.
+@ deep : diver 34 happy c=dark ; man 60 happy c=orange y60 ; 💧 78 y45 s0.8 ; "Bình tĩnh nhé" 34 y18 s1.0 +1
+Người trên tàu nói qua máy: vỗ vai anh ấy đi, cho anh ấy biết là ổn rồi. Họ dùng nước ấm sưởi cho anh, rồi đeo cho anh một chiếc mặt nạ dưỡng khí.
+Lúc đó, không khí trong túi đã rất tệ. Người ta cho rằng anh chỉ còn trụ được thêm vài tiếng.
+== Những tiếng gõ không ai cứu được | sad
+@ harbor grey ash : 🚢 50 y56 s2.2 r10 ; 🔥 50 y38 s1.2 float ; "Trân Châu Cảng, 1941" 50 y14 s1.0
+Để hiểu Okene may mắn đến đâu, hãy nghe một câu chuyện khác. Tháng 12 năm 1941, Nhật Bản tấn công Trân Châu Cảng, và nhiều tàu chiến Mỹ chìm ngay tại bến. Có những thủy thủ còn sống, kẹt lại bên trong.
+Trên tàu Oklahoma bị lật úp, người ta nghe tiếng gõ và khoan thủng vỏ tàu. Ba mươi hai người được cứu ra. Một phép màu.
+@ harbor night : soldier 30 cower sad ; "cộc... cộc... cộc..." 66 y30 s1.2 ; 🚢 74 y58 s1.8
+Nhưng ở tàu West Virginia kế bên, tiếng gõ cũng vang lên mà không ai làm gì được. Nếu khoan, không khí sẽ xì ra và nước tràn vào. Nếu dùng mỏ hàn, dầu quanh đó sẽ bốc cháy.
+Lính gác trên bờ nghe tiếng ấy mỗi đêm. Họ bịt tai lại. Rồi một đêm, nó ngừng hẳn.
+@ dark : 📅 34 y46 s1.8 ; count 0 16 70 40 "dấu X" ; ❌ 34 y50 s0.8 +1
+Nửa năm sau, khi trục vớt con tàu, người ta tìm thấy ba chàng trai trong một căn phòng kín. Trên tường có tờ lịch. Họ đã gạch dấu đỏ lên từng ngày.
+Mười sáu ngày. Người ta quyết định không nói cho gia đình họ biết, mãi tới rất lâu về sau.
+== Chưa phải lúc ăn mừng | tense
+@ paper : 🥤 30 y45 s1.8 ; "Lắc rồi mở nắp" 30 y80 s0.9 ; 🩸 72 y45 s1.6 +1 ; "Máu sủi bọt" 72 y80 s0.9 +1
+Giờ thì đưa anh lên mặt nước là xong, phải không? Nếu làm vậy, anh sẽ chết trong vài phút.
+Khi ở dưới sâu, khí nitơ bị ép tan vào máu và mô của bạn. Nếu bạn ngoi lên quá nhanh, nó sủi bọt ra. Y như khi bạn lắc chai nước ngọt rồi bật nắp, chỉ có điều cái chai là cơ thể bạn.
+@ blue : bars "Thợ lặn=20,Okene=3600"
+Ở ba mươi mét, thợ lặn bình thường chỉ được ở lại chừng hai mươi phút, nếu muốn ngoi thẳng lên.
+Okene đã ở đó sáu mươi tiếng. Ba nghìn sáu trăm phút. Cả người anh đã no nitơ như một miếng bọt biển ngậm nước.
+@ deep : 🔔 50 y50 s2.6 ; man 45 sit c=orange y56 s0.6 ; diver 56 sit c=dark y56 s0.6 ; arrow 74 74 74 30 +1
+Họ đưa anh vào một chiếc chuông lặn, giữ nguyên áp suất như dưới đáy, rồi kéo cả chuông lên tàu, và chuyển anh thẳng sang buồng giảm áp.
+Trên đó, người ta hạ áp suất xuống từ từ, từng chút một, trong khoảng hai ngày rưỡi. Anh đã thoát khỏi con tàu, nhưng phải ngồi thêm sáu mươi tiếng nữa trong một cái hộp sắt.
+@ hospital : man 40 sit shock c=orange ; doctor 66 ; "Mới có một ngày mà?" 40 y18 s0.9 +1
+Anh tưởng mình mới ở dưới đó khoảng một ngày. Khi người ta bảo đã gần ba ngày, anh không tin.
+Rồi anh hỏi về các bạn mình. Mười một người. Không ai trả lời ngay, và anh hiểu.
+== Biển vẫn gọi anh | calm
+@ bedroom night : man 40 sit scared c=orange ; woman 60 think ; 💭 52 y25 s1.0 ; 🌊 52 y25 s0.6
+Về tới nhà, chuyện chưa kết thúc. Nhiều đêm, anh bật dậy, có cảm giác chiếc giường đang chìm. Anh hét lên. Vợ ôm lấy anh.
+Một số người trong làng thì thầm rằng anh sống sót nhờ bùa phép. Anh không dự đám tang các bạn, vì sợ ánh mắt của gia đình họ. Anh cứ hỏi mãi: tại sao lại là tôi?
+@ kitchen : man 36 happy c=white hold=🍳 ; 🍲 64 y56 s1.2 ; "Trên cạn thôi nhé" 40 y16 s1.0
+Anh nhận một công việc nấu ăn trên đất liền. Anh đã hứa với Chúa là không bao giờ xuống biển nữa mà.
+Rồi hai năm sau, có một chuyện xảy ra. Xe của anh lao khỏi một cây cầu, và chìm xuống nước, cùng với một người bạn bên trong.
+@ twilight bubbles : 🚗 50 y62 s1.8 r12 ; man 34 swim c=orange ; man 46 swim scared c=blue ; arrow 40 44 40 20 +1
+Anh thoát ra. Rồi anh lặn ngược trở xuống, kéo bạn mình lên. Lần này, nỗi sợ không giữ được anh lại.
+Có lẽ khoảnh khắc đó đã thay đổi điều gì đó trong anh.
+@ sea clear : diver 40 happy c=orange ; 🤿 60 y48 s1.0 ; 📜 78 y45 s1.2 ; "Thợ lặn chuyên nghiệp" 50 y16 s1.0 +1
+Bạn có đoán được bây giờ Harrison Okene làm nghề gì không? Anh trở thành thợ lặn thương mại.
+Anh học hành đàng hoàng, thi lấy chứng chỉ, và lặn được tới năm mươi mét. Theo lời kể, người trao chứng nhận cho anh chính là một trong những người đã cứu anh hôm đó.
+@ deep : diver 40 swim happy c=orange to60 ; 🐠 70 y40 s0.7 float ; 🐟 24 y55 s0.7 float ; ✨ 50 y20 s1.0
+Người ta hỏi anh có sợ không. Anh nói, bây giờ dưới nước mới là nơi anh thấy bình yên nhất.
+Anh quay lại chính nơi đã suýt lấy mạng mình. Không phải vì liều. Mà vì anh đã biết chắc một điều: bóng tối ở đó, dù dày đến đâu, vẫn có thể có một bàn tay đưa ra.
+== Túi khí của bạn | epic
+@ dark : man 24 sit c=orange ; "1. Bình tĩnh lại" 62 y26 s0.9 ; "2. Ra khỏi nước" 62 y46 s0.9 +1 ; "3. Gõ, và gõ tiếp" 62 y66 s0.9 +1
+Nếu gom lại, thì Okene đã làm đúng ba việc. Anh giữ mình bình tĩnh để đỡ tốn không khí. Anh làm cái bệ để đỡ lạnh.
+Và anh không ngừng gõ vào thành tàu, dù suốt sáu mươi tiếng không ai trả lời.
+@ twilight : you 34 think y56 ; ⚪ 60 y45 s1.6 float ; "?" 60 y45 s1.2 +1
+Phần còn lại là may mắn, và anh là người đầu tiên thừa nhận điều đó. Nhưng may mắn chỉ có ích cho người còn thở khi nó tới.
+Nên nếu lúc nào đó mọi thứ trong đời bạn lật úp, hãy tìm lấy một túi khí nhỏ. Rồi gõ. Cứ gõ. Biết đâu, có người đang bơi ngang qua.

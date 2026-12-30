@@ -1,0 +1,129 @@
+title: Laika: chú chó hoang bay vào vũ trụ với chiếc vé một chiều
+about: Mát-xcơ-va, 1957: một con chó lang thang được chọn đi vào lịch sử, và một bí mật bị giấu suốt 45 năm.
+source: NASA: The First Animal in Orbit | https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/
+source: Space.com: Laika the space dog | https://www.space.com/laika-space-dog
+source: Wikipedia: Laika | https://en.wikipedia.org/wiki/Laika
+source: Scientific American: Remembering Laika | https://www.scientificamerican.com/article/remembering-laika-the-dog-s-trip-to-space-57-years-later/
+tags: Laika, vũ trụ, Sputnik 2, Liên Xô, chó, chuyện có thật, lịch sử
+short: 11-16 | Vì sao họ chỉ chọn / chó hoang? | Buổi tuyển phi hành gia kỳ lạ nhất lịch sử
+short: 33-35 | Ngày cuối cùng / ở nhà với bọn trẻ | Vị bác sĩ đưa Laika về nhà chơi trước khi bay
+short: 53-57 | 45 năm sau / họ mới nói thật | Chuyện gì đã thật sự xảy ra với Laika?
+== Tiếng tim đập từ trên trời | mystery
+@ space : 🛰️ 60 y40 s1.8 float ; 🐕 24 y50 s1.6 ; "3 / 11 / 1957" 50 y14 s1.1
+Ngày 3 tháng 11 năm 1957. Lần đầu tiên trong lịch sử trái đất, có một sinh vật sống bay vòng quanh hành tinh. Không phải là người. Mà là một con chó nhỏ, nặng khoảng sáu ký, có cái tai cụp, cái tai vểnh.
+Mới tuần trước đó thôi, cả thế giới chưa ai biết tên nó. Mới năm trước đó, nó còn đang ngủ dưới gầm cầu thang ở Mát-xcơ-va, giữa mùa đông.
+@ lab : scientist 26 think ; doctor 44 shock ; ❤️ 68 y40 s1.4 beat ; "103... 240 nhịp / phút" 60 y16 s1.0 +1
+Ở dưới mặt đất, các bác sĩ nín thở nghe tín hiệu truyền về. Tiếng tim đập. Lúc bình thường là một trăm lẻ ba nhịp một phút. Lúc tên lửa phóng lên, hai trăm bốn mươi nhịp.
+Nó đang rất sợ. Nhưng nó còn sống. Mọi người ôm nhau. Và rồi, từng người một, họ nhớ ra một điều mà ai cũng biết từ đầu.
+@ dark : 🚀 30 y44 s1.6 ; arrow 44 44 70 44 c=blue ; 🌍 84 y44 s1.4 ; ❌ 57 y44 s1.0 +1 ; "Không có đường về" 50 y78 s1.0 c=red +1
+Con tàu này không có đường về đâu. Không có dù, không có khoang đáp, chưa ai trên đời biết cách đưa một con tàu từ quỹ đạo trở lại mặt đất cả.
+Đây là câu chuyện về Laika. Về những người đã gửi nó đi, và về chuyện vì sao họ không bao giờ quên được nó.
+== Những con chó bay trước Laika | calm
+@ field clear : 🚀 60 y46 s2.0 rise ; 🐕 30 y64 s1.0 ; 🐕 42 y64 s1.0 ; "1951: Dezik và Tsygan" 50 y14 s1.0
+Laika không phải là con chó đầu tiên được phóng lên trời. Từ năm 1951, đã có mấy chục con được đưa lên cao cả trăm cây số bằng tên lửa, rồi rơi thẳng xuống, bung dù. Hai con đầu tiên tên là Dezik và Tsygan. Cả hai về an toàn, và được chào đón như người hùng.
+Rồi một tuần sau, Dezik bay lần nữa, và không về. Sếp lớn nhất của chương trình buồn tới mức cấm không cho Tsygan bay thêm. Một ông viện sĩ đem nó về nhà nuôi.
+@ forest snowing : 🐕 30 y64 s1.0 ; scientist 60 run ; scientist 74 run ; "Smelaya bỏ trốn!" 40 y14 s1.0 +1 ; ❓ 30 y40 s1.0 +1
+Có con thì thông minh hơn. Con Smelaya, nghĩa là Dũng Cảm, bỏ trốn đúng một ngày trước khi bay. Mọi người lo nó bị sói ăn mất. Hôm sau nó thong thả quay về, và bay rất tốt.
+Có lần một con khác chạy mất ngay trước giờ phóng. Người ta bí quá, chạy ra gần nhà ăn, bắt đại một con chó hoang chưa tập luyện ngày nào. Nó bay lên, và về bình yên. Họ đặt tên cho nó là ZIB, viết tắt của câu: người thay thế cho con chó đã biến mất.
+== Tuyển phi hành gia | happy
+@ street snowing : 🐕 26 y64 s1.2 ; 🐕 44 y64 s1.0 ; 🐕 60 y64 s1.1 ; man 82 stand c=dark hat=furcap hold=🥖 ; "Mát-xcơ-va, mùa đông" 50 y14 s1.0
+Vì sao lại là chó? Người Mỹ thì dùng khỉ. Nhưng các bác sĩ Liên Xô thấy khỉ hay giật dây, hay nổi cáu. Chó thì biết nghe lời, và biết ngồi yên.
+Vì sao lại là chó hoang? Chó nhà quen nằm nệm rồi. Một con chó đã sống sót qua mùa đông ở Mát-xcơ-va, đói và lạnh âm hai chục độ, thì cái gì nó cũng chịu được.
+@ paper : 🐕 50 y46 s1.8 ; "Nặng 6 - 7 ký" 20 y24 s0.9 ; "Cao dưới 35 cm" 80 y24 s0.8 ; "Lông màu sáng" 20 y66 s0.8 ; "Giống cái" 80 y66 s0.9 +1
+Yêu cầu tuyển dụng rất kỹ. Nặng sáu, bảy ký. Cao dưới ba mươi lăm phân. Lông màu sáng, để lên hình cho rõ. Và phải là giống cái.
+Vì sao phải là giống cái? Vì bộ đồ phi hành gia có gắn cái túi vệ sinh. Mà chó đực thì đi tè phải giơ chân lên. Trong tàu thì lấy đâu ra chỗ mà giơ chân.
+@ stage : 🐕 24 y56 s1.2 ; 🐕 50 y56 s1.2 ; 🐕 76 y56 s1.2 ; "Albina" 24 y28 s0.9 ; "Mushka" 50 y28 s0.9 ; "Kudryavka" 76 y28 s0.9 ; "= Laika" 76 y80 s1.0 c=red +1
+Vòng chung kết còn ba cô: Albina, Mushka, và Kudryavka, nghĩa là cô bé lông xoăn. Kudryavka khoảng ba tuổi, hiền khô.
+Có lần ra mắt trên đài phát thanh, cô sủa lên một tiếng. Thế là người ta gọi luôn cô là Laika, tiếng Nga nghĩa là kẻ hay sủa.
+== Cái lồng nhỏ dần | tense
+@ lab : 📦 26 y60 s1.8 ; 📦 50 y62 s1.4 ; 📦 72 y64 s1.0 ; 🐕 72 y40 s0.8 ; "Mỗi tuần nhỏ hơn một chút" 50 y14 s1.0 +1
+Tập làm phi hành gia không vui đâu. Để quen với khoang tàu chật, các cô được nhốt trong những cái lồng nhỏ dần, mỗi lần tới hai ba tuần. Nhiều con chịu không nổi, bỏ ăn, bỏ cả đi vệ sinh.
+Laika thì nằm yên, nhìn các bác sĩ, rồi vẫy đuôi. Có một điều hơi buồn: con ngoan nhất chính là con được chọn.
+@ lab : scientist 20 stand ; 🎡 52 y48 s2.0 spin ; 🐕 52 y44 s0.7 ; "Máy quay ly tâm" 66 y14 s1.0
+Các cô bị đặt lên máy quay ly tâm, để quen với cảm giác nặng gấp mấy lần cơ thể khi tên lửa phóng. Rồi vào phòng rung lắc, vào phòng có tiếng ồn như động cơ.
+Các cô còn phải tập ăn một món mới: thức ăn vũ trụ, là một loại thạch đặc quánh, vừa là cơm vừa là nước, vì trong tàu thì nước sẽ bay lơ lửng khắp nơi.
+@ lab : scientist 24 sad ; 🐕 46 y62 s1.1 ; 🐕 64 y62 s1.1 ; "Albina vừa có con" 46 y16 s0.9 +1
+Người bay thử giỏi nhất thật ra là Albina. Cô đã từng lên cao mấy trăm cây số bằng tên lửa, hai lần, và về an toàn. Nhưng Albina vừa sinh một đàn chó con.
+Các nhà khoa học nhìn đàn chó con, rồi nhìn nhau. Họ không nỡ. Ai cũng biết chuyến này là chuyến gì. Vậy là Albina làm người dự bị, Mushka ở lại để thử thiết bị. Và Laika sẽ bay.
+== Người đàn ông không có tên | mystery
+@ office dim : man 28 think c=dark ; ❓ 28 y20 s1.0 ; 🚀 60 y48 s1.8 ; "Tổng công trình sư" 62 y14 s1.0 +1
+Đứng đầu tất cả là một người mà cả thế giới không ai được biết tên. Báo chí Liên Xô chỉ gọi ông là tổng công trình sư. Tên ông là Sergei Korolev. Vài năm trước đó, ông còn là một người tù đi đào vàng ở Siberia, rụng gần hết răng vì đói.
+Giờ thì ông làm ra tên lửa mạnh nhất hành tinh. Ông rất thương chó. Trời nóng, ông đi kiểm tra xem lũ chó có đủ nước uống không, và đã từng nổi trận lôi đình khi thấy một cái bát nước cạn khô.
+@ paper : bars "Laika=6,Cả con tàu=508" ; "Ký" 50 y12 s1.0
+Con tàu nặng năm trăm lẻ tám ký, gấp sáu lần vệ tinh đầu tiên. Bên trong cái khoang tròn chỉ to cỡ cái máy giặt, có đệm lót, có quạt tự bật khi nóng quá mười lăm độ, có máy hút khí độc.
+Laika được đeo một sợi xích ngắn, để nó không xoay người lại được. Nó sẽ chỉ được nhìn về phía trước.
+== Bốn tuần | tense
+@ hall : rich 26 point c=grey hat=none ; scientist 54 shock ; scientist 68 shock ; 📅 84 y40 s1.2 ; "Phải kịp ngày 7 / 11!" 40 y14 s1.0 c=red +1
+Còn vì sao lại gấp tới vậy? Một tháng trước, Liên Xô vừa phóng Sputnik, vệ tinh đầu tiên của loài người. Cả thế giới choáng váng. Lãnh đạo Khrushchev thích lắm, và ông muốn thêm nữa.
+Ông muốn có một thứ gì đó thật hoành tráng, đúng dịp kỷ niệm bốn mươi năm Cách mạng tháng Mười. Tức là còn chưa đầy bốn tuần.
+@ office night : scientist 24 write ; scientist 42 write ; scientist 60 write ; ☕ 78 y56 s1.0 ; "Không có bản vẽ" 50 y14 s1.0 +1
+Bốn tuần, để làm ra một con tàu có sinh vật sống ở bên trong. Kỹ sư vẽ vội, có chỗ khỏi vẽ luôn, xuống thẳng xưởng chỉ tay cho thợ làm. Máy tạo ô xy, quạt chống nóng, máng ăn tự động, dây đai.
+Muốn làm cả hệ thống đưa tàu quay về thì phải mất thêm rất lâu nữa. Không có thời gian. Từ lúc ấy, số phận của Laika đã được quyết định, bằng một cái lịch.
+@ paper : "Nhiệm vụ: 7 ngày" 50 y20 s1.1 ; 🐕 26 y52 s1.4 ; 🍲 50 y54 s1.2 ; 💤 74 y52 s1.2 +1 ; "Bữa cuối: ngủ luôn" 74 y82 s0.8 +1
+Kế hoạch trên giấy là như sau. Laika sẽ sống bảy ngày trên quỹ đạo, có đủ đồ ăn và không khí. Tới bữa cuối cùng, trong thức ăn sẽ có thuốc, để nó ngủ một giấc và không thức dậy nữa. Không đau đớn.
+Đó là điều tử tế nhất mà họ nghĩ ra được. Hãy nhớ kế hoạch này, vì mọi thứ đã không diễn ra như vậy.
+== Ngày cuối cùng | sad
+@ room : doctor 20 happy ; kid 44 happy up ; kid 58 happy up c=red ; 🐕 74 y64 s1.2 bob ; "Nhà bác sĩ Yazdovsky" 50 y14 s1.0
+Trước khi đưa Laika ra bãi phóng, bác sĩ Vladimir Yazdovsky làm một việc không có trong kế hoạch. Ông đưa nó về nhà mình.
+Các con của ông chạy ra. Chúng chơi đuổi bắt với nó, vuốt ve, cho nó ăn. Có lẽ đó là lần đầu tiên, và cũng là lần duy nhất trong đời, Laika được ở trong một căn nhà.
+@ room night : doctor 30 sad ; 🐕 54 y66 s1.2 ; "Nó chẳng còn sống bao lâu nữa" 50 y14 s0.9 +1
+Nhiều năm sau, ông viết lại trong sách: Laika rất ngoan và dễ thương. Tôi muốn làm một điều gì đó tốt cho nó. Nó chẳng còn sống được bao lâu nữa.
+Bọn trẻ thì không biết gì cả. Chúng chỉ thấy ba hôm nay về sớm, và mang theo một con chó rất ngoan.
+@ snow night : 🚀 66 y44 s2.4 ; 🐕 40 y64 s1.0 ; scientist 20 shiver ; "3 ngày ngồi chờ, âm độ" 40 y14 s0.9 +1
+Ngày 31 tháng 10, Laika được đặt vào khoang tàu. Nhưng kỹ thuật trục trặc, chuyến bay bị hoãn. Nó ngồi trong đó ba ngày ba đêm, giữa thảo nguyên lạnh cắt da của Kazakhstan.
+Người ta nối một cái ống dẫn hơi ấm vào khoang. Hai người trợ lý được giao một việc duy nhất: canh chừng nó, suốt ngày đêm, không rời mắt.
+@ lab : scientist 28 kneel sad ; 🐕 50 y62 s1.4 ; ❤️ 62 y40 s0.8 beat +1 ; "Hôn lên mũi, chúc đi may mắn" 50 y14 s0.9 +1
+Trước giờ đóng cửa khoang, họ lau người cho nó bằng cồn, chải lông cẩn thận, bôi i ốt vào những chỗ gắn máy đo.
+Một kỹ thuật viên kể lại: sau khi đặt Laika vào khoang, trước khi đóng cửa, chúng tôi hôn lên mũi nó và chúc nó lên đường bình an, dù biết rằng nó sẽ không sống sót.
+== Cất cánh | epic
+@ field night shake sparks : 🚀 50 y40 s2.6 rise ; 🔥 50 y74 s1.4 ; "5 giờ 30 sáng" 24 y16 s1.0
+Năm giờ rưỡi sáng ngày 3 tháng 11. Mặt đất rung lên. Trong cái khoang chỉ vừa đủ cho nó đứng, nằm, hoặc ngồi, Laika bị ép xuống sàn bởi một sức nặng gấp năm lần cơ thể.
+Tim nó đập nhanh gấp hơn hai lần. Nhịp thở tăng gấp bốn. Nó không hiểu chuyện gì đang xảy ra cả. Nó chỉ là một con chó.
+@ space : 🛰️ 50 y40 s2.0 float ; 🐕 50 y36 s0.8 float ; "103 phút / vòng" 50 y76 s1.0 +1
+Rồi im lặng. Tiếng động cơ tắt hẳn. Lần đầu tiên trong đời, và cũng là lần đầu tiên của bất kỳ sinh vật nào, Laika lơ lửng trên quỹ đạo trái đất, ở độ cao hơn một nghìn cây số.
+Tim nó chậm dần lại. Nhưng mất gấp ba lần thời gian so với lúc tập ở dưới đất. Nó đã sợ hãi lắm. Rồi máy đo báo: nó cử động, nó ăn một chút. Nó còn sống!
+@ hall : reporter 26 phone happy ; reporter 44 write happy ; 📰 70 y44 s1.8 ; "Muttnik!" 40 y14 s1.2 +1
+Tin tức chạy vòng quanh thế giới. Báo Mỹ gọi đùa nó là Muttnik, chơi chữ giữa Sputnik và chó lai. Nhiều người ngước lên bầu trời, cố tìm một đốm sáng nhỏ đang di chuyển.
+Và rất nhanh, người ta bắt đầu hỏi: vậy bao giờ thì nó về?
+== Vậy bao giờ nó về? | sad
+@ street : woman 24 angry up c=red ; man 40 angry up c=brown ; woman 56 angry up ; 🐕 74 y62 s1.0 ; "Hãy cứu Laika!" 46 y14 s1.1 c=red +1
+Ở London, đại sứ quán Liên Xô nhận những cuộc điện thoại giận dữ ngay cả trước khi đọc xong thông báo. Hội bảo vệ chó kêu gọi mỗi ngày một phút mặc niệm.
+Ở New York, người ta dắt chó đi biểu tình trước tòa nhà Liên Hợp Quốc, mỗi con đeo một tấm bảng.
+@ hall : rich 28 stand c=grey hat=none ; "Laika vẫn khỏe" 34 y14 s1.0 ; "Laika đã ra đi êm ái" 60 y30 s0.9 +1 ; reporter 74 think
+Còn phía Liên Xô thì mỗi hôm trả lời một kiểu. Hôm đầu họ nói nó vẫn khỏe. Rồi họ nói nó đã ra đi nhẹ nhàng sau một tuần, đúng như kế hoạch. Có lúc họ lại nói là do hết ô xy.
+Sách in như vậy, bách khoa toàn thư in như vậy, và cả thế giới tin như vậy. Suốt bốn mươi lăm năm trời.
+== Một câu hỏi không dễ | calm
+@ stage : scientist 24 stand ; woman 74 stand c=red ; 🐕 50 y62 s1.2 ; "Phải có ai đó đi trước" 28 y14 s0.8 ; "Nhưng nó đâu có được chọn!" 66 y28 s0.8 +1
+Hồi đó, không ai biết một cơ thể sống có chịu nổi ngoài vũ trụ hay không. Có bác sĩ tin rằng không có trọng lực thì tim sẽ ngừng đập, thức ăn sẽ không trôi xuống bụng, người sẽ phát điên. Phải có một ai đó đi trước để biết.
+Người Mỹ cũng làm như vậy, với khỉ. Con khỉ Albert mất ngay trong chuyến bay đầu tiên. Rồi Albert hai, Albert ba, Albert bốn. Chuyện này không phải là chuyện của một nước.
+== Sự thật | sad
+@ lab dim : scientist 28 stand sad ; 📄 54 y46 s1.4 ; "Tháng 10 / 2002" 50 y14 s1.1 +1 ; 🌡️ 74 y44 s1.6 +1
+Tháng 10 năm 2002, tại một hội nghị ở Mỹ, nhà khoa học Nga Dimitri Malashenkov đứng lên, và nói ra sự thật.
+Laika không sống được bảy ngày. Nó mất chỉ khoảng năm tới bảy tiếng đồng hồ sau khi phóng.
+@ space : 🛰️ 40 y44 s2.0 ; 🌡️ 74 y44 s1.6 ; "40 độ C" 74 y16 s1.2 c=red +1 ; "Tấm cách nhiệt bị rách" 44 y80 s0.8 +1
+Khi con tàu lên quỹ đạo, một bộ phận của tên lửa không tách ra được, làm hỏng hệ thống giữ mát. Lớp cách nhiệt thì bị rách. Nhiệt độ trong khoang tăng lên bốn mươi độ, rồi hơn nữa.
+Tới vòng bay thứ tư, máy đo nhịp tim chỉ còn một đường thẳng.
+Nó ra đi vì nóng, vì sợ hãi, và chỉ có một mình.
+@ space : 🛰️ 40 y40 s1.2 float ; 🌍 78 y56 s2.4 ; count 0 2570 40 16 "vòng" s1.2 +1
+Con tàu thì vẫn cứ bay, chở theo Laika, thêm năm tháng nữa. Hai nghìn năm trăm bảy mươi vòng quanh trái đất.
+Ngày 14 tháng 4 năm 1958, nó rơi vào bầu khí quyển, trên vùng biển Caribe. Có người ở dưới đó nhìn thấy một vệt sáng dài rất đẹp băng ngang bầu trời đêm.
+== Belka và Strelka | happy
+@ field clear : 🪂 50 y30 s1.8 drop ; 🐕 38 y64 s1.1 bob ; 🐕 60 y64 s1.1 bob ; scientist 82 happy up ; "8 / 1960: Trở về!" 40 y12 s1.0 +1
+Ba năm sau, tháng 8 năm 1960, hai cô chó Belka và Strelka bay mười mấy vòng quanh trái đất, cùng với một con thỏ, mấy chục con chuột, và ruồi giấm. Lần này thì con tàu có đường về.
+Và họ đã về thật, khỏe mạnh, nhảy tưng tưng trên thảo nguyên. Chính vì đã hứng chịu nhiều chỉ trích sau vụ Laika, và vì đã học được cách làm mát khoang tàu, mà họ mới làm được như vậy.
+@ hall : 🐕 24 y60 s1.0 ; 🐶 44 y64 s0.8 ; kid 64 happy c=pink ; woman 78 happy ; "Pushinka, 1961" 50 y14 s1.0 +1
+Strelka về nhà, và sinh được sáu chú chó con. Một con tên là Pushinka, nghĩa là Bông Gòn, được Khrushchev gửi tặng cho con gái của tổng thống Mỹ Kennedy, ngay giữa chiến tranh lạnh.
+Tình báo Mỹ đem nó đi soi kỹ xem có gắn máy nghe lén không. Không có gì cả. Rồi Pushinka yêu con chó của nhà Kennedy, và sinh ra bốn đứa. Ông Kennedy đùa gọi chúng là vệ tinh con.
+@ space : astronaut 40 float happy ; 🌍 76 y60 s2.4 ; "12 / 4 / 1961: Gagarin" 50 y14 s1.0
+Tám tháng sau Belka và Strelka, Yuri Gagarin trở thành con người đầu tiên bay vào vũ trụ. Người ta kể lại một câu nói đùa của anh.
+Tôi vẫn không biết mình là ai: người đầu tiên bay vào vũ trụ, hay là con chó cuối cùng.
+== Lời xin lỗi | calm
+@ room : elder 34 sit sad c=grey ; 📖 60 y56 s1.2 ; 🐕 80 y44 s1.0 float ; "Càng về sau, tôi càng thấy có lỗi" 50 y14 s0.9 +1
+Năm 1998, khi Liên Xô không còn nữa, bác sĩ Oleg Gazenko, một trong những người đã chọn và huấn luyện Laika, nay đã gần tám mươi tuổi, nói trước báo chí.
+Làm việc với động vật là nỗi khổ của tất cả chúng tôi. Chúng tôi đối xử với chúng như những đứa trẻ không biết nói. Càng nhiều năm trôi qua, tôi càng thấy có lỗi. Chúng ta học được từ chuyến bay đó không đủ nhiều để biện minh cho cái chết của con chó ấy.
+@ city snowing : 🚀 60 y48 s2.0 c=grey ; 🐕 60 y26 s0.9 ; kid 26 stand ; 🌷 42 y66 s0.8 ; "Tượng đài Laika, 2008" 50 y12 s0.9 +1
+Năm 2008, ở Mát-xcơ-va, gần nơi nó từng được huấn luyện, người ta dựng một bức tượng nhỏ. Một cái tên lửa biến thành bàn tay, và trên bàn tay ấy, Laika đứng, nhìn về phía trước.
+Ngày nào cũng có người mang hoa tới. Đôi khi, có người để lại một khúc xúc xích.
+@ field night stars : you 28 sit ; 🐕 48 y64 s1.2 ; ⭐ 70 y28 s1.0 ; "Cảm ơn mày, Laika" 50 y14 s1.0 +1
+Ngày nay, mỗi khi có phi hành gia bay vào vũ trụ, họ biết mình sẽ sống được ở trên đó. Người đầu tiên chứng minh điều ấy có bốn cái chân, và không ai hỏi xem nó có đồng ý hay không.
+Nếu nhà bạn có một con chó, thì tối nay hãy ra ngồi cạnh nó một lát. Chẳng cần làm gì cả. Chỉ ngồi vậy thôi. Đó là tất cả những gì Laika từng muốn.

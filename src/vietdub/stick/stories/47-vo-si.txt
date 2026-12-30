@@ -1,0 +1,131 @@
+title: 47 võ sĩ chờ gần 2 năm để trả thù cho chủ: chuyện có thật nổi tiếng nhất nước Nhật
+about: Họ giả làm kẻ say rượu, bị cả thành phố khinh bỉ. Rồi một đêm tuyết rơi, tiếng trống vang lên.
+source: Britannica: 47 rōnin | https://www.britannica.com/event/47-ronin
+source: Wikipedia: Forty-seven rōnin | https://en.wikipedia.org/wiki/Forty-seven_r%C5%8Dnin
+source: Wikipedia: Ōishi Yoshio | https://en.wikipedia.org/wiki/%C5%8Cishi_Yoshio
+source: Wikipedia: Sengaku-ji | https://en.wikipedia.org/wiki/Sengaku-ji
+tags: 47 ronin, samurai, Nhật Bản, Edo, lịch sử Nhật, Oishi, chuyện có thật
+short: 1-4 | Rút kiếm / trong lâu đài | 3 giây nóng giận làm mất cả một gia tộc
+short: 27-33 | Giả làm kẻ say / gần 2 năm | Cú lừa kiên nhẫn nhất lịch sử samurai
+short: 59-62 | Cái giếng / trước ngôi chùa | Kết thúc của 47 võ sĩ
+== Ba giây trong lâu đài | tense
+@ hall : man 24 angry c=blue hat=topknot ; oldman 62 smug c=black hat=topknot ; "Lâu đài Edo, 1701" 50 y12 s1.0
+Ngày 21 tháng 4 năm 1701, trong lâu đài của tướng quân ở Edo, tức là Tokyo bây giờ. Một vị lãnh chúa trẻ tên Asano, ba mươi lăm tuổi, đứng ở hành lang, mặt trắng bệch.
+Trước mặt ông là Kira, một viên quan già, chuyên dạy lễ nghi. Hôm nay có khách quý từ hoàng cung tới. Và ở nơi này, có một luật mà ai cũng thuộc: rút kiếm là chết.
+@ hall shake : man 30 fight angry c=blue hold=🗡️ hat=topknot ; oldman 58 fall shock c=black hat=topknot ; "Ngươi còn nhớ mối hận này không?" 50 y12 s0.8 +1
+Asano hét lên, rút đoản kiếm, chém thẳng vào Kira. Một nhát vào trán, một nhát vào vai. Người ta ôm chặt lấy ông. Tất cả chỉ diễn ra trong vài giây.
+Kira bị thương nhẹ, và sống. Còn Asano thì phải mổ bụng tự sát, ngay chiều hôm đó. Không ai kịp xét xử, cũng không ai hỏi ông vì sao.
+@ paper : man 26 shrug c=blue hat=topknot ; oldman 74 smug c=black hat=topknot ; "Vì quà biếu ít quá?" 50 y12 s1.0 +1 ; ❓ 50 y48 s1.6
+Tới bây giờ, vẫn không ai biết chắc nguyên do. Câu chuyện phổ biến nhất là: Kira thích được biếu quà. Asano thì thẳng tính, chỉ biếu chút cá khô cho phải phép. Thế là ông già cứ sỉ nhục Asano trước mặt mọi người.
+Cũng có người nói Asano vốn nóng nảy, hoặc hôm đó đang bệnh. Lịch sử không ghi lại. Người duy nhất biết thì đã chết trước khi mặt trời lặn.
+== Thời của những thanh kiếm thất nghiệp | calm
+@ street : man 24 think c=blue hat=topknot ; man 40 shrug c=navy hat=topknot ; man 56 sleep c=grey hat=topknot ; "Gần 100 năm không có chiến tranh" 50 y12 s0.9
+Để hiểu câu chuyện này, bạn phải biết nước Nhật lúc đó đang ở trong một tình cảnh rất buồn cười. Đã gần một trăm năm không có chiến tranh. Mà cả nước thì có hàng trăm nghìn võ sĩ, từ nhỏ chỉ học đúng một nghề: đánh nhau.
+Vậy họ làm gì cả ngày? Họ đi làm công chức. Đếm gạo, ghi sổ, đóng dấu, sửa cầu. Cây kiếm đeo bên hông, nhiều người cả đời chưa rút ra lần nào.
+@ room : man 28 sit write c=blue hat=topknot ; 📚 50 y60 s1.0 ; 🗡️ 74 y54 s1.4 ; "Võ sĩ hay kế toán?" 50 y12 s1.0 +1
+Càng rảnh, họ càng viết sách về võ sĩ đạo: trung thành là gì, danh dự là gì, chết sao cho đẹp. Có người viết rằng con đường của võ sĩ nằm ở cái chết. Người viết câu ấy, ông Yamamoto Tsunetomo, thì mất trên giường ở tuổi sáu mươi.
+Vậy nên khi chuyện ở lâu đài xảy ra, cả nước nín thở. Người ta muốn xem: những điều viết trong sách ấy, có ai làm thật không?
+== Ba trăm người mất chủ | sad
+@ castle dusk : man 18 sad c=blue hat=topknot ; man 32 sad c=navy hat=topknot ; man 46 sad c=blue hat=topknot ; man 60 sad c=navy hat=topknot ; ✉️ 80 y52 s1.2 ; "Lâu đài Ako" 40 y12 s1.0
+Tin dữ được đưa về lâu đài Ako, cách đó hơn sáu trăm cây số. Người đưa tin ngồi kiệu chạy ngày chạy đêm, chỉ mất năm ngày rưỡi thay vì hai tuần. Tới nơi thì gần như không nói được nữa.
+Chủ đã chết. Đất bị tịch thu. Lâu đài phải nộp lại. Hơn ba trăm võ sĩ, chỉ sau một buổi chiều, mất nhà, mất lương, mất cả ý nghĩa cuộc đời.
+@ street : man 26 stand sad c=grey hat=topknot ; 🍂 46 y62 s0.8 ; 👢 62 y68 s0.7 ; "Ronin = người trôi dạt" 50 y12 s1.0 +1
+Võ sĩ không còn chủ thì gọi là ronin. Nghĩa đen là người của sóng, trôi đâu hay đó. Họ không được làm lính nữa, cũng không ai muốn thuê.
+Nhiều người phải đi bán dù, dạy trẻ con viết chữ, hoặc làm bảo vệ cho mấy nhà buôn mà trước kia họ còn không thèm chào.
+@ hall : man 24 angry c=blue hat=topknot ; man 38 angry c=navy hat=topknot ; man 74 think c=black hat=topknot ; "Giữ thành mà chết!" 28 y12 s0.9 ; "Khoan đã" 74 y28 s1.0 +1
+Trong lâu đài, họ cãi nhau dữ dội. Người thì đòi cố thủ rồi cùng chết. Người thì đòi đi giết Kira ngay lập tức. Cuối cùng tất cả quay sang nhìn một người: ông quản gia trưởng, tên Oishi Kuranosuke, bốn mươi ba tuổi.
+Bình thường ông hiền tới mức người ta đặt cho ông biệt danh là cây đèn ban ngày. Nghĩa là có cũng như không. Không ai trong phòng hôm đó đoán được cây đèn ấy sẽ cháy sáng tới mức nào.
+@ castle dawn : man 26 bow c=black hat=topknot ; man 70 stand c=grey hat=topknot ; 🏯 48 y50 s1.6 ; "Nộp lại lâu đài" 50 y12 s1.0
+Oishi bảo mọi người: nộp thành, và nộp cho thật đàng hoàng. Ông cho quét dọn sạch sẽ, sổ sách rõ ràng, thậm chí đổi hết tiền giấy của dân ra bạc cho họ khỏi bị thiệt.
+Ông còn gửi đơn xin cho em trai của chủ được nối nghiệp. Nếu được, thì gia tộc Asano sẽ sống lại, và không cần đổ thêm giọt máu nào. Ông chờ câu trả lời hơn một năm.
+@ room night : man 24 sit c=black hat=topknot ; man 42 sit c=blue hat=topknot ; man 60 sit c=navy hat=topknot ; 🕯️ 76 y60 s0.8 ; 🩸 84 y40 s0.6 ; "Lời thề bí mật" 50 y12 s1.0 +1
+Nhưng cùng lúc đó, ông cũng gom chữ ký. Hơn sáu chục người thề với nhau, chấm máu lên giấy: nếu không còn cách nào khác, chúng ta sẽ lấy đầu Kira.
+Vấn đề là, Kira không ngu. Lão biết chắc họ sẽ tới.
+== Hai con đường | tense
+@ village : man 22 stand think c=black hat=topknot ; arrow 36 50 58 30 c=blue ; arrow 36 60 58 74 c=red ; "Xin phục hồi gia tộc" 76 y26 s0.8 ; "Trả thù" 72 y78 s1.0
+Hãy để ý cách Oishi suy nghĩ. Ông luôn giữ hai con đường cùng một lúc. Đường thứ nhất: xin chính quyền cho em trai của chủ được nối nghiệp. Đường thứ hai: trả thù. Đi đường thứ hai quá sớm thì đường thứ nhất chết ngay.
+Các võ sĩ ở Edo thì sốt ruột. Họ gửi thư giục liên tục: sao ngài còn chờ? Ông trả lời hoài một câu: chưa.
+@ street : man 24 angry point c=blue hat=topknot ; man 40 angry c=navy hat=topknot ; man 72 stand c=black hat=topknot ; "Ngài sợ chết à?" 32 y12 s1.0 ; "Chưa tới lúc" 72 y28 s1.0 +1
+Có lúc, chính đồng đội cũng nghi ngờ ông. Nhóm nóng tính nhất do Horibe Yasubei dẫn đầu, một tay kiếm lừng danh, suýt nữa đã tự đi đánh một mình. Oishi phải lên tận Edo để giữ họ lại.
+Thuyết phục ba trăm người nổi giận thì dễ. Thuyết phục họ khoan nổi giận, suốt gần hai năm, mới là chuyện khó.
+== Kẻ say rượu ở Kyoto | mystery
+@ village night : oldman 24 scared c=black hat=topknot ; man 46 guard c=grey hat=topknot ; man 58 guard c=grey hat=topknot ; man 70 guard c=grey hat=topknot ; 👁️ 88 y30 s1.0 ; "Canh gác ngày đêm" 50 y12 s1.0
+Kira xây tường cao, thuê thêm lính, và gửi gián điệp đi theo dõi từng người một. Nhất là Oishi. Lão muốn biết ông ăn gì, gặp ai, có mài kiếm không.
+Và gián điệp gửi về những báo cáo rất lạ.
+@ tavern night : man 26 dance crazy c=black hold=🍶 hat=topknot ; woman 46 dance happy c=pink ; woman 60 laugh c=red ; 🍶 78 y62 s0.8 ; "Oishi say bí tỉ" 50 y12 s1.0
+Oishi dọn lên Kyoto, và bắt đầu uống. Đêm nào cũng uống. Ông vào khu lầu xanh, nhảy múa, hát hò, tiêu tiền như nước. Sáng ra ngủ gục góc đường.
+Người từng cai quản cả một lâu đài, giờ áo quần xộc xệch, đi không vững. Cả thành phố cười.
+@ street : man 40 lie sleep c=black hat=topknot ; man 66 angry point L c=brown hat=topknot ; 💦 50 y58 s0.7 +1 ; "Đồ hèn!" 66 y12 s1.4 c=red +1
+Có một người từ Satsuma đi ngang, thấy ông nằm giữa đường, bèn đá cho một cái, nhổ vào mặt: đồ hèn, chủ chết mà không biết nhục! Ông vẫn nằm im, ngáy.
+Gián điệp ghi lại hết. Rồi ông làm một việc còn đau hơn nữa.
+@ village : woman 60 walk sad c=brown ; kid 72 walk sad ; kid 80 walk sad c=green ; man 24 sad c=black hat=topknot ; "Ông đưa giấy ly dị cho vợ" 50 y12 s0.9 +1
+Ông ly dị người vợ đã sống với mình hai chục năm, gửi bà cùng mấy đứa con nhỏ về nhà ngoại. Ai cũng nghĩ ông muốn rảnh tay ăn chơi. Thật ra, nếu không ly dị, thì cả nhà sẽ bị xử tội chung với ông.
+Chỉ có cậu con trai lớn, Chikara, mười mấy tuổi, xin được ở lại với cha.
+@ village clear : oldman 30 happy c=black hat=topknot ; man 56 walk c=grey hat=topknot ; man 70 walk c=grey hat=topknot ; "Cho lính về bớt đi" 40 y12 s1.0 +1
+Báo cáo gửi về Edo: tên này hỏng thật rồi. Kira thở phào. Lão bắt đầu cho lính gác về bớt.Đó đúng là điều mà Oishi chờ.
+Mùa hè năm 1702, câu trả lời tới: không, gia tộc Asano sẽ không được phục hồi. Con đường êm đẹp đã khép lại. Oishi đặt chén rượu xuống.
+== Lá thư gửi về nhà | sad
+@ room night : man 28 sit write sad c=blue hat=topknot ; 🕯️ 46 y60 s0.7 ; ✉️ 70 y50 s1.2 ; "Mẹ ơi, con đi xa ít lâu" 50 y12 s0.9 +1
+Mùa thu năm đó, từ nhiều vùng quê, những lá thư được gửi đi. Nhiều lá tới giờ vẫn còn giữ được. Họ không được phép nói thật. Người thì dặn vợ nhớ giữ ấm. Người thì xin lỗi mẹ vì không về kịp ngày Tết.
+Ông Onodera Junai, sáu mươi tuổi, viết cho vợ bằng thơ. Bà trả lời cũng bằng thơ. Bà hiểu hết, và không hỏi.
+@ village snowing : woman 30 sad c=brown ; man 58 bow c=navy hat=topknot ; 🍶 76 y60 s1.0 ; "Lần uống rượu cuối cùng" 50 y12 s0.9 +1
+Kịch và truyện còn kể về một người tên Akagaki, tới thăm anh trai để từ biệt. Anh đi vắng. Vậy là ông treo cái áo khoác của anh lên, ngồi trước cái áo, rót rượu mời nó, cúi chào, rồi đi.
+Có thể chuyện đó là do người đời thêm vào. Nhưng người Nhật kể lại suốt ba trăm năm, vì ai cũng từng có một lần muốn nói lời tạm biệt mà không nói được.
+== Những người bán hàng rong | tense
+@ street : man 20 walk c=brown hat=topknot hold=🍚 ; man 40 walk c=green hat=straw hold=🧺 ; man 60 carry c=blue hat=topknot hold=📦 ; 🏯 84 y50 s1.2 ; "Toàn là samurai" 46 y12 s1.0 +1
+Từng người một, họ lặng lẽ tới Edo. Người giả làm thợ mộc, người bán gạo, người bán quạt, người làm thầy thuốc. Họ thuê nhà quanh dinh thự của Kira, và quan sát.
+Cổng sau mở lúc mấy giờ. Lính đổi gác khi nào. Chó nhà bên có hay sủa không.
+@ room : man 28 kneel love c=green hat=topknot ; woman 48 love c=pink ; 📜 76 y52 s1.2 ; "Bản vẽ ngôi nhà" 50 y12 s1.0 +1
+Có một anh, theo truyện kể lại, còn làm quen và cưới con gái của ông thợ đã xây nhà cho Kira. Nhờ vậy mà có được bản vẽ. Không biết anh có yêu cô thật không. Người ta hay kể rằng có.
+Vũ khí thì phải mang vào thành từng món một, giấu trong hàng hóa. Bị phát hiện một món thôi là xong hết.
+@ paper : count 120 47 50 44 "người" s1.8 ; "Lúc đầu gần 120 người" 50 y14 s0.9 ; "Còn lại..." 50 y76 s1.0 +1
+Càng chờ lâu, người càng rơi rụng. Người thì có mẹ già, người thì sợ, người thì hết tiền. Lúc mới đầu có hơn một trăm người ghi tên. Có một thời gian, Oishi còn cố ý trả lại tờ giấy thề cho từng người.
+Ông nói: thôi, bỏ đi, tôi đổi ý rồi. Ai mừng rỡ cầm lấy thì ông để cho họ đi. Ai nổi giận thì ông mới nói thật. Cuối cùng còn lại bốn mươi bảy người.
+@ room snowing : elder 28 happy c=black ; man 62 stand c=blue hat=topknot ; "Già nhất: 77" 28 y12 s0.9 ; "Trẻ nhất: 16" 70 y12 s0.9 +1
+Người lớn tuổi nhất đã bảy mươi bảy, ông cụ Horibe Yahei. Người trẻ nhất là Chikara, con của Oishi, theo cách tính ngày nay thì mới mười lăm.
+Giờ họ chỉ còn cần biết một điều: đêm nào thì Kira chắc chắn có ở nhà? Tin tới từ một ông thầy dạy trà đạo. Ngày 14 tháng Chạp, Kira mở tiệc trà.
+== Đêm tuyết | epic
+@ street night snowing : man 16 walk c=black hat=topknot ; man 28 walk c=navy hat=topknot ; man 40 walk c=black hat=topknot ; man 52 walk c=navy hat=topknot ; man 64 walk c=black hat=topknot ; "4 giờ sáng" 40 y12 s1.0
+Đêm đó tuyết rơi dày. Bốn mươi bảy người mặc áo đen viền trắng, đi trong im lặng. Tuyết nuốt hết tiếng chân. Họ chia làm hai: Oishi đánh cổng trước, Chikara mười mấy tuổi đánh cổng sau.
+Họ mang theo thang, búa, cưa, còi, và cả nến. Hai năm chuẩn bị nằm hết trong mấy cái bọc vải đó.
+@ street night snowing : man 24 point c=black hat=topknot ; man 62 up shock c=brown hat=topknot ; 🏮 78 y40 s1.0 ; "Chúng tôi không phải trộm" 50 y12 s0.9 +1
+Trước khi xông vào, họ làm một chuyện rất lịch sự. Họ báo cho hàng xóm: chúng tôi không phải là trộm cướp, chúng tôi trả thù cho chủ, sẽ không ai trong nhà các vị bị đụng tới.
+Mấy nhà hàng xóm, vốn chẳng ưa gì Kira, không ai chạy đi báo. Có nhà còn treo đèn lồng cao lên, cho sáng thêm.
+@ room night shake : man 22 fight angry c=black hold=🗡️ hat=topknot ; man 38 fight angry c=navy hold=🗡️ hat=topknot ; man 62 fight scared L c=grey hat=topknot ; man 78 fall c=grey hat=topknot ; 🥁 90 y24 s1.0 ; "Tiếng trống!" 46 y12 s1.0 +1
+Một tiếng trống vang lên. Hai cánh cổng bật tung cùng lúc. Việc đầu tiên: chặt đứt hết dây cung trong kho. Lính của Kira hoảng loạn chạy ra, nhiều người còn mặc đồ ngủ. Trong nhà có hơn một trăm người.
+Trận đánh kéo dài hơn một tiếng. Bên Kira mười sáu người chết, hai mươi mấy người bị thương. Bên này có người bị thương, nhưng không mất một ai. Bốn mươi bảy người đánh với hơn một trăm, mà không mất một ai.
+@ bedroom night : man 26 think c=black hat=topknot ; 🛏️ 60 y62 s1.4 ; "Giường còn ấm" 50 y12 s1.0 +1
+Nhưng Kira đâu? Họ lục từng phòng. Không có. Oishi đặt tay lên nệm: còn ấm. Vậy là lão chỉ mới chạy đây thôi.
+Họ lục lại lần nữa. Trời sắp sáng. Có người đã bắt đầu tuyệt vọng.
+@ kitchen night : man 24 shock c=navy hat=topknot ; oldman 70 cower scared c=white hat=topknot ; 🪵 54 y64 s1.0 ; "Trong kho chứa than" 50 y12 s1.0
+Rồi có tiếng động nhỏ, trong kho chứa than củi sau bếp. Họ lôi ra một ông già mặc đồ ngủ trắng, run cầm cập, không chịu nói tên. Người ta soi đèn lên, và tất cả bỗng im bặt. Trên trán lão có một vết sẹo.
+Vết sẹo mà chủ của họ để lại, gần hai năm trước.
+@ room night : man 34 kneel c=black hat=topknot ; oldman 66 sit scared c=white hat=topknot ; 🗡️ 50 y64 s1.0 ; "Xin ngài hãy tự xử" 50 y12 s1.0 +1
+Oishi quỳ xuống, nói năng rất lễ phép. Ông giải thích họ là ai. Rồi ông đặt trước mặt lão đúng con dao mà Asano đã dùng để tự sát, và mời lão chết như một võ sĩ.
+Kira chỉ run, không nói gì. Nên họ làm thay. Tiếng còi thổi lên trong tuyết. Có người khóc nức nở.
+== Cái giếng trước chùa | sad
+@ street dawn snowing : man 20 walk c=black hat=topknot ; man 34 walk c=navy hat=topknot ; man 48 walk c=black hat=topknot ; woman 70 happy hold=🍚 ; man 84 happy c=brown hat=topknot ; "Đi bộ 10 cây số" 50 y12 s1.0
+Sáng ra, cả thành phố đã biết. Bốn mươi bảy người, áo rách, máu khô, đi bộ mười cây số xuyên qua Edo. Dân chúng đổ ra hai bên đường, mang cháo nóng ra mời.
+Họ đi tới chùa Sengakuji, nơi chủ của họ nằm.
+@ grave snowing : man 28 kneel sad c=black hat=topknot ; man 44 kneel sad c=navy hat=topknot ; 🪦 70 y60 s1.4 ; "Thưa chủ, xong rồi ạ" 50 y12 s1.0 +1
+Ở chùa có một cái giếng. Họ rửa thủ cấp của kẻ thù ở đó, rồi đặt trước mộ của chủ. Thắp nhang. Đưa hết tiền còn lại cho nhà sư, nhờ lo đám tang cho mình. Rồi họ ra tự thú.
+Cái giếng ấy bây giờ vẫn còn, có tấm bảng gỗ ghi: đừng rửa tay, rửa chân ở đây.
+@ court : judge 50 think ; "Anh hùng?" 22 y22 s0.9 ; "Kẻ giết người?" 78 y22 s0.9 +1
+Chính quyền nhức đầu vô cùng. Theo đạo lý thì họ là hình mẫu của lòng trung thành. Theo luật thì họ vừa giết mười mấy người giữa thủ đô. Tha thì luật thành trò cười. Chém đầu như trộm cướp thì cả nước nổi giận.
+Người ta tranh cãi suốt một tháng rưỡi. Rồi họ tìm ra một câu trả lời rất Nhật Bản: cho phép tự sát trong danh dự.
+@ grave dusk : 🪦 14 y60 s0.7 ; 🪦 28 y62 s0.7 ; 🪦 40 y60 s0.7 ; 🪦 52 y62 s0.7 ; 🪦 64 y60 s0.7 ; 🪦 76 y62 s0.7 ; 🪦 88 y60 s0.7 ; "20 / 3 / 1703" 50 y14 s1.1
+Ngày 20 tháng 3 năm 1703, bốn mươi sáu người ra đi, lặng lẽ, từng người một. Oishi đi đầu. Chikara, con trai ông, ở một dinh thự khác, cùng ngày hôm đó. Họ được chôn bên cạnh chủ của mình.
+Bốn mươi sáu, chứ không phải bốn mươi bảy. Còn thiếu một người.
+== Người thứ bốn mươi bảy | calm
+@ village : man 26 run c=brown hat=topknot ; elder 72 stand c=grey ; ✉️ 46 y46 s0.9 ; "Terasaka Kichiemon" 50 y12 s1.0
+Người đó là Terasaka, một anh lính bộ, cấp thấp nhất. Có người nói anh được sai chạy về Ako báo tin. Có người nói anh bỏ đi giữa chừng. Không ai biết chắc. Tướng quân tha cho anh.
+Anh sống tới tám mươi mấy tuổi. Người ta kể là anh hiếm khi nhắc lại chuyện cũ. Sau khi mất, anh cũng có một tấm bia ở đó, cạnh bốn mươi sáu người kia.
+@ grave : man 34 kneel cry c=brown hat=topknot ; 🪦 62 y60 s1.4 ; "Tôi xin lỗi vì đã nhổ vào mặt ngài" 50 y12 s0.8 +1
+Và còn một ngôi mộ nữa. Người ta kể rằng, ít lâu sau, có một người đàn ông từ Satsuma tới, quỳ trước mộ Oishi. Đó là người từng đá ông giữa đường ở Kyoto. Ông ta nói: tôi đã không hiểu ngài.
+Nói xong, ông ta tự kết liễu đời mình tại đó. Ông được chôn ngay bên cạnh. Đó là chuyện truyền lại, nhưng ngôi mộ thì có thật.
+@ stage : man 26 fight c=black hat=topknot ; man 44 fight c=navy hat=topknot ; 🎭 72 y42 s1.6 ; "Chưa đầy nửa thế kỷ: thành kịch" 50 y12 s0.8 +1
+Vở kịch nổi tiếng nhất về họ ra đời năm 1748, và từ đó tới giờ chưa bao giờ ngừng diễn. Hàng chục bộ phim, truyện tranh, cả phim Hollywood. Mỗi năm, ngày 14 tháng 12, hàng nghìn người vẫn tới chùa thắp nhang.
+Khói nhiều tới mức nhìn từ xa cứ tưởng chùa bị cháy.
+@ paper : you 26 think ; "Trung thành?" 60 y26 s1.2 ; "Hay lãng phí?" 60 y44 s1.2 +1
+Người Nhật cũng cãi nhau về chuyện này suốt ba trăm năm. Có học giả thời đó còn chê: lẽ ra phải đánh ngay, chờ hai năm lỡ lão già chết vì bệnh thì sao? Có người thì hỏi: bao nhiêu mạng người như vậy, chỉ vì ba giây nóng giận trong một hành lang, có đáng không?
+Tôi không trả lời được. Chỉ biết là, giữa cái thời mà ai cũng thề thốt rất to, thì có một người đàn ông chịu nằm giữa đường cho người ta nhổ vào mặt, và im lặng. Có khi, đó mới là phần khó nhất.

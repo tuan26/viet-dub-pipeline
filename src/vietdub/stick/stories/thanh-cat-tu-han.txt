@@ -1,0 +1,120 @@
+title: Từ đứa trẻ ăn chuột đồng tới chủ nhân nửa thế giới: Thành Cát Tư Hãn thật sự là ai?
+about: Bị bỏ rơi, bị đeo gông, bị cướp vợ. Rồi ông dựng nên đế quốc liền mạch lớn nhất lịch sử.
+source: Wikipedia: Genghis Khan | https://en.wikipedia.org/wiki/Genghis_Khan
+source: Wikipedia: Rise of Genghis Khan | https://en.wikipedia.org/wiki/Rise_of_Genghis_Khan
+source: World History Encyclopedia: Genghis Khan | https://www.worldhistory.org/Genghis_Khan/
+source: History: 10 things you may not know about Genghis Khan | https://www.history.com/news/10-things-you-may-not-know-about-genghis-khan
+tags: Thành Cát Tư Hãn, Mông Cổ, Thiết Mộc Chân, đế quốc, lịch sử thế giới, con đường tơ lụa
+short: 7-12 | Đeo gông trên cổ / trốn dưới nước | Đêm cứu mạng Thành Cát Tư Hãn
+short: 41-44 | Giết sứ giả / mất cả đế quốc | Sai lầm đắt nhất lịch sử
+short: 59-63 | Ngôi mộ / không ai tìm thấy | Bí mật cuối cùng của đại hãn
+== Gia đình bị bỏ rơi | sad
+@ savanna grey : woman 24 stand sad c=brown ; kid 38 sad ; kid 48 sad ; kid 58 sad ; mongol 86 walk ; "Thảo nguyên Mông Cổ, khoảng 1171" 50 y12 s0.8
+Trên thảo nguyên Mông Cổ, một người đàn bà đứng nhìn cả bộ tộc của mình dọn lều bỏ đi. Họ dắt theo trâu, ngựa, dê, cừu. Họ để lại bà, cùng một đàn con nhỏ. Mùa đông sắp tới. Ở đây, như vậy có nghĩa là để cho chết.
+Đứa con trai lớn mới chừng chín tuổi. Cha nó vừa bị kẻ thù đầu độc. Tên nó là Thiết Mộc Chân.
+@ savanna : woman 24 dig c=brown ; kid 44 sit sad ; 🐀 60 y66 s0.9 ; 🌱 74 y66 s0.9 ; 🐟 88 y64 s0.8 ; "Rễ cây, chuột đồng, cá suối" 50 y12 s0.9 +1
+Nhưng bà Ha Ngạch Luân không chịu chết. Bà đội khăn, vác gậy, chạy dọc bờ sông nhặt quả dại, đào rễ cây nuôi con. Mấy đứa nhỏ bẫy chuột đồng, câu cá.
+Bà dạy các con một bài học. Bà đưa mỗi đứa một mũi tên, bảo bẻ đi. Gãy ngay. Rồi bà bó năm mũi tên lại. Không đứa nào bẻ được.
+@ savanna dusk : kid 28 angry c=brown ; kid 44 angry c=blue ; kid 78 lie dead c=green ; 🐟 60 y64 s0.7 ; "Vì một con cá" 50 y12 s1.0 +1
+Tiếc là bài học không vào ngay. Trong nhà có người anh cùng cha khác mẹ, hay giành đồ ăn. Một hôm, vì một con cá và một con chim, Thiết Mộc Chân cùng em trai giương cung bắn chết anh mình.
+Mẹ cậu gào lên: ngoài cái bóng của mình ra, các con không còn người bạn nào nữa! Cậu bé ấy khoảng mười ba tuổi. Tôi kể chuyện này, vì đây không phải truyện cổ tích.
+== Cái gông gỗ | tense
+@ camp dusk : mongol 24 guard ; man 48 stand sad c=brown ; line 40 54 56 54 s8 c=brown ; mongol 72 guard ; "Bị bắt, đeo gông" 50 y12 s1.0
+Vài năm sau, bộ tộc cũ quay lại. Họ sợ đứa bé này lớn lên sẽ trả thù. Họ bắt cậu, đeo vào cổ một cái gông gỗ nặng.
+Một đêm có hội, mọi người đều say. Người canh cậu là một thiếu niên yếu ớt.
+@ river night : man 40 lie scared c=brown ; line 28 66 44 66 s7 c=brown ; elder 74 point L ; mongol 90 walk ; "Nằm dưới nước, chỉ hở mặt" 46 y12 s0.9 +1
+Cậu dùng luôn cái gông, đập vào đầu tên lính canh, rồi chạy. Chạy không xa được, cậu nhảy xuống sông, nằm ngửa, để cái gông nổi làm phao, chỉ hở có khuôn mặt.
+Cả trại đốt đuốc đi tìm. Một người đàn ông nhìn xuống nước, thấy cậu, nói nhỏ: mắt cháu có lửa. Cứ nằm im. Tôi không nói đâu. Rồi ông bước đi.
+@ village night : 🐑 50 y60 s1.4 ; mongol 78 point angry L ; woman 24 shrug c=pink ; "Trốn trong đống lông cừu" 50 y12 s0.9 +1
+Cậu mò tới đúng lều của người đó. Cả nhà ông chẻ cái gông ra đốt, giấu cậu vào chiếc xe chở lông cừu. Lính tới lục soát, đâm giáo vào đống lông. Ông cười: trời nóng vầy, ai mà nằm trong đó nổi?
+Lính bỏ đi. Về sau, khi đã là đại hãn, ông không quên gia đình ấy. Người con trai trở thành một trong những vị tướng thân nhất.
+== Cô dâu bị cướp | epic
+@ savanna night : mongol 26 run ; woman 42 scared c=red ; mongol 58 run ; "300 kỵ binh giữa đêm" 50 y12 s1.0 +1
+Lớn lên, Thiết Mộc Chân cưới Bột Nhi Thiếp, người mà cha đã hỏi cho từ hồi chín tuổi. Hạnh phúc chưa được bao lâu, một đêm, kỵ binh của bộ tộc Miệt Nhi Khất ập tới. Ngựa không đủ cho cả nhà.
+Anh chạy thoát lên núi. Vợ anh thì không. Đó là đòn trả thù cho một chuyện cũ: mẹ anh ngày xưa cũng là người bị cha anh cướp về.
+@ camp night : man 26 run c=brown ; woman 62 run L c=red ; mongol 84 run ; "Bột Nhi Thiếp! Bột Nhi Thiếp!" 50 y12 s0.8 +1
+Anh không chấp nhận. Anh đi nhờ một thủ lĩnh lớn, và nhờ người anh em kết nghĩa từ nhỏ, tên Trát Mộc Hợp. Họ kéo quân đi suốt mấy tháng. Trong đêm hỗn loạn, anh cưỡi ngựa giữa đám người chạy trốn, gọi tên vợ.
+Cô nghe thấy, nhảy khỏi xe, chạy tới nắm lấy dây cương. Dưới ánh trăng, họ nhận ra nhau. Anh cho gọi người báo ngay: dừng lại đi, tôi đã tìm được thứ tôi cần rồi.
+@ village clear : man 26 hold c=brown hold=👶 ; woman 42 stand c=red ; mongol 72 think ; "Con là con của ta" 44 y12 s1.0 +1
+Cô trở về, và sinh một đứa con trai. Ai cũng thì thầm: con của ai? Anh đặt tên nó là Truật Xích, có nghĩa là người khách. Và anh nói: nó là con trai cả của ta. Từ đó, không ai được bàn tới nữa.
+Suốt đời, Bột Nhi Thiếp là người cố vấn mà ông nghe lời nhất.
+== Người không cần dòng dõi | epic
+@ savanna clear : mongol 26 stand ; mongol 74 stand L c=blue ; 🤝 50 y50 s1.4 ; "Ba lần kết nghĩa anh em" 50 y12 s0.9
+Anh và Trát Mộc Hợp đã ba lần thề làm anh em. Họ ngủ chung một mền. Nhưng họ nghĩ khác nhau. Trát Mộc Hợp tin rằng quý tộc thì phải ở trên. Thiết Mộc Chân thì từng ăn chuột, nên nghĩ khác.
+Dưới trướng của anh, người chăn cừu cũng có thể làm tướng, miễn là giỏi. Chiến lợi phẩm chia đều cho cả vợ góa, con côi. Người ta bắt đầu bỏ sang phía anh.
+@ field : mongol 24 lie sick ; 🏹 44 y44 s1.2 ; mongol 74 stand hold=🏹 ; "Ai bắn trúng cổ ta?" 50 y12 s1.0 ; "Là tôi." 76 y30 s0.9 +1
+Có một trận, một mũi tên trúng cổ ông, suýt chết. Bắt được tù binh, ông hỏi: ai đã bắn? Một người lính trẻ bước ra: là tôi. Ông muốn giết thì giết, chỉ bẩn một miếng đất bằng bàn tay thôi. Còn nếu tha, tôi sẽ vì ông mà vượt núi băng sông.
+Ông thích quá, tha ngay, đặt cho tên mới là Triết Biệt, tức là mũi tên. Người ấy về sau là một trong những tướng giỏi nhất lịch sử.
+@ savanna dusk : mongol 26 sad ; mongol 60 kneel c=blue ; "Cho tôi chết không đổ máu" 50 y12 s0.9 +1
+Cuối cùng, hai người anh em đánh nhau suốt nhiều năm. Trát Mộc Hợp thua, bị chính thuộc hạ của mình trói lại đem nộp. Việc đầu tiên Thiết Mộc Chân làm là giết những kẻ phản chủ ấy. Rồi ông nói với bạn: mình làm lại từ đầu đi.
+Người bạn lắc đầu. Trên trời chỉ có một mặt trời. Nếu tôi còn sống, tôi sẽ là con rận trong áo của anh. Ông xin được chết. Và ông được toại nguyện.
+@ savanna clear : mongol 14 bow ; mongol 26 bow ; king 50 stand c=blue ; mongol 74 bow ; mongol 86 bow ; "1206: Thành Cát Tư Hãn" 50 y12 s1.0
+Năm 1206, bên dòng sông Ô Nan, mọi bộ tộc trên thảo nguyên họp lại. Lần đầu tiên, họ là một dân tộc. Họ gọi ông bằng cái tên mới: Thành Cát Tư Hãn.
+Đứa trẻ từng bị bỏ lại cho chết, giờ có một triệu người đứng sau lưng.
+== Chín con ngựa bạc | happy
+@ savanna dawn : man 26 run c=brown ; 🐴 60 y58 s1.4 ; 🐴 76 y58 s1.4 ; "8 con ngựa bị trộm" 50 y12 s1.0
+Phải kể thêm một chuyện hồi còn nghèo. Nhà anh có đúng chín con ngựa, là cả gia tài. Một hôm trộm tới dắt đi tám con. Anh nhảy lên con còn lại, đuổi theo dấu chân trên cỏ suốt mấy ngày.
+Giữa đường, anh gặp một cậu bé đang vắt sữa ngựa, tên là Bác Nhĩ Truật. Cậu bé hỏi chuyện, rồi đổ luôn thùng sữa xuống cỏ, nói: đàn ông thì ai cũng khổ như nhau. Tôi đi với anh.
+@ camp dusk : man 26 happy c=brown ; man 42 happy c=blue ; 🐴 64 y58 s1.4 ; 🐴 80 y58 s1.4 ; "Tôi giúp bạn, không phải để lấy công" 50 y12 s0.7 +1
+Hai đứa lén vào trại, lấy lại được đủ tám con. Anh muốn chia ngựa cho bạn. Cậu bé lắc đầu: tôi giúp bạn chứ có phải đi buôn đâu. Cậu còn chưa về nhà nói với cha một tiếng nào.
+Người bạn đó đi theo ông, không rời một bước, suốt cả cuộc đời. Khi lên ngôi, ông nói trước mặt mọi người: hồi ta chưa có gì ngoài cái bóng của mình, thì người này đã ở đó.
+@ tent night raining : man 28 lie sleep c=brown ; mongol 56 hold ; "Người bạn che mưa suốt đêm" 50 y12 s0.9 +1
+Có đêm, sau một trận thua, ông bị thương, nằm ngủ giữa đồng trống dưới mưa tuyết. Bác Nhĩ Truật cầm tấm áo choàng, đứng che cho ông từ tối tới sáng. Sáng ra, tuyết ngập tới thắt lưng, mà ông chỉ đổi chân có đúng một lần.
+Người ta hay hỏi bí quyết của Thành Cát Tư Hãn là gì. Kỵ binh, cung tên, kỷ luật, đều đúng cả. Nhưng nhìn kỹ, bốn năm người bạn thân nhất của ông không ai phản bội ông, cho tới tận cuối đời. Thời đó, điều này còn hiếm hơn vàng.
+== Cỗ máy trên lưng ngựa | tense
+@ map : mongol 24 point ; 🐴 44 y50 s1.2 ; 🐴 56 y50 s1.2 ; 🐴 68 y50 s1.2 ; "Mỗi người 3 tới 5 con ngựa" 50 y12 s0.9 +1
+Vì sao họ mạnh vậy? Thứ nhất, ngựa. Mỗi người lính dắt theo ba tới năm con, mệt con này thì nhảy qua con khác. Mỗi ngày họ đi được cả trăm cây số. Hết đồ ăn thì uống sữa ngựa.
+Thứ hai, cách chia quân: mười người một tổ, mười tổ một đội, cứ thế mười lần nữa. Người khác bộ tộc bị trộn chung với nhau. Vậy là không còn bộ tộc, chỉ còn đồng đội.
+@ field : mongol 74 run ; mongol 88 run ; roman 30 run happy c=red ; roman 44 run happy c=red ; "Giả thua, rồi quay đầu" 50 y12 s1.0 +1
+Thứ ba, họ rất hay giả vờ thua. Đang đánh thì bỏ chạy, có khi chạy suốt mấy ngày. Kẻ địch mừng quá đuổi theo, đội hình giãn ra, người mệt lả. Rồi họ quay đầu lại, bắn từ trên lưng ngựa.
+Ban đêm, mỗi người đốt năm đống lửa, cột hình nộm lên lưng ngựa. Địch nhìn sang, thấy quân đông như sao.
+@ castle grey : mongol 24 think ; scientist 48 point ; 🪨 64 y40 s1.0 ; "Không biết phá thành? Học!" 50 y12 s0.9 +1
+Người du mục không biết phá thành lũy. Nên mỗi khi thắng, họ giữ lại thợ giỏi, kỹ sư, thầy thuốc. Kỹ sư Trung Hoa, thợ Ba Tư cùng làm máy bắn đá cho họ. Thắng một trận, họ lại giỏi hơn một chút.
+Ông không biết chữ. Nhưng ông bắt một người tù binh tạo ra chữ viết cho tiếng Mông Cổ, và cho con cháu mình đi học.
+== Lời khuyên giữ lại cả một dân tộc | calm
+@ camp : mongol 24 angry ; king 44 think c=blue ; elder 74 point L c=grey ; "Giết hết để lấy cỏ cho ngựa?" 50 y12 s0.9 ; "Sống thì mới đóng thuế" 66 y30 s0.8 +1
+Có lúc, vài tướng đề nghị: dân trồng lúa chẳng biết cưỡi ngựa, thì để làm gì? Giết hết đi, cho đồng cỏ mọc lên. Một ông quan tù binh, râu dài, tên Gia Luật Sở Tài, lên tiếng: thưa ngài, để họ sống, mỗi năm họ nộp bạc, lụa và gạo, nhiều hơn mọi thứ ngài cướp được.
+Người Mông Cổ thử nghe theo. Cuối năm, thuế về đầy sân. Hàng triệu người đã được sống, nhờ có một người biết nói chuyện bằng con số, chứ không phải bằng gươm giáo.
+== Sai lầm đắt giá nhất | tense
+@ desert : merchant 24 happy ; merchant 40 happy ; 🐫 60 y60 s1.6 ; 🐫 80 y60 s1.6 ; "450 thương nhân, đi buôn thôi" 50 y12 s0.9
+Năm 1218, Thành Cát Tư Hãn gửi một đoàn buôn tới đế quốc Hoa Lạt Tử Mô, ở Trung Á, giàu có hạng nhất thời đó. Bốn trăm năm mươi người, mấy trăm con lạc đà chở vàng, lụa, lông thú. Kèm lời nhắn: ta là chủ phương đông, ngài là chủ phương tây. Mình buôn bán với nhau đi.
+Quan coi thành Oa Đáp Lạt nhìn đống vàng. Ông ta nói: bọn này là gián điệp. Và giết hết, chỉ một người trốn thoát.
+@ court : king 26 smug c=purple ; man 52 bow c=brown ; man 70 kneel sad c=blue ; "Sứ giả: bị giết" 56 y12 s1.0 c=red +1
+Thành Cát Tư Hãn vẫn còn kiềm chế. Ông gửi ba sứ giả tới, chỉ xin giao nộp viên quan đó. Nhà vua giết người đứng đầu, cạo râu hai người còn lại rồi đuổi về.
+Đối với người Mông Cổ, đụng tới sứ giả là tội không thể tha. Ông leo lên một ngọn núi, cởi mũ, cầu nguyện ba ngày ba đêm. Rồi ông đi xuống.
+@ city red : 🔥 30 y54 s2.0 ; 🔥 54 y50 s2.4 ; 🔥 76 y54 s1.8 ; mongol 14 stand ; "3 năm sau: không còn đế quốc" 50 y12 s0.9 +1
+Trong ba năm, cả đế quốc ấy biến mất. Một cánh quân của ông băng qua sa mạc mà ai cũng tưởng không thể qua nổi, hiện ra ngay sau lưng địch. Bukhara, Samarkand, Merv, những thành phố đẹp nhất thế giới, thành tro.
+Nhà vua chạy trốn, chết vì bệnh trên một hòn đảo nhỏ, nghèo tới mức không có vải liệm. Tất cả, chỉ vì một đoàn buôn.
+@ desert dusk : woman 26 sad ; elder 40 sad ; 🪦 62 y62 s1.0 ; 🪦 76 y62 s1.0 ; "Hàng triệu người đã chết" 50 y12 s1.0 +1
+Tôi không muốn kể đoạn này như một chiến công. Có những thành phố mất gần hết người chỉ trong một tuần. Người ta ước tính các cuộc chinh phạt của ông và con cháu làm chết hàng chục triệu người. Con số chính xác thì không ai biết.
+Có người Ba Tư sống sót đã tóm tắt: họ tới, họ đào, họ đốt, họ giết, họ cướp, rồi họ đi.
+== Mặt kia của đồng tiền | calm
+@ desert clear : merchant 26 walk happy ; 🐫 46 y60 s1.4 ; 🐫 62 y60 s1.4 ; mongol 86 guard ; "Đi từ đông sang tây, không mất đồ" 50 y12 s0.8 +1
+Và cũng chính người đó, làm ra những chuyện mà thời ấy không ai làm. Trong đế quốc của ông, ai muốn thờ thần nào thì thờ. Bắt cóc phụ nữ bị cấm hẳn, có lẽ vì ông nhớ mẹ, nhớ vợ mình.
+Con đường tơ lụa nằm trọn trong tay một chủ. Người ta nói đùa: một cô gái đội mâm vàng trên đầu có thể đi từ đầu này tới đầu kia mà không ai dám đụng tới.
+@ savanna : mongol 26 run ; ✉️ 44 y44 s0.9 ; 🐴 64 y56 s1.4 ; 🛖 84 y56 s1.2 ; "Trạm ngựa: 1 ngày 300 cây số" 50 y12 s0.9 +1
+Cứ vài chục cây số lại có một trạm, ngựa luôn được thắng yên sẵn. Người đưa thư đeo chuông, phi tới đâu người ta dạt ra tới đó. Tin tức đi xa ba trăm cây số mỗi ngày. Châu Âu phải mất mấy trăm năm nữa mới có thứ tương tự.
+Giấy, thuốc súng, la bàn, mì sợi, bệnh dịch. Tất cả cùng đi trên những con đường đó.
+@ shore : viet 26 guard ; viet 40 guard ; mongol 72 run ; mongol 86 run ; "Còn chỗ này thì không qua được" 50 y12 s0.8 +1
+Con cháu của ông tiếp tục đi, tới tận Ba Lan, Hungary, Bagdad, Triều Tiên. Tổng cộng khoảng hai mươi bốn triệu cây số vuông, đế quốc liền một dải lớn nhất lịch sử.
+Nhưng có một nơi nhỏ xíu ở phương nam, họ tới ba lần, và cả ba lần đều phải quay về. Bạn biết là nơi nào rồi đó.
+== Câu hỏi về cái chết | calm
+@ tent : king 26 sit think c=blue ; elder 60 stand c=white hat=hood ; "Thuốc trường sinh có không?" 50 y12 s0.9 ; "Không có đâu." 72 y30 s0.9 +1
+Khi đã già, ông nghe nói bên Trung Hoa có một đạo sĩ tên Khâu Xứ Cơ, sống mấy trăm tuổi. Ông cho mời. Ông cụ hơn bảy mươi tuổi đi bộ, đi ngựa mấy nghìn cây số, qua sa mạc, qua núi tuyết, mất hai năm mới tới nơi.
+Đại hãn hỏi ngay: thầy có thuốc trường sinh không? Vị đạo sĩ đáp: tôi có cách để sống khỏe, chứ không có thuốc để khỏi chết. Cả lều nín thở, đợi ông nổi giận.
+@ tent : king 28 happy sit c=blue ; elder 60 sit happy c=white hat=hood ; 🍵 46 y64 s0.8 ; "Ít giết đi, thưa ngài" 50 y12 s1.0 +1
+Ông lại rất vui. Ông nói: ông là người đầu tiên nói thật với ta. Và ông giữ vị đạo sĩ ở lại nói chuyện nhiều đêm. Lời khuyên của ông cụ gồm có ba điều: giết ít lại, đi săn ít lại, và ngủ sớm.
+Ngày chia tay, đại hãn cho ông cụ miễn hết thuế cho các đạo quán. Không ai biết ông có ngủ sớm hơn không. Chỉ biết là hai người bạn già ấy mất cùng một năm, 1227.
+== Ngôi mộ không có thật | mystery
+@ tent : king 34 lie sick c=blue ; mongol 60 kneel sad ; mongol 76 kneel sad ; "Tháng 8 / 1227" 50 y12 s1.0
+Mùa hè năm 1227, trong lúc đi đánh nước Tây Hạ, ông mất, khoảng sáu mươi lăm tuổi. Vì sao? Có người nói ngã ngựa. Có người nói trúng tên. Có người nói bệnh dịch. Người Mông Cổ thì giữ kín, vì quân địch chưa đầu hàng.
+Ông dặn: đừng khóc, đừng cho ai biết ta đã chết.
+@ savanna dusk : 🐴 20 y60 s1.2 ; 🐴 34 y60 s1.2 ; 🐴 48 y60 s1.2 ; 🌱 72 y66 s0.8 ; "Nghìn con ngựa giẫm phẳng" 50 y12 s0.9 +1
+Người ta đưa ông về quê, chôn ở một nơi không bia, không gò, không dấu. Truyền thuyết kể rằng đoàn đưa tang giết bất cứ ai gặp trên đường. Rồi một nghìn con ngựa chạy qua chạy lại cho đất phẳng như chưa từng có ai đào.
+Có chuyện còn kể rằng, họ cho cả một con sông chảy lên trên.
+@ mountain : scientist 26 think ; 🛰️ 60 y30 s1.2 ; ❓ 78 y52 s1.4 +1 ; "Núi Burkhan Khaldun?" 50 y12 s1.0
+Tám trăm năm rồi, người ta đã dùng máy bay, vệ tinh, máy quét từ trường. Vẫn không thấy. Nhiều người Mông Cổ thì nói: đừng tìm nữa. Ông ấy đã không muốn ai tìm, thì để cho ông yên.
+Có lẽ mộ nằm đâu đó trên ngọn núi mà ngày xưa, lúc chạy trốn, ông từng nằm nấp, và thề sẽ nhớ ơn suốt đời.
+@ savanna night stars : mongol 28 sit ; 🔥 46 y64 s0.8 ; kid 62 sit ; "Anh hùng hay ác quỷ?" 50 y12 s1.0 +1
+Ở Mông Cổ, mặt ông in trên tiền, tên ông đặt cho sân bay. Ở Iran, ở Iraq, tên ông vẫn làm người ta rùng mình. Anh hùng hay ác quỷ? Có lẽ câu hỏi đó sai ngay từ đầu.
+Ông là một đứa bé từng bị cả thế giới bỏ rơi, và quyết định rằng, sẽ không bao giờ có ai đủ sức bỏ rơi mình thêm lần nữa. Thế giới đã phải trả giá cho đứa bé đó.

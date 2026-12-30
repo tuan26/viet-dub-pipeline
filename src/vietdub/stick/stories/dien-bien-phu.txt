@@ -1,0 +1,124 @@
+title: Kéo pháo bằng tay, chở gạo bằng xe đạp: 56 ngày đêm Điện Biên Phủ
+about: Làm sao một đội quân đi dép cao su lại đưa được đại bác lên núi, và thắng một pháo đài được coi là bất khả xâm phạm?
+source: Báo Nhân Dân: Chiến thắng Điện Biên Phủ | https://special.nhandan.vn/chienthangdienbienphu_baonhandan/index.html
+source: Báo Nhân Dân: Ngày 7/5/1954 | https://special.nhandan.vn/ngay-7-5-1954-chien-dich-Dien-Bien-Phu/index.html
+source: VietnamPlus: Toàn cảnh 56 ngày đêm Điện Biên Phủ | https://www.vietnamplus.vn/videographic-toan-canh-65-ngay-dem-lam-nen-chien-thang-dien-bien-ph%e1%bb%a7-post943819.vnp
+source: Wikipedia: Battle of Dien Bien Phu | https://en.wikipedia.org/wiki/Battle_of_Dien_Bien_Phu
+tags: Điện Biên Phủ, Võ Nguyên Giáp, lịch sử Việt Nam, 1954, xe đạp thồ, chuyện có thật
+short: 9-12 | 1 chiếc xe đạp / chở hơn 300 ký | Vũ khí bí mật làm người Pháp không tin nổi
+short: 23-28 | Kéo pháo vào / rồi... kéo pháo ra | Quyết định khó khăn nhất đời tướng Giáp
+short: 29-31 | Bịt khẩu pháo / bằng cả thân mình | Những người lính trẻ trên đường kéo pháo
+== Cái bẫy trong thung lũng | mystery
+@ mountain clear : general 26 smug c=khaki hat=police ; "Cứ để họ tới đây!" 34 y12 s1.0 ; 🪂 54 y30 s1.0 drop ; 🪂 68 y24 s1.0 drop ; 🪂 82 y32 s1.0 drop
+Tháng 11 năm 1953, hàng nghìn lính dù Pháp nhảy xuống một thung lũng ở tận cùng Tây Bắc Việt Nam. Nó tên là Điện Biên Phủ. Dài gần hai chục cây số, bốn bề là núi, và rất xa.
+Các tướng Pháp có một kế hoạch. Họ muốn dựng ở đó một pháo đài thật mạnh, rồi chờ Việt Minh kéo tới. Trong rừng thì khó đánh. Còn giữa cánh đồng trống, họ có xe tăng, đại bác, máy bay. Họ gọi đó là cái máy nghiền thịt.
+@ paper : circle 50 y48 s2.4 c=brown ; "ĐBP" 50 y48 s1.0 ; "49 cứ điểm" 24 y20 s0.9 ; "Gần 16.000 quân" 76 y20 s0.9 ; "Xe tăng, đại bác" 24 y80 s0.9 ; "2 sân bay" 78 y80 s0.9
+Bốn mươi chín cứ điểm. Hầm hào, dây kẽm gai, bãi mìn. Lúc đông nhất gần mười sáu nghìn quân. Mười chiếc xe tăng được tháo rời ra, chở bằng máy bay, rồi lắp lại tại chỗ.
+Nhiều vị khách tới thăm, có cả tướng Mỹ, đi một vòng rồi gật gù: bất khả xâm phạm. Chỉ huy là đại tá De Castries, một kỵ sĩ quý tộc, thích đội mũ đỏ và quàng khăn lụa.
+@ camp : general 24 point smug c=khaki hat=police ; ⛰️ 66 y46 s2.4 ; "Đại bác lên đó à? Không thể nào!" 50 y12 s0.8 +1
+Có một câu hỏi. Lỡ như đối phương đặt đại bác lên mấy ngọn núi xung quanh thì sao? Chỉ huy pháo binh Pháp, đại tá Piroth, người chỉ còn một cánh tay, cười.
+Họ không thể nào kéo đại bác qua rừng núi được. Mà có kéo được, thì tôi sẽ bắn nát nó trước khi nó kịp bắn viên thứ ba. Ông tự tin tới mức từ chối nhận thêm pháo. Hãy nhớ câu nói này.
+== Đội quân dép cao su | epic
+@ forest night : viet 18 walk c=green hat=nonla ; viet 32 walk c=green hat=nonla ; woman 46 walk c=brown ; viet 60 walk c=brown hat=nonla ; 🍚 80 y62 s1.0 ; "Từ Thanh Hóa: 500 km" 50 y12 s1.0
+Ở phía bên kia, đại tướng Võ Nguyên Giáp, bốn mươi hai tuổi, vốn là một thầy giáo dạy sử. Ông có hơn bốn chục nghìn quân. Vấn đề là: lấy gì cho họ ăn?
+Mỗi ký gạo phải đi mấy trăm cây số đường rừng. Nếu gánh bộ, thì người gánh ăn hết gần sạch số gạo trên đường. Hai mươi mấy ký gạo mang đi, tới nơi còn được một ký.
+@ mountain : man 26 push c=brown hat=nonla ; 🚲 46 y58 s1.8 ; 🍚 46 y44 s0.9 ; 🍚 54 y48 s0.9 ; count 0 352 74 20 "ký" s1.4 +1
+Và rồi có người nhìn chiếc xe đạp của mình. Không đạp. Mà dắt. Người ta buộc thêm một khúc tre vào tay lái cho dễ điều khiển, một khúc nữa sau yên để đẩy. Độn thêm vải vào ruột xe cho khỏi xì.
+Một người gánh được hai chục ký. Một chiếc xe thồ chở được hai trăm ký. Anh Ma Văn Thắng, một dân công ở Phú Thọ, có chuyến chở tới ba trăm năm mươi hai ký.
+@ mountain night : man 16 push c=brown hat=nonla ; 🚲 28 y60 s1.2 ; man 42 push c=green hat=nonla ; 🚲 54 y60 s1.2 ; man 68 push c=blue hat=nonla ; 🚲 80 y60 s1.2 ; "Hơn 20.000 chiếc xe đạp" 50 y12 s1.0 +1
+Hơn hai chục nghìn chiếc xe đạp như vậy, nối đuôi nhau trong đêm, qua đèo, qua suối. Trời sáng thì trốn vào rừng ngủ. Máy bay Pháp ném bom con đường. Đêm xuống, dân công lấp lại hố bom, và đi tiếp.
+Nhiều chiếc xe ấy là hiệu Peugeot, làm tại nước Pháp. Sau này có nhà báo Pháp viết: tướng của chúng ta đã bị đánh bại bởi những chiếc xe đạp.
+@ forest : woman 24 carry c=black hat=nonla ; woman 38 carry c=brown hat=nonla ; viet 54 carry hat=nonla ; count 0 260000 72 20 "người" s1.2 +1 ; "Dân công" 30 y30 s1.0
+Hơn hai trăm sáu mươi nghìn dân công. Nông dân, phụ nữ, thanh niên, đồng bào Thái, Mông, Tày. Họ góp gạo, góp rau, góp cả con trâu cày của nhà mình.
+Có chị vừa đi vừa hát, gánh gạo qua đèo Pha Đin. Có người đi mãi không về. Không ai trong số họ mặc quân phục.
+== Con đường không tên trên bản đồ | tense
+@ forest night : viet 22 dig c=green hat=vhat ; woman 38 dig c=brown hat=nonla ; 💥 66 y60 s1.4 ; ✈️ 80 y22 s1.0 ; "Ban ngày bom phá, ban đêm người lấp" 50 y12 s0.8 +1
+Muốn đi tới Điện Biên thì phải có đường. Máy bay Pháp ngày nào cũng ném bom xuống mấy con đèo, mấy ngã ba. Họ tính rằng chỉ cần cắt đường, thì đối phương đói, và tự rút.
+Nhưng cứ tối xuống, hàng nghìn người từ trong rừng bước ra, với cuốc và rổ. Họ lấp hố bom, bắc lại cầu, có chỗ đặt cầu chìm dưới mặt nước mấy phân để máy bay không nhìn thấy. Tới nửa đêm, đoàn xe lại chạy.
+== Dốc cao hơn cả lòng gan | tense
+@ mountain night : viet 14 pull c=green hat=vhat ; viet 26 pull c=green hat=vhat ; viet 38 pull c=green hat=vhat ; line 44 56 60 60 s3 c=brown ; %phao 74 y60 s2.0 ; "2,4 tấn, kéo bằng tay" 50 y12 s1.0
+Còn đại bác thì sao? Mỗi khẩu pháo nặng hơn hai tấn. Xe kéo tới bìa rừng là hết đường. Từ đó, mười mấy cây số, dốc có chỗ dựng đứng sáu mươi độ. Cả trăm người bám vào dây rừng mà kéo.
+Hò dô ta nào. Nhích lên được một gang tay thì có người chèn khúc gỗ vào bánh. Một đêm được vài trăm mét tới một cây số. Sáng ra phải lấy lá che kín hết.
+== Bài hát viết trên dốc | happy
+@ mountain night : viet 22 sit write c=green hat=vhat ; 🎵 40 y40 s1.0 float ; 🐓 62 y58 s1.0 ; %phao 82 y60 s1.4 ; "Hò kéo pháo" 46 y12 s1.1 +1
+Trong đoàn người kéo pháo có một chàng trai hai mươi bốn tuổi biết chơi nhạc, tên Hoàng Vân. Một đêm gần sáng, mệt rã rời, anh nghe thấy tiếng gà rừng gáy ở đâu đó. Anh lôi giấy ra, và viết.
+Hò dô ta nào, kéo pháo ta vượt qua đèo. Gà rừng gáy trên nương rồi. Bài hát lan đi từ đơn vị này sang đơn vị khác nhanh hơn cả mệnh lệnh. Bây giờ, gần như người Việt Nam nào cũng thuộc.
+@ forest : viet 22 sit happy c=green hat=vhat ; 🔥 42 y64 s1.0 ; 🍚 56 y62 s1.0 ; ✈️ 78 y22 s1.0 ; "Bếp không khói" 46 y12 s1.0 +1
+Mấy chục nghìn người thì phải ăn, mà ăn thì phải nấu, mà nấu thì có khói. Vậy là những cái bếp Hoàng Cầm được đào dưới đất, dẫn khói đi lòng vòng cho tan ra như sương.
+Nhờ vậy mà người lính ở tuyến đầu có được nắm cơm còn nóng. Máy bay trinh sát Pháp thì bay qua bay lại trên đầu, và báo cáo về: khu rừng này không có ai.
+== Đêm không ngủ của tướng Giáp | tense
+@ tent dim : viet 34 sit think c=khaki hat=none ; 🕯️ 54 y60 s0.8 ; "Đánh nhanh: 2 ngày 3 đêm" 56 y12 s0.9 ; "Có chắc thắng không?" 60 y28 s0.9 +1
+Kế hoạch ban đầu là đánh thật nhanh, trong hai đêm ba ngày. Ai cũng hăng. Pháo đã vào vị trí. Ngày nổ súng đã định: 25 tháng 1, rồi hoãn sang 26.
+Nhưng đại tướng thì không ngủ được. Địch đang mạnh lên từng ngày. Đêm đó đầu ông đau như búa bổ, người ta phải buộc ngải cứu lên trán cho ông.
+@ tent dim : viet 26 stand c=khaki hat=none ; viet 50 stand c=green hat=vhat ; viet 64 stand c=green hat=vhat ; "Có dám chắc thắng 100% không?" 50 y12 s0.9 ; "..." 62 y30 s1.2 +1
+Trước khi ông ra trận, Bác Hồ có dặn: trận này rất quan trọng, chắc thắng thì đánh, không chắc thắng thì không đánh. Sáng 26 tháng 1, ông họp mọi người lại, và hỏi: có ai dám bảo đảm thắng một trăm phần trăm không?
+Không ai dám. Ông nói: hoãn cuộc tấn công. Kéo pháo ra.
+@ mountain night : viet 20 pull L c=green hat=vhat ; viet 34 pull L c=green hat=vhat ; %phao 62 y60 s2.0 ; "Kéo pháo RA?!" 50 y12 s1.2 c=red +1
+Vừa kéo hai tấn sắt lên núi suốt bảy đêm, giờ lại phải kéo nó xuống. Nhiều người đã khóc. Mà kéo ra còn nguy hiểm hơn cả kéo vào.
+Sau này, đại tướng nói rằng đó là quyết định khó khăn nhất trong cuộc đời cầm quân của mình.Nhiều nhà sử học tin rằng, chính nó đã làm nên chiến thắng.
+@ mountain night raining : %phao 56 y56 s2.0 r14 ; viet 34 push scared c=green hat=vhat ; line 72 50 92 36 s3 c=brown ; "Dây đứt!" 40 y12 s1.3 c=red +1
+Đêm mùng 1 tháng 2 năm 1954, giữa mưa và bom, một khẩu pháo hơn hai tấn đang được kéo ra trên dốc Chuối thì dây tời bị đứt. Khẩu pháo lao xuống vực. Anh Tô Vĩnh Diện đang cầm càng lái, thay vì nhảy ra, anh hét lên: thà hy sinh, quyết bảo vệ pháo.
+Anh bẻ càng cho pháo đâm vào vách núi, và lấy chính thân mình chèn vào bánh. Khẩu pháo dừng lại. Anh ba mươi tuổi.
+@ mountain dawn : viet 22 bow sad c=green hat=vhat ; viet 36 bow sad c=green hat=vhat ; %phao 66 y58 s2.0 ; "Khẩu pháo ấy vẫn còn" 50 y12 s1.0 +1
+Câu cuối cùng anh hỏi đồng đội là: pháo có việc gì không? Khẩu pháo ấy sau đó đã vào trận, và bắn rơi máy bay địch. Bây giờ nó nằm trong bảo tàng ở Hà Nội.
+Mỗi khi đi ngang qua, nhiều người cựu binh già dừng lại, đặt tay lên bánh xe của nó.
+@ mountain : viet 22 dig c=green hat=vhat ; viet 38 dig c=green hat=vhat ; %phao 66 y58 s1.4 ; circle 66 y56 s1.6 c=brown ; "Hầm pháo khoét vào núi" 50 y12 s0.9 +1
+Lần này, họ làm lại từ đầu, và làm cho chắc. Họ khoét núi thành hầm, giấu từng khẩu pháo vào trong, chỉ chừa cái nòng ló ra. Họ làm cả pháo giả bằng gỗ, đốt thuốc cho có khói, để máy bay Pháp ném bom vào đó.
+Hai tháng chuẩn bị. Ở dưới thung lũng, lính Pháp bắt đầu sốt ruột: sao họ mãi không tới?
+== 17 giờ 05 phút | epic
+@ mountain dusk shake : %phao 20 y56 s1.6 ; %phao 40 y56 s1.6 ; 💥 74 y60 s2.0 ; "13 / 3 / 1954" 50 y12 s1.2 c=red
+Chiều ngày 13 tháng 3 năm 1954, năm giờ năm phút. Cả thung lũng rung lên. Đại bác từ trên núi dội xuống như mưa. Từ những chỗ mà theo sách vở, là không thể có đại bác.
+Cứ điểm Him Lam, cứ điểm mạnh nhất vòng ngoài, thất thủ ngay trong đêm đầu tiên. Rồi đồi Độc Lập. Rồi Bản Kéo.
+@ bunker : general 34 sad c=khaki hat=police ; "Tôi hoàn toàn mất danh dự" 50 y12 s0.9 +1 ; 📻 66 y56 s1.0
+Pháo binh Pháp bắn trả. Họ không trúng một hầm pháo nào cả. Đại tá Piroth, người đã hứa sẽ không để đối phương bắn được viên thứ ba, đi quanh các hầm xin lỗi từng người.
+Đêm đó, ông rút chốt một quả lựu đạn, ôm vào ngực. Người ta giấu chuyện này suốt nhiều ngày, vì sợ binh lính hoang mang.
+@ field grey : ✈️ 40 y40 s1.8 r30 ; 🔥 40 y56 s1.2 ; 🪂 72 y32 s1.2 drop ; ❌ 24 y70 s1.2 ; "Sân bay đứt" 34 y12 s1.0 +1 ; "Đồ tiếp tế rơi nhầm nhà" 60 y84 s0.8 +1
+Sân bay bị pháo khống chế. Không máy bay nào đáp xuống được nữa. Từ đó, đạn, gạo, thuốc men, rượu vang đều phải thả dù.
+Mà vòng vây thì ngày càng hẹp lại. Dù rơi lệch, và đồ tiếp tế rơi vào tay bộ đội Việt Nam. Có hôm bộ đội nhận được cả thùng thịt hộp, và cả bộ quân hàm thiếu tướng thả xuống cho ông De Castries vừa thăng chức.
+== Những cái tên không quên | sad
+@ bunker night : viet 40 run c=green hat=vhat ; 💥 70 y56 s1.2 ; 🧱 84 y56 s1.6 ; "Phan Đình Giót, 13 / 3" 46 y12 s1.0
+Ngay đêm đầu tiên ở Him Lam, đơn vị của anh Phan Đình Giót bị chặn lại trước một lô cốt. Hỏa lực từ lỗ châu mai bắn ra không ngớt. Anh đã bị thương nhiều lần.
+Anh gom hết sức còn lại, lao lên, và lấy thân mình lấp kín lỗ châu mai. Cả đơn vị ào lên từ sau lưng anh. Quê anh ở Hà Tĩnh, nhà nghèo, đi ở đợ từ nhỏ. Tên anh bây giờ là tên của rất nhiều con đường.
+@ hospital dim : nurse 28 stand ; soldier 50 lie sick c=khaki ; soldier 76 lie sick c=khaki ; "Người phụ nữ duy nhất" 50 y12 s0.9 +1
+Trong pháo đài, có một cô y tá Pháp tên là Geneviève de Galard. Chiếc máy bay cứu thương của cô bị hỏng, và cô kẹt lại. Cô ở dưới hầm, chăm những người lính bị thương, không ngày không đêm.
+Sau trận đánh, phía Việt Nam trả tự do cho cô. Bác sĩ của hai bên còn cùng nhau chữa cho thương binh Pháp. Giữa đống đổ nát ấy, vẫn có những người chỉ nhìn thấy vết thương, chứ không nhìn màu áo.
+== Những con hào biết bò | mystery
+@ field night : viet 20 dig c=green hat=vhat ; viet 34 dig c=green hat=vhat ; viet 48 dig c=green hat=vhat ; line 10 82 90 82 s8 c=brown ; "Mỗi đêm một gần hơn" 50 y12 s1.0 +1
+Bộ đội không xông lên giữa đồng trống nữa. Họ đào. Mỗi đêm, hàng nghìn cái xẻng nhỏ. Những con hào bò dần tới, vòng quanh từng cứ điểm, như những cánh tay từ từ siết lại. Tổng cộng mấy trăm cây số.
+Lính Pháp nằm trong hầm, ban đêm nghe tiếng cuốc xẻng xịch xịch, mỗi lúc một gần. Có người nói tiếng đó còn đáng sợ hơn cả tiếng đại bác.
+@ field raining : soldier 26 sad c=khaki ; soldier 44 sad c=khaki ; viet 68 sad c=green hat=vhat ; viet 82 sad c=green hat=vhat ; line 56 40 56 86 s4 c=brown ; "Bùn cho cả hai bên" 50 y12 s1.0
+Tháng 4, mưa ập xuống. Thung lũng biến thành một cái ao bùn. Hầm ngập tới đầu gối. Người bị thương nằm ngay trong nước. Đói, bệnh, và mệt, ở cả hai phía.
+Ở nhiều chỗ, hai bên chỉ cách nhau vài chục mét, nghe được cả tiếng ho của nhau trong đêm.
+@ field dusk : ⛰️ 56 y50 s2.4 ; "Đồi A1" 56 y14 s1.2 ; "38 ngày đêm" 56 y84 s1.0 c=red +1
+Có một ngọn đồi mà không ai quên được: đồi A1. Ai giữ được nó là nhìn thẳng xuống sở chỉ huy Pháp. Ngọn đồi không cao. Bạn đi bộ thong thả chừng năm phút là lên tới đỉnh.
+Hai bên giành nhau từng mét, suốt ba mươi mấy ngày đêm. Hơn hai nghìn bộ đội đã nằm lại ở đó.
+@ cave dim : viet 24 dig c=green hat=vhat ; viet 42 carry c=green hat=vhat hold=📦 ; count 0 960 70 20 "ký thuốc nổ" s1.0 +1 ; "Đường hầm vào lòng đồi" 50 y88 s0.9
+Trong đồi có một hầm ngầm rất kiên cố, đánh mãi không được. Vậy là công binh đào một đường hầm, dài gần năm chục mét, chui vào ngay bên dưới. Đào bằng tay, thiếu không khí, đèn cứ chập chờn tắt. Mười lăm đêm.
+Rồi họ khiêng vào gần một nghìn ký thuốc nổ. Phần lớn lấy ra từ những quả bom của Pháp không nổ.
+== Suýt có bom nguyên tử? | tense
+@ office : rich 24 phone ; general 46 stand c=khaki hat=police ; ✈️ 70 y36 s1.4 ; ❓ 86 y50 s1.0 ; "Chiến dịch Kền Kền" 50 y12 s1.0 +1
+Khi vòng vây siết lại, chính phủ Pháp bay sang Mỹ cầu cứu. Trên bàn của các tướng Mỹ có một kế hoạch mang tên Kền Kền: cho mấy chục máy bay ném bom hạng nặng tới san phẳng những ngọn núi quanh thung lũng.
+Có người còn nhắc tới cả bom nguyên tử. Nhưng tổng thống Eisenhower không muốn làm một mình, nước Anh thì lắc đầu. Kế hoạch nằm lại trong ngăn kéo. Pháo đài Điện Biên Phủ chỉ còn lại một mình.
+== 7 tháng 5 | epic
+@ field night shake flash : 💥 54 y44 s3.2 ; "20 giờ 30, ngày 6 / 5" 50 y88 s1.0
+Tám giờ rưỡi tối mùng 6 tháng 5. Một tiếng nổ trầm, nặng nề, như từ trong ruột trái đất. Cả một góc đồi A1 bị nhấc lên. Đó là hiệu lệnh cho đợt tấn công cuối cùng.
+Tới gần sáng, đồi A1 không còn tiếng súng. Hố bộc phá ấy, tới giờ vẫn còn đó, sâu và im lặng.
+@ field : viet 26 run c=green hat=vhat ; viet 42 run c=green hat=vhat ; 🚩 66 y40 s2.0 ; "17 giờ 30, ngày 7 / 5 / 1954" 50 y12 s1.0
+Chiều mùng 7 tháng 5. Bộ đội vượt qua cầu Mường Thanh, chạy thẳng tới hầm chỉ huy. Tướng De Castries và cả bộ tham mưu đi ra. Ông mặc quân phục chỉnh tề, đội mũ đỏ.
+Năm giờ ba mươi phút, lá cờ quyết chiến quyết thắng tung bay trên nóc hầm. Rồi cả thung lũng bỗng im phăng phắc. Sau năm mươi sáu ngày đêm, lần đầu tiên không còn một tiếng súng nào.
+@ hall : viet 26 stand happy c=black hat=none ; rich 50 sad ; rich 64 sad c=blue ; "Geneva, 8 / 5 / 1954" 50 y12 s1.0
+Sáng hôm sau, ở tận Geneva, hội nghị bàn về Đông Dương khai mạc. Các nhà ngoại giao Pháp bước vào phòng họp, mặc đồ đen.
+Gần một trăm năm đô hộ của Pháp ở Đông Dương kết thúc. Tin tức bay đi khắp châu Phi, châu Á. Ở nhiều nước thuộc địa, người ta thì thầm với nhau: nếu họ làm được, thì mình cũng làm được.
+== Phía sau chiến thắng | sad
+@ grave dusk : 🪦 24 y62 s0.9 ; 🪦 38 y62 s0.9 ; 🪦 52 y62 s0.9 ; 🪦 66 y62 s0.9 ; 🪦 80 y62 s0.9 ; "Phần lớn không có tên" 50 y14 s1.0 +1
+Ở nghĩa trang dưới chân đồi A1 có hàng trăm ngôi mộ. Hầu hết chỉ ghi: liệt sĩ chưa biết tên. Nhiều người trong số họ mười tám, đôi mươi. Họ tới đây bằng đôi chân, qua bao nhiêu con đèo.
+Phía Pháp cũng có những người mẹ đứng chờ ở bến cảng. Trong hơn một vạn tù binh, vì bệnh tật và kiệt sức, nhiều người đã không bao giờ trở về.
+@ village : woman 26 sit sad c=brown ; ✉️ 46 y56 s1.0 ; 🚲 70 y58 s1.4 ; "Chiếc xe đạp thì về" 50 y12 s1.0 +1
+Còn những chiếc xe đạp, sau chiến dịch, lại theo chủ về làng. Người ta tháo khúc tre ra, và dùng nó để chở lúa, chở vợ đi chợ, chở con đi học.
+Có những chiếc thì về một mình. Người ta dựng nó vào góc nhà, lau sạch bụi mỗi năm một lần, và không ai nỡ bán.
+@ field clear : elder 26 stand c=green hat=vhat ; kid 42 stand happy c=red ; 🌾 58 y62 s1.2 ; 🌾 70 y62 s1.2 ; 🌾 82 y62 s1.2 ; "Cánh đồng Mường Thanh hôm nay" 50 y12 s0.9
+Bây giờ, thung lũng ấy là một cánh đồng lúa đẹp nhất vùng Tây Bắc. Gạo Mường Thanh thơm nổi tiếng. Trên ngọn đồi A1, học sinh ngồi ăn bánh mì, chụp hình bên hố bộc phá.
+Đại tướng Giáp thì sống tới một trăm lẻ hai tuổi. Khi có người hỏi ông: ai là vị tướng giỏi nhất của Việt Nam? Ông trả lời: vị tướng giỏi nhất là nhân dân.
+@ mountain dawn : you 24 push ; 🚲 44 y60 s1.4 ; "Chắc thắng mới đánh" 50 y12 s1.1 +1
+Ai cũng nhớ ngày kéo pháo vào. Nhưng có lẽ bài học lớn nhất lại nằm ở cái đêm kéo pháo ra.
+Biết dừng lại, làm lại từ đầu, khi mọi thứ đã sẵn sàng và ai cũng đang giục bạn tiến lên. Điều đó cần nhiều can đảm hơn là lao về phía trước. Còn sau đó, thì cứ từng gang tay một. Hò dô ta nào.

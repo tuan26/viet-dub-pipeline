@@ -1,0 +1,179 @@
+title: 15 phút: người đàn ông không bấm nút, và thế giới còn nguyên
+about: Đêm 26 tháng 9 năm 1983, màn hình báo năm tên lửa hạt nhân đang bay tới. Một người phải quyết định.
+source: Hội Vật lý Mỹ (APS): Averting a potential nuclear war | https://www.aps.org/apsnews/2026/09/1983-averting-potential-nuclear-war
+source: RFE/RL: Soviet colonel averted nuclear war | https://www.rferl.org/a/soviet-colonel-averted-nuclear-war/25118749.html
+source: Al Jazeera: Russian officer who prevented nuclear disaster in 1983 | https://www.aljazeera.com/amp/news/2017/9/28/russian-officer-who-prevented-nuclear-disaster-in-1983
+source: GlobalSecurity: False alarm 1983 | https://www.globalsecurity.org/wmd/world/russia/c3i-false-alarm-1983.htm
+tags: Stanislav Petrov, chiến tranh lạnh, hạt nhân, 1983, lịch sử, chuyện có thật
+short: 3-7 | Màn hình đỏ: / PHÓNG | Màn hình báo tên lửa đang bay tới. Bạn có 15 phút.
+short: 47-52 | Ai lại mở màn / bằng 5 quả? | Một câu hỏi đơn giản đã ngăn chiến tranh hạt nhân
+short: 61-66 | Thủ phạm là... / ánh nắng | Thứ suýt gây ra thế chiến là vài đám mây phản chiếu mặt trời
+== Nút đỏ | mystery
+@ bunker : officer 40 sit ; 🖥️ 62 y50 s1.4 ; ☕ 78 y62 s0.6 ; "00:15" 12 y14
+Đêm 26 tháng 9 năm 1983. Bạn ngồi trong một căn hầm bí mật ở phía nam Moskva, nhìn vào một màn hình suốt cả đêm.
+Công việc của bạn rất đơn giản, và cũng rất chán: chờ một chuyện không ai muốn xảy ra.
+@ red shake flash : 🖥️ 50 y48 s3.0 ; "PHÓNG" 50 y44 s1.6 c=red +1
+Rồi còi hú lên. Cả căn phòng ngập trong ánh đèn đỏ.
+Trên màn hình chỉ có một từ, chữ to, sáng rực: PHÓNG.
+@ map : 🚀 22 y40 s1.0 to70 ; arrow 24 30 74 30 c=red ; "Mỹ" 18 y62 ; "Liên Xô" 80 y62
+Máy tính nói rằng nước Mỹ vừa bắn một tên lửa hạt nhân, và nó đang bay về phía đất nước bạn.
+Nếu thật, nó sẽ tới nơi trong khoảng nửa tiếng. Các sếp của bạn cần gần hết số thời gian đó để kịp bắn trả.
+@ bunker : officer 36 shock ; ☎️ 62 y50 s1.6 beat ; "15 phút" 80 y25 s1.4 +1
+Nghĩa là bạn chỉ có chừng mười lăm phút để nhấc điện thoại lên, và nói một trong hai câu: báo động thật, hoặc báo động giả.
+Không có lựa chọn thứ ba. Và nếu bạn chọn sai, có thể sẽ không còn ai để trách bạn cả.
+== Năm nguy hiểm nhất | tense
+@ map : 🚀 20 y45 s0.9 x4 ; 🚀 78 y45 s0.9 x4 ; line 50 20 50 80 s5 c=red
+Để hiểu vì sao đêm đó đáng sợ đến vậy, bạn cần biết thế giới năm 1983 trông như thế nào.
+Mỹ và Liên Xô chĩa vào nhau hàng chục nghìn đầu đạn hạt nhân. Không ai dám bắn trước, vì ai bắn trước thì cũng chết theo. Người ta gọi đó là hòa bình.
+@ stage : man 30 point angry c=navy ; "Đế chế tà ác" 62 y30 s1.2 ; 🎤 40 y50 s0.7
+Tháng 3 năm đó, tổng thống Mỹ Reagan gọi Liên Xô là một đế chế tà ác. Ông cũng tuyên bố sẽ làm lá chắn tên lửa trong vũ trụ.
+Ở Moskva, người ta không coi đó là phòng thủ. Họ nghĩ: kẻ nào mặc áo giáp thường là kẻ sắp ra đòn.
+@ sea night : ✈️ 60 y30 s1.8 to40 float ; 💥 40 y34 s1.4 beat +1
+Rồi ngày 1 tháng 9, chỉ hơn ba tuần trước đêm của bạn, một chuyện khủng khiếp xảy ra. Một máy bay chở khách Hàn Quốc bay lạc vào vùng trời Liên Xô.
+Tiêm kích Liên Xô tưởng đó là máy bay do thám, và bắn hạ nó. Hai trăm sáu mươi chín người trên máy bay không ai sống sót.
+@ office night : oldman 40 sick lie ; doctor 66 ; 📄 82 y40 s1.0
+Người đứng đầu Liên Xô lúc đó, ông Andropov, đang ốm rất nặng, và tin chắc rằng người Mỹ chuẩn bị đánh úp.
+Ông đã ra lệnh cho điệp viên khắp thế giới tìm dấu hiệu. Họ đếm cả số cửa sổ sáng đèn ban đêm ở các bộ quốc phòng.
+@ yellow : 🛢️ 22 y55 s1.4 ; 🔥 22 y32 s0.6 float ; "Chỉ cần một que diêm" 66 y42 s1.0 +1
+Nói cách khác, cả thế giới đang đứng cạnh một thùng thuốc súng. Mọi người đều nín thở.
+Và đúng lúc đó, một cái máy tính bật que diêm lên.
+== Bạn chỉ có mười lăm phút, vì sao? | tense
+@ map : 🚀 18 y48 s1.0 to80 ; count 0 30 50 18 "phút bay"
+Hãy tính thử thời gian cùng nhau. Một tên lửa bắn từ giữa nước Mỹ mất khoảng ba mươi phút để bay nửa vòng trái đất. Nghe cũng tạm đủ để uống xong một ly trà.
+Nhưng ba mươi phút đó phải chia cho rất nhiều người. Phải có người phát hiện, người kiểm tra, người báo cáo, và người ra lệnh.
+@ paper : "Phát hiện" 20 y25 ; "Kiểm tra" 40 y40 ; "Báo cáo" 60 y55 +1 ; "Bắn trả" 80 y70 c=red +1 ; line 14 84 90 84 s4
+Tên lửa của bạn cũng cần thời gian để rời bệ. Nếu chậm một chút, chúng sẽ bị phá hủy ngay dưới đất, khi còn chưa kịp bay lên.
+Vì vậy cả hai bên đều chọn một cách rất đáng sợ: hễ thấy cảnh báo thì bắn trả luôn, không cần chờ quả đầu tiên nổ. Mọi thứ phụ thuộc vào việc cảnh báo có đúng hay không.
+@ castle night : oldman 30 sleep ; 💼 60 y55 s1.4 ; ☎️ 80 y55 s1.0 beat
+Và người ở cuối chuỗi ấy, người có quyền gật đầu, thì đang ngủ. Ông sẽ bị dựng dậy giữa đêm, và có vài phút để quyết định số phận của mấy tỷ người.
+Trong tình huống đó, hầu như ai cũng sẽ tin vào điều mà người trực báo lên. Nên quyết định thật sự nằm ở người đầu tiên nhấc máy.
+== Người đáng lẽ không có mặt | calm
+@ bedroom : officer 40 stand sleepy ; 📅 65 y40 s1.2 ; ❌ 65 y40 s0.9 +1
+Người ngồi trước màn hình tên là Stanislav Petrov. Trung tá, 44 tuổi. Đêm đó vốn không phải ca trực của ông.
+Người trực chính bị ốm. Petrov được gọi vào thay, và ông vào.
+@ office : officer 30 write think ; 💻 52 y55 s1.4 ; 📚 74 y55 s1.4
+Chi tiết ấy hóa ra quan trọng. Hầu hết sĩ quan trực là lính nhà binh thuần túy. Họ được dạy một điều: thấy tín hiệu thì báo cáo, không hỏi.
+Petrov thì khác. Ông là kỹ sư. Chính ông đã góp phần viết tài liệu hướng dẫn vận hành hệ thống này.
+@ space stars : 🛰️ 30 y35 s1.4 float ; 🛰️ 55 y25 s1.2 float ; 🛰️ 78 y38 s1.4 float ; arrow 32 46 44 78 c=red
+Hệ thống có tên là Oko, tiếng Nga nghĩa là con mắt. Đó là một nhóm vệ tinh bay rất cao, nhìn chằm chằm xuống những bãi phóng tên lửa của Mỹ.
+Tên lửa phóng lên sẽ phụt ra lửa. Vệ tinh nhìn thấy lửa, gửi tín hiệu về hầm. Rất thông minh, trên giấy tờ.
+@ bunker : officer 24 point ; 🖥️ 48 y48 s1.2 ; 🐛 70 y48 s1.2 bob +1
+Nhưng Petrov biết một bí mật mà ông sếp nào cũng biết và không ai muốn nói to: hệ thống này còn mới, và được đưa vào dùng vội vàng.
+Nó vẫn còn lỗi. Ông biết rõ, vì chính ông từng ngồi sửa những lỗi đó.
+== Phút thứ nhất | epic
+@ bunker red shake : man 20 up shock c=khaki ; man 36 up shock c=khaki ; officer 60 point angry ; "Ngồi xuống!" 60 y20 +1
+Trở lại căn hầm. Còi vẫn hú. Dưới sàn, vài chục người bật dậy khỏi ghế, quay cả lên nhìn ông.
+Petrov hét lớn, bắt mọi người ngồi xuống và làm việc của mình. Về sau, ông thú nhận lúc đó chân ông như nhũn ra.
+@ paper : ✅ 14 y35 s0.7 ; ✅ 14 y55 s0.7 ; "Vệ tinh: bình thường" 60 y35 ; "Máy tính: bình thường" 60 y55 ; "Độ tin cậy: CAO NHẤT" 55 y78 s1.0 c=red +1
+Ông ra lệnh kiểm tra hệ thống. Từng tầng một báo về: bình thường. Không có gì trục trặc cả.
+Trên màn hình, máy ghi thêm một dòng: độ tin cậy của thông tin, cao nhất.
+@ bunker : officer 34 phone ; 🖥️ 66 y48 s1.4 ; "Báo động giả" 34 y20 +1
+Petrov cầm điện thoại lên, một tay giữ ống nghe, một tay cầm bộ đàm nội bộ.
+Theo lời ông kể, ông nói với cấp trên rằng đây là báo động giả. Nghe rất bình tĩnh. Nhưng thật ra ông không hề biết chắc.
+@ red shake flash : 🚀 14 y50 s1.0 rise ; 🚀 32 y50 s1.0 rise +1 ; 🚀 50 y50 s1.0 rise +1 ; 🚀 68 y50 s1.0 rise +1 ; 🚀 86 y50 s1.0 rise +1
+Và ngay khi ông còn đang nói, còi lại rú lên lần nữa. Quả thứ hai.
+Rồi quả thứ ba. Thứ tư. Thứ năm. Trên màn hình, chữ phóng đổi thành: tấn công bằng tên lửa.
+== Nếu bạn ngồi ở đó | tense
+@ dark : you 50 sit scared ; ⏰ 78 y35 s1.2 shake ; "14 phút" 22 y30 s1.3
+Giờ hãy đổi chỗ. Bạn ngồi vào ghế của Petrov. Bên tai là tiếng còi. Trước mặt là năm quả tên lửa.
+Mỗi quả có thể xóa sổ một thành phố. Gia đình bạn đang ngủ trong một trong những thành phố đó.
+@ paper : "Báo THẬT" 27 y20 s1.2 c=red ; "Báo GIẢ" 73 y20 s1.2 c=blue ; line 50 12 50 88 s4 ; 🚀 27 y52 s1.4 ; 🙏 73 y52 s1.4 +1
+Nếu bạn báo thật, tin sẽ chạy lên bộ chỉ huy, rồi tới chiếc va li hạt nhân của ông già đang ốm và đang tin chắc rằng Mỹ sắp đánh.
+Còn nếu bạn báo giả, mà tên lửa là thật, thì bạn vừa trói tay đất nước mình lại, và ngồi chờ nó bị thiêu rụi.
+@ bunker : officer 30 think ; general 70 angry point L c=khaki hat=none ; 📕 50 y40 s1.0
+Quy định thì viết rất rõ: máy báo sao, báo lên y như vậy. Không ai cho phép bạn suy nghĩ cả.
+Nếu bạn chỉ làm đúng quy định, không ai có thể trách bạn. Đó chính là cái bẫy.
+@ grey : bars "Năm=5,Kho của Mỹ=1000"
+Nhưng có một điều cứ gợn lên trong đầu Petrov. Năm quả? Chỉ năm thôi sao?
+Người Mỹ có hơn một nghìn quả tên lửa trên mặt đất. Nếu muốn đánh phủ đầu, họ phải bắn tất cả cùng một lúc, để đối phương không còn gì mà bắn trả.
+@ tavern : man 26 fight angry c=blue ; man 60 fight smug c=brown ; 💧 44 y40 s0.6
+Mở màn chiến tranh hạt nhân bằng năm quả thì giống như xông vào đánh một võ sĩ khổng lồ, bằng cách búng vào tai anh ta một cái.
+Về sau ông nói: không ai bắt đầu một cuộc chiến chỉ với năm tên lửa cả.
+@ bunker : officer 40 think ; 📡 66 y45 s1.6 ; "Radar: ..." 66 y75 +1
+Điều gợn thứ hai: ngoài vệ tinh, còn có những trạm radar mặt đất. Tên lửa bay qua chân trời thì radar phải nhìn thấy.
+Ông hỏi. Radar trả lời: không thấy gì hết. Nhưng cũng có thể là vì chưa tới lúc thấy.
+== Mười lăm phút dài nhất | tense
+@ dark : ☎️ 30 y50 s1.6 ; officer 55 phone scared ; "50 / 50" 82 y35 s1.6 +1
+Thế là ông giữ nguyên lời mình. Báo động giả. Ông nói câu đó qua điện thoại, trong lúc còi vẫn hú sau lưng.
+Nhiều năm sau, có người hỏi lúc đó ông tin chắc bao nhiêu phần. Ông trả lời: năm mươi, năm mươi.
+@ bunker : officer 50 stand scared ; ⏱️ 72 y35 s1.4 ; count 15 0 25 22 "phút"
+Rồi không còn gì để làm nữa, ngoài chờ. Nếu ông sai, thì khoảng mười lăm phút sau, những vụ nổ đầu tiên sẽ xảy ra.
+Người trong phòng không ai nói gì. Chỉ có tiếng máy chạy, và những con số nhích từng chút một.
+@ bunker : officer 50 stand ; "..." 50 y20 s2.0
+Mười phút. Năm phút. Một phút.
+Radar vẫn im lặng. Không có gì xuất hiện ở đường chân trời.
+@ field dawn : 🐓 30 y60 s1.2 ; 🏠 62 y58 s1.4 ; ☀️ 80 y25 s1.0 rise ; woman 46 happy
+Không có gì xảy ra cả. Chỉ có mặt trời mọc, gà gáy, và hàng tỷ người thức dậy đi làm.
+Bố mẹ bạn, hoặc ông bà bạn, cũng thức dậy sáng hôm đó. Họ không biết mình vừa may mắn đến mức nào.
+== Vậy cái gì đã bay lên? | mystery
+@ lab : scientist 30 think ; 🛰️ 58 y40 s1.4 ; ❓ 78 y40 s1.2
+Vậy vệ tinh đã nhìn thấy cái gì? Người ta điều tra suốt nhiều tháng trời. Không có tên lửa nào. Cũng không phải do hacker hay gián điệp.
+Thủ phạm là thứ hiền lành nhất trên đời: ánh nắng.
+@ space stars : ☀️ 12 y30 s1.8 ; 🌍 60 y75 s2.6 ; 🛰️ 86 y22 s1.2 ; line 22 34 54 52 s4 c=gold ; arrow 54 52 80 28 c=gold +1
+Đêm đó là gần ngày thu phân. Mặt trời, trái đất và vệ tinh rơi vào một vị trí thẳng hàng hiếm hoi.
+Nắng chiếu lên đỉnh những đám mây rất cao trên bầu trời nước Mỹ, rồi hắt ngược thẳng vào mắt vệ tinh.
+@ blue : ☁️ 35 y45 s2.0 ; ✨ 35 y30 s1.0 beat ; "=" 58 y45 s1.6 ; 🚀 74 y45 s1.6 ; "?" 88 y45 s1.6
+Vệ tinh thấy một chớp sáng chói ở đúng khu vực có bãi phóng tên lửa. Với nó, chớp sáng nghĩa là lửa phụt ra từ tên lửa.
+Năm chỗ mây lóe sáng, thành năm quả tên lửa. Suýt nữa thì loài người bị xóa sổ, vì trời đẹp.
+@ office : scientist 24 write ; 💻 44 y55 s1.2 ; 🛰️ 70 y35 s1.2 ; 🛰️ 86 y45 s1.2 +1
+Sau vụ đó, họ viết lại phần mềm, và bổ sung vệ tinh ở một quỹ đạo khác để kiểm tra chéo.
+Một nguyên tắc cũ mà lần nào người ta cũng học lại bằng cách đau đớn: đừng bao giờ tin vào chỉ một con mắt.
+== Phần thưởng của người hùng | sad
+@ office : officer 32 stand sad ; general 66 angry point L c=khaki hat=none ; 📓 50 y45 s1.0
+Bạn đoán xem Petrov được thưởng gì? Lúc đầu, cấp trên khen ông. Rồi họ mời ông lên phòng, và hỏi một câu.
+Vì sao trong suốt vụ việc, ông không ghi chép gì vào sổ trực?
+@ bunker : officer 50 phone angry ; 📱 26 y40 s0.9 ; "Tôi chỉ có hai tay!" 50 y16 s1.1 +1
+Ông trả lời: vì một tay tôi cầm điện thoại, một tay cầm bộ đàm, mà tôi thì không có tay thứ ba.
+Câu trả lời không làm ai cười. Ông bị khiển trách, vì cuốn sổ.
+@ grey : general 24 think c=khaki hat=none ; "Thưởng ông ấy" 60 y30 ; arrow 60 40 60 54 ; "Phạt người làm ra máy" 60 y66 s0.9 +1
+Thật ra lý do sâu hơn thì ai cũng hiểu. Nếu thưởng cho Petrov, phải thừa nhận hệ thống bị lỗi.
+Mà nếu hệ thống bị lỗi, thì những người rất to, đã ký duyệt nó, sẽ phải chịu trách nhiệm. Thế là im lặng tiện cho tất cả.
+@ room : oldman 34 sit sad ; woman 60 lie sick ; 🥔 80 y60 s0.8
+Ít lâu sau, Petrov rời quân đội. Vợ ông mắc bệnh nặng, và ông ở nhà chăm bà cho tới khi bà mất.
+Người từng giữ cả thế giới trong tay sống bằng đồng lương hưu ít ỏi, trong một căn hộ nhỏ ở ngoại ô, có lúc phải tự trồng khoai tây để ăn.
+@ room : woman 30 stand ; oldman 62 shrug ; "Ông đã làm gì?" 30 y16 +1
+Ông cũng không kể với ai. Chuyện đó là bí mật quân sự. Ngay cả vợ ông cũng chỉ biết sơ sơ.
+Theo lời ông kể lại, bà từng hỏi: vậy đêm đó anh đã làm gì? Ông đáp: anh chẳng làm gì cả.
+== Thế giới biết tên ông | happy
+@ office : reporter 30 write shock ; 📰 58 y45 s1.6 ; "1998" 82 y25 s1.2
+Mãi tới những năm chín mươi, khi Liên Xô không còn nữa, vị tướng chỉ huy cũ mới viết hồi ký, và nhắc tới tên ông.
+Báo chí tìm tới căn hộ nhỏ ấy. Một ông già mặc áo len cũ ra mở cửa, hơi ngạc nhiên vì có người muốn nghe chuyện.
+@ stage : oldman 50 happy hold=🏆 ; 👏 25 y50 s1.0 beat ; 👏 75 y50 s1.0 beat ; "New York, 2006" 50 y14
+Năm 2006, ông được mời sang New York nhận một giải thưởng, ngay tại tòa nhà của Liên Hợp Quốc.
+Ông đứng trên bục, có vẻ hơi ngượng. Ông vẫn nói đúng một câu như mọi khi: đó là công việc của tôi. Tôi chỉ là người có mặt đúng lúc.
+@ field dusk : 🪦 50 y62 s1.4 ; 🌹 62 y75 s0.7 ; "19 tháng 5, 2017" 50 y20 s1.0
+Ông mất tháng 5 năm 2017, lặng lẽ y như lúc sống. Tới bốn tháng sau báo chí mới biết.
+Một người quen ở Đức gọi điện chúc mừng sinh nhật ông, và con trai ông trả lời rằng bố đã đi rồi.
+== Nếu hôm đó ông Petrov nói khác đi | mystery
+@ city red ash : 💥 30 y40 s1.8 ; 💥 66 y34 s2.2 +1
+Ta thử hình dung nhánh kia của câu chuyện. Petrov báo thật. Mười phút sau, tên lửa Liên Xô rời bệ. Lần này là tên lửa thật.
+Người Mỹ nhìn thấy, và họ cũng bắn trả. Trong vòng một giờ, hầu hết các thành phố lớn ở Bắc bán cầu biến mất.
+@ snow grey ash : 🌽 30 y60 s1.0 ; ❌ 30 y60 s1.0 +1 ; you 60 shiver cold
+Và đó mới chỉ là phần mở đầu. Khói từ những thành phố cháy bay lên cao, che mất mặt trời. Các nhà khoa học gọi đó là mùa đông hạt nhân.
+Mùa màng thất bát khắp nơi, cả ở những nước chẳng liên quan gì. Một nghiên cứu năm 2022 ước tính nạn đói sau đó có thể giết hơn năm tỷ người.
+@ dark : count 0 5 50 40 "tỷ người" ; "vì một đám mây" 50 y70 s1.2 +1
+Tất nhiên, có nhà sử học cho rằng mọi chuyện chưa chắc đi tới mức đó. Phía trên Petrov vẫn còn những người khác, và có thể một ai đó khác sẽ hoài nghi.
+Có thể. Nhưng hôm đó, không ai phải kiểm chứng điều ấy, và chúng ta nên biết ơn vì mình không biết câu trả lời.
+== Đó không phải lần duy nhất | tense
+@ sea night : %submarine 50 y55 s2.4 float ; "1962" 14 y14 s1.2
+Điều đáng sợ là câu chuyện này không hề có một không hai. Năm 1962, một tàu ngầm Liên Xô bị hải quân Mỹ ép dưới biển gần Cuba.
+Thuyền trưởng tưởng chiến tranh đã nổ ra, và muốn bắn ngư lôi hạt nhân. Một sĩ quan tên Vasili Arkhipov đã nói không.
+@ bunker : officer 26 shock c=blue ; 🖥️ 50 y45 s1.4 ; 📼 74 y48 s1.4 +1 ; "1979" 14 y14 s1.2
+Năm 1979, tới lượt người Mỹ. Máy tính của họ báo hàng loạt tên lửa Liên Xô đang bay sang.
+Hóa ra ai đó đã lắp nhầm một cuốn băng dùng để tập trận vào máy thật.
+@ sea night stars : 🚀 50 y50 s2.0 rise ; "Na Uy 1995" 18 y16 ; "Để nghiên cứu cực quang" 50 y86 s0.9 +1
+Rồi năm 1995, một tên lửa khoa học của Na Uy bay lên, và radar Nga tưởng là tên lửa bắn từ tàu ngầm. Chiếc va li hạt nhân được mở ra trước mặt tổng thống.
+Đó chỉ là tên lửa nghiên cứu cực quang. Na Uy có báo trước, nhưng thư báo thì đi lạc đâu đó giữa các văn phòng.
+@ paper : 🙋 25 y48 s1.4 ; 🙋‍♂️ 50 y48 s1.4 +1 ; 🙋‍♀️ 75 y48 s1.4 +1 ; "Khoan đã." 50 y82 s1.4 +1
+Lần nào cũng vậy, thứ cứu chúng ta không phải là máy móc.
+Lần nào cũng là một con người, mệt mỏi, sợ hãi, nhưng dám nói một câu rất ngắn: khoan đã.
+== Bài học của Petrov | calm
+@ city : you 26 think ; 🤖 55 y45 s1.6 ; 📱 78 y45 s1.2
+Ngày nay, máy móc quanh ta thông minh hơn cái máy trong căn hầm đó hàng triệu lần. Nó bảo ta rẽ đường nào, tin ai, sợ cái gì.
+Và nó cũng nói bằng giọng y hệt: độ tin cậy, cao nhất.
+@ yellow : officer 18 think ; "Có hợp lý không?" 62 y40 s1.3 +1
+Petrov không giỏi hơn máy tính. Ông cũng không nhìn thấy gì mà nó không thấy.
+Ông chỉ làm được một việc mà nó không biết làm. Ông tự hỏi: chuyện này có hợp lý không?
+@ space stars : 🌍 50 y50 s2.8 float ; officer 14 happy
+Đêm đó, một người đàn ông đã không làm gì cả. Và nhờ vậy, tất cả những gì bạn từng yêu quý vẫn còn ở đây.
+Nên nếu một ngày nào đó mọi thứ hú còi inh ỏi, và ai cũng giục bạn quyết định ngay... hãy nhớ tới Petrov. Hít một hơi. Rồi hỏi lại lần nữa.

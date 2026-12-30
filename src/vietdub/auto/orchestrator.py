@@ -32,7 +32,7 @@ from ..engines import translate
 from ..rights import CREATED, check_rights, rights_of
 from . import qc as qc_module
 from . import sources as sources_module
-from . import clips, creating, describe, options, planned, publishing, versions
+from . import clips, creating, describe, narration, options, planned, publishing, versions
 from .config import Config, Source, source_from_row, source_to_row
 from .store import BACK, Store
 
@@ -141,6 +141,8 @@ def dub(cfg: Config, store: Store, video: dict) -> dict:
         args.separate, args.speakers, args.force = False, None, False
     out_dir = cfg.library / "dubbed" / _item(video).slug()
     args.to = video["target"] or "vi"
+    if args.to == "vi":
+        args.voice = narration.of(cfg, store, video)
     if video["parent"]:
         main = store.get(video["parent"])
         out_dir = out_dir.with_name(f"{_item(main).slug()}.{args.to}")  # slugs are cut short, so name it after the main one

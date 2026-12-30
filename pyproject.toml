@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "vietdub"
-version = "0.6.1"
+version = "0.7.0"
 description = "Tự động lồng tiếng Việt cho video bằng công cụ mã nguồn mở"
 readme = "README.md"
 requires-python = ">=3.11"
@@ -12,15 +12,16 @@ license = { text = "MIT" }
 dependencies = []
 
 [project.optional-dependencies]
-asr = ["faster-whisper>=1.0"]
+asr = ["av<17", "faster-whisper>=1.0"]
 tts = ["edge-tts>=6.1"]
+voices = ["vieneu>=3.9,<4"]
 separate = ["demucs>=4.0"]
 ingest = ["yt-dlp"]
 speakers = ["sherpa-onnx", "numpy"]
 stick = ["opencv-python-headless>=4.8", "pillow>=10", "numpy"]
 auto = ["psycopg[binary]>=3.1"]
 web = ["starlette>=0.40", "uvicorn>=0.30", "jinja2>=3.1", "python-multipart>=0.0.9", "itsdangerous>=2.1"]
-all = ["vietdub[asr,tts,speakers,separate,ingest,stick,auto,web]"]
+all = ["vietdub[asr,tts,voices,speakers,separate,ingest,stick,auto,web]"]
 dev = ["pytest>=8", "httpx>=0.27"]
 
 [project.scripts]

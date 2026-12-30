@@ -1,0 +1,120 @@
+title: Người bẻ khóa cỗ máy bất khả phá của Hitler, rồi bị chính nước mình trừng phạt
+about: 159 tỉ tỉ cách cài đặt, đổi mỗi ngày. Alan Turing và những người ở Bletchley Park đã làm thế nào?
+source: Bletchley Park: Enigma | https://bletchleypark.org.uk/our-story/enigma/
+source: Britannica: Alan Turing | https://www.britannica.com/biography/Alan-Turing
+source: Imperial War Museums: How Alan Turing Cracked the Enigma Code | https://www.iwm.org.uk/history/how-alan-turing-cracked-the-enigma-code
+source: Wikipedia: Alan Turing | https://en.wikipedia.org/wiki/Alan_Turing
+tags: Alan Turing, Enigma, mật mã, Thế chiến 2, máy tính, Bletchley Park, chuyện có thật
+short: 1-4 | 159 tỉ tỉ cách / đổi mỗi nửa đêm | Cỗ máy mà Hitler tin là không ai phá nổi
+short: 23-26 | Lỗi nhỏ xíu / làm Hitler thua | Chữ A không bao giờ thành chữ A
+short: 55-59 | Cứu hàng triệu người / rồi bị kết tội | Bi kịch của Alan Turing
+== Cái máy đánh chữ kỳ lạ | mystery
+@ office night : officer 28 sit c=grey ; ⌨️ 50 y56 s1.4 ; 💡 72 y40 s1.0 ; "Bấm A, đèn G sáng" 50 y12 s1.0 +1
+Nó trông như một cái máy đánh chữ đặt trong hộp gỗ. Bạn bấm chữ A, một bóng đèn sáng lên ở chữ G. Bấm A lần nữa, lần này lại là chữ Q. Bấm lần thứ ba, chữ M.
+Tên nó là Enigma, nghĩa là điều bí ẩn. Quân Đức dùng hàng chục nghìn cái như vậy trong Thế chiến thứ hai, từ xe tăng cho tới tàu ngầm.
+@ paper : "159.000.000.000.000.000.000" 50 y34 s1.0 c=red ; "cách cài đặt" 50 y54 s1.0 ; "Đổi mới mỗi nửa đêm" 50 y76 s1.0 +1
+Muốn đọc được thư, bạn phải biết cái máy hôm nay được cài ra sao. Có một trăm năm mươi chín tỉ tỉ cách. Nếu bạn thử mỗi giây một cách, từ lúc vũ trụ ra đời, thì bây giờ vẫn chưa thử xong một phần trăm.
+Mà cứ đúng nửa đêm, họ lại đổi. Mọi công sức trong ngày đổ sông đổ biển. Các tướng Đức ngủ rất ngon.
+@ sea storm : %submarine 24 y72 s1.4 ; %titanic 66 y56 s1.2 r14 ; 💥 56 y60 s1.0 ; "Nước Anh sắp hết đồ ăn" 50 y12 s1.0 +1
+Còn nước Anh thì không ngủ được. Đó là một hòn đảo, và hơn một nửa đồ ăn phải chở tới bằng tàu biển. Tàu ngầm Đức đi săn thành từng bầy, đánh chìm tàu chở hàng nhanh hơn người ta kịp đóng tàu mới.
+Thủ tướng Churchill sau này viết rằng thứ duy nhất thật sự làm ông sợ trong cả cuộc chiến là những chiếc tàu ngầm đó. Mà chúng nhận lệnh bằng Enigma.
+== Những người đi trước | calm
+@ office : man 24 write c=brown ; man 42 think c=grey ; man 60 think c=navy ; "Ba Lan, 1932" 50 y12 s1.1 ; "Marian Rejewski" 50 y92 s0.8 +1
+Phim ảnh thường kể như thể chỉ có một thiên tài làm hết. Không phải. Người đầu tiên mở được cánh cửa này là ba nhà toán học trẻ ở Ba Lan. Năm 1932, Marian Rejewski, hai mươi bảy tuổi, chỉ dùng toán, đã suy ra được dây điện bên trong cái máy mà anh chưa từng nhìn thấy.
+Suốt mấy năm liền, người Ba Lan đọc thư của quân Đức như đọc báo.
+@ forest dusk : man 26 hold c=grey hold=📦 ; rich 56 shock ; rich 70 shock c=navy ; "Món quà 5 tuần trước chiến tranh" 50 y12 s0.8 +1
+Rồi người Đức làm cho máy phức tạp thêm mười lần, mà Ba Lan thì hết tiền. Tháng 7 năm 1939, chỉ năm tuần trước khi bị xâm lược, họ mời người Anh và người Pháp vào một khu rừng gần Warsaw.
+Họ mở tấm vải ra, và tặng cho mỗi bên một cái máy Enigma tự chế, cùng tất cả những gì họ biết. Không đòi lại gì cả.
+@ castle clear : woman 22 walk c=blue ; man 36 walk c=brown ; woman 50 walk c=red ; man 64 walk c=grey ; "Bletchley Park" 50 y12 s1.1
+Người Anh mua một tòa biệt thự ở vùng quê, tên là Bletchley Park. Rồi họ đi tìm người. Nhà toán học, dân chơi cờ vua, thầy dạy tiếng La Tinh, người hát nhạc cổ. Họ còn đăng một ô chữ lên báo, ai giải xong trong mười hai phút thì nhận được một lá thư lạ.
+Lúc đông nhất, có tới chín, mười nghìn người làm ở đó. Ba phần tư là phụ nữ.
+== Anh chàng đeo mặt nạ phòng độc | happy
+@ street : man 28 stand c=brown hat=beak ; 🚲 50 y60 s1.6 ; "Alan Turing, 27 tuổi" 50 y12 s1.0 ; 🌼 76 y62 s0.8 +1
+Trong số đó có một chàng trai hai mươi bảy tuổi, tên Alan Turing. Áo xộc xệch, nói cà lăm, không chịu nhìn vào mắt ai. Mùa phấn hoa, anh đạp xe đi làm, mặt đeo cái mặt nạ phòng độc cho khỏi hắt hơi.
+Cái xe đạp của anh hay tuột xích. Anh không đem đi sửa. Anh đếm số vòng, và cứ gần tới vòng nó sẽ tuột thì anh nhảy xuống chỉnh lại.
+@ office : man 26 stand c=brown ; ☕ 48 y56 s1.0 ; 🔗 62 y56 s1.0 ; "Xích cái ly vào lò sưởi" 50 y12 s1.0 +1
+Anh xích cái ly uống trà của mình vào ống sưởi vì sợ mất. Anh đổi hết tiền tiết kiệm ra hai thỏi bạc, đem chôn trong rừng phòng khi quân Đức tràn sang. Rồi anh quên mất chỗ chôn. Tới giờ vẫn chưa ai tìm thấy.
+Đồng nghiệp gọi anh là Giáo sư. Họ cười anh, nhưng cười kiểu thương, vì anh chưa bao giờ làm bộ tịch với ai, và luôn giải thích lại từ đầu cho người mới tới, dù là cô thư ký hay ông đại tá. Vì hễ anh mở miệng nói về bài toán, thì cả phòng im lặng.
+@ paper : man 26 think c=brown ; "Máy có thể nghĩ không?" 62 y30 s1.0 +1 ; ⚙️ 62 y56 s1.6
+Trước đó, năm hai mươi bốn tuổi, anh đã viết một bài báo về một cỗ máy tưởng tượng. Chỉ cần một cuộn băng giấy và vài quy tắc đơn giản, nó có thể tính được mọi thứ tính được.
+Hồi đó gần như không ai đọc. Bây giờ, cái điện thoại trong tay bạn, cái máy tính ở chỗ bạn làm, tất cả đều là con cháu của cỗ máy tưởng tượng ấy.
+== Người bạn tên Christopher | sad
+@ field clear : kid 28 stand c=brown hat=cap ; 🚲 46 y60 s1.4 ; "14 tuổi, đạp xe gần 100 km để đi học" 50 y12 s0.8 +1
+Ngày đầu tiên đi học nội trú, năm mười bốn tuổi, cả nước Anh đình công, không có xe lửa. Cậu bé Alan leo lên xe đạp, đạp gần một trăm cây số tới trường, ngủ một đêm ở quán trọ. Báo địa phương còn đăng tin.
+Thầy cô thì chê: học trò này viết như gà bới, mà lại mơ làm nhà khoa học, chỉ phí thời gian của nhà trường.
+@ field night stars : man 28 up happy c=brown ; man 42 up happy c=blue ; 🔭 62 y56 s1.4 ; "Christopher Morcom" 50 y88 s0.9
+Ở đó cậu gặp Christopher, người bạn đầu tiên thật sự hiểu mình. Hai đứa chuyền giấy nhau trong lớp, bàn về các vì sao, về toán. Alan muốn trở nên giỏi giang, chỉ để được ngồi cạnh bạn.
+Rồi Christopher mất vì bệnh lao, năm mười tám tuổi. Alan viết thư an ủi mẹ của bạn suốt nhiều năm. Và cậu bắt đầu hỏi: khi một người mất đi, thì những suy nghĩ của họ đi đâu? Có thể giữ một trí óc lại trong thứ gì khác không? Có người tin rằng cả ngành máy tính bắt đầu từ nỗi buồn đó.
+== Vết nứt | tense
+@ paper : "A" 26 y44 s2.4 ; arrow 36 46 60 46 c=red ; "A" 74 y44 s2.4 ; ❌ 74 y46 s1.4 +1 ; "Không bao giờ" 50 y12 s1.1 +1
+Cỗ máy bất khả phá có một lỗi nhỏ xíu. Vì cách đi dây bên trong, một chữ không bao giờ biến thành chính nó. Bấm A, có thể ra bất cứ chữ gì, trừ A. Người Đức còn khoe đó là ưu điểm.
+Nghe thì chẳng có gì. Nhưng với một nhà toán học, đó là một cánh cửa hé mở.
+@ office : woman 26 point c=blue ; "DỰ BÁO THỜI TIẾT" 60 y34 s1.0 ; "K X P Q R O A L..." 60 y52 s0.9 ; "Đoán trước nội dung" 50 y12 s0.9 +1
+Vì con người thì rất hay lặp lại. Có một trạm của Đức, cứ sáu giờ sáng, gửi đi bản dự báo thời tiết. Có một người lính ở sa mạc, ngày nào cũng báo: không có gì để báo cáo.
+Ta đoán được câu đó nằm đâu trong lá thư, vì chỗ nào có chữ trùng nhau thì chắc chắn là sai. Đẩy qua đẩy lại, cho tới khi không trùng chữ nào nữa. Kẻ thù tự tay đưa cho bạn chìa khóa.
+@ lab : man 22 point c=brown ; ⚙️ 48 y40 s1.2 spin ; ⚙️ 62 y40 s1.2 spin ; ⚙️ 76 y40 s1.2 spin ; ⚙️ 48 y62 s1.2 spin ; ⚙️ 62 y62 s1.2 spin ; ⚙️ 76 y62 s1.2 spin ; "Cỗ máy Bombe: 1 tấn" 50 y12 s1.0
+Rồi Turing thiết kế một cỗ máy để làm chuyện đó thật nhanh. Người ta gọi nó là Bombe. Nặng một tấn, cao hai mét, hàng trăm cái trống quay lách cách như cả nghìn cây kim đan áo.
+Nó không tìm câu đúng. Nó loại hết những câu sai. Còn lại vài cái, thì để cho con người. Đồng nghiệp của anh, Gordon Welchman, thêm vào một mẹo nhỏ làm nó nhanh hơn hẳn.
+@ lab night : woman 24 stand c=navy ; woman 40 stand c=navy ; ⚙️ 62 y48 s1.4 spin ; ⚙️ 78 y48 s1.4 spin ; "Ca đêm, 8 tiếng, tai ù đặc" 50 y12 s0.9 +1
+Chạy những cỗ máy ấy là hàng nghìn cô gái trẻ, nhiều cô chưa tới hai mươi. Đứng tám tiếng một ca, dầu máy bắn vào mặt, tiếng ồn làm chảy cả máu mũi.
+Họ được dặn: không được nói cho ai biết mình làm gì. Thật ra, chẳng ai giải thích cho họ biết họ đang làm gì. Có cô mãi ba chục năm sau, xem ti vi, mới vỡ ra.
+== Người phụ nữ trong căn lều số 8 | happy
+@ office : woman 28 write c=green ; man 50 stand happy c=brown ; "Joan Clarke" 34 y12 s1.0 ; "Lương bằng nửa đàn ông" 64 y28 s0.8 +1
+Trong nhóm của Turing có một nhà toán học tên Joan Clarke. Cô giỏi ngang bất kỳ ai ở đó. Nhưng quy định không có bậc lương nào cho phụ nữ làm mật mã. Để tăng lương cho cô, người ta phải ghi cô là nhà ngôn ngữ học.
+Trong tờ khai, cô viết: trình độ, nhà ngôn ngữ. Biết ngoại ngữ nào: không biết. Cô kể lại chuyện đó với vẻ rất thích thú.
+@ field clear : man 32 happy c=brown ; woman 48 happy c=green ; ♟️ 70 y58 s1.2 ; "Anh cầu hôn cô" 50 y12 s1.0 ; "và nói thật" 74 y28 s0.9 +1
+Hai người chơi cờ, đan len, nằm dài trên cỏ xem hoa cúc. Anh cầu hôn. Rồi hôm sau, anh nói thật: anh thích đàn ông. Cô suy nghĩ, và bảo là không sao.
+Mấy tháng sau, anh vẫn xin dừng lại, vì thấy như vậy là không công bằng cho cô. Họ làm bạn với nhau cho tới cuối đời anh.
+== Lá thư gửi thẳng cho thủ tướng | epic
+@ office : general 28 shrug c=khaki hat=police ; man 60 sad c=brown ; "Thiếu người, thiếu máy" 50 y12 s1.0
+Năm 1941, việc bị tắc. Thiếu người đánh máy, thiếu thợ. Cấp trên thì bận. Turing và ba người bạn làm một chuyện liều lĩnh: viết thư thẳng cho Churchill, vượt qua hết mọi ông sếp.
+Người mang thư phải đứng năn nỉ trước cửa số mười phố Downing.
+@ office : elder 28 point c=black hat=bowler ; ✉️ 52 y50 s1.2 ; "LÀM NGAY HÔM NAY" 60 y28 s1.2 c=red +1
+Churchill đọc xong, viết ngay lên một tờ giấy: hãy cho họ mọi thứ họ cần, ưu tiên cao nhất, và báo lại cho tôi là đã làm xong. Bên trên dán một cái nhãn đỏ: làm ngay hôm nay.
+Từ hôm đó, máy móc và người ùn ùn kéo tới. Cuối chiến tranh, có hơn hai trăm cỗ Bombe chạy ngày đêm.
+@ sea night : %submarine 40 y74 s1.6 ; sailor 24 swim ; 📕 66 y60 s1.0 ; "Cuốn sổ từ tàu ngầm chìm" 50 y12 s0.9 +1
+Nhưng Enigma của hải quân Đức khó hơn hẳn, và Turing nhận phần đó vì, anh nói, không ai làm, nên tôi được một mình một cõi. Năm 1942, họ bị mù suốt mười tháng liền.
+Tháng 10 năm đó, ba thủy thủ Anh bơi sang một chiếc tàu ngầm đang chìm ở gần Ai Cập. Hai người chui xuống, chuyền lên được mấy cuốn sổ mật mã. Rồi tàu chìm hẳn, mang theo họ. Người thứ ba, sống sót, mới mười sáu tuổi.
+== Bí mật nặng nhất | tense
+@ bunker : general 26 think c=khaki hat=police ; %titanic 64 y44 s1.2 ; ❓ 86 y34 s1.0 ; "Biết, mà không được cứu?" 50 y12 s1.0 +1
+Đọc được thư của kẻ thù rồi, thì tới một nỗi khổ khác. Nếu lần nào cũng né được, người Đức sẽ nghi, và đổi máy. Vậy nên trước khi đánh, họ phải bày ra một lý do.
+Cho một chiếc máy bay bay ngang, làm như tình cờ nhìn thấy đoàn tàu. Có khi, họ còn gửi lời khen cho một điệp viên không hề tồn tại. Và có những lúc, họ biết trước mà không cứu hết được.
+@ paper : bars "Nếu không có họ=8,Thật ra=6" ; "Cuộc chiến kéo dài mấy năm?" 50 y12 s0.9 +1
+Nhiều nhà sử học ước tính công việc ở Bletchley Park đã rút ngắn chiến tranh khoảng hai năm. Mỗi năm chiến tranh ở châu Âu lấy đi bảy triệu mạng người. Con số này không ai tính chính xác được, nhưng bạn hiểu ý rồi đó.
+Churchill gọi họ là những con ngỗng đẻ trứng vàng, mà không bao giờ kêu quàng quạc.
+@ castle dusk : 🔥 60 y62 s1.4 ; 📄 48 y44 s0.8 ; man 26 stand sad c=brown ; "Đốt hết, và quên đi" 50 y12 s1.0 +1
+Chiến tranh kết thúc. Người ta ra lệnh phá máy, đốt giấy tờ, và im lặng. Có hai vợ chồng, cả hai cùng từng làm ở đó, mà nhiều năm sau mới biết về nhau.
+Có người bị hàng xóm khinh: lúc cả nước đi đánh giặc thì anh trốn ở đâu? Họ không trả lời. Mãi tới năm 1974, bí mật mới được mở ra.
+== Những năm sau chiến tranh | calm
+@ field dawn : man 34 run c=white ; ⏱️ 66 y42 s1.4 ; "Marathon: 2 giờ 46 phút" 50 y12 s0.9 +1
+Sau chiến tranh, Turing chạy bộ. Chạy rất nhanh. Có khi anh chạy sáu chục cây số vào London để họp, và tới trước những người đi xe buýt. Anh suýt được chọn vào đội tuyển Olympic năm 1948.
+Có người hỏi sao anh phải hành hạ mình như vậy. Anh nói: công việc của tôi căng quá, cách duy nhất để quên nó đi là chạy cho thật mệt.
+@ lab : man 24 point c=brown ; 🖥️ 54 y50 s1.6 ; 💌 78 y42 s0.9 +1 ; "Máy tính viết thư tình" 50 y12 s1.0 +1
+Anh vẽ thiết kế cho một trong những chiếc máy tính đầu tiên của thế giới. Ở Manchester, anh cùng bạn bè dạy máy viết thư tình, dạy máy hát, và viết một chương trình chơi cờ khi chưa có cái máy nào đủ mạnh để chạy nó.
+Vậy nên anh tự làm máy: cầm giấy bút, tính tay từng nước đi, mỗi nước mất nửa tiếng. Chương trình thua. Anh ghi lại cẩn thận.
+@ paper : you 22 sit think ; 🚪 48 y52 s1.8 ; ❓ 76 y46 s1.4 ; "Sau cánh cửa: người hay máy?" 50 y12 s0.9 +1
+Năm 1950, anh nghĩ ra một trò chơi. Bạn ngồi trong phòng, nhắn tin qua lại với ai đó sau cánh cửa. Nếu nói chuyện mãi mà bạn không biết đó là người hay là máy, thì ta có quyền gì nói rằng máy không biết nghĩ?
+Bảy mươi mấy năm sau, cả thế giới đang chơi đúng trò chơi đó, mỗi ngày.
+@ field : 🌻 30 y56 s1.8 ; 🐆 64 y56 s1.8 ; "Vì sao con báo có đốm?" 50 y12 s1.0 +1
+Rồi anh lại nhảy sang một câu hỏi chẳng liên quan gì: vì sao con báo có đốm, con ngựa vằn có sọc, hoa hướng dương xếp hạt theo hình xoắn? Anh viết ra vài phương trình.
+Phải mấy chục năm sau, các nhà sinh học mới làm thí nghiệm được, và thấy anh đúng trong nhiều trường hợp. Lúc đó, anh mới bốn mươi tuổi. Và chỉ còn hai năm nữa.
+== Tội danh | sad
+@ court grey : judge 50 point ; man 24 sad c=brown ; "Manchester, 1952" 50 y12 s1.0
+Alan Turing thì không sống được tới ngày đó. Năm 1952, nhà anh bị trộm. Anh đi báo cảnh sát. Trong lúc kể lại, anh thật thà nói ra một chuyện: anh yêu một người đàn ông.
+Thời đó ở nước Anh, đó là tội hình sự. Cảnh sát quên luôn tên trộm, và quay sang bắt anh.
+@ hospital grey : man 28 sit sad c=grey ; 💉 52 y50 s1.4 ; "Tù, hay tiêm thuốc?" 50 y12 s1.0 +1
+Tòa cho chọn: đi tù, hoặc tiêm hóc môn suốt một năm để làm mất ham muốn. Anh chọn tiêm, để còn được làm việc. Thuốc làm người anh thay đổi. Anh bị cấm làm việc cho cơ quan mật mã.
+Anh không được nói với ai, ngay cả trước tòa, rằng mình đã làm gì trong chiến tranh.
+@ bedroom dim : man 34 lie dead c=grey ; 🍎 62 y60 s1.0 ; "7 / 6 / 1954" 50 y12 s1.0
+Ngày 7 tháng 6 năm 1954, anh mất, còn hơn hai tuần nữa là tròn bốn mươi hai tuổi. Nguyên nhân là ngộ độc. Bên cạnh giường có một trái táo cắn dở. Kết luận chính thức là tự tử. Mẹ anh thì tin đó là tai nạn, vì anh hay làm thí nghiệm rất ẩu.
+Không ai đem trái táo đi xét nghiệm. Đám tang chỉ có vài người. Không ai trong số họ biết rằng mình vừa tiễn một trong những người đã cứu nước Anh. Và những người biết thì không được phép nói.
+== Lời xin lỗi muộn | calm
+@ street clear : rich 28 bow ; 💐 50 y60 s1.0 ; "2009: Chúng tôi xin lỗi" 50 y12 s0.9 ; "Anh đáng được đối xử tốt hơn" 60 y30 s0.8 +1
+Năm 2009, sau khi hàng chục nghìn người ký tên, thủ tướng Anh thay mặt chính phủ nói: chúng tôi xin lỗi, anh đáng được đối xử tốt hơn thế nhiều. Năm 2013, nữ hoàng Anh ân xá cho anh.
+Vài năm sau, một đạo luật được đặt theo tên anh, xóa án cho hàng chục nghìn người đàn ông khác từng bị kết tội vì yêu.
+@ paper : 💷 50 y46 s2.2 ; "50 bảng Anh, 2021" 50 y14 s1.0 +1
+Bây giờ, khuôn mặt anh nằm trên tờ năm mươi bảng Anh, tờ tiền lớn nhất của nước đó. Trên tờ tiền có in một câu nói của anh: đây chỉ là chút nếm thử của những gì sắp tới.
+Còn giải thưởng cao nhất của ngành máy tính, được coi như giải Nobel, thì tên là giải Turing.
+@ room : you 28 phone ; 🔒 56 y48 s1.4 ; ⚙️ 76 y48 s1.4 spin ; "Trong túi bạn, ngay lúc này" 50 y12 s0.9 +1
+Mỗi lần bạn mở điện thoại, gửi một tin nhắn có khóa, hỏi một câu với máy và nó trả lời, thì có một chút của anh ở trong đó. Một anh chàng nói cà lăm, đạp cái xe hay tuột xích, đeo mặt nạ phòng độc giữa cánh đồng hoa.
+Người ta hay hỏi: máy có thể suy nghĩ như con người không? Đó là câu hỏi nổi tiếng của anh. Nhưng nhìn lại cách mà người ta đối xử với anh, thì có lẽ câu khó hơn là: con người có chịu suy nghĩ không?
