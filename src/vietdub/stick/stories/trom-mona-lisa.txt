@@ -1,0 +1,180 @@
+title: Vụ trộm ngớ ngẩn biến Mona Lisa thành bức tranh nổi tiếng nhất
+about: Paris năm 1911, một anh thợ mộc giấu Mona Lisa dưới áo rồi đi bộ ra khỏi bảo tàng Louvre.
+source: Smithsonian: Stolen, how the Mona Lisa became famous | https://www.smithsonianmag.com/arts-culture/stolen-how-the-mona-lisa-became-the-worlds-most-famous-painting-16406234/
+source: NPR: The Theft That Made The Mona Lisa A Masterpiece | https://www.npr.org/2011/07/30/138800110/the-theft-that-made-the-mona-lisa-a-masterpiece
+source: History: The Heist That Made the Mona Lisa Famous | https://www.history.com/articles/the-heist-that-made-the-mona-lisa-famous
+source: Guinness World Records: The man who stole the Mona Lisa | https://www.guinnessworldrecords.com/news/2023/5/the-curious-story-of-the-man-who-stole-the-mona-lisa-749918
+tags: Mona Lisa, vụ trộm, Louvre, Leonardo da Vinci, lịch sử, chuyện có thật
+short: 35-41 | Mất tranh 1 ngày / không ai biết | Mona Lisa bị trộm suốt 28 giờ mà không ai nhận ra
+short: 51-58 | Nghi phạm: / Picasso | Vì sao Picasso bị cảnh sát triệu tập vì vụ trộm Mona Lisa?
+short: 59-62 | Xếp hàng để ngắm / một bức tường trống | Người ta xếp hàng để xem... chỗ Mona Lisa từng treo
+== Anh thợ trong tủ chổi | mystery
+@ dark : man 50 sit c=white ; 🧹 32 y60 s1.0 ; 🪣 68 y68 s0.8 ; "Louvre, 1911" 50 y16
+Paris, tối Chủ nhật ngày 20 tháng 8 năm 1911. Bạn đang ngồi co ro trong một cái tủ đựng chổi, ở giữa bảo tàng lớn nhất thế giới.
+Bảo tàng đã đóng cửa. Đèn đã tắt. Bạn chờ trời sáng, vì sáng mai bạn sẽ làm một việc mà chưa ai làm được.
+@ hall : %mona 50 y40 s2.0 ; you 22 smug c=white ; "77 x 53 cm" 80 y40 +1
+Bạn sẽ lấy trộm nàng Mona Lisa. Kế hoạch không có dây leo, không có tia laser, không có bom khói.
+Kế hoạch là thế này: mặc áo thợ, gỡ tranh xuống, kẹp vào người, rồi đi bộ ra cửa. Hết.
+@ yellow : 📰 50 y42 s2.4 ; "Vụ trộm thế kỷ" 50 y84 s1.3 +1
+Điều buồn cười là nó thành công. Và nó còn làm được một việc lớn hơn nhiều so với ăn trộm.
+Chính nhờ bị mất, một bức tranh mà ít người ngoài giới nghệ thuật để ý đã trở thành khuôn mặt nổi tiếng nhất hành tinh.
+== Nàng trước khi nổi tiếng | calm
+@ room : oldman 28 write c=red hold=🖌️ ; woman 62 sit happy c=dark ; %mona 44 y48 s1.1 ; "Florence, 1503" 50 y14
+Hãy lùi lại một chút. Khoảng năm 1503, ở nước Ý, Leonardo da Vinci bắt đầu vẽ vợ của một ông lái buôn lụa. Người ta tin tên bà là Lisa Gherardini.
+Ông vẽ đi vẽ lại suốt nhiều năm, và hình như không bao giờ thấy nó xong. Ông cũng chẳng bao giờ giao tranh cho chồng bà.
+@ castle : oldman 26 walk to42 hold=%mona ; king 70 happy ; 💰 86 y60 s0.9
+Về già, Leonardo sang Pháp theo lời mời của vua François đệ nhất, và mang theo bức tranh. Sau khi ông mất, tranh thuộc về nhà vua.
+Chi tiết này rất quan trọng: nước Pháp có được Mona Lisa một cách đàng hoàng. Hãy nhớ kỹ, lát nữa có người sẽ hiểu nhầm chuyện này.
+@ bedroom : man 36 stand smug c=navy hat=cap ; %mona 66 y35 s1.1
+Có thời gian, Napoleon treo nàng ngay trong phòng ngủ của mình. Rồi nàng chuyển về bảo tàng Louvre, treo giữa hàng trăm bức tranh khác.
+Giới nghệ sĩ rất mê nàng. Nhưng người bình thường thì sao? Họ bước vào Louvre và đi thẳng tới chỗ khác.
+@ hall : man 20 walk to40 ; woman 34 walk to54 ; %mona 50 y32 s1.0 ; 🗿 82 y50 s1.6
+Vào năm 1911, nếu bạn hỏi một người trên phố đâu là bức tranh nổi tiếng nhất thế giới, rất có thể họ sẽ không nói Mona Lisa.
+Nàng giống như một ca sĩ rất hay, nhưng chưa có bài nào lên sóng.
+== Bảo tàng dễ trộm nhất thế giới | happy
+@ hall : police 30 sleep ; 🗝️ 54 y40 s1.0 ; %mona 74 y35 s1.0 ; "400 phòng" 40 y16 +1
+Louvre khi ấy có hàng trăm căn phòng, và chưa tới hai trăm người trông coi. Tranh treo trên tường bằng móc, không khóa, không chuông báo động.
+Ai muốn mang tranh đi chụp ảnh thì cứ gỡ xuống mang đi. Không cần để lại giấy tờ gì.
+@ hall : reporter 34 smug lie ; ⚰️ 34 y66 s1.4 ; "Tôi ngủ ở đây cả đêm" 60 y25 s0.9 +1
+Có một nhà báo còn trốn trong một cỗ quan tài cổ, ngủ lại qua đêm, để chứng minh rằng ở đây ai muốn làm gì cũng được.
+Giám đốc bảo tàng thì tự tin lắm. Ông từng nói: ăn trộm Mona Lisa ư? Khác nào bảo có người ăn trộm nhà thờ Đức Bà.
+@ hall : man 34 carry c=white ; 🪟 60 y42 s1.6 ; %mona 60 y42 s1.0
+Để bảo vệ tranh khỏi những kẻ phá hoại, Louvre quyết định lắp kính cho các bức quan trọng. Họ thuê một công ty làm việc này.
+Và trong số thợ có một anh nhập cư người Ý, nhỏ con, ít nói, tên là Vincenzo Peruggia. Chính anh đã góp tay làm cái hộp kính cho Mona Lisa.
+@ tavern : man 34 sit sad c=brown ; man 58 smug point L c=blue ; man 72 laugh c=grey ; "Đồ ăn mì ống!" 58 y20 s1.0
+Peruggia không thích Paris lắm. Bạn làm người Pháp trêu anh suốt ngày, gọi anh là đồ ăn mì ống, giấu dụng cụ, còn rắc muối vào rượu của anh.
+Anh nghỉ việc ở đó. Nhưng anh vẫn giữ một thứ: chiếc áo khoác thợ màu trắng.
+== Sáng thứ Hai | tense
+@ hall dawn : man 30 walk to48 c=white ; %mona 60 y38 s1.2 ; "7:00" 12 y14
+Thứ Hai, Louvre đóng cửa để dọn dẹp. Khoảng bảy giờ sáng, Peruggia bước ra khỏi tủ. Với chiếc áo trắng, trông anh y hệt mọi công nhân khác ở đây.
+Anh đi vào phòng Carré. Không có ai. Chỉ có anh và nàng.
+@ hall : man 46 lift c=white ; %mona 46 y22 s1.4 ; "≈ 90 kg cả khung" 78 y40 s0.9 +1
+Anh nhấc nàng khỏi bốn cái móc trên tường. Cả khung lẫn hộp kính rất nặng, có người ước tính tới chín chục ký, nên có lẽ anh đã phải vật lộn khá vất vả.
+Anh mang ra một cầu thang vắng, tháo khung và kính, vứt lại đó. Giờ chỉ còn tấm gỗ.
+@ paper : %mona 30 y45 s1.6 ; "GỖ" 30 y80 s1.4 ; ❌ 72 y40 s1.0 ; "Không cuộn được" 72 y65 s1.0 +1
+Đúng vậy, gỗ. Nhiều người tưởng tên trộm cuộn tranh lại nhét vào ống. Nhưng Mona Lisa được vẽ trên một tấm ván gỗ dương, dày khoảng hơn một phân.
+Bạn không cuộn được nàng. Bạn chỉ có thể kẹp nàng vào người, phủ áo lên, và cầu trời.
+@ hall : 🚪 74 y55 s1.8 ; man 44 shock c=white ; 🔒 74 y55 s0.8 +1
+Anh xuống tới cửa sau. Cửa khóa. Anh có sẵn chìa, thử, và không mở được. Anh lấy tua vít tháo luôn tay nắm cửa. Vẫn không mở được.
+Rồi có tiếng bước chân. Một người thợ sửa ống nước đang đi tới.
+@ hall : man 34 scared c=white ; man 58 happy hold=🔑 c=blue ; 🚪 78 y55 s1.8 ; "Để tôi mở cho" 58 y18 +1
+Peruggia ngồi xuống bậc thềm, tay cầm tua vít, và càu nhàu: có thằng ngốc nào lấy mất tay nắm cửa rồi.
+Người thợ sửa ống nước tốt bụng rút chìa khóa ra, mở cửa cho anh. Còn dặn cứ để cửa mở, lỡ có ai khác cần ra.
+@ street : man 24 walk to70 smug c=brown ; 🚌 82 y60 s1.4 ; "8:30" 12 y14
+Vậy là, khoảng tám rưỡi sáng, một anh thợ đi bộ ra khỏi bảo tàng Louvre, với một kiệt tác kẹp bên người.
+Anh nhảy lên xe buýt. Nhầm chuyến. Xuống, rồi bắt một chiếc xe khác về nhà.
+== 28 giờ im lặng | mystery
+@ hall : line 40 25 60 25 s4 ; line 40 25 40 55 s4 ; line 60 25 60 55 s4 ; line 40 55 60 55 s4 ; man 24 walk to34 ; "Trống" 50 y40 +1
+Bạn nghĩ báo động sẽ vang lên ngay chứ? Không hề. Cả ngày thứ Hai trôi qua. Nhiều người đi ngang, thấy bốn cái móc trống trên tường.
+Ai cũng nghĩ: chắc nàng được mang đi chụp ảnh.
+@ hall : man 34 write c=brown hat=beret ; ❓ 66 y35 s1.2 ; police 82 shrug
+Sáng thứ Ba, một họa sĩ tên Louis Béroud tới, dựng giá vẽ, định vẽ căn phòng có nàng ở trong. Ông thấy chỗ đó trống không.
+Ông hỏi người gác. Người gác bảo: đang ở phòng chụp ảnh đấy, phụ nữ mà, không đi gặp tình nhân thì cũng đi chụp hình.
+@ hall : man 30 think c=brown hat=beret ; ⏰ 56 y30 s1.0 ; police 76 run shock ; "Không có ở đó!" 76 y18 +1
+Ông họa sĩ chờ. Rồi sốt ruột, ông nhờ người gác đi hỏi thử xem bao giờ nàng về.
+Người gác quay lại với khuôn mặt trắng bệch. Phòng chụp ảnh chưa bao giờ nhận nàng.
+@ red shake : ❗ 50 y35 s2.0 beat ; count 0 28 50 72 "giờ" s1.4
+Nàng đã biến mất từ hơn một ngày trước, khoảng hai mươi tám tiếng, và không một ai nhận ra.
+Tất cả khách bị đuổi ra ngoài. Cổng đóng lại. Biên giới nước Pháp bị kiểm soát. Mọi con tàu đều bị lục soát.
+== Cả thế giới đi tìm | epic
+@ hall : police 18 run ; police 34 crawl ; police 50 point ; police 66 think ; 🔎 84 y40 s1.2 ; "60 thám tử" 50 y14 +1
+Sáu mươi thám tử lùng sục từng ngóc ngách suốt một tuần. Họ chỉ tìm thấy cái khung, tấm kính, và một dấu vân tay ngón cái bên trái.
+Trưởng nhóm là Alphonse Bertillon, người giỏi nhất nước Pháp về nhận dạng tội phạm. Vụ này coi như xong!
+@ office : scientist 26 think ; 🗂️ 52 y48 s1.4 ; "Chỉ lưu tay phải" 74 y30 s1.0 +1
+Peruggia từng có tiền án, nên dấu tay của anh có sẵn trong hồ sơ. Chỉ cần so là ra.
+Khổ nỗi, hệ thống của ông Bertillon chỉ lưu dấu tay phải. Còn dấu trên kính là của tay trái. Thế là vụ án đi vào ngõ cụt.
+@ room : police 30 write ; man 62 sit smug c=brown ; 🧳 80 y66 s1.4 ; "Mona Lisa ở trong này" 74 y30 s0.8 +1
+Cảnh sát hỏi cung mọi công nhân từng làm ở Louvre. Họ tới cả phòng trọ của Peruggia. Anh bảo hôm đó anh đi làm muộn vì say rượu, và họ tin.
+Theo lời kể, người cảnh sát còn dùng chính cái bàn của anh để viết biên bản, trong khi nàng nằm cách đó chưa tới một mét.
+@ stage : 💰 24 y45 s1.4 ; 🎶 74 y30 s1.0 float ; woman 50 dance happy c=dark ; "Thưởng lớn!" 50 y14
+Báo chí treo giải thưởng hàng chục nghìn franc. Người ta sáng tác bài hát về nàng. Các vũ nữ hóa trang thành nàng. Hình nàng xuất hiện trên hộp sô cô la, bưu thiếp, quảng cáo.
+Trước vụ trộm, người ta biết một bức tranh. Sau vụ trộm, người ta nhớ một gương mặt.
+== Nghi phạm Picasso | tense
+@ tavern : man 34 sit smug c=black ; man 54 sit c=brown ; 🗿 74 y56 s1.0 ; "Đốt Louvre đi!" 54 y18 +1
+Cảnh sát cần một ai đó để bắt. Và họ nghĩ tới nhà thơ Guillaume Apollinaire, người từng nói rằng nên đốt trụi bảo tàng Louvre đi.
+Tệ hơn, thư ký cũ của ông đúng là có trộm đồ ở Louvre. Không phải tranh, mà là mấy bức tượng cổ nhỏ.
+@ room : man 34 shock c=blue ; 🗿 58 y58 s1.0 ; 🗿 72 y58 s1.0 ; 🎨 86 y40 s1.0 ; "Picasso, 29 tuổi" 40 y16 +1
+Và người mua lại mấy bức tượng đó là bạn thân của ông: một họa sĩ trẻ người Tây Ban Nha, tên là Pablo Picasso.
+Tượng đang nằm trong tủ đồ của Picasso. Dưới đáy tượng còn đóng dấu: tài sản bảo tàng Louvre.
+@ paris night : man 34 walk scared c=black to60 ; man 22 walk scared c=blue to48 ; 🧳 40 y70 s0.9 ; "Ném xuống sông?" 50 y16 +1
+Hai người hoảng hồn. Nửa đêm, họ nhét tượng vào va li, kéo ra bờ sông Seine, định ném xuống nước cho phi tang.
+Đi lòng vòng mấy tiếng, cứ thấy ai cũng giống cảnh sát. Cuối cùng họ lại kéo va li về nhà.
+@ court : judge 50 ; man 24 cry c=blue ; man 76 sad c=black ; "Tôi không quen ông ấy" 24 y18 s0.8 +1
+Apollinaire bị bắt giam mấy ngày. Picasso bị gọi ra trước quan tòa, sợ tới mức bật khóc. Và khi được hỏi có quen Apollinaire không, theo lời kể, ông đáp: chưa gặp bao giờ.
+Quan tòa thở dài, rồi cho cả hai về.
+== Chỗ trống trên tường | sad
+@ hall : line 40 22 60 22 s4 ; line 40 22 40 52 s4 ; line 60 22 60 52 s4 ; line 40 52 60 52 s4 ; woman 20 sad ; man 32 sad ; granny 70 cry ; 💐 50 y74 s0.8
+Một tuần sau, Louvre mở cửa lại. Và một chuyện chưa từng có xảy ra: người ta xếp hàng dài để vào xem cái chỗ trống.
+Chỉ là một khoảng tường với bốn cái móc. Có người mang hoa. Có người để lại thư. Có người khóc.
+@ hall : man 26 stand think c=black hat=bowler ; man 40 stand think c=grey ; "Franz Kafka" 26 y20 s0.8 +1
+Trong hàng người đó có một thanh niên tên Franz Kafka, sau này là một nhà văn lừng danh. Anh tới Paris chơi, và cũng đi xem khoảng trống.
+Số người tới nhìn bức tường trống được cho là còn đông hơn số người từng tới nhìn nàng khi nàng còn ở đó.
+@ sea : %titanic 55 y55 s2.6 float ; 📰 20 y35 s1.2 ; "Tháng 4, 1912" 20 y14 +1
+Thời gian trôi. Có tin đồn nàng ở Mỹ, ở Đức, ở Nga. Rồi tàu Titanic chìm, và báo chí có chuyện khác để viết.
+Người ta dần tin rằng nàng đã bị hủy. Louvre treo một bức tranh khác vào chỗ trống. Ai cũng tin sẽ không bao giờ gặp lại nàng nữa.
+== Sống chung với Mona Lisa | calm
+@ room : man 26 sit c=brown sad ; 🧳 60 y64 s1.6 ; 🔥 84 y60 s0.8 ; count 0 28 50 18 "tháng"
+Thật ra, suốt hai năm bốn tháng, nàng ở cách Louvre vài cây số thôi. Trong một phòng trọ nghèo, dưới đáy giả của một cái rương gỗ, cạnh lò sưởi.
+Peruggia có một vấn đề mà mọi tên trộm tranh đều gặp: ai mà dám mua? Bức tranh đã trở nên quá nổi tiếng để có thể bán.
+@ room night : man 34 sit love c=brown ; %mona 62 y45 s1.6 ; 🕯️ 80 y60 s0.8
+Lâu lâu, anh mở rương ra ngắm nàng. Về sau anh kể rằng anh đã phải lòng nụ cười ấy.
+Có lẽ đúng. Hoặc có lẽ, chỉ đơn giản là anh không biết phải làm gì tiếp theo.
+@ office : 📰 24 y45 s1.2 ; merchant 50 think ; ✉️ 74 y42 s1.2 ; "Ký tên: Leonardo" 74 y66 s0.9 +1
+Cuối năm 1913, ở Florence, một nhà buôn đồ cổ tên Alfredo Geri nhận được bức thư lạ. Người viết nói đang giữ Mona Lisa, và muốn trả nàng về cho nước Ý.
+Thư ký tên: Leonardo. Ông Geri nghĩ đây là trò đùa. Nhưng rồi ông vẫn viết thư trả lời.
+== Khách sạn ở Florence | tense
+@ bedroom : man 24 kneel c=brown ; 🧳 40 y68 s1.4 ; merchant 60 shock ; man 76 shock c=dark ; 👞 32 y50 s0.5 +1 ; 👕 46 y48 s0.6 +1
+Tháng 12 năm 1913, trong một khách sạn nhỏ, Peruggia mở rương trước mặt ông Geri và giám đốc bảo tàng Uffizi.
+Anh lấy ra giày cũ, quần áo, cây đàn mandolin, mấy cái cọ sơn. Rồi anh nhấc cái đáy giả lên, và mở tấm vải đỏ.
+@ yellow : %mona 50 y44 s2.8 beat ; ✨ 24 y30 s1.0 +1 ; ✨ 76 y30 s1.0 +1
+Nàng ở đó. Vẫn mỉm cười, gần như không một vết xước.
+Phía sau tấm gỗ có đúng con số và con dấu của Louvre. Hai người đàn ông cố giữ nét mặt thật bình tĩnh.
+@ street : man 40 shock c=brown ; police 24 point ; police 56 point L ; "Để chúng tôi giữ cho" 50 y16 s0.9
+Họ nói: hay để chúng tôi mang về kiểm tra cho chắc nhé. Peruggia vui vẻ gật đầu, rồi về phòng chờ nhận tiền thưởng. Anh nghĩ nửa triệu lia là hợp lý.
+Thay vào đó, người gõ cửa là cảnh sát. Anh thật sự ngạc nhiên. Anh tưởng mình sắp được tôn vinh.
+@ court : judge 50 ; man 26 point c=brown ; "Tôi mang nàng về nhà!" 26 y18 s0.8 ; 🇮🇹 76 y35 s1.2
+Trước tòa, anh giải thích: Napoleon đã cướp nàng của nước Ý, tôi chỉ đòi lại thôi. Còn nhớ chi tiết lúc nãy chứ? Napoleon chẳng cướp gì cả. Leonardo đã tự tay mang nàng sang Pháp.
+Lòng yêu nước của anh có thật không? Trong một lá thư viết cho gia đình, anh lại khoe rằng mình sắp giàu to.
+@ prison : man 40 sit happy c=brown ; 🍷 60 y60 s0.7 ; 🍰 72 y60 s0.7 ; "7 tháng" 50 y18 s1.3 +1
+Dân Ý thì mê anh. Người ta gửi vào tù nào bánh ngọt, nào rượu, nào thư tình.
+Anh bị kết án hơn một năm, rồi được giảm. Tổng cộng, tên trộm tranh nổi tiếng nhất lịch sử chỉ ngồi tù khoảng bảy tháng.
+== Hay là có kẻ đứng sau? | mystery
+@ office night : conman 30 smug ; %mona 52 y40 s0.8 ; %mona 64 y40 s0.8 ; %mona 76 y40 s0.8 ; "6 bản giả" 64 y66 s1.1 +1
+Có một câu chuyện hấp dẫn tới mức nhiều người ước gì nó là thật. Năm 1932, một tờ báo Mỹ kể về một tay lừa đảo tự xưng là hầu tước Valfierno.
+Ông ta được cho là đã thuê người làm sáu bản giả hoàn hảo, giấu sẵn ở nhiều nước, rồi mới thuê Peruggia đi trộm bản thật.
+@ room : rich 24 happy hold=%mona ; rich 42 happy hold=%mona ; rich 60 happy hold=%mona ; conman 84 smug hold=💰
+Tin nàng bị mất vừa nổ ra, ông ta đem bán cả sáu bản. Mỗi nhà giàu đều tin rằng mình đang giữ hàng thật, và tất nhiên chẳng ai dám khoe, cũng chẳng ai dám đi kiện.
+Còn bản thật thì ông ta không cần nữa. Thế nên Peruggia mới phải ngồi chờ mãi trong phòng trọ, mà không ai tới lấy.
+@ paper : 📰 30 y45 s1.6 ; "Bằng chứng?" 70 y35 s1.3 ; "0" 70 y62 s2.0 c=red +1
+Một cú lừa thiên tài. Chỉ có điều, không ai tìm thấy một bản giả nào trong sáu bản đó, cũng chẳng có bằng chứng nào cho thấy ông hầu tước từng tồn tại.
+Hầu hết các nhà nghiên cứu coi đây là chuyện bịa để bán báo. Sự thật có lẽ chán hơn nhiều: một anh thợ, một cái áo trắng, và một cánh cửa không ai canh.
+== Trở về như một ngôi sao | epic
+@ hall : %mona 50 y35 s1.4 ; man 14 happy ; woman 24 happy ; kid 34 happy ; man 66 happy c=green ; granny 76 happy ; police 90
+Trước khi về Pháp, nàng đi một vòng nước Ý, và hàng chục nghìn người chen nhau tới xem. Có nơi đông tới mức vỡ cả cửa kính.
+Đầu năm 1914, nàng về lại Louvre. Chỉ trong hai ngày đầu, hơn một trăm nghìn người tới chào nàng.
+@ paper : bars "Lúc bị trộm=1,Ngày nay=10"
+Kể từ đó, mọi thứ không bao giờ quay lại như cũ. Nàng được mời sang Mỹ, sang Nhật. Tổng thống ra đón. Người ta chế ảnh nàng, vẽ ria mép cho nàng, in nàng lên áo thun.
+Ngày nay, khoảng chín, mười triệu người đến Louvre mỗi năm. Phần lớn nói rằng họ tới để gặp nàng.
+@ hall : %mona 50 y32 s0.8 ; 📱 20 y60 s1.0 ; 📱 34 y64 s1.0 ; 📱 48 y60 s1.0 ; 📱 62 y64 s1.0 ; 📱 76 y60 s1.0 ; "≈ 30 giây" 50 y14 +1
+Họ xếp hàng rất lâu, giơ điện thoại lên, và đứng trước nàng chừng nửa phút. Nàng nhỏ hơn họ tưởng nhiều.
+Giờ nàng ở sau một lớp kính chống đạn, trong một căn phòng riêng có máy lạnh. Không còn ai mang nàng đi chụp ảnh mà quên ghi sổ nữa.
+== Cái giá của sự nổi tiếng | tense
+@ hall shake : man 30 fight angry c=grey ; 🪨 46 y42 s0.6 ; %mona 66 y35 s1.2 ; "1956" 14 y14 s1.2
+Nổi tiếng cũng có cái giá của nó. Năm 1956, một người hất axit vào phần dưới bức tranh. Cùng năm đó, một người khác ném đá, làm sứt một chút sơn ở khuỷu tay nàng.
+Từ đó nàng phải sống sau lớp kính. Rồi có người ném cả chén trà. Năm 2022, một người giả làm bà cụ ngồi xe lăn, trát nguyên một chiếc bánh kem lên mặt kính.
+@ hall : %mona 50 y38 s1.6 ; 🎂 50 y42 s0.8 ; police 22 run ; 📱 80 y55 s1.2
+Nàng vẫn mỉm cười sau lớp kem. Và tất nhiên, hàng triệu người đã xem đoạn phim đó.
+Nghĩ mà xem, mỗi lần có ai tìm cách làm hại nàng, nàng lại nổi tiếng thêm một chút.
+== Nụ cười đó | calm
+@ office : scientist 30 think ; %mona 60 y42 s1.6 ; ❓ 82 y30 s1.0
+Vậy vì sao nàng nổi tiếng? Vì nàng được vẽ quá đẹp? Đúng là đẹp. Leonardo phủ những lớp màu mỏng hơn sợi tóc, khiến nụ cười lúc có lúc không.
+Nhưng Louvre có hàng nghìn bức tranh đẹp. Không bức nào khác có một câu chuyện như thế này.
+@ grave : man 40 sad c=brown ; 🪦 60 y64 s1.2 ; "1925" 60 y35
+Còn Peruggia? Anh đi lính, lấy vợ, quay lại Pháp, mở một tiệm sơn. Anh mất năm 1925, đúng ngày sinh nhật 44 tuổi.
+Báo chí gần như không ai nhắc tới. Anh đã vô tình làm cho một người phụ nữ trở nên bất tử, và chính mình thì bị quên.
+@ yellow : you 26 think ; %mona 58 y42 s1.6 ; "Mất rồi mới nhớ" 58 y84 s1.1 +1
+Có một điều hơi buồn mà vụ trộm này chỉ cho chúng ta thấy. Nàng treo ở đó hơn một trăm năm, và người ta đi ngang qua.
+Rồi nàng biến mất, và họ xếp hàng để nhìn một bức tường trống.
+@ room : you 34 think ; granny 56 happy ; ☕ 45 y60 s0.6 ; %mona 78 y35 s1.0
+Nên hôm nay, trên đường về nhà, bạn thử nhìn quanh xem. Có thứ gì, hay có ai, vẫn ngày ngày treo ở đó, mỉm cười, và bạn đã quen tới mức không còn thấy nữa?
+Đừng đợi tới lúc chỉ còn lại bốn cái móc.

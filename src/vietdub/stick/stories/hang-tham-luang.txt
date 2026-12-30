@@ -1,0 +1,168 @@
+title: Kẹt 18 ngày trong hang ngập nước: cuộc giải cứu bất khả thi
+about: Tháng 6 năm 2018, 12 cậu bé và huấn luyện viên vào hang chơi một tiếng. Mười tám ngày sau họ mới ra.
+source: History: Thai soccer team rescued from cave | https://www.history.com/this-day-in-history/july-10/thai-soccer-team-rescued-from-cave
+source: SBS News: Day-by-day of the Thailand cave ordeal | https://www.sbs.com.au/news/article/day-by-day-of-the-thailand-cave-ordeal/4400nau02
+source: Irish Times: How the team ended up trapped in flooded cave | https://www.irishtimes.com/news/world/asia-pacific/thailand-timeline-how-the-team-ended-up-trapped-in-flooded-cave-1.3560157
+source: Inquirer: Thai cave rescue timeline | https://newsinfo.inquirer.net/1008876/timeline-thai-cave-rescue
+tags: hang Tham Luang, giải cứu, sinh tồn, Thái Lan, chuyện có thật, 2018
+short: 35-40 | Bao nhiêu người? / 13. Tuyệt vời! | Khoảnh khắc thợ lặn tìm thấy 13 người trong bóng tối
+short: 56-61 | Phải cho các em / ngủ mê | Vì sao họ phải gây mê bọn trẻ rồi mới đưa ra khỏi hang?
+short: 80-85 | Máy bơm hỏng / nước dâng lên | Người cuối cùng vừa ra khỏi hang thì máy bơm hỏng
+== Một tiếng thôi mà | happy
+@ field clear : kid 20 run happy ; kid 34 run happy c=red ; kid 48 run happy c=blue ; ⚽ 62 y68 s0.8 bob ; man 80 up happy c=green
+Thứ bảy, ngày 23 tháng 6 năm 2018, miền bắc Thái Lan. Bạn 14 tuổi, vừa đá bóng xong cùng đội Lợn Rừng của mình.
+Hôm nay là sinh nhật một đứa trong đội. Cả bọn quyết định đạp xe tới một cái hang gần đó chơi. Một tiếng thôi, rồi về ăn bánh kem.
+@ mountain clear : 🚲 20 y68 s1.0 to50 ; 🚲 34 y68 s1.0 to64 ; 🚲 8 y68 s1.0 to36 ; "Tham Luang" 74 y30 s1.2
+Mười hai cậu bé, từ 11 tới 16 tuổi, và một anh huấn luyện viên 25 tuổi tên là Ek. Hang có tên là Tham Luang, dài khoảng mười cây số.
+Bạn từng vào đây rồi. Nó mát, nó tối, và có những bức tường để viết tên lên. Chẳng có gì phải sợ.
+@ cave : you 26 walk to50 happy hold=🔦 ; kid 40 walk to62 happy ; kid 52 walk to74 happy c=red
+Cả bọn dựng xe ở cửa hang, để giày lại, cầm theo mấy cái đèn pin rồi đi vào. Càng đi càng sâu.
+Ở cổng có một tấm biển: từ tháng 7 tới tháng 11, cấm vào vì hang hay ngập. Hôm nay mới 23 tháng 6. Còn cả tuần nữa cơ mà.
+@ mountain storm raining : 🚲 30 y70 s0.9 ; 🚲 44 y70 s0.9 ; 🚲 58 y70 s0.9 ; ⛈️ 75 y20 s1.2
+Trong lúc bạn đi bên trong, bên ngoài trời bắt đầu mưa. Bạn không nghe thấy gì cả.
+Núi đá vôi giống như một miếng bọt biển khổng lồ. Nước mưa ngấm xuống, chảy qua hàng nghìn khe nhỏ. Và tất cả các khe đó đều đổ vào một chỗ.
+== Đường về đã biến mất | tense
+@ cave waves : you 40 shock ; kid 24 scared ; man 60 think c=green ; 🔦 48 y40 s0.7
+Khi quay ra, cả bọn đứng sững. Chỗ lúc nãy còn là nền cát khô, giờ là một hồ nước đen ngòm, sát tới trần hang.
+Anh Ek buộc dây vào người, lặn thử xuống tìm đường. Anh dặn: nếu anh giật dây hai lần thì kéo anh lên. Rồi anh giật hai lần.
+@ cave : kid 20 dig ; you 34 dig ; kid 48 dig c=red ; 🪨 62 y66 s0.8 ; "Đào!" 34 y20 +1
+Không qua được. Các bạn thử nhặt đá đào một lối thoát nước. Vô ích. Nước vẫn cứ dâng.
+Chỉ còn một hướng để đi: sâu hơn nữa vào lòng núi.
+@ blue : line 6 55 30 55 s10 c=brown ; line 30 55 42 72 s10 c=blue ; line 42 72 56 55 s10 c=blue ; line 56 55 92 48 s10 c=brown ; "Cửa hang" 14 y38 ; "Bạn" 88 y32 c=red ; "ngập" 42 y88 c=blue ; "4 km" 60 y20 s1.2 +1
+Cả nhóm vừa đi vừa lội, vừa chui qua những khe chỉ vừa người. Cuối cùng họ tìm được một gờ đất dốc, cao hơn mặt nước vài mét.
+Nó nằm cách cửa hang khoảng bốn cây số. Giữa họ và thế giới bên ngoài là bóng tối, đá, và nước.
+@ mountain night raining : woman 30 cry ; police 46 phone ; 🚲 70 y70 s0.9 ; 🚲 82 y70 s0.9 ; 🎂 14 y60 s0.8
+Tối hôm đó, một người mẹ chờ mãi không thấy con về. Bánh sinh nhật vẫn còn nguyên trong tủ lạnh.
+Người ta đi tìm, và thấy mười mấy chiếc xe đạp dựng thành hàng trước cửa hang. Bên cạnh là những đôi giày.
+== Mười ngày trong bóng tối | sad
+@ cave black : kid 20 sit cold ; you 34 sit cold ; kid 48 sit cold c=red ; man 66 sit c=green ; 🔦 80 y60 s0.6
+Bạn không có đồ ăn. Bạn không có đồng hồ. Để tiết kiệm pin, hầu hết thời gian cả nhóm ngồi trong bóng tối hoàn toàn.
+Tối ở trong hang không giống tối ở nhà. Bạn giơ tay trước mặt, và không có gì ở đó hết.
+@ cave : man 28 point c=green ; you 48 think ; 💧 66 y30 s0.7 drop ; ❌ 80 y72 s0.8 +1
+Anh Ek nhắc các em đừng uống vũng nước đục dưới chân. Hãy liếm những giọt nhỏ xuống từ nhũ đá. Nước đó sạch hơn.
+Cũng như vậy, chỉ một người bị tiêu chảy thôi là cả nhóm có thể mất mạng vì mất nước. Lời dặn đơn giản ấy rất đáng giá.
+@ cave black : monk 50 sit happy c=orange hat=none ; kid 26 sit sleepy ; you 38 sit sleepy ; kid 64 sit sleepy c=red ; "Hít vào... thở ra" 50 y18 s1.0
+Trước khi làm huấn luyện viên, anh Ek từng nhiều năm đi tu. Anh dạy cả bọn ngồi thiền.
+Nghe thì lạ, nhưng nó thật sự có ích. Người ngồi yên và bình tĩnh thì tốn ít sức hơn, tốn ít dưỡng khí hơn, và không phát điên.
+@ cave : kid 24 dig ; you 40 dig ; "5 mét" 70 y30 s1.3 +1
+Ban ngày, nếu gọi đó là ban ngày, họ thay nhau dùng đá đào vào vách, mong có đường ra. Họ đào được một cái hốc sâu tới năm mét.
+Không ra được đâu. Nhưng có việc để làm thì đỡ nghĩ hơn. Và đêm nào mọi người cũng ôm nhau ngủ cho đỡ lạnh.
+== Cả thế giới kéo đến | epic
+@ mountain raining : soldier 16 run ; diver 30 run ; doctor 44 run ; monk 58 pray c=orange hat=none ; farmer 72 run ; reporter 86 write
+Trong khi đó, bên ngoài cửa hang mọc lên cả một thành phố. Hải quân, cảnh sát, thợ khoan, nhà sư, bác sĩ, phóng viên. Tổng cộng khoảng mười nghìn người đã góp sức.
+Họ tới từ Mỹ, Anh, Úc, Trung Quốc, Lào, Nhật và nhiều nước khác nữa.
+@ mountain raining : 🚜 24 y62 s1.4 ; 💧 45 y45 s0.8 x4 drop ; farmer 78 happy ; "1 tỷ lít nước" 50 y18 s1.2 +1
+Hàng chục máy bơm chạy suốt ngày đêm, hút ra hơn một tỷ lít nước. Nước chảy tràn xuống ruộng lúa của dân trong vùng và làm hỏng vụ mùa.
+Người ta hỏi một bác nông dân có tiếc không. Bác bảo: lúa thì trồng lại được. Bọn trẻ thì không. Nhiều người từ chối cả tiền đền bù.
+@ forest raining : man 22 dig c=green ; man 40 point c=brown ; 🐦 64 y40 s0.9 ; "Đường khác?" 76 y20 +1
+Có nhóm trèo khắp núi tìm một cái hố thông xuống dưới. Có nhóm đứng nghe tiếng gõ. Có nhóm thả đồ ăn và bản đồ xuống khe, mong nó trôi tới chỗ các em.
+Không có kết quả gì. Mỗi ngày mưa thêm là một ngày hy vọng nhỏ lại.
+@ cave waves : diver 40 swim scared c=black ; "Nhìn xa: 0" 50 y20 s1.2
+Đặc nhiệm hải quân Thái lặn vào thử. Họ rất giỏi, nhưng quen lặn ngoài biển. Trong này, nước chảy xiết, đục như cà phê sữa, đưa tay lên sát mặt nạ cũng không thấy.
+Họ phải bò lần theo dây, trong khi dòng nước cố giật mặt nạ ra khỏi mặt. Rồi mưa lớn lại đuổi tất cả ra ngoài.
+== Hai ông chú người Anh | mystery
+@ room : man 34 sit c=red ; oldman 60 stand c=teal ; ☕ 48 y58 s0.6 ; 💻 80 y58 s0.9 ; "Lính cứu hỏa về hưu" 60 y18 s0.8 +1
+Hóa ra, những người giỏi nhất thế giới ở món này lại không phải là quân nhân. Đó là dân chơi hang nghiệp dư, coi việc lặn trong hang tối là thú vui cuối tuần.
+Rick Stanton, 57 tuổi, lính cứu hỏa về hưu. John Volanthen, 47 tuổi, kỹ sư máy tính. Trang bị nhiều thứ do họ tự chế ở nhà.
+@ cave waves : diver 30 swim to46 c=dark ; diver 54 swim to70 c=dark ; line 6 70 90 60 s3 c=yellow
+Ngày 2 tháng 7, ngày thứ mười. Hai người vừa bơi vừa rải dây dẫn đường, tiến sâu hơn bất cứ ai trước đó.
+Cứ gặp chỗ có không khí, họ ngoi lên và... ngửi. Vì nếu có người ở gần, sống hay chết, họ sẽ ngửi thấy trước khi nhìn thấy.
+@ cave black : diver 22 shock c=dark hold=🔦 ; kid 56 sit ; you 66 sit happy ; kid 76 sit c=red ; man 86 sit c=green
+Lần này họ ngửi thấy thật. Họ đã sợ điều tệ nhất. Rồi ánh đèn quét lên gờ đất, và ở đó là những khuôn mặt gầy gò, những đôi mắt mở to.
+John hỏi: các em có bao nhiêu người? Một giọng nhỏ đáp lại bằng tiếng Anh: mười ba.
+@ cave : diver 24 happy c=dark ; "13? Tuyệt vời!" 50 y24 s1.4 +1 ; you 66 up happy ; kid 78 up happy
+Đủ cả mười ba. Tất cả đều còn sống, sau chín đêm không ăn gì.
+John bật lên: mười ba? Tuyệt vời! Đoạn phim ấy bay khắp hành tinh chỉ trong vài giờ.
+== Tìm thấy rồi, nhưng... | tense
+@ cave : diver 24 sad c=dark ; you 60 happy ; "Hôm nay ra được chưa ạ?" 60 y20 s0.9
+Các em hỏi: hôm nay bọn em được ra chưa? John phải trả lời: chưa, hôm nay chưa. Các em phải lặn mà.
+Lúc bơi ngược ra ngoài, Rick nghĩ một điều mà ông không nói với ai: có thể đây là lần đầu, và cũng là lần cuối người ta nhìn thấy bọn trẻ còn sống.
+@ paper : "1. Chờ hết mùa mưa" 50 y22 s1.0 ; "2. Khoan từ trên núi" 50 y42 s1.0 ; "3. Lặn ra" 50 y62 s1.0 ; ❌ 14 y22 s0.8 +1 ; ❌ 14 y42 s0.8 +1
+Có ba cách. Chờ nước rút thì phải mất tới bốn tháng. Khoan từ đỉnh núi xuống thì sâu cả cây số, và chẳng ai biết chính xác phải khoan ở đâu.
+Còn lại cách thứ ba: lặn. Với những đứa trẻ chưa lặn bao giờ, trong đó có em còn không biết bơi.
+@ cave waves : diver 50 swim dead c=black ; 🕯️ 78 y40 s1.0
+Ngày 6 tháng 7, Saman Kunan, một cựu đặc nhiệm hải quân quay lại làm tình nguyện viên, đi đặt bình dưỡng khí dọc đường hầm. Trên đường về, anh hết hơi.
+Anh 37 tuổi, rất khỏe, và lặn rất giỏi. Nếu anh còn không qua được, thì một cậu bé 11 tuổi làm sao qua?
+@ cave : bars "Bình thường=21,Trong hang=15"
+Rồi thêm một tin xấu. Không khí ở chỗ các em cứ xấu dần đi. Bình thường oxy chiếm 21 phần trăm. Ở đó chỉ còn khoảng 15.
+Dự báo thì nói mưa lớn sắp trở lại. Vậy là không còn cách nào khác. Cũng không còn thời gian.
+== Những lá thư | sad
+@ cave : doctor 20 sit c=green ; you 40 write ; kid 56 write ; kid 70 write c=red ; 🔦 84 y40 s0.7
+Các em không còn ở một mình nữa. Một bác sĩ quân y và ba đặc nhiệm Thái đã lặn vào, và quyết định ở lại với các em cho tới phút cuối. Họ mang theo thức ăn dạng gel, chăn giữ nhiệt, và một bàn cờ.
+Người ta cũng mang vào giấy bút. Mỗi em viết một lá thư gửi về nhà.
+@ paper : ✉️ 20 y40 s1.2 ; "Đừng lo cho con" 62 y25 s1.0 ; "Con muốn ăn gà rán" 62 y48 s1.0 +1 ; "Đừng giao nhiều bài tập nhé" 60 y71 s0.85 +1
+Các em viết: bố mẹ đừng lo, con khỏe lắm. Rồi ngay lập tức chuyển sang chuyện quan trọng hơn.
+Một em muốn được dẫn đi ăn gà rán. Một em khác nhắn thầy cô rằng, sau này xin đừng giao quá nhiều bài tập về nhà. Cả nước Thái vừa khóc vừa cười.
+@ cave : man 40 write sad c=green ; 📝 62 y45 s1.2 ; "Em xin lỗi các bố mẹ" 50 y18 s1.0
+Lá thư của anh Ek thì khác. Anh xin lỗi. Anh hứa sẽ chăm các em bằng tất cả những gì mình có. Lúc được tìm thấy, anh là một trong những người yếu nhất, vì đã nhường phần mình cho các em.
+@ mountain : woman 24 write cry ; woman 40 write happy ; man 56 write ; ✉️ 78 y40 s1.2 ; "Không ai trách em cả" 50 y18 s1.0 +1
+Các bậc cha mẹ viết thư trả lời. Họ có thể giận lắm chứ. Con họ đang kẹt dưới lòng núi, vì một buổi đi chơi.
+Nhưng họ viết: không ai trách em cả. Cảm ơn em đã trông chừng bọn trẻ. Các con vào cùng nhau, thì hãy ra cùng nhau nhé.
+== Kế hoạch điên rồ | mystery
+@ hospital : doctor 34 think ; diver 56 point L c=dark ; 💉 78 y40 s1.0 +1
+Vấn đề lớn nhất không phải là nước, mà là nỗi sợ. Một người hoảng loạn dưới nước sẽ giật mặt nạ của mình ra. Rồi giật luôn mặt nạ của người cứu mình.
+Trước đó, một thợ máy bơm lớn tuổi bị kẹt cũng được dìu ra, chỉ lặn vài chục giây, mà đã vùng vẫy suýt chết.
+@ office : doctor 34 shock ; ☎️ 56 y58 s0.9 ; "Không đời nào!" 34 y18 +1
+Thế là nhóm người Anh gọi cho bác sĩ Richard Harris ở Úc, vừa là bác sĩ gây mê, vừa là thợ lặn hang. Họ hỏi: gây mê các em, rồi kéo ra như kéo một gói hàng, được không?
+Ông trả lời: tuyệt đối không. Có hàng trăm cách để một đứa trẻ chết khi ngủ mê dưới nước.
+@ dark : doctor 30 sad ; "Có thể chết" 66 y32 s1.2 c=red ; "Chắc chắn chết" 66 y58 s1.2 c=red +1
+Nhưng rồi ông bay sang, lặn vào gặp các em, và nhìn thấy sự thật. Để các em ở lại thì chắc chắn chết. Gây mê thì có thể chết.
+Ông nhận lời. Về sau ông kể: ông không tin cách này sẽ thành công. Ông chỉ nghĩ, ít ra các em sẽ ngủ, chứ không phải chết trong sợ hãi.
+@ field : kid 24 swim ; diver 40 point c=dark ; 🏊 64 y50 s1.0 ; 🪢 82 y45 s1.0
+Họ tập trước với trẻ em ở một bể bơi trong vùng. Mặt nạ kín cả mặt, luôn đẩy không khí vào. Hai tay buộc nhẹ ra sau, để lỡ có tỉnh giữa chừng thì cũng không giật mặt nạ.
+Nghe đáng sợ. Nhưng trong đường hầm đó, nó chính là thứ an toàn nhất.
+== Ngày N | epic
+@ cave : doctor 26 kneel ; you 48 sit sleepy ; 💉 38 y50 s0.6 +1 ; kid 74 sit
+Chủ nhật, ngày 8 tháng 7. Các em tự bàn xem ai ra trước. Không phải em yếu nhất, cũng không phải em khỏe nhất. Nghe kể là mấy em nhà xa nhất, vì các em tưởng ra ngoài sẽ phải đạp xe về.
+Bạn ngồi vào lòng bác sĩ Harris. Bạn thấy một mũi kim ở chân. Rồi bạn thấy buồn ngủ.
+@ twilight bubbles : diver 34 swim to60 c=dark ; you 46 swim sleepy to72 ; line 4 30 96 36 s3 c=yellow ; "3 giờ" 82 y80 s1.2 +1
+Từ đây bạn không biết gì nữa. Một thợ lặn ôm bạn sát vào người, tay kia lần theo sợi dây. Ông không nhìn thấy bạn. Ông chỉ nghe tiếng bong bóng từ mặt nạ của bạn.
+Còn bong bóng là còn sống. Cứ vậy, qua từng khúc ngập, qua những khe hẹp phải nghiêng cả hai người mới lọt. Khoảng ba tiếng đồng hồ.
+@ cave waves : diver 40 stand scared c=dark ; kid 60 lie sleepy ; 💉 50 y42 s0.8 ; "Thuốc hết sau 45 phút" 50 y18 s0.9 +1
+Còn một chuyện nữa. Thuốc mê chỉ có tác dụng chừng bốn mươi lăm phút. Vậy là dọc đường, thợ lặn phải tự tay tiêm thêm cho các em.
+Họ không phải bác sĩ. Có người phải học cách tiêm trên một chai nước suối, chỉ một ngày trước đó.
+@ mountain dusk : 🚑 24 y62 s1.4 to70 ; 🚁 70 y25 s1.2 float ; doctor 40 up ; "4" 86 y60 s2.0 +1
+Gần sáu giờ chiều, em đầu tiên ra tới cửa hang. Người ta nín thở, áp tai vào ngực em. Em đang thở.
+Tối hôm đó, bốn em nằm trong bệnh viện. Ngày hôm sau, thêm bốn em nữa. Còn lại bốn em, và anh Ek.
+== Ngày cuối | tense
+@ mountain raining storm : 🚜 28 y62 s1.4 ; diver 50 run c=dark ; ⛈️ 75 y20 s1.4
+Ngày 10 tháng 7. Trời đổ mưa trở lại. Hôm nay phải đưa ra năm người, thay vì bốn. Chưa hôm nào làm nhiều tới vậy.
+Không còn ngày mai để dành nữa. Hoặc hôm nay, hoặc không bao giờ.
+@ paper : 🤿 34 y45 s1.6 ; 👦 66 y45 s1.6 ; "Quá rộng!" 50 y80 s1.2 c=red +1
+Em bé nhất đội được đưa ra gần cuối cùng, và mặt nạ thì quá rộng so với khuôn mặt em. Đeo cái nào cũng hở.
+Các bác lục được một chiếc mặt nạ khác, màu hồng, loại khác hẳn. Thử, và nó vừa khít. Không ai nói gì, mọi người chỉ thở ra.
+@ cave black : diver 40 swim shock c=dark ; kid 54 swim sleepy ; line 10 70 34 62 s3 c=yellow ; ❓ 74 y40 s1.4 +1
+Rồi với một trong những người ra sau cùng, tai họa suýt ập đến. Giữa đoạn ngập, người thợ lặn tuột mất sợi dây dẫn. Tối đen. Một tay ông đang ôm một đứa trẻ ngủ mê.
+Ông mò mẫm vài phút dài như cả đời, nắm được một sợi dây điện, lần theo nó, và ngoi lên ở nhầm một khoang trước đó. Có bác sĩ Harris ở ngay đấy. Họ đi tiếp cùng nhau.
+@ mountain dusk : kid 20 happy ; you 32 happy ; kid 44 happy c=red ; man 58 happy c=green ; "13 / 13" 80 y35 s1.8 +1
+Chiều tối hôm ấy, hải quân Thái đăng một dòng ngắn: chúng tôi không biết đây là phép màu, là khoa học, hay là cái gì nữa. Cả mười ba Lợn Rừng đã ra khỏi hang.
+Mười ba trên mười ba. Không ai trong số những người lập kế hoạch dám tin con số đó.
+@ cave waves shake : 🚜 24 y50 s1.2 ; ❌ 24 y50 s1.0 +1 ; man 50 run scared ; man 64 run scared c=red ; man 78 run scared c=green
+Nhưng câu chuyện còn một phút nữa. Khi các em đã an toàn, trong hang vẫn còn mấy chục người đang thu dọn đồ, cách cửa hang hơn một cây số.
+Đúng lúc ấy, máy bơm chính bị hỏng.
+@ cave waves : man 30 run scared to70 ; man 16 run scared c=red to56 ; diver 6 run c=black to42 ; "Chạy!" 70 y20 s1.4 +1
+Nước bắt đầu dâng lên rất nhanh. Đèn pha loang loáng trong đường hầm. Có tiếng hét. Tất cả vứt lại đồ đạc và chạy.
+Những người cuối cùng là các đặc nhiệm đã ở lại với bọn trẻ suốt tám ngày qua. Nước đuổi sát gót chân.
+@ mountain night raining : diver 34 happy c=black ; doctor 52 happy ; 🌊 78 y66 s1.4
+Họ ra kịp. Ít lâu sau, chỗ đó lại chìm trong nước.
+Nếu máy bơm hỏng sớm hơn vài tiếng thôi, bạn đã được nghe câu chuyện này với một kết thúc khác hẳn.
+== Sau đó | calm
+@ hospital : kid 22 happy ; you 38 happy ; kid 54 happy c=red ; woman 78 cry happy ; 🪟 66 y40 s1.2
+Các em phải nằm viện theo dõi, chỉ được nhìn bố mẹ qua cửa kính. Trung bình mỗi em sụt chừng hai cân. Việc đầu tiên các em xin là cơm thịt xào húng quế.
+Chuyện thuốc mê thì lúc đầu người ta không nói rõ. Nhiều em tỉnh dậy và tưởng mình vừa chợp mắt một lát.
+@ field dawn : 🕯️ 24 y60 s1.0 ; kid 40 bow ; you 52 bow ; kid 64 bow c=red ; monk 80 pray c=orange hat=none
+Mười một em đã xuống tóc đi tu một thời gian ngắn, để tưởng nhớ người đã nằm lại vì mình, anh Saman Kunan.
+Hơn một năm sau, một đặc nhiệm Thái nữa, anh Beirut Pakbara, cũng qua đời vì nhiễm trùng máu mắc phải trong lần cứu hộ đó.
+@ office : man 30 smug c=red ; man 48 stand c=teal ; 🎖️ 72 y42 s1.2 ; "Có gì đâu mà" 40 y18 +1
+Các thợ lặn được trao huân chương. Người ta hỏi họ thấy mình có phải anh hùng không. Họ gãi đầu. Họ bảo mình chỉ có một sở thích kỳ lạ, và hôm đó bỗng nhiên nó có ích.
+Bác sĩ Harris thì kể rằng, chính hôm xong việc, ông nhận được tin bố mình vừa mất ở nhà.
+== Điều còn lại trong hang | epic
+@ cave : 🥾 24 y68 s0.7 ; 🔦 40 y68 s0.6 ; 📏 58 y68 s0.6 ; "10.000 người" 50 y25 s1.6 +1
+Khi bạn cộng tất cả lại, sẽ thấy một điều khá lạ. Không có một người hùng duy nhất nào ở đây cả.
+Có người nông dân mất vụ lúa. Có người giặt đồ lặn mỗi đêm. Có người nấu cơm. Có ông chú tự chế đồ lặn trong nhà kho. Có anh huấn luyện viên biết ngồi thiền.
+@ cave black : you 50 sit ; ✨ 70 y40 s0.8 beat +1
+Bỏ bớt bất kỳ mảnh nào, có lẽ con số không còn là mười ba.
+Và ở chính giữa là mười hai cậu bé, ngồi trong bóng tối tuyệt đối suốt chín ngày, và không ai bỏ ai.
+@ mountain dawn : kid 24 happy ; you 38 happy ; ⚽ 50 y70 s0.7 ; ☀️ 76 y25 s1.0 rise ; "Hít vào... thở ra" 50 y14 s1.0 +1
+Nên nếu có lúc nào bạn thấy mình bị kẹt trong một chỗ tối, và không biết phải làm gì tiếp theo...
+Hãy làm như họ. Ngồi yên lại. Ở gần nhau. Hít vào, thở ra. Và nhớ rằng, có thể ngay lúc này, ai đó đang bơi về phía bạn.

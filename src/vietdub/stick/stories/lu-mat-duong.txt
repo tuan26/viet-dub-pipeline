@@ -1,0 +1,204 @@
+title: Cơn sóng thần bằng mật đường từng nhấn chìm một khu phố
+about: Boston, tháng 1 năm 1919: hơn tám triệu lít mật đường tràn ra phố, nhanh hơn người chạy.
+source: History: The Great Molasses Flood of 1919 | https://www.history.com/articles/the-great-molasses-flood-of-1919
+source: NPR: A Look Back at Boston's Great Molasses Flood | https://www.npr.org/2019/01/13/684894921/after-100-years-a-look-back-at-bostons-great-molasses-flood-of-1919
+source: Popular Science: In 1919, a deadly wave of molasses killed 21 people | https://www.popsci.com/science/great-molasses-flood-boston/
+source: Bang Massachusetts: Molasses Flood | https://www.sec.state.ma.us/divisions/state-house-tours/did-you-know/Molasses-Flood.htm
+tags: lũ mật đường, Boston 1919, thảm họa kỳ lạ, lịch sử, chuyện có thật
+short: 23-30 | Sơn màu nâu / để giấu chỗ rò | Bồn chứa bị rò, họ xử lý bằng... một thùng sơn
+short: 51-56 | Sóng mật đường / 56 km/giờ | Bạn có chạy nhanh hơn mật đường không?
+short: 69-74 | Càng vùng vẫy / càng chìm sâu | Vì sao ngã xuống mật đường đáng sợ hơn ngã xuống nước?
+== Một buổi trưa ấm bất thường | mystery
+@ street : you 30 walk to45 happy ; kid 70 ; ☀️ 85 y15 s0.9 ; "12:30" 12 y14
+Boston, nước Mỹ, trưa ngày 15 tháng 1 năm 1919. Bạn vừa ăn trưa xong và đang đi bộ ra bến cảng.
+Hôm qua còn rét cắt da. Hôm nay trời ấm lạ thường, người ta cởi bớt áo khoác, ngồi phơi nắng ngoài vỉa hè.
+@ street shake : you 40 shock ; "rầm... rầm... rầm" 60 y25 s1.2 shake
+Rồi mặt đất rung lên. Có tiếng gầm trầm và dài, như một đoàn tàu đang chạy qua đầu bạn.
+Tiếp đó là những tiếng nổ lách tách, liên tục, nghe hệt như súng máy.
+@ street : %wave 24 y52 s2.6 to42 ; you 80 scared L
+Bạn quay lại. Cuối phố có một bức tường đang lao tới. Nó cao hơn ngôi nhà hai tầng. Nó màu nâu đen.
+Và nó có mùi rất thơm.
+@ paper : 🍯 50 y42 s2.6 beat ; "Mật đường" 50 y82 s1.4 +1
+Đó không phải nước. Không phải bùn. Cũng không phải dầu.
+Đó là mật đường. Hơn tám triệu lít mật đường, và nó sắp cuốn phăng cả khu phố này.
+== Mật đường để làm gì mà nhiều thế? | calm
+@ kitchen : granny 30 happy ; 🍪 55 y50 s1.0 ; 🥞 70 y50 s1.0 ; 🍯 84 y50 s1.0
+Mật đường là thứ nước sánh, màu nâu sẫm, còn lại sau khi người ta nấu mía lấy đường. Các bà các mẹ dùng nó làm bánh.
+Nhưng chẳng ai cần tám triệu lít mật để làm bánh quy.
+@ lab : scientist 28 point ; 🍯 48 y50 s1.0 ; arrow 56 50 66 50 ; 🧪 74 y50 s1.0 ; arrow 82 50 90 50 +1 ; 💣 94 y50 s0.8 +1
+Cho mật đường lên men, bạn được cồn. Uống được thì thành rượu rum.
+Còn cồn công nghiệp thì đem làm thuốc nổ. Năm 1915, cả thế giới đang đánh nhau, và thuốc nổ là thứ bán chạy nhất hành tinh.
+@ harbor : 🚢 60 y55 s1.6 float ; rich 24 smug ; 💰 38 y40 s0.9
+Công ty United States Industrial Alcohol muốn có mật thật nhanh, thật nhiều. Tàu chở mật từ vùng Caribe cập cảng Boston.
+Họ cần một chỗ chứa ngay cạnh bến tàu. Một cái bồn. Bồn khổng lồ.
+== Cái bồn cao bằng tòa nhà năm tầng | tense
+@ blue : %tank 50 y50 s3.4 ; you 14 scared ; "15 mét" 82 y30 s1.2 +1 ; "27 mét" 82 y50 s1.2 +1
+Bồn được dựng xong cuối năm 1915, bằng thép tấm ghép với nhau bởi hàng nghìn chiếc đinh tán.
+Nó cao khoảng 15 mét, rộng khoảng 27 mét. Đầy bồn thì nặng cỡ mười ba nghìn tấn, hơn cả một đoàn tàu hỏa dài.
+@ street : %tank 72 y50 s2.6 ; kid 20 run ; woman 34 ; 🏠 48 y62 s1.2
+Và họ dựng nó ở đâu? Ngay giữa khu North End, một trong những khu phố đông người nhất Boston.
+Quanh đó là nhà ở, chuồng ngựa, trạm cứu hỏa, sân chơi. Người sống ở đây phần lớn là dân nhập cư nghèo từ Ý. Chẳng ai hỏi ý kiến họ.
+@ office : rich 30 smug ; 📋 50 y45 s1.0 ; "Kỹ sư?" 72 y30 s1.2 ; ❌ 72 y55 s1.2 +1
+Người được giao xây bồn tên là Arthur Jell. Ông làm bên tài chính.
+Ông không phải kỹ sư. Ông không đọc được bản vẽ kỹ thuật. Và ông cũng không nhờ ai đọc hộ.
+@ harbor : 📅 25 y40 s1.3 ; 🚢 70 y55 s1.6 to55 ; man 40 run ; "Nhanh lên!" 40 y25
+Bình thường, bồn mới phải được bơm đầy nước để thử xem có rò không. Nhưng thế thì tốn thời gian, mà chuyến tàu chở mật đầu tiên sắp cập cảng rồi.
+Thế là người ta bơm vào đáy bồn đúng mười lăm phân nước. Không thấy rò. Đạt!
+== Cái bồn biết khóc | tense
+@ street : %tank 60 y50 s3.0 ; 💧 48 y60 s0.6 drop ; 💧 58 y55 s0.6 drop ; 💧 70 y62 s0.6 drop ; kid 20 happy
+Ngay từ ngày đầu, cái bồn đã rò. Mật rỉ ra từ các mối ghép, chảy thành những vệt dài như nước mắt.
+Trẻ con trong xóm mê lắm. Chúng mang xô, mang cốc tới hứng, rồi lấy que chấm mật ăn như kẹo mút.
+@ street : %tank 62 y50 s3.0 ; "rên... rên..." 62 y18 s1.0 shake ; man 22 scared c=grey
+Mỗi lần bơm mật vào, bồn lại kêu. Tiếng thép oằn mình, trầm và dài, nghe như ai đang rên.
+Một công nhân sợ tới mức nửa đêm bật dậy chạy ra kiểm tra xem nó còn đứng đó không.
+@ office : man 30 point angry c=grey ; rich 68 smug ; ✋ 80 y40 s0.8 +1
+Anh ta gom những mảnh thép bong ra từ thành bồn, đặt thẳng lên bàn sếp.
+Sếp nhún vai. Theo lời kể lại, ông đáp rằng cái bồn vẫn đứng đó, có làm sao đâu.
+@ street : %tank 62 y50 s3.0 ; man 26 up c=brown hold=🪣 ; "Sơn nâu" 24 y20 s1.2 +1
+Nhưng dân trong xóm cứ phàn nàn mãi. Cuối cùng công ty cũng hành động.
+Họ sơn cái bồn thành màu nâu. Cho trùng với màu của mật, để không ai nhìn thấy chỗ rò nữa.
+== Người đàn ông chạy trong đêm | mystery
+@ street night : man 20 run c=grey to55 scared ; %tank 82 y50 s2.4 ; ⭐ 40 y15 s0.5
+Hãy nói thêm về anh công nhân kia, vì anh là người duy nhất trong chuyện này làm đúng mọi thứ. Tên anh là Isaac Gonzales.
+Việc của anh là trông cái bồn. Anh nghe nó kêu suốt cả ngày, và tối về nhà, anh vẫn nghe thấy nó trong đầu.
+@ bedroom night : man 40 lie scared c=grey ; %tank 74 y35 s1.4 shake ; 💭 60 y25 s1.0
+Có những đêm mùa hè, đúng hai giờ sáng, anh bật dậy khỏi giường, mặc quần áo, rồi chạy bộ qua nửa thành phố Boston.
+Chỉ để đứng dưới chân cái bồn, nhìn nó một lúc, thấy nó còn nguyên, rồi lại chạy về nhà ngủ tiếp.
+@ harbor night : man 34 guard c=grey ; %tank 68 y50 s2.6 ; "?" 34 y25 s1.2
+Anh còn xin ngủ luôn trong một căn lán nhỏ dưới chân bồn, để nếu có chuyện gì thì kịp báo cho mọi người.
+Anh báo cáo hết lần này tới lần khác. Rồi cuối cùng, mệt mỏi, anh bỏ việc và đi lính. Khi thảm họa xảy ra, chẳng còn ai chạy trong đêm nữa.
+== Chuyến tàu cuối | calm
+@ field dawn : 🕊️ 30 y30 s1.0 float ; soldier 45 happy ; woman 60 happy ; 🎉 78 y35 s1.0
+Tháng 11 năm 1918, chiến tranh kết thúc. Không ai cần nhiều thuốc nổ như trước nữa.
+Đáng lẽ câu chuyện cái bồn cũng nên kết thúc ở đây.
+@ court : judge 50 ; 🍺 28 y45 s1.2 ; ❌ 28 y45 s1.4 +1 ; "1919" 78 y25 s1.2
+Nhưng nước Mỹ sắp sửa cấm rượu. Ai cũng biết luật đang tới rất gần.
+Người ta nghĩ công ty muốn tranh thủ nấu thật nhiều cồn trước khi cửa đóng lại. Nên họ gọi thêm mật.
+@ harbor dusk : 🚢 32 y56 s1.8 ; %tank 76 y48 s2.4 ; line 42 55 62 45 s6 c=brown
+Ngày 12 và 13 tháng 1 năm 1919, một con tàu bơm mật lên bồn. Bồn gần như đầy tới miệng.
+Mật mới bơm từ tàu còn ấm. Mật cũ trong bồn thì lạnh ngắt. Ấm nằm dưới, lạnh nằm trên, và chúng bắt đầu trộn vào nhau.
+@ lab : %tank 34 y48 s2.6 ; ⚪ 26 y55 s0.4 rise ; ⚪ 34 y60 s0.4 rise ; ⚪ 42 y55 s0.4 rise ; scientist 74 think
+Có giả thuyết cho rằng mật ấm làm cả bồn lên men, sinh ra khí, đẩy áp suất lên cao thêm.
+Nhưng các kỹ sư sau này tính lại và nói: chẳng cần khí nào cả. Chỉ riêng sức nặng của mật cũng đã quá sức cái bồn rồi.
+@ yellow : bars "Cần có=100,Thực tế=50"
+Vì sao? Vì thép quá mỏng. Ở nhiều chỗ, thành bồn chỉ dày khoảng một nửa so với mức an toàn.
+Không những mỏng, thép còn pha thiếu mangan, nên khi trời lạnh thì giòn như bánh đa. Loại thép giống như của tàu Titanic.
+== 12 giờ 40 phút | epic
+@ street : man 24 c=brown sit ; man 38 c=grey sit happy ; 🥪 32 y50 s0.6 ; 🐴 66 y60 s1.4 ; girl 84
+Trưa ngày 15, nhiệt độ lên khoảng năm độ. Với tháng 1 ở Boston thì đó là một ngày đẹp trời.
+Công nhân ngồi ăn trưa ngoài trời. Ngựa đứng gặm cỏ khô. Mấy đứa trẻ tan học ghé qua nhặt củi, và tiện tay chấm mật ăn.
+@ red shake flash : %tank 50 y50 s3.4 shake ; 💥 50 y40 s2.4 beat +1
+Khoảng 12 giờ 40, đinh tán bắt đầu bật ra. Chúng bay như đạn, găm vào tường nhà bên cạnh. Đó chính là tiếng súng máy mà bạn nghe thấy.
+Rồi cả cái bồn xé toạc. Những tấm thép nặng nhiều tấn văng ra hai phía.
+@ street : %wave 40 y50 s3.4 to52 ; "8 mét" 82 y25 s1.4 +1
+Hơn tám triệu lít mật đổ sập xuống cùng một lúc.
+Con sóng đầu tiên cao khoảng tám mét, rộng khoảng năm mươi mét.
+@ street : %wave 22 y50 s2.6 to40 ; you 72 run scared ; count 0 56 50 18 "km/giờ"
+Bạn quay đầu bỏ chạy. Mật đường thì chậm mà, phải không? Người Mỹ có câu ví ai lề mề là chậm như mật tháng Giêng.
+Con sóng này chạy khoảng 56 cây số một giờ. Người chạy nhanh nhất hành tinh, trên đường khô ráo, giày xịn, cũng chỉ đạt hơn 44, và chỉ trong vài giây.
+@ dark : "Bạn: 20 km/giờ" 50 y35 s1.2 ; "Mật: 56 km/giờ" 50 y58 s1.6 c=gold +1
+Còn bạn thì đang mặc áo khoác dày, đi giày da, trên đường lát đá.
+Bạn không thoát được đâu. Không ai thoát được bằng cách chạy.
+@ street shake : 🏠 60 y50 s1.8 to72 r12 ; 🚒 40 y60 s1.2 r-15 ; %wave 18 y52 s2.6 to30
+Con sóng nhấc bổng những ngôi nhà gỗ khỏi nền móng. Trạm cứu hỏa bị đẩy trượt đi, suýt lao xuống biển.
+Xe tải, xe ngựa, tủ gỗ, tất cả cuốn theo như đồ chơi trong bồn tắm.
+@ street shake : line 10 40 90 40 s8 c=grey ; 🚃 24 y32 s1.4 ; %tank 76 y66 s1.0 r40 ; ❗ 58 y25 s1.0 beat +1
+Một mảnh thép của cái bồn văng trúng chân cột của đường tàu điện trên cao. Đường ray oằn xuống.
+Ngay lúc đó có một đoàn tàu vừa chạy qua. Người lái tàu kịp nhìn thấy, chạy bộ ngược lại chặn chuyến sau. Hàng trăm người thoát chết nhờ anh ấy.
+== Cậu bé trên đỉnh sóng | tense
+@ street : kid 20 walk to40 ; girl 32 walk to52 ; girl 44 walk to64 ; 🪵 26 y50 s0.5 ; 🏫 84 y50 s1.2
+Trong số những đứa trẻ có mặt hôm đó có một cậu bé tên Anthony. Cậu đang trên đường đi học về cùng các chị em gái.
+Con sóng tới từ phía sau lưng. Bọn trẻ thậm chí không kịp quay đầu lại để xem đó là cái gì.
+@ street shake : %wave 40 y52 s3.0 to60 ; kid 52 fall shock y40 to70
+Nó nhấc cậu lên tận đỉnh, và cậu lăn đi trên đó như một viên sỏi bị sóng biển cuốn. Rồi con sóng thấp dần, thả cậu xuống, và mật trùm qua đầu.
+Cậu nghe tiếng mẹ gọi tên mình. Cậu muốn trả lời, nhưng cổ họng đã đặc cứng.
+@ hospital dim : kid 40 lie dead ; "Một tấm khăn trắng" 50 y22 s1.0 ; girl 70 cry +1
+Cậu ngất đi. Khi người ta tìm thấy, họ tưởng cậu đã chết, và đặt cậu nằm chung với những người xấu số, phủ khăn lên.
+Rồi cậu mở mắt ra. Trước mặt cậu là mấy chị em gái đang nhìn chằm chằm. Anthony sống, và về sau kể lại chuyện này cho cả gia đình.
+@ room : man 30 sleep c=green ; 🛏️ 34 y68 s1.4 ; %wave 78 y60 s2.2 to60
+Cách đó không xa, một người đàn ông tên Martin đang ngủ trưa vì tối hôm trước làm việc khuya. Anh tỉnh dậy trong tình trạng cả căn nhà đang trôi.
+Trong bóng tối, anh túm được khung giường của mình, leo lên nó như leo lên một cái bè, rồi kéo được cả người chị lên theo. Mẹ của họ thì không may mắn như vậy.
+== Bơi trong mật | tense
+@ twilight : you 50 swim scared ; ⚪ 40 y40 s0.3 rise ; "nặng gấp rưỡi nước" 50 y18 s1.0 +1
+Con sóng nuốt lấy bạn. Bạn nghĩ: mình biết bơi mà.
+Mật đường nặng gấp rưỡi nước, nên thật ra bạn sẽ nổi. Vấn đề là chuyện khác.
+@ paper : 🌊 28 y45 s1.6 ; 🍯 72 y45 s1.6 ; "x 1" 28 y75 ; "đặc hơn vài nghìn lần" 70 y75 s0.9 +1
+Nó đặc. Đặc hơn nước hàng nghìn lần.
+Khi bạn quạt tay trong nước, nước trôi ra sau, bạn trôi tới trước. Trong mật, bạn quạt tay tới, rồi kéo tay về, và bạn lại đúng về chỗ cũ.
+@ yellow : 🦠 50 y42 s2.6 bob ; "Vi khuẩn bơi kiểu này" 50 y82 s1.1 +1
+Các nhà khoa học bảo rằng, bơi trong mật giống như làm một con vi khuẩn bơi trong nước.
+Càng vùng vẫy, bạn càng kiệt sức. Và mỗi hơi thở đều có thể kéo mật vào mũi, vào họng.
+@ street snowing : you 45 cower cold ; 🌡️ 72 y40 s1.4 ; %wave 88 y70 s0.8
+Tệ hơn nữa: khi trời lạnh, mật đặc lại rất nhanh. Tràn ra ngoài rồi, nó nguội dần, và biến thành một thứ keo.
+Lúc 12 giờ 45, bạn còn cử động được. Tới chiều tối, thì thứ quanh người bạn gần như là xi măng.
+@ street : sailor 26 run ; sailor 40 run ; sailor 54 run ; 🚢 82 y40 s1.2 ; "116 thủy thủ" 50 y16 s1.1 +1
+May cho bạn, ngoài cảng có một con tàu huấn luyện của hải quân. Hơn một trăm học viên chạy tới chỉ sau vài phút.
+Họ lội vào giữa đống mật ngập tới gối, tới bụng, kéo từng người ra. Chính họ cũng dính chặt và phải kéo lẫn nhau.
+@ hospital : doctor 30 ; nurse 48 ; you 72 lie sick ; 💇 60 y30 s0.7 ; 🍯 86 y60 s0.7
+Ở bệnh viện, bác sĩ phải lấy tay móc mật ra khỏi miệng và mũi nạn nhân, rồi cắt quần áo và cả tóc họ.
+Tay nắm cửa dính. Sàn dính. Điện thoại dính. Mọi thứ trong bệnh viện đều dính.
+== Dưới sàn trạm cứu hỏa | sad
+@ dark : line 10 35 90 35 s8 c=grey ; man 34 lie scared c=red ; man 64 lie scared c=red ; %wave 86 y70 s1.0
+Trong khi đó, mấy người lính cứu hỏa bị kẹt dưới trạm đổ sập. Trần nhà chỉ cách sàn chưa tới nửa mét.
+Mật dâng tới cằm. Họ phải ngửa mặt lên, gõ vào tường để người bên ngoài nghe thấy.
+@ dark : 🕯️ 50 y40 s1.4 ; "4 giờ" 50 y72 s1.6 +1
+Đồng đội cưa từng tấm ván để tới chỗ họ. Mất khoảng bốn tiếng.
+Hầu hết được kéo ra còn sống. Một người, George Layhe, đã kiệt sức và không giữ đầu mình ở trên mặt mật được nữa.
+@ street grey : 🐴 50 y62 s1.6 r90 ; man 24 sad ; police 78 sad
+Tiếng kêu ám ảnh nhất ngày hôm đó, theo lời nhiều nhân chứng, là tiếng những con ngựa.
+Càng giãy, chúng càng lún. Không ai kéo nổi chúng ra. Cảnh sát đành phải nổ súng để chúng khỏi chịu đau đớn.
+@ paper : "21 người chết" 50 y35 s1.6 ; "150 người bị thương" 50 y62 s1.3 +1
+Hai mươi mốt người chết. Người trẻ nhất là hai đứa bé mười tuổi, đang đi nhặt củi.
+Khoảng một trăm năm mươi người bị thương. Có nạn nhân tới bốn tháng sau mới được tìm thấy, dưới bến cảng.
+== Dọn dẹp cả thành phố | happy
+@ street : man 24 hold=🧹 c=brown ; woman 40 hold=🪣 ; man 58 hold=🧹 c=green ; "???" 78 y30 s1.4
+Giờ thì làm sao dọn tám triệu lít keo? Lính cứu hỏa thử lấy nước ngọt xịt. Chẳng ăn thua, mật cứ trơ ra.
+Rồi có người nhớ rằng nước biển rửa trôi được mật. Họ bơm thẳng nước cảng lên phố, rồi rải cát.
+@ harbor : %wave 34 y66 s1.4 float ; %wave 54 y66 s1.4 float ; ⛵ 78 y50 s1.0 float ; "Nâu tới mùa hè" 50 y18 s1.1 +1
+Riêng việc dọn dẹp mất hàng chục nghìn giờ công.
+Nước cảng Boston có màu nâu cho tới tận mùa hè.
+@ city : 👟 20 y60 s0.9 to80 ; 📞 35 y35 s0.8 ; 🚋 60 y40 s1.0 ; 🚪 80 y35 s0.9 ; 🍯 50 y20 s0.7 drop
+Trong khi đó, người đi xem mang mật trên đế giày về khắp thành phố. Lên tàu điện, vào nhà trọ, vào rạp hát.
+Ngồi đâu cũng dính. Nhấc ống nghe điện thoại công cộng, mặt bạn dính luôn vào đó.
+@ street : granny 34 happy ; kid 50 ; 👃 68 y40 s1.0 ; ☀️ 85 y15 s0.9
+Dân ở North End kể rằng, nhiều chục năm sau, cứ những ngày hè nóng nực, khu phố lại thoang thoảng mùi mật.
+Có thật là mùi mật còn ở đó, hay chỉ là ký ức? Không ai chứng minh được. Nhưng chuyện ấy ai cũng kể.
+== Ai làm nổ cái bồn? | mystery
+@ court : judge 50 ; rich 26 point angry ; 💣 74 y45 s1.2
+Người dân kéo nhau ra tòa, hơn một trăm vụ kiện gộp làm một.
+Công ty có ngay một câu trả lời: không phải lỗi chúng tôi. Đó là bom! Bọn vô chính phủ đã đặt bom.
+@ court : man 28 ; man 38 c=grey ; woman 48 ; 📜 70 y45 s1.6 ; count 0 900 70 18 "nhân chứng"
+Nghe cũng có lý, vì thời đó đúng là hay có vụ đánh bom. Nhưng không ai tìm thấy quả bom nào.
+Vụ kiện kéo dài nhiều năm, với hơn chín trăm nhân chứng, và biên bản dài hàng chục nghìn trang.
+@ court : officer 30 point ; rich 70 shock ; ⚖️ 50 y30 s1.3
+Trong phiên tòa, luật sư hỏi ông Arthur Jell: trước khi dùng, ông có nhờ kỹ sư nào kiểm tra cái bồn không?
+Ông trả lời: không. Tất cả đều nghe thấy.
+@ paper : "Lỗi của công ty" 50 y30 s1.4 ; 💰 50 y58 s1.6 ; "≈ 7.000 đô mỗi gia đình" 50 y84 s1.0 +1
+Năm 1925, kết luận được đưa ra: không có bom. Cái bồn sập vì nó quá yếu, và công ty phải chịu trách nhiệm.
+Họ trả hơn sáu trăm nghìn đô la, tương đương nhiều triệu đô ngày nay. Mỗi gia đình có người chết được khoảng bảy nghìn.
+== Một trăm năm sau, trong phòng thí nghiệm | calm
+@ lab : scientist 24 point ; student 40 ; 🍯 60 y48 s1.4 ; 🧊 78 y48 s1.2 ; ⏱️ 90 y30 s0.8
+Câu hỏi cứ lơ lửng suốt gần một thế kỷ: làm sao một thứ chậm chạp như mật lại chạy nhanh đến vậy?
+Năm 2016, một nhóm ở đại học Harvard quyết định trả lời. Họ mua mật đường, bỏ vào tủ lạnh, rồi đổ nó xuống một mô hình thành phố thu nhỏ.
+@ blue : %wave 28 y50 s2.4 to50 ; arrow 50 30 78 30 c=red ; "Nặng = nhanh" 74 y50 s1.2 +1
+Hóa ra lúc đầu, độ dẻo của mật chẳng quan trọng gì. Thứ quyết định là nó quá nặng, mà lại đang ở quá cao. Trọng lực kéo nó xuống, thế là nó phóng đi.
+Tốc độ 56 cây số một giờ mà các báo cáo thời đó nêu ra, khi tính lại, hoàn toàn có thể xảy ra.
+@ blue : %wave 60 y60 s1.6 still ; 🌡️ 24 y45 s1.4 ; "Dẻo hơn 4 lần" 60 y25 s1.2 +1
+Phải tới khi con sóng dàn mỏng ra và chậm lại, độ dẻo mới lên tiếng. Và lúc đó là lúc nguy hiểm nhất với người mắc kẹt.
+Khi trời tối và lạnh dần, mật có thể đặc thêm tới bốn lần. Giá như chuyện này xảy ra vào mùa hè, có lẽ nhiều người đã được kéo ra kịp.
+== Thứ còn lại sau cơn lũ | epic
+@ office : scientist 30 write ; 📐 50 y42 s1.2 ; 📋 68 y42 s1.2 ; ✅ 68 y42 s0.8 +1
+Đó là một trong những lần đầu tiên người dân bình thường ở Mỹ kiện một công ty lớn như vậy, và thắng.
+Sau đó, các bang bắt đầu siết luật: muốn xây công trình, bản vẽ phải có kỹ sư ký tên. Phải tính toán. Phải có người kiểm tra.
+@ city : 🏢 30 y50 s1.6 ; 🏗️ 55 y48 s1.6 ; 🌉 80 y55 s1.2 ; you 14 happy
+Nghe thì hiển nhiên. Nhưng rất nhiều điều hiển nhiên hôm nay được viết ra từ một thảm họa hôm qua.
+Mỗi lần bạn bước vào một tòa nhà mà không phải lo nó sập, có một chút công của vụ mật đường ấy.
+@ street clear : 🌳 25 y60 s1.4 ; 🌳 78 y60 s1.4 ; kid 45 run happy ; ⚾ 58 y55 s0.6 ; 🪧 90 y62 s0.8
+Ngày nay, chỗ cái bồn từng đứng là một công viên. Trẻ con chơi bóng ở đó.
+Có một tấm biển nhỏ kể lại câu chuyện. Nhiều người đi ngang, đọc xong, tưởng ai đó đùa.
+@ dark : 🍯 50 y38 s1.8 ; "Tiếng rên" 20 y75 ; "Vết rò" 48 y75 +1 ; "Lời cảnh báo" 78 y75 +1
+Nhưng điều đáng nhớ nhất không phải là mật. Mà là cái bồn ấy đã báo trước suốt ba năm. Nó rên. Nó rò. Có người đã mang bằng chứng đặt lên bàn.
+Và câu trả lời là một thùng sơn màu nâu.
+@ yellow : you 35 think ; 🎨 62 y42 s1.6 ; "?" 82 y35 s2.0 +1
+Nên lần tới, khi có thứ gì đó kêu lạ, rỉ nước, hay nứt ra, và ai đó bảo bạn: kệ đi, có sao đâu...
+Hãy hỏi xem họ đang sửa nó, hay chỉ đang sơn lại.

@@ -1,0 +1,156 @@
+title: Vượt ngục Alcatraz bằng thìa và áo mưa: họ còn sống không?
+about: Tháng 6 năm 1962, ba tù nhân biến mất khỏi nhà tù không ai thoát nổi. Tới nay vẫn chưa ai tìm thấy họ.
+source: FBI: Alcatraz Escape | https://www.fbi.gov/history/famous-cases/alcatraz-escape
+source: PBS: Secrets of the Dead, Alcatraz Escape | https://www.pbs.org/wnet/secrets/alcatraz-escape-june-1962-alcatraz-escape/
+source: History: Escape from Alcatraz, June 11, 1962 | https://www.history.com/articles/escape-from-alcatraz-june-11-1962
+source: NPR: 50 Years Later, Mystery Of Alcatraz Escape Endures | https://www.npr.org/2012/06/12/154766199/50-years-later-mystery-of-alcatraz-escape-endures
+tags: Alcatraz, vượt ngục, bí ẩn, FBI, San Francisco, chuyện có thật
+short: 33-38 | Đầu giả bằng / giấy và tóc thật | Lính gác canh cả đêm... ba cái đầu giả
+short: 29-32 | 50 chiếc áo mưa / một con thuyền | Họ may thuyền từ 50 chiếc áo mưa ăn trộm
+short: 72-77 | Họ còn sống? / Bức thư 2013 | Bức thư gửi cảnh sát 50 năm sau vụ vượt ngục Alcatraz
+== Chuông buổi sáng | mystery
+@ prison dawn : police 26 point ; man 66 lie ; "7:00" 12 y14 ; "Dậy!" 26 y22 +1
+Bảy giờ sáng, ngày 12 tháng 6 năm 1962. Bạn là lính gác ở Alcatraz, nhà tù an toàn nhất nước Mỹ, và đang đi điểm danh như mọi ngày.
+Có một tù nhân chưa chịu dậy. Bạn gọi. Anh ta không nhúc nhích. Bạn thò tay qua song sắt, vỗ vào đầu anh ta một cái.
+@ prison : police 32 shock ; %fakehead 62 y80 s0.8 drop ; "cộp" 62 y60 s1.4 +1
+Và cái đầu rơi xuống sàn, lăn vài vòng.
+Bạn chết đứng. Rồi bạn nhìn kỹ. Nó là đầu giả. Có mặt, có mày, có cả tóc.
+@ red shake flash : ❗ 24 y45 s1.4 ; ❗ 50 y45 s1.4 ; ❗ 76 y45 s1.4 ; "3 người" 50 y80 s1.5 +1
+Bạn chạy sang phòng kế bên. Đầu giả. Phòng kế nữa. Cũng đầu giả.
+Ba tù nhân đã biến mất khỏi nơi mà người ta thề rằng không ai có thể ra được. Còi báo động rú lên khắp hòn đảo.
+== Hòn đảo không lối thoát | tense
+@ sea : 🏝️ 60 y55 s2.4 ; 🏢 60 y42 s1.0 ; 🌁 16 y48 s1.0 ; line 24 66 50 66 s3 c=red ; "2 km" 36 y74 s1.0 +1
+Alcatraz là một mỏm đá trơ trọi giữa vịnh San Francisco, cách bờ khoảng hai cây số. Từ sân tù, bạn nghe được cả tiếng nhạc và tiếng cười ở thành phố bên kia.
+Đó là phần độc ác nhất. Tự do ở ngay kia, gần tới mức nghe thấy được.
+@ paper : 🌡️ 22 y42 s1.4 ; "10 - 12°C" 22 y75 ; 🌊 50 y42 s1.4 +1 ; "chảy xiết" 50 y75 +1 ; 🦈 78 y42 s1.4 +1 ; "cá mập?" 78 y75 +1
+Nước quanh đảo lạnh quanh năm, người thường ngâm một lúc là tay chân tê cứng. Dòng thủy triều thì mạnh tới nỗi kéo tuột bạn ra Thái Bình Dương.
+Còn cá mập ăn thịt người? Đó là chuyện lính gác kể để dọa tù nhân. Nhưng ai cũng tin, và thế là đủ.
+@ prison : gangster 22 sit angry ; man 44 sit smug c=grey ; man 66 sit c=grey ; "1 lính gác / 3 tù" 50 y14 s1.0
+Người ta gửi tới đây những kẻ mà các nhà tù khác không giữ nổi. Trùm mafia Al Capone từng ở đây. Cứ ba tù nhân thì có một lính gác, và mỗi ngày điểm danh hơn chục lần.
+Trong gần ba mươi năm, đã có mười bốn vụ vượt ngục. Người thì bị bắt lại, người bị bắn, người chết đuối. Chính thức mà nói, chưa ai thành công.
+== Một ngày trên hòn đá | sad
+@ prison : man 40 sit sad c=grey ; line 20 25 20 85 s5 ; line 60 25 60 85 s5 ; "1,5 mét" 40 y20 s1.0 ; "2,7 mét" 78 y55 s1.0 +1
+Phòng giam của bạn rộng một mét rưỡi, dài chưa tới ba mét. Bạn đứng giữa phòng, dang tay ra, là chạm cả hai bức tường. Có một cái giường, một bồn rửa, một bồn cầu.
+Mỗi người một phòng. Quy định số năm viết rất rõ: bạn được ăn, mặc, ở, và chữa bệnh. Mọi thứ khác đều là đặc ân, và có thể bị lấy đi.
+@ prison : man 24 sit c=grey ; man 38 sit c=grey ; man 52 sit c=grey ; 🍝 70 y55 s1.0 ; "20 phút" 84 y25 s1.0
+Bù lại, đồ ăn ở đây ngon nhất trong các nhà tù Mỹ. Không phải vì tử tế đâu. Người ta tin rằng, hầu hết bạo loạn trong tù bắt đầu từ thức ăn dở.
+Bạn có đúng hai mươi phút để ăn. Rồi lính gác đếm lại từng con dao, cái nĩa. Từng chiếc thìa. Ít nhất là, họ nghĩ rằng mình đã đếm đủ.
+@ shore clear : kid 26 run happy ; girl 40 run happy ; ⚾ 54 y55 s0.6 ; 🏠 74 y58 s1.4 ; "Không ai khóa cửa" 60 y16 s0.9 +1
+Có một chi tiết ít người biết. Trên cùng hòn đảo đó, vài chục gia đình lính gác sinh sống. Trẻ con chơi bóng, câu cá, sáng sáng đi tàu vào đất liền học.
+Về sau chúng kể rằng ở đây an toàn đến mức chẳng nhà nào khóa cửa. Vì tất cả tội phạm đều đã bị nhốt rồi còn gì.
+== Bốn người và một cái lỗ | calm
+@ prison : man 20 think c=grey ; man 42 smug c=grey ; man 56 smug c=grey ; man 78 sit c=grey ; "Morris" 20 y16 s0.9 ; "Anh em Anglin" 49 y16 s0.9 +1 ; "West" 78 y30 s0.9 +1
+Kẻ cầm đầu là Frank Morris. Mồ côi, vào tù ra tội từ nhỏ, và cực kỳ thông minh. Hồ sơ ghi chỉ số thông minh của anh là 133, cao hơn phần lớn dân số.
+Hai người nữa là John và Clarence Anglin, anh em ruột, con nhà nông dân ở Florida, bơi giỏi từ bé. Người thứ tư là Allen West.
+@ prison : man 34 dig c=grey ; 🥄 52 y60 s1.0 ; line 66 60 86 60 s4 ; line 66 60 66 80 s4 ; line 86 60 86 80 s4 ; line 66 80 86 80 s4 ; line 72 60 72 80 s3 ; line 79 60 79 80 s3
+Dưới bồn rửa trong mỗi phòng giam có một ô thông gió nhỏ, vừa bằng tờ giấy tập. Tòa nhà đã cũ. Hơi muối từ biển ngấm vào tường mấy chục năm.
+Một hôm, có người cạo thử quanh ô thông gió bằng một chiếc thìa. Xi măng rơi ra như bánh quy ẩm.
+@ prison night : man 30 dig c=grey ; man 64 sit happy c=grey hold=🪗 ; 🎵 78 y35 s0.8 float ; 🎵 86 y25 s0.7 float
+Thế là họ đào. Đêm này qua đêm khác, bằng những chiếc thìa trộm ở nhà ăn, và cả một cái máy khoan tự chế từ mô tơ máy hút bụi hỏng.
+Tiếng khoan thì to. Nhưng nhà tù cho phép một giờ tập nhạc mỗi tối. Morris chơi đàn accordion. Rất to, và có lẽ không hay lắm.
+@ prison : man 24 smug c=grey hold=🖌️ ; "Tường giả" 60 y30 s1.2 ; 🧻 60 y55 s1.2 +1
+Ban ngày, lỗ được che bằng tấm bìa sơn giống hệt bức tường. Nhìn từ hành lang tối, không ai thấy khác.
+Họ làm việc này suốt khoảng sáu tháng, dưới mắt những người canh gác giỏi nhất nước Mỹ.
+== Xưởng bí mật trên nóc nhà | mystery
+@ blue : line 20 20 20 88 s5 ; line 44 20 44 88 s5 ; "phòng giam" 10 y55 s0.7 ; line 28 20 28 88 s3 c=grey ; line 36 20 36 88 s3 c=grey ; man 32 up c=grey ; "Hành lang ống nước" 72 y35 s0.9 ; arrow 32 40 32 14 c=red +1
+Phía sau các phòng giam là một hành lang kỹ thuật hẹp, đầy ống nước, không có ai canh. Chui qua lỗ là vào đó, rồi trèo theo ống nước lên cao ba tầng.
+Trên nóc dãy phòng giam có một khoảng trống khuất tầm nhìn. Và họ biến nó thành một cái xưởng.
+@ prison night : man 26 write c=grey ; 🧥 46 y55 s0.9 ; 🧥 56 y55 s0.9 ; 🧥 66 y55 s0.9 ; 🧥 76 y55 s0.9 ; count 0 50 60 25 "áo mưa"
+Nhà tù phát cho mỗi người một chiếc áo mưa bằng vải tráng cao su. Bốn người bắt đầu trộm chúng, xin chúng, mượn rồi không trả. Tổng cộng hơn năm mươi chiếc.
+Họ khâu lại, rồi dán mép bằng nhiệt từ ống nước nóng. Cách làm thì học từ một bài trong tạp chí cơ khí mượn ở thư viện nhà tù.
+@ blue : 🚣 34 y50 s2.0 ; "4,3 x 1,8 mét" 34 y82 s1.0 ; 🦺 74 y48 s1.6 +1 ; "áo phao" 74 y82 +1
+Kết quả là một chiếc bè cao su, dài hơn bốn mét, và mấy cái áo phao. Mái chèo làm từ gỗ dán.
+Để thổi phồng bè, họ cải tạo một cây đàn accordion nhỏ thành cái bơm. Bạn không nghe nhầm đâu. Một cây đàn.
+@ prison night : man 24 write smug c=grey ; %fakehead 46 y55 s1.2 ; 💇 62 y50 s1.0 ; 🎨 78 y50 s1.0 ; "Cái đầu giả" 50 y18 s1.0 +1
+Nhưng còn một chuyện. Ban đêm, lính gác đi soi đèn từng giường. Phải có ai đó nằm ở đó chứ.
+Thế là họ nặn đầu người, bằng bột xà phòng, giấy vệ sinh và bụi xi măng. Họ tô màu da bằng sơn trong lớp học vẽ.
+@ prison : man 36 sit c=grey ; man 52 stand smug c=grey hold=✂️ ; 💇‍♂️ 74 y45 s1.2 ; "Tóc thật" 74 y75 +1
+Còn tóc? Một người trong nhóm làm ở tiệm cắt tóc nhà tù. Mỗi ngày anh nhét túi một ít.
+Tóc thật, lông mày thật. Họ còn đặt tên cho mấy cái đầu, như thể đó là những người bạn mới.
+@ prison night : police 28 walk to50 hold=🔦 ; man 74 sleep c=grey ; "..." 74 y50
+Đêm đến, bạn, người lính gác, đi ngang, lia đèn pin qua. Bạn thấy một cái đầu trên gối, một cái chăn phồng lên như có người.
+Bạn đi tiếp. Suốt đêm đó, bạn đã canh gác rất cẩn thận cho ba cục xà phòng.
+== Đêm 11 tháng 6 | epic
+@ prison night : man 24 crawl c=grey to40 ; man 72 dig scared c=grey ; "Đi!" 24 y30 ; "Kẹt rồi!" 72 y30 c=red +1
+Chín giờ rưỡi tối, đèn tắt. Morris nói: đi, ngay đêm nay. Ba người đặt đầu giả lên gối, chui qua lỗ.
+Còn West thì không. Xi măng anh trét để che lỗ đã cứng lại, và cái lỗ giờ quá nhỏ. Anh cào điên cuồng, trong khi các bạn thì thầm ở phía bên kia.
+@ prison night : man 60 dig cry c=grey ; man 20 walk to8 c=grey ; ⏰ 84 y35 s1.0
+Họ chờ. Mười phút. Hai mươi phút. Rồi họ không chờ được nữa.
+Tới gần nửa đêm West mới chui ra được, trèo lên tới mái. Không còn ai. Anh nhìn ra mặt nước đen ngòm, rồi quay về phòng mình, và nằm xuống giường.
+@ city night : line 6 40 94 40 s10 c=grey ; man 26 crawl c=grey y34 ; man 42 crawl c=grey y34 ; man 58 crawl c=grey y34 ; 🔦 86 y20 s1.2 ; "RẦM!" 58 y60 s1.4 shake +1
+Ba người đẩy nắp ống thông hơi để lên mái nhà. Cái nắp rơi, kêu rầm một tiếng giữa đêm khuya.
+Lính gác nghe thấy. Họ dừng lại, lắng tai. Không có gì thêm. Chắc là con mòng biển nào đó. Và họ bỏ qua.
+@ shore night : man 24 pull c=grey ; man 40 push c=grey ; 🚣 58 y70 s1.6 ; man 76 kneel c=grey hold=🪗 ; "≈ 22:30" 14 y14
+Họ bò qua mái, trượt theo ống xuống đất, vượt hai lớp hàng rào có dây thép gai. Tất cả đều khiêng theo chiếc bè.
+Ở góc tối phía bắc hòn đảo, họ quỳ xuống và bơm phồng nó lên. Rồi ba người đàn ông đẩy một con thuyền làm từ áo mưa xuống nước, và chèo vào bóng tối.
+@ sea night fog : man 44 sit c=grey y72 ; man 52 sit c=grey y72 ; man 60 sit c=grey y72 ; 🚣 52 y76 s2.4 float
+Đó là lần cuối cùng có người chắc chắn biết được họ đang ở đâu.
+== Cuộc săn người | tense
+@ sea grey : 🚁 24 y25 s1.2 float ; 🚤 40 y62 s1.2 float ; 🚤 70 y66 s1.2 float ; 🐕 86 y74 s0.9 ; "FBI" 60 y20 s1.6
+Trực thăng, tàu tuần tra, chó nghiệp vụ, hàng trăm người. Một trong những cuộc truy lùng lớn nhất nước Mỹ thời đó.
+Và West, người ở lại, đã khai hết. Theo anh, kế hoạch là chèo sang đảo Angel gần đó, bơi tiếp vào đất liền, trộm một chiếc xe, trộm quần áo, rồi biến mất.
+@ paper : 🚣 22 y45 s1.2 ; "mái chèo" 22 y75 s0.9 ; 📷 50 y45 s1.2 +1 ; "ảnh gia đình" 50 y75 s0.9 +1 ; 🦺 78 y45 s1.2 +1 ; "áo phao" 78 y75 s0.9 +1
+Người ta tìm được gì? Một mái chèo gần đảo Angel. Một túi chống nước tự chế, bên trong có ảnh người thân và địa chỉ liên lạc. Vài mảnh áo mưa. Một chiếc áo phao trôi gần cầu Cổng Vàng.
+Không có bè. Không có thi thể nào trong vịnh. Không một ai.
+@ office : police 26 think ; "Không có xe mất cắp" 64 y28 s0.9 ; "Không có quần áo mất cắp" 64 y48 s0.9 ; "Không có gì cả" 64 y68 s1.1 c=red +1
+Cảnh sát rà soát mọi vụ trộm trong vùng đêm đó, và nói rằng không có vụ nào khớp với kế hoạch. Nhưng về sau, có tài liệu nhắc tới một chiếc xe Chevrolet màu xanh bị mất ở gần đó đúng ngày hôm ấy.
+Tức là ngay cả chuyện đơn giản nhất cũng có hai phiên bản.
+@ sea : man 50 lie dead y76 ; 🚢 74 y50 s1.6 ; "Một tháng sau" 30 y16 +1
+Khoảng một tháng sau, một con tàu Na Uy nhìn thấy một thi thể trôi ngoài khơi, mặc quần áo giống đồ tù. Họ không vớt lên, và chỉ báo lại rất lâu sau đó.
+Có phải một trong ba người không? Không ai biết, và sẽ không bao giờ biết được nữa.
+== Nước lạnh, hay tự do? | mystery
+@ lab : scientist 24 point ; 🖥️ 50 y48 s1.4 ; 🌊 76 y48 s1.4
+Năm 2014, các nhà khoa học Hà Lan dựng lại dòng chảy của vịnh đêm đó trên máy tính, rồi thả vào hàng nghìn chiếc bè ảo.
+Kết quả làm ai cũng ngạc nhiên, vì nó phụ thuộc hoàn toàn vào một điều rất nhỏ: họ xuống nước lúc mấy giờ. Mà điều đó thì không ai biết chính xác.
+@ blue : "Trước 23:00" 50 y22 s1.0 ; "ra đại dương, chết" 50 y34 s0.8 c=red ; "Khoảng 0:00" 50 y52 s1.2 +1 ; "có thể SỐNG" 50 y66 s1.1 c=green +1 ; "Sau 1:00" 50 y82 s0.9 +1
+Đi quá sớm, thủy triều kéo họ thẳng ra Thái Bình Dương. Đi quá muộn, nước đẩy họ vào sâu trong vịnh, và họ sẽ bị phát hiện lúc trời sáng.
+Nhưng nếu xuống nước quanh nửa đêm, và chèo thật khỏe lên hướng bắc, họ có thể chạm bờ gần cầu Cổng Vàng. Và khi đó, rác sẽ trôi về phía đảo Angel. Đúng chỗ người ta tìm thấy mái chèo.
+@ harbor : man 20 stand happy ; man 34 stand happy c=green ; 🚣 60 y66 s1.6 ; "Đã làm lại được!" 50 y16 +1
+Một nhóm làm chương trình truyền hình cũng thử thật. Họ may bè từ áo mưa, chọn dòng nước tương tự, và chèo tới được bờ trong chưa tới một tiếng.
+Tất nhiên, họ có tàu cứu hộ đi kèm. Và họ không phải chèo trong bóng tối, với cả đời mình đặt cược ở phía trước.
+== Người bơi được tới bờ | epic
+@ sea night : man 44 swim scared c=grey to64 ; 🧤 56 y50 s0.8 ; 🧤 36 y50 s0.8 ; "12 / 1962" 14 y14 s1.0
+Suốt nhiều năm, câu trả lời chính thức là: không ai bơi nổi qua vịnh này. Rồi chỉ sáu tháng sau vụ của ba người kia, một tù nhân khác tên là John Paul Scott cũng cưa song cửa, trèo ra ngoài.
+Anh nhét những chiếc găng tay cao su thổi phồng vào áo làm phao, rồi nhảy xuống nước, giữa tháng mười hai.
+@ shore : man 40 lie cold c=grey ; kid 62 shock ; kid 74 shock ; "Đã tới bờ!" 40 y25 s1.2 +1
+Sóng đánh anh dạt vào bờ, ngay dưới chân cầu Cổng Vàng. Mấy thiếu niên tìm thấy anh nằm bất tỉnh, lạnh cóng, và gọi cảnh sát.
+Anh bị đưa trở lại đảo. Nhưng anh đã chứng minh được điều quan trọng nhất: có thể bơi tới nơi, và còn sống.
+@ sea clear : man 20 swim happy ; woman 36 swim happy ; man 52 swim happy c=green ; kid 68 swim happy ; "Vui là chính" 50 y20 s1.1 +1
+Ngày nay, năm nào cũng có hàng nghìn người đóng tiền để bơi từ Alcatraz vào bờ, trong một cuộc thi thể thao. Có cả những đứa trẻ chưa tới mười tuổi từng bơi thành công.
+Tất nhiên, họ được luyện tập, có đồ giữ nhiệt, có thuyền đi theo. Nhưng con cá mập huyền thoại thì vẫn chưa ăn thịt ai trong số họ.
+== Những tấm thiệp giáng sinh | calm
+@ room : granny 30 think hold=✉️ ; 🎄 70 y55 s1.6 ; 💐 50 y62 s0.8 ; "Không ký tên" 30 y18 +1
+Nhà Anglin thì chưa bao giờ tin rằng hai anh em đã chết. Gia đình kể rằng có những bó hoa không ghi tên người gửi, và cả những tấm thiệp giáng sinh có nét chữ quen thuộc.
+Trong đám tang của bà mẹ, họ nói rằng có hai người phụ nữ lạ, rất cao, trang điểm rất đậm, đứng lặng một lúc, rồi đi mất.
+@ field hot : man 40 stand c=blue hat=cap ; man 56 stand c=green hat=cap ; 🌴 24 y55 s1.6 ; 🌴 78 y55 s1.6 ; 📷 50 y20 s0.8 ; "Brazil, 1975?" 24 y16 +1
+Họ còn đưa ra một tấm ảnh, được cho là chụp ở một nông trại Brazil năm 1975. Hai người đàn ông đeo kính râm, tóc dài.
+Có chuyên gia nhìn ảnh và nói: rất có thể là họ. FBI thì nói: chưa đủ để kết luận. Kính râm che gần hết khuôn mặt rồi.
+@ office : police 30 shock ; ✉️ 60 y45 s2.0 ; "2013" 86 y20 s1.2
+Rồi năm 2013, cảnh sát San Francisco nhận được một lá thư viết tay. Nó mở đầu thế này: tên tôi là John Anglin. Tôi đã vượt ngục Alcatraz tháng 6 năm 1962 cùng em trai tôi và Frank Morris.
+Tôi 83 tuổi, và sức khỏe đang rất tệ. Tôi bị ung thư.
+@ dark : ✉️ 26 y42 s1.6 ; "Đúng, chúng tôi đều thoát" 66 y32 s0.9 ; "nhưng chỉ vừa kịp" 66 y52 s0.9 +1
+Lá thư viết tiếp: đúng vậy, đêm đó cả ba chúng tôi đều thoát, nhưng chỉ vừa kịp.
+Người viết nói hai người kia đã mất. Và đề nghị: nếu các ông lên truyền hình, hứa chỉ giam tôi không quá một năm và chữa bệnh cho tôi, tôi sẽ nói mình đang ở đâu.
+@ lab : scientist 30 think ; 🔬 52 y50 s1.2 ; 📄 72 y48 s1.2 ; "Không kết luận được" 66 y20 s0.9 +1
+Cảnh sát giữ kín lá thư suốt năm năm. FBI đem đi xét nghiệm dấu vân tay, ADN, chữ viết. Kết quả: không thể khẳng định, cũng không thể bác bỏ.
+Không ai lên truyền hình trả lời. Và người viết thư không bao giờ liên lạc lại nữa.
+== Vụ án chưa đóng | tense
+@ office : police 26 write ; 🗂️ 54 y48 s1.4 ; "FBI: 1979 đóng" 78 y25 s0.8 ; "Cảnh sát tư pháp: vẫn mở" 74 y65 s0.8 +1
+Sau mười bảy năm, FBI đóng hồ sơ, kết luận rằng ba người gần như chắc chắn đã chết đuối. Nhưng cảnh sát tư pháp Mỹ thì không đóng.
+Hồ sơ của họ vẫn mở, cho tới khi có bằng chứng là ba người đã chết, hoặc tới sinh nhật thứ 99 của từng người.
+@ prison grey : 🔓 50 y45 s1.6 ; 🕊️ 74 y30 s1.0 float ; "21 tháng 3, 1963" 50 y16 s1.0
+Còn nhà tù thì không sống lâu được đến thế. Chưa đầy một năm sau vụ vượt ngục, Alcatraz đóng cửa. Nuôi một tù nhân ở đây tốn gấp ba nơi khác, vì cái gì cũng phải chở bằng tàu, kể cả nước uống.
+Và tòa nhà thì mục nát. Mục tới nỗi người ta đào thủng được bằng thìa.
+@ prison : woman 22 stand happy ; kid 34 stand happy ; man 48 stand hold=📱 ; %fakehead 74 y66 s0.8 ; "1 triệu khách / năm" 50 y14 s1.0 +1
+Ngày nay, mỗi năm hơn một triệu người mua vé để được vào cái nơi mà ngày xưa ai cũng chỉ muốn ra.
+Họ đứng trước mấy phòng giam ấy. Cái lỗ vẫn còn đó. Trên gối, người ta đặt lại những cái đầu giả.
+== Bạn nghĩ sao? | epic
+@ paper : "Đã chết" 26 y24 s1.2 ; "Còn sống" 74 y24 s1.2 ; line 50 12 50 88 s4 ; 🌊 26 y56 s1.6 ; 🏖️ 74 y56 s1.6 +1
+Nếu nhìn bằng con mắt lạnh lùng, thì nước lạnh, đêm tối, và một chiếc bè may từ áo mưa. Ba người đàn ông cả đời chưa bao giờ ngừng phạm tội, bỗng dưng im lặng suốt sáu mươi năm. Có lẽ họ đã chết.
+Nhưng nhìn theo cách khác: họ đã làm được chín việc bất khả thi liên tiếp để ra tới mép nước. Có gì lạ, nếu họ làm được thêm việc thứ mười?
+@ prison night : man 40 dig c=grey ; 🥄 58 y60 s1.0 beat ; "Đêm này qua đêm khác" 50 y18 s1.0 +1
+Đây không phải chuyện để cổ vũ cho ba tên cướp ngân hàng. Chúng ở đó là có lý do.
+Nhưng khó mà không nghĩ về chiếc thìa. Mỗi đêm vài hạt xi măng. Sáu tháng. Vào một bức tường mà cả nước Mỹ tin rằng không thể thủng.
+@ sea night fog stars : 🚣 50 y62 s1.6 float ; you 12 think ; "?" 80 y30 s2.0 +1
+Thế nên, lần sau nếu ai bảo bạn rằng bức tường trước mặt là không thể vượt qua, bạn cứ hỏi lại họ một câu thôi.
+Đã có ai cạo thử chưa?

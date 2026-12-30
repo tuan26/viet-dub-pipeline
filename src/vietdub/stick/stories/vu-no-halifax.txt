@@ -1,0 +1,163 @@
+title: Vụ nổ san phẳng một thành phố, và bức điện tín cuối cùng
+about: Halifax, Canada, ngày 6 tháng 12 năm 1917: hai con tàu va nhau, và 20 phút sau cả khu phố biến mất.
+source: Bảo tàng Hàng hải Đại Tây Dương: Vincent Coleman and the Halifax Explosion | https://maritimemuseum.novascotia.ca/stories/vincent-coleman-and-halifax-explosion
+source: The Canadian Encyclopedia: Halifax Explosion | https://thecanadianencyclopedia.ca/en/article/halifax-explosion
+source: Parks Canada: Halifax Explosion | https://www.canada.ca/en/parks-canada/news/2017/12/halifax_explosion.html
+source: Viện Hải quân Mỹ: Blast in Halifax | https://www.usni.org/magazines/naval-history/1997/december/blast-halifax
+tags: Halifax 1917, vụ nổ, Vince Coleman, thế chiến thứ nhất, lịch sử, chuyện có thật
+short: 27-34 | Bức điện cuối: / Vĩnh biệt các cậu | Anh quay lại gửi một bức điện, dù biết mình sẽ chết
+short: 51-56 | Đừng nhìn / ra cửa sổ | Vì sao hàng trăm người mù mắt chỉ vì đứng xem đám cháy?
+short: 70-75 | Cây thông / trả ơn 100 năm | Mỗi năm một thành phố gửi tặng cây thông khổng lồ. Vì sao?
+== Đám cháy đẹp nhất bạn từng thấy | mystery
+@ room dawn : you 34 happy ; 🪟 62 y40 s2.2 ; 🔥 62 y42 s0.8 ; ❄️ 84 y30 s0.7 float
+Halifax, Canada, sáng ngày 6 tháng 12 năm 1917. Bạn đang chuẩn bị tới trường thì nghe tiếng người ta gọi nhau ngoài phố. Có tàu cháy ngoài cảng!
+Bạn chạy tới cửa sổ. Lửa nhiều màu, khói đen cuộn cao hơn cả núi. Đẹp như pháo hoa.
+@ harbor : 🚢 60 y55 s1.8 ; 🔥 58 y40 s1.4 float ; man 14 stand happy ; woman 24 stand happy ; kid 33 stand happy ; kid 42 stand happy
+Cả thành phố đổ ra xem. Thợ đứng ở cửa xưởng. Trẻ con đứng trên hàng rào. Các bà mẹ bế con tới sát cửa kính.
+Không một ai trong số họ biết con tàu đó chở gì.
+@ red : 💣 50 y42 s2.4 beat ; "2.900 tấn" 50 y80 s1.5 +1
+Mà nó chở gần ba nghìn tấn thuốc nổ. Đủ để trở thành vụ nổ do con người tạo ra lớn nhất, cho tới khi có bom nguyên tử.
+Và đồng hồ đang đếm ngược. Bạn còn khoảng hai mươi phút.
+== Thành phố của chiến tranh | calm
+@ harbor : 🚢 24 y52 s1.2 float ; 🚢 50 y50 s1.0 float ; 🚢 74 y53 s1.4 float ; soldier 12 walk ; sailor 88
+Năm 1917, thế chiến thứ nhất đang vào năm thứ tư. Halifax là cảng lớn của Canada ở Đại Tây Dương, nơi tàu từ khắp nước tập hợp lại thành đoàn, rồi mới dám vượt biển sang châu Âu.
+Bến cảng chật kín. Lính, thủy thủ, ngựa, lúa mì, đạn. Năm mươi nghìn dân sống sát ngay trên bờ.
+@ blue : line 10 30 40 45 s8 c=green ; line 10 80 40 60 s8 c=green ; line 60 45 92 30 s8 c=green ; line 60 60 92 80 s8 c=green ; "Eo hẹp" 50 y36 s1.0 ; arrow 24 53 44 53 c=red ; arrow 76 53 56 53 c=blue +1
+Vào sâu trong cảng phải đi qua một chỗ thắt gọi là Eo Hẹp, có nơi chỉ rộng chừng năm trăm mét.
+Luật giao thông ở đây giống như trên đường bộ ở Mỹ: ai cũng phải đi bên phải của mình. Miễn là mọi người đều tuân theo.
+@ harbor dawn : 🚢 26 y55 s1.6 ; "IMO" 26 y30 s1.2 ; 🚢 74 y55 s1.6 ; "MONT-BLANC" 74 y30 s1.2 +1
+Sáng hôm đó, tàu Imo của Na Uy, rỗng ruột, đang vội. Đáng lẽ nó đã khởi hành từ chiều hôm trước, nhưng than tới trễ. Nó chạy nhanh, và chạy ở nhầm bên đường.
+Đi ngược chiều với nó là Mont-Blanc, một con tàu Pháp cũ kỹ, chậm chạp, và lặng lẽ một cách đáng ngờ.
+@ paper : 💣 20 y42 s1.2 ; "axit picric" 20 y75 s0.9 ; 🧨 45 y42 s1.2 ; "TNT" 45 y75 s0.9 ; 🛢️ 80 y42 s1.2 +1 ; "benzol trên boong" 80 y75 s0.8 +1
+Trong bụng Mont-Blanc là hơn hai nghìn tấn axit picric, hai trăm tấn thuốc nổ TNT, và mười tấn bông thuốc súng.
+Rồi, để tận dụng chỗ trống, người ta chất luôn mấy trăm thùng nhiên liệu benzol lên boong. Ngay phía trên đống thuốc nổ. Các thùng này rất dễ cháy.
+@ sea : sailor 30 scared c=navy ; captain 50 think ; 🚩 74 y35 s1.4 ; ❌ 74 y35 s1.2 +1
+Thủy thủ đoàn sợ tới mức cấm hút thuốc, cấm cả mang diêm lên tàu. Đinh đóng trong khoang chứa đều bằng đồng, để không tóe lửa.
+Đáng lẽ tàu chở thuốc nổ phải treo cờ đỏ. Nhưng treo lên thì khác nào mời tàu ngầm Đức tới bắn. Nên họ không treo, và không ai trong cảng biết.
+== Hai con tàu lịch sự | tense
+@ sea dawn : 🚢 20 y56 s1.8 to36 ; 🚢 82 y56 s1.8 to62 ; 📯 30 y30 s0.8 ; 📯 70 y30 s0.8 +1
+Hai tàu nhìn thấy nhau. Mont-Blanc hú một tiếng còi: tôi đang đi đúng bên, anh tránh đi. Imo hú hai tiếng: không, tôi giữ nguyên hướng.
+Hú lại. Trả lời lại. Y như hai người gặp nhau ở hành lang hẹp, cứ cùng bước sang một bên.
+@ sea dawn shake : 🚢 38 y56 s2.0 r8 ; 🚢 62 y56 s2.0 r-8 ; 💥 50 y60 s0.8 +1 ; "8:45" 12 y14
+Phút cuối, cả hai cùng cố tránh. Mont-Blanc bẻ lái, Imo cho máy chạy lùi. Chính cú lùi đó làm mũi Imo quay ngang, và đâm vào sườn Mont-Blanc.
+Cú va rất nhẹ. Nhẹ tới mức, nếu là hai con tàu khác, thì chỉ mất ít tiền sơn lại.
+@ dark : ✨ 50 y40 s1.6 beat ; 🛢️ 30 y60 s1.0 ; 🔥 50 y65 s1.0 +1
+Nhưng khi hai tàu tách nhau ra, thép cọ vào thép, tóe lên những tia lửa. Benzol từ mấy cái thùng vỡ đang chảy loang trên boong.
+Lửa bùng lên ngay lập tức.
+@ sea : 🚣 34 y68 s1.4 to14 ; "CHẠY ĐI!" 24 y25 s1.2 ; 🚢 74 y52 s1.8 ; 🔥 72 y38 s1.2 float
+Thủy thủ trên Mont-Blanc biết chính xác chuyện gì sắp xảy ra. Họ nhảy xuống xuồng, chèo như điên về phía bờ bên kia, vừa chèo vừa hét cảnh báo.
+Họ hét bằng tiếng Pháp. Người dân ở đó nói tiếng Anh. Họ vẫy tay đáp lại.
+== Con tàu trôi | tense
+@ harbor : 🚢 70 y52 s2.0 to54 ; 🔥 68 y36 s1.6 to52 float ; 🚒 18 y64 s1.2 ; man 32 run c=red
+Con tàu đang cháy, không người lái, trôi từ từ về phía Halifax. Nó tấp vào bến số 6, ngay cạnh khu nhà của công nhân, và cây cầu cảng bắt lửa.
+Đội cứu hỏa tới, với chiếc xe chữa cháy có động cơ đầu tiên của Canada. Họ rất tự hào về nó. Họ bắt đầu kéo vòi nước.
+@ office : man 34 write c=blue ; 📻 54 y58 s0.9 ; 🚂 80 y50 s1.2 ; "Ga Richmond" 34 y16
+Cách đó vài trăm mét, trong nhà ga nhỏ, một nhân viên điện báo tên Vince Coleman đang làm việc. 45 tuổi, có vợ, bốn đứa con.
+Một thủy thủ chạy ào vào: tàu đó đầy thuốc nổ! Coleman và sếp đứng bật dậy, chạy ra ngoài.
+@ street : man 40 stand think c=blue ; 🚂 78 y50 s1.6 to66 ; "300 hành khách" 74 y25 s1.0 +1
+Rồi Coleman dừng lại. Anh nhớ ra một chuyện. Chuyến tàu đêm từ Saint John sắp tới, vài phút nữa thôi.
+Trên đó có khoảng ba trăm người. Và đường ray chạy sát ngay bến số 6.
+@ office : man 14 write c=blue ; "Giữ tàu lại." 62 y24 s0.9 ; "Tàu đạn cháy trong cảng, sẽ nổ." 62 y42 s0.8 +1 ; "Chắc đây là bức điện cuối của tôi." 62 y58 s0.8 +1
+Anh quay ngược trở vào. Anh ngồi xuống, và gõ. Giữ tàu lại. Tàu chở đạn đang cháy trong cảng, trôi vào bến số 6, và sẽ nổ.
+Chắc đây là bức điện cuối cùng của tôi. Vĩnh biệt các cậu.
+@ dark : 📻 50 y40 s1.6 ; "..." 50 y70 s1.6 +1
+Dọc tuyến đường sắt, ở từng nhà ga, những người điện báo khác nghe thấy tiếng gõ đó. Các đoàn tàu dừng lại. Và ngay lập tức, họ gọi tiếp đi khắp cả nước.
+Rồi đường dây từ Halifax im bặt.
+== Những người chạy về phía lửa | sad
+@ harbor : %tug 26 y58 s1.4 to40 ; 🚢 74 y52 s1.8 ; 🔥 72 y36 s1.4 float ; man 12 stand c=navy
+Trong khi mọi người đứng xem, vẫn có những người đi ngược về phía đám cháy. Tàu kéo Stella Maris bỏ luôn hai chiếc sà lan đang kéo dở, quay đầu lại, và bắt đầu phun nước vào con tàu.
+Khi thấy không ăn thua, họ quyết định buộc dây kéo nó ra khỏi bến. Họ đang chuẩn bị sợi dây thứ hai, to hơn, thì hết giờ.
+@ street : 🚒 60 y56 s1.8 ; man 24 run c=red ; man 38 run c=red ; man 12 run c=red ; "Patricia" 60 y24 s1.0
+Đội cứu hỏa cũng vậy. Chiếc xe của họ có tên hẳn hoi, là Patricia. Người lái là Billy Wells. Khi vụ nổ xảy ra, anh vẫn đang nắm vô lăng.
+Lúc tỉnh lại, anh thấy mình đứng ở giữa đường, trong tay vẫn còn cầm một mảnh của cái vô lăng đó. Chiếc xe thì không còn nữa.
+@ grave snowing : man 40 stand sad c=red ; 🪦 60 y66 s0.8 ; 🪦 70 y66 s0.8 ; 🪦 80 y66 s0.8 ; 🌹 60 y78 s0.4
+Anh là người duy nhất trong tổ của mình còn sống. Chín lính cứu hỏa Halifax đã hy sinh sáng hôm đó. Tới nay, đó vẫn là ngày đen tối nhất của nghề này ở Canada.
+Họ không biết trên tàu có gì. Nhưng ai làm nghề đó cũng sẽ nói với bạn: có biết thì cũng vẫn phải tới gần thôi.
+== 9 giờ 4 phút 35 giây | epic
+@ red shake flash : 💥 50 y45 s4.0 beat ; "9:04:35" 50 y88 s1.2 +1
+Con tàu biến mất.
+Không phải là vỡ ra. Ba nghìn tấn thép, trong chưa tới một phần giây, bị nghiền thành những mảnh vụn nóng đỏ, và trút xuống thành phố như mưa.
+@ blue : circle 50 y50 s1.0 ; circle 50 y50 s2.0 ; circle 50 y50 s3.2 +1 ; count 0 5000 50 18 "°C" ; "nhanh hơn âm thanh" 50 y84 s1.0 +1
+Tâm vụ nổ nóng khoảng năm nghìn độ. Sóng xung kích lao ra nhanh hơn tiếng động, nghĩa là người ta bị đánh trúng trước khi kịp nghe thấy gì.
+Trong vòng hơn một cây số, gần như không còn ngôi nhà nào đứng. Hai cây số rưỡi đều hư hại nặng.
+@ sea grey : 🌊 50 y55 s3.4 to62 ; count 0 18 80 20 "mét" ; 🏠 88 y62 s1.0
+Nước trong cảng bị đẩy bật ra. Có khoảnh khắc người ta nhìn thấy cả đáy biển. Rồi nó ập trở lại thành một cơn sóng cao tới mười tám mét.
+Nó nhấc chiếc Imo lên và đặt lên bờ. Bên kia cảng, nó cuốn trôi cả ngôi làng của người bản địa Mi'kmaq, đã sống ở đó từ nhiều đời.
+@ city grey : ⚓ 24 y20 s1.6 to62 toy62 spin ; "≈ 3,5 km" 74 y20 s1.3 +1
+Một mảnh mỏ neo nặng hơn nửa tấn bay qua cả thành phố, rơi cách đó khoảng ba, bốn cây số. Tới nay nó vẫn nằm ở chỗ nó rơi.
+Ở cách xa hơn ba trăm cây số, trên một hòn đảo khác, bát đĩa trong tủ rung lên lách cách.
+@ field grey ash : sailor 24 fall shock y50 to62 ; 👢 66 y74 s0.6 +1 ; 🌳 86 y60 s1.4
+Rồi có những chuyện không ai giải thích nổi. Một thủy thủ tên Charles Mayers đang ở trên một con tàu gần đó. Vụ nổ hất anh bay khoảng một cây số.
+Anh rơi xuống sườn đồi, còn sống. Toàn bộ quần áo đã biến mất. Anh chỉ còn lại đúng đôi giày, và nằm nhìn xung quanh, tự hỏi mình đang ở đâu.
+== Tấm kính cửa sổ | sad
+@ room : woman 26 stand happy ; kid 40 stand happy ; 🪟 62 y40 s2.4 ; ✨ 62 y40 s1.6 +1
+Hãy quay lại với khung cửa sổ của bạn. Hàng nghìn người đứng ngay sau lớp kính, nhìn ra đám cháy.
+Bạn thấy một luồng sáng trắng. Nhưng sóng xung kích đi chậm hơn ánh sáng. Bạn có vài giây. Hầu hết mọi người dùng vài giây đó để nhìn kỹ hơn.
+@ white shake : 🪟 50 y45 s2.6 shake ; 💥 50 y45 s1.6 +1
+Rồi mọi cửa kính trong thành phố nổ tung cùng một lúc, vào phía trong.
+Gần sáu nghìn người bị thương ở mắt. Bốn mươi mốt người mù hoàn toàn, ngay buổi sáng hôm đó. Các bác sĩ mắt làm việc liên tục nhiều ngày không ngủ.
+@ hospital : doctor 30 ; kid 50 sit c=blue hat=none ; 🩹 50 y50 s0.5 ; 📚 78 y45 s1.2 +1
+Từ nỗi đau đó, Canada trở thành một trong những nơi đi đầu trong việc chăm sóc và dạy học cho người khiếm thị.
+Và còn một bài học bạn nên nhớ suốt đời: nếu thấy chớp sáng lớn hay vụ cháy lớn ở xa, đừng lại gần cửa sổ. Nằm xuống. Che mắt lại.
+== Đêm dài nhất | sad
+@ snow night snowing : man 26 dig scared ; soldier 42 dig ; woman 60 cry ; 🏚️ 78 y56 s1.6 ; 🔥 84 y48 s0.7
+Nhà ở đây làm bằng gỗ, và sáng tháng mười hai nào cũng có lò sưởi đang đỏ. Nhà sập, lò đổ, lửa bén. Người ta đào bới trong đống đổ nát, vừa đào vừa chạy đua với đám cháy.
+Rồi có tin đồn: sắp nổ lần nữa! Hàng nghìn người bỏ dở việc cứu hộ, chạy lên đồi. Tin đó sai, nhưng nhiều người mắc kẹt đã mất cơ hội cuối.
+@ snow night snowing storm : "Hôm sau" 14 y14 ; ❄️ 30 y35 s1.2 float ; ❄️ 70 y30 s1.4 float ; count 0 40 50 22 "cm tuyết"
+Và như thể chừng đó còn chưa đủ, ngày hôm sau, một trận bão tuyết lớn nhất trong nhiều năm đổ xuống Halifax.
+Hai mươi lăm nghìn người không còn chỗ ở tử tế. Đường sắt bị chặn. Tuyết phủ kín các đống đổ nát, và cả những ai còn nằm bên dưới.
+@ snow grey : soldier 26 kneel shock ; 🐕 42 y72 s0.8 ; girl 60 sit c=grey ; 🔥 74 y70 s0.6 ; "26 giờ sau" 50 y16 s1.0 +1
+Hơn một ngày sau vụ nổ, một người lính nghe thấy tiếng khóc nhỏ xíu trong một căn nhà cháy rụi. Anh bới ra một bé gái chưa đầy hai tuổi.
+Vụ nổ đã hất bé Annie xuống gầm bếp lò, đúng vào khay đựng tro. Tro còn ấm. Chính đống tro ấy đã giữ cho bé sống qua đêm đó, trong khi mẹ và anh bé thì không.
+@ snow : girl 24 happy ; granny 60 happy ; arrow 34 50 50 50 ; "95 tuổi" 60 y25 s1.2
+Từ đó cả Canada gọi cô là Annie khay tro. Cô lớn lên, lấy chồng, và sống tới chín mươi lăm tuổi.
+@ paper : "≈ 2.000 người chết" 50 y30 s1.4 ; "9.000 người bị thương" 50 y55 s1.3 +1 ; 🕯️ 50 y80 s0.8
+Gần hai nghìn người đã chết. Khoảng chín nghìn người bị thương. Trong một thành phố chỉ có năm mươi nghìn dân.
+Có những lớp học mà sau hôm đó, cô giáo gọi tên, và hầu như không ai trả lời.
+== Bài học từ con tàu Titanic | mystery
+@ hall : man 30 write c=dark ; 🏷️ 52 y48 s1.4 ; 👜 72 y50 s1.2 ; "Số 482" 52 y72 s1.0 +1
+Có một chi tiết ít ai để ý. Năm năm trước đó, khi tàu Titanic chìm, chính Halifax là nơi đón những người đã khuất về. Một viên chức ở đây đã nghĩ ra cách làm rất cẩn thận.
+Mỗi người được đánh một con số. Đồ đạc của họ bỏ vào túi vải riêng, ghi đúng con số ấy, kèm mô tả tỉ mỉ quần áo, màu tóc, vết sẹo.
+@ hall : woman 24 cry ; man 40 sad ; man 60 stand c=dark ; 📒 78 y48 s1.4
+Năm 1917, con trai của ông lấy cuốn sổ của cha ra, và dùng lại đúng cách làm ấy cho chính những người hàng xóm của mình.
+Nhờ thế, nhiều gia đình tìm được người thân chỉ qua một chiếc nhẫn, một chùm chìa khóa, hay một cái cặp sách có ghi tên. Dù vậy, hơn hai trăm người vẫn mãi mãi không có tên.
+== Chuyến tàu từ Boston | happy
+@ office night : man 30 write shock ; 📻 52 y58 s0.9 ; "Boston, Mỹ" 30 y16 ; 🚂 80 y50 s1.4 +1
+Ở thành phố Boston, nước Mỹ, cách đó hơn sáu trăm cây số đường chim bay, người ta nhận được tin. Đường điện thoại đứt, chẳng ai rõ chuyện gì. Họ gửi điện hỏi. Không có trả lời.
+Boston không chờ trả lời. Ngay mười giờ tối hôm đó, một đoàn tàu chở bác sĩ, y tá, thuốc men rời ga.
+@ snow storm snowing : 🚂 40 y56 s2.0 to56 ; man 78 dig ; man 88 dig c=green ; doctor 20 walk
+Đoàn tàu đâm vào bão tuyết và mắc kẹt. Mọi người xuống, xúc tuyết, đi tiếp. Lại kẹt. Lại xúc.
+Họ tới nơi vào rạng sáng ngày thứ ba. Không ai nghỉ. Họ đi thẳng vào phòng mổ.
+@ snow night stars : 🎄 50 y42 s3.2 ; man 20 happy ; woman 80 happy ; "Cảm ơn, Boston" 50 y88 s1.1 +1
+Một năm sau, Halifax vẫn còn ngổn ngang. Nhưng họ chặt một cây thông thật đẹp, và gửi sang Boston để nói lời cảm ơn.
+Từ năm 1971 tới nay, năm nào họ cũng gửi một cây. Cây thông Giáng sinh khổng lồ ở trung tâm Boston chính là món quà ấy. Hơn một trăm năm rồi, họ vẫn chưa thôi nói cảm ơn.
+== Nếu bạn biết trước 20 phút | tense
+@ street : you 24 run scared to60 ; "20 phút" 14 y16 s1.2 ; "2,5 km" 76 y30 s1.4 +1
+Giả sử bạn là người duy nhất trên phố hiểu tiếng Pháp hôm ấy. Bạn nghe được họ hét gì. Bạn có hai mươi phút. Bạn làm gì?
+Chạy bộ hết sức, bạn đi được khoảng hai, ba cây số. Vừa đủ để ra khỏi vùng nguy hiểm nhất. Nhưng chỉ khi bạn chạy ngay, không quay lại lấy đồ, và không dừng lại để thuyết phục ai cả.
+@ field : you 26 lie scared ; 🏠 78 y60 s1.2 ; arrow 70 40 40 40 c=red ; "Nằm sau đồi" 40 y22 s1.0 +1
+Còn nếu không kịp, hãy tìm thứ gì đó thật dày chắn giữa bạn và con tàu. Ở Halifax có một ngọn đồi đá nằm chắn giữa thành phố. Những khu nhà phía sau nó hư hại nhẹ hơn hẳn, dù cách bến cảng không xa lắm.
+Và quan trọng nhất: nằm úp xuống, lấy tay ôm đầu, há miệng ra một chút. Đừng đứng dậy sau cú nổ đầu tiên, vì kính và gạch vẫn còn rơi thêm khá lâu.
+== Lỗi của ai? | tense
+@ court : judge 50 ; captain 24 sad ; man 76 point angry c=red ; "Tại anh!" 76 y18 s1.1
+Tất nhiên là phải có người chịu tội. Lúc đầu, tòa đổ hết cho thuyền trưởng và hoa tiêu của Mont-Blanc. Người Pháp, giữa cơn giận dữ của cả thành phố, là đối tượng rất dễ ghét.
+Thuyền trưởng tàu Imo thì đã chết trong vụ nổ, không thể nói gì thêm.
+@ court : ⚖️ 50 y38 s2.0 ; "Imo" 26 y60 s1.2 ; "Mont-Blanc" 76 y60 s1.2 ; "Cùng có lỗi" 50 y84 s1.1 +1
+Vụ kiện kéo lên tới tòa cao nhất. Kết luận cuối cùng: cả hai tàu cùng có lỗi như nhau. Cuối cùng, không một ai bị kết tội.
+Nghe có vẻ không công bằng. Nhưng đọc lại từng phút, bạn sẽ thấy không có kẻ ác nào cả. Chỉ có than tới trễ, một người đang vội, một lá cờ không dám treo.
+@ paper : 🚩 18 y40 s1.0 ; 📯 39 y40 s1.0 ; 🛢️ 60 y40 s1.0 ; 🚢 82 y40 s1.0 ; "Toàn chuyện nhỏ" 50 y75 s1.2 +1
+Mỗi thứ đều nhỏ. Bỏ đi bất kỳ cái nào, và hôm đó chỉ là một sáng thứ Năm bình thường, mà chẳng ai còn nhớ.
+Sau thảm họa, các cảng trên khắp thế giới siết lại quy định: tàu chở thuốc nổ phải báo trước, phải đi riêng, phải neo thật xa thành phố.
+@ lab : scientist 34 write ; 💣 58 y48 s1.2 ; 🏙️ 80 y45 s1.2 ; "1942" 80 y20 s1.1 +1
+Còn một chuyện đáng rùng mình nữa. Vài chục năm sau, những người làm quả bom nguyên tử đầu tiên cần biết một vụ nổ lớn sẽ làm gì với một thành phố.
+Thế giới khi đó chỉ có một ví dụ thật để nghiên cứu. Halifax.
+== Chiếc đồng hồ của Vince | calm
+@ hall : ⌚ 40 y45 s1.6 ; 📻 64 y48 s1.4 ; woman 14 sad ; kid 86 think
+Trong bảo tàng ở Halifax có một chiếc tủ kính nhỏ. Bên trong là chiếc đồng hồ bỏ túi của Vince Coleman, tìm thấy trên người anh, cùng cây bút và cần gõ điện báo.
+Thật ra, chuyến tàu hôm ấy tới trễ, nên có thể nó đã an toàn dù không có bức điện. Người ta bàn cãi mãi về điều này.
+@ yellow : man 30 stand c=blue ; 📻 54 y50 s1.2 ; arrow 62 48 76 34 +1 ; 🚑 86 y32 s1.0 +1
+Nhưng anh thì đâu biết được điều đó. Anh chỉ biết có ba trăm người đang tới, và mình có thể làm một việc.
+Và nhờ bức điện của anh mà cả nước hay tin ngay lập tức. Những chuyến tàu cứu trợ đầu tiên lên đường, từ rất lâu trước khi bất cứ ai hiểu rõ chuyện gì.
+@ harbor dawn : you 26 think ; 🌉 66 y42 s1.8 ; 🕊️ 44 y25 s0.8 float ; ☀️ 86 y18 s0.8 rise
+Mỗi năm, vào đúng 9 giờ 4 phút sáng ngày 6 tháng 12, chuông ở Halifax lại vang lên. Tàu trong cảng hú còi. Rồi tất cả im lặng.
+Hầu hết chúng ta sẽ không bao giờ phải đứng ở ngưỡng cửa ấy như Vince. Nhưng nếu có ngày bạn đang chạy đi, và chợt nhớ ra có ai đó đang tới... thì ít nhất, bạn cũng biết đã từng có người quay lại.

@@ -99,3 +99,13 @@ def test_button_makes_a_checked_video_without_any_ai(tmp_path, monkeypatch):
     video = store.videos()[0]
     assert video["state"] in ("QC_PASS", "NEEDS_REVIEW"), video["error"]
     assert video["title"] == "Thử" and "Twemoji" in video["attribution"] and video["page_url"] == "https://example.org/a"
+
+
+def test_a_counter_counts_between_its_numbers_and_stands_where_told(monkeypatch):
+    seen = []
+    monkeypatch.setattr(film.Scene, "_text", lambda self, pen, i, *rest: seen.append((i["text"], i["x"], i.get("y"))))
+    for numbers in ('37 0 80 18 "giây"', '0 5000 "km"', '7'):
+        shot = film.parse(f"title: a\n== a\n@ paper : count {numbers}\nx").parts[0]["shots"][0]
+        film.Scene({"place": "paper", "mode": "day", "effects": [], "camera": "", "items": shot.items, "mood": "calm",
+                    "frames": 120, "cues": [0.1], "ends": [4.8]}, 0).frame(110)
+    assert seen == [("0 giây", 80, 18), ("5.000 km", 50, None), ("7", 50, None)]
