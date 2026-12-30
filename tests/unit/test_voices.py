@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 from vietdub.auto import config as auto_config
-from vietdub.auto import narration, review_edit
+from vietdub.auto import creating, narration, review_edit
 from vietdub.auto.store import Store
 from vietdub.engines import tts, voices
 from vietdub.models import VietdubError, VoiceBusy
@@ -40,6 +40,39 @@ def test_a_film_begun_with_the_old_voice_keeps_it(ready):
     clips.mkdir(parents=True)
     (clips / "00001_raw.mp3").write_bytes(b"x")
     assert narration.of(cfg, store, film(7)) is None
+
+
+def test_a_film_stuck_on_the_online_voice_is_read_again_by_a_local_one(ready, monkeypatch):
+    cfg, store = ready
+    clips = cfg.library / "dubbed" / "created_7" / "work" / "clips"
+    clips.mkdir(parents=True)
+    (clips / "00001_raw.mp3").write_bytes(b"x")
+    asked = []
+
+    def attempt(cfg, store, video, log):
+        asked.append(narration.of(cfg, store, video))
+        if not (asked[-1] or "").startswith(voices.LOCAL):
+            raise VoiceBusy("no answer")
+        assert not clips.exists()
+        return {"title": "done"}
+
+    monkeypatch.setattr(creating, "_build", attempt)
+    assert creating.build(cfg, store, film(7), print) == {"title": "done"} and asked == [None, voices.ROTATION[0]]
+    assert narration.of(cfg, store, film(7)) == voices.ROTATION[0]
+
+
+def test_an_online_voice_that_was_chosen_is_waited_for(ready, monkeypatch):
+    cfg, store = ready
+    narration.choose(store, "vi-VN-HoaiMyNeural")
+
+    def attempt(cfg, store, video, log):
+        narration.of(cfg, store, video)
+        raise VoiceBusy("no answer")
+
+    monkeypatch.setattr(creating, "_build", attempt)
+    with pytest.raises(VoiceBusy):
+        creating.build(cfg, store, film(1), print)
+    assert narration.of(cfg, store, film(1)) == "vi-VN-HoaiMyNeural"
 
 
 def test_without_the_package_nothing_changes(ready, monkeypatch):

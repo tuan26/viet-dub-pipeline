@@ -11,7 +11,7 @@ from .. import create
 from ..stick import film as stick
 from ..ingest import trends
 from ..ingest.catalog import Item
-from ..models import VietdubError
+from ..models import VietdubError, VoiceBusy
 from ..rights import CREATED
 from . import narration
 from .config import Config
@@ -152,6 +152,19 @@ def trending(cfg: Config, store: Store, log: Callable[[str], None]) -> list[str]
 
 def build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) -> dict:
     """Takes the place of the download step. Returns fields for the video's row."""
+    try:
+        return _build(cfg, store, video, log)
+    except VoiceBusy:
+        voice = narration.leave_online(cfg, store, video)
+        if not voice:
+            raise
+        note = f"Giọng qua mạng không trả lời: đọc lại từ đầu bằng giọng trên máy ({voice.removeprefix('vieneu:')})"
+        store.log(video["id"], "create", "warning", note)
+        log(note)
+        return _build(cfg, store, video, log)
+
+
+def _build(cfg: Config, store: Store, video: dict, log: Callable[[str], None]) -> dict:
     from ..engines import tts
     from ..engines.translate import ChatConfig
 

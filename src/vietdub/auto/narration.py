@@ -2,6 +2,8 @@
 kept, so a film never changes its voice halfway."""
 from __future__ import annotations
 
+import shutil
+
 from ..engines import voices
 from ..ingest.catalog import Item
 from ..models import VietdubError
@@ -50,15 +52,32 @@ def assign(store: Store, video_id: str, choice: str) -> None:
     store.set_setting(f"narrator:{video_id}", _pick(store, choice))
 
 
+def _folders(cfg: Config, video: dict) -> set:
+    slug = Item(id=video["id"], source=video["source"], title=video["title"] or "", page_url="", license="owned").slug()
+    return {cfg.library / "dubbed" / slug, *([] if not video["out_dir"] else [cfg.library / video["out_dir"]])}
+
+
+def leave_online(cfg: Config, store: Store, video: dict) -> str | None:
+    """The online voice does not answer: a voice on this machine reads the film again from the
+    start. None when the online voice is what was asked for, or no local voice is installed."""
+    if cfg.dubbing["tts"] != "edge" or store.setting(f"narrator:{video['id']}"):
+        return None
+    choice = chosen(cfg, store)
+    if not voices.installed() or not (choice == voices.ROTATE or choice.startswith(voices.LOCAL)):
+        return None
+    for folder in _folders(cfg, video):
+        shutil.rmtree(folder / "work" / "clips", ignore_errors=True)  # two voices must not meet in one film
+    assign(store, video["id"], choice)
+    return store.setting(f"narrator:{video['id']}")
+
+
 def of(cfg: Config, store: Store, video: dict) -> str | None:
     if cfg.dubbing["tts"] != "edge":
         return cfg.dubbing["voice"]
     saved = store.setting(f"narrator:{video['id']}")
     if saved:
         return saved
-    slug = Item(id=video["id"], source=video["source"], title=video["title"] or "", page_url="", license="owned").slug()
-    folders = {cfg.library / "dubbed" / slug, *([] if not video["out_dir"] else [cfg.library / video["out_dir"]])}
-    if any(next(f.glob("work/clips/*_raw.*"), None) for f in folders):
+    if any(next(f.glob("work/clips/*_raw.*"), None) for f in _folders(cfg, video)):
         return cfg.dubbing["voice"]  # begun before voices could be chosen
     voice = _pick(store, chosen(cfg, store))
     if voice:
