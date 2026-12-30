@@ -60,7 +60,7 @@ Còn chuyện uống nước tiểu? Các bác sĩ và sách của quân đội 
 Mauro thì chỉ dùng nó lúc còn trong, và phần lớn là để nấu, để thấm ướt. Anh may mắn. Đừng học theo may mắn của người khác.
 @ desert dawn : line 30 60 40 78 s3 c=brown ; line 40 78 60 78 s3 c=brown ; line 60 78 70 60 s3 c=brown ; line 28 58 72 58 s3 c=blue ; 💧 50 y68 s0.6 +1 ; 🪨 50 y52 s0.6 ; "Cái bẫy sương" 50 y12 s1.0 +1
 Vậy có cách nào hay hơn không? Đào một cái hố, đặt cái ly ở giữa, căng tấm ni lông lên trên, để một hòn đá nhỏ cho nó trũng xuống. Hơi ẩm từ đất bốc lên, đọng lại, nhỏ vào ly.
-Nói thật là mỗi ngày chỉ được chừng một ly, mà đào hố thì tốn mồ hôi. Cách tốt nhất vẫn là: mang nhiều nước hơn bạn nghĩ. Nghe thì chán phèo, không ai làm phim về chuyện đó cả, mà hiệu quả thật.
+Nói thật là mỗi ngày chỉ được chừng một ly, mà đào hố thì tốn mồ hôi. Cách tốt nhất vẫn là: mang nhiều nước hơn bạn nghĩ. Nghe thì chán phèo, chẳng có ai chịu bỏ tiền ra làm phim về chuyện đó cả, mà lại hiệu quả thật sự.
 == Ngôi miếu | mystery
 @ desert dusk : man 24 walk c=blue ; 🕌 66 y50 s2.4 ; "Có một mái nhà!" 34 y12 s1.0 +1
 Ngày thứ ba, anh thấy một ngôi miếu nhỏ, một nơi thờ của người Hồi giáo, cho người du mục dừng chân. Anh chạy tới. Bên trong không có ai. Chỉ có một cỗ quan tài.

@@ -70,13 +70,13 @@ Bạn đoán xem chính phủ Anh cho họ bao nhiêu tiền để làm ra thứ
 Cuối cùng một quỹ ở Mỹ gửi cho họ năm nghìn đô la mỗi năm. Vì vậy mà có người nói đùa: penicillin được người Scotland tìm ra, người Úc quản lý, người Đức phân tích, và người Mỹ trả tiền.
 == Nhà máy trong bô bệnh viện | happy
 @ hospital : man 24 think c=white ; %bo 46 y60 s1.2 ; %bo 62 y60 s1.2 ; %bo 78 y60 s1.2 ; "Đựng bằng cái gì đây?" 40 y12 s1.0 ; "Bô!" 70 y28 s1.2 +1
-Muốn chữa cho một người thì phải cần hàng nghìn lít nước mốc. Mà đang chiến tranh, không ai có tiền, có thép cho họ cả.
+Muốn chữa cho một người thì phải cần hàng nghìn lít nước mốc. Mà đang chiến tranh, không ai có tiền cho họ.
 Nấm thì chỉ mọc trên mặt nước, nên cần cái gì đó nông, rộng, và nhiều. Heatley nhìn quanh, và thấy: cái bô. Mười sáu cái bô bệnh viện trở thành nhà máy kháng sinh đầu tiên trên thế giới.
 @ lab : 🛁 26 y60 s1.4 ; 🥛 46 y58 s1.2 ; 🔔 62 y54 s1.0 ; 📚 80 y58 s1.4 ; "Bồn tắm + bình sữa + chuông cửa" 50 y12 s0.9 +1
 Rồi họ dùng hộp bánh quy, can xăng, bình sữa, bồn tắm cũ. Heatley ráp máy lọc từ chuông cửa, ống thủy tinh, và một cái kệ sách bỏ đi.
 Khách tới thăm tưởng là đống ve chai. Nhưng cái đống ve chai đó tách được penicillin.
 @ lab : woman 18 stand c=white ; woman 32 stand c=white ; woman 46 stand c=white ; woman 60 stand c=white ; %bo 80 y58 s1.2 ; "Các cô gái penicillin" 50 y12 s1.0
-Sau đó Heatley tự vẽ kiểu một loại chậu bằng sứ, đặt làm năm trăm cái, và mượn xe chở về trong tuyết. Sáu cô gái trẻ được thuê để chăm nấm mỗi ngày, lương hai bảng một tuần. Họ được gọi là các cô gái penicillin, và là những công nhân làm thuốc kháng sinh đầu tiên của loài người.
+Sau đó Heatley tự vẽ kiểu một loại chậu bằng sứ, đặt làm năm trăm cái, và mượn xe chở về trong tuyết. Sáu cô gái trẻ được thuê để chăm nấm mỗi ngày, lương hai bảng một tuần. Họ được gọi là các cô gái penicillin, những công nhân làm kháng sinh đầu tiên.
 Hai nghìn lít nước mốc, sau bao nhiêu công sức, thì được một nhúm bột màu nâu, đủ chữa cho đúng một người.
 == Người cảnh sát | sad
 @ hospital : man 40 lie sick c=blue ; doctor 66 sad ; police 86 stand ; "Albert Alexander, 43 tuổi" 50 y12 s1.0
@@ -124,4 +124,4 @@ Khi nhận giải, Fleming không khoe. Ông cảnh báo. Ông nói: sẽ có ng
 Ông nói điều đó vào năm 1945. Ngày nay, mỗi năm có hơn một triệu người chết vì vi trùng kháng thuốc. Trúng từng chữ một.
 @ room : you 26 sit ; 💊 48 y60 s1.0 ; 🧫 66 y60 s1.0 ; "Uống cho hết đơn thuốc nhé" 50 y12 s1.0 +1
 Không ai đếm nổi chính xác, nhưng người ta ước tính penicillin và những người anh em của nó đã cứu cho tới nay hàng trăm triệu mạng người trên khắp thế giới. Có thể trong đó có ông bà của bạn, có mẹ của bạn, hoặc là chính bạn.
-Vậy nên lần tới, khi bác sĩ dặn uống đủ bảy ngày, thì đừng dừng lại ở ngày thứ ba, chỉ vì đã thấy khỏe. Có một viên cảnh sát ở Oxford, đã từng chỉ thiếu đúng vài ngày như vậy.
+Vậy nên lần tới, khi bác sĩ dặn uống đủ bảy ngày, thì đừng dừng lại ở ngày thứ ba, chỉ vì đã thấy khỏe. Có một viên cảnh sát ở Oxford, đã từng chỉ thiếu đúng vài ngày như vậy. Nếu ông có thêm vài ngày thuốc, thì có lẽ ông đã được về nhà với vườn hồng của mình.

@@ -124,4 +124,4 @@ Nếu có dịp tới Soho, bạn sẽ thấy một cái máy bơm bằng sắt,
 Mỗi năm, các nhà dịch tễ học trên khắp thế giới tới đó, làm một nghi lễ nhỏ: họ tháo cái tay bơm ra.
 @ village : kid 26 happy ; %pump 46 y56 s1.4 ; 💧 62 y56 s1.2 ; 👶 78 y60 s1.0 ; "Vẫn còn nhiều nơi chưa có" 50 y14 s0.9 +1
 Tới tận hôm nay, vẫn còn hàng trăm triệu người không có nước sạch để uống, và bệnh tả vẫn giết hàng chục nghìn người mỗi năm. Không phải vì ta chưa biết cách chữa. Ta đã biết từ một trăm bảy mươi năm trước rồi.
-Vậy nên khi bạn rót một ly nước, và uống mà không cần nghĩ gì cả, thì đó là một trong những phép màu lớn nhất của loài người. Nó bắt đầu từ một ông bác sĩ ít nói, đi gõ cửa từng nhà.
+Vậy nên khi bạn rót một ly nước, và uống mà không cần nghĩ gì cả, thì đó là một trong những phép màu lớn nhất của loài người. Nó bắt đầu từ một ông bác sĩ ít nói, đi gõ cửa từng nhà, và chịu hỏi từng người một.

@@ -96,7 +96,7 @@ Họ về nhà, mượn một đồng cỏ đầy bò, và tiếp tục bay. Nă
 Vậy mà gần như không báo nào viết. Người đầu tiên viết bài tường thuật tử tế lại là chủ một tờ tạp chí nuôi ong.
 @ office : rich 28 shrug ; 📜 50 y46 s1.2 ; rich 76 laugh c=blue ; "Bay thật hay nói dóc?" 50 y12 s1.0
 Họ viết thư mời chính phủ Mỹ mua máy bay. Chính phủ trả lời bằng một lá thư mẫu: chúng tôi không tài trợ cho thí nghiệm. Báo ở Paris thì giật tít: người bay, hay là người nói dóc?
-Hai anh em cũng cứng đầu. Họ sợ bị ăn cắp ý tưởng, nên nói: ký hợp đồng trước đã, rồi mới cho xem. Vậy là gần ba năm trời, họ không bay một lần nào.
+Hai anh em sợ bị ăn cắp ý tưởng, nên nói: ký hợp đồng trước đã, rồi mới cho xem. Vậy là gần ba năm trời, họ không bay một lần nào.
 @ field clear : man 22 happy c=dark hat=bowler ; %wright 56 y34 s2.0 ; rich 76 up shock ; rich 88 up shock c=purple ; "Le Mans, Pháp, 8 / 8 / 1908" 50 y12 s0.9
 Rồi tới ngày 8 tháng 8 năm 1908, ở Le Mans, nước Pháp. Khán đài đầy những người tới để chờ xem ông Mỹ nói dóc bẽ mặt. Wilbur, mặc vest xám, đội mũ lưỡi trai, leo lên, và cất cánh.
 Ông lượn vòng. Nghiêng cánh. Vẽ một số tám trên trời, nhẹ như chim, rồi đáp xuống. Cả sân im phăng phắc một giây, rồi vỡ òa. Một phi công Pháp nổi tiếng thốt lên: chúng ta thua rồi. Chúng ta không hề tồn tại.
@@ -119,4 +119,4 @@ Orville sống tới năm 1948, đủ lâu để thấy máy bay ném bom xuốn
 Sáu mươi sáu năm sau chuyến bay mười hai giây ấy, Neil Armstrong bước lên mặt trăng. Trong túi đồ của ông có một miếng vải nhỏ và một mẩu gỗ. Chúng được lấy từ chiếc máy bay ở Kitty Hawk.
 @ field dawn : you 26 think ; ✈️ 70 y30 s1.4 ; 🚲 50 y62 s1.2 ; "Lỡ như sách sai thì sao?" 50 y12 s1.0 +1
 Hiện giờ, ngay lúc bạn đang nghe tôi nói, có khoảng một triệu người đang ngồi trên trời, ăn mì, xem phim, và phàn nàn rằng ghế hơi chật.
-Tất cả bắt đầu vì có hai ông thợ sửa xe đạp, nghịch một cái hộp giấy, và dám hỏi một câu: lỡ như sách sai thì sao?
+Tất cả bắt đầu vì có hai ông thợ sửa xe đạp ở một thị trấn nhỏ, nghịch một cái hộp giấy, và dám hỏi một câu: lỡ như sách sai thì sao?

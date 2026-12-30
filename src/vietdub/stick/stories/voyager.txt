@@ -35,7 +35,7 @@ Rồi họ âm thầm làm con tàu thật chắc, thừa sức bay xa hơn nhi�
 Còn mấy tuần nữa là phóng, họ mới biết sao Mộc có vùng phóng xạ mạnh hơn dự tính rất nhiều. Dây điện bên ngoài cần bọc thêm một lớp kim loại. Không kịp đặt hàng nữa.
 Vậy là có người chạy ra siêu thị, mua giấy bạc loại để gói đồ ăn, lau sạch bằng cồn, rồi quấn vào dây cáp. Con tàu xa nhất của loài người đang mặc một lớp giấy gói gà nướng.
 == Hai anh em sinh đôi | happy
-@ paper : 🛰️ 34 y48 s1.8 ; 🚗 74 y54 s1.6 ; "Nặng 722 ký" 34 y80 s0.9 ; "Bằng một chiếc xe hơi nhỏ" 72 y80 s0.8 +1 ; "Voyager 1 và 2" 50 y12 s1.0
+@ paper : 🛰️ 34 y48 s1.8 ; 🚗 74 y54 s1.6 ; "Nặng 722 ký" 30 y76 s0.9 ; "Bằng một xe hơi nhỏ" 70 y86 s0.8 +1 ; "Voyager 1 và 2" 50 y12 s1.0
 Hai con tàu giống hệt nhau, mỗi chiếc nặng khoảng bảy trăm ký, bằng một chiếc xe hơi nhỏ. Trên đầu là một cái chảo ăng ten rộng gần bốn mét. Bên hông là một cánh tay dài mười ba mét để đo từ trường.
 Tại sao lại phóng tới hai chiếc? Vì thời đó, tàu vũ trụ hỏng là chuyện bình thường. Gửi hai thì may ra còn một. Không ai ngờ là cả hai đều không chịu chết.
 @ lab : scientist 26 think ; 💻 48 y56 s1.0 ; 📱 72 y50 s1.4 ; "Điện thoại bạn mạnh hơn cả triệu lần" 50 y12 s0.8 +1

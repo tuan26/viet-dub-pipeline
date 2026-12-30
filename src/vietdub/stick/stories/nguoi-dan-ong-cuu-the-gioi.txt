@@ -34,7 +34,7 @@ Tiêm kích Liên Xô tưởng đó là máy bay do thám, và bắn hạ nó. H
 @ office night : oldman 40 sick lie ; doctor 66 ; 📄 82 y40 s1.0
 Người đứng đầu Liên Xô lúc đó, ông Andropov, đang ốm rất nặng, và tin chắc rằng người Mỹ chuẩn bị đánh úp.
 Ông đã ra lệnh cho điệp viên khắp thế giới tìm dấu hiệu. Họ đếm cả số cửa sổ sáng đèn ban đêm ở các bộ quốc phòng.
-@ yellow : 🛢️ 32 y55 s1.4 ; 🔥 32 y32 s0.6 float ; "Chỉ cần một que diêm" 66 y42 s1.0 +1
+@ yellow : 🛢️ 22 y55 s1.4 ; 🔥 22 y32 s0.6 float ; "Chỉ cần một que diêm" 66 y42 s1.0 +1
 Nói cách khác, cả thế giới đang đứng cạnh một thùng thuốc súng. Mọi người đều nín thở.
 Và đúng lúc đó, một cái máy tính bật que diêm lên.
 == Bạn chỉ có mười lăm phút, vì sao? | tense
@@ -64,7 +64,7 @@ Nó vẫn còn lỗi. Ông biết rõ, vì chính ông từng ngồi sửa nhữ
 @ bunker red shake : man 20 up shock c=khaki ; man 36 up shock c=khaki ; officer 60 point angry ; "Ngồi xuống!" 60 y20 +1
 Trở lại căn hầm. Còi vẫn hú. Dưới sàn, vài chục người bật dậy khỏi ghế, quay cả lên nhìn ông.
 Petrov hét lớn, bắt mọi người ngồi xuống và làm việc của mình. Về sau, ông thú nhận lúc đó chân ông như nhũn ra.
-@ paper : ✅ 25 y35 s1.0 ; ✅ 25 y55 s1.0 ; "Vệ tinh: bình thường" 60 y35 ; "Máy tính: bình thường" 60 y55 ; "Độ tin cậy: CAO NHẤT" 55 y78 s1.0 c=red +1
+@ paper : ✅ 14 y35 s0.7 ; ✅ 14 y55 s0.7 ; "Vệ tinh: bình thường" 60 y35 ; "Máy tính: bình thường" 60 y55 ; "Độ tin cậy: CAO NHẤT" 55 y78 s1.0 c=red +1
 Ông ra lệnh kiểm tra hệ thống. Từng tầng một báo về: bình thường. Không có gì trục trặc cả.
 Trên màn hình, máy ghi thêm một dòng: độ tin cậy của thông tin, cao nhất.
 @ bunker : officer 34 phone ; 🖥️ 66 y48 s1.4 ; "Báo động giả" 34 y20 +1
@@ -171,7 +171,7 @@ Lần nào cũng là một con người, mệt mỏi, sợ hãi, nhưng dám nó
 @ city : you 26 think ; 🤖 55 y45 s1.6 ; 📱 78 y45 s1.2
 Ngày nay, máy móc quanh ta thông minh hơn cái máy trong căn hầm đó hàng triệu lần. Nó bảo ta rẽ đường nào, tin ai, sợ cái gì.
 Và nó cũng nói bằng giọng y hệt: độ tin cậy, cao nhất.
-@ yellow : officer 30 think ; "Có hợp lý không?" 64 y40 s1.3 +1
+@ yellow : officer 18 think ; "Có hợp lý không?" 62 y40 s1.3 +1
 Petrov không giỏi hơn máy tính. Ông cũng không nhìn thấy gì mà nó không thấy.
 Ông chỉ làm được một việc mà nó không biết làm. Ông tự hỏi: chuyện này có hợp lý không?
 @ space stars : 🌍 50 y50 s2.8 float ; officer 14 happy

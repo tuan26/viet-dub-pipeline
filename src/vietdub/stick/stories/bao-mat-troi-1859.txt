@@ -85,7 +85,7 @@ Khoảng ba mươi tám chiếc rơi, cháy thành sao băng. Đắt nhất tron
 Còn ngày 23 tháng 7 năm 2012, mặt trời đã ném ra một cục to cỡ năm 1859. Nó bay ngang qua đúng quỹ đạo của trái đất. Nhưng lúc đó, trái đất đang ở chỗ khác.
 Nếu nó nổ sớm hơn khoảng một tuần, thì nó trúng. Các nhà khoa học công bố điều đó hai năm sau. Còn ngày hôm đó, bạn đang làm gì? Chắc là lướt điện thoại, và không biết gì hết.
 == Vì sao bây giờ ta lại yếu hơn? | calm
-@ paper : 📜 26 y44 s1.4 ; 📱 72 y44 s1.6 ; "Năm 1859: sống bằng nến" 26 y78 s0.8 ; "Hôm nay: sống bằng pin" 74 y78 s0.8 ; "Ai mạnh hơn?" 50 y12 s1.1 +1
+@ paper : 📜 26 y44 s1.4 ; 📱 72 y44 s1.6 ; "1859: nến" 26 y78 s0.8 ; "Hôm nay: pin" 74 y78 s0.8 ; "Ai mạnh hơn?" 50 y12 s1.1 +1
 Hãy ngồi xuống nghĩ kỹ một chút mà xem. Năm 1859, hầu hết mọi người mất đi đúng một thứ: giấc ngủ. Họ vẫn có giếng nước, bếp củi, con ngựa ngoài chuồng. Sáng hôm sau, cuộc sống y như cũ.
 Còn chúng ta giỏi hơn họ gấp nghìn lần, và cũng mong manh hơn họ gấp nghìn lần. Chỉ một sợi dây điện đứt, là ta không biết nấu cơm bằng gì, về nhà bằng đường nào, và số điện thoại của mẹ là số mấy.
 == Nếu là tối nay | tense

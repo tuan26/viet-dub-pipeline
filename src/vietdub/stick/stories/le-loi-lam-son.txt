@@ -1,0 +1,130 @@
+title: 10 năm nằm gai nếm mật: Lê Lợi đi từ hang núi hết gạo tới ngai vàng như thế nào?
+about: Bị vây trên núi, ăn thịt ngựa, mất cả gia đình. Rồi ông tha cho mười vạn quân thù về nước.
+source: Báo Nhân Dân: Lê Thái Tổ, người Anh hùng giải phóng dân tộc | https://nhandan.vn/le-thai-to-nguoi-anh-hung-giai-phong-dan-toc-post484763.html
+source: Wikipedia: Lam Sơn uprising | https://en.wikipedia.org/wiki/Lam_S%C6%A1n_uprising
+source: Wikipedia: Lê Lai | https://en.wikipedia.org/wiki/L%C3%AA_Lai
+source: Wikipedia: Battle of Chi Lăng | https://en.wikipedia.org/wiki/Battle_of_Chi_L%C4%83ng
+tags: Lê Lợi, khởi nghĩa Lam Sơn, Nguyễn Trãi, Lê Lai, Chi Lăng, lịch sử Việt Nam, Hồ Gươm
+short: 1-6 | Mặc áo của vua / rồi ra chịu chết | Lê Lai và đêm trên núi Chí Linh
+short: 45-50 | Tướng 10 vạn quân / sa bẫy bùn | 1 giờ ở ải Chi Lăng
+short: 59-62 | Thắng rồi / còn cấp thuyền cho giặc về | Vì sao Lê Lợi không trả thù?
+== Đêm trên núi Chí Linh | tense
+@ mountain night : viet 26 sit sad ; viet 42 sit sad c=grey ; viet 58 sit sad ; 🔥 74 y64 s0.8 ; "Núi Chí Linh, 1418" 50 y12 s1.0
+Năm 1418, trên một ngọn núi ở miền tây Thanh Hóa. Mấy trăm người đang ngồi quanh đống lửa nhỏ, không dám đốt to. Dưới chân núi, quân Minh vây kín mọi lối. Hết gạo đã nhiều ngày. Họ ăn củ nâu, măng rừng, mật ong.
+Người cầm đầu tên Lê Lợi, ba mươi ba tuổi. Ông mới nổi dậy có mấy tháng.
+@ mountain night : ngo 28 stand c=gold ; viet 50 stand c=brown ; 👘 40 y40 s1.0 +1 ; "Ai dám đổi áo với ta?" 50 y12 s1.0
+Ông hỏi các tướng: có ai dám mặc áo bào của ta, ra đánh, để ta trốn đi, sau này còn gây dựng lại? Tất cả im lặng. Ra là chết, mà chết dưới tên của người khác.
+Rồi một người đứng dậy, tên Lê Lai. Ông nói: tôi xin đi. Sau này lấy được nước, xin nhớ tới công của tôi, cho con cháu được nhờ. Vậy thôi.
+@ mountain dawn : ngo 26 run c=gold ; han 60 shock L ; han 74 fight L ; han 88 fight L ; "Ta là chúa Lam Sơn đây!" 40 y12 s0.9 c=red
+Lê Lai khoác áo vàng, cưỡi voi, dẫn năm trăm người phá vòng vây, hét to: ta là chúa Lam Sơn đây! Quân Minh dồn hết lại. Ông đánh tới kiệt sức, bị bắt, và bị giết.
+Họ tin là đã giết được Lê Lợi, bèn rút quân. Trên núi, vòng vây mở ra.
+@ village : elder 28 pray c=brown ; 🕯️ 48 y58 s0.8 ; "21 Lê Lai, 22 Lê Lợi" 54 y12 s1.0 +1 ; 🍚 64 y60 s0.9
+Về sau, khi đã làm vua, Lê Lợi dặn con cháu: phải cúng Lê Lai trước ta một ngày. Vậy nên tới giờ, ở Thanh Hóa vẫn có câu: hai mươi mốt Lê Lai, hai mươi hai Lê Lợi.
+Sáu trăm năm rồi, mỗi năm, nhà vua vẫn đứng qua một bên, nhường người kia đi trước.
+== Đất nước bị nấu chảy | sad
+@ village grey : han 24 point ; viet 46 bow sad ; viet 60 bow sad ; 📚 80 y58 s1.0 ; 🔥 80 y46 s1.0 +1 ; "Đốt sách, bắt thợ, cấm nhuộm răng" 50 y12 s0.8
+Mười một năm trước đó, nhà Minh đem quân sang, lấy cớ giúp nhà Trần, rồi ở lại luôn. Họ đổi tên nước ta thành một quận. Vua Minh ra lệnh: mỗi mảnh giấy, mỗi tấm bia, mỗi chữ của người Việt, đốt cho hết.
+Thợ giỏi bị bắt đưa về bắc. Người ta tin rằng một trong những người chỉ huy xây Tử Cấm Thành ở Bắc Kinh là một người Việt, tên Nguyễn An.
+@ sea : viet 26 sad c=brown ; %ship 70 y56 s1.4 ; 🦪 46 y66 s1.0 ; "Xuống biển mò ngọc" 50 y12 s1.0 +1
+Dân phải xuống biển mò ngọc trai, lên rừng tìm ngà voi, vàng bạc. Nguyễn Trãi về sau viết: người bị ép xuống biển, ngán thay cá mập, thuồng luồng. Kẻ bị đem vào núi, khốn nỗi rừng sâu, nước độc.
+Hết cuộc nổi dậy này tới cuộc nổi dậy khác, tất cả đều bị dập tắt.
+@ village clear : ngo 26 stand c=brown hat=topknot ; 🌾 46 y62 s1.2 ; 🌾 58 y62 s1.2 ; 🐃 78 y60 s1.4 ; "Hào trưởng đất Lam Sơn" 50 y12 s1.0
+Lê Lợi vốn là một điền chủ khá giả ở Lam Sơn. Nhà nhiều ruộng, nhiều lúa. Quan nhà Minh mời ông ra làm quan. Ông có thể nhận, và sống yên. Ông nói một câu mà ngày nay vẫn còn ghi lại.
+Làm trai sinh ở đời, phải cứu nạn lớn, lập công to, để tiếng thơm muôn thuở, chứ sao lại xun xoe đi phục dịch kẻ khác.
+@ forest night : ngo 24 stand c=brown hat=topknot ; man 38 stand c=grey hat=topknot ; man 50 stand c=blue hat=topknot ; man 62 stand c=green hat=topknot ; 🔥 80 y64 s0.8 ; "Hội thề Lũng Nhai: 19 người" 50 y12 s0.9
+Mùa đông năm 1416, trong khu rừng Lũng Nhai, ông và mười tám người bạn uống rượu thề. Trong đó có người Kinh, người Mường, có tướng giỏi, có người bán dầu, có người làm ruộng.
+Mười chín người, đánh lại một đế quốc. Hai năm sau, ngày mùng hai Tết, họ dựng cờ.
+== Lưỡi gươm dưới lưới cá | mystery
+@ river night : man 26 pull c=brown hat=topknot ; line 38 50 58 72 s3 ; 🗡️ 64 y66 s1.2 +1 ; "Lê Thận kéo lưới" 50 y12 s1.0
+Truyện kể rằng có người đánh cá tên Lê Thận, đêm đó kéo lưới thấy nặng, mừng lắm. Hóa ra chỉ là một thanh sắt. Ông ném đi, thả lưới chỗ khác. Lại là nó. Lần thứ ba, cũng vẫn là nó.
+Ông đưa lên gần đuốc. Đó là một lưỡi gươm, không có chuôi.
+@ forest : ngo 26 up c=brown hat=topknot ; 🌳 60 y48 s2.2 ; 🗡️ 60 y34 s0.8 r90 ; "Thuận Thiên: thuận theo ý trời" 50 y12 s0.8 +1
+Về sau, Lê Lợi chạy giặc trong rừng, thấy trên ngọn cây có ánh sáng. Ông trèo lên, lấy xuống được một cái chuôi gươm nạm ngọc. Đem ráp với lưỡi gươm của Lê Thận thì vừa như in.
+Lưỡi gươm từ dưới nước, cái chuôi từ trên rừng. Người kể chuyện ngày xưa muốn nói rằng: miền biển và miền núi phải ráp lại với nhau, thì mới thành thanh gươm.
+@ forest dusk : ngo 20 crawl scared c=brown ; 🌳 34 y50 s2.0 ; 🦊 58 y64 s0.9 ; 🐕 74 y62 s1.0 ; han 88 point L ; "Con cáo trắng cứu mạng" 50 y12 s0.9 +1
+Lại có chuyện, một lần ông trốn trong gốc cây rỗng, chó săn của giặc sủa ầm ĩ bên ngoài. Lính cầm giáo đâm vào, trúng đùi ông. Ông lấy áo lau sạch máu trên mũi giáo, rồi cắn răng im lặng.
+Đúng lúc đó, một con cáo trắng từ trong bụi vọt ra. Đàn chó đuổi theo. Đám lính chửi: chó ngu, tưởng có người, hóa ra là cáo.
+== Sáu năm trong rừng | sad
+@ mountain raining : ngo 26 sad c=brown ; 🐴 50 y58 s1.8 ; "Giết ngựa để nuôi quân" 50 y12 s1.0 +1
+Sáu năm đầu, họ gần như chỉ có thua. Ba lần phải rút lên núi Chí Linh. Có lần, hết sạch đồ ăn suốt hai tháng. Ông cho giết voi, giết cả con ngựa mình cưỡi, để chia cho lính.
+Sách kể rằng khi thiếu áo, ông cởi áo mình ra cho người khác. Vợ con ông bị quân Minh bắt. Mộ cha ông cũng bị đào lên.
+@ village : ngo 26 bow c=brown hat=topknot ; han 60 smug ; 🐘 82 y56 s1.4 ; "1423: thôi, mình hòa đi" 50 y12 s0.9 +1
+Năm 1423, kiệt sức quá, ông xin hòa. Quân Minh cũng mệt, gật đầu ngay. Họ tặng ông trâu, ngựa, thóc giống, nông cụ. Họ nghĩ: cho ăn no thì sẽ hiền.
+Ông nhận hết, cảm ơn, mang về trồng lúa. Và âm thầm nuôi quân. Đôi khi, một bước lùi chỉ là để lấy đà.
+@ room night : man 26 write c=grey hat=topknot ; ngo 56 think c=brown hat=topknot ; 📜 42 y56 s0.9 ; "Nguyễn Trãi: Bình Ngô sách" 50 y12 s0.9
+Có một người đi bộ từ Đông Quan, tức là Hà Nội, vào Lam Sơn tìm ông. Tên người đó là Nguyễn Trãi. Cha bị bắt sang Trung Quốc. Khi tiễn cha tới biên giới, người cha nói: con đừng khóc theo ta, hãy về mà trả thù cho nước.
+Ông mang theo một cuốn sách, bày kế đánh giặc. Trong đó không nói nhiều về thành trì. Ông nói: đánh vào lòng người.
+@ forest : man 24 kneel c=grey ; 🍃 46 y46 s1.4 ; 🐜 46 y54 s0.6 ; 🍃 66 y54 s1.4 float ; "Lê Lợi vi quân, Nguyễn Trãi vi thần" 50 y12 s0.7 +1
+Chuyện kể rằng ông lấy mỡ viết lên lá rừng tám chữ: Lê Lợi làm vua, Nguyễn Trãi làm tôi. Kiến tới ăn mỡ, lá thủng thành chữ, rồi trôi theo suối về khắp nơi. Dân nhặt được, tin đó là ý trời.
+Có thể là truyền thuyết. Nhưng nếu thật, thì đó là chiến dịch truyền thông rẻ nhất và hiệu quả nhất lịch sử nước mình.
+== Những người không có tên trong sách | sad
+@ village dusk : woman 26 stand sad c=brown hat=nonla ; 🍚 40 y64 s0.8 ; viet 58 bow ; viet 72 bow ; "Bữa cơm đêm" 50 y12 s1.0 +1
+Trong những năm khó nhất đó, họ sống được nhờ ai? Nhờ những nhà dân ở bìa rừng, đêm đêm để sẵn một nồi cơm ngoài hiên, rồi giả vờ đi ngủ. Sáng ra, nồi đã sạch, úp ngay ngắn. Không ai hỏi, không ai nói.
+Nếu giặc biết được, thì cả nhà chết. Vậy mà tối hôm sau, nồi cơm lại ở đó. Sách sử không ghi tên một ai trong số họ, dù không có họ thì cũng không có sách sử.
+@ camp night : ngo 28 hold c=brown hat=topknot hold=🍶 ; viet 48 stand ; viet 62 stand ; 🌊 82 y64 s1.2 ; "Một bầu rượu, đổ xuống sông" 50 y12 s0.8 +1
+Nguyễn Trãi có viết một câu, dựa theo tích xưa: có người dâng một bầu rượu ngon. Ít quá, chia cho cả quân thì không đủ. Vị tướng bèn đổ rượu xuống sông, rồi tất cả cùng múc nước sông mà uống.
+Rượu đổ xuống sông thì còn mùi vị gì nữa. Nhưng người ta nói, uống xong, ai cũng thấy say, vì biết rằng vị tướng của mình cũng đang uống đúng thứ nước đó, không hơn một giọt.
+== Đi về phía nam | epic
+@ map : arrow 40 30 56 74 c=red ; "Lam Sơn" 32 y26 s0.9 ; "Nghệ An" 62 y56 s0.9 +1 ; "Thuận Hóa" 72 y78 s0.9 +1 ; "Nguyễn Chích hiến kế" 50 y12 s0.9
+Năm 1424, một vị tướng xuất thân nông dân, tên Nguyễn Chích, đưa ra một ý lạ: đừng đánh ra bắc nữa. Hãy vào Nghệ An. Đất rộng, người đông, giặc mỏng. Lấy chỗ đó làm nhà, rồi hãy quay lại.
+Lê Lợi nghe theo. Và mọi thứ thay đổi. Chỉ hơn một năm, cả một dải đất từ Thanh Hóa tới Thuận Hóa về tay họ.
+@ village clear : woman 24 happy c=red hold=🍚 ; elder 38 happy c=brown ; viet 62 happy ; viet 76 happy ; "Trâu và rượu mang ra đón" 50 y12 s0.9 +1
+Tới đâu, dân mang trâu, mang rượu ra đón tới đó. Lê Lợi ra lệnh rất nghiêm: không được lấy của dân dù chỉ một cọng rau, trừ khi nhà đó làm việc cho giặc.
+Một đội quân mấy trăm người trên núi, giờ thành mấy vạn. Người ta kể có bà bán nước, có ông lái đò, có cô gái giả làm vợ của giặc để lấy tin.
+@ field raining : viet 24 fight ; viet 38 fight ; han 62 fall ; han 76 run ; "Tốt Động, Chúc Động, 1426" 50 y12 s0.9
+Cuối năm 1426, quân Minh do Vương Thông chỉ huy, đông tới mười vạn, kéo ra quyết một trận. Nghĩa quân chỉ có mấy nghìn. Họ bắt được gián điệp, biết giặc hẹn nhau: nghe tiếng pháo thì cùng xông lên.
+Vậy là nghĩa quân bắn pháo trước. Giặc xông lên, rơi ngay vào ổ phục kích giữa cánh đồng lầy. Năm vạn người bị giết. Vương Thông chạy về Đông Quan, đóng chặt cổng.
+== Đàn chó và cái chuông | happy
+@ village : man 24 stand c=green hat=topknot hold=🔔 ; 🐕 44 y64 s0.9 ; 🐕 56 y66 s0.9 ; 🐕 68 y64 s0.9 ; 🍚 82 y64 s0.8 ; "Nguyễn Xí nuôi chó" 50 y12 s1.0
+Trong nghĩa quân có một chàng trai tên Nguyễn Xí, ngày trước đi bán muối. Lê Lợi giao cho nuôi đàn chó săn hơn một trăm con. Mỗi bữa ăn, anh rung chuông. Chó nghe chuông thì chạy tới, con nào con nấy đứng ngay ngắn.
+Lê Lợi nhìn, rồi nói: dạy được một trăm con chó như vậy, thì dẫn được một nghìn người lính. Và anh thành tướng thật.
+@ castle night : viet 24 stand ; 🥁 40 y60 s1.2 ; viet 56 point ; han 82 sleepy ; "Vây thành, không cho ngủ" 50 y12 s0.9 +1
+Lúc vây thành Đông Quan, đêm nào quân ta cũng đánh trống, hò hét, rồi im. Giặc bật dậy, chạy lên tường, không thấy ai. Vừa nằm xuống thì trống lại nổi lên.
+Có lần, tướng Đinh Lễ và Nguyễn Xí ham đuổi theo giặc, voi sa lầy, cả hai bị bắt. Đinh Lễ bị giết. Nguyễn Xí đợi một đêm mưa to, lén trốn được về. Lê Lợi ôm lấy anh, nói: đúng là sống lại.
+== Cái bẫy Chi Lăng | epic
+@ mountain : han 22 walk ; han 34 walk ; han 46 walk ; 🐴 70 y56 s1.8 ; "Liễu Thăng, 10 vạn quân" 50 y12 s1.0
+Mùa thu năm 1427, vua Minh gửi hai đạo viện binh sang cứu. Đạo lớn nhất, mười vạn người, do Liễu Thăng chỉ huy. Ông ta nóng tính, và đang rất vui, vì đi tới đâu, quân Việt bỏ chạy tới đó.
+Có vị quan bệnh nặng, ráng ngồi dậy can: coi chừng có mai phục. Liễu Thăng cười.
+@ mountain grey : viet 80 run ; viet 90 run ; han 34 run happy ; 🐴 20 y58 s1.2 ; "Tướng Trần Lựu cứ thua, cứ chạy" 50 y12 s0.8 +1
+Ải Chi Lăng, ở Lạng Sơn, là một thung lũng hẹp, hai bên vách núi, ở giữa là đồng lầy. Tướng Trần Lựu ra đánh, thua, chạy. Đánh nữa, thua nữa, chạy nữa. Diễn rất đạt.
+Liễu Thăng thích quá, tự mình dẫn hơn một trăm kỵ binh đuổi theo, bỏ xa cả đại quân.
+@ mountain storm shake : han 40 fall shock ; 🐴 56 y68 s1.4 r20 ; viet 16 fight ; viet 84 fight L ; viet 72 fight L ; "Cầu sập, ngựa sa lầy" 50 y12 s1.0 c=red +1
+Cây cầu nhỏ vừa đi qua thì sập. Ngựa lún xuống bùn. Từ hai bên vách núi, tên bay xuống như mưa. Liễu Thăng bị phóng lao trúng, chết ngay dưới chân ngọn núi mà ngày nay gọi là núi Mã Yên.
+Mười vạn quân, mất đầu chỉ trong một buổi sáng.Chưa đầy một tháng sau, ở Xương Giang, đạo quân ấy không còn nữa.
+@ river : han 24 run scared ; han 40 run scared ; "Mộc Thạnh nghe tin, bỏ chạy" 50 y12 s0.9 +1 ; ✉️ 70 y50 s1.0
+Còn đạo thứ hai, năm vạn người, do một ông tướng già cẩn thận tên Mộc Thạnh dẫn theo đường Vân Nam. Lê Lợi không đánh. Ông gửi tới cho Mộc Thạnh mấy tên lính bị bắt, cùng ấn tín của Liễu Thăng.
+Mộc Thạnh nhìn cái ấn, và ra lệnh chạy ngay trong đêm.
+== Tòa thành phải mất trong mười ngày | epic
+@ castle dusk : viet 20 dig ; viet 34 dig ; viet 48 fight ; han 80 scared ; "Xương Giang: 10 ngày phải xong" 50 y12 s0.8 +1
+Phải kể thêm một chi tiết. Trước khi viện binh tới, có một tòa thành nằm chắn giữa đường, tên là Xương Giang. Nếu giặc tới được đó, thì chúng có chỗ nghỉ, có gạo ăn. Sáu tháng trời, đánh mãi không xong.
+Lê Lợi ra lệnh: mười ngày nữa phải lấy được. Trần Nguyên Hãn cho đào hầm từ bốn phía. Và thành mất, đúng mười ngày trước khi viện binh qua biên giới.
+@ field raining : han 24 sad ; han 38 sad ; han 52 shock ; viet 82 stand ; "Tới nơi, thành đã đổi chủ" 50 y12 s0.9 +1
+Đạo quân mất tướng của Liễu Thăng ráng đi tiếp, tới nơi thì thấy cờ của Lê Lợi bay trên tường. Bảy vạn người đứng giữa cánh đồng mưa lạnh, không có nhà, không có gạo, bốn phía bị vây.
+Đầu tháng 11, tất cả tan rã chỉ trong một ngày. Ở Đông Quan, Vương Thông nhận tin, và hiểu rằng không còn ai tới nữa.
+== Tha cho họ về | calm
+@ room : man 26 write c=grey hat=topknot ; ✉️ 48 y48 s1.0 ; ✉️ 60 y42 s1.0 float ; ✉️ 72 y50 s1.0 ; "Đánh thành bằng thư" 50 y12 s1.0
+Trong lúc đó, Nguyễn Trãi viết thư. Hết lá này tới lá khác, gửi cho các tướng Minh đang cố thủ trong thành. Khi thì mềm mỏng, khi thì chế giễu, khi thì chỉ ra: lương hết rồi, viện binh hết rồi, các ông còn chờ gì?
+Có những tòa thành mở cổng ra hàng, mà không cần một mũi tên. Người đời sau nói, mỗi lá thư của ông có sức mạnh của mười vạn quân.
+@ river dawn : ngo 26 stand c=gold ; han 46 bow ; han 58 bow ; "Hội thề Đông Quan, 10 / 12 / 1427" 50 y12 s0.8
+Tháng 12 năm 1427, Vương Thông xin hòa. Ở phía nam thành Đông Quan, hai bên cùng thề: quân Minh sẽ rút hết về nước. Nhiều tướng của Lê Lợi không chịu. Hai mươi năm, chúng đã giết bao nhiêu người của mình, sao không giết hết chúng đi?
+Lê Lợi nói: trả thù thì ai cũng muốn. Nhưng giết kẻ đã đầu hàng thì mang tiếng xấu muôn đời.
+@ river clear : %ship 26 y56 s1.4 ; %ship 48 y56 s1.4 ; 🐴 72 y58 s1.4 ; 🍚 86 y62 s0.9 ; "500 thuyền, mấy nghìn ngựa, gạo ăn đường" 50 y12 s0.7 +1
+Ông cấp cho họ năm trăm chiếc thuyền, mấy nghìn con ngựa, sửa cầu, sửa đường, phát gạo ăn dọc đường. Gần mười vạn người đi về nhà. Có người vừa đi vừa ngoái lại, không tin nổi.
+Ông không ngây thơ. Ông tính cho con cháu: giết mười vạn người, thì sẽ có mười vạn gia đình muốn quay lại trả thù. Thả họ về, thì sẽ có mười vạn người kể lại chuyện này.
+@ hall : man 24 point c=grey hat=topknot ; 📜 50 y46 s2.0 ; "Đem đại nghĩa để thắng hung tàn" 50 y12 s0.8 ; "Lấy chí nhân để thay cường bạo" 56 y84 s0.8 +1
+Nguyễn Trãi viết bản Bình Ngô đại cáo, để báo cho cả nước. Đem đại nghĩa để thắng hung tàn, lấy chí nhân để thay cường bạo. Bao nhiêu thế hệ học trò đã học thuộc lòng câu đó.
+Nhà Minh không quay lại. Hòa bình với phương bắc kéo dài hơn ba trăm năm.
+== Sau ngày vui | sad
+@ hall dusk : ngo 26 sad c=gold hat=crown ; man 60 stand sad c=grey hat=topknot ; man 78 stand sad c=blue hat=topknot ; "Làm vua khó hơn đánh giặc" 50 y12 s0.9 +1
+Câu chuyện nào cũng có phần người ta ít kể. Lên làm vua rồi, ông bắt đầu lo sợ. Bệnh tật, con còn nhỏ, tướng thì quá giỏi. Ông nghe lời gièm pha, và hai công thần Trần Nguyên Hãn, Phạm Văn Xảo đã phải chết oan.
+Người từng tha mạng cho mười vạn kẻ thù, lại không tha được cho hai người bạn. Ông mất năm 1433, chỉ làm vua có gần sáu năm.
+@ room dusk : man 28 sit sad c=grey hat=topknot ; 📜 50 y54 s1.0 ; ⭐ 74 y36 s1.0 +1 ; "Nguyễn Trãi, sáng như sao Khuê" 54 y12 s0.8
+Còn Nguyễn Trãi, chín năm sau, bị vu cho tội giết vua, trong một vụ án mà bây giờ ai cũng tin là oan. Cả ba họ của ông bị giết. Hai mươi hai năm sau, vua Lê Thánh Tông mới minh oan cho ông.
+Nhà vua cho người đi tìm lại từng trang sách ông viết. Nhờ vậy mà hôm nay, chúng ta mới còn được đọc.
+== Thanh gươm trả lại | mystery
+@ river clear : ngo 28 stand c=gold hat=crown hold=🗡️ ; 🐢 62 y66 s1.8 ; "Xin bệ hạ hoàn gươm" 50 y12 s1.0 +1
+Và đây là phần ai cũng biết. Lê Lợi lên ngôi vua năm 1428. Một hôm, ông đi thuyền trên hồ Lục Thủy. Có con rùa vàng nổi lên, nói: xin bệ hạ hoàn gươm lại cho Long Quân. Ông đưa gươm ra, rùa ngậm lấy, lặn xuống.
+Từ đó, hồ mang tên Hoàn Kiếm. Hồ trả gươm.
+@ river dusk : you 26 think ; 🐢 60 y68 s1.2 ; 🏯 84 y52 s1.0 ; "Đánh xong thì trả gươm" 50 y12 s1.0 +1
+Có bao nhiêu nước trên đời mà ở ngay giữa thủ đô, người ta kể cho con nít nghe về một thanh gươm được trả lại? Không phải thanh gươm treo trên tường, không phải để khoe.
+Mượn gươm khi có giặc. Hết giặc thì trả. Mười năm ở trong rừng, mất gần hết những người mình thương, có lẽ ông là người hiểu rõ nhất vì sao cần phải trả lại nó.

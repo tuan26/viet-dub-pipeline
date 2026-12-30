@@ -299,9 +299,9 @@ def paint(name: str, mode: str = "day", seed: int = 1) -> tuple[np.ndarray, int]
             p.oval(960, 850, 150, 130, None, c, 20, 0, 180, 360)
         a.ground("a8c48d" if name != "paris" else "cbbf9f", 850)
         return a.im, 950
-    if name in ("field", "wheat", "desert", "forest", "grave", "camp", "savanna"):
+    if name in ("field", "wheat", "desert", "forest", "grave", "camp", "savanna", "mars"):
         a.sky(800)
-        look = {"field": ("8dbb85", "9cc47f"), "wheat": ("d2b25a", "e3c566"), "desert": ("e8bf7c", "efcf92"), "forest": ("5f9569", "7fae70"), "grave": ("7c8f7b", "8aa07c"), "camp": ("7fa27a", "a5b77d"), "savanna": ("cfa75c", "dcb968")}[name]
+        look = {"field": ("8dbb85", "9cc47f"), "wheat": ("d2b25a", "e3c566"), "desert": ("e8bf7c", "efcf92"), "forest": ("5f9569", "7fae70"), "grave": ("7c8f7b", "8aa07c"), "camp": ("7fa27a", "a5b77d"), "savanna": ("cfa75c", "dcb968"), "mars": ("b8603c", "cf7a4e")}[name]
         a.hills(look[0], 810, 230)
         if name == "forest":
             for k in range(13):
@@ -317,6 +317,9 @@ def paint(name: str, mode: str = "day", seed: int = 1) -> tuple[np.ndarray, int]
                 p.line([(x, 850), (x, 640)], 44)
                 p.line([(x, 850), (x, 640)], 32, a.t("4f9a63"))
                 p.line([(x, 740), (x + 70, 740), (x + 70, 670)], 26, a.t("4f9a63"))
+        elif name == "mars":
+            for x, k in ((90, 1.0), (1240, 0.6), (1790, 1.3)):
+                p.shape([(x - 90 * k, 862), (x - 60 * k, 862 - 66 * k), (x + 10 * k, 862 - 92 * k), (x + 78 * k, 862 - 40 * k), (x + 96 * k, 862)], a.t("8f4a30"), "ink", 7)
         elif name == "grave":
             for x in (150, 430, 760, 1180, 1500, 1790):
                 p.line([(x, 880), (x, 740)], 22)
@@ -469,7 +472,7 @@ def _glow(im, x, y, radius, strength):
 
 
 PLACES = (*FLAT, "street", "village", "city", "room", "bedroom", "office", "tavern", "hall", "court", "lab", "hospital", "kitchen", "shop", "castle", "church", "paris", "field", "wheat",
-          "desert", "forest", "grave", "camp", "savanna", "snow", "ice", "mountain", "shore", "sea", "river", "harbor", "deck", "sun", "twilight", "deep", "abyss", "seabed", "space", "earth",
+          "desert", "forest", "grave", "camp", "savanna", "mars", "snow", "ice", "mountain", "shore", "sea", "river", "harbor", "deck", "sun", "twilight", "deep", "abyss", "seabed", "space", "earth",
           "cave", "prison", "tomb", "tent", "bunker", "arena", "stage", "map")
 EFFECTS = "snowing raining bubbles ash shake flash fog sparks dim waves stars hearts".split()
 

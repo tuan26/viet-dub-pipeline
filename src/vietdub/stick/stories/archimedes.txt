@@ -100,7 +100,7 @@ Quân lính trèo vào. Thành phố thất thủ từng khu một. Marcellus đ
 Câu nói nổi tiếng nhất, đừng đụng vào vòng tròn của ta, thì được viết lại về sau. Có thể ông không nói đúng như vậy. Nhưng kết cục thì chắc chắn là một.
 @ grave dusk : roman 28 bow sad c=purple ; 🪦 62 y60 s1.4 ; "Marcellus lo đám tang" 50 y12 s0.9 +1
 Archimedes mất, khoảng bảy mươi lăm tuổi. Marcellus đau lòng thật sự. Ông không thèm nhìn mặt người lính kia, cho tìm gia đình của Archimedes, và lo đám tang tử tế.
-Trên mộ, theo ý ông, người ta khắc một hình cầu nằm gọn trong một hình trụ. Đó là điều ông tự hào nhất trong đời: quả cầu bằng đúng hai phần ba hình trụ. Không phải móng vuốt. Không phải máy bắn đá.
+Trên mộ, theo ý ông, người ta khắc một hình cầu nằm gọn trong một hình trụ. Đó là điều ông tự hào nhất trong đời: quả cầu bằng đúng hai phần ba hình trụ. Không phải móng vuốt. Không phải máy bắn đá. Chỉ là hai hình, và một con số đẹp.
 @ field : roman 26 point c=white hat=none ; 🌿 50 y60 s1.4 ; 🌿 64 y62 s1.2 ; 🪦 57 y58 s0.9 ; "Cicero tìm lại ngôi mộ" 50 y12 s1.0
 Một trăm ba mươi mấy năm sau, ông Cicero, quan La Mã ở Sicily, đi tìm ngôi mộ. Người dân Syracuse nói: làm gì có mộ nào. Ông tìm giữa bụi gai, và thấy ló lên một hình cầu với hình trụ.
 Người thành phố đã quên mất người từng cứu mình. Rồi sau đó, ngôi mộ lại bị quên lần nữa. Tới giờ không ai biết nó ở đâu.
@@ -116,4 +116,4 @@ Và họ đọc được những điều làm ai cũng nổi da gà. Ông già �
 Có người hỏi: nếu cuốn sách đó không bị cạo, nếu người lính kia bước vào nhầm nhà, thì hôm nay ta đã đi tới đâu rồi?
 @ shore dusk : you 28 kneel happy ; circle 52 y78 s0.8 c=brown ; 🌊 84 y66 s0.8 ; "Vẽ một vòng tròn trên cát" 46 y12 s0.9 +1
 Không ai trả lời được. Đế quốc La Mã đã mất từ lâu. Marcellus thì chỉ còn được nhớ tới, vì ông là người đã đánh nhau với Archimedes.
-Lần tới ra biển, bạn thử lấy ngón tay vẽ một vòng tròn lên cát. Sóng sẽ xóa nó ngay thôi. Nhưng con số nằm trong vòng tròn ấy thì không đế quốc nào, không người lính nào, không lưỡi dao nào xóa được.
+Lần tới ra biển, bạn thử lấy ngón tay vẽ một vòng tròn lên cát. Rồi vẽ thêm một đường thẳng đi ngang qua giữa, như ông đã từng vẽ. Sóng sẽ xóa nó ngay thôi. Nhưng con số nằm trong vòng tròn ấy thì không đế quốc nào, không người lính nào, không lưỡi dao nào xóa được.
