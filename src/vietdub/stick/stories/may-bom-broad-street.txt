@@ -1,0 +1,127 @@
+title: Cái máy bơm giết 600 người và ông bác sĩ vẽ bản đồ tìm hung thủ
+about: London năm 1854: cả thành phố tin bệnh tả bay trong mùi hôi. Một bác sĩ thì đi gõ cửa từng nhà, hỏi bạn uống nước ở đâu.
+source: London Museum: John Snow and the Broad Street pump | https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/
+source: Science History Institute: John Snow Hunts the Blue Death | https://www.sciencehistory.org/stories/magazine/john-snow-hunts-the-blue-death/
+source: JSTOR Daily: John Snow and the Birth of Epidemiology | https://daily.jstor.org/john-snow-and-the-birth-of-epidemiology
+source: UCLA Fielding School of Public Health: John Snow | https://epi-snow.ph.ucla.edu/Stream5_additionalitems_e.html
+source: Wikipedia: 1854 Broad Street cholera outbreak | https://en.wikipedia.org/wiki/1854_Broad_Street_cholera_outbreak
+tags: John Snow, bệnh tả, London, dịch tễ học, lịch sử y học, chuyện có thật
+short: 27-31 | 70 thợ nấu bia / không ai mắc bệnh | Vì họ chỉ uống bia, không uống nước
+short: 34-37 | Bà cụ ở rất xa / chết vì nhớ nước giếng cũ | Manh mối làm lộ mặt hung thủ
+short: 42-47 | Tháo cái tay bơm / dịch dừng lại? | Sự thật về hành động nổi tiếng nhất y học
+== Con phố của tử thần | mystery
+@ street grey : woman 20 lie sick ; man 44 fall sick c=brown ; %pump 66 y56 s1.8 ; "Soho, London, 31 / 8 / 1854" 50 y14 s0.9
+London, đêm 31 tháng 8 năm 1854, ở khu Soho chật chội. Trong một căn nhà, có người bỗng đau bụng dữ dội. Rồi nhà bên cạnh. Rồi nhà bên cạnh nữa. Chỉ trong đêm đó, cả con phố Broad như bị ai đó nguyền rủa.
+Ba ngày sau, một trăm hai mươi bảy người đã chết. Mười ngày sau, năm trăm người. Tất cả đều sống cách nhau vài phút đi bộ.
+@ bedroom : man 36 lie sick c=grey ; 💧 60 y44 s1.2 drop ; 💧 72 y40 s1.0 drop ; "Bệnh tả" 50 y14 s1.2 c=red ; "sáng khỏe, tối chết" 66 y28 s0.8 +1
+Đó là bệnh tả. Nó rút hết nước trong người bạn ra, nhanh khủng khiếp. Buổi sáng bạn còn ngồi ăn bánh mì. Buổi chiều mắt bạn trũng xuống, da nhăn lại như người già. Buổi tối, da bạn chuyển sang màu xanh.
+Người ta gọi nó là cái chết xanh. Và không một bác sĩ nào ở nước Anh biết chính xác nó tới từ đâu.
+@ street grey : man 24 run c=brown ; woman 36 run ; kid 46 run ; 🛒 64 y60 s1.4 ; plague 86 stand ; "3/4 dân phố bỏ chạy" 46 y14 s0.9 +1
+Trong vòng một tuần, ba phần tư dân ở đó bỏ chạy. Nhà cửa đóng im ỉm. Xe chở quan tài không đủ, phải xếp chồng lên nhau.
+Khi mọi người chạy ra, có một người đàn ông đi ngược vào. Tay ông cầm một cuốn sổ, và một câu hỏi rất kỳ lạ: xin lỗi, nhà mình uống nước ở đâu ạ?
+== Chữa bệnh kiểu 1854 | happy
+@ bedroom : man 30 lie sick ; doctor 54 point ; 🩸 70 y44 s1.0 ; 🥃 84 y44 s1.0 ; "Rút máu! Uống rượu mạnh!" 50 y14 s0.9 +1
+Bệnh tả giết người vì mất nước. Cách chữa ngày nay rất đơn giản: uống nước sạch pha muối và đường. Chỉ vậy thôi, mà chín mươi chín phần trăm người bệnh sẽ sống.
+Còn năm 1854 thì bác sĩ làm gì? Họ rút thêm máu ra. Họ cho uống thuốc xổ, thuốc phiện, rượu mạnh. Có người khuyên bệnh nhân: tuyệt đối đừng uống nước. Bạn mà không chết vì bệnh, thì cũng chết vì bác sĩ.
+@ street : conman 28 smug ; 🧴 50 y56 s1.2 ; 🧴 62 y56 s1.2 ; 🧴 74 y56 s1.2 ; "Thuốc thần trị tả đây!" 46 y14 s1.0 +1
+Ngoài phố thì đủ loại thuốc thần được rao bán. Dầu thầu dầu, bột than, nước hoa để ngửi. Báo chí in mỗi ngày một công thức mới.
+Khi không ai biết sự thật, thì ai nói to nhất sẽ được tin. Chuyện này, một trăm bảy mươi năm sau, nghe vẫn quen lắm.
+== Kẻ giết người là... mùi hôi? | calm
+@ street grey : 💩 26 y64 s1.0 ; 💩 40 y66 s0.8 ; ☁️ 34 y36 s1.4 c=green float ; woman 62 cower sick ; "Thế kỷ của mùi thối" 50 y14 s1.0
+Để hiểu câu hỏi đó, bạn phải biết London năm 1854 có mùi gì. Hai triệu rưỡi người, và gần như không có cống thoát nước. Mỗi nhà có một cái hầm phân ngay dưới sàn. Đầy thì tràn. Tràn thì chảy ra sông. Và dân thì múc nước sông lên uống.
+Cả thành phố thối kinh khủng. Nên các bác sĩ kết luận rất hợp lý: bệnh tật bay trong mùi hôi. Người ta gọi đó là chướng khí.
+@ hall : rich 24 point c=dark ; doctor 44 stand ; doctor 58 stand ; 👃 78 y40 s1.4 ; "Hôi = bệnh. Hết." 40 y14 s1.0 +1
+Ai cũng tin như vậy. Bác sĩ, bộ trưởng, báo chí, cả bà Florence Nightingale nổi tiếng. Muốn hết bệnh thì phải hết hôi. Vậy là có người ra lệnh: đổ hết phân xuống sông Thames cho phố xá sạch sẽ.
+Ý tốt đấy. Chỉ có điều, sông Thames chính là nơi họ lấy nước uống.
+@ office : doctor 28 think c=dark ; ❓ 48 y36 s1.2 ; "John Snow" 28 y14 s1.0 ; "Hít vào thì phải đau PHỔI chứ?" 66 y56 s0.7 +1
+Có một bác sĩ thấy không ổn. Tên ông là John Snow, con của một người thợ bốc than, ít nói, không uống rượu, ăn chay. Ông là một trong những người đầu tiên biết gây mê cho bệnh nhân, và từng gây mê cho chính nữ hoàng Victoria khi bà sinh con.
+Ông nghĩ thế này: nếu bệnh vào người qua đường hít thở, thì phải đau phổi trước chứ. Đằng này lại đau bụng. Vậy thì chắc là người ta đã nuốt nó vào.
+@ stage : doctor 30 stand sad c=dark ; doctor 58 laugh ; doctor 72 laugh ; "Nuốt vào? Ha ha ha!" 62 y14 s1.0 +1
+Năm 1849, ông in một cuốn sách nhỏ nói rằng bệnh tả lây qua nước uống. Đồng nghiệp đọc xong, và bảo: không có bằng chứng nào cả.
+Ông cất cuốn sách đi, và chờ. Năm năm sau, bệnh tả nổ ra ngay cách nhà ông vài phút đi bộ.
+== Cậu bé trong mỏ than | sad
+@ cave dim : kid 26 stand sad c=dark ; man 50 lie sick ; man 70 lie sick ; "1831, mỏ than Killingworth" 50 y14 s0.9
+Ông Snow gặp bệnh tả lần đầu khi mới mười tám tuổi, đang học nghề với một bác sĩ ở miền Bắc nước Anh. Người ta gửi ông xuống một ngôi làng thợ mỏ đang có dịch, gần như một mình.
+Ông thấy những người thợ làm suốt mười tiếng dưới hầm. Họ ăn ở đó, đi vệ sinh cũng ở đó, trong bóng tối, và không có nước rửa tay. Dưới đó làm gì có cống rãnh bốc hơi độc như người ta vẫn nói. Hình ảnh ấy đi theo ông hơn hai chục năm.
+== Ông Snow đi gõ cửa | tense
+@ street : doctor 28 stand c=dark ; 📒 42 y52 s0.8 ; woman 58 sad ; 🚪 74 y56 s1.6 ; "Nhà mình uống nước ở đâu?" 44 y14 s0.9
+Ông đi từng nhà. Có nhà không còn ai để mở cửa. Ông hỏi: nhà có ai mất? Mất ngày nào? Uống nước ở đâu? Rồi ông lấy danh sách người chết của thành phố, tám mươi ba người đầu tiên, và dò từng địa chỉ một.
+Bảy mươi ba người trong số đó sống ở gần cùng một chỗ: cái máy bơm nước công cộng trên phố Broad.
+@ paper : %pump 50 y48 s1.2 ; line 30 33 30 43 s6 c=black ; line 34 33 34 43 s6 c=black ; line 38 33 38 43 s6 c=black ; line 60 31 60 41 s6 c=black ; line 64 31 64 41 s6 c=black ; line 26 57 26 67 s6 c=black ; line 30 57 30 67 s6 c=black ; line 34 57 34 67 s6 c=black ; line 38 57 38 67 s6 c=black ; line 60 57 60 67 s6 c=black ; line 64 57 64 67 s6 c=black ; line 68 57 68 67 s6 c=black ; line 12 21 12 31 s6 c=black +1 ; line 86 75 86 85 s6 c=black +1 ; "Mỗi vạch = 1 người chết" 50 y12 s0.9
+Rồi ông làm một việc mà ngày nay ai làm về dịch bệnh cũng phải học: ông vẽ tất cả lên bản đồ. Mỗi người chết là một vạch đen, đặt đúng trước cửa nhà họ.
+Những vạch đen xếp chồng lên nhau, dày đặc quanh một điểm. Đi xa ra một chút thì thưa dần. Còn ở những con phố gần một máy bơm khác hơn, thì hầu như không có vạch nào. Bản đồ không nói gì cả, nhưng nó đang chỉ tay thẳng vào hung thủ.
+@ street : %pump 50 y54 s2.2 ; woman 26 happy ; kid 74 happy ; "Nước trong, mát, ngon nhất vùng" 50 y14 s0.9
+Mà trớ trêu làm sao, nước ở máy bơm đó lại nổi tiếng là ngon. Trong vắt, mát lạnh. Các quán ăn gần đó dùng nó, tiệm cà phê dùng nó, trẻ con đi học về thì ghé uống.
+Có người ở xa còn chê nước gần nhà mình hôi, và đi bộ thêm mấy con phố để lấy nước ở đây. Nước hôi thì vô hại. Nước ngon thì chết người.
+== Những người không chết | happy
+@ tavern : man 22 happy c=brown ; man 36 happy c=green ; man 50 happy c=blue ; 🍺 66 y54 s1.2 ; 🍺 80 y54 s1.2 ; "70 thợ: 0 người chết" 50 y14 s1.0 +1
+Nhưng ông Snow không vội mừng. Một thám tử giỏi không chỉ hỏi về người chết. Ông hỏi cả về những người đáng lẽ phải chết, mà lại không.
+Ngay cạnh máy bơm có một xưởng bia, bảy mươi người thợ. Không ai mắc bệnh cả. Ông vào hỏi ông chủ: sao lạ vậy?
+Ông chủ cười lớn: à, thợ của tôi được uống bia miễn phí mỗi ngày. Tôi không nghĩ là họ có bao giờ uống nước đâu.
+@ city grey : 🏢 50 y48 s2.0 ; man 24 stand c=grey ; man 76 stand c=grey ; "Nhà tế bần: 535 người" 50 y14 s0.9 ; "chỉ 5 người chết" 50 y84 s0.8 +1
+Cách đó một góc phố là nhà tế bần, hơn năm trăm người nghèo sống chen chúc, bẩn, và hôi. Nếu bệnh bay trong mùi hôi, thì ở đây phải chết hết đầu tiên.
+Vậy mà chỉ có vài người chết. Vì sao? Vì nhà tế bần có giếng riêng.
+@ paper : "Xưởng bia: uống bia" 50 y20 s1.0 ; "Nhà tế bần: giếng riêng" 50 y38 s1.0 +1 ; "Xưởng ngòi súng: uống nước bơm" 50 y60 s0.8 +1 ; "18 người chết" 50 y76 s1.1 c=red +1
+Còn xưởng làm ngòi súng ở ngay trên phố Broad thì sao? Hai trăm công nhân. Ông chủ tốt bụng cho đặt sẵn hai cái thùng nước lớn, lấy từ máy bơm, để ai khát thì uống.
+Mười tám người chết. Lòng tốt của ông chủ đã giết họ, mà ông không hề hay biết.
+== Bà cụ ở Hampstead | sad
+@ village : granny 28 happy c=purple ; 🏠 56 y54 s1.6 ; 🍶 78 y60 s1.2 ; "Hampstead: cách rất xa" 50 y14 s0.9
+Tuy vậy, vẫn còn một vụ làm ông Snow đau đầu. Một bà cụ sống tận Hampstead, cách phố Broad nhiều cây số, không khí trong lành, xung quanh không có ai mắc bệnh. Vậy mà bà chết vì tả. Cả cô cháu gái ở nơi khác tới thăm bà cũng chết.
+Nghe chẳng liên quan gì cả. Ông lên xe ngựa, tới tận nơi để hỏi người con trai của bà.
+@ room : man 30 sad c=brown ; doctor 56 shock c=dark ; 🍶 76 y54 s1.4 ; "Mẹ tôi nhớ vị nước cũ" 40 y14 s0.9 +1
+Anh con trai kể: ngày trước mẹ tôi ở phố Broad. Bà rất thích nước ở đó. Từ khi dọn đi, bà vẫn nhớ, nên ngày nào cũng có xe chở lên cho bà một chai lớn.
+Chai cuối cùng được chở lên đúng ngày 31 tháng 8. Bà uống. Cô cháu gái tới thăm bà cũng uống. Ông Snow lặng lẽ gấp cuốn sổ lại. Với ông, thế là xong.
+== Thí nghiệm lớn nhất London | epic
+@ river : %pump 26 y44 s1.4 ; %pump 74 y44 s1.4 ; "Công ty A: lấy nước BẨN" 28 y14 s0.8 ; "Công ty B: lấy nước SẠCH" 72 y26 s0.8 ; line 50 34 50 84 s3 c=dark
+Cùng lúc đó, ông còn có một vụ án khác, to hơn nhiều. Ở phía nam London, có hai công ty bán nước. Một công ty lấy nước ở khúc sông đầy phân. Công ty kia vừa dời lên thượng nguồn, nơi nước còn sạch.
+Hay nhất là hai công ty chạy ống chung một con đường. Nhà này dùng công ty này, nhà kế bên dùng công ty kia. Cùng một không khí, cùng một mùi hôi, chỉ khác nước.
+@ paper : bars "Nước bẩn=315,Nước sạch=37" ; "Người chết trên 10.000 căn nhà" 50 y12 s0.9
+Ba trăm nghìn người, bị chia đôi một cách ngẫu nhiên, mà chính họ cũng không hề biết. Ông Snow đi từng nhà, xem hóa đơn, có khi phải nếm thử nước để phân biệt xem là của công ty nào.
+Kết quả: nhà dùng nước bẩn chết nhiều gấp hơn tám lần. Nếu đây là phiên tòa thì đã có thể tuyên án rồi.
+== Cái tay bơm | tense
+@ hall : doctor 26 point c=dark ; rich 52 think ; rich 66 shrug c=brown ; rich 80 think c=navy ; "Xin hãy tháo cái tay bơm" 40 y14 s0.9 +1
+Tối thứ năm, ngày 7 tháng 9, ông Snow xin vào gặp hội đồng của khu phố. Ông bày bản đồ ra, và xin họ làm đúng một việc: tháo cái tay cầm của máy bơm.
+Các ông trong hội đồng không tin. Nước trong veo thế kia mà. Nhưng họ đang tuyệt vọng, và tháo một cái tay bơm thì cũng chẳng mất gì.
+@ street : man 34 pull c=brown ; %pump 54 y54 s2.0 ; 🔧 74 y50 s1.0 ; "8 / 9 / 1854" 50 y14 s1.1 +1
+Sáng hôm sau, có người tới, vặn con ốc, và cầm cái tay bơm đi. Máy bơm câm lặng. Dịch bệnh dừng lại. Ít nhất thì sách kể như vậy.
+Nhưng chính ông Snow lại là người đầu tiên nói: khoan đã.
+@ paper : line 12 74 28 24 s5 c=red ; line 28 24 48 56 s5 c=red ; line 48 56 88 76 s5 c=red ; arrow 58 26 58 56 c=blue +1 ; "Tháo tay bơm ở đây" 70 y18 s0.8 +1 ; "Số người chết mỗi ngày" 50 y90 s0.8
+Ông viết rất thật thà: lúc đó dịch đã giảm rồi, vì phần lớn dân đã bỏ chạy. Không thể nói chắc là nhờ cái tay bơm.
+Một nhà khoa học vừa thắng to, mà lại tự mình chỉ ra chỗ yếu của chiến thắng đó. Có lẽ đó mới là phần vĩ đại nhất của câu chuyện.
+== Ông mục sư không tin | mystery
+@ church : monk 28 angry ; doctor 56 stand c=dark ; "Tôi sẽ chứng minh ông sai!" 40 y14 s0.9 +1
+Người phản đối ông mạnh nhất là một mục sư trẻ hai mươi chín tuổi, Henry Whitehead. Anh quen hết người dân ở đó, đã ngồi bên giường của rất nhiều người lúc hấp hối. Anh nói: nước ở máy bơm đó tốt, tôi biết mà. Chính tôi còn uống nữa.
+Anh quyết định đi hỏi lại từng nhà một, để chứng minh ông Snow sai.
+@ room : monk 28 shock ; 📒 50 y50 s1.2 ; "Uống: 80 mắc / 137" 74 y30 s0.8 +1 ; "Không uống: 20 / 297" 74 y46 s0.8 +1
+Anh đi suốt mấy tháng, có nhà ghé tới bốn, năm lần. Rồi anh ngồi xuống cộng sổ. Trong những người có uống nước máy bơm, hơn một nửa mắc bệnh. Trong những người không uống, mười lăm người mới có một người mắc.
+Anh ngồi im rất lâu. Anh viết: từ từ, và tôi có thể nói là rất miễn cưỡng, tôi đi tới kết luận rằng nước đó đã làm dịch bùng lên. Người muốn chứng minh ông Snow sai, lại trở thành người tìm ra bằng chứng mạnh nhất rằng ông đúng.
+@ room dim : woman 28 sad ; 👶 44 y62 s0.9 ; 🧺 60 y62 s1.0 ; "Số 40, phố Broad" 50 y14 s1.0 ; "em bé 5 tháng tuổi" 50 y28 s0.8 +1
+Nhưng cái gì đã làm bẩn giếng? Đang dò lại sổ, anh mục sư giật mình. Có một em bé năm tháng tuổi, ở nhà số bốn mươi, ngay cạnh máy bơm, bị tiêu chảy và mất vào ngày 2 tháng 9. Em đã ốm từ trước khi dịch bùng lên.
+Anh tìm tới người mẹ. Chị nói: tôi giặt tã cho con, rồi đổ nước xuống cái hầm phân ở trước nhà.
+@ paper : 🏠 22 y34 s1.6 ; %pump 78 y34 s1.4 ; line 10 48 90 48 s4 c=brown ; "Hầm phân" 24 y64 s0.9 ; "Giếng" 78 y64 s0.9 ; arrow 36 64 66 64 c=red +1 ; "chưa tới 1 mét!" 51 y80 s1.0 c=red +1
+Người ta đào lên xem. Vách gạch của hầm phân đã mục, nước bẩn thấm ra đất. Và cái giếng thì chỉ cách đó chưa tới một mét.
+Tất cả bắt đầu từ vài cái tã của một em bé ốm. Hơn sáu trăm người chết. Trong đó có cả ông bố của em, một người cảnh sát. Ông mắc bệnh đúng vào ngày người ta tháo tay bơm.
+== Và rồi họ gắn nó lại | sad
+@ street : man 34 push c=brown ; %pump 54 y54 s2.0 ; doctor 78 sad c=dark ; "Gắn lại tay bơm" 50 y14 s1.0 c=red +1
+Bạn nghĩ rằng sau đó mọi người sẽ hiểu ra chứ? Không. Khi dịch vừa hết, người ta gắn cái tay bơm trở lại. Dân đòi, vì nước ngon.
+Hội đồng y tế xem báo cáo của ông Snow, và ghi: chúng tôi không thấy có lý do gì để tin điều này. Thật ra có một phần lý do là vì nó ghê quá. Không ai muốn nói ra rằng cả thành phố đang uống phân của nhau.
+@ grave : 🪦 50 y56 s1.6 ; monk 24 sad ; 🌷 66 y66 s0.8 ; "John Snow, 1813 - 1858" 50 y14 s1.0 +1
+Bốn năm sau, ông Snow bị đột quỵ ngay khi đang ngồi viết sách. Ông mất ở tuổi bốn mươi lăm. Tờ báo y khoa lớn nhất nước Anh đăng cáo phó cho ông đúng hai câu, và không hề nhắc tới bệnh tả.
+Tờ báo đó cuối cùng cũng có đính chính và xin lỗi. Vào năm 2013. Trễ một trăm năm mươi lăm năm.
+== Mùi thối cứu cả thành phố | epic
+@ river hot : rich 24 cower sick ; rich 38 cower sick c=brown ; ☁️ 66 y40 s1.8 c=green ; "Mùa hè 1858: Đại Thối" 50 y14 s1.0 +1
+Đúng mùa hè ông mất, trời nóng kinh khủng, và sông Thames bốc mùi tới mức các ông nghị sĩ trong tòa nhà quốc hội ven sông không thở nổi. Người ta nhúng rèm cửa vào thuốc tẩy. Vẫn thối.
+Và thế là, chỉ trong mười tám ngày, quốc hội duyệt tiền xây cống cho cả thành phố. Dân chết thì từ từ tính. Còn thối tới mũi các ngài thì phải làm ngay.
+@ cave : man 26 point c=dark hat=top ; 🧱 50 y58 s1.4 ; count 0 1800 60 16 "km cống" s1.0 +1 ; "Joseph Bazalgette" 28 y84 s0.8
+Kỹ sư Bazalgette xây hàng nghìn cây số cống ngầm bằng gạch. Ông tính kích thước ống cho khu đông dân nhất, rồi nhân đôi lên. Ông nói: chúng ta chỉ làm việc này một lần thôi, và luôn luôn có những thứ mình không lường trước được.
+Vì vậy mà cống của ông vẫn đang chạy tới bây giờ. Người ta xây cống để hết mùi hôi. Nhưng nước uống sạch lên, và bệnh tả biến mất khỏi London.
+@ lab : scientist 28 happy ; 🔬 50 y50 s1.4 ; 🦠 70 y44 s1.6 bob ; "1883: thấy tận mắt" 56 y14 s1.0 +1
+Năm 1883, nhà khoa học Đức Robert Koch soi kính hiển vi và chỉ cho cả thế giới xem con vi khuẩn tả, cong cong như dấu phẩy. Nó sống trong nước. Ông Snow đã nhìn thấy nó gần ba mươi năm trước đó, chỉ bằng một cuốn sổ và một cái bản đồ.
+Thật ra, có một người Ý tên Pacini cũng đã nhìn thấy nó, đúng vào năm 1854. Và cũng chẳng ai thèm nghe ông.
+== Cái máy bơm hôm nay | calm
+@ street : %pump 50 y54 s1.8 ; you 24 happy ; 🍺 76 y56 s1.4 ; "Quán rượu John Snow" 50 y14 s1.0 +1
+Nếu có dịp tới Soho, bạn sẽ thấy một cái máy bơm bằng sắt, không có tay cầm. Ngay cạnh đó là một quán rượu mang tên John Snow. Ông thì cả đời gần như không uống rượu. Chắc ông cũng sẽ mỉm cười.
+Mỗi năm, các nhà dịch tễ học trên khắp thế giới tới đó, làm một nghi lễ nhỏ: họ tháo cái tay bơm ra.
+@ village : kid 26 happy ; %pump 46 y56 s1.4 ; 💧 62 y56 s1.2 ; 👶 78 y60 s1.0 ; "Vẫn còn nhiều nơi chưa có" 50 y14 s0.9 +1
+Tới tận hôm nay, vẫn còn hàng trăm triệu người không có nước sạch để uống, và bệnh tả vẫn giết hàng chục nghìn người mỗi năm. Không phải vì ta chưa biết cách chữa. Ta đã biết từ một trăm bảy mươi năm trước rồi.
+Vậy nên khi bạn rót một ly nước, và uống mà không cần nghĩ gì cả, thì đó là một trong những phép màu lớn nhất của loài người. Nó bắt đầu từ một ông bác sĩ ít nói, đi gõ cửa từng nhà.
