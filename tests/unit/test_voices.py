@@ -67,14 +67,14 @@ def test_local_voice_writes_whole_files_and_waits_for_its_download(ready, tmp_pa
 
         def infer(self, text, voice):
             assert voice == "Đức Trí"
-            return np.zeros(4800, dtype="float32")
+            return np.zeros(48000, dtype="float32")
 
     monkeypatch.setattr(tts, "_local", None)
     monkeypatch.setitem(sys.modules, "vieneu", types.SimpleNamespace(Vieneu=Fake))
     synth = tts.get("edge", "vieneu:Đức Trí")
     with pytest.raises(VoiceBusy, match="600 MB"):
         synth("một", tmp_path / "00001_raw")
-    assert synth("một", tmp_path / "00001_raw").stat().st_size > 9000 and synth("hai", tmp_path / "00002_raw").suffix == ".wav"
+    assert synth("một", tmp_path / "00001_raw").stat().st_size > 80000 and synth("hai", tmp_path / "00002_raw").suffix == ".wav"
     assert len(loads) == 2 and sorted(p.name for p in tmp_path.iterdir()) == ["00001_raw.wav", "00002_raw.wav"]
     with pytest.raises(VietdubError):
         tts.speak("vieneu:Ai đó")
