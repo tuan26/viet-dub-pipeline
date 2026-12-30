@@ -1,0 +1,86 @@
+import sys
+import types
+from pathlib import Path
+
+import pytest
+
+from vietdub.auto import config as auto_config
+from vietdub.auto import narration, review_edit
+from vietdub.auto.store import Store
+from vietdub.engines import tts, voices
+from vietdub.models import VietdubError, VoiceBusy
+
+
+@pytest.fixture
+def ready(tmp_path, monkeypatch):
+    monkeypatch.setattr(voices, "installed", lambda: True)
+    path = tmp_path / "pipeline.toml"
+    path.write_text('[storage]\nlibrary = "library"\n', encoding="utf-8")
+    return auto_config.load(path), Store(str(tmp_path / "v.db"))
+
+
+def film(n):
+    return {"id": f"created:{n}", "source": "created", "title": "x", "out_dir": None}
+
+
+def test_each_video_gets_the_next_voice_and_keeps_it(ready):
+    cfg, store = ready
+    first = [narration.of(cfg, store, film(n)) for n in range(9)]
+    assert tuple(first[:8]) == voices.ROTATION and first[8] == voices.ROTATION[0]
+    narration.choose(store, "vieneu:Đức Trí")
+    assert narration.of(cfg, store, film(0)) == first[0]  # decided already
+    assert narration.of(cfg, store, film(20)) == "vieneu:Đức Trí"
+    with pytest.raises(VietdubError):
+        narration.choose(store, "vieneu:Ai đó")
+
+
+def test_a_film_begun_with_the_old_voice_keeps_it(ready):
+    cfg, store = ready
+    clips = cfg.library / "dubbed" / "created_7" / "work" / "clips"
+    clips.mkdir(parents=True)
+    (clips / "00001_raw.mp3").write_bytes(b"x")
+    assert narration.of(cfg, store, film(7)) is None
+
+
+def test_without_the_package_nothing_changes(ready, monkeypatch):
+    cfg, store = ready
+    monkeypatch.setattr(voices, "installed", lambda: False)
+    assert narration.of(cfg, store, film(1)) is None and len(voices.available()) == 2
+    assert not any("vieneu" in v["id"] for v in review_edit.voice_catalog())
+
+
+def test_a_reviewer_can_choose_a_local_voice(ready):
+    assert "vieneu:Thái Sơn|+0Hz|+0%" in {v["id"] for v in review_edit.voice_catalog()}
+    assert not any("vieneu" in v["id"] for v in review_edit.voice_catalog("en"))
+
+
+def test_local_voice_writes_whole_files_and_waits_for_its_download(ready, tmp_path, monkeypatch):
+    np, _ = pytest.importorskip("numpy"), pytest.importorskip("soundfile")
+    loads, tmp_path = [], tmp_path / "clips"
+    tmp_path.mkdir()
+
+    class Fake:
+        def __init__(self, **options):
+            loads.append(options)
+            if len(loads) == 1:
+                raise OSError("no network")
+
+        def infer(self, text, voice):
+            assert voice == "Đức Trí"
+            return np.zeros(4800, dtype="float32")
+
+    monkeypatch.setattr(tts, "_local", None)
+    monkeypatch.setitem(sys.modules, "vieneu", types.SimpleNamespace(Vieneu=Fake))
+    synth = tts.get("edge", "vieneu:Đức Trí")
+    with pytest.raises(VoiceBusy, match="600 MB"):
+        synth("một", tmp_path / "00001_raw")
+    assert synth("một", tmp_path / "00001_raw").stat().st_size > 9000 and synth("hai", tmp_path / "00002_raw").suffix == ".wav"
+    assert len(loads) == 2 and sorted(p.name for p in tmp_path.iterdir()) == ["00001_raw.wav", "00002_raw.wav"]
+    with pytest.raises(VietdubError):
+        tts.speak("vieneu:Ai đó")
+
+
+def test_every_voice_has_a_sample():
+    folder = Path(voices.__file__).parents[1] / "web" / "static" / "voices"
+    assert {n.sample for n in voices.NARRATORS} == {f.stem for f in folder.glob("*.mp3") if f.stat().st_size > 5000}
+    assert set(voices.ROTATION) <= {n.id for n in voices.NARRATORS}

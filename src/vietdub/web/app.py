@@ -28,13 +28,13 @@ from starlette.templating import Jinja2Templates
 from .. import __version__
 from ..auto import config as auto_config
 from ..auto import qc as qc_module
-from ..auto import clips, creating, describe, flow, options, planned, publishing, review_edit, topics, versions
+from ..auto import clips, creating, describe, flow, narration, options, planned, publishing, review_edit, topics, versions
 from ..auto.orchestrator import _free_ram_gb, import_sources
 from ..auto.store import STATES, Store
 from .. import keys, languages, usage
 from .. import shorts as shorts_module
 from .. import tiktok, youtube
-from ..engines import translate
+from ..engines import translate, voices
 from ..ingest import trends as trends_module
 from ..models import VietdubError
 from .auth import ROLE_LABELS, ROLES, Throttle, allowed, hash_password, validate_password, verify_password
@@ -446,7 +446,7 @@ def create_app(config_path: Path) -> Starlette:
         if v is None or not v["out_dir"]:
             return JSONResponse({"error": "Không có video này."}, status_code=404)
         try:
-            path = await run_in_threadpool(review_edit.preview, Path(v["out_dir"]), cfg.dubbing,
+            path = await run_in_threadpool(review_edit.preview, Path(v["out_dir"]), {**cfg.dubbing, "voice": narration.of(cfg, db(), v)},
                                            str(body.get("text", "")), body.get("voice") or None)
         except VietdubError as exc:
             return JSONResponse({"error": str(exc)}, status_code=400)
@@ -659,7 +659,7 @@ def create_app(config_path: Path) -> Starlette:
     @guard("viewer")
     async def find(request: Request):
         return render(request, "find.html", auto=creating.choices(cfg, db()), after_hours=cfg.create["after_hours"], lengths=lengths(), PLACES=topics.PLACES,
-                      stories=creating.stories(db()), kids=options.load(cfg, db())["kids"])
+                      stories=creating.stories(db()), kids=options.load(cfg, db())["kids"], **narrators())
 
     def topic_api(work):
         """A JSON request that may ask the AI or another site."""
@@ -721,7 +721,7 @@ def create_app(config_path: Path) -> Starlette:
         form = await request.form()
         try:
             made = await run_in_threadpool(planned.start, cfg, db(), [str(x) for x in form.getlist("story")], form.get("films"),
-                                           form.get("first"), form.get("last"), str(form.get("kids", "")))
+                                           form.get("first"), form.get("last"), str(form.get("kids", "")), str(form.get("voice", "")))
         except VietdubError as exc:
             flash(request, str(exc), "error")
             return RedirectResponse("/find#stories", status_code=303)
@@ -830,6 +830,21 @@ def create_app(config_path: Path) -> Starlette:
             return RedirectResponse("/users", status_code=303)
         return render(request, "users.html", users=db().users())
 
+    def narrators() -> dict:
+        return {"voices": voices.available(), "voice": narration.chosen(cfg, db()), "local_voices": voices.installed(), "ROTATE": voices.ROTATE,
+                "rotation": [n.label.split(":")[0] for i in voices.ROTATION for n in voices.NARRATORS if n.id == i]}
+
+    @guard("admin")
+    async def settings_voice(request: Request):
+        try:
+            narration.choose(db(), str((await request.form()).get("voice", "")))
+        except VietdubError as exc:
+            flash(request, str(exc), "error")
+        else:
+            db().log(None, "human", "info", f"Đổi giọng đọc: {narration.chosen(cfg, db())}", username=request.state.user["username"])
+            flash(request, "Đã lưu giọng đọc. Áp dụng cho video chưa bắt đầu đọc; video đang làm giữ giọng cũ.")
+        return RedirectResponse("/settings#voice", status_code=303)
+
     @guard("viewer")
     async def settings(request: Request):
         chosen = options.load(cfg, db())
@@ -843,7 +858,7 @@ def create_app(config_path: Path) -> Starlette:
             rows = [{**r, **draft["languages"][r["code"]]} for r in rows]
             chosen = {**chosen, "privacy": draft["privacy"], "kids": draft["kids"], "texts": draft["texts"]}
         return render(request, "settings.html", rows=rows, made=made, options=chosen, PUBLISH=options.PUBLISH,
-                      PRIVACY=youtube.PRIVACY, MAX_SHORTS=options.MAX_SHORTS)
+                      PRIVACY=youtube.PRIVACY, MAX_SHORTS=options.MAX_SHORTS, **narrators())
 
     @guard("admin")
     async def settings_save(request: Request):
@@ -1272,6 +1287,7 @@ def create_app(config_path: Path) -> Starlette:
         Route("/channel/privacy", channel_privacy, methods=["POST"]), Route("/channel/delete", channel_delete, methods=["POST"]),
         Route("/channel/describe", channel_describe, methods=["POST"]), Route("/video/describe", video_describe, methods=["POST"]),
         Route("/settings", settings, methods=["GET"]), Route("/settings", settings_save, methods=["POST"]),
+        Route("/settings/voice", settings_voice, methods=["POST"]),
         Route("/keys", ai_keys, methods=["GET", "POST"]), Route("/users", users, methods=["GET", "POST"]), Route("/user/action", user_action, methods=["POST"]),
         Route("/video/create", video_create, methods=["POST"]), Route("/video/version", video_version, methods=["POST"]),
         Route("/video/shorts", video_shorts, methods=["POST"]), Route("/trends", trends),

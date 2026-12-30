@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Callable
 
 from .. import languages
+from . import voices
 from ..models import TransientError, VietdubError, VoiceBusy
 
 SynthFn = Callable[[str, Path], Path]  # (text, path without suffix) -> written audio file
@@ -48,6 +49,53 @@ def edge(voice: str = "vi-VN-HoaiMyNeural", retries: int = 6, pause: float = 2,
         return out
 
     return synth
+
+
+_local = None  # the loaded model: a gigabyte of memory, so one for the whole process
+
+
+def vieneu(voice: str) -> SynthFn:
+    """Voices that run on this machine. The first use downloads about 600 MB."""
+    name = voice.removeprefix(voices.LOCAL)
+    if not voices.installed():
+        raise VietdubError("Chưa cài bộ giọng đọc trên máy. Chạy: pip install -e '.[all]' rồi thử lại.")
+    tempo = next((n.tempo for n in voices.NARRATORS if n.id == voice), None)
+    if tempo is None:
+        raise VietdubError(f"Giọng đọc “{name}” không có trong danh sách.")
+
+    def synth(text: str, stem: Path) -> Path:
+        global _local
+        import os
+
+        out = stem.with_suffix(".wav")
+        plain, part = (stem.with_name(f"{kind}-{stem.name}.wav") for kind in ("plain", "part"))  # "<stem>.*" would count as finished
+        if _local is None:
+            from vieneu import Vieneu
+
+            threads = int(os.environ.get("VIETDUB_CPU_THREADS") or 0)
+            try:
+                _local = Vieneu(**({"threads": threads} if threads else {}))
+            except Exception as exc:  # the download needs the network once; later runs do not
+                raise VoiceBusy(f"Chưa tải xong bộ giọng đọc trên máy (cần mạng ở lần đầu, khoảng 600 MB): {str(exc)[:200]}") from None
+        import subprocess
+
+        import soundfile
+
+        audio = _local.infer(text, voice=name)
+        if not len(audio):
+            raise TransientError(f"Giọng “{name}” không đọc được câu {text[:60]!r}.")
+        soundfile.write(str(plain), audio, 48000, format="WAV")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(plain), "-af", f"atempo={tempo}", "-f", "wav", str(part)], check=True)
+        plain.unlink()
+        part.replace(out)  # a half-written clip must never be taken for a finished one
+        return out
+
+    return synth
+
+
+def speak(voice: str, pitch: str = "+0Hz", rate: str = "+0%", retries: int = 6) -> SynthFn:
+    """A voice by its name, whichever engine it belongs to."""
+    return vieneu(voice) if voice.startswith(voices.LOCAL) else edge(voice, retries=retries, pitch=pitch, rate=rate)
 
 
 def piper(model: str | None) -> SynthFn:
@@ -101,7 +149,7 @@ def get(name: str, voice: str | None, target: str = "vi", retries: int = 6) -> S
         if name == "piper":
             raise VietdubError("Piper ở đây chỉ dùng cho giọng tiếng Việt; dùng --tts edge cho ngôn ngữ khác.")
     if name == "edge":
-        return edge(voice or languages.get(target).female, retries=retries)
+        return speak(voice or languages.get(target).female, retries=retries)
     if name == "piper":
         return piper(voice)
     if name == "beep":

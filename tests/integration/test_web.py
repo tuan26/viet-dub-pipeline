@@ -261,3 +261,20 @@ def test_review_page_keeps_the_software_version_in_the_footer(project):
     setup_admin(c)
     page = c.get(f"/review?id={quote(vid)}").text
     assert f"vietdub {__version__}</footer>" in page and f"/static/review.js?v={__version__}" in page
+
+
+def test_choose_the_reading_voice(project, monkeypatch):
+    from vietdub.engines import voices
+
+    monkeypatch.setattr(voices, "installed", lambda: True)
+    c = client(project)
+    token = setup_admin(c)
+    page = c.get("/settings").text
+    assert "Xoay vòng: mỗi video một giọng" in page and "Miền Trung" in page and "/static/voices/quang-son.mp3" in page
+    assert c.get("/static/voices/quang-son.mp3").status_code == 200
+    assert "Đã lưu giọng đọc" in c.post("/settings/voice", data={"csrf": token, "voice": "vieneu:Mai Anh"}).text
+    assert 'value="vieneu:Mai Anh" selected' in c.get("/settings").text and 'value="vieneu:Mai Anh" selected' in c.get("/find").text
+    assert "tải lại trang" in c.post("/settings/voice", data={"csrf": token, "voice": "vieneu:Ai đó"}).text
+    monkeypatch.setattr(voices, "installed", lambda: False)
+    page = c.get("/settings").text
+    assert "Chưa cài bộ giọng ba miền" in page and "quang-son" not in page

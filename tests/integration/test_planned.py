@@ -105,3 +105,13 @@ def test_a_time_that_passed_in_the_queue_is_moved(ready):
     publishing._finish(store, {"video_id": "x"}, body)
     assert body["status"]["publishAt"] > time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(time.time() + 500))
     assert body["snippet"]["description"] == "b"  # the long video is not on YouTube
+
+
+def test_films_get_the_chosen_voice_or_take_turns(ready, google, monkeypatch):  # noqa: F811
+    from vietdub.engines import voices
+
+    monkeypatch.setattr(voices, "installed", lambda: True)
+    cfg, store, c, token = ready
+    link(cfg)
+    ask(c, token, voice=voices.ROTATE)
+    assert [store.setting(f"narrator:{v['id']}") for v in sorted(store.videos(), key=lambda v: v["id"])] == list(voices.ROTATION[:2])
