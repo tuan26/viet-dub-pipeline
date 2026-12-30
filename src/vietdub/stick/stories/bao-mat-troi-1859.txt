@@ -86,7 +86,7 @@ Còn ngày 23 tháng 7 năm 2012, mặt trời đã ném ra một cục to cỡ 
 Nếu nó nổ sớm hơn khoảng một tuần, thì nó trúng. Các nhà khoa học công bố điều đó hai năm sau. Còn ngày hôm đó, bạn đang làm gì? Chắc là lướt điện thoại, và không biết gì hết.
 == Vì sao bây giờ ta lại yếu hơn? | calm
 @ paper : 📜 26 y44 s1.4 ; 📱 72 y44 s1.6 ; "Năm 1859: sống bằng nến" 26 y78 s0.8 ; "Hôm nay: sống bằng pin" 74 y78 s0.8 ; "Ai mạnh hơn?" 50 y12 s1.1 +1
-Hãy nghĩ kỹ một chút. Năm 1859, hầu hết mọi người mất đi đúng một thứ: giấc ngủ. Họ vẫn có giếng nước, bếp củi, con ngựa ngoài chuồng. Sáng hôm sau, cuộc sống y như cũ.
+Hãy ngồi xuống nghĩ kỹ một chút mà xem. Năm 1859, hầu hết mọi người mất đi đúng một thứ: giấc ngủ. Họ vẫn có giếng nước, bếp củi, con ngựa ngoài chuồng. Sáng hôm sau, cuộc sống y như cũ.
 Còn chúng ta giỏi hơn họ gấp nghìn lần, và cũng mong manh hơn họ gấp nghìn lần. Chỉ một sợi dây điện đứt, là ta không biết nấu cơm bằng gì, về nhà bằng đường nào, và số điện thoại của mẹ là số mấy.
 == Nếu là tối nay | tense
 @ lab : scientist 26 shock ; 💻 50 y56 s1.0 ; "Còn 15 tới 60 phút" 50 y12 s1.0 c=red +1 ; 🛰️ 80 y30 s0.9
@@ -114,7 +114,7 @@ Vị tu sĩ ấy không biết là mình đang ghi lại một trong những cơ
 == Những người canh trời | calm
 @ office night : woman 26 sit c=blue ; 💻 44 y58 s1.0 ; ☀️ 74 y40 s1.4 ; "Dự báo thời tiết... vũ trụ" 50 y12 s1.0 +1
 Tin tốt là có người đang canh. Hai mươi bốn giờ một ngày, trong những căn phòng ở Mỹ, ở Anh, có những người ngồi nhìn mặt trời. Họ làm nghề dự báo thời tiết vũ trụ.
-Canada sau vụ năm 1989 đã chi hơn một tỉ đô la để gia cố lưới điện. Nhiều nước đã tập dượt cách tắt điện từng phần, để giữ cho máy khỏi cháy. Mất điện một ngày thì khó chịu, nhưng vẫn hơn là mất điện một năm.
+Canada sau vụ năm 1989 đã chi hơn một tỉ đô la để gia cố lưới điện. Nhiều nước đã tập dượt cách tắt điện từng phần, để giữ cho máy khỏi cháy. Mất điện một ngày thì khó chịu, nhưng vẫn hơn là mất điện một năm. Và mỗi sáng, phi hành gia, phi công, kỹ sư điện đều mở bản tin của họ ra xem, giống như bạn xem hôm nay có mưa không để mang áo.
 @ field dusk stars : you 22 up happy ; woman 36 up happy c=pink ; kid 48 up happy ; "Tháng 5 / 2024" 50 y12 s1.0 ; line 62 20 74 44 s6 c=pink ; line 76 18 88 42 s6 c=purple
 Tháng 5 năm 2024, cơn bão mạnh nhất trong hai mươi năm ập tới. Vì được báo trước, lưới điện đứng vững. Còn người dân từ châu Âu tới Mexico thì kéo nhau ra đường, ngước lên nhìn bầu trời màu hồng.
 Nhiều người lớn khóc. Lần đầu tiên trong đời, họ thấy thứ mà mấy người thợ đào vàng năm xưa đã thấy.

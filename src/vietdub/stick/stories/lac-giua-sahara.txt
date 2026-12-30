@@ -1,0 +1,126 @@
+title: 9 ngày lạc giữa sa mạc Sahara: người chạy marathon sống sót nhờ... dơi
+about: Bão cát xóa sạch đường chạy. Mauro Prosperi còn nửa chai nước. Cơ thể bạn chịu khát được bao lâu?
+source: Wikipedia: Mauro Prosperi | https://en.wikipedia.org/wiki/Mauro_Prosperi
+source: Discover Magazine: How Dehydration Can Kill You in a Matter of Days | https://www.discovermagazine.com/health/how-dehydration-can-kill-you-in-a-matter-of-days
+source: OffGrid: Alone in the Sahara, the Survival Story of Mauro Prosperi | https://www.offgridweb.com/survival/alone-in-the-sahara-the-survival-story-of-mauro-prosperi/
+source: BBC News: How I drank urine and bat blood to survive | https://www.bbc.com/news/magazine-30046426
+tags: Mauro Prosperi, Sahara, sinh tồn, sa mạc, marathon, mất nước, chuyện có thật
+short: 7-10 | Bão cát 8 tiếng / xóa sạch con đường | Người chạy marathon biến mất giữa Sahara
+short: 21-24 | 3 ngày không nước / cơ thể bạn ra sao? | Từng giờ một
+short: 35-38 | Uống gì khi / không còn gì để uống? | Đêm trong ngôi miếu bỏ hoang
+== Cuộc đua điên rồ | epic
+@ desert hot : man 20 run c=red ; man 34 run c=blue ; man 48 run c=green ; man 62 run c=orange ; "Marathon des Sables, 1994" 50 y12 s1.0
+Mỗi năm, có những người bỏ tiền ra để chạy bộ giữa sa mạc Sahara. Hai trăm năm chục cây số, trong sáu bảy ngày, nóng gần năm chục độ, tự vác đồ ăn trên lưng. Tên của cuộc đua là Marathon Cát.
+Trong hợp đồng có một dòng hơi lạ: nếu bạn chết, thì gửi xác về đâu?
+@ desert : man 30 happy c=blue ; "Mauro Prosperi, 39 tuổi" 50 y12 s1.0 ; 🏅 60 y50 s1.2
+Mauro Prosperi, ba mươi chín tuổi, cảnh sát người Ý, từng thi năm môn phối hợp, bỏ lại ba đứa con nhỏ ở nhà để đi. Vợ anh năn nỉ: chỗ đó nguy hiểm lắm. Anh trả lời: tệ nhất thì anh bị cháy nắng một chút thôi.
+Đó là câu nói mà anh sẽ nhớ lại rất nhiều lần.
+@ paper : bars "Ngày 1=1,Ngày 2=2,Ngày 3=3,Ngày 4=5" ; "Ngày thứ 4: chặng dài 80 km" 50 y12 s0.9 +1
+Ba ngày đầu, anh chạy rất tốt. Năm đó chỉ có tám chục người tham gia, nên giữa sa mạc, có khi cả tiếng không thấy ai. Ngày thứ tư là chặng dài nhất, khó nhất.
+Buổi sáng hôm đó đã có gió. Anh chạy qua bốn trạm nước, và đang đứng thứ bảy. Rồi anh bước vào một vùng toàn đồi cát.
+== Bức tường màu vàng | tense
+@ desert storm ash : man 34 cower scared c=blue ; 🌪️ 70 y44 s2.4 ; "Như bị kim đâm vào mặt" 50 y12 s1.0
+Bão cát ập tới lúc giữa trưa. Một bức tường màu vàng, cao tận trời. Mauro kể: tôi không nhìn thấy gì nữa, cát đâm vào mặt như kim. Anh quấn khăn che mặt, quay lưng lại gió.
+Anh cứ nhúc nhích liên tục, vì nếu đứng yên thì cát sẽ chôn anh luôn. Tám tiếng đồng hồ. Trời tối, bão mới ngớt. Anh ngủ luôn trên một đồi cát.
+@ desert dawn : man 40 up shock c=blue ; "Đường đâu rồi?" 50 y12 s1.2 c=red +1 ; ❓ 70 y44 s1.4 +1
+Sáng ra, anh trèo lên đỉnh đồi. Nhìn bên này: cát. Nhìn bên kia: cát. Mọi thứ đã đổi chỗ. Dấu chân, cột mốc, tất cả biến mất. Anh có bản đồ và la bàn, nhưng khi không còn thứ gì để đối chiếu, thì chúng chỉ là giấy và sắt.
+Lúc đó anh vẫn chưa sợ. Anh nghĩ: chút nữa thế nào cũng gặp ai đó.
+@ desert : man 30 think c=blue ; 🥤 54 y56 s1.0 ; "Còn nửa chai" 54 y34 s1.0 c=red +1
+Anh kiểm tra ba lô. Một con dao, một cái la bàn, túi ngủ, ít đồ ăn khô, và nửa chai nước. Luật của cuộc đua dặn: nếu bị lạc, hãy ngồi yên một chỗ, bắn pháo sáng, và chờ.
+Anh nhớ tới câu chuyện của ông nội: trong chiến tranh, khi hết nước, người lính tiểu vào bình của mình. Nước tiểu đầu tiên, lúc cơ thể còn đủ nước, thì trong nhất. Anh làm đúng như vậy.
+@ desert dusk : man 26 up armsout c=blue ; 🚁 66 y36 s1.4 ; ✨ 40 y30 s0.8 +1 ; "Nó bay thấp tới mức thấy mũ phi công" 50 y12 s0.8 +1
+Chiều ngày thứ hai, anh nghe tiếng động cơ. Một chiếc trực thăng bay ngang, thấp tới mức anh nhìn thấy cả cái mũ của phi công. Anh bắn pháo sáng. Cây pháo nhỏ như cây bút.
+Phi công không thấy. Chiếc trực thăng bay đi. Anh vẫn tin là họ sẽ quay lại.
+== Trong lúc đó, ở nơi khác | tense
+@ camp dusk : man 24 shock c=grey ; woman 40 scared c=pink ; 📋 58 y56 s1.0 ; "Thiếu 1 người!" 50 y12 s1.1 c=red +1 ; 🚙 80 y60 s1.4
+Ở trạm cuối, người ta đếm lại danh sách. Thiếu một người. Trực thăng bay lên. Xe jeep tỏa ra. Lính Ma Rốc, dân du mục giỏi đọc dấu chân, tất cả cùng đi tìm. Có lúc họ thấy một chiếc dây giày của anh, một bao giấy.
+Họ tìm trong bán kính mấy chục cây số. Không ai nghĩ anh đã đi xa hơn thế. Vì không ai đi bộ nổi xa hơn thế.
+@ room night : woman 28 phone cry c=pink ; kid 46 sad ; kid 56 sad ; "Ở Ý, vợ anh chờ điện thoại" 50 y12 s0.9
+Em trai và anh rể của Mauro bay từ Ý sang, đi tìm cùng. Vài ngày sau, người ta khuyên gia đình nên chuẩn bị tinh thần. Giỏi lắm thì tìm được xác thôi.
+Vợ anh, chị Cinzia, thì đi gõ cửa từng nơi, từ cảnh sát cho tới đại sứ quán. Ở nhà, chị nói với các con: ba đang chạy hơi lâu một chút.
+@ paper : arrow 50 50 82 24 c=red ; arrow 50 50 20 76 c=blue ; "Anh đi hướng này" 76 y12 s0.8 c=red ; "Mọi người tìm hướng này" 28 y88 s0.8 ; 🧭 50 y50 s1.2
+Điều éo le là anh đã làm gần đúng mọi thứ. Có la bàn, có bản đồ, có sức khỏe. Chỉ sai đúng một điều: anh không ngồi yên. Mỗi bước anh đi là một bước ra xa khỏi những người đang tìm mình.
+Phần lớn người đi lạc được tìm thấy trong vòng hai mươi bốn giờ, nếu họ chịu dừng lại. Khó nhất là ngồi xuống, khi cả người bạn đang muốn chạy.
+== Cơ thể bạn, từng giờ một | tense
+@ paper : you 26 stand ; 💧 56 y46 s1.8 ; "60% là nước" 56 y78 s1.0 +1 ; "Bạn = một bình nước biết đi" 50 y12 s0.9
+Trong lúc anh chờ, ta nói về bạn một chút. Khoảng sáu mươi phần trăm cơ thể bạn là nước. Mất hai phần trăm thì bạn khát và khó tập trung. Bạn có thể nhịn ăn mấy tuần. Còn nhịn uống, thường chỉ được ba ngày.
+Giữa sa mạc, đi bộ dưới nắng, có khi chưa tới một ngày.
+@ desert hot : you 28 hot ; 💦 40 y40 s0.9 ; "Mất 5%: tim đập nhanh" 50 y12 s0.9 ; "Mất 10%: nói lắp, thấy ảo ảnh" 50 y88 s0.9 +1
+Mỗi giờ đi dưới nắng, bạn đổ ra tới một lít mồ hôi. Máu đặc dần, tim phải bơm mạnh hơn. Nước tiểu chuyển sang màu trà. Mất tới mười phần trăm, lưỡi sưng lên, bạn nói lắp, và thấy những thứ không có thật.
+Rồi tới một lúc, bạn ngừng đổ mồ hôi. Nghe thì mừng. Thật ra đó là cái máy lạnh cuối cùng của bạn vừa tắt.
+@ desert dawn : man 30 walk c=blue ; "Sáng sớm: đi" 26 y12 s0.9 ; "Trưa: nằm yên trong bóng" 66 y28 s0.8 +1
+Vậy nên người giỏi sống sót không phải là người uống nhiều nhất, mà là người mất ít nhất. Mauro chỉ đi lúc sáng sớm và chiều muộn. Giữa trưa, anh tìm bóng râm, nằm im. Anh không ăn, vì tiêu hóa cần nước.
+Còn trữ nước để dành thì sao? Nhiều người chết khát mà trong chai vẫn còn nước. Uống vào bụng thì tốt hơn là để trong chai.
+== Những mẹo có thể giết bạn | happy
+@ desert : 🌵 30 y54 s2.0 ; ❌ 30 y54 s1.2 +1 ; you 54 think ; "Chặt xương rồng ra uống?" 50 y12 s0.9
+Trong phim, người ta hay chặt đôi cây xương rồng, và nước chảy ra như vòi. Đừng tin. Hầu hết xương rồng có nước rất chua và độc, uống vào thì nôn, mà nôn thì mất thêm nước.
+Ăn tuyết khi đang lạnh cóng cũng vậy, hay uống nước biển cũng vậy. Nước biển mặn tới mức, cứ uống một ly, thận phải tốn hơn một ly để rửa muối ra. Càng uống càng khát.
+@ paper : "Nước tiểu?" 50 y12 s1.1 ; "Lần 1: tạm được" 50 y36 s0.9 ; "Lần 2: đậm hơn" 50 y52 s0.9 ; "Lần 3: gần như thuốc độc" 50 y68 s0.9 c=red +1
+Còn chuyện uống nước tiểu? Các bác sĩ và sách của quân đội đều khuyên là đừng. Trong đó có muối và chất thải mà thận vừa mới mất công đẩy ra. Uống lại thì thận phải làm lại lần nữa, mỗi lần một đặc hơn.
+Mauro thì chỉ dùng nó lúc còn trong, và phần lớn là để nấu, để thấm ướt. Anh may mắn. Đừng học theo may mắn của người khác.
+@ desert dawn : line 30 60 40 78 s3 c=brown ; line 40 78 60 78 s3 c=brown ; line 60 78 70 60 s3 c=brown ; line 28 58 72 58 s3 c=blue ; 💧 50 y68 s0.6 +1 ; 🪨 50 y52 s0.6 ; "Cái bẫy sương" 50 y12 s1.0 +1
+Vậy có cách nào hay hơn không? Đào một cái hố, đặt cái ly ở giữa, căng tấm ni lông lên trên, để một hòn đá nhỏ cho nó trũng xuống. Hơi ẩm từ đất bốc lên, đọng lại, nhỏ vào ly.
+Nói thật là mỗi ngày chỉ được chừng một ly, mà đào hố thì tốn mồ hôi. Cách tốt nhất vẫn là: mang nhiều nước hơn bạn nghĩ. Nghe thì chán phèo, không ai làm phim về chuyện đó cả, mà hiệu quả thật.
+== Ngôi miếu | mystery
+@ desert dusk : man 24 walk c=blue ; 🕌 66 y50 s2.4 ; "Có một mái nhà!" 34 y12 s1.0 +1
+Ngày thứ ba, anh thấy một ngôi miếu nhỏ, một nơi thờ của người Hồi giáo, cho người du mục dừng chân. Anh chạy tới. Bên trong không có ai. Chỉ có một cỗ quan tài.
+Nhưng ít ra cũng có mái che. Anh cắm lá cờ Ý lên nóc, để máy bay nhìn thấy.
+@ room black : man 26 stand c=blue ; 🦇 50 y20 s0.9 ; 🦇 64 y26 s0.8 ; 🦇 78 y20 s0.9 ; "Hai mươi mấy con dơi" 50 y88 s1.0 +1
+Trong miếu có một cái tháp nhỏ. Và trên đó treo lủng lẳng một đám dơi. Anh nhìn chúng. Chúng chẳng nhìn anh. Rồi anh hiểu ra: đó là đồ uống.
+Tôi sẽ kể nhanh chỗ này thôi. Anh bắt được khoảng hai chục con, và uống máu của chúng. Anh không nấu, vì nấu thì mất nước.
+@ desert grey : man 26 up shock c=blue ; ✈️ 66 y28 s1.4 ; 🔥 46 y64 s1.2 ; "Đốt hết đồ, viết SOS lên cát" 50 y12 s0.8 +1
+Hôm sau có tiếng máy bay. Anh đốt tất cả những gì cháy được, viết chữ SOS thật to trên cát. Rồi, đúng lúc đó, một trận bão cát nữa kéo tới. Mười hai tiếng.
+Chiếc máy bay ấy là do Ý gửi tới tìm anh. Nó không thấy gì cả.
+@ room dim : man 30 sit sad c=blue ; 📝 52 y60 s1.0 ; "Anh xin lỗi em" 50 y12 s1.0 +1
+Lần đầu tiên, anh gục xuống. Anh nghĩ: mình sẽ chết ở đây, một cái chết khát rất dài. Anh lấy cục than viết cho vợ một lá thư. Anh nghĩ nếu chết trong miếu thì ít ra người ta còn tìm được mình.
+Đêm đó, anh đã buông xuôi tất cả. Nhưng rồi sáng hôm sau, nắng lọt qua khe cửa, và anh vẫn mở mắt ra. Anh còn sống.
+@ desert dawn : man 34 stand c=blue ; "Vậy thì đi tiếp" 50 y12 s1.1 +1 ; ☀️ 78 y30 s1.2
+Anh coi đó là một dấu hiệu. Anh nói: mình chưa xong việc ở đây, vậy thì mình sống tiếp. Anh nghĩ tới ba đứa con, đứa nhỏ nhất mới một tuổi. Và anh đứng dậy.
+Từ hôm đó, anh đi có kế hoạch, như một vận động viên đang trong cuộc đua, chỉ khác là vạch đích ở đâu thì không ai biết.
+== Nói chuyện một mình | calm
+@ desert black stars : man 30 sit up c=blue ; ⭐ 60 y24 s0.5 ; ⭐ 72 y34 s0.4 ; ⭐ 84 y20 s0.5 ; "Đêm: 5 độ. Ngày: 46 độ" 50 y88 s0.9 +1
+Ban ngày bốn mươi sáu độ, ban đêm chỉ còn vài độ. Ở sa mạc, cái nóng đi rất nhanh khi mặt trời lặn, vì không có mây giữ lại. Anh đào một cái hố trong cát còn ấm, chui xuống, lấp cát lên người như đắp mền.
+Anh nói chuyện một mình. Anh kể lại chuyện đời mình cho chính mình nghe, từ đầu tới cuối. Anh kể sau này rằng, đó là lần đầu tiên anh thật sự có thời gian để nghe hết câu chuyện ấy.
+@ desert : man 26 walk c=blue ; 👟 48 y66 s1.0 ; ✂️ 62 y58 s0.9 ; "Cắt mũi giày cho chân sưng" 50 y12 s0.9 +1
+Bàn chân anh sưng to, giày không còn vừa. Anh lấy dao cắt mũi giày ra. Da khô nứt tới mức, khi anh lỡ cứa vào tay, thì máu gần như không chảy.
+Dọc đường, anh để lại từng món đồ: một mẩu vải, một cái vỏ hộp, buộc trên cành cây. Lỡ có ai đi tìm, thì họ sẽ biết là anh đã đi qua đây, và vẫn còn đang đi.
+== Người đàn ông của sa mạc | epic
+@ desert dawn : man 26 point c=blue ; ☁️ 74 y30 s1.8 ; "Đi về phía đám mây buổi sáng" 50 y12 s0.8 +1
+Trước cuộc đua, một người Tuareg, dân du mục của sa mạc, có dặn: nếu lạc, hãy nhìn đám mây ở chân trời lúc bình minh. Chỗ đó có sự sống. Rồi nhắm theo hướng đó mà đi suốt ngày.
+Anh lấy la bàn, đánh dấu hướng, và bước.
+@ desert : man 24 kneel c=blue ; 🦎 46 y70 s0.9 ; 🐍 60 y70 s1.0 ; 🌿 76 y68 s0.9 ; "Thực đơn trong ngày" 50 y12 s1.0 +1
+Anh ăn thằn lằn, ăn rắn, nhai rễ cây có nước. Sáng sớm, anh liếm sương trên đá, dùng khăn giấy ướt có sẵn trong ba lô để thấm môi. Anh kể rằng mình thấy bản thân trở lại thành một con người thời tiền sử.
+Và kỳ lạ thay, anh bắt đầu yêu sa mạc. Ban đêm nằm nhìn sao, anh thấy nó đẹp, chứ không còn thấy nó ác nữa.
+@ desert hot : man 28 walk L c=blue ; 🌴 70 y54 s1.6 ; 💧 76 y70 s1.0 ; "Ngày thứ 8: một vũng nước" 50 y12 s0.9 +1
+Ngày thứ tám, anh thấy một vũng nước nhỏ. Anh nhào tới, uống, và nôn ra hết. Bụng anh không còn biết uống nước là gì. Anh nằm bên cạnh, cả ngày, cứ mười phút nhấp một ngụm.
+Đó là điều nên nhớ: người đang khát lả mà uống ừng ực một hơi thì có thể nguy hiểm. Từng ngụm nhỏ thôi.
+@ desert dawn : kid 66 shock c=red ; 🐐 80 y64 s1.2 ; 🐐 90 y66 s1.0 ; man 24 armsout happy c=blue ; "Phân dê! Có người!" 46 y12 s1.0 +1
+Sáng hôm sau, anh thấy phân dê. Rồi dấu chân trẻ con. Rồi thấy một cô bé chăn dê. Cô bé nhìn anh, hét lên, và bỏ chạy. Bạn thử tưởng tượng một người đàn ông da khô như thằn lằn, mắt trũng sâu, từ trong sa mạc bước ra coi.
+Cô bé chạy về gọi bà. Mấy người phụ nữ trong trại ra dìu anh vào, cho uống sữa dê, trà bạc hà. Đàn ông đi vắng, nên họ không cho anh vào lều, mà trải thảm cho anh nằm ngoài hiên.
+== Người đã uống ít hơn cả anh | mystery
+@ prison dim : man 34 sit sad c=grey ; "Áo, 1979: 18 ngày không nước" 50 y12 s0.9 ; 💧 70 y60 s0.6 +1
+Có người chịu khát còn lâu hơn. Năm 1979, ở nước Áo, một chàng trai mười tám tuổi tên Andreas Mihavecz bị cảnh sát nhốt vào phòng tạm giam, rồi ba ông cảnh sát, ông nào cũng tưởng ông kia đã thả anh ra. Họ quên anh ở dưới đó mười tám ngày.
+Anh sống được, một phần nhờ liếm hơi nước đọng trên tường. Chỗ đó mát và ẩm. Vì vậy mà con số ba ngày chỉ là trung bình. Nhiệt độ mới là kẻ quyết định.
+@ savanna hot : 🐪 28 y54 s2.0 ; you 56 stand hot ; "Lạc đà: mất 25% vẫn đi" 50 y12 s0.9 ; "Bạn: mất 15% là hết" 50 y88 s0.9 +1
+Còn con lạc đà thì cười chúng ta. Nó mất tới một phần tư lượng nước trong người mà vẫn thong thả đi tiếp. Gặp nước, nó uống một hơi hơn một trăm lít trong mười mấy phút. Cái bướu của nó không chứa nước đâu, mà chứa mỡ.
+Con người không sinh ra để ở sa mạc. Nhưng con người có một thứ mà lạc đà không có: những câu chuyện của ông nội, và lời dặn của một người lạ, để nhớ lại đúng lúc.
+== Lạc sang nước khác | happy
+@ tent : man 28 sit c=blue ; soldier 60 guard c=green hat=police ; soldier 76 guard c=green hat=police ; "Anh là gián điệp à?" 60 y12 s1.0 +1
+Họ đưa anh tới đồn quân đội gần nhất. Lính bịt mắt anh lại, vì tưởng là gián điệp. Rồi họ nhìn tên anh, và sững người. Hóa ra anh là người mà cả thế giới đang tìm.
+Anh hỏi: tôi đang ở đâu vậy? Họ trả lời: ở Algeria. Anh đã đi lạc gần ba trăm cây số, sang hẳn một nước khác.
+@ hospital : man 40 lie happy c=white ; 💉 56 y50 s1.2 ; count 0 16 74 36 "ký bị mất" s1.0 +1
+Anh sụt mất mười sáu ký. Mắt hư, gan gần như hỏng, thận thì may mắn còn chạy. Người ta truyền cho anh mười sáu lít nước. Nhiều tháng sau, anh chỉ ăn được súp. Phải gần hai năm mới hồi phục hẳn.
+Câu đầu tiên anh nói với vợ qua điện thoại là: em đã làm đám tang cho anh chưa?
+@ paper : man 24 shrug c=blue ; rich 74 angry c=grey ; "Chuyện này bịa!" 72 y12 s0.9 ; "Có người tin, có người không" 50 y30 s0.8 +1
+Phải nói thêm: người tổ chức cuộc đua không tin anh. Ông cho rằng không ai sống nổi như vậy, và anh đã dựng chuyện. Anh từng tính kiện. Sau đó một đoàn làm phim đi theo đường của anh, và tìm thấy ngôi miếu, cùng những bộ xương dơi, và cái túi ngủ.
+Các nhà sinh lý học thì nói: rất khó, nhưng không phải là không thể.
+== Quay lại | calm
+@ desert dawn : man 34 run happy c=blue ; "Anh quay lại thi tiếp" 50 y12 s1.0 +1 ; ☀️ 78 y34 s1.2
+Bốn năm sau, Mauro làm một việc mà vợ anh không thể nào hiểu nổi. Anh đăng ký chạy lại. Rồi chạy thêm nhiều lần nữa. Năm 2001, anh về thứ mười ba.
+Người ta hỏi vì sao. Anh nói: sa mạc đã nhìn thấy tôi lúc yếu nhất. Tôi mắc nợ nó. Cuộc hôn nhân của anh không chịu nổi điều đó, và hai người chia tay, trong êm đẹp.
+@ paper : 🔦 24 y40 s1.2 ; 📡 50 y40 s1.2 ; 💧 76 y40 s1.2 ; "Luật mới" 50 y12 s1.1 ; "Pháo sáng to hơn, có định vị" 50 y70 s0.9 +1
+Nhờ anh mà cuộc đua thay luật. Người chạy phải mang pháo sáng loại lớn. Về sau thì có thêm thiết bị định vị. Đường chạy được đánh dấu bằng đèn laze ban đêm.
+Nhiều quy tắc an toàn trên đời này đều như vậy. Đằng sau mỗi dòng chữ nhỏ là một người đã suýt không về.
+@ desert dusk stars : you 26 sit happy ; 💧 48 y62 s1.0 ; "Ly nước trên bàn bạn" 50 y12 s1.0 +1
+Còn bạn, nếu có đi đâu xa: nói cho ai đó biết mình đi đâu, khi nào về. Mang dư nước. Lạc thì dừng lại, đừng chạy. Tìm bóng râm, và làm cho mình thật dễ thấy.
+Giờ thì bạn với tay lấy ly nước đi. Nhấp một ngụm. Có một người đàn ông, sau chín ngày, đã khóc chỉ vì được uống đúng thứ đó.

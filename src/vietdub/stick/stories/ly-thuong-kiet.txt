@@ -1,0 +1,116 @@
+title: Đánh trước để tự vệ: Lý Thường Kiệt và bài thơ vang lên giữa đêm bên sông Như Nguyệt
+about: Năm 1075, Đại Việt đem quân sang đất Tống trước khi bị xâm lược. Rồi 1077, tất cả dồn về một khúc sông.
+source: Tạp chí Quản lý nhà nước: Phòng tuyến sông Như Nguyệt | https://www.quanlynhanuoc.vn/2026/10/13/he-thong-di-tich-phong-tuyen-song-nhu-nguyet-trong-khang-chien-chong-tong-1075-1077-goc-nhin-lien-nganh-su-hoc-khao-co-hoc/
+source: Báo Sài Gòn Giải Phóng: Lý Thường Kiệt, khí phách Tuyên ngôn Độc lập | https://www.sggp.org.vn/ly-thuong-kiet-khi-phach-tuyen-ngon-doc-lap-post466799.html
+source: Wikipedia: Song–Đại Việt war | https://en.wikipedia.org/wiki/L%C3%BD%E2%80%93Song_War
+source: Wikipedia: Battle of Như Nguyệt River (1077) | https://en.wikipedia.org/wiki/Battle_of_Nh%C6%B0_Nguy%E1%BB%87t_River_(1077)
+tags: Lý Thường Kiệt, Nam quốc sơn hà, sông Như Nguyệt, nhà Lý, lịch sử Việt Nam, nhà Tống
+short: 19-23 | Ngồi yên đợi giặc / không bằng đánh trước | Kế hoạch táo bạo nhất nhà Lý
+short: 41-44 | Giọng nói trong đền / giữa đêm khuya | Nam quốc sơn hà vang lên như thế nào?
+short: 53-56 | Đang thắng / lại xin giảng hòa? | Nước cờ cao tay của Lý Thường Kiệt
+== Giọng nói bên sông | mystery
+@ river night : han 22 scared ; han 36 scared ; han 50 scared ; %hut 82 y50 s1.4 ; "Đầu năm 1077, sông Như Nguyệt" 46 y12 s0.9
+Một đêm đầu năm 1077. Bên bờ bắc sông Như Nguyệt, hàng chục nghìn lính Tống đang ngồi co ro quanh đống lửa. Họ đã kẹt ở đây hơn một tháng. Trước mặt là sông. Sau lưng là mấy trăm cây số rừng.
+Rồi từ trong bóng tối, bên phía bờ nam, có tiếng người vang lên. Không phải tiếng hò hét. Là một bài thơ.
+@ river night stars : %hut 70 y50 s1.8 ; "Nam quốc sơn hà Nam đế cư" 50 y12 s0.9 ; "Sông núi nước Nam, vua Nam ở" 50 y88 s0.8 +1
+Sông núi nước Nam, vua Nam ở. Bốn câu, hai mươi tám chữ. Giọng đọc vang ra từ một ngôi đền, giữa đêm khuya, như thể có ai đó không phải người đang nói.
+Người đứng sau cái đêm ấy là một ông già gần sáu mươi tuổi, tên là Lý Thường Kiệt. Và cuộc chiến này, thật ra, là do ông đánh trước.
+== Đứa trẻ bên bờ hồ | calm
+@ village clear : kid 26 fight happy c=blue ; elder 50 point c=brown ; 📚 72 y60 s1.0 ; "Thăng Long, khoảng 1019" 50 y12 s0.9
+Ông tên thật là Ngô Tuấn, sinh ở Thăng Long, con một viên quan võ. Ban ngày học cung kiếm, ban đêm chong đèn đọc sách binh pháp. Lớn lên đẹp trai, giỏi võ, được vào cung làm việc.
+Có một điều mà sách sử không giấu: ông là hoạn quan. Ở nhiều nước, đó là chữ để người ta coi thường. Ở đây, người đó trở thành vị tướng cao nhất nước, và được vua cho mang họ của mình.
+@ hall : woman 28 stand c=gold hat=crown ; kid 46 sit c=gold hat=crown ; viet 68 bow c=red hat=vhelm ; "Vua mới lên 6 tuổi" 50 y12 s1.0 ; "Ỷ Lan" 24 y88 s0.9 +1
+Năm 1072, vua Lý Thánh Tông mất. Người lên ngôi là một đứa bé sáu, bảy tuổi. Ngồi phía sau là mẹ của vua, bà Ỷ Lan, một cô gái hái dâu ngày trước. Cầm quân là Lý Thường Kiệt.
+Một đứa trẻ, một cô hái dâu, một hoạn quan. Nhìn từ phương bắc xuống, chắc là ngon ăn lắm.
+@ court : king 24 happy c=gold ; oldman 48 point c=purple hat=hanhelm ; "Vương An Thạch" 50 y12 s0.9 ; "Đánh Đại Việt là có tiền, có tiếng" 60 y30 s0.7 +1
+Nhà Tống lúc đó giàu có, mà kho bạc thì đang cạn. Phía bắc bị nước Liêu, nước Tây Hạ bắt nạt, mỗi năm phải nộp bạc và lụa để yên thân. Tể tướng Vương An Thạch muốn có một chiến thắng để lấy lại mặt mũi.
+Có người tâu: Đại Việt vừa thua Chiêm Thành, quân không còn tới một vạn, đánh một trận là xong. Câu đó hoàn toàn bịa. Nhưng nghe rất sướng tai.
+@ village grey : han 24 carry hold=📦 ; han 40 carry hold=📦 ; %ship 78 y56 s1.4 ; "Ung Châu: trữ lương, tập thủy quân" 50 y12 s0.8 +1
+Vậy là họ bắt đầu chuẩn bị. Ở Ung Châu, Khâm Châu, Liêm Châu, sát biên giới, kho lương mọc lên. Thuyền chiến được đóng. Người ta cấm dân buôn bán với Đại Việt, để tin tức khỏi lọt ra.
+Nhưng tin vẫn lọt ra. Tin thì bao giờ cũng lọt.
+== Cô gái hái dâu | happy
+@ field clear : woman 26 stand c=green ; 🌿 44 y58 s1.4 ; 🌿 56 y60 s1.2 ; king 78 love c=gold ; "Cô gái tựa gốc lan" 50 y12 s1.0 +1
+Phải kể thêm về bà Ỷ Lan. Người ta kể rằng, một hôm vua đi cầu tự ngang qua một làng quê, trai gái đổ xô ra xem kiệu vua. Chỉ có một cô gái vẫn đứng tựa gốc lan, hái dâu, không thèm nhìn.
+Vua lấy làm lạ, đón cô về cung. Vì cô tựa gốc lan, nên gọi là Ỷ Lan. Và đó là một trong những quyết định khôn ngoan nhất của ông.
+@ hall : woman 28 point c=gold hat=crown ; man 52 bow c=blue hat=topknot ; man 68 bow c=grey hat=topknot ; 🌾 86 y58 s1.0 ; "Vua đi vắng, bà lo việc nước" 50 y12 s0.8
+Năm 1069, vua cùng Lý Thường Kiệt đi đánh Chiêm Thành. Đánh hoài không được, vua chán, quay về. Giữa đường, ông nghe dân khen: bà Ỷ Lan ở nhà trông coi việc nước giỏi quá, đâu đâu cũng yên ổn, nhà nào cũng đủ ăn.
+Vua xấu hổ. Ông nói: một người đàn bà còn làm được như vậy, ta là đàn ông mà bỏ cuộc sao? Ông quay lại, và thắng.
+@ hall : woman 26 stand c=gold hat=crown ; viet 46 stand c=red hat=vhelm ; "Thù riêng" 26 y12 s0.9 ; "Để sau" 60 y28 s1.1 c=red +1 ; elder 80 stand c=grey hat=topknot
+Trong triều còn có một ông quan già tên Lý Đạo Thành, từng đứng về phe khác, chống lại Lý Thường Kiệt và Ỷ Lan. Theo thói thường thì phải trừ khử cho xong.
+Nhưng giặc sắp tới, và họ gọi ông về kinh, giao cho lo việc trong nước. Người lo gươm, người lo gạo. Họ chưa chắc đã ưa gì nhau. Nhưng họ biết ai mới là kẻ thù thật.
+== Đánh trước | epic
+@ hall : viet 28 point c=red hat=vhelm ; viet 50 think c=blue hat=vhelm ; viet 64 think c=green hat=vhelm ; "Ngồi yên đợi giặc..." 36 y12 s0.9 ; "...không bằng đánh trước!" 60 y28 s0.9 c=red +1
+Triều đình bàn cãi. Đắp lũy? Trốn vào rừng? Lý Thường Kiệt đứng dậy, nói một câu mà gần một nghìn năm sau người ta còn dạy trong trường quân đội: ngồi yên đợi giặc, không bằng đem quân đánh trước, để chặn mũi nhọn của chúng.
+Đánh ai? Đánh sang đất Tống. Một nước nhỏ, đem quân qua biên giới của đế quốc giàu nhất thế giới.
+@ sea dawn : %ship 24 y56 s1.4 ; %ship 48 y56 s1.4 ; viet 74 point c=red hat=vhelm ; 🏔️ 90 y50 s1.0 ; "Tháng 10 / 1075: hai cánh quân" 46 y12 s0.9
+Mùa đông năm 1075, hơn mười vạn quân chia làm hai cánh. Tông Đản cùng các thủ lĩnh miền núi, người Tày, người Nùng, đi đường bộ. Lý Thường Kiệt đi đường biển, bất ngờ đổ bộ lên Khâm Châu.
+Quan coi thành Khâm Châu lúc đó đang uống rượu ăn tiệc. Thành mất gần như không cần đánh.
+@ village : viet 24 point c=red hat=vhelm ; 📜 48 y44 s1.6 ; man 70 think c=brown ; man 84 think c=grey ; "Chúng ta tới không phải vì dân" 50 y12 s0.8 +1
+Đi tới đâu, ông cho dán bố cáo tới đó. Ông viết cho dân Tống đọc: quan của các ngươi bày ra những phép mới, bắt dân chạy vạy khổ sở. Chúng ta tới chỉ để đánh bọn đó thôi, không đụng tới dân lành.
+Người ta kể rằng dân địa phương mang rượu thịt ra mời. Đánh nhau bằng gươm thì ai cũng nghĩ ra. Đánh nhau bằng một tờ giấy dán tường thì không phải ai cũng nghĩ ra.
+@ castle grey : viet 20 carry c=red hat=vhelm hold=📦 ; viet 36 carry hold=📦 ; viet 52 carry hold=📦 ; "Ung Châu: 42 ngày" 50 y12 s1.0
+Rồi tới Ung Châu, thành phố mà ngày nay là Nam Ninh. Thành cao, tướng giữ thành tên Tô Giám, một người gan lì. Đại Việt vây suốt bốn mươi hai ngày. Dùng thang, dùng đuốc, đều không được.
+Cuối cùng, họ nhồi đất vào hàng nghìn cái bao, chất dần dần từ dưới lên, thành một cái dốc cao ngang mặt thành. Và đi bộ lên.
+@ castle dusk : 🔥 40 y50 s2.0 ; 🔥 62 y54 s1.6 ; han 82 sad ; "Cái giá của chiến tranh" 50 y12 s1.0 +1
+Tô Giám đốt nhà, cùng cả gia đình chết theo thành, chứ không chịu hàng. Người dân trong thành thì chết rất nhiều. Sử Tống ghi năm vạn tám nghìn người. Tôi phải kể cả chuyện này, vì đây là chiến tranh, chứ không phải là một ván cờ.
+Đốt xong các kho lương, phá xong cầu đường, Lý Thường Kiệt rút quân về ngay. Ông không muốn đất của ai. Ông muốn thời gian.
+== Đi học giữa lúc giặc tới | calm
+@ hall clear : man 24 write c=blue hat=topknot ; man 40 write c=green hat=topknot ; man 56 write c=grey hat=topknot ; 📜 80 y44 s1.4 ; "1075: khoa thi đầu tiên" 50 y12 s1.0
+Bạn đoán xem, đúng cái năm 1075 đó, giữa lúc chuẩn bị chiến tranh, triều đình còn làm gì nữa? Mở khoa thi. Khoa thi đầu tiên trong lịch sử nước ta. Người đậu đầu tên là Lê Văn Thịnh.
+Năm sau, 1076, trong lúc quân Tống đang kéo xuống, họ lập Quốc Tử Giám, trường đại học đầu tiên. Phải tin tưởng vào ngày mai tới mức nào thì người ta mới xây trường học khi giặc đã tới cửa nhà.
+@ paper : man 26 point c=blue hat=topknot ; han 74 think ; 📜 50 y48 s1.4 ; "Đi thi để... đi đòi đất" 50 y12 s0.9 +1
+Và chuyện đó có lời. Gần mười năm sau, chính ông Lê Văn Thịnh ấy được cử lên biên giới, ngồi bàn chuyện đất đai với quan nhà Tống. Quan Tống nói: đất này do dân các ông tự dâng, không phải chúng tôi chiếm.
+Ông trả lời: đất có chủ, kẻ trộm đem bán của ăn cắp, vậy người mua có được giữ không? Theo luật của chính các ông, chứa đồ ăn cắp là có tội. Quan Tống không cãi được.
+== Bức tường bên dòng sông | tense
+@ river : viet 20 dig ; viet 34 dig ; viet 48 dig ; line 8 84 92 84 s8 c=brown ; line 70 60 70 84 s4 c=brown ; line 78 60 78 84 s4 c=brown ; line 86 60 86 84 s4 c=brown ; "Lũy dài gần 100 cây số" 50 y12 s1.0
+Ông biết chắc họ sẽ tới trả thù. Vấn đề chỉ là chặn ở đâu. Ông nhìn bản đồ, và chọn một con sông: sông Như Nguyệt, bây giờ là khúc sông Cầu ở Bắc Ninh. Muốn vào Thăng Long thì phải qua đây.
+Bờ nam được đắp thành lũy đất cao, dài gần một trăm cây số. Phía trước đóng cọc tre mấy lớp, dưới bãi thì đào hố chông.
+@ mountain : han 18 walk ; han 30 walk ; han 42 walk ; han 54 walk ; 🐴 76 y56 s1.8 ; "10 vạn lính, 1 vạn ngựa, 20 vạn phu" 50 y12 s0.8 +1
+Cuối năm 1076, nhà Tống xuất quân. Mười vạn lính, một vạn ngựa, hai mươi vạn dân phu. Tướng chỉ huy là Quách Quỳ, phó tướng là Triệu Tiết, đều là những tay lão luyện từ chiến trường phía bắc.
+Chỉ có điều, lính miền bắc thì chưa bao giờ biết cái nóng ẩm và muỗi của miền nam.
+@ sea storm : %ship 24 y56 s1.4 ; %ship 60 y56 s1.0 r14 ; %ship 80 y56 s1.0 r-16 ; "Lý Kế Nguyên chặn ngoài biển" 50 y12 s0.9 +1
+Kế hoạch của họ rất hay: quân bộ tới bờ sông, thì thủy quân sẽ đi đường biển vào, chở họ qua. Quách Quỳ tới bờ sông, đứng chờ thuyền. Một ngày. Mười ngày. Một tháng.
+Thuyền không tới. Ngoài khơi, tướng Lý Kế Nguyên đã chặn đánh hơn mười trận, và đuổi thủy quân Tống chạy về. Nhưng ở bờ sông không ai biết điều đó.
+@ river dawn : han 24 push ; 🪵 46 y66 s1.4 ; viet 76 fight L c=red ; viet 88 fight L ; "Bè tre qua sông: thất bại" 50 y12 s0.9 +1
+Họ tự đóng bè, mỗi bè chở vài trăm người, liều mình qua sông. Đợt đầu lọt qua được, phá được một đoạn lũy, tiến sát Thăng Long chỉ còn hơn chục cây số. Cả kinh thành nín thở.
+Nhưng đợt sau không theo kịp. Quân ta khép lại lỗ hổng. Những người đã qua sông thì không ai trở về. Quách Quỳ ra lệnh: từ giờ, ai còn bàn chuyện đánh nữa thì chém.
+== Bài thơ | epic
+@ river night : viet 26 think c=red hat=vhelm ; %hut 66 y50 s1.8 ; "Đền Trương Hống, Trương Hát" 50 y12 s0.9 +1
+Cả hai bên cứ nhìn nhau qua sông. Quân ta cũng mệt. Nhiều người bắt đầu nản. Tương truyền, chính lúc đó, Lý Thường Kiệt cho người vào ngôi đền thờ hai vị thần sông, Trương Hống và Trương Hát.
+Nửa đêm, từ trong đền, một giọng nói vang lên, vọng khắp mặt nước.
+@ river night stars : 📜 50 y42 s2.2 ; "Rành rành định phận tại sách trời" 50 y12 s0.8 ; "Chúng bay sẽ bị đánh tơi bời" 50 y84 s0.8 c=red +1
+Sông núi nước Nam, vua Nam ở. Rành rành định phận tại sách trời. Cớ sao lũ giặc sang xâm phạm? Chúng bay sẽ bị đánh tơi bời.
+Phía bên này, người lính ngẩng đầu lên: thần sông cũng đứng về phía mình. Phía bên kia, người lính nhìn nhau: thần của họ đang nói gì vậy?
+@ paper : you 24 think ; "Ai viết bài thơ?" 60 y24 s1.0 ; "Không ai chắc 100%" 60 y44 s0.9 +1 ; 📜 60 y64 s1.0
+Bài thơ ấy, sau này người ta gọi là bản Tuyên ngôn Độc lập đầu tiên của nước ta. Có phải do Lý Thường Kiệt viết không? Các nhà nghiên cứu vẫn còn tranh luận. Bản chép sớm nhất không ghi tên ông, và có sách còn kể nó xuất hiện từ thời Lê Hoàn.
+Nhưng có một điều chắc chắn: có người đã đọc nó lên, ở đâu đó, trong đêm tối, đúng lúc người ta cần nghe nhất.
+@ river dawn : viet 26 fight c=red hat=vhelm ; viet 42 fight ; viet 56 fight ; han 78 run scared ; han 90 run scared ; "Vượt sông lúc nửa đêm" 50 y12 s0.9
+Rồi ông đánh. Trước hết, ông cho đánh nghi binh vào trại của Quách Quỳ, thật to, thật ồn. Trong lúc mọi con mắt dồn về đó, ông lặng lẽ dẫn quân chủ lực qua sông, đánh thẳng vào trại của Triệu Tiết.
+Theo sử ta, quân của Triệu Tiết mười phần chết tới năm sáu. Quách Quỳ thì ngồi trong trại, lương sắp hết, bệnh sốt rét lan khắp nơi.
+== Hai vị hoàng tử | sad
+@ river dawn : viet 26 fight c=gold hat=vhelm ; viet 42 fight c=purple hat=vhelm ; han 76 fight L ; %ship 58 y60 s1.2 ; "Hoằng Chân, Chiêu Văn" 50 y12 s0.9
+Trong đợt tấn công nghi binh ồn ào ấy, người dẫn đầu là hai hoàng tử, Hoằng Chân và Chiêu Văn. Họ đi thuyền thẳng vào trại của Quách Quỳ, giữa ban ngày, với mấy trăm chiến thuyền.
+Họ biết mình là mồi nhử. Mồi thì phải thật ngon, thì con cá mới chịu cắn.
+@ river dusk : 🌊 26 y64 s1.2 ; 🌊 74 y64 s1.2 ; 🪷 50 y60 s1.4 float ; "Cả hai không trở về" 50 y12 s1.0 +1
+Quân Tống dồn hết sức ra đánh. Thuyền bị đá bắn vỡ. Cả hai hoàng tử, cùng mấy nghìn người, nằm lại dưới sông. Trong lúc đó, ở phía bên kia, Lý Thường Kiệt đang lặng lẽ qua sông.
+Mỗi khi đọc tới chiến thắng này, tôi nghĩ tới họ. Nhà vua gửi con em của mình ra chỗ nguy hiểm nhất, chứ không phải chỉ con nhà người khác.
+== Nước cờ cuối | calm
+@ camp grey : han 24 sit sick ; han 40 sit sick ; han 56 lie sick ; viet 82 stand c=red hat=vhelm hold=✉️ ; "Ta giảng hòa nhé?" 50 y12 s1.0 +1
+Đang thắng, thì đáng lẽ phải đánh cho tới cùng, đúng không? Lý Thường Kiệt làm ngược lại. Ông gửi người sang: thôi, hai bên ngưng đi, các ông rút về, chúng tôi sẽ sai sứ sang thần phục như cũ.
+Quách Quỳ mừng như bắt được vàng. Ông ta thở dài: ta không thể đánh tan quân giặc, đành lấy thân này đổi lấy mạng của mười mấy vạn người.
+@ mountain dusk : han 20 walk L sad ; han 34 walk L sad ; han 48 walk L sad ; "30 vạn đi, 23.400 lính về" 50 y12 s0.8 +1 ; 🐴 74 y58 s1.4
+Quân Tống rút trong đêm, hoảng loạn, giẫm đạp lên nhau. Theo sổ sách của chính họ, mười vạn lính ra đi, chỉ còn hai mươi ba nghìn bốn trăm người trở về. Một vạn ngựa, còn hơn ba nghìn con. Phần lớn chết vì bệnh.
+Còn tiền thì sao? Hơn năm triệu lượng vàng bạc. Nhà Tống không dám đánh nước ta thêm một lần nào nữa, suốt gần hai trăm năm.
+@ hall clear : viet 26 stand happy c=red hat=vhelm ; "Dùng biện sĩ bàn hòa" 50 y12 s0.9 ; "Khỏi tốn xương máu" 62 y30 s0.9 +1
+Vì sao phải nhún nhường khi đang thắng? Vì ông hiểu: nước lớn mà thua nhục quá, thì họ sẽ quay lại. Cho họ một cái thang để leo xuống, thì cả hai cùng được về nhà.
+Trên bia đá còn ghi lại ý của ông: dùng người khéo nói để bàn hòa, khỏi nhọc tướng tá, khỏi tốn xương máu, mà vẫn giữ được đất nước. Người giỏi đánh nhau nhất lại là người muốn ngừng đánh nhất.
+@ field : 🐘 30 y54 s2.0 ; han 66 bow ; viet 84 stand c=red hat=vhelm ; "Tham voi Giao Chỉ, bỏ vàng Quảng Nguyên" 50 y12 s0.7 +1
+Vài năm sau, còn một việc nữa. Nhà Tống vẫn giữ vùng Quảng Nguyên, nơi có mỏ vàng. Triều đình ta không đánh. Họ gửi sang năm con voi, trả tù binh, và kiên nhẫn nói chuyện. Năm 1079, đất được trả lại.
+Người Tống làm thơ tự chế giễu mình: vì tham voi Giao Chỉ, bỏ mất vàng Quảng Nguyên.
+== Người giữ sông | calm
+@ village dusk : elder 28 stand c=red hat=vhelm ; "Ngoài 80, vẫn xin ra trận" 50 y12 s0.9 +1 ; 🐴 60 y56 s1.8
+Lý Thường Kiệt còn cầm quân thêm mấy chục năm. Ở tuổi tám mươi mấy, khi phía nam có biến, ông vẫn xin đi. Ông mất năm 1105. Vua phong cho ông rất nhiều tước hiệu, dài tới mức đọc một hơi không hết.
+Ông không có con. Nhưng bây giờ, mỗi thành phố đều có một ngôi trường, một con đường mang tên ông.
+@ river clear : you 26 stand happy ; ⛵ 60 y60 s1.4 ; 🌾 84 y62 s1.0 ; "Sông Cầu nước chảy lơ thơ" 50 y12 s0.9 +1
+Khúc sông ấy bây giờ hiền lắm. Hai bên bờ là làng quan họ. Người ta hát cho nhau nghe trên thuyền, đúng chỗ mà ngày xưa có hai đội quân nhìn nhau qua mặt nước.
+Người Việt đã bảo vệ khúc sông này bằng cọc tre, bằng gươm, bằng sự nhún nhường đúng lúc. Và bằng một bài thơ hai mươi tám chữ. Chín trăm năm rồi, đứa trẻ lớp bảy nào cũng còn thuộc.

@@ -21,7 +21,7 @@ Năm 1936, nó bay ba mươi mấy chuyến, không ai trầy một miếng da. 
 == Khách sạn trên mây | happy
 @ room : woman 24 happy c=purple ; rich 42 happy ; 🎹 68 y56 s1.6 ; "Đàn piano bằng nhôm" 50 y12 s1.0 +1
 Giá vé bốn trăm năm mươi đô la, thời đó gần bằng giá một chiếc xe hơi. Đổi lại, bạn có phòng riêng, có phòng ăn trải khăn trắng, có phòng đọc sách, có cả một cây đàn piano làm bằng nhôm, bọc da heo màu vàng.
-Hai bên hông là dãy cửa sổ nghiêng, mở ra được. Bạn tựa lan can, nhìn xuống những con cá voi bơi bên dưới.
+Phòng ngủ thì nhỏ như trong tàu hỏa, có giường tầng, bồn rửa mặt bằng nhựa gấp gọn vào tường. Cả tàu chỉ có đúng một vòi tắm, nước chảy yếu xìu. Bù lại, hai bên hông là dãy cửa sổ nghiêng, mở ra được. Bạn tựa lan can, nhìn xuống những con cá voi bơi bên dưới.
 @ kitchen : man 28 hold c=white ; 🍗 48 y54 s1.0 ; 🍷 62 y54 s1.0 ; 🥚 76 y56 s0.8 ; "Bếp điện, không có lửa" 50 y12 s1.0
 Mỗi chuyến, bếp mang theo hàng trăm ký thịt tươi, tám trăm quả trứng, hai trăm năm chục chai rượu ngon. Bánh mì nướng mới mỗi sáng. Và toàn bộ bếp chạy bằng điện, không được có một ngọn lửa nào.
 Vì ngay phía trên đầu người đầu bếp là mười sáu cái túi khổng lồ, chứa hai trăm nghìn mét khối khí hydro. Loại khí dễ cháy bậc nhất trên đời.
@@ -93,7 +93,7 @@ Bà Matilde Doehner đi cùng ba đứa con. Lửa tràn tới, bà bế từng 
 Hai cậu bé sống. Cô con gái lớn mười bốn tuổi thì không qua khỏi, cha các em cũng vậy. Cậu út Werner Doehner, tám tuổi khi đó, là người sống sót cuối cùng. Ông mất năm 2019.
 @ paper : count 0 62 30 44 "sống" s1.4 ; count 0 36 72 44 "mất" s1.4 c=red +1 ; "Nhiều người không ngờ" 50 y12 s1.0
 Xem cuốn phim đó, ai cũng nghĩ là không ai sống nổi. Nhưng sáu mươi hai trong số chín mươi bảy người đã sống. Ba mươi lăm người trên tàu qua đời, cùng một người thợ ở dưới đất.
-Vì hydro nhẹ, nên lửa bốc thẳng lên trời. Ai ở gần cửa sổ, nhảy đúng lúc, thì có cơ hội. Nhiều nhân viên mặt đất đã quay ngược lại, chạy vào trong lửa để kéo người ra.
+Vì hydro nhẹ, nên lửa bốc thẳng lên trời. Ai ở gần cửa sổ, nhảy đúng lúc, thì có cơ hội. Nhiều nhân viên mặt đất vừa chạy ra xa vài chục bước, đã quay ngược lại, chạy thẳng vào trong lửa để kéo người ra. Không hề có ai ra lệnh cho họ làm vậy cả.
 == Những lá thư cháy sém | sad
 @ field grey : ✉️ 30 y58 s1.0 ; ✉️ 46 y64 s0.8 ; ✉️ 62 y58 s0.9 ; police 80 stand ; "17.000 lá thư" 46 y12 s1.0
 Trên tàu có khoảng mười bảy nghìn lá thư. Mấy ngày sau, người ta bới trong tro, nhặt lại được hơn ba trăm lá, mép cháy đen, nhưng vẫn còn đọc được địa chỉ.
@@ -117,7 +117,7 @@ Nghe rất hay. Nhưng khi người ta lấy vải cùng loại ra đốt thử,
 Con tàu chị em với nó, Graf Zeppelin hai, gần như chưa kịp chở khách. Ba năm sau, Quốc xã ra lệnh phá hết, lấy nhôm đi làm máy bay chiến đấu. Thời của những con cá voi bạc chấm dứt.
 Điều lạ là, trước đó đã có những tai nạn khí cầu còn chết nhiều người hơn. Nhưng chỉ có tai nạn này là có người quay phim.
 @ street : woman 24 shock c=pink ; man 40 shock c=brown hat=bowler ; 🎥 70 y50 s1.6 ; "Hai năm an toàn, 34 giây trong phim" 50 y12 s0.8 +1
-Người ta ngồi trong rạp, nhìn thấy nó cháy, và không ai muốn mua vé nữa. Một giấc mơ có thể chịu được những con số xấu. Nhưng nó không chịu nổi một đoạn phim.
+Người ta ngồi trong rạp, nhìn thấy nó cháy, và không ai muốn mua vé nữa. Một giấc mơ có thể chịu được những con số xấu. Nhưng nó không chịu nổi một đoạn phim. Bạn thử nghĩ xem, có bao nhiêu thứ trong đời mà bạn sợ, chỉ vì đã từng thấy nó một lần trên màn hình?
 Chỉ hai năm sau, máy bay chở khách bắt đầu bay qua Đại Tây Dương. Nhanh hơn, ồn hơn, chật hơn. Không có đàn piano.
 @ field clear : you 24 up happy ; %khicau 64 y32 s2.0 float ; "Bơm heli, đang thử lại" 50 y86 s0.9 +1
 Bây giờ, có vài công ty đang làm lại những con tàu như vậy, lần này bơm bằng heli. Nó chậm, êm, ít tốn nhiên liệu, và không cần đường băng.

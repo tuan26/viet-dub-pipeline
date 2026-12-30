@@ -1,0 +1,129 @@
+title: Người đàn ông bị sét đánh 7 lần mà vẫn sống: chuyện có thật của Roy Sullivan
+about: Kỷ lục Guinness không ai muốn phá. Vì sao sét cứ tìm đúng một người, và bạn phải làm gì khi trời nổi giông?
+source: Guinness World Records: Man who survived being struck by lightning seven times | https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932
+source: Wikipedia: Roy Sullivan | https://en.wikipedia.org/wiki/Roy_Sullivan
+source: Mental Floss: Meet the Man Struck by Lightning 7 Times | https://www.mentalfloss.com/article/66863/meet-man-struck-lightning-7-times
+source: National Weather Service: Lightning Safety | https://www.weather.gov/safety/lightning
+tags: Roy Sullivan, sét đánh, kỷ lục Guinness, giông bão, khoa học, chuyện có thật
+short: 1-4 | Sét đánh / 7 lần, vẫn sống | Kỷ lục mà không ai muốn phá
+short: 19-22 | Đám mây / đuổi theo tôi | Lần thứ 5 bị sét đánh, tóc lại cháy
+short: 57-60 | Làm sao để / không bị sét đánh? | 30 giây có thể cứu mạng bạn
+== Ông kiểm lâm xui nhất thế giới | mystery
+@ forest storm : man 30 walk scared c=khaki hat=slouch ; ⚡ 62 y36 s2.0 ; "Roy Sullivan" 50 y88 s1.1
+Đây là Roy Sullivan, kiểm lâm ở vườn quốc gia Shenandoah, bang Virginia, nước Mỹ. Ông cao lớn, hiền lành, thích câu cá. Và mỗi khi trời nổi giông, đồng nghiệp lại lặng lẽ đi ra xa khỏi ông một chút.
+Có lần, ông đang đi bộ với ông sếp thì nghe tiếng sấm ở xa. Sếp nói: thôi, tôi gặp anh sau nhé.
+@ paper : count 0 7 50 44 "lần" s2.6 c=red +1 ; "Bị sét đánh" 50 y16 s1.1
+Vì từ năm 1942 tới năm 1977, Roy bị sét đánh bảy lần. Bảy. Và lần nào cũng sống. Ông có tên trong sách kỷ lục Guinness, ở một mục mà chưa thấy ai xin tranh.
+Có người tính thử: nếu chỉ là ngẫu nhiên, thì khả năng một người bị như vậy nhỏ tới mức, viết ra phải có hai mươi tám con số không.
+@ paper : you 26 think ; "Xui?" 60 y26 s1.2 ; "Lời nguyền?" 60 y44 s1.1 +1 ; "Hay có lý do?" 60 y62 s1.1 c=red +1
+Vậy là sao? Ông bị trời ghét? Trong người ông có nam châm? Hay ông bịa ra?
+Tôi sẽ kể cho bạn từng lần một. Rồi mình cùng tìm xem lý do thật nằm ở đâu. Vì nó có thể cứu mạng bạn vào mùa mưa năm nay.
+== Lần 1: cái chòi canh | tense
+@ forest storm : man 24 up scared c=khaki hat=slouch ; line 62 40 56 84 s4 c=brown ; line 78 40 84 84 s4 c=brown ; 🏠 70 y34 s1.4 ; "1942: chòi canh lửa" 40 y12 s1.0
+Tháng 4 năm 1942. Roy đang trốn mưa trong một chòi canh lửa, cao tít trên cột, mới xây xong. Mới tới mức chưa ai kịp gắn cột thu lôi.
+Sét đánh vào chòi một lần, hai lần, ba lần. Lửa tóe khắp nơi. Ông kể là nó bị đánh tới bảy, tám lần.
+@ forest storm flash : man 40 run scared c=khaki hat=slouch ; ⚡ 40 y34 s1.8 ; 👢 74 y64 s1.0 +1 ; "Thủng một lỗ trên giày" 50 y12 s0.9 +1
+Ông nghĩ: ở đây chắc chết. Ông chạy ra ngoài. Mới được vài bước, thì một tia đánh trúng ông. Nó đốt một vệt dài dọc theo chân phải, làm bay một móng chân cái, rồi đi ra bằng một cái lỗ dưới đế giày.
+Đau nhất trong cả bảy lần, ông nói vậy. Sau đó là hai mươi bảy năm bình yên. Ông tưởng là xong nợ rồi.
+== Lần 2, 3, 4 | tense
+@ forest storm : 🚙 50 y58 s2.0 ; ⚡ 26 y36 s1.4 ; ⚡ 78 y36 s1.4 ; "1969: trong xe tải" 50 y12 s1.0
+Tháng 7 năm 1969. Roy lái xe trên một con đường núi. Ngồi trong xe hơi thì an toàn, vì vỏ sắt dẫn điện vòng ra ngoài rồi xuống đất. Đúng. Miễn là bạn đóng cửa kính lại.
+Cửa kính xe ông thì đang mở.
+@ forest storm : man 34 shock c=khaki hat=none ; 🔥 34 y24 s0.8 ; 🚙 74 y58 s1.6 ; "Mất lông mày, tóc bốc cháy" 50 y88 s0.9 +1
+Sét đánh vào cái cây bên này đường, rồi nhảy sang cái cây bên kia đường, đi ngang qua cửa xe. Ông mất lông mày, mất lông mi, tóc bốc cháy, và ngất đi.
+Chiếc xe tự chạy tiếp, và dừng lại ngay sát mép vực. Chỉ cách một chút nữa thôi, thì chuyện của chúng ta kết thúc ở đây.
+@ village : man 30 stand scared c=khaki ; ⚡ 60 y38 s1.4 ; 🌻 80 y62 s1.0 ; "1970: ngay trong vườn nhà" 50 y12 s0.9
+Năm sau, ông đang đứng trong vườn trước nhà mình. Sét đánh vào cái máy biến thế gần đó, rồi nhảy sang vai trái của ông, đốt cháy sém.
+Tới đây thì báo chí bắt đầu gọi điện. Người ta đặt cho ông biệt danh: cột thu lôi sống.
+@ office : man 34 shock c=khaki ; 🔥 34 y24 s0.8 ; 🚽 72 y60 s1.4 ; "1972: ngay trong trạm" 50 y12 s1.0 ; "Khăn ướt!" 74 y30 s0.9 +1
+Năm 1972, ông đang làm việc bên trong một trạm kiểm lâm. Bên trong nhé. Sét vẫn tìm được đường vào, và tóc ông lại cháy. Ông lấy áo khoác dập không được, bèn chạy vào nhà vệ sinh, định nhúng đầu dưới vòi nước.
+Đầu to quá, không chui vừa vòi. Ông đành lấy cái khăn ướt đắp lên. Từ đó, đi đâu ông cũng mang theo một can nước trong xe.
+== Lần 5: đám mây biết đuổi | mystery
+@ forest grey : 🚙 34 y60 s1.6 ; ☁️ 70 y28 s2.0 ; "7 / 8 / 1973" 40 y12 s1.0 ; "Nó đang nhìn mình" 40 y88 s0.9 +1
+Bây giờ Roy bắt đầu sợ thật. Tháng 8 năm 1973, đang lái xe đi tuần, ông thấy một đám mây nhỏ hình thành. Ông đạp ga chạy. Ông kể rằng đám mây đó đuổi theo ông.
+Ông chạy thật xa, tới khi nghĩ là đã cắt đuôi được nó. Ông dừng xe, bước ra ngoài cho chắc.
+@ forest grey flash : man 40 fall shock c=khaki ; ⚡ 40 y30 s2.0 ; 👢 72 y60 s0.9 +1 ; "Dây giày vẫn còn cột" 50 y88 s0.9 +1
+Đoàng. Ông nói: tôi thật sự nhìn thấy tia sét phóng ra từ đám mây, đi thẳng tới tôi. Tóc lại cháy. Một chiếc giày văng ra khỏi chân, mà dây vẫn còn cột nguyên.
+Ông bò về xe, lấy can nước, và dội lên đầu mình. Can nước ấy cuối cùng cũng có việc để làm.
+@ forest : man 26 run scared c=khaki ; ☁️ 60 y26 s1.6 ; ⚡ 60 y44 s1.0 +1 ; "1976: lần thứ 6" 50 y88 s1.0
+Tháng 6 năm 1976, ông lại thấy một đám mây mà ông tin là đang theo mình. Ông bỏ chạy. Nó vẫn đánh trúng, làm đau mắt cá chân.
+Năm tháng sau, ông nghỉ hưu. Ông dọn tới một thị trấn nhỏ, và gắn cột thu lôi khắp nơi: trên nóc nhà, trên cây, cả ở bốn góc giường ngủ, theo lời người ta kể.
+@ river storm flash : man 34 armsout shock c=navy ; ⚡ 34 y26 s1.6 ; 🎣 54 y56 s1.0 ; 🐻 80 y56 s1.6 +1 ; "1977: đang câu cá" 50 y88 s1.0
+Sáng ngày 25 tháng 6 năm 1977. Roy ngồi câu cá hồi. Ông ngửi thấy mùi lưu huỳnh, lông tay dựng lên. Ông biết chuyện gì sắp tới. Sét đánh vào đầu, đốt ngực, đốt bụng.
+Ông loạng choạng bò về xe. Và lúc đó, một con gấu bước ra, định ăn trộm cá của ông. Roy, tóc còn bốc khói, cầm cành cây đập vào mũi con gấu. Ông nói đó là con gấu thứ hai mươi hai mà ông từng đánh bằng gậy.
+== Vì sao cứ là ông? | calm
+@ paper : bars "Dân văn phòng=1,Kiểm lâm trên núi=40" ; "Khả năng gặp sét" 50 y12 s1.0
+Rồi, giờ tới lý do. Đầu tiên: Roy làm kiểm lâm suốt mấy chục năm, trên một dãy núi có rất nhiều giông. Người khác thấy mưa thì vào nhà. Ông thấy mưa thì đi kiểm tra xem có cháy rừng không.
+Con số một phần của hai mươi tám số không kia sai ở chỗ, nó tính như thể ông là một người ngồi văn phòng.
+@ mountain storm : man 30 stand c=khaki hat=slouch ; 🌲 60 y50 s1.8 ; ⚡ 60 y20 s1.4 ; arrow 58 60 40 60 c=red +1 ; "Sét nhảy ngang" 50 y88 s1.0 +1
+Thứ hai: phần lớn những lần ấy, sét không đánh thẳng vào ông. Nó đánh vào cái cây, cái chòi, máy biến thế, rồi mới nhảy sang ông. Kiểu đó yếu hơn nhiều.
+Bạn có biết không, cứ mười người bị sét đánh thì có tới chín người sống sót. Nhưng nhiều người mang theo di chứng cả đời: đau dây thần kinh, quên trước quên sau, mất ngủ.
+@ paper : man 26 think c=khaki ; "Có ai nhìn thấy không?" 60 y26 s0.9 ; "Bác sĩ xác nhận vết bỏng" 60 y48 s0.8 +1
+Cũng phải nói thật: không phải lần nào cũng có nhân chứng. Ông sếp của ông xác nhận rằng ông có bị thương, nhưng không tận mắt thấy tia sét. Có người vẫn nghi ngờ.
+Dù vậy, có những vết bỏng được bác sĩ ghi lại, có cái mũ kiểm lâm cháy thủng lỗ, bây giờ nằm trong phòng trưng bày của Guinness. Bảy hay năm, thì cũng là quá nhiều.
+== Ngày xưa, người ta nghĩ gì? | happy
+@ village storm : elder 24 point c=brown ; 🪓 56 y38 s1.4 ; ⚡ 74 y34 s1.4 ; "Ông Thiên Lôi" 50 y12 s1.0
+Ông bà mình kể rằng sét là do ông Thiên Lôi, tay cầm lưỡi búa đá, nghe lệnh trời xuống trị kẻ xấu. Người Hy Lạp thì có thần Zeus. Người Bắc Âu thì có thần Thor cầm cái búa.
+Điều dễ thương là cả ba nơi, cách nhau nửa vòng trái đất, đều nghĩ tới một ông thần nóng tính cầm búa. Đôi khi đào ruộng, người ta gặp một lưỡi rìu đá thời tiền sử, và tin đó là lưỡi tầm sét rơi xuống.
+@ church storm : man 30 pull scared c=brown ; 🔔 50 y30 s1.8 ; ⚡ 76 y34 s1.6 ; "Rung chuông để đuổi sét?" 50 y88 s0.9 +1
+Ở châu Âu có một thói quen tai hại hơn nhiều. Khi trời giông, người ta leo lên tháp nhà thờ rung chuông, tin rằng tiếng chuông sẽ xua sét đi. Mà tháp chuông là chỗ cao nhất làng. Sợi dây thì ướt sũng. Còn cái chuông thì bằng đồng.
+Một cuốn sách ở Đức ghi rằng chỉ trong hơn ba mươi năm, có hơn một trăm người rung chuông bị sét đánh chết. Không ai nghĩ tới chuyện ngừng rung.
+@ field storm : man 24 up c=brown hat=none ; 🪁 66 y26 s1.4 float ; line 30 54 62 32 s2 c=dark ; 🔑 40 y48 s0.7 +1 ; "Benjamin Franklin, 1752" 50 y88 s0.9
+Rồi tới năm 1752, ông Benjamin Franklin ở Mỹ thả một con diều vào đám mây giông, dưới dây buộc một cái chìa khóa. Ông đưa ngón tay lại gần chìa khóa, và có một tia lửa nhỏ nhảy ra. Vậy sét chính là điện.
+Xin bạn đừng bao giờ thử. Năm sau, một nhà khoa học ở Nga làm thí nghiệm tương tự, và sét đánh chết ông ngay trong phòng. Franklin không giỏi hơn. Ông chỉ may hơn.
+@ village storm : 🏠 50 y56 s2.0 ; line 50 20 50 42 s3 c=dark ; line 62 44 62 86 s3 c=gold +1 ; ⚡ 50 y14 s0.9 +1 ; "Cột thu lôi" 24 y12 s1.0
+Từ đó ông nghĩ ra cột thu lôi: một cây sắt nhọn trên nóc nhà, nối dây xuống đất. Nó không đuổi sét. Nó mời sét đi cửa khác.
+Nghe đâu có những nhà thờ không chịu gắn, vì cho rằng như vậy là cản ý trời. Có điều, sét thì cứ đánh nhà thờ, mà chừa quán rượu có gắn cột ở bên cạnh.
+== Sét là gì? | epic
+@ field storm : ☁️ 50 y20 s2.6 ; "- - - - -" 50 y34 s1.0 ; "+ + + + +" 50 y84 s1.0 c=red ; ⚡ 50 y56 s1.8 +1
+Trong đám mây giông, hàng tỉ hạt băng và giọt nước cọ vào nhau, giống như bạn chà dép lên tấm thảm. Phía dưới mây tích điện âm. Mặt đất phía dưới thì tích điện dương.
+Hai bên hút nhau, hút nhau, tới khi không khí chịu không nổi nữa. Đoàng.
+@ paper : "30.000 độ" 50 y30 s1.8 c=red +1 ; "Nóng gấp 5 lần mặt Mặt Trời" 50 y54 s1.0 +1 ; "Rộng chừng 2 tới 3 cm" 50 y74 s0.9
+Tia sét nhìn to vậy chứ thật ra chỉ rộng cỡ ngón tay cái của bạn. Nhưng nó nóng ba mươi nghìn độ, gấp năm lần bề mặt mặt trời. Không khí xung quanh nóng lên quá nhanh nên nổ tung. Tiếng nổ đó là sấm.
+Mỗi giây, trên trái đất có khoảng bốn mươi mấy tia chớp. Từ đầu video tới giờ, là cỡ hai chục nghìn cái rồi.
+@ shore storm : kid 24 up happy ; ⚡ 56 y34 s1.2 ; line 40 84 54 74 s4 c=gold +1 ; line 54 74 66 82 s4 c=gold +1 ; "Sét đánh vào cát = thủy tinh" 50 y12 s0.9 +1
+Khi sét đánh xuống cát, nó nấu chảy cát thành một cái ống thủy tinh ngoằn ngoèo, giống như tia chớp bị hóa đá. Người ta đào lên được những ống dài mấy mét.
+Còn khi nó đi qua da người, đôi khi nó để lại những vết hoa văn như lá dương xỉ, vài ngày sau thì biến mất.
+== Những điều ai cũng tưởng | mystery
+@ city storm : 🏙️ 50 y52 s2.2 ; ⚡ 50 y20 s1.4 ; "Không đánh 2 lần cùng chỗ?" 50 y88 s0.9 ; "Sai" 80 y24 s1.3 c=red +1
+Người ta hay nói: sét không bao giờ đánh hai lần vào cùng một chỗ. Sai hoàn toàn. Tòa nhà Empire State ở New York bị sét đánh khoảng hai chục lần mỗi năm. Có trận giông, nó bị tám lần trong hai mươi bốn phút.
+Sét không có trí nhớ. Chỗ nào cao, nhọn, và đứng một mình, thì nó tới. Hôm qua nó tới rồi, hôm nay nó vẫn tới.
+@ sea storm : ✈️ 44 y34 s2.0 ; ⚡ 62 y30 s1.4 ; "Mỗi máy bay: khoảng 1 lần/năm" 50 y12 s0.8 +1
+Còn máy bay thì sao? Trung bình mỗi chiếc máy bay chở khách bị sét đánh khoảng một lần mỗi năm. Bạn nghe một tiếng bụp, thấy chớp sáng, rồi cô tiếp viên lại đẩy xe nước ngọt ra.
+Vỏ máy bay dẫn điện đi vòng bên ngoài, vào ở mũi, ra ở đuôi. Bạn ngồi bên trong, y như ngồi trong xe hơi đóng kín cửa. Từ mấy chục năm nay, gần như không còn máy bay chở khách nào rơi vì sét.
+@ field clear : you 24 up shock ; ☁️ 84 y26 s1.4 ; line 78 30 34 40 s4 c=gold +1 ; "Sét giữa trời xanh" 46 y12 s1.0 +1
+Có một kiểu sét rất đáng sợ mà ít người biết. Nó phóng ra từ hông đám mây, bay ngang cả chục cây số, rồi đánh xuống một chỗ mà trên đầu vẫn là trời xanh.
+Vậy nên người ta mới dặn: hễ còn nghe thấy tiếng sấm, thì bạn vẫn đang ở trong tầm của nó. Dù là nắng. Dù là chưa mưa.
+@ map : line 10 52 90 46 s6 c=gold ; "Năm 2017: tia sét dài 829 km" 50 y12 s0.9 ; "Hơn đoạn Hà Nội - Đà Nẵng" 50 y80 s0.9 +1
+Bạn đoán thử tia sét dài nhất từng đo được là bao nhiêu? Tám trăm hai mươi chín cây số. Nó chạy ngang qua miền giữa nước Mỹ, vào tháng 10 năm 2017, mà phải mấy năm sau, người ta xem lại ảnh vệ tinh mới phát hiện ra.
+Dài hơn cả đường từ Hà Nội vào Đà Nẵng, trong chưa đầy mười giây.
+@ river night storm : ⚡ 24 y36 s1.4 ; ⚡ 46 y32 s1.8 ; ⚡ 72 y38 s1.4 ; man 88 stand hold=🎣 c=blue ; "Venezuela: giông mỗi đêm" 46 y88 s0.9
+Còn nơi nhiều sét nhất thế giới là hồ Maracaibo ở Venezuela. Gần ba trăm đêm mỗi năm, trời chớp liên tục, có khi mười mấy giờ liền. Ngày xưa, thủy thủ dùng nó làm ngọn hải đăng.
+Dân chài ở đó vẫn ra hồ đánh cá, dưới ánh chớp. Chắc họ mà gặp Roy thì sẽ có nhiều chuyện để nói lắm.
+== Nếu là bạn | tense
+@ field storm : you 24 scared ; ⚡ 60 y30 s1.2 ; "Đếm giây" 50 y12 s1.0 ; "Dưới 30 giây: vào nhà!" 50 y88 s1.0 c=red +1
+Việt Nam mình là một trong những nơi nhiều giông sét trên thế giới. Vậy phải làm gì? Thấy chớp thì bắt đầu đếm. Nếu chưa tới ba mươi mà đã nghe sấm, thì vào nhà ngay.
+Vào nhà thật, có tường, có mái. Hoặc vào trong xe hơi, và nhớ đóng cửa kính. Bạn biết vì sao rồi đó.
+@ field storm : 🌳 26 y52 s2.0 ; ❌ 26 y52 s1.4 +1 ; ⛱️ 54 y58 s1.4 ; ❌ 54 y58 s1.0 +1 ; 🏊 80 y62 s1.2 ; ❌ 80 y62 s1.0 +1 ; "Đừng!" 50 y12 s1.3 c=red
+Đừng trú dưới gốc cây. Đó là cách chết vì sét phổ biến nhất, vì sét đánh cây rồi nhảy sang bạn. Đừng đứng giữa ruộng, đừng ở dưới nước, đừng cầm cần câu, cây dù, cây cuốc.
+Trong nhà thì đừng tắm, đừng dùng điện thoại bàn có dây. Hết tiếng sấm cuối cùng, chờ thêm ba mươi phút hãy ra.
+@ field : man 60 lie dead c=grey ; you 34 kneel ; 📞 84 y36 s1.0 ; "Chạm vào được, không bị giật" 50 y12 s0.9 +1
+Nếu thấy có người bị sét đánh, hãy chạy tới cứu ngay khi an toàn. Trong người họ không còn điện đâu, chạm vào không bị giật. Nhiều người chỉ bị ngừng tim, và nếu ép tim kịp thời, họ sẽ sống lại.
+Người ta kể rằng có những người chết oan, chỉ vì ai cũng đứng nhìn mà không dám đụng vào.
+== Những người khác | mystery
+@ field storm : man 22 stand c=blue ; man 36 stand c=grey ; woman 50 stand c=pink ; 🤝 74 y48 s1.4 ; "Hội những người bị sét đánh" 50 y12 s0.9 +1
+Ở Mỹ có hẳn một hội dành cho những người từng bị sét đánh. Mỗi năm họ gặp nhau, kể cho nhau nghe những chuyện mà bác sĩ không tin: tay tự nhiên nóng ran, đồng hồ đeo vào là chết, đang nói thì quên mất chữ.
+Trước đây, nhiều người tưởng mình bị điên. Tới khi ngồi giữa một căn phòng toàn người gật đầu, nói rằng tôi cũng vậy, thì họ bật khóc.
+@ savanna storm : ⚡ 50 y36 s1.6 ; 🦒 24 y54 s1.8 ; 🐄 70 y60 s1.4 ; "Con bò xui hơn con người" 50 y12 s0.9 +1
+Còn xui nhất có lẽ là các con vật bốn chân. Khi sét đánh xuống đất, điện lan ra xung quanh, đi lên chân này, xuống chân kia. Con bò có chân trước cách xa chân sau, nên điện chạy ngang qua tim.
+Đó cũng là lý do mà người ta dặn: nếu bị kẹt giữa đồng trống, đừng nằm dài ra đất, và nhớ chụm hai bàn chân lại sát nhau.
+== Người đàn ông cô đơn | sad
+@ street grey : man 30 stand sad c=khaki hat=slouch ; woman 62 walk c=pink ; man 78 walk c=blue ; "Ai cũng tránh xa ông" 50 y12 s1.0 +1
+Sau cùng, điều làm Roy buồn nhất không phải là vết bỏng. Ông kể: thỉnh thoảng người ta né tôi. Họ thấy tôi đi tới là họ đi chỗ khác. Ông dần tin là có một sức mạnh nào đó muốn tiêu diệt mình.
+Có lần ngay cả vợ ông cũng bị sét đánh, khi hai người đang phơi đồ sau vườn. Ông đứng ngay bên cạnh.
+@ grave dusk : 🪦 56 y60 s1.4 ; 🌼 70 y66 s0.8 ; man 28 bow sad c=khaki ; "1912 - 1983" 50 y14 s1.0
+Roy Sullivan mất năm 1983, bảy mươi mốt tuổi. Không phải vì sét. Người ta nói ông ra đi vì những nỗi buồn riêng, một mình. Người mà bảy tia sét không giết được, lại không chống nổi sự cô đơn.
+Nếu bạn đang có một người bạn mà ai cũng né, vì họ xui, vì họ lạ, vì họ hay kể chuyện buồn, thì hãy gọi cho họ một cuộc, ngay hôm nay. Không cần nói gì hay ho đâu, chỉ cần hỏi họ đang làm gì.
+@ mountain clear : you 24 stand happy ; man 40 stand happy c=khaki hat=slouch ; ☀️ 80 y24 s1.2 ; "Đứng gần thêm một chút" 46 y12 s0.9 +1
+Trên bia mộ của ông có ghi: chúng tôi yêu ông, nhưng Chúa yêu ông nhiều hơn. Người ta tới thăm mộ thường để lại một viên đá nhỏ, và ngước nhìn trời một cái, cho chắc. Còn cái mũ cháy sém của ông thì vẫn được trưng bày cho người ta tới xem, và cười.
+Tôi thì nghĩ, nếu được gặp ông, vào một ngày nắng đẹp, tôi sẽ đứng lại gần thêm một chút. Còn nếu trời nổi giông, thì thôi, tôi mời ông vào nhà.
