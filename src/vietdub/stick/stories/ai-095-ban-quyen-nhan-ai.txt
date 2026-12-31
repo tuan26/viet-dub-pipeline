@@ -25,4 +25,4 @@ Phần bạn tự viết, tự sửa, tự sắp xếp, mới là phần chắc 
 Nhân tiện, Miu xin khai báo luôn: Miu là hình vẽ, giọng này do máy đọc, còn nội dung thì có người duyệt trước khi đăng.
 @ yellow : bot 24 up happy ; "Bài tập: tìm nút khai báo AI" 62 y20 s0.79
 Bài tập: mở ứng dụng bạn hay đăng bài, tìm xem nút khai báo nội dung AI nằm ở đâu.
-Tập sau: mười câu người xem hay hỏi nhất. Theo dõi AI cho mọi người nhé.
+Tập sau: tám câu người mới hay hỏi nhất. Theo dõi AI cho mọi người nhé.
