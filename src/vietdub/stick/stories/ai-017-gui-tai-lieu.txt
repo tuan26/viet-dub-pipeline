@@ -1,0 +1,33 @@
+title: AI cho mọi người #17: Gửi tài liệu cho AI đọc giúp: Word, PDF, Excel
+about: Cách gửi tệp, hỏi đúng câu, và kiểm tra AI có đọc sót hay không.
+series: AI cho mọi người | 17
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, gửi tài liệu cho AI, AI đọc PDF
+short: 3-5 | Tài liệu dài? / Để AI đọc trước | Gửi file cho AI đọc giúp: làm đúng cách
+== Cả xấp giấy | calm
+@ office : woman 20 scared sit c=red ; 📚 44 y56 s1.4 ; "Chiều nay họp rồi!" 64 y14 s0.9
+Sếp gửi một tệp ba mươi trang, và nói: em xem qua, chiều họp. Bây giờ là mười một giờ.
+Bạn không cần đọc hết ngay. Bạn cần biết nên đọc kỹ chỗ nào.
+== Gửi và hỏi | happy
+@ paper : bot 14 point ; steps "Gửi tài liệu|Bấm dấu cộng, chọn tệp|Đợi tải lên xong|Hỏi một câu thật cụ thể" 63
+Bấm dấu cộng cạnh ô nhập chữ, chọn tệp Word, PDF hay Excel. Đợi nó tải xong, rồi hỏi một câu thật cụ thể.
+@ screen : bot 13 happy point ; ask "Tôi phụ trách kho. Trong tệp này, phần nào liên quan tới kho? Ghi kèm số trang." ; reply "Trang 7: đổi lịch nhập hàng.|Trang 15: kiểm kê mỗi tháng.|Trang 22: thêm người trực đêm." +1
+Đừng hỏi: tệp này nói gì. Hãy hỏi: tôi phụ trách kho, phần nào liên quan tới tôi, ghi kèm số trang.
+Ba mươi trang còn ba dòng. Giờ bạn mở đúng trang bảy, mười lăm, hai mươi hai ra đọc.
+== Số trang là chìa khóa | mystery
+@ paper : bot 14 think ; 📄 50 y46 s1.4 ; 🔍 62 y52 s1.2 ; "Trang mấy? Trích nguyên câu!" 56 y14 s0.9
+Vì sao phải hỏi số trang? Vì đó là cách kiểm tra nhanh nhất. Mở trang đó ra, không thấy nội dung, là biết nó nói bừa.
+Bạn còn có thể nói: trích nguyên văn câu trong tài liệu. Rồi dùng ô tìm kiếm trong tệp để dò câu đó.
+== Những câu nên hỏi | happy
+@ paper : bot 13 happy ; card "Hỏi gì với một tài liệu?|Có việc nào giao cho tôi?|Có thời hạn nào không?|Điểm nào còn mơ hồ?|Tôi nên hỏi lại điều gì?" 63
+Có bốn câu dùng cho hầu hết tài liệu. Có việc nào giao cho tôi. Có thời hạn nào không. Điểm nào còn mơ hồ. Và tôi nên hỏi lại điều gì trong cuộc họp.
+@ paper : bot 16 pointup sad ; card "Khi nào nó đọc kém?|Bản chụp mờ|Bảng nhiều cột|Tệp quá dài" 64 c=orange
+Có lúc nó đọc kém. Tệp là ảnh chụp mờ, bảng có quá nhiều cột, hay tài liệu quá dài. Khi đó, hãy tách ra từng phần rồi gửi.
+@ office : man 18 stop c=grey ; card "Trước khi gửi, tự hỏi|Tệp này có mật không?|Công ty cho phép chưa?|Xóa tên khách được không?" 64 c=red
+Và trước khi bấm gửi, tự hỏi một câu: nếu tệp này lọt ra ngoài, có ai bị hại không? Có thì đừng gửi, hoặc hỏi công ty trước.
+Nhiều nơi có công cụ AI riêng cho nhân viên. Nếu có, hãy dùng cái đó.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi kèm số trang" 62 y20 s0.8
+Bài tập: lấy một tài liệu không mật, ví dụ sách hướng dẫn nồi cơm điện. Gửi lên, hỏi một câu, và bắt nó ghi số trang.
+Tập sau: dùng AI để tìm thông tin, khác gì với tìm trên Google? Theo dõi AI cho mọi người nhé.

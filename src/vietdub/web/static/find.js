@@ -60,7 +60,16 @@
     if (canAdd) last.append(form("/find/watch", { topic, query }, "Tự tìm chủ đề này mỗi ngày"));
     card.append(last);
   };
-  if ($("allstories")) $("allstories").onchange = (e) => document.querySelectorAll("#plan input[name=story]").forEach((x) => { x.checked = e.target.checked; });
+  if ($("picked")) {
+    const boxes = (from) => [...from.querySelectorAll("input[name=story]")];
+    const tell = () => { const n = boxes($("plan")).filter((x) => x.checked).length; say($("picked"), n ? `Đã chọn ${n} phim.` : "Chưa chọn phim nào."); };
+    $("plan").addEventListener("change", tell);
+    $("plan").querySelectorAll("button[data-pick]").forEach((b) => { b.onclick = () => {
+      const n = Number(b.dataset.pick);
+      boxes(b.closest("details")).forEach((x, i) => { x.checked = n === 0 || i < n; });
+      tell();
+    }; });
+  }
   $("bytopic").onsubmit = (e) => { e.preventDefault(); search($("topic").value, ""); };
   $("bymake").onclick = () => { const t = $("topic").value.trim(); if (!t) return say($("status"), "Hãy nhập chủ đề, hoặc bấm AI gợi ý chủ đề.", true); const f = make(t); document.body.append(f); f.requestSubmit(); };
   $("ask").onsubmit = async (e) => {

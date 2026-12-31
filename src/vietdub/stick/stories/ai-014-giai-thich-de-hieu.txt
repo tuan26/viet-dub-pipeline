@@ -1,0 +1,32 @@
+title: AI cho mọi người #14: Cách bắt AI giải thích thật dễ hiểu
+about: Những câu nói giúp AI bỏ thuật ngữ, lấy ví dụ đời thường và kiểm tra bạn đã hiểu chưa.
+series: AI cho mọi người | 14
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI giải thích, học với AI
+short: 3-5 | Khó mấy cũng / hiểu được | Nói câu này, AI giải thích dễ hiểu ngay
+== Đọc ba lần vẫn không hiểu | calm
+@ room : woman 20 think c=pink ; 📄 42 y52 s1.0 ; "Lãi suất thả nổi???" 62 y16 s0.9
+Bạn đọc hợp đồng vay tiền, thấy chữ: lãi suất thả nổi. Hỏi AI, nó giải thích bằng ba từ còn khó hơn nữa.
+Đừng gật đầu cho qua. Hãy bắt nó nói lại, bằng ngôn ngữ của mình.
+== Ba câu cần nhớ | happy
+@ screen : bot 13 happy point ; ask "Giải thích lãi suất thả nổi như nói với bà bán rau ngoài chợ. Lấy ví dụ bằng tiền thật." ; reply "Giống giá rau: hôm nay rẻ, mai có thể đắt. Vay 100 triệu, lãi 8% một năm thì năm đó trả khoảng 8 triệu tiền lãi. Lãi lên 10% thì thành 10 triệu." +1
+Câu thứ nhất: giải thích như nói với một người chưa biết gì. Bạn có thể nói rõ hơn: như nói với bà bán rau ngoài chợ.
+Lãi suất cũng giống giá rau: hôm nay rẻ, mai có thể đắt. Vậy là hiểu.
+@ paper : bot 14 point ; steps "Ba câu thần kỳ|Nói như tôi chưa biết gì|Cho ví dụ đời thường|Hỏi thử xem tôi hiểu chưa" 63
+Câu thứ hai: cho tôi một ví dụ đời thường. Câu thứ ba: hỏi thử tôi một câu, xem tôi hiểu chưa.
+== Bắt nó hỏi ngược lại | happy
+@ screen : bot 13 happy ; ask "Giờ hỏi tôi 1 câu xem tôi đã hiểu chưa." ; reply "Nếu lãi suất tăng từ 8% lên 10%, tiền trả hằng tháng của bạn tăng hay giảm?" +1
+Đây là bước nhiều người bỏ qua. Bạn nói: hỏi tôi một câu xem tôi hiểu chưa.
+Trả lời được thì yên tâm. Trả lời sai thì nó chỉ lại, không ai cười bạn cả.
+== Chọn mức vừa với mình | calm
+@ paper : bot 14 think ; table "Bạn nói,Bạn nhận được|Tóm trong 1 câu,Ý chính|Nói cho trẻ 10 tuổi,Ví dụ vui|Nói cho người trong nghề,Đủ chi tiết" 63
+Bạn chọn được độ khó. Tóm trong một câu, khi đang vội. Nói cho trẻ mười tuổi, khi hoàn toàn mới. Nói cho người trong nghề, khi cần đủ chi tiết.
+Đoạn nào chưa hiểu, chép đúng đoạn đó ra và nói: chỉ giải thích chỗ này thôi.
+@ paper : bot 16 pointup sad ; card "Dễ hiểu chưa chắc đúng|Ví dụ có thể làm mất chi tiết|Hợp đồng, bệnh án: hỏi chuyên gia" 64 c=red
+Nhưng coi chừng: càng đơn giản thì càng rơi mất chi tiết. Ví dụ bằng giá rau giúp bạn hiểu ý, chứ không thay được điều khoản trong hợp đồng.
+Trước khi ký, hãy hỏi thẳng nhân viên ngân hàng: lãi thay đổi khi nào, và cao nhất là bao nhiêu.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 1 từ bạn giả vờ hiểu" 62 y20 s0.75
+Bài tập hôm nay hơi vui: tìm một từ mà bấy lâu nay bạn giả vờ hiểu. Hỏi AI, rồi kể lại cho một người trong nhà.
+Tập sau, chúng ta học cách nhờ AI sửa đi sửa lại cho tới khi ưng ý. Theo dõi AI cho mọi người nhé.

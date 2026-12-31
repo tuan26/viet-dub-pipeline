@@ -1,0 +1,33 @@
+title: AI cho mọi người #20: Những thứ tuyệt đối không nên gửi cho AI
+about: Mật khẩu, căn cước, hồ sơ bệnh, dữ liệu công ty: vì sao không nên gửi và làm thế nào cho an toàn.
+series: AI cho mọi người | 20
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, bảo mật khi dùng AI, dữ liệu cá nhân
+short: 3-6 | Đừng gửi AI / 5 thứ này! | 5 thứ đừng bao giờ gửi cho AI
+== Tiện tay dán vào | tense
+@ office : man 20 happy sit c=blue ; 💻 42 y56 s1.2 ; "Dán hết danh sách khách vào đây!" 60 y14 s0.75
+Bạn cần sắp xếp danh sách khách hàng. Tiện tay, bạn dán hết vào khung chat: tên, số điện thoại, địa chỉ, số tài khoản.
+Việc thì xong nhanh. Nhưng bạn vừa đưa thông tin của hàng trăm người cho một nơi khác giữ.
+== Năm thứ không gửi | tense
+@ paper : bot 13 sad pointup ; steps "Đừng gửi cho AI|Mật khẩu và mã OTP|Căn cước, số thẻ|Hồ sơ bệnh có tên|Dữ liệu mật của công ty|Chuyện riêng của người khác" 63 c=red
+Năm thứ này, hãy giữ lại cho mình. Một, mật khẩu và mã xác nhận. Hai, ảnh căn cước, số thẻ ngân hàng. Ba, hồ sơ bệnh có tên tuổi.
+Bốn, dữ liệu mật của công ty. Năm, chuyện riêng của người khác khi họ chưa đồng ý.
+@ screen : bot 13 happy point ; ask "Khách A, nữ, 35 tuổi, mua 3 lần, hay đổi trả. Tôi nên nhắn gì để giữ khách?" ; reply "Bạn có thể nhắn: Chị ơi, lần này em chọn size kỹ giúp chị nhé..." +1
+Vậy làm sao để vẫn nhờ được? Rất dễ: thay tên bằng chữ. Khách A, nữ, ba mươi lăm tuổi, mua ba lần.
+AI vẫn giúp được y như vậy, mà không ai bị lộ gì cả.
+== Vì sao phải cẩn thận? | calm
+@ paper : bot 14 think ; card "Điều gì có thể xảy ra?|Cuộc trò chuyện được lưu lại|Có thể dùng để cải thiện AI|Tài khoản bị người khác mở" 64
+Những gì bạn gõ thường được lưu lại trong tài khoản. Tùy dịch vụ và cài đặt, nó có thể được dùng để cải thiện AI. Và nếu ai mượn điện thoại của bạn, họ cũng đọc được.
+Ở Việt Nam, Luật Bảo vệ dữ liệu cá nhân đã có hiệu lực từ đầu năm hai nghìn không trăm hai mươi sáu. Thông tin của khách không phải muốn đưa đâu thì đưa.
+== Ba nút nên biết | happy
+@ paper : bot 14 point ; steps "Vào phần Cài đặt|Tìm mục Dữ liệu, Riêng tư|Tắt cho phép dùng để cải thiện AI|Xóa cuộc trò chuyện cũ" 63
+Bạn mở phần cài đặt, tìm mục dữ liệu hoặc riêng tư. Ở đó thường có chỗ tắt việc dùng nội dung của bạn để cải thiện AI, và chỗ xóa những cuộc trò chuyện cũ.
+Mỗi ứng dụng đặt tên hơi khác nhau. Tìm không ra thì cứ hỏi chính nó: tắt mục này ở đâu?
+@ room : woman 20 scared c=red ; card "Lỡ gửi rồi thì sao?|Đổi mật khẩu ngay|Báo ngân hàng khóa thẻ|Xóa cuộc trò chuyện" 66 c=orange
+Lỡ gửi rồi thì đừng hoảng. Là mật khẩu thì đổi ngay. Là số thẻ thì gọi ngân hàng. Rồi xóa cuộc trò chuyện đó đi.
+@ yellow : bot 24 up happy ; "Xong Phần 2!" 62 y18 s1.1 ; "Bài tập: xem lại phần Riêng tư" 62 y38 s0.7 +1
+Vậy là xong phần hai. Quy tắc dễ nhớ nhất: điều gì không muốn dán lên bảng tin khu phố, thì đừng gửi cho AI.
+Bài tập: mở cài đặt, xem lại mục riêng tư. Từ tập sau, chúng ta mang AI vào nhà bếp, chuyến đi, và việc học của con. Theo dõi AI cho mọi người nhé.

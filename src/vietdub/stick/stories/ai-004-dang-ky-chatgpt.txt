@@ -1,0 +1,33 @@
+title: AI cho mọi người #04: Đăng ký và dùng ChatGPT từng bước cho người mới
+about: Mở tài khoản ChatGPT miễn phí, gửi câu hỏi đầu tiên và tránh ứng dụng giả mạo.
+series: AI cho mọi người | 4
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+tags: AI cho mọi người, học AI, AI cho người mới, đăng ký ChatGPT, cách dùng ChatGPT
+short: 3-6 | Mở ChatGPT / chỉ 4 bước | Đăng ký ChatGPT miễn phí: 4 bước cho người mới
+== Sợ bấm nhầm? | calm
+@ room : oldman 20 scared c=brown ; 📱 40 y52 s1.0 ; "Lỡ mất tiền thì sao?" 64 y16 s0.9
+Nhiều người muốn thử ChatGPT, nhưng sợ bấm nhầm, sợ mất tiền, sợ vào phải trang giả. Bài này mình đi thật chậm, từng bước một.
+Yên tâm: bản miễn phí không đòi thẻ ngân hàng. Nếu có chỗ nào bắt bạn nhập số thẻ mới cho dùng thử, hãy dừng lại, vì có thể bạn đang ở nhầm chỗ.
+== Bốn bước mở tài khoản | happy
+@ paper : bot 15 point ; "chatgpt.com" 62 y30 s1.4 ; "Gõ đúng địa chỉ này" 62 y54 s0.9 +1
+Bước một. Trên máy tính hay điện thoại, mở trình duyệt, gõ địa chỉ: chatgpt chấm com. Chữ viết liền, không có thêm gì phía sau.
+Nếu cài ứng dụng trên điện thoại, hãy xem tên nhà phát triển. Phải là OpenAI thì mới đúng.
+@ paper : bot 15 point ; steps "Mở tài khoản|Vào chatgpt.com|Bấm Đăng ký|Chọn Google hoặc email|Xác nhận và điền tên" 63
+Bước hai, bấm nút Đăng ký. Bước ba, chọn cách nhanh nhất: tiếp tục bằng tài khoản Google bạn đang có, hoặc gõ email.
+Bước bốn, nếu dùng email thì mở hộp thư, lấy mã xác nhận, điền vào. Sau đó điền tên và ngày sinh. Vậy là xong.
+== Câu hỏi đầu tiên | happy
+@ screen : bot 13 happy point ; ask "Xin chào, tôi mới dùng lần đầu. Bạn giúp được tôi những gì?" ; reply "Chào bạn! Tôi có thể viết, dịch, giải thích và gợi ý ý tưởng. Bạn đang cần làm việc gì hôm nay?" +1
+Bây giờ nhìn xuống cuối màn hình, có một ô trống để gõ chữ. Bạn chạm vào đó, gõ câu chào đầu tiên, rồi bấm nút mũi tên để gửi.
+Đừng lo viết sai chính tả hay thiếu dấu. Nó thường vẫn hiểu. Và bạn không thể làm hỏng cái gì cả.
+@ screen : bot 13 point ; ask "Viết lại ngắn hơn giúp tôi." ; reply "Dạ được. Bạn muốn tôi rút còn mấy câu?" +1
+Nhận câu trả lời rồi, bạn cứ nói tiếp ngay bên dưới, như đang nhắn tin. Ví dụ: viết lại ngắn hơn giúp tôi.
+Muốn chuyển sang chuyện khác, hãy bấm nút tạo cuộc trò chuyện mới. Mỗi chuyện một cuộc, để nó khỏi lẫn lộn.
+== Bản miễn phí có gì? | calm
+@ paper : bot 16 think ; card "Bản miễn phí|Trò chuyện hằng ngày|Gửi ảnh và tệp có giới hạn|Hết lượt thì chờ" 64
+Bản miễn phí đủ để bạn học hết loạt bài này. Trò chuyện bằng chữ thì thoải mái, còn gửi ảnh, gửi tệp, tạo hình thì có giới hạn lượt. Hết lượt thì chờ một lúc, không ai trừ tiền của bạn.
+Theo quy định của OpenAI, người dùng phải từ mười ba tuổi, và người dưới mười tám cần cha mẹ đồng ý.
+@ paper : bot 16 pointup sad ; card "Ba điều đừng làm|Mua tài khoản giá rẻ trên mạng|Đưa mã xác nhận cho người lạ|Gõ mật khẩu vào khung chat" 64 c=red
+Có ba điều đừng làm. Đừng mua tài khoản giá rẻ trên mạng. Đừng đưa mã xác nhận cho bất kỳ ai. Và đừng gõ mật khẩu hay số thẻ vào khung trò chuyện.
+@ yellow : bot 24 up happy ; "Bài tập: gửi 1 câu hỏi" 62 y20 s0.9
+Giao diện có thể thay đổi đôi chút theo thời gian, nhưng các bước chính vẫn vậy. Bài tập hôm nay: gửi đúng một câu hỏi về việc bạn đã ghi ra giấy ở bài đầu tiên.
+Tập sau là Gemini, có thể đã nằm sẵn trong điện thoại của bạn. Hẹn gặp lại trong AI cho mọi người.

@@ -1,0 +1,34 @@
+title: AI cho mọi người #08: Nói chuyện với AI bằng giọng nói, khỏi cần gõ chữ
+about: Mắt kém, ngại gõ, đang bận tay? Dùng giọng nói để hỏi AI, từng bước.
+series: AI cho mọi người | 8
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI giọng nói, AI cho người lớn tuổi
+short: 3-6 | Ngại gõ chữ? / Cứ nói thôi | Dùng AI bằng giọng nói: hợp với ba mẹ, ông bà
+== Chữ thì nhỏ, tay thì chậm | calm
+@ room : oldman 22 sad c=brown ; 📱 42 y52 s1.0 ; "Gõ một câu mất 5 phút" 64 y16 s0.9
+Chữ trên điện thoại thì nhỏ. Gõ một câu mất năm phút, sai lên sai xuống. Nhiều cô chú bỏ cuộc ở đúng chỗ này.
+Tin vui là bạn không cần gõ. Bạn nói, và AI nghe.
+== Hai kiểu nói | happy
+@ paper : bot 16 point ; card "Hai cách|Đọc cho nó chép chữ|Trò chuyện qua lại" 64
+Có hai cách. Cách thứ nhất là đọc cho nó chép: bạn bấm vào hình cái micro nhỏ ở ô nhập chữ, nói xong thì chữ hiện ra, rồi bấm gửi.
+Cách thứ hai là trò chuyện qua lại, như gọi điện thoại. Bạn nói một câu, nó trả lời bằng giọng nói.
+@ room clear : oldman 22 happy phone c=brown ; bot 52 happy ; 🎤 38 y40 s0.7 ; "Nấu chè đậu xanh sao cho nhừ?" 60 y14 s0.8
+Ví dụ, chú hỏi: nấu chè đậu xanh sao cho nhừ? Nó sẽ nói lại từng bước, chú vừa nghe vừa làm, không cần nhìn màn hình.
+Nghe chưa kịp thì chú nói: nói chậm lại giúp tôi. Hoặc: nhắc lại bước hai.
+== Mở lên như thế nào? | calm
+@ paper : bot 15 point ; steps "Trên điện thoại|Mở ứng dụng ChatGPT hoặc Gemini|Tìm hình micro|Bấm Cho phép dùng micro|Nói rõ, từng câu ngắn" 63
+Bạn mở ứng dụng ChatGPT hoặc Gemini trên điện thoại. Nhìn cạnh ô nhập chữ, có hình cái micro, và một hình khác để trò chuyện trực tiếp.
+Lần đầu, điện thoại sẽ hỏi có cho phép dùng micro không. Bạn bấm cho phép, vì không có micro thì nó không nghe được.
+@ blue : woman 18 happy phone ; card "Nói cho dễ nghe|Chỗ yên tĩnh|Câu ngắn|Nghỉ một nhịp khi xong ý" 64
+Muốn nó nghe đúng, hãy ngồi chỗ yên tĩnh, nói câu ngắn, xong một ý thì nghỉ một nhịp. Nó nghe giọng ba miền khá ổn, nhưng tên riêng thì hay nhầm.
+== Dùng vào lúc nào? | happy
+@ kitchen : woman 20 carry c=red hold=🍲 ; bot 48 happy ; card "Lúc bận tay|Đang nấu ăn|Đang dọn nhà|Tập nói tiếng Anh" 76
+Rất hợp khi bạn đang bận tay: nấu ăn, dọn nhà. Rất hợp với người mắt kém. Và rất hợp để tập nói tiếng Anh, vì nó không bao giờ cười bạn.
+Khi đang lái xe thì đừng mải nói chuyện với AI. An toàn trước đã.
+@ paper : bot 16 pointup sad ; card "Giữ an toàn|Đừng đọc số thẻ, mã OTP|Để ý người đứng gần|Tắt khi dùng xong" 64 c=red
+Có vài điều cần giữ. Đừng đọc số thẻ, mật khẩu hay mã xác nhận thành tiếng. Để ý xem ai đang ở gần. Và nhớ bấm kết thúc khi nói xong, để micro tắt hẳn.
+Bản miễn phí có giới hạn thời gian nói. Hết thì bạn quay lại gõ chữ hoặc đợi.
+@ yellow : bot 24 up happy ; "Bài tập: chỉ ba mẹ thử 1 lần" 62 y20 s0.8
+Bài tập hôm nay: hỏi AI bằng giọng nói cách nấu một món bạn thích. Nếu ba mẹ ở gần, hãy ngồi cạnh và chỉ cho ba mẹ thử một lần.
+Tập sau, chúng ta trả lời câu hỏi ai cũng thắc mắc: miễn phí và trả phí khác nhau thế nào. Hẹn gặp bạn trong AI cho mọi người.

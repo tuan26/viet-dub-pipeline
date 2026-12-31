@@ -1,0 +1,33 @@
+title: AI cho mọi người #15: Chưa ưng? Cách yêu cầu AI sửa lại câu trả lời
+about: Đừng bỏ cuộc sau lần đầu. Các câu nói ngắn để AI sửa đúng chỗ bạn cần.
+series: AI cho mọi người | 15
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, sửa câu trả lời AI, viết với AI
+short: 3-5 | Chưa ưng ý? / Nói thế này | Đừng làm lại từ đầu, chỉ cần nói câu này
+== Bỏ cuộc hơi sớm | calm
+@ office : man 20 sad sit c=blue ; 🗑️ 42 y62 s1.0 ; "Dở quá, thôi tự viết!" 62 y14 s0.9
+Nhiều người nhận câu trả lời đầu tiên, thấy dở, rồi đóng luôn. Giống như thợ may đưa cái áo thử lần một, thấy rộng, là bỏ về.
+Bản đầu tiên chỉ là bản nháp. Phần hay nằm ở những lần sửa sau.
+== Sửa một tin nhắn, ba lần | happy
+@ screen : bot 13 point ; ask "Viết tin nhắn nhắc khách trả tiền hàng." ; reply "Kính gửi quý khách, công ty đề nghị quý khách thanh toán khoản nợ quá hạn ngay lập tức."
+Ví dụ, bạn nhờ viết tin nhắc khách trả tiền. Bản đầu nghe như giấy đòi nợ. Gửi đi là mất khách.
+@ screen : bot 13 happy point ; ask "Nhẹ nhàng hơn, đây là khách quen." ; reply "Anh Hùng ơi, đơn hàng tuần trước còn 2 triệu, khi nào tiện anh chuyển giúp em nhé." ; ask "Ngắn hơn và thêm lời cảm ơn." +1 ; reply "Anh Hùng ơi, đơn tuần trước còn 2 triệu, khi nào tiện anh gửi giúp em nhé. Cảm ơn anh!" +1
+Bạn nói: nhẹ nhàng hơn, đây là khách quen. Nghe khác hẳn.
+Rồi nói tiếp: ngắn hơn, và thêm lời cảm ơn. Ba lượt, chưa tới một phút, có tin nhắn gửi được.
+== Nói rõ sửa chỗ nào | calm
+@ paper : bot 14 think ; table "Nói mơ hồ,Nói rõ|Hay hơn đi,Bớt trang trọng|Dở quá,Đoạn 2 dài / rút còn 1 câu|Làm lại,Giữ ý và đổi câu mở đầu" 63
+Đừng nói: hay hơn đi. Nó không biết hay là thế nào. Hãy nói: bớt trang trọng, hoặc: đoạn hai dài quá, rút còn một câu.
+Và nhớ nói phần nào muốn giữ. Ví dụ: giữ nguyên ý, chỉ đổi câu mở đầu.
+@ paper : bot 14 point ; card "Câu ngắn hay dùng|Ngắn lại một nửa|Cho tôi 3 phiên bản|Bỏ từ khó|Giọng ấm áp hơn" 63
+Bạn chép lại bốn câu này nhé. Ngắn lại một nửa. Cho tôi ba phiên bản khác nhau. Bỏ hết từ khó. Giọng ấm áp hơn.
+Câu cho tôi ba phiên bản rất đáng dùng, vì chọn thì dễ hơn là nghĩ.
+== Khi nào thì nên làm mới? | mystery
+@ blue : bot 16 think ; card "Mở cuộc trò chuyện mới khi|Sửa 5 lần vẫn lệch|Đổi sang việc khác|Nó lẫn lộn chuyện cũ" 63
+Nếu sửa tới năm lần mà vẫn lệch, có lẽ nó đã đi nhầm đường từ đầu. Khi đó, mở cuộc trò chuyện mới, và kể lại rõ hơn, sẽ nhanh hơn.
+@ paper : bot 16 pointup sad ; card "Sau mỗi lần sửa|Đọc lại số tiền|Đọc lại tên và ngày" 64 c=red
+Một điều cần để ý: khi sửa giọng văn, nó đôi khi vô tình sửa luôn con số. Vì vậy, bản cuối cùng phải đọc lại số tiền, tên và ngày.
+@ yellow : bot 24 up happy ; "Bài tập: sửa ít nhất 3 lần" 62 y20 s0.8
+Bài tập: nhờ AI viết một tin nhắn, và bắt nó sửa ít nhất ba lần trước khi bạn ưng.
+Tập sau: không cần tả bằng lời nữa, gửi luôn hình cho nó xem. Theo dõi AI cho mọi người nhé.

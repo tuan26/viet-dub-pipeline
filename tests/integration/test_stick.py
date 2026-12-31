@@ -40,8 +40,9 @@ Câu ba.
 @pytest.mark.parametrize("key", [s["key"] for s in film.library()])
 def test_every_story_is_whole(key):
     story = film.load(key)
-    assert 2400 < story.words < 4500 and story.sources and all("https://" in s for s in story.sources)
-    assert len(story.shorts) == 3 and story.tags and sum(len(t) + 3 for t in story.tags) < 480
+    lesson = bool(story.series)  # a lesson is a few minutes with one short; a story is a long film with three
+    assert (260 < story.words < 1400 if lesson else 2400 < story.words < 4500) and story.sources and all("https://" in s for s in story.sources)
+    assert len(story.shorts) == (1 if lesson else 3) and story.tags and sum(len(t) + 3 for t in story.tags) < 480
     lines = [x for s in story.script()["sections"] for x in s["lines"]]
     for m in story.shorts:  # about 20 to 60 seconds, and a title with room for more
         assert m["last"] <= len(lines) and 45 < sum(len(x.split()) for x in lines[m["first"] - 1:m["last"]]) < 190 and len(m["title"]) <= 90
@@ -49,6 +50,30 @@ def test_every_story_is_whole(key):
     for p in story.parts:  # a thing cannot wait for a sentence that never comes
         for s in p["shots"]:
             assert all(i.get("from", 0) < len(s.lines) for i in s.items), s.lines[0]
+
+
+def test_lessons_are_numbered_without_gaps():
+    lessons = [film.load(s["key"]) for s in film.library() if s["series"]]
+    assert [x.number for x in lessons] == list(range(1, len(lessons) + 1))
+    assert len({x.title for x in lessons}) == len(lessons) and len({x.series for x in lessons}) == 1
+
+
+def test_lesson_pictures(tmp_path):
+    """Messages, lists and tables stay inside the picture, and the lesson's number is on it."""
+    text = ('title: a\nseries: Học | 7\n== b | happy\n@ screen : ask "' + "chữ rất dài " * 12 + '" ; reply "' + "trả lời dài " * 40 + '"\nMột.\n'
+            '@ blue : bot 15 ; steps "' + "Tiêu đề dài " * 6 + '|một|hai" 90 ; table "A,B|1,2" 30 y80 ; card "Ghi chú|x" 60 y80\nHai.')
+    story = film.parse(text, "k")
+    assert (story.series, story.number) == ("Học", 7)
+    for shot in (s for p in story.parts for s in p["shots"]):
+        scene = film.Scene({"place": shot.place, "mode": shot.mode, "effects": [], "camera": "still", "items": shot.items, "mood": "happy",
+                            "badge": "Học: tập 7", "frames": 120, "cues": [0.1], "ends": [4.5]}, 1)
+        frame = scene.frame(118)
+        assert frame.shape == (1080, 1920, 3)
+        talk = [i for i in scene.items if "rows" in i]
+        assert all(i["top"] + (len(i["rows"]) * 64 + 40) * scene.tight < 985 for i in talk)
+    for bad in ('series: Học\n== b', '== b\n@ blue : card 50\nx'):
+        with pytest.raises(VietdubError):
+            film.parse("title: a\n" + bad, "k")
 
 
 def test_mistakes_name_the_line():

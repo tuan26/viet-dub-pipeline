@@ -1,0 +1,33 @@
+title: AI cho mọi người #07: Nói chuyện với AI bằng tiếng Việt: cứ như nhắn tin
+about: Không cần câu lệnh tiếng Anh, không cần thuật ngữ. Nói sao cho AI hiểu ý bạn.
+series: AI cho mọi người | 7
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, dùng AI bằng tiếng Việt, cách hỏi AI
+short: 3-5 | Cứ nói tiếng Việt / như nhắn tin | Không cần tiếng Anh vẫn dùng AI ngon lành
+== Không biết phải gõ gì | calm
+@ room : woman 22 think c=pink ; "Phải viết tiếng Anh à?" 62 y16 s0.9 ; ❓ 44 y48 s1.2
+Mở AI ra rồi, nhiều người ngồi nhìn ô trống và không biết gõ gì. Có người còn nghĩ phải viết tiếng Anh, hay phải học câu lệnh bí mật.
+Không cần đâu. AI bây giờ hiểu tiếng Việt khá tốt. Bạn nhắn cho nó như nhắn cho một người em họ thông minh là được.
+== Nói sao cho nó hiểu? | happy
+@ screen : bot 13 sad ; ask "du lich" ; reply "Bạn muốn tìm hiểu gì về du lịch? Địa điểm, chi phí, hay kinh nghiệm?"
+Đây là lỗi hay gặp nhất: gõ cụt lủn như gõ vào ô tìm kiếm. Bạn gõ hai chữ du lịch, thì AI cũng không biết bạn muốn gì.
+@ screen : bot 13 happy point ; ask "Tháng 6 tôi muốn đưa ba mẹ đi Đà Lạt 3 ngày, ba tôi đau chân nên ít đi bộ. Gợi ý lịch trình giúp tôi." ; reply "Vậy mỗi ngày mình chỉ đi 2 điểm, có xe tới tận nơi. Ngày 1: vườn hoa và quảng trường..." +1
+Bây giờ nói thành câu đầy đủ, như kể với một người bạn. Tôi muốn đưa ba mẹ đi Đà Lạt ba ngày, ba tôi đau chân nên ít đi bộ.
+Khác hẳn chưa? Nó biết ai đi, đi đâu, mấy ngày, và điều gì cần tránh. Bạn kể càng rõ, nó giúp càng trúng.
+== Ba thói quen tốt | calm
+@ paper : bot 16 point ; steps "Nói với AI|Nói thành câu|Kể hoàn cảnh của mình|Chưa ưng thì nói tiếp" 64
+Có ba thói quen nên tập. Một, nói thành câu, đừng gõ từ rời rạc. Hai, kể hoàn cảnh của mình. Ba, chưa ưng thì nói tiếp, đừng bỏ cuộc.
+@ screen : bot 13 point ; ask "Nghe trang trọng quá. Viết lại như người miền Tây nói chuyện." ; reply "Dạ hai bác ơi, cuối tuần này rảnh hông, qua nhà con ăn cơm nghen!" +1
+Bạn có thể nhờ nó đổi cách xưng hô, đổi giọng. Ví dụ: nghe trang trọng quá, viết lại như người miền Tây nói chuyện.
+Nó không giận, không mệt. Bạn sửa mười lần cũng được.
+== Những điều hay thắc mắc | happy
+@ blue : man 18 shrug ; card "Hỏi nhanh đáp gọn|Gõ không dấu? Thường vẫn hiểu|Sai chính tả? Không sao|Phải nói cảm ơn? Tùy bạn" 64
+Gõ không dấu được không? Thường vẫn hiểu, nhưng có dấu thì chắc hơn, vì má, mà và mạ là ba chuyện khác nhau. Sai chính tả thì không sao cả.
+Có cần nói cảm ơn không? Tùy bạn. Lịch sự thì không mất gì, nhưng điều giúp ích thật sự là nói rõ ý mình.
+@ paper : bot 16 pointup sad ; card "Cẩn thận|Từ địa phương hiếm|Ca dao, thơ, trích dẫn|Tên làng xã sau sáp nhập" 64 c=red
+Tuy vậy, tiếng Việt vẫn có chỗ khó với nó. Từ địa phương hiếm, ca dao, thơ, hay tên xã phường mới sáp nhập, nó dễ nhầm. Gặp những thứ này, bạn nhớ dò lại.
+@ yellow : bot 24 up happy ; "Bài tập: kể 1 việc bằng 3 câu" 62 y20 s0.8
+Bài tập hôm nay: chọn một việc bạn cần giúp, và kể cho AI bằng ba câu. Tôi là ai, tôi cần gì, và điều gì cần lưu ý.
+Nếu bạn ngại gõ chữ thì tập sau là dành cho bạn: nói chuyện với AI bằng giọng nói. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,31 @@
+title: AI cho mọi người #06: Cách dùng Claude cho người mới bắt đầu
+about: Mở tài khoản Claude, nhờ viết và đọc tài liệu dài, hiểu giới hạn của bản miễn phí.
+series: AI cho mọi người | 6
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, Claude AI, cách dùng Claude
+short: 3-6 | Dùng Claude / để viết và đọc | Claude AI là gì? Cách dùng cho người mới
+== Khi chữ nhiều quá | calm
+@ office : man 22 sad sit c=blue ; 📄 42 y54 s1.0 ; 📄 48 y46 s1.0 ; 📄 54 y54 s1.0 ; "20 trang, đọc tới bao giờ?" 60 y14 s0.8
+Bạn nhận được một tài liệu hai mươi trang, và phải nắm ý chính trước giờ họp. Hoặc bạn phải viết một lá thư dài mà không biết bắt đầu từ đâu.
+Đây là những lúc nhiều người tìm tới Claude, trợ lý AI của công ty Anthropic. ChatGPT và Gemini cũng làm được những việc này, còn bài hôm nay mình đi riêng với Claude.
+== Mở Claude | happy
+@ paper : bot 15 point ; "claude.ai" 62 y28 s1.5 ; steps "Ba bước|Vào claude.ai|Dùng Google hoặc email|Xác minh khi được hỏi" 62 y64 s0.9 +1
+Bạn gõ địa chỉ: claude chấm ai. Lưu ý là chấm ai, không phải chấm com.
+Chọn đăng nhập bằng Google hoặc bằng email. Có thể nó sẽ xin số điện thoại để gửi mã xác minh. Bản miễn phí không cần thẻ ngân hàng. Người dùng phải từ mười tám tuổi trở lên.
+@ screen : bot 13 happy point ; ask "Tóm tắt tài liệu này thành 5 ý chính, viết cho người không chuyên." ; reply "1. Dự án kéo dài 6 tháng|2. Cần thêm 2 nhân sự|3. Rủi ro lớn nhất là chậm giao hàng..." +1
+Để đọc tài liệu dài, bạn bấm vào nút dấu cộng cạnh ô nhập chữ, chọn tệp trong máy. Rồi gõ: tóm tắt tài liệu này thành năm ý chính.
+Từ hai mươi trang, bạn có năm dòng. Nhưng đó là bản đồ, không phải chuyến đi. Phần nào quan trọng, bạn vẫn nên mở bản gốc ra đọc.
+== Nhờ viết theo giọng của mình | happy
+@ screen : bot 13 point ; ask "Đây là 2 email tôi từng viết. Hãy viết email cảm ơn khách hàng theo đúng giọng này." ; reply "Em chào anh Tú, cảm ơn anh đã tin tưởng bên em suốt năm qua..." +1
+Có một mẹo rất hay. Bạn dán vào một hai email cũ của mình, rồi nhờ: hãy viết theo đúng giọng này.
+Kết quả nghe giống bạn hơn hẳn, chứ không giống một cái máy. Mẹo này dùng được với cả ChatGPT và Gemini.
+== Hết lượt thì sao? | calm
+@ paper : bot 16 think ; card "Bản miễn phí|Dùng trên web và điện thoại|Có giới hạn theo từng khung giờ|Hết lượt thì đợi" 64
+Bản miễn phí của Claude có giới hạn lượt, tính theo từng khung giờ. Khi hết, nó sẽ báo cho bạn biết lúc nào dùng lại được.
+Trong lúc đợi, bạn có thể mở ChatGPT hoặc Gemini. Vì vậy, có sẵn hai tài khoản miễn phí là rất tiện.
+@ paper : bot 16 pointup sad ; card "Vẫn phải kiểm tra|Con số|Ngày tháng|Tên người" 64 c=red
+Và cũng như mọi AI khác, Claude có thể nhầm. Ba thứ phải dò lại bằng mắt mình là: con số, ngày tháng, và tên người.
+Tài liệu mật của công ty thì đừng gửi lên, trừ khi công ty đã cho phép.
+@ yellow : bot 24 up happy ; "Bài tập: tóm tắt 1 bài báo dài" 62 y20 s0.8
+Bài tập hôm nay: tìm một bài báo dài, chép nội dung vào, và nhờ tóm tắt thành ba câu. Rồi đọc bài gốc, xem nó có bỏ sót ý nào không.
+Vậy là bạn đã biết cả ba cái tên. Tập sau, chúng ta học cách nói chuyện với AI bằng tiếng Việt sao cho nó hiểu. Theo dõi AI cho mọi người nhé.

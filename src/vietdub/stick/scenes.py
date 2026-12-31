@@ -158,6 +158,15 @@ def paint(name: str, mode: str = "day", seed: int = 1) -> tuple[np.ndarray, int]
             p.shape([(W / 2, 560), (W / 2 + 1700 * math.cos(q1), 560 + 1700 * math.sin(q1)), (W / 2 + 1700 * math.cos(q2), 560 + 1700 * math.sin(q2))], light, None)
         a.fade(_mix(c, (0, 0, 0), 0.10), _mix(c, (0, 0, 0), 0.16), 900, H)
         return a.im, 930
+    if name == "screen":  # a window for talking with an AI; film.py writes the messages. No product's own look.
+        a.fade(_c("d6ecf2"), _c("f6efe0"))
+        a.fade(_c("d9c4a3"), _c("c9b08b"), 930, H)
+        p.line([(-10, 930), (W + 10, 930)], 7)
+        p.shape([(560, 70), (1880, 70), (1880, 985), (560, 985)], _c("fbfcfe"), "ink", 9)
+        p.shape([(560, 70), (1880, 70), (1880, 150), (560, 150)], _c("3a4a6b"), "ink", 9)
+        for k, c in enumerate(("f28b82", "ffd166", "8bd3a0")):
+            p.oval(612 + k * 46, 110, 14, fill=_c(c), edge=None)
+        return a.im, 975
     if name == "street":  # an old town
         a.sky(860)
         a.hills("93b48b", 860, 220)
@@ -471,7 +480,7 @@ def _glow(im, x, y, radius, strength):
     im[:] = (im * (1 - k * 0.6) + np.array(_c("ffdd9a"))[None, None] * k * 0.6).astype(np.uint8)
 
 
-PLACES = (*FLAT, "street", "village", "city", "room", "bedroom", "office", "tavern", "hall", "court", "lab", "hospital", "kitchen", "shop", "castle", "church", "paris", "field", "wheat",
+PLACES = (*FLAT, "screen", "street", "village", "city", "room", "bedroom", "office", "tavern", "hall", "court", "lab", "hospital", "kitchen", "shop", "castle", "church", "paris", "field", "wheat",
           "desert", "forest", "grave", "camp", "savanna", "mars", "snow", "ice", "mountain", "shore", "sea", "river", "harbor", "deck", "sun", "twilight", "deep", "abyss", "seabed", "space", "earth",
           "cave", "prison", "tomb", "tent", "bunker", "arena", "stage", "map")
 EFFECTS = "snowing raining bubbles ash shake flash fog sparks dim waves stars hearts".split()

@@ -1,0 +1,33 @@
+title: AI cho mọi người #09: AI miễn phí và trả phí khác nhau thế nào?
+about: Khi nào bản miễn phí là đủ, khi nào mới nên trả tiền, và cách tránh mất tiền oan.
+series: AI cho mọi người | 9
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI miễn phí, ChatGPT Plus, có nên mua AI
+short: 3-6 | Miễn phí / hay trả phí? | Có nên trả tiền để dùng AI? Câu trả lời thật lòng
+== Có phải trả tiền mới giỏi? | calm
+@ shop : man 20 think c=blue ; 💳 42 y50 s1.0 ; "Mua không? Không mua?" 62 y16 s0.9
+Vừa dùng được vài ngày, màn hình hiện lên lời mời nâng cấp. Bạn phân vân: không trả tiền thì có bị thiệt không?
+Mình trả lời ngay từ đầu: người mới thì chưa cần trả tiền. Dưới đây là lý do.
+== Giống như đi xe buýt và taxi | happy
+@ street clear : 🚌 30 y60 s1.6 ; 🚕 72 y62 s1.3 ; "Miễn phí: có lúc chờ" 27 y20 s0.7 ; "Trả phí: ít phải chờ" 74 y20 s0.7 +1
+Bản miễn phí giống như xe buýt. Vẫn tới nơi, nhưng có lúc phải chờ, và không phải tuyến nào cũng có.
+Bản trả phí giống như taxi. Nhiều lượt hơn, ít phải đợi, và được dùng những tính năng mạnh hơn. Nhưng nếu mỗi tuần bạn chỉ ra đường một lần, thì cần gì thuê taxi theo tháng?
+@ paper : bot 14 point ; table "So sánh,Miễn phí,Trả phí|Hỏi đáp hằng ngày,Có,Có|Gửi tệp và ảnh,Ít lượt,Nhiều lượt|Tính năng mạnh,Hạn chế,Đầy đủ hơn" 63
+Viết thư, dịch, tóm tắt, hỏi đáp hằng ngày: bản miễn phí làm được. Cái khác lớn nhất là số lượt, và những việc nặng như xử lý nhiều tài liệu.
+Vậy nên câu hỏi không phải là: bản nào tốt hơn. Câu hỏi là: tuần này mình bị hết lượt mấy lần?
+== Tự kiểm tra trong một phút | calm
+@ paper : bot 15 think ; steps "Nên trả tiền khi...|Hết lượt gần như mỗi ngày|AI giúp bạn ra tiền hoặc giờ|Đã dùng quen ít nhất 1 tháng" 64
+Bạn chỉ nên nghĩ tới chuyện trả tiền khi có đủ ba điều. Bạn hết lượt gần như mỗi ngày. Nó thật sự giúp bạn tiết kiệm giờ làm. Và bạn đã dùng quen ít nhất một tháng.
+Thiếu một điều, cứ dùng bản miễn phí. Kết hợp hai ba trợ lý miễn phí thì hiếm khi thiếu lượt.
+== Đừng để mất tiền oan | tense
+@ paper : bot 15 sad pointup ; card "Bẫy hay gặp|Ứng dụng nhái thu tiền tuần|Tài khoản dùng chung giá rẻ|Dùng thử rồi tự trừ tiền" 64 c=red
+Trên kho ứng dụng có nhiều phần mềm lấy tên giống giống, thu tiền theo tuần. Tài khoản dùng chung giá rẻ thì người khác đọc được những gì bạn hỏi, và có thể bị khóa bất cứ lúc nào.
+Khi đăng ký dùng thử, hãy ghi ngay vào lịch ngày phải hủy. Quên là máy tự trừ tiền.
+@ room : woman 22 happy sit c=red ; card "Trước khi bấm mua|Mua trên trang chính thức|Xem giá và ngày gia hạn|Biết chỗ bấm Hủy" 68
+Nếu quyết định mua, hãy mua ngay trên trang chính thức, chọn trả theo tháng trước, xem kỹ giá và ngày gia hạn. Giá thay đổi theo thời gian, nên mình không đọc con số ở đây.
+Và trước khi bấm mua, hãy tìm sẵn chỗ bấm hủy. Biết lối ra rồi hãy bước vào.
+@ yellow : bot 24 up happy ; "Bài tập: đếm số lần hết lượt" 62 y20 s0.8
+Bài tập hôm nay: trong bảy ngày tới, mỗi lần hết lượt thì vạch một gạch ra giấy. Cuối tuần, nhìn số gạch, bạn sẽ tự biết câu trả lời.
+Tập sau là bài quan trọng nhất phần một: những điều AI không làm được. Đừng bỏ lỡ nhé.

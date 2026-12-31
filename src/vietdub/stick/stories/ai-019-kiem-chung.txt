@@ -1,0 +1,32 @@
+title: AI cho mọi người #19: Cách kiểm chứng câu trả lời của AI trong 3 bước
+about: AI nói rất trôi chảy, kể cả khi sai. Ba bước dò lại nhanh, ai cũng làm được.
+series: AI cho mọi người | 19
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, kiểm chứng AI, AI nói sai
+short: 3-5 | AI nói đúng không? / Dò trong 3 bước | 3 bước kiểm tra AI có nói bừa không
+== Suýt nữa thì sai | tense
+@ room : elder 20 think c=brown ; 📱 42 y52 s1.0 ; "Nó nói chắc như đinh đóng cột" 60 y14 s0.8
+Một câu trả lời trôi chảy, đủ con số, đủ dấu chấm phẩy. Nghe là muốn tin ngay.
+Nhưng trôi chảy không phải là bằng chứng. Bạn cần một thói quen nhỏ để dò lại.
+== Ba bước dò | happy
+@ paper : bot 14 point ; steps "Dò lại trong 3 bước|Gạch chân số, tên, ngày|Hỏi nguồn và mở ra xem|Tìm thêm một nơi khác" 63
+Bước một, gạch chân những thứ có thể sai: con số, tên người, ngày tháng. Bước hai, hỏi nguồn, và mở nguồn ra xem. Bước ba, tìm thêm một nơi khác nói giống vậy.
+@ screen : bot 13 think point ; ask "Câu này dựa vào nguồn nào? Trích đúng câu trong nguồn." ; reply "Tôi không tìm thấy nguồn chắc chắn cho con số 40%. Bạn nên bỏ con số này." +1
+Bạn hỏi thẳng: câu này dựa vào nguồn nào, trích đúng câu trong nguồn ra đây.
+Rất nhiều khi, chính nó sẽ rút lại con số vừa nói. Một câu hỏi, đỡ được một lần sai trước đám đông.
+== Dò nhiều hay dò ít? | calm
+@ paper : bot 13 think ; table "Việc,Dò kỹ tới đâu|Lời chúc / tên quán,Đọc lướt là đủ|Bài viết / báo cáo,Dò số và tên|Sức khỏe / tiền / pháp lý,Hỏi người có chuyên môn" 63
+Không phải cái gì cũng phải dò. Lời chúc sinh nhật thì đọc lướt là đủ. Báo cáo thì dò con số. Còn sức khỏe, tiền bạc, pháp lý thì phải hỏi người có chuyên môn.
+Hãy tự hỏi: nếu chỗ này sai, thì hậu quả là gì? Hậu quả càng lớn, dò càng kỹ.
+== Hỏi lại AI có được không? | mystery
+@ screen : bot 13 think ; ask "Bạn có chắc không?" ; reply "Xin lỗi, có lẽ tôi nhầm..." ; ask "Vậy lúc nãy đúng hay bây giờ đúng?" +1 ; reply "Tôi không chắc. Hãy xem nguồn chính thức." +1
+Nhiều người hỏi: bạn có chắc không. Nó xin lỗi rồi đổi câu trả lời, dù lúc đầu có thể đã nói đúng.
+Vì vậy, câu bạn có chắc không, chưa đủ để kiểm tra. Phải có nguồn bên ngoài.
+@ blue : bot 16 happy ; card "Nguồn đáng tin|Trang của cơ quan, của hãng|Báo có tên tác giả, có ngày|Sách, tài liệu gốc" 64
+Nguồn đáng tin là gì? Trang của cơ quan nhà nước, trang của chính hãng, báo có tên người viết và ngày đăng, hoặc tài liệu gốc. Một bài đăng không rõ của ai thì chưa tính.
+Và cẩn thận: có những bài trên mạng cũng do AI viết ra. Hai nơi chép của nhau thì vẫn chỉ là một nguồn.
+@ yellow : bot 24 up happy ; "Số? Tên? Ngày? Nguồn?" 62 y20 s0.9
+Bài tập: hỏi AI về lịch sử quê bạn, chọn một con số nó đưa ra, và dò tới cùng xem đúng hay sai.
+Tập sau là bài bảo vệ bạn: những thứ không nên đưa cho AI. Đừng bỏ lỡ nhé.
