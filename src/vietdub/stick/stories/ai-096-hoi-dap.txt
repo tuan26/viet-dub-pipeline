@@ -1,0 +1,32 @@
+title: AI cho mọi người #96: Hỏi đáp: 8 câu người mới học AI hay hỏi nhất
+about: Trả lời thật ngắn, thật dễ những câu nhiều người thắc mắc mà ngại hỏi.
+series: AI cho mọi người | 96
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, hỏi đáp AI, AI cho người mới
+short: 2-5 | 8 câu hỏi / ai cũng ngại hỏi | 8 câu hỏi về AI mà bạn ngại hỏi người khác
+== Không có câu hỏi nào dở | happy
+@ hall : bot 20 happy ; woman 44 c=red ; oldman 58 c=brown ; student 72 c=green ; granny 86 ; "Hỏi gì cũng được!" 40 y12 s0.9
+Hôm nay Miu trả lời tám câu mà nhiều người thắc mắc, nhưng ngại hỏi. Không có câu hỏi nào dở cả. Bắt đầu nhé.
+== Bốn câu đầu | happy
+@ blue : woman 18 think c=red ; card "1. Nó có nghe lén mình không?|Micro chỉ nên bật khi bạn bấm|Xem và tắt quyền micro trong máy" 63
+Câu một: nó có nghe lén mình không? Ứng dụng chính hãng dùng micro khi bạn bật lên nói chuyện. Muốn chắc, vào cài đặt điện thoại, tắt quyền micro khi không dùng.
+@ blue : oldman 18 think c=brown ; card "2. Bấm nhầm có mất tiền không?|Bản miễn phí, chưa nhập thẻ: không|Đừng nhập thẻ khi chưa định mua" 63
+Câu hai: bấm nhầm có mất tiền không? Dùng bản miễn phí, chưa nhập thẻ, thì không.
+@ blue : student 18 think c=green ; card "3. Sao mỗi lần trả lời một khác?|Nó viết mới mỗi lần|Ý chính giống là được" 63
+Câu ba: sao cùng một câu mà mỗi lần trả lời một khác? Vì nó viết mới mỗi lần, như bạn kể lại một câu chuyện hai lần vậy.
+@ blue : granny 18 think ; card "4. Nó có giận mình không?|Nó không có cảm xúc|Lịch sự là thói quen tốt của mình" 63
+Câu bốn: nói nặng lời nó có giận không? Nó không có cảm xúc. Nhưng lịch sự là thói quen tốt của chính mình.
+== Bốn câu sau | calm
+@ paper : bot 13 point ; table "Hỏi,Đáp|5. Không có mạng?,Phần lớn cần có mạng|6. Có hư máy không?,Không" 63
+Câu năm: không có mạng thì sao? Phần lớn cần có mạng. Câu sáu: dùng nhiều có hư máy không? Không, vì nó tính toán ở máy chủ ở xa, không phải trong điện thoại của bạn.
+@ paper : bot 13 think ; table "Hỏi,Đáp|7. Thông minh hơn người?,Có việc hơn / có việc thua|8. Không dùng thì thua kém?,Không" 63
+Câu bảy: nó có thông minh hơn người không? Có việc nó nhanh hơn rất nhiều, có việc nó thua một em bé. Nó chưa từng ăn một tô phở.
+Câu tám: không dùng AI thì có thua kém ai không? Không. Đây là công cụ, không phải cuộc thi. Cần thì dùng, không cần thì thôi.
+@ screen : bot 13 happy ; ask "Tôi có câu hỏi này hơi ngốc..." ; reply "Không có câu hỏi ngốc đâu. Bạn cứ hỏi nhé!"
+Và nếu còn câu nào ngại hỏi người khác, thì cứ hỏi nó. Nó không cười ai bao giờ.
+@ yellow : bot 24 up happy ; "Câu hỏi số 9 là của bạn!" 62 y20 s0.8
+Bài tập: viết câu hỏi thứ chín ở phần bình luận.
+Tập sau: những sai lầm sau ba tháng dùng AI. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #93: 5 phút chỉnh lại quyền riêng tư khi dùng AI
+about: Kiểm tra bộ nhớ, lịch sử, dữ liệu huấn luyện và khóa tài khoản bằng 2 lớp.
+series: AI cho mọi người | 93
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, quyền riêng tư AI, bảo mật tài khoản
+short: 3-5 | 5 phút / khóa cửa tài khoản AI | AI đang nhớ gì về bạn? Cách xem và xóa
+== Nó nhớ mình hồi nào? | mystery
+@ room : woman 20 shock c=pink ; 📱 42 y52 s1.0 ; "Sao nó biết mình có 2 con?!" 60 y14 s0.8
+Bạn hỏi món ăn, nó trả lời: món này hợp với hai bé nhà bạn. Ủa, sao nó biết mình có hai con?
+Vì có lần bạn đã kể. Một số trợ lý AI có bộ nhớ, để lần sau trả lời sát hơn.
+== Bốn chỗ cần xem | happy
+@ paper : bot 14 point ; steps "Mở Cài đặt, xem 4 chỗ|Bộ nhớ: nó đang nhớ gì?|Dữ liệu: có dùng để cải thiện AI?|Lịch sử: xóa chuyện riêng|Bảo mật: bật xác minh 2 bước" 63
+Mở phần cài đặt, xem bốn chỗ. Một, bộ nhớ: nó đang nhớ gì về bạn, cái nào không muốn thì xóa. Hai, dữ liệu: có cho dùng để cải thiện AI không.
+Ba, lịch sử: xóa những cuộc trò chuyện riêng tư. Bốn, bảo mật: bật xác minh hai bước.
+@ screen : bot 13 happy point ; ask "Bạn đang nhớ những gì về tôi? Liệt kê hết." ; reply "Tôi nhớ: bạn có 2 con, thích nấu ăn, làm kế toán. Bạn có thể xóa từng mục trong Cài đặt."
+Bạn cũng có thể hỏi thẳng nó: bạn đang nhớ gì về tôi? Rồi vào cài đặt xem cho chắc.
+== Khi không muốn để lại dấu | calm
+@ paper : bot 13 think ; card "Chế độ trò chuyện tạm|Không lưu vào lịch sử|Không dùng bộ nhớ|Hãng vẫn có thể giữ một thời gian" 63 c=orange
+Nhiều ứng dụng có chế độ trò chuyện tạm thời, không lưu vào lịch sử. Nhưng tạm thời không có nghĩa là vô hình: hãng vẫn có thể giữ một thời gian để bảo đảm an toàn.
+Nên mật khẩu, căn cước thì vẫn không gõ vào, dù ở chế độ nào.
+@ paper : bot 14 pointup sad ; card "Máy dùng chung|Đăng xuất khi xong|Đừng lưu mật khẩu ở tiệm net|Mỗi người một tài khoản" 63 c=red
+Dùng máy chung ở cơ quan, ở tiệm, thì nhớ đăng xuất. Và trong nhà, mỗi người nên có một tài khoản riêng, không thì con sẽ thấy hết chuyện của ba mẹ.
+@ blue : woman 18 happy c=pink ; bot 34 happy ; card "Trước và sau|Trước: không biết nó giữ gì|Sau: giữ cái gì là do mình" 76
+Năm phút thôi. Trước đó, bạn không biết nó giữ gì. Sau đó, giữ hay xóa là do mình.
+@ yellow : bot 24 up happy ; "Bài tập: xem mục Bộ nhớ" 62 y20 s0.9
+Bài tập: làm ngay bốn chỗ này trên điện thoại. Rồi làm giúp cho ba mẹ.
+Tập sau: trò chơi bắt lỗi AI cho cả nhà. Theo dõi AI cho mọi người nhé.

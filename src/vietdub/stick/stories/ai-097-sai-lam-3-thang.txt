@@ -1,0 +1,30 @@
+title: AI cho mọi người #97: 6 sai lầm sau vài tháng dùng AI
+about: Khi đã quen tay, ta hay lười kiểm tra, viết giống nhau và quên cách tự làm.
+series: AI cho mọi người | 97
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, sai lầm khi dùng AI, dùng AI đúng cách
+short: 3-4 | Dùng AI lâu / coi chừng lười | Quen AI rồi mới mắc những lỗi này
+== Lúc quen tay mới dễ té | calm
+@ street : man 24 happy c=blue hat=helmet ; 🛵 44 y70 s1.3 ; "Chạy 3 tháng, tưởng rành rồi" 58 y14 s0.8
+Người mới tập xe thì chạy chậm, ít té. Chạy ba tháng, tưởng rành rồi, mới hay té.
+Dùng AI cũng vậy. Hôm nay mình nói về những lỗi của người đã quen tay.
+== Sáu lỗi | tense
+@ paper : bot 13 sad pointup ; steps "Ba lỗi đầu|Thôi không đọc lại nữa|Gửi nhiều thông tin riêng hơn|Tin nhắn nào cũng giống nhau" 63 c=red
+Lỗi một: thôi không đọc lại nữa, vì chín lần trước đều đúng. Lần thứ mười mới sai. Lỗi hai: càng quen càng kể nhiều chuyện riêng. Lỗi ba: tin nhắn nào cũng giống nhau, bạn bè đọc là biết.
+@ paper : bot 13 sad pointup ; card "Ba lỗi sau|4. Hỏi cả việc tự nghĩ được|5. Chỉ nghe điều mình thích|6. Quên cách tự làm" 63 c=red
+Lỗi bốn: hỏi cả việc tự nghĩ ra được trong mười giây. Lỗi năm: hỏi tới khi nào nó đồng ý với mình mới thôi. Lỗi sáu: quên luôn cách tự làm.
+== Tự khám mỗi tháng | happy
+@ paper : bot 14 point ; steps "Khám sức khỏe dùng AI|Lần cuối mình bắt lỗi nó là khi nào?|Tuần này mình tự viết gì?|Có điều gì nên xóa khỏi lịch sử?" 63
+Mỗi tháng, hỏi mình ba câu. Lần cuối mình bắt được lỗi của nó là khi nào? Nếu lâu quá, có khi không phải nó hết sai, mà là mình hết dò.
+Tuần này mình tự viết cái gì? Và có điều gì nên xóa khỏi lịch sử?
+@ screen : bot 13 think ; ask "Tôi nghĩ nên nghỉ việc để mở quán. Đừng chiều theo tôi. Nói 3 điều tôi không muốn nghe." ; reply "1. Bạn chưa nói mình có bao nhiêu tháng tiền dự phòng.|2. Bạn chưa bán thử món nào.|3. Quán gần đó vừa đóng cửa, vì sao?" +1
+Chữa lỗi số năm thì có câu này: đừng chiều theo tôi, nói ba điều tôi không muốn nghe.
+Hơi đau, nhưng rẻ hơn nhiều so với đóng cửa quán.
+@ field clear : man 24 walk happy c=blue ; bot 44 walk happy ; "Xe chở mình, nhưng mình cầm lái" 54 y12 s0.8
+Xe chở mình đi, nhưng mình là người cầm lái. Lâu lâu nhớ xuống đi bộ một đoạn.
+@ yellow : bot 24 up happy ; "Bài tập: tự viết 1 lá thư tay" 62 y20 s0.76
+Bài tập: hôm nay tự viết một tin nhắn dài, từ đầu tới cuối, không nhờ ai. Bạn sẽ thấy giọng của mình vẫn còn đó.
+Tập sau: kế hoạch ba mươi ngày cho người mới. Theo dõi AI cho mọi người nhé.

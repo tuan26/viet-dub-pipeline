@@ -1,0 +1,29 @@
+title: AI cho mọi người #91: 10 câu mẫu hỏi AI dùng được mỗi ngày
+about: Chép lại, thay vài chữ, dùng cho hầu hết việc nhà và việc văn phòng.
+series: AI cho mọi người | 91
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, câu lệnh AI tiếng Việt, mẫu câu hỏi AI
+short: 2-5 | 10 câu mẫu / chép lại ngay | 10 câu hỏi AI ai cũng nên lưu lại
+== Lấy giấy bút ra | happy
+@ yellow : bot 24 up happy ; "Lấy giấy bút ra nhé!" 62 y20 s0.9
+Tập này ngắn gọn, và rất đáng lưu lại. Mười câu mẫu, bạn chỉ cần thay vài chữ là dùng được. Lấy giấy bút ra nhé.
+== Năm câu để hiểu và viết | happy
+@ paper : bot 13 point ; steps "Câu 1 tới 5|Giải thích ... như tôi chưa biết gì|Tóm ... trong 3 câu, cho người bận|Viết ... cho [ai], giọng [thế nào]|Sửa chính tả, giữ giọng của tôi|Cho tôi 3 phiên bản khác nhau" 63
+Câu một: giải thích điều này như tôi chưa biết gì. Câu hai: tóm trong ba câu, cho người bận. Câu ba: viết cái này, cho ai, giọng thế nào.
+Câu bốn: sửa chính tả, giữ nguyên giọng của tôi. Câu năm: cho tôi ba phiên bản khác nhau.
+@ paper : bot 13 point ; card "Câu 6 tới 10|6. Hỏi tôi trước khi làm|7. Tôi đang quên điều gì?|8. Nêu 3 điểm tốt, 3 điểm dở|9. Không chắc thì nói không chắc|10. Mỗi lần 1 bước thôi" 63 c=blue
+Câu sáu: hỏi tôi những gì bạn cần biết, trước khi làm. Câu bảy: tôi đang quên điều gì? Câu tám: nêu ba điểm tốt, ba điểm dở.
+Câu chín: không chắc thì nói không chắc. Câu mười: chỉ tôi từng bước, mỗi lần một bước thôi.
+== Ghép lại với nhau | mystery
+@ screen : bot 13 happy point ; ask "Tôi định nuôi chó lần đầu, nhà chung cư. Hỏi tôi trước khi trả lời. Rồi nêu 3 điểm tốt, 3 điểm dở. Tôi đang quên điều gì?" ; reply "Trước hết: ai ở nhà ban ngày? Chung cư có cho nuôi không? Nhà có ai dị ứng không?" +1
+Hay hơn nữa là ghép lại. Đây là câu sáu, câu tám và câu bảy trong cùng một lời.
+Nó hỏi: chung cư có cho nuôi không? Bạn chợt nhận ra, mình chưa hỏi ban quản lý.
+@ paper : bot 13 think ; card "Cách lưu|Chụp màn hình 2 bảng này|Chép vào ghi chú điện thoại|Tick câu nào đã thử" 63
+Quay lại, chụp màn hình hai cái bảng vừa rồi. Để trong ghi chú, câu nào thử rồi thì đánh dấu.
+@ paper : bot 14 pointup sad ; card "Câu mẫu không thay được|Chuyện thật của bạn|Việc kiểm tra lại|Quyết định cuối cùng" 63 c=red
+Nhưng câu mẫu chỉ là cái khung. Chuyện thật của bạn mới làm câu trả lời có ích. Và kiểm tra lại thì vẫn là việc của bạn.
+@ yellow : bot 24 up happy ; "Bài tập: thử câu số 7" 62 y20 s0.9
+Bài tập: hôm nay dùng câu số bảy, tôi đang quên điều gì, cho một việc bạn sắp làm.
+Tập sau: cùng một việc, giao cho ba AI, xem sao. Theo dõi AI cho mọi người nhé.

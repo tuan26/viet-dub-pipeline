@@ -1,0 +1,30 @@
+title: AI cho mọi người #100: Tập 100: những điều đáng nhớ nhất sau 100 bài học AI
+about: Tổng kết cả hành trình trong vài phút và lời hẹn cho chặng tiếp theo.
+series: AI cho mọi người | 100
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, tổng kết khóa học AI, học AI miễn phí
+short: 3-5 | 100 bài học AI / gom lại 5 điều | 100 bài học AI, chỉ cần nhớ 5 điều này
+== Từ câu hỏi đầu tiên | calm
+@ room clear : elder 22 happy c=blue ; bot 44 happy ; "Tập 1: 'AI là gì vậy con?'" 60 y14 s0.8
+Bạn còn nhớ tập một không? Có một người ngồi trước điện thoại, và hỏi: AI là gì vậy con?
+Một trăm bài sau, người đó đang chỉ lại cho hàng xóm. Người đó, có thể là bạn.
+== Năm điều đáng nhớ | happy
+@ paper : bot 13 point ; steps "Nhớ 5 điều|Nói như nói với người|Kể hoàn cảnh, nói rõ muốn gì|Dò lại số, tên, ngày|Giữ kín điều riêng tư|Người quyết định là bạn" 63
+Một trăm bài, gom lại năm điều. Một, cứ nói với nó như nói với người. Hai, kể hoàn cảnh, nói rõ mình muốn gì. Ba, dò lại con số, tên người, ngày tháng.
+Bốn, giữ kín điều riêng tư. Năm, người quyết định luôn là bạn.
+Quên hết những thứ khác cũng được. Nhớ năm điều này là đủ dùng rất lâu.
+== Cái gì sẽ thay đổi? | mystery
+@ paper : bot 13 think ; table "Sẽ đổi,Không đổi|Tên ứng dụng / nút bấm,Hỏi cho rõ|Giá tiền / giới hạn lượt,Dò cho kỹ|AI làm được nhiều hơn,Thương người thật" 63
+Vài tháng nữa, tên ứng dụng, nút bấm, giá tiền sẽ đổi. Có bài trong loạt này sẽ cũ đi. Không sao cả.
+Vì cách hỏi cho rõ, dò cho kỹ, và thương người thật, thì không bao giờ cũ.
+@ village clear : man 14 happy c=blue ; woman 26 happy c=red ; granny 38 happy ; student 50 happy c=yellow ; farmer 62 happy ; bot 80 happy ; "Không cần giỏi công nghệ" 50 y12 s0.8
+Bạn không cần giỏi công nghệ. Bạn không cần giỏi tiếng Anh. Bạn chỉ cần tò mò, và không ngại hỏi. Điều đó thì bạn đã chứng minh suốt một trăm bài rồi.
+== Lời của Miu | happy
+@ yellow hearts : bot 50 up happy s1.2 ; "Cảm ơn bạn!" 50 y12 s1.1
+Miu chỉ là một con robot vẽ bằng nét bút, nhưng Miu rất vui vì có bạn đi cùng.
+@ blue : bot 20 point happy ; steps "Việc cuối cùng|Chọn bài có ích nhất|Gửi cho 1 người bạn thương|Chỉ họ làm bài tập đầu tiên" 63
+Bài tập cuối cùng: chọn một bài có ích nhất với bạn, gửi cho một người bạn thương, và ngồi cạnh khi họ làm bài tập đầu tiên.
+Hẹn gặp bạn ở chặng tiếp theo của AI cho mọi người. Tạm biệt nhé!
