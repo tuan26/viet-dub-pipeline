@@ -1,0 +1,31 @@
+title: AI cho mọi người #34: Dùng AI viết công thức Excel, không cần nhớ hàm
+about: Tả bằng lời, nhận công thức, dán vào ô. Kèm cách sửa khi báo lỗi.
+series: AI cho mọi người | 34
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, công thức Excel, AI Excel, hàm SUMIF
+short: 2-5 | Không nhớ hàm Excel? / Tả bằng lời | Không giỏi Excel vẫn viết được công thức
+== Sợ dấu bằng | calm
+@ office : woman 20 scared sit c=red ; 💻 42 y56 s1.2 ; "#VALUE! là cái gì?!" 62 y14 s1.0 c=red
+Bạn có biết AI viết được công thức Excel cho bạn không? Bạn không cần nhớ tên hàm. Bạn chỉ cần tả mình muốn tính cái gì.
+== Tả bảng, nói điều cần tính | happy
+@ paper : table "A: Ngày,B: Người bán,C: Doanh thu|01/6,Lan,500|01/6,Hùng,300|02/6,Lan,700" 34 y42 s1.0 ; card "Muốn biết|Tổng doanh thu của Lan" 80 y30 s0.8 ; bot 80 happy s0.7
+Đây là bảng bán hàng: cột A là ngày, cột B là người bán, cột C là doanh thu. Bạn muốn biết Lan bán được tổng cộng bao nhiêu.
+@ screen : bot 13 happy point ; ask "Excel: cột B là người bán, cột C là doanh thu, dữ liệu từ dòng 2 đến 100. Viết công thức cộng doanh thu của Lan, và giải thích." ; reply "=SUMIF(B2:B100;''Lan'';C2:C100)|Nghĩa là: tìm chữ Lan ở cột B, rồi cộng các số cùng dòng ở cột C." +1
+Bạn tả đúng như vậy: cột nào chứa gì, từ dòng mấy tới dòng mấy, muốn tính gì.
+Nó đưa công thức, và giải thích bằng tiếng Việt. Chép lại, dán vào một ô trống, bấm Enter.
+@ paper : bot 14 up happy ; count 0 1200 63 45 "nghìn đồng" ; "Doanh thu của Lan" 63 y22 s0.9
+Kết quả: năm trăm cộng bảy trăm, là một nghìn hai trăm. Đúng rồi!
+== Báo lỗi thì sao? | mystery
+@ screen : bot 13 think ; ask "Tôi dán vào thì Excel báo lỗi công thức." ; reply "Có thể máy bạn dùng dấu phẩy thay cho dấu chấm phẩy. Thử: =SUMIF(B2:B100,''Lan'',C2:C100)" +1
+Lỗi hay gặp nhất chỉ là một dấu. Có máy dùng dấu chấm phẩy, có máy dùng dấu phẩy để ngăn cách.
+Bạn cứ chép nguyên dòng báo lỗi đưa cho AI, nó sẽ sửa giúp.
+@ paper : bot 13 point ; table "Muốn,Nói với AI|Cộng có điều kiện,Tổng của Lan trong tháng 6|Tra cứu,Tìm giá theo mã hàng|Đánh dấu,Tô đỏ ô dưới 100" 63
+Cộng có điều kiện, tra cứu theo mã hàng, tô màu ô nào thấp: tất cả đều tả bằng lời được.
+== Luôn thử trước | tense
+@ paper : bot 14 pointup sad ; steps "Trước khi tin|Sao lưu tệp gốc|Tính tay thử 2, 3 dòng|Khớp rồi mới dùng cả bảng" 63 c=red
+Trước khi tin, hãy làm ba việc. Lưu một bản dự phòng. Tính tay thử hai ba dòng. Khớp rồi thì mới dùng cho cả bảng.
+@ yellow : bot 24 up happy ; "Bài tập: 1 công thức cho việc thật" 62 y20 s0.75
+Bài tập: chọn một phép tính bạn vẫn bấm máy tính mỗi tuần, tả cho AI, và lấy công thức về dùng.
+Tập sau: để AI đọc cả bảng số liệu và nói cho bạn biết có gì đáng chú ý. Theo dõi AI cho mọi người nhé.

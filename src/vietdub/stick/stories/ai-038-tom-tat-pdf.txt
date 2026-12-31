@@ -1,0 +1,32 @@
+title: AI cho mọi người #38: Dùng AI tóm tắt tài liệu PDF dài
+about: Bốn kiểu tóm tắt cho bốn nhu cầu, và cách biết AI có bỏ sót hay không.
+series: AI cho mọi người | 38
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, tóm tắt PDF, AI đọc PDF
+short: 3-6 | PDF 50 trang / đọc trong 5 phút | Đừng chỉ nói 'tóm tắt giúp tôi'
+== Tóm tắt mà vẫn vô dụng | calm
+@ office : man 20 angry sit c=green ; 📚 42 y56 s1.3 ; "Tóm tắt gì mà chung chung!" 62 y14 s0.8
+Bạn gửi tệp năm mươi trang, gõ: tóm tắt giúp tôi. Nhận về một đoạn văn đúng, mà chẳng dùng được vào việc gì.
+Vì bạn chưa nói: tóm tắt để làm gì.
+== Bốn kiểu tóm tắt | happy
+@ paper : bot 13 point ; table "Để làm gì?,Hãy nói|Biết có đáng đọc không,Tóm trong 3 câu|Đi họp,5 ý và 3 câu nên hỏi|Để làm theo,Danh sách việc cần làm|Để học,Ý chính kèm ví dụ" 63
+Muốn biết có đáng đọc không, nói: tóm trong ba câu. Sắp đi họp: năm ý chính, và ba câu tôi nên hỏi.
+Cần làm theo: liệt kê việc phải làm. Còn để học: ý chính kèm ví dụ.
+@ screen : bot 13 happy point ; ask "[Quy chế 50 trang] Tôi là nhân viên mới. Liệt kê những việc tôi phải làm trong tháng đầu, kèm số trang." ; reply "Nộp hồ sơ trong 5 ngày (trang 4).|Học an toàn lao động (trang 12).|Đăng ký chấm công (trang 31)." +1
+Ví dụ: tôi là nhân viên mới, liệt kê những việc tôi phải làm trong tháng đầu, kèm số trang.
+Năm mươi trang còn ba việc. Và nhờ số trang, bạn mở ra kiểm tra được ngay.
+== Nó có bỏ sót không? | mystery
+@ screen : bot 13 think ; ask "Bạn đã bỏ qua phần nào khi tóm tắt? Có ngoại lệ hay điều kiện nào quan trọng không?" ; reply "Tôi chưa nhắc phụ lục 2: nhân viên thử việc không được nghỉ phép năm." +1
+Tóm tắt nào cũng phải bỏ bớt. Nên hãy hỏi thẳng: bạn đã bỏ qua phần nào? Có ngoại lệ nào quan trọng không?
+Rất nhiều chuyện rắc rối nằm ở phụ lục, và ở những chữ: trừ trường hợp.
+== Khi tệp không đọc được | calm
+@ paper : bot 13 think ; card "PDF đọc kém vì|Là bản chụp, không phải chữ|Quá dài: chia theo chương|Có mật khẩu: hỏi người gửi" 63 c=orange
+Nếu nó nói lung tung, có thể tệp là bản chụp mờ. Thử dùng chuột bôi đen một câu trong tệp. Bôi không được, thì đó là ảnh.
+Khi đó, hãy xin bản gốc, hoặc gửi từng trang chụp rõ. Tệp quá dài thì chia theo chương.
+@ paper : bot 14 pointup sad ; card "Vẫn phải đọc bản gốc|Hợp đồng sắp ký|Quy định có phạt tiền|Hướng dẫn an toàn" 63 c=red
+Còn hợp đồng sắp ký, quy định có phạt tiền, hướng dẫn an toàn, thì tóm tắt chỉ để định hướng. Phần liên quan tới bạn, hãy đọc bản gốc.
+@ yellow : bot 24 up happy ; "Bài tập: tóm tắt để LÀM GÌ?" 62 y20 s0.8
+Bài tập: lấy một tệp PDF trong máy, và gửi câu hỏi có đủ hai phần: tôi là ai, và tôi cần tóm tắt để làm gì.
+Tập sau: dịch tài liệu nước ngoài. Theo dõi AI cho mọi người nhé.

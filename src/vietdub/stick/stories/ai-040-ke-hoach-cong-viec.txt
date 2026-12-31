@@ -1,0 +1,29 @@
+title: AI cho mọi người #40: Dùng AI lập kế hoạch công việc: từ rối thành từng bước
+about: Trút hết việc trong đầu ra, để AI xếp thứ tự, chia nhỏ và nhắc điểm dễ quên.
+series: AI cho mọi người | 40
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, lập kế hoạch với AI, quản lý công việc
+short: 3-4 | Việc ngập đầu? / Trút hết cho AI | Việc nhiều quá không biết bắt đầu từ đâu?
+== Mười hai việc trong đầu | calm
+@ office : woman 20 crazy sit c=red ; "Báo cáo!" 42 y16 s0.8 ; "Gọi khách!" 72 y12 s0.8 ; "Đón con!" 46 y42 s0.8 ; "Họp 2 giờ!" 76 y60 s0.8
+Báo cáo, gọi khách, đón con, họp hai giờ. Mười hai việc chạy vòng vòng trong đầu, và bạn ngồi đó, chưa làm việc nào.
+Đầu mình không phải cái kho. Hãy trút hết ra ngoài.
+== Trút ra, xếp lại | happy
+@ screen : bot 13 happy point ; ask "Đây là mọi việc trong đầu tôi: nộp báo cáo hôm nay, gọi 3 khách, sửa hợp đồng (thứ 6), đón con 4h30, dọn bàn, trả lời sếp. Tôi có từ 9h đến 4h. Xếp thứ tự giúp tôi, nói rõ vì sao." ; reply "9h: báo cáo (hạn hôm nay, cần tập trung)|11h: trả lời sếp, gọi khách|2h: sửa hợp đồng|Dọn bàn: để mai" +1
+Gõ hết ra, không cần thứ tự. Rồi nói bạn có từ mấy giờ tới mấy giờ, và nhờ nó xếp, kèm lý do.
+Việc gấp và cần tập trung lên đầu. Dọn bàn thì để mai. Đọc lý do, bạn thấy hợp thì theo, không hợp thì đổi.
+== Chia nhỏ một việc lớn | happy
+@ screen : bot 13 happy ; ask "Việc 'tổ chức tiệc tất niên cho 30 người' to quá. Chia thành việc nhỏ dưới 30 phút, có hạn. Tiệc vào 20 tháng 1." ; reply "5/1: chốt danh sách|7/1: gọi 3 quán hỏi giá|10/1: đặt cọc|18/1: xác nhận số người" +1
+Việc nào mình cứ né hoài, thường là vì nó to quá. Nhờ AI chia thành những việc dưới nửa tiếng, có hạn rõ ràng.
+Tổ chức tiệc thì ngại, chứ gọi ba quán hỏi giá thì làm được ngay.
+@ paper : bot 13 think ; card "Hỏi thêm 1 câu|Kế hoạch này dễ hỏng ở đâu?|Tôi đang quên việc gì?" 63 c=orange
+Có kế hoạch rồi, hỏi thêm: kế hoạch này dễ hỏng ở đâu, tôi đang quên việc gì? Nó hay nhắc những thứ như: có ai ăn chay không, trời mưa thì sao.
+== Kế hoạch của người thật | calm
+@ paper : bot 14 pointup sad ; card "AI hay xếp quá kín|Chừa 1 giờ trống mỗi ngày|Mỗi ngày 3 việc chính|Giờ nghỉ cũng là lịch" 63 c=red
+AI không biết mệt, nên nó xếp lịch kín mít. Hãy bắt nó chừa một giờ trống, và chỉ ba việc chính mỗi ngày. Giờ ăn, giờ nghỉ cũng phải nằm trong lịch.
+Nó cũng không tự nhắc bạn đâu, nếu bạn không đặt. Chép giờ quan trọng vào lịch điện thoại, và bật chuông báo.
+@ yellow : bot 24 up happy ; "Xong Phần 4!" 62 y18 s1.1 ; "Bài tập: trút hết việc ra 1 lần" 62 y38 s0.7 +1
+Vậy là xong phần văn phòng. Bạn đã có mười món đồ nghề dùng được mỗi ngày.
+Bài tập: tối nay, trút hết việc ngày mai ra, và nhờ xếp lại. Từ tập sau, chúng ta đi vào từng nghề, bắt đầu là thầy cô giáo. Theo dõi AI cho mọi người nhé.

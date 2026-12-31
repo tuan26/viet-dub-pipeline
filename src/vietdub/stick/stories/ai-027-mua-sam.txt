@@ -1,0 +1,30 @@
+title: AI cho mọi người #27: Dùng AI tìm hiểu sản phẩm trước khi mua
+about: So sánh, đọc đánh giá, nhận ra quảng cáo và tránh mua hớ.
+series: AI cho mọi người | 27
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI mua sắm, so sánh sản phẩm
+short: 3-5 | Sắp mua đồ? / Hỏi trước đã | Hỏi AI 3 câu này trước khi mua đồ
+== Mua về rồi để góc nhà | calm
+@ kitchen : woman 20 sad c=red ; 📦 42 y60 s1.2 ; "Dùng được đúng 2 lần" 62 y14 s0.9
+Máy làm sữa hạt, dùng đúng hai lần. Máy chạy bộ, giờ là chỗ phơi đồ. Nhà ai cũng có vài món như vậy.
+Năm phút hỏi trước khi mua có thể giữ lại cho bạn vài triệu.
+== Ba câu trước khi mua | happy
+@ screen : bot 13 happy point ; ask "Tôi định mua máy lọc không khí cho phòng ngủ 15 mét vuông, nhà có mèo, dưới 3 triệu. Tôi nên nhìn vào thông số nào? Khi nào thì KHÔNG nên mua?" ; reply "Nhìn: diện tích phù hợp, màng lọc HEPA, độ ồn, giá thay màng. Không nên mua nếu bạn thường mở cửa sổ." +1
+Đừng hỏi: máy nào tốt nhất. Hãy kể phòng rộng bao nhiêu, nhà có gì, ngân sách mấy đồng. Rồi hỏi: tôi nên nhìn vào thông số nào?
+Và câu ít ai hỏi: khi nào thì tôi không nên mua? Câu này hay cứu ví tiền của bạn nhất.
+@ paper : bot 14 point ; steps "3 câu trước khi mua|Với nhà tôi, cần nhìn gì?|Khi nào không nên mua?|Sau này tốn thêm tiền gì?" 63
+Câu thứ ba: sau này còn tốn thêm tiền gì? Màng lọc, mực in, pin thay. Có món mua thì rẻ, mà nuôi thì đắt.
+== Đọc đánh giá giúp mình | mystery
+@ screen : bot 13 think point ; ask "Đây là 20 lời đánh giá tôi chép về. Người ta hay chê gì nhất? Lời khen nào đáng ngờ?" ; reply "Chê nhiều nhất: tiếng ồn ban đêm. Đáng ngờ: 6 lời khen giống nhau từng chữ." +1
+Bạn chép vài chục lời đánh giá, dán vào, và hỏi: người ta hay chê gì nhất, lời khen nào đáng ngờ?
+Lời chê lặp lại nhiều lần thường là thật. Lời khen giống nhau từng chữ thì nên nghi ngờ.
+== Giới hạn của nó | tense
+@ paper : bot 14 sad pointup ; card "AI không biết chắc|Giá hôm nay|Hàng thật hay nhái|Bảo hành ở đâu" 64 c=red
+AI không biết chắc giá hôm nay, không cầm được món hàng, và không biết cửa hàng đó bán đồ thật hay nhái.
+Nó cũng có thể nhầm thông số giữa hai đời máy. Vì vậy, trước khi trả tiền, so lại với trang của hãng.
+@ shop : man 20 happy c=blue ; bot 40 happy ; card "Trước khi trả tiền|Ngủ một đêm rồi quyết|Hỏi chính sách đổi trả|Giữ hóa đơn" 74
+Và một mẹo không cần AI: ngủ một đêm rồi hãy quyết. Sáng mai vẫn muốn mua thì mua. Nhớ hỏi chính sách đổi trả, và giữ hóa đơn.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 'khi nào không nên mua?'" 60 y20 s0.7
+Bài tập: chọn món bạn đang để trong giỏ hàng, hỏi AI đúng một câu: khi nào thì tôi không nên mua món này?
+Tập sau: cũng là chuyện tiền, quản lý chi tiêu trong nhà. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,31 @@
+title: AI cho mọi người #47: AI dành cho nhân viên chăm sóc khách hàng
+about: Trả lời khách nóng giận, soạn câu mẫu có tình người, và giữ mình không kiệt sức.
+series: AI cho mọi người | 47
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI chăm sóc khách hàng, trả lời khách
+short: 3-5 | Khách nổi nóng? / Hít thở, rồi hỏi AI | Trả lời khách đang giận mà vẫn bình tĩnh
+== Tin nhắn toàn chữ in hoa | tense
+@ office : woman 20 cry sit c=blue ; "LÀM ĂN KIỂU GÌ VẬY???" 60 y16 s1.0 c=red ; 📱 42 y56 s1.0
+Làm ăn kiểu gì vậy? Tin nhắn viết toàn chữ in hoa, ba dấu hỏi. Bạn không làm gì sai, mà tay vẫn run.
+Trước khi gõ chữ nào, hãy hít một hơi. Rồi để AI giúp bạn giữ bình tĩnh.
+== Lọc cơn giận, tìm điều khách cần | happy
+@ screen : bot 13 happy point ; ask "Khách nhắn: 'LÀM ĂN KIỂU GÌ, 5 NGÀY CHƯA CÓ HÀNG, MAI SINH NHẬT CON TÔI!' Khách thật sự cần gì? Viết trả lời 3 câu." ; reply "Khách cần: quà kịp sinh nhật con ngày mai.|Gợi ý: 'Em xin lỗi chị. Em đang gọi bên giao hàng, 15 phút nữa em báo lại chị giờ giao...'" +1
+Hỏi nó: khách thật sự cần gì? Bỏ hết chữ in hoa đi, thì điều còn lại là: ngày mai sinh nhật con tôi.
+Khách không cần nghe quy trình. Khách cần biết món quà có tới kịp không. Trả lời đúng điều đó, cơn giận hạ xuống một nửa.
+@ paper : bot 14 point ; steps "Trả lời khách giận|Nhắc lại đúng chuyện của họ|Xin lỗi 1 lần, thật lòng|Nói việc sẽ làm, và mấy giờ" 63
+Công thức ba bước. Nhắc lại đúng chuyện của họ. Xin lỗi một lần, thật lòng. Và nói mình sẽ làm gì, mấy giờ xong.
+== Câu mẫu mà không giống mẫu | calm
+@ screen : bot 13 happy ; ask "Đây là 10 câu mẫu của tôi. Viết lại cho giống người nói, bớt 'quý khách', chừa chỗ [chuyện của khách]." ; reply "Dạ em hiểu, [chuyện của khách] thì bực thật. Để em kiểm tra ngay, 10 phút nữa em nhắn chị." +1
+Câu mẫu thì tiện, nhưng khách nhận ra ngay. Hãy nhờ AI viết lại cho giống người nói, và chừa một chỗ trống cho chuyện riêng của từng khách.
+Cái chỗ trống đó, chính là phần chăm sóc.
+@ paper : bot 14 pointup sad ; card "Dừng lại, nhờ cấp trên|Khách dọa kiện, đòi bồi thường|Chuyện sức khỏe, an toàn|Hứa điều ngoài quyền của bạn" 63 c=red
+Khi khách nói tới bồi thường, sức khỏe, an toàn, thì dừng lại và báo cấp trên. AI có thể viết ra một lời hứa rất hay, mà công ty bạn không làm được.
+== Còn bạn thì sao? | happy
+@ room dusk : woman 20 happy sit c=blue ; bot 40 happy ; card "Hết ca|Đứng dậy, uống nước|Kể với một người bạn|Tắt thông báo" 74
+Hết một ca nặng, nhớ chăm sóc chính mình. Đứng dậy, uống nước, kể với một người bạn. AI không biết mệt, còn bạn thì có.
+@ yellow : bot 24 up happy ; "Bài tập: tìm điều khách thật sự cần" 60 y20 s0.7
+Bài tập: lấy một tin nhắn khó chịu gần đây, xóa tên khách, và hỏi AI: người này thật sự cần gì?
+Tập sau dành cho người quản lý. Theo dõi AI cho mọi người nhé.

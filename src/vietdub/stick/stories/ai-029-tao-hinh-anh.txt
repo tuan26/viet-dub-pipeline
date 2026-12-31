@@ -1,0 +1,31 @@
+title: AI cho mọi người #29: Dùng AI tạo hình ảnh chỉ bằng lời mô tả
+about: Làm thiệp, tranh cho con, hình minh họa: cách mô tả, cách sửa, và ranh giới không nên vượt.
+series: AI cho mọi người | 29
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, AI tạo ảnh, vẽ tranh bằng AI
+short: 3-5 | Không biết vẽ? / Cứ tả bằng lời | Tả bằng tiếng Việt, AI vẽ ra hình
+== Vẽ con gà ra con vịt | calm
+@ room : woman 20 think c=pink ; 🎨 42 y54 s1.1 ; "Vẽ con gà ra con vịt" 62 y14 s0.9
+Bạn muốn làm tấm thiệp sinh nhật cho con, mà vẽ con gà thì ra con vịt.
+Không sao. Bạn không cần biết vẽ. Bạn chỉ cần biết tả.
+== Tả bốn thứ | happy
+@ paper : bot 14 point ; steps "Tả 4 thứ|Có ai, có gì|Đang làm gì, ở đâu|Màu sắc, kiểu tranh|Để dùng vào việc gì" 63
+Tả bốn thứ. Có ai, có gì. Đang làm gì, ở đâu. Màu sắc và kiểu tranh. Và để dùng vào việc gì.
+@ screen : bot 13 happy point ; ask "Vẽ thiệp sinh nhật: một chú mèo cam đội nón, ôm bánh kem, đứng giữa vườn hoa. Kiểu tranh màu nước, màu ấm. Chừa chỗ trống phía trên để ghi chữ." ; reply "Hình của bạn đây! Bạn muốn sửa gì không?"
+Một chú mèo cam đội nón, ôm bánh kem, đứng giữa vườn hoa. Kiểu tranh màu nước, màu ấm. Chừa chỗ trống phía trên để ghi chữ.
+@ field clear hearts : 🐱 50 y60 s1.5 ; 🎂 64 y64 s1.2 ; 🌼 28 y80 s0.9 ; 🌷 36 y82 s0.9 ; 🌼 76 y82 s0.9 ; "Chúc mừng sinh nhật!" 50 y14 s1.0
+Vài chục giây sau, bạn có một tấm hình như thế này để làm thiệp. Chữ thì nên tự ghi thêm, vì AI viết chữ tiếng Việt trong hình hay bị sai dấu.
+== Sửa từng chút | calm
+@ paper : bot 13 think ; card "Sửa bằng lời|Đổi nền thành buổi tối|Bỏ cái nón đi|Mèo cười tươi hơn|Giữ nguyên phần còn lại" 63
+Chưa ưng thì sửa từng chút: đổi nền thành buổi tối, bỏ cái nón, cho mèo cười tươi hơn. Mỗi lần sửa một thứ, và nói thêm: giữ nguyên phần còn lại.
+Nhìn kỹ bàn tay, số ngón, và chữ trong hình. Đó là những chỗ nó hay vẽ sai. Bản miễn phí thường chỉ cho vài hình mỗi ngày.
+== Ranh giới | tense
+@ paper : bot 14 sad pointup ; card "Không làm|Ghép mặt người khác|Hình giả sự kiện, tin tức|Hình giả sản phẩm để bán" 64 c=red
+Có những thứ không nên làm. Đừng ghép mặt người khác khi họ chưa đồng ý. Đừng làm hình giả tin tức. Và đừng dùng hình AI đẹp long lanh để bán một món hàng trông khác hẳn.
+Luật Trí tuệ nhân tạo ở Việt Nam đã có hiệu lực. Hình và giọng nói AI mô phỏng người thật, sự kiện thật, thì phải gắn nhãn cho người xem biết.
+@ yellow : bot 24 up happy ; "Bài tập: 1 tấm thiệp cho người thân" 62 y20 s0.75
+Bài tập: làm một tấm thiệp cho người bạn thương, và tự tay ghi lời chúc lên đó.
+Tập sau rất quan trọng: nhận ra kẻ lừa đảo dùng AI. Mời cả ba mẹ bạn cùng xem nhé.

@@ -100,7 +100,7 @@ def _item(text: str, where: str) -> dict:
         raise VietdubError(f"{where}: không hiểu “{head}”.")
     for t in tokens[1:]:
         if t.startswith('"'):
-            d["text"] = t.strip('"')
+            d["text"] = t.strip('"').replace("''", '"')  # two apostrophes stand for a quotation mark
         elif m := re.fullmatch(r"(\w+)=(.*)", t):
             k, v = m[1], m[2].strip('"')
             known = {"c": figure.COLORS, "hat": figure.HATS, "hold": None, "say": None}
@@ -349,7 +349,7 @@ class Scene:
 
     def _message(self, pen, i, t, size, mine):
         rows, k = i["rows"], self.tight
-        px, line, letters = int(54 * k), 64 * k, (t - i["at"] - 0.15) * (30 if mine else 48)
+        px, line, letters = int(54 * k), 64 * k, (t - i["at"] - 0.15) * max(len(i["text"]) / 3, 30 if mine else 48)
         wide = max(self.fig.words(r or " ", px, "ink", "").shape[1] for r in rows) + 56
         high = len(rows) * line + 34 * k
         x0 = 1840 - wide if mine else 676
@@ -380,7 +380,7 @@ class Scene:
         wide = max([title.shape[1] + 70 * s] + [m.shape[1] + 150 * s for m in ims])
         high = 112 * s + len(rows) * line + 24 * s
         x = i["x"] * 19.2 if i.get("nums") else 1180
-        x, y = max(wide / 2 + 50, min(1870 - wide / 2, x)), i.get("y", 46) * 10.8
+        x, y = max(wide / 2 + 50, min(1830 - wide / 2, x)), i.get("y", 46) * 10.8
         q, top = min(1, size), y - high / 2
         pen.shape(self._box(x, y, wide / 2 * q, high / 2 * q, 34), "white", "ink", 8)
         if size < 0.95:
@@ -408,11 +408,14 @@ class Scene:
     def _table(self, pen, i, t, size, n):
         rows, s = [r.split(",") for r in i["text"].split("|")], i.get("s", 1.2)
         px, line, cols = int(48 * s), 84 * s, max(len(r) for r in rows)
+        across = sum(max(self.fig.words(r[c].strip() or " ", 48, "ink", "").shape[1] for r in rows if c < len(r)) + 56 for c in range(cols))
+        s = min(s, 1240 / across)
+        px, line = int(48 * s), 84 * s
         ims = [[self.fig.words(c.strip() or " ", px, "white" if j == 0 else "ink", "") for c in r] for j, r in enumerate(rows)]
         wides = [max(r[c].shape[1] for r in ims if c < len(r)) + 56 * s for c in range(cols)]
         wide, high = sum(wides), line * len(rows)
         x = i["x"] * 19.2 if i.get("nums") else 1180
-        left, top = max(50, min(1870 - wide, x - wide / 2)), i.get("y", 46) * 10.8 - high / 2
+        left, top = max(50, min(1830 - wide, x - wide / 2)), i.get("y", 46) * 10.8 - high / 2
         for j, r in enumerate(ims):
             if t - i["at"] < j * 0.18:
                 break

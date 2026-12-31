@@ -25,7 +25,7 @@ Bạn còn có thể nói: trích nguyên văn câu trong tài liệu. Rồi dù
 Có bốn câu dùng cho hầu hết tài liệu. Có việc nào giao cho tôi. Có thời hạn nào không. Điểm nào còn mơ hồ. Và tôi nên hỏi lại điều gì trong cuộc họp.
 @ paper : bot 16 pointup sad ; card "Khi nào nó đọc kém?|Bản chụp mờ|Bảng nhiều cột|Tệp quá dài" 64 c=orange
 Có lúc nó đọc kém. Tệp là ảnh chụp mờ, bảng có quá nhiều cột, hay tài liệu quá dài. Khi đó, hãy tách ra từng phần rồi gửi.
-@ office : man 18 stop c=grey ; card "Trước khi gửi, tự hỏi|Tệp này có mật không?|Công ty cho phép chưa?|Xóa tên khách được không?" 64 c=red
+@ office : man 18 shrug c=grey ; card "Trước khi gửi, tự hỏi|Tệp này có mật không?|Công ty cho phép chưa?|Xóa tên khách được không?" 64 c=red
 Và trước khi bấm gửi, tự hỏi một câu: nếu tệp này lọt ra ngoài, có ai bị hại không? Có thì đừng gửi, hoặc hỏi công ty trước.
 Nhiều nơi có công cụ AI riêng cho nhân viên. Nếu có, hãy dùng cái đó.
 @ yellow : bot 24 up happy ; "Bài tập: hỏi kèm số trang" 62 y20 s0.8

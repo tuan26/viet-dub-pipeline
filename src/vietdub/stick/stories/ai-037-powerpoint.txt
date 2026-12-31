@@ -1,0 +1,30 @@
+title: AI cho mọi người #37: Dùng AI làm bài PowerPoint: từ dàn ý tới trang chiếu
+about: Lập dàn ý, viết ít chữ, luyện nói trước. Không cần giỏi thiết kế.
+series: AI cho mọi người | 37
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI PowerPoint, làm slide bằng AI
+short: 3-5 | Làm slide / đừng bắt đầu từ màu | Làm PowerPoint với AI: đúng thứ tự mới nhanh
+== Hai tiếng chọn màu nền | calm
+@ office night : man 20 sleepy sit c=blue ; 💻 42 y56 s1.2 ; "Nền xanh hay nền tím?" 62 y14 s0.9
+Mười một giờ đêm. Bạn đã chọn màu nền được hai tiếng, mà trang chiếu vẫn chưa có chữ nào.
+Làm bài chiếu, phải bắt đầu từ ý, chứ không phải từ màu.
+== Dàn ý trước | happy
+@ screen : bot 13 happy point ; ask "Tôi trình bày 5 phút cho 10 đồng nghiệp về cách giảm giấy in. Lập dàn ý 6 trang chiếu. Mỗi trang 1 ý chính, tối đa 15 chữ." ; reply "1. Mỗi tháng ta in bao nhiêu?|2. Vì sao in nhiều thế?|3. Ba việc làm được ngay|4. Ai làm gì|5. Kết quả mong đợi|6. Câu hỏi" +1
+Bạn nói: tôi trình bày năm phút, cho mười đồng nghiệp, về cách giảm giấy in. Lập dàn ý sáu trang. Mỗi trang một ý, tối đa mười lăm chữ.
+Sáu trang, sáu ý. Khung đã đứng vững, giờ thêm hình và số liệu của chính công ty bạn.
+@ paper : bot 14 point ; steps "Đưa lên trang chiếu|Mở mẫu có sẵn trong PowerPoint|Dán tiêu đề từng trang|Thêm 1 hình hoặc 1 con số" 63
+Mở một mẫu có sẵn, dán tiêu đề từng trang, thêm một hình hoặc một con số lớn. Một số công cụ còn tạo luôn tệp trình chiếu, nhưng bạn vẫn phải sửa lại cho giống mình.
+== Phần nói mới là chính | happy
+@ screen : bot 13 happy ; ask "Viết lời nói cho trang 3, khoảng 40 giây, như đang trò chuyện. Sau đó đóng vai đồng nghiệp khó tính, hỏi tôi 3 câu." ; reply "Ba câu hỏi:|1. In hai mặt có hỏng máy không?|2. Khách đòi bản giấy thì sao?|3. Ai theo dõi?" +1
+Người nghe tới để nghe bạn, không phải để đọc chữ. Nhờ nó viết lời nói cho từng trang, như đang trò chuyện.
+Rồi nhờ nó đóng vai đồng nghiệp khó tính, hỏi bạn ba câu. Tập trước, ra ngoài đỡ run.
+== Lỗi hay gặp | tense
+@ paper : bot 13 sad ; card "Tránh|Trang chiếu dày đặc chữ|Con số không có nguồn|Hình AI trông giả giả" 63 c=red
+Có ba lỗi hay gặp. Trang dày đặc chữ. Con số không biết lấy từ đâu ra. Và hình AI trông giả, làm người nghe mất tin. Một tấm ảnh thật, chụp bằng điện thoại, thường hay hơn.
+@ hall : man 24 point happy c=blue ; man 58 happy c=green ; woman 70 happy c=red ; kid 82 happy ; "Nói cho người nghe, không đọc" 50 y12 s0.8
+Quy tắc cuối cùng: nếu cúp điện, bạn vẫn nói được bài này không? Nói được, là bạn đã sẵn sàng.
+@ yellow : bot 24 up happy ; "Bài tập: dàn ý 3 trang chiếu" 62 y20 s0.8
+Bài tập: lập dàn ý ba trang, về một điều bạn rất thích. Nói thử cho người nhà nghe.
+Tập sau: tóm tắt tài liệu PDF dài. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #28: Dùng AI quản lý chi tiêu gia đình đơn giản
+about: Ghi chép 1 tuần, để AI phân nhóm, tìm chỗ rò rỉ và lập kế hoạch tiết kiệm.
+series: AI cho mọi người | 28
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI quản lý chi tiêu, tiết kiệm tiền
+short: 3-6 | Tiền đi đâu hết? / AI chỉ ra ngay | Cuối tháng hết tiền mà không biết vì sao?
+== Tiền đi đâu hết rồi? | calm
+@ room : woman 20 think c=red ; 👛 42 y56 s1.1 ; "Mới ngày 20 mà..." 62 y14 s1.0
+Mới ngày hai mươi mà ví đã mỏng. Bạn nhớ là đâu có mua gì lớn. Vậy tiền đi đâu?
+Thường là đi vào những khoản nhỏ mà mình không nhớ. Ghi lại một tuần là thấy.
+== Ghi như nhắn tin | happy
+@ screen : bot 13 happy point ; ask "Hôm nay: cà phê 30, chợ 180, xăng 70, trà sữa 45, thuốc 60 (nghìn đồng). Xếp vào bảng theo nhóm và cộng lại." ; reply "Ăn uống nhà: 180|Đồ uống ngoài: 75|Đi lại: 70. Sức khỏe: 60|Tổng: 385 nghìn" +1
+Mỗi tối, bạn nhắn cho AI như nhắn cho người nhà: cà phê ba mươi, chợ một trăm tám, xăng bảy mươi. Nhờ nó xếp vào nhóm, và cộng lại.
+Không cần cài phần mềm, không cần biết kế toán. Mỗi tối một phút.
+@ paper : bot 13 point ; table "Nhóm,Một tuần|Chợ,1.250.000|Đồ uống ngoài,420.000|Giao đồ ăn,510.000|Xăng,200.000" 62
+Hết tuần, bạn hỏi: khoản nào tôi có thể bớt mà đời sống không đổi mấy?
+Nhìn bảng là thấy: đồ uống ngoài và giao đồ ăn cộng lại hơn chín trăm nghìn.
+== Bớt mà không khổ | calm
+@ screen : bot 13 happy ; ask "Tôi muốn để dành 1 triệu mỗi tháng, nhưng không muốn bỏ cà phê sáng. Gợi ý cách làm nhẹ nhàng." ; reply "Giữ cà phê sáng. Giảm giao đồ ăn từ 4 lần còn 2 lần mỗi tuần, và chuyển tiền để dành ngay ngày nhận lương." +1
+Nói rõ thứ bạn muốn giữ. Tôi muốn để dành một triệu, nhưng không bỏ cà phê sáng.
+Kế hoạch mà bạn chịu nổi thì mới kéo dài. Và mẹo lâu đời nhất vẫn đúng: có lương thì cất trước, tiêu sau.
+== Hai điều phải nhớ | tense
+@ paper : bot 14 sad pointup ; card "Cẩn thận|Cộng lại bằng máy tính|Đừng gửi sao kê có số tài khoản|Đầu tư, vay nợ: đừng nghe theo AI" 63 c=red
+AI đôi khi cộng sai, nên tổng số thì bấm lại máy tính. Đừng gửi ảnh sao kê còn nguyên tên và số tài khoản.
+Và chuyện vay nợ, đầu tư, đừng làm theo lời AI. Ai hứa lãi cao mà không rủi ro, dù là người hay máy, đều nên tránh xa.
+@ yellow : bot 24 up happy ; "Bài tập: ghi 7 ngày" 62 y20 s1.0
+Bài tập: từ hôm nay, mỗi tối nhắn một dòng chi tiêu vào cùng một cuộc trò chuyện. Bảy ngày sau, hỏi nó: tiền của tôi đi đâu?
+Tập sau thì vui hơn: tạo hình ảnh bằng lời nói. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,29 @@
+title: AI cho mọi người #36: Dùng AI tổng hợp báo cáo từ nhiều nguồn
+about: Gom ghi chú, email, số liệu của nhiều người thành một báo cáo gọn cho sếp.
+series: AI cho mọi người | 36
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI viết báo cáo, báo cáo tuần
+short: 2-4 | Báo cáo tuần / xong trong 15 phút | Hết sợ chiều thứ Sáu nộp báo cáo
+== Chiều thứ Sáu | calm
+@ office dusk : woman 20 sad sit c=red ; 📁 40 y58 s0.9 ; 📧 50 y46 s0.9 ; 📊 60 y58 s0.9 ; "Gom 5 người, 5 kiểu viết" 58 y14 s0.8
+Chiều thứ Sáu, năm đồng nghiệp gửi năm kiểu: người thì tin nhắn, người thì bảng, người thì một câu: vẫn ổn chị ơi. Và bạn phải gộp lại thành một báo cáo.
+== Gom, xếp, hỏi | happy
+@ screen : bot 13 happy point ; ask "Dưới đây là ghi chú của 5 người. Gộp thành báo cáo tuần: 1. Việc đã xong. 2. Đang vướng gì. 3. Tuần tới làm gì. Mỗi ý ghi tên người. Thiếu thông tin thì ghi THIẾU." ; reply "1. Đã xong: giao 40 đơn (Hùng)...|2. Vướng: chờ duyệt giá (Lan)...|3. Tuần tới: THIẾU phần của Tâm" +1
+Dán hết vào, và cho nó một cái khung: việc đã xong, đang vướng gì, tuần tới làm gì. Mỗi ý ghi tên người.
+Câu cuối rất hay: thiếu thông tin thì ghi chữ thiếu. Nhờ vậy, nó không tự bịa cho đầy, và bạn biết phải hỏi lại ai.
+@ paper : bot 14 point ; steps "Quy trình 15 phút|5 phút: gom ghi chú|2 phút: AI xếp vào khung|8 phút: bạn dò và sửa" 63
+Năm phút gom, hai phút xếp, tám phút dò và sửa. Phần dò lâu hơn phần viết, và phải như vậy.
+== Sếp chỉ đọc ba dòng đầu | happy
+@ screen : bot 13 happy ; ask "Viết phần mở đầu 3 dòng cho người chỉ có 20 giây để đọc." ; reply "Tuần này giao đủ 40 đơn.|Đang chờ duyệt giá mới, cần quyết trước thứ 3.|Tuần tới thiếu 1 người trực." +1
+Người bận chỉ đọc mấy dòng đầu. Nhờ nó viết phần mở đầu ba dòng, cho người chỉ có hai mươi giây.
+Chuyện cần sếp quyết định thì để ngay lên đầu, đừng giấu ở trang ba.
+@ blue : woman 18 happy c=red ; bot 36 happy ; card "Trước và sau|Trước: 2 tiếng chép dán|Sau: 15 phút, có khung sẵn" 74
+Lưu lại câu dặn này, tuần sau dán vào là xong. Mọi người cũng có thể ghi chú theo ba mục đó ngay từ đầu.
+== Trách nhiệm vẫn là của bạn | tense
+@ paper : bot 14 pointup sad ; card "Trước khi nộp|Con số khớp bản gốc?|Có gán nhầm việc cho ai?|Tin xấu có bị làm nhẹ đi?" 63 c=red
+Trước khi nộp, dò ba điều. Con số có khớp bản gốc. Có gán nhầm việc của người này cho người kia. Và tin xấu có bị viết nhẹ đi không, vì AI hay thích nói cho êm tai.
+@ yellow : bot 24 up happy ; "Bài tập: báo cáo việc nhà" 62 y20 s0.9
+Bài tập: nếu chưa có báo cáo ở chỗ làm, hãy thử với việc nhà. Tuần này đã làm gì, vướng gì, tuần tới làm gì.
+Tập sau: từ báo cáo thành bài PowerPoint. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #35: Dùng AI phân tích bảng Excel: tìm điều đáng chú ý
+about: Gửi bảng, hỏi đúng câu, đọc ra câu chuyện sau những con số.
+series: AI cho mọi người | 35
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, phân tích dữ liệu, AI Excel
+short: 2-4 | Nhìn bảng số / mà hoa mắt? | Gửi bảng Excel cho AI và hỏi 3 câu này
+== Năm trăm dòng số | calm
+@ office : man 20 sick sit c=blue ; 📊 42 y52 s1.3 ; "500 dòng, nhìn vào đâu?" 62 y14 s0.8
+Bảng bán hàng năm trăm dòng. Sếp hỏi: tháng này có gì đáng chú ý không? Bạn nhìn, và thấy toàn là số.
+== Gửi bảng, hỏi ba câu | happy
+@ paper : bot 14 point ; steps "3 câu hỏi cho bảng số|Có gì bất thường?|Cái gì tăng, cái gì giảm?|Tôi nên xem kỹ dòng nào?" 63
+Trước tiên, xóa cột tên và số điện thoại khách. Rồi gửi tệp lên, và hỏi ba câu. Có gì bất thường? Cái gì tăng, cái gì giảm? Tôi nên xem kỹ dòng nào?
+@ screen : bot 13 happy point ; ask "[Tệp bán hàng] Tôi là chủ quán cà phê. Có gì bất thường trong tháng này? Nói rõ dòng nào." ; reply "Thứ 3 bán thấp hơn hẳn các ngày khác.|Trà đào giảm từ giữa tháng (dòng 210 trở đi).|Dòng 87 có giá 0 đồng, có thể nhập sai." +1
+Nhớ nói bạn là ai, và bắt nó chỉ rõ dòng nào.
+Ba dòng thôi, mà bạn biết ngay phải làm gì: xem lại ngày thứ Ba, hỏi vì sao trà đào giảm, và sửa dòng tám mươi bảy.
+== Từ số thành hình | happy
+@ screen : bot 13 happy ; ask "Loại biểu đồ nào hợp để cho sếp thấy thứ 3 bán thấp? Chỉ tôi cách vẽ trong Excel." ; reply "Dùng biểu đồ cột, 7 cột cho 7 ngày.|1. Bôi đen 2 cột Ngày và Doanh thu|2. Chọn Chèn, rồi Biểu đồ cột" +1
+Muốn người khác hiểu nhanh, thì vẽ hình. Hỏi nó: loại biểu đồ nào hợp, và chỉ tôi cách vẽ trong Excel.
+Tự tay bấm vài lần là bạn quen.
+== Coi chừng kết luận vội | tense
+@ paper : bot 14 pointup sad ; card "AI thấy số, không thấy đời|Thứ 3 bán thấp vì cúp điện?|Trà đào giảm vì hết hàng?|Chỉ bạn mới biết" 63 c=orange
+AI thấy con số, nhưng không thấy chuyện ngoài đời. Thứ Ba bán thấp, có khi vì hôm đó cúp điện. Trà đào giảm, có khi vì hết đào.
+Nó đưa câu hỏi, còn câu trả lời nằm ở bạn.
+@ paper : bot 13 think ; card "Dò lại|Tổng của AI = tổng trong Excel?|Số dòng nó đọc có đủ không?|Công ty có cho gửi tệp này?" 63 c=red
+Luôn dò lại hai thứ: tổng nó tính có khớp tổng trong Excel không, và nó có đọc đủ số dòng không. Tệp quá dài, nó có thể chỉ đọc một phần.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 'có gì bất thường?'" 62 y20 s0.75
+Bài tập: lấy một bảng nhỏ, ví dụ tiền điện nhà bạn sáu tháng, và hỏi: có gì bất thường?
+Tập sau: gom nhiều nguồn thành một bản báo cáo. Theo dõi AI cho mọi người nhé.

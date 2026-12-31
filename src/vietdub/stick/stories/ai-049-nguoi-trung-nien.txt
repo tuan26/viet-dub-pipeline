@@ -1,0 +1,32 @@
+title: AI cho mọi người #49: AI dành cho người trung niên: bắt đầu nhẹ nhàng, không sợ sai
+about: Dành cho cô chú 50, 60, 70 tuổi: năm việc dễ làm, chữ to, nói chậm.
+series: AI cho mọi người | 49
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho người lớn tuổi, AI cho ba mẹ
+short: 3-5 | Cô chú ơi! / Chưa muộn đâu | Ba mẹ 60 tuổi học AI: bắt đầu từ đâu?
+== Tôi già rồi, học không vô | calm
+@ room clear : oldman 20 sad c=brown ; granny 38 think ; "Già rồi, học chi nữa!" 60 y14 s0.9
+Già rồi, học chi nữa. Mắt kém, tay run, bấm nhầm cái là hư máy. Mình nghe câu này nhiều lắm.
+Thưa cô chú, bấm nhầm không hư máy được đâu. Và cô chú có một lợi thế lớn: cô chú biết mình muốn hỏi cái gì.
+== Năm việc để bắt đầu | happy
+@ paper : bot 14 point ; steps "Thử 5 việc này|Hỏi cách nấu món xưa|Nhờ kể chuyện cho cháu|Hỏi nghĩa chữ khó|Tìm tên bài hát cũ|Viết lời chúc cho con" 63
+Năm việc nhẹ nhàng. Hỏi cách nấu một món xưa. Nhờ kể chuyện cho cháu ngủ. Hỏi nghĩa một chữ khó trên tivi. Tìm tên bài hát cũ. Viết lời chúc cho con.
+@ screen : bot 13 happy point ; ask "Tôi 65 tuổi. Nói chậm, câu ngắn, mỗi lần 1 bước thôi: chỉ tôi cách làm chữ trên điện thoại to lên." ; reply "Dạ, bước 1: cô mở mục Cài đặt, có hình bánh răng. Mở được rồi thì cô nhắn 'xong' để con chỉ tiếp." +1
+Câu dặn quan trọng nhất là: mỗi lần một bước thôi.
+Làm xong bước một, cô chú nhắn chữ xong, nó mới chỉ bước hai. Không ai hối, không ai nhăn mặt.
+== Làm chữ to, nói thay gõ | calm
+@ paper : bot 13 happy ; card "Cho dễ dùng|Tăng cỡ chữ trong Cài đặt|Bấm micro để nói thay gõ|Để ứng dụng ngay màn hình chính" 63
+Ba việc nhờ con cháu làm giúp một lần. Tăng cỡ chữ. Chỉ chỗ bấm cái micro để nói thay cho gõ. Và để ứng dụng ngay ngoài màn hình chính.
+== Chuyện sức khỏe | tense
+@ hospital : doctor 22 happy point ; granny 46 happy ; card "Trước khi đi khám|Nhờ AI ghi lại triệu chứng|Soạn 3 câu hỏi bác sĩ|Không tự đổi thuốc" 78 s0.9
+Về sức khỏe, hãy dùng nó để chuẩn bị đi khám: ghi lại đau mấy ngày, đau lúc nào, và ba câu muốn hỏi bác sĩ.
+Đừng tự đổi thuốc, bỏ thuốc theo lời AI. Thuốc cô chú đang uống, chỉ bác sĩ mới biết hết.
+@ paper : bot 14 pointup sad ; card "Bốn chữ KHÔNG|Không chuyển tiền khi bị hối|Không đọc mã OTP cho ai|Không bấm link lạ|Không cài ứng dụng người lạ chỉ" 63 c=red
+Và bốn chữ không, xin cô chú nhớ kỹ. Không chuyển tiền khi bị hối. Không đọc mã OTP cho ai. Không bấm link lạ. Không cài ứng dụng do người lạ chỉ.
+Công an, ngân hàng không bao giờ bắt mình chuyển tiền qua điện thoại. Nghi thì cúp máy, gọi cho con.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 1 món ăn thời xưa" 62 y20 s0.8
+Bài tập: hỏi về một món ăn thời cô chú còn nhỏ. Nếu nó nói sai, xin cô chú cứ mắng nó. Cô chú rành hơn nó nhiều.
+Tập sau: làm sao để dùng AI thành thói quen mỗi ngày. Theo dõi AI cho mọi người nhé.

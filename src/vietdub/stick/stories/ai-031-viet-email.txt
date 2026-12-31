@@ -1,0 +1,27 @@
+title: AI cho mọi người #31: Dùng AI viết email công việc chuyên nghiệp
+about: Xin dời hẹn, nhắc việc, từ chối khéo: viết email đúng ý trong 2 phút.
+series: AI cho mọi người | 31
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI viết email, email công việc
+short: 2-4 | Viết email / chỉ 2 phút | Viết email công việc bằng AI: mẫu dùng ngay
+== Nửa tiếng cho năm dòng | calm
+@ office : woman 20 think sit c=red ; 💻 42 y56 s1.2 ; "Viết sao cho khỏi mất lòng?" 62 y14 s0.8
+Khách đòi giảm giá, mà bạn không giảm được. Viết thẳng thì mất lòng, viết vòng vo thì khách không hiểu. Nửa tiếng trôi qua, mới được: em chào anh.
+== Nói ý, nhận email | happy
+@ screen : bot 13 happy point ; ask "Viết email từ chối giảm giá cho khách lâu năm. Lý do: giá nguyên liệu tăng. Đề nghị thay bằng giao hàng miễn phí. Lịch sự, dưới 100 chữ." ; reply "Em chào anh Minh,|Cảm ơn anh đã gắn bó nhiều năm. Do nguyên liệu tăng, bên em xin giữ giá hiện tại, và xin tặng anh miễn phí giao hàng..." +1
+Bạn chỉ cần nói ý: từ chối giảm giá, vì nguyên liệu tăng, đề nghị thay bằng giao hàng miễn phí. Lịch sự, dưới một trăm chữ.
+Có ngay một email vừa mềm, vừa rõ. Từ chối, mà khách vẫn thấy mình được quý.
+@ paper : bot 14 point ; steps "Email gọn gồm 4 phần|Tiêu đề nói rõ việc|Một câu vào thẳng ý|Người nhận cần làm gì|Hạn chót là khi nào" 63
+Email tốt có bốn phần. Tiêu đề nói rõ việc. Một câu vào thẳng ý. Người nhận cần làm gì. Và hạn chót là khi nào.
+== Ba tình huống khó | happy
+@ paper : bot 13 happy ; table "Tình huống,Dặn thêm AI|Nhắc việc lần 2,Nhẹ nhàng / không trách|Xin lỗi khách,Nhận lỗi rồi nói cách sửa|Trả lời email giận dữ,Bình tĩnh / không cãi" 63
+Nhắc việc lần hai thì dặn: nhẹ nhàng, không trách. Xin lỗi khách thì dặn: nhận lỗi, rồi nói cách sửa.
+Còn khi nhận một email làm bạn nóng mặt, đừng trả lời ngay. Dán nội dung vào, và nhờ viết một câu trả lời bình tĩnh.
+@ paper : bot 14 pointup sad ; card "Trước khi bấm Gửi|Tên người nhận|Ngày, giờ, số tiền|Xóa câu thừa của AI|Đã đính kèm tệp chưa?" 63 c=red
+Trước khi bấm gửi, dò bốn thứ: tên người nhận, ngày giờ và số tiền, câu thừa kiểu dưới đây là email của bạn, và tệp đính kèm.
+AI không biết bạn đã hứa gì với khách. Nếu nó thêm một lời hứa mới, hãy xóa đi.
+@ yellow : bot 24 up happy ; "Bài tập: 1 email bạn đang né" 62 y20 s0.8
+Bài tập: viết cái email mà bạn đang né mấy hôm nay. Hai phút thôi.
+Tập sau: soạn văn bản Word gọn gàng cùng AI. Theo dõi AI cho mọi người nhé.

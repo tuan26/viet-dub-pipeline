@@ -1,0 +1,29 @@
+title: AI cho mọi người #44: AI dành cho nhân viên bán hàng: hiểu khách, tập nói, nhắn tin
+about: Luyện trả lời khách khó, viết tin chăm khách và chuẩn bị trước cuộc hẹn.
+series: AI cho mọi người | 44
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI bán hàng, kỹ năng bán hàng
+short: 3-5 | Khách chê đắt? / Tập trước với AI | Khách nói 'để anh suy nghĩ', trả lời sao?
+== Để anh suy nghĩ đã | calm
+@ shop : man 22 say="Để anh suy nghĩ đã..." c=grey ; woman 60 sad c=red ; 📦 78 y62 s0.9
+Để anh suy nghĩ đã. Nghe câu đó xong, nhiều bạn chỉ biết cười: dạ, khi nào anh cần thì gọi em. Và khách đi luôn.
+Cầu thủ còn phải tập trước khi ra sân. Bán hàng cũng vậy.
+== Tập với một vị khách khó tính | happy
+@ screen : bot 13 happy point ; ask "Tôi bán máy lọc nước. Hãy đóng vai khách chê đắt, hơi khó tính. Mỗi lần nói 1 câu. Sau 5 lượt thì nhận xét tôi nói được gì, dở chỗ nào." ; reply "Ủa sao mắc vậy em? Bên kia bán rẻ hơn cả triệu." +1
+Bạn nhờ AI đóng vai một vị khách chê đắt, hơi khó tính. Mỗi lần nói một câu, sau năm lượt thì nhận xét.
+Nó hỏi liền: sao mắc vậy em, bên kia rẻ hơn cả triệu. Giờ tới lượt bạn trả lời.
+@ screen : bot 13 happy ; reply "Nhận xét: bạn trả lời nhanh, lễ phép. Nhưng bạn giảm giá quá sớm. Thử hỏi trước: nhà anh mấy người, nước máy hay nước giếng?"
+Sau năm lượt, nó chỉ ra: bạn giảm giá quá sớm. Lẽ ra nên hỏi nhà anh mấy người, dùng nước gì. Tập sai ở đây thì không mất khách nào cả.
+== Trước và sau khi gặp khách | calm
+@ paper : bot 14 point ; table "Lúc,Nhờ AI|Trước khi gặp,5 câu nên hỏi khách|Sau khi gặp,Tin cảm ơn có nhắc chuyện đã nói|Khách im lặng,Tin hỏi thăm / không ép" 63
+Trước khi gặp, nhờ nó soạn năm câu nên hỏi khách. Sau khi gặp, viết tin cảm ơn, có nhắc lại đúng chuyện hai bên đã nói. Khách im lặng thì hỏi thăm, đừng ép.
+@ screen : bot 13 happy ; ask "Viết tin cho chị khách hôm qua: chị lo tiếng ồn vì nhà có em bé. Báo máy này chạy 28 dB, mời chị nghe thử. Ngắn, thật." ; reply "Chị ơi, hôm qua chị lo máy ồn làm bé giật mình. Máy chạy 28 dB, nhỏ hơn tiếng thì thầm. Chị ghé nghe thử nhé." +1
+Chi tiết nhỏ như nhà có em bé, chính là thứ làm khách nhớ tới bạn.
+Con số thì lấy từ tài liệu của hãng, đừng để AI tự nghĩ ra.
+@ paper : bot 14 pointup sad ; card "Đừng|Hứa điều sản phẩm không có|Gửi 1 tin cho 200 người|Đưa danh bạ khách lên AI" 63 c=red
+Đừng hứa điều sản phẩm không có, dù câu AI viết nghe rất kêu. Đừng gửi một tin giống hệt cho hai trăm người. Và đừng đưa danh bạ khách lên.
+@ yellow : bot 24 up happy ; "Bài tập: 5 lượt với khách khó" 62 y20 s0.8
+Bài tập: chọn câu từ chối bạn sợ nhất, và tập đúng năm lượt.
+Tập sau dành cho chủ cửa hàng nhỏ. Theo dõi AI cho mọi người nhé.

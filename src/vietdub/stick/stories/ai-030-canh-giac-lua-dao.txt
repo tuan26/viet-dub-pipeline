@@ -1,0 +1,32 @@
+title: AI cho mọi người #30: AI và lừa đảo trực tuyến: nhận ra để không mất tiền
+about: Cuộc gọi giả mặt, giả giọng, tin nhắn giả ngân hàng: dấu hiệu nhận biết và việc cần làm ngay.
+series: AI cho mọi người | 30
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, lừa đảo deepfake, cảnh giác lừa đảo
+short: 3-5 | Con gọi video xin tiền / coi chừng giả! | Video call đúng mặt con, vẫn có thể là giả
+== Mẹ ơi, con bị tai nạn | tense
+@ room night : granny 20 scared ; 📱 40 y50 s1.2 ; "Mẹ ơi, chuyển tiền gấp!" 62 y14 s0.9 c=red
+Điện thoại reo. Trên màn hình là mặt con trai, đúng giọng con trai: mẹ ơi, con bị tai nạn, chuyển tiền gấp cho con.
+Nhưng người đó không phải con bà. Ngày nay, kẻ gian có thể dùng AI để giả cả khuôn mặt lẫn giọng nói.
+== Làm gì trong một phút đầu? | tense
+@ paper : bot 14 pointup sad ; steps "Nhận cuộc gọi xin tiền|Cúp máy|Gọi lại số đã lưu|Hỏi chuyện chỉ người nhà biết|Chưa rõ thì không chuyển" 63 c=red
+Hãy nhớ đúng bốn bước. Một, cúp máy, dù đầu kia đang khóc. Hai, tự bấm số đã lưu trong danh bạ để gọi lại.
+Ba, hỏi một chuyện chỉ người nhà mới biết. Bốn, chưa rõ thì không chuyển đồng nào. Chuyện gấp thật thì chờ thêm năm phút vẫn được.
+@ room : granny 22 happy ; man 44 happy c=blue ; "Mật khẩu nhà mình: canh chua!" 58 y14 s0.8
+Cách hay nhất là cả nhà đặt sẵn một mật khẩu bí mật, ví dụ tên một món ăn. Ai gọi xin tiền mà không nói được mật khẩu, thì cúp máy.
+== Dấu hiệu nên nghi ngờ | mystery
+@ paper : bot 13 think ; card "Dấu hiệu|Mặt đơ, miệng lệch tiếng|Hình mờ, cuộc gọi ngắn|Hối thúc, dặn đừng nói ai|Tài khoản nhận mang tên lạ" 63 c=orange
+Cơ quan công an đã cảnh báo vài dấu hiệu. Khuôn mặt đơ, miệng không khớp tiếng. Hình mờ, gọi rất ngắn, đổ cho mạng yếu. Và tài khoản nhận tiền mang tên người lạ.
+Nhưng công nghệ ngày càng khéo, nên đừng chỉ dựa vào mắt. Gọi lại vẫn là cách chắc nhất.
+== Nhờ AI kiểm tra tin nhắn | happy
+@ screen : bot 13 point ; ask "Tôi nhận tin: 'Tài khoản của bạn bị khóa, bấm vào link để mở.' Có dấu hiệu lừa đảo nào?" ; reply "Có 3 dấu hiệu: gây hoảng, có link lạ, không gọi tên bạn. Đừng bấm. Hãy gọi số in sau thẻ ngân hàng." +1
+AI cũng đứng về phía bạn được. Chép nội dung tin nhắn lạ, hỏi nó có dấu hiệu lừa đảo nào. Chỉ chép chữ, đừng bấm vào link.
+Dù nó nói là an toàn, bạn vẫn nên gọi số in ở mặt sau thẻ ngân hàng để hỏi. Nó có thể nhầm.
+@ paper : bot 14 pointup sad ; steps "Lỡ chuyển rồi?|Gọi ngân hàng ngay|Giữ lại tin nhắn, số tài khoản|Trình báo công an gần nhất" 63 c=red
+Nếu lỡ chuyển rồi, gọi ngân hàng ngay lập tức, giữ lại mọi tin nhắn, và trình báo công an gần nhất. Đừng xấu hổ. Kẻ có lỗi là kẻ lừa đảo.
+Và coi chừng những người tự nhận là lấy lại tiền giúp bạn. Đó thường là cú lừa thứ hai.
+@ yellow : bot 24 up happy ; "Bài tập: đặt mật khẩu gia đình" 62 y20 s0.8
+Bài tập tối nay, quan trọng nhất từ đầu loạt bài: cả nhà cùng đặt một mật khẩu bí mật. Rồi gửi video này cho ba mẹ, cô chú của bạn.
+Vậy là xong phần ba. Từ tập sau, chúng ta mang AI tới văn phòng. Theo dõi AI cho mọi người nhé.

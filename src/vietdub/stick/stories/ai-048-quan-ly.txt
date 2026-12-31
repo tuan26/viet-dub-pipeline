@@ -1,0 +1,31 @@
+title: AI cho mọi người #48: AI dành cho quản lý: họp ít hơn, giao việc rõ hơn
+about: Giao việc, góp ý nhân viên, chuẩn bị cuộc họp và nhìn quyết định từ nhiều phía.
+series: AI cho mọi người | 48
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho quản lý, kỹ năng quản lý
+short: 2-4 | Giao việc / mà không ai hiểu? | Sếp dùng AI vào việc gì là đáng nhất?
+== Tưởng đã nói rõ | calm
+@ office : man 20 angry c=grey ; woman 60 shrug c=pink ; man 76 shrug c=green ; "Tôi nói rõ rồi mà!" 34 y14 s0.8
+Tôi nói rõ rồi mà! Còn nhân viên thì nhìn nhau: rõ chỗ nào? Phần lớn việc làm sai không phải vì lười, mà vì hiểu mỗi người một kiểu.
+== Giao việc cho rõ | happy
+@ screen : bot 13 happy point ; ask "Tôi định nhắn nhân viên: 'Em làm lại cái báo cáo cho đẹp hơn nhé.' Người nhận sẽ hiểu lầm chỗ nào? Viết lại cho rõ." ; reply "Mơ hồ: 'đẹp hơn' là gì? Khi nào xong?|Viết lại: 'Em rút báo cáo còn 2 trang, đưa 3 số chính lên đầu, gửi anh trước 4h thứ 5.'" +1
+Trước khi gửi, hãy hỏi AI: người nhận sẽ hiểu lầm chỗ nào?
+Đẹp hơn là thế nào? Nó đổi thành: rút còn hai trang, ba con số lên đầu, trước bốn giờ thứ Năm. Câu này thì không ai hiểu sai được.
+@ paper : bot 14 point ; steps "Giao việc đủ 4 ý|Kết quả trông như thế nào|Hạn chót là khi nào|Ai được hỏi khi vướng|Vì sao việc này cần" 63
+Đủ bốn ý: kết quả trông thế nào, hạn chót khi nào, vướng thì hỏi ai, và vì sao cần làm. Ý cuối cùng hay bị quên, mà lại làm người ta muốn làm nhất.
+== Chuẩn bị một cuộc nói chuyện khó | calm
+@ screen : bot 13 think ; ask "Tôi cần góp ý một bạn hay đi trễ, bạn này vốn làm tốt. Giúp tôi mở lời 2 câu, hỏi trước khi trách. Rồi đóng vai bạn đó để tôi tập." ; reply "'Tháng này em tới trễ 4 lần, anh hơi lo. Có chuyện gì khiến buổi sáng của em khó hơn không?'" +1
+Góp ý cho người khác là việc khó. Nhờ nó giúp mở lời, theo kiểu hỏi trước khi trách. Rồi tập thử một lượt.
+Có khi bạn đó đang phải đưa mẹ đi viện mỗi sáng. Hỏi trước, để khỏi hối hận sau.
+== Xin ý kiến ngược | mystery
+@ screen : bot 13 think ; ask "Tôi định bỏ làm việc thứ 7. Đóng vai người phản đối, nêu 3 lý do mạnh nhất." ; reply "1. Khách lẻ hay tới thứ 7|2. Đơn dồn sang thứ 2|3. Lương theo giờ có bị giảm không?" +1
+Làm sếp lâu, ít ai dám nói ngược. AI thì dám, nếu bạn yêu cầu. Hãy bảo nó đóng vai người phản đối.
+Nghe xong rồi vẫn quyết như cũ cũng được. Nhưng bạn đã quyết với đôi mắt mở.
+@ paper : bot 14 pointup sad ; card "Đừng giao cho AI|Chấm điểm, đuổi việc ai đó|Đọc hồ sơ riêng của nhân viên|Lời khen, lời cảm ơn" 63 c=red
+Chuyện tuyển ai, thưởng ai, cho ai nghỉ, thì con người phải quyết. Và lời khen, lời cảm ơn, hãy nói bằng miệng của bạn.
+@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin giao việc" 62 y20 s0.8
+Bài tập: lấy một tin giao việc bạn gửi tuần này, hỏi AI: chỗ nào dễ hiểu lầm?
+Tập sau dành cho cô chú trung niên. Mời bạn gửi cho ba mẹ mình nhé.
