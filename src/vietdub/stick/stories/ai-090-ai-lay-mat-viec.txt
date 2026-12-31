@@ -1,0 +1,29 @@
+title: AI cho mọi người #90: AI có lấy mất việc của mình không? Nói cho thật
+about: Việc nào dễ thay đổi, việc nào còn cần người, và 3 điều nên làm từ bây giờ.
+series: AI cho mọi người | 90
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI và việc làm, tương lai nghề nghiệp
+short: 3-5 | AI lấy mất việc? / Nói cho thật | Nghề của bạn có bị AI thay thế không?
+== Đọc báo mà mất ngủ | tense
+@ room night : man 24 scared c=grey ; 📰 42 y52 s1.1 ; "Nghề của mình còn không?" 62 y14 s0.9
+Đọc báo thấy AI thay thế người, tối nằm không ngủ được. Mình hai đứa con, mình có bị mất việc không?
+Mình sẽ không nói: đừng lo. Mình sẽ nói thật những gì đang biết, và những gì chưa ai biết.
+== Việc, chứ không phải nghề | happy
+@ paper : bot 13 point ; table "Trong 1 nghề,AI làm được tới đâu|Gõ lại số liệu,Phần lớn|Viết nháp / tóm tắt,Nhiều / cần người dò|Thương lượng / an ủi,Ít|Sửa ống nước / bế em bé,Rất ít" 63
+Một nghề gồm nhiều việc nhỏ. AI không lấy nguyên một nghề, nó lấy từng việc nhỏ. Gõ lại số liệu thì nó làm được phần lớn. An ủi khách, sửa ống nước, bế em bé, thì rất ít.
+@ screen : bot 13 happy point ; ask "Tôi làm lễ tân khách sạn. Liệt kê việc hằng ngày của tôi, việc nào AI dễ làm, việc nào cần tôi nhất. Tôi nên học thêm gì?" ; reply "Dễ thay: trả lời câu hỏi lặp lại, nhập thông tin.|Cần bạn: xử lý khách giận, để ý khách già đi một mình.|Nên học: giải quyết tình huống, ngoại ngữ." +1
+Bạn thử tự hỏi về nghề của mình. Việc nào dễ thay, việc nào cần tôi nhất?
+Để ý một vị khách già đi một mình, đó là việc của trái tim.
+== Nói cho thật | mystery
+@ paper : bot 13 sad ; card "Những điều chưa ai biết chắc|Thay đổi nhanh hay chậm|Nghề mới nào sẽ có|Ai được lợi, ai chịu thiệt" 63 c=orange
+Cũng phải nói thật: có những công việc sẽ ít đi, và có người sẽ gặp khó khăn. Nhanh hay chậm, chưa ai biết chắc. Ai nói chắc như đinh đóng cột, thì mình nên nghi ngờ.
+== Ba điều làm được ngay | happy
+@ paper : bot 14 point ; steps "Từ tuần này|Để AI làm việc nhàm chán|Dùng giờ dư để học 1 kỹ năng|Giữ quan hệ tốt với mọi người" 63
+Ba điều nằm trong tay mình. Để AI làm việc nhàm chán. Dùng giờ dư ra để học thêm một kỹ năng. Và giữ quan hệ tốt, vì phần lớn cơ hội tới từ người quen.
+@ paper : bot 14 pointup sad ; card "Coi chừng người bán nỗi sợ|'Không học là bị đào thải!'|Khóa học chục triệu|Hứa có việc ngay" 63 c=red
+Và coi chừng người bán nỗi sợ: không mua khóa học này là bị đào thải. Bạn đã học được chín mươi bài miễn phí rồi. Bạn đâu có chậm.
+@ yellow : bot 24 up happy ; "Bài tập: việc nào cần BẠN nhất?" 62 y20 s0.71
+Bài tập: viết ra ba việc trong nghề của bạn mà máy không làm thay được. Dán nó ở chỗ làm.
+Còn mười tập nữa thôi. Tập sau: mười câu mẫu dùng được mỗi ngày. Theo dõi AI cho mọi người nhé.

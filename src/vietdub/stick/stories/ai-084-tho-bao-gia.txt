@@ -1,0 +1,28 @@
+title: AI cho mọi người #84: AI dành cho thợ: báo giá rõ, nhắn khách gọn, ít cãi nhau
+about: Thợ điện, nước, sơn, mộc: lập báo giá, chốt phạm vi công việc và nhận tiền đúng hẹn.
+series: AI cho mọi người | 84
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho thợ, mẫu báo giá
+short: 3-5 | Làm xong / khách cãi giá? | Thợ giỏi mà hay bị cãi tiền? Thử cách này
+== Tưởng là có luôn cái đó | tense
+@ room : man 24 angry c=orange hat=helmet ; woman 70 angry L c=pink ; "Tôi tưởng giá đó có luôn sơn!" 50 y14 s0.8
+Làm xong, khách nói: tôi tưởng giá đó có luôn sơn. Thợ nói: tôi đâu có nói vậy. Hai bên đều thật thà, mà vẫn cãi nhau.
+Vì lúc đầu chỉ nói miệng.
+== Đọc cho nó nghe, có báo giá | happy
+@ screen : bot 13 happy point ; ask "Lập báo giá: thay ống nước nhà tắm, công 800, ống và co 450, trát lại tường 300 (nghìn). Không gồm lát gạch, sơn. Làm 2 ngày. Cọc 30%." ; reply "BÁO GIÁ: tổng 1.550.000 đồng|Gồm: ... Không gồm: lát gạch, sơn|Thời gian: 2 ngày. Đặt cọc: 465.000 đồng" +1
+Đang đứng ở nhà khách, bấm micro đọc luôn: thay ống nước, công tám trăm, vật tư bốn trăm rưỡi, trát tường ba trăm.
+Dòng đáng tiền nhất là dòng: không gồm. Không gồm lát gạch, không gồm sơn. Viết ra rồi thì khỏi cãi.
+@ paper : bot 14 point ; steps "Báo giá đủ 5 dòng|Làm những gì|Không gồm những gì|Bao nhiêu tiền|Mấy ngày|Trả tiền lúc nào" 63
+Gửi qua tin nhắn, xin khách nhắn lại chữ đồng ý. Chụp hình trước khi làm, và sau khi làm.
+== Phát sinh thì sao? | calm
+@ screen : bot 13 happy ; ask "Đục tường ra thấy ống cũ mục thêm 3 mét. Viết tin báo khách, kèm 2 lựa chọn, không dọa." ; reply "Chị ơi, đục ra thì thấy ống cũ mục thêm 3 mét (hình em gửi). Thay luôn: thêm 350 nghìn. Hoặc giữ lại, nhưng có thể rỉ sau này. Chị chọn giúp em nhé."
+Phát sinh thì dừng tay, chụp hình, báo trước rồi mới làm. Đưa hai lựa chọn, nói thật cái được cái mất, và để khách chọn.
+@ paper : bot 14 pointup sad ; card "Tự mình quyết|Kích thước, tải trọng, tiết diện dây|Giá vật tư hôm nay|Chỗ nguy hiểm: nghe tay nghề" 63 c=red
+Kích thước dây, tải trọng, chuyện an toàn thì nghe tay nghề của mình và quy chuẩn, đừng nghe AI. Giá vật tư thì hỏi cửa hàng.
+Và nhớ cộng lại tổng tiền bằng máy tính, trước khi gửi khách.
+@ yellow : bot 24 up happy ; "Bài tập: viết dòng 'Không gồm'" 62 y20 s0.73
+Bài tập: lần báo giá tới, viết thêm đúng một dòng: không gồm những gì.
+Tập sau: thuê nhà mà không bị mất cọc. Theo dõi AI cho mọi người nhé.

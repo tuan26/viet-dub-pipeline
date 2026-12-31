@@ -1,0 +1,29 @@
+title: AI cho mọi người #85: Dùng AI khi đi thuê nhà: hỏi gì, xem gì, ký gì
+about: Danh sách xem nhà, soi hợp đồng thuê và giữ tiền cọc của mình.
+series: AI cho mọi người | 85
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+tags: AI cho mọi người, học AI, AI cho người mới, thuê nhà trọ, hợp đồng thuê nhà
+short: 3-5 | Thuê nhà / đừng để mất cọc | Trước khi đặt cọc thuê nhà, hỏi 5 điều này
+== Phòng đẹp, giá rẻ | calm
+@ street clear : student 24 happy c=yellow ; 🏠 50 y56 s1.8 ; "Rẻ quá! Cọc liền!" 60 y14 s1.0
+Phòng đẹp, giá rẻ, chủ nhà nói: nhiều người hỏi lắm, em cọc liền đi. Khoan.
+Chưa tới xem tận nơi, thì chưa chuyển một đồng nào.
+== Danh sách mang theo | happy
+@ screen : bot 13 happy point ; ask "Tôi là sinh viên đi xem phòng trọ, ngân sách 3 triệu. Lập danh sách 10 thứ cần xem và cần hỏi, chỗ nào sinh viên hay bị thiệt." ; reply "Hỏi: giá điện nước mỗi số? Có tăng giá giữa năm? Cọc trả lại khi nào?|Xem: áp lực nước, sóng điện thoại, lối thoát hiểm..." +1
+Nhờ nó lập một danh sách mang theo. Điện nước bao nhiêu một số? Có tăng giá giữa năm không? Cọc trả lại khi nào?
+Tiền phòng rẻ mà điện nước đắt, cộng lại có khi thành đắt.
+@ paper : bot 14 point ; steps "Tới nơi, tự tay thử|Mở vòi, giật nước, bật điện|Tìm lối thoát hiểm|Hỏi người đang thuê|Quay video lúc nhận phòng" 63
+Tới nơi thì tự tay thử. Mở vòi, bật điện, tìm lối thoát hiểm, hỏi thăm người đang ở. Lúc nhận phòng, quay một đoạn video từng góc tường.
+== Đọc hợp đồng | calm
+@ screen : bot 13 think ; ask "[Hợp đồng đã che tên] Điều nào bất lợi cho người thuê? Khi nào tôi mất cọc? Tôi nên xin sửa câu nào?" ; reply "Điều 6: chủ được lấy lại phòng bất cứ lúc nào. Nên xin sửa: báo trước 30 ngày và trả lại cọc." +1
+Che tên, rồi hỏi: khi nào tôi mất cọc, nên xin sửa câu nào?
+Chủ được lấy phòng bất cứ lúc nào. Xin sửa thành: báo trước ba mươi ngày, và trả lại cọc. Lời hứa miệng thì xin ghi thêm vào giấy.
+@ paper : bot 14 pointup sad ; card "Dấu hiệu lừa đảo|Bắt cọc trước khi cho xem|Giá rẻ bất thường|Không chịu cho xem giấy tờ nhà" 63 c=red
+Ba dấu hiệu nên bỏ đi: bắt cọc trước khi cho xem, giá rẻ bất thường, và không chịu chứng minh mình là chủ nhà.
+@ yellow : bot 24 up happy ; "Bài tập: gửi cho 1 bạn sắp thuê nhà" 62 y20 s0.63
+Bài tập: lưu danh sách này lại, hoặc gửi cho một người sắp đi thuê nhà.
+Tập sau: hiểu khoản vay trước khi ký. Theo dõi AI cho mọi người nhé.

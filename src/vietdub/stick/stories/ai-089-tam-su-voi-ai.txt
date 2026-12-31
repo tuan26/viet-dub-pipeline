@@ -1,0 +1,32 @@
+title: AI cho mọi người #89: Có nên tâm sự với AI khi buồn?
+about: Nó giúp được gì, không thay được gì, và khi nào cần tìm người thật ngay.
+series: AI cho mọi người | 89
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, tâm sự với AI, sức khỏe tinh thần
+short: 3-5 | Buồn quá / kể cho AI được không? | Nửa đêm buồn, nhắn cho AI có sao không?
+== Hai giờ sáng, không biết gọi ai | calm
+@ bedroom night : woman 24 sad sit c=purple ; 📱 40 y56 s0.9 ; "Giờ này gọi ai đây?" 58 y14 s0.9
+Hai giờ sáng, trong lòng nặng trĩu, mà không biết gọi cho ai. Bạn mở AI ra, và gõ: hôm nay mình buồn quá.
+Như vậy có kỳ không? Không kỳ. Rất nhiều người đã làm vậy.
+== Nó giúp được gì? | happy
+@ screen : bot 13 happy point ; ask "Hôm nay tôi buồn mà không rõ vì sao. Đừng khuyên. Hãy hỏi tôi vài câu nhẹ nhàng để tôi hiểu mình hơn." ; reply "Mình nghe đây. Nỗi buồn này bắt đầu từ lúc nào trong ngày? Có chuyện gì bạn cứ nghĩ đi nghĩ lại không?" +1
+Viết ra được thành lời đã là nhẹ đi một chút. Bạn có thể dặn: đừng khuyên, chỉ hỏi tôi vài câu nhẹ nhàng.
+Nó giúp bạn gọi tên nỗi buồn. Như một cuốn nhật ký, mà cuốn nhật ký này biết hỏi lại.
+@ paper : bot 13 sad ; card "Nhưng nó không thể|Ôm bạn một cái|Thấy bạn đang khóc|Nhớ bạn như một người bạn" 63 c=orange
+Nhưng mình là robot, nên mình nói thật: mình không ôm bạn được. Mình không thấy bạn khóc. Lời mình nói nghe rất ấm, nhưng mình không thương bạn theo cách một người bạn thương bạn.
+== Coi chừng | mystery
+@ paper : bot 14 pointup sad ; card "Dấu hiệu nên dừng|Nói với AI nhiều hơn với người|Giấu gia đình về nó|Nó luôn đồng ý, và mình thích vậy" 63 c=red
+Nếu bạn bắt đầu nói với AI nhiều hơn nói với người, hay chỉ thích nó vì nó luôn đồng ý với mình, thì nên dừng lại một chút.
+Người bạn thật đôi khi cãi lại mình. Và mình cần điều đó.
+== Khi cần người thật | calm
+@ paper : bot 14 happy ; card "Hãy tìm người thật ngay|Buồn hơn 2 tuần, mất ngủ, bỏ ăn|Có ý nghĩ làm đau mình|Gọi người thân, hoặc 115" 63 c=red
+Nếu buồn kéo dài hơn hai tuần, mất ngủ, bỏ ăn, hãy đi gặp bác sĩ. Còn nếu có ý nghĩ làm đau chính mình, thì đừng ở một mình. Gọi người thân ngay, tới bệnh viện gần nhất, hoặc gọi một một năm.
+Bạn không phiền ai cả. Người thương bạn muốn được biết.
+@ screen : bot 13 happy ; ask "Giúp tôi viết 1 tin nhắn cho bạn thân, nói là tôi đang không ổn." ; reply "'Dạo này tao không ổn lắm. Mai mày rảnh thì đi cà phê với tao nha.'"
+Có một việc nó làm rất tốt: giúp bạn viết tin nhắn đầu tiên gửi cho một người thật.
+@ yellow hearts : bot 24 up happy ; "Bài tập: hỏi thăm 1 người bạn" 62 y20 s0.76
+Bài tập: nhắn cho một người bạn lâu rồi im lặng: dạo này mày sao rồi? Có khi họ đang chờ đúng câu đó.
+Tập sau: AI có lấy mất việc của mình không? Theo dõi AI cho mọi người nhé.
