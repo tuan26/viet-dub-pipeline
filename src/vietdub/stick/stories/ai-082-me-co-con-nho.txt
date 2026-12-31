@@ -1,0 +1,28 @@
+title: AI cho mọi người #82: AI dành cho mẹ có con nhỏ: bớt một chút mệt
+about: Lên thực đơn dặm, chơi gì trong 10 phút, và lúc nào phải gọi bác sĩ ngay.
+series: AI cho mọi người | 82
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho mẹ bỉm sữa, chăm con nhỏ
+short: 3-5 | Mẹ ơi, mệt rồi! / Để AI đỡ một tay | Mẹ có con nhỏ dùng AI vào 3 việc này
+== Ba giờ sáng | calm
+@ bedroom night : woman 24 sleepy c=pink ; 🍼 40 y58 s0.9 ; "Ba giờ sáng..." 56 y14 s0.9
+Ba giờ sáng, con vừa ngủ lại, và mẹ thì tỉnh queo. Trong đầu là một danh sách dài: mai ăn gì, hết tã chưa, sao con lười bú.
+AI không bế con giúp mẹ được. Nhưng nó cầm giúp mẹ cái danh sách đó.
+== Ba việc nên nhờ | happy
+@ paper : bot 14 point ; steps "Nhờ AI|Sắp xếp việc trong ngày|Nghĩ trò chơi 10 phút|Soạn câu hỏi cho bác sĩ" 63
+Ba việc nên nhờ. Sắp xếp việc trong ngày. Nghĩ trò chơi mười phút. Và soạn câu hỏi cho lần khám tới.
+@ screen : bot 13 happy point ; ask "Bé 18 tháng, trời mưa, nhà nhỏ, mẹ rất mệt. 3 trò chơi 10 phút, mẹ được ngồi yên, đồ có sẵn, không có vật nhỏ dễ nuốt." ; reply "1. Bỏ khăn vào rổ rồi lấy ra|2. Trốn tìm bằng cái mền|3. Gõ nồi bằng muỗng gỗ (hơi ồn!)" +1
+Câu hay nhất là: mẹ được ngồi yên. Và luôn dặn: không có vật nhỏ dễ nuốt.
+Gõ nồi bằng muỗng gỗ. Hơi ồn, nhưng mẹ được ngồi mười phút.
+== Những gì phải hỏi bác sĩ | tense
+@ paper : bot 14 pointup sad ; card "Đưa con đi khám ngay|Sốt ở bé dưới 3 tháng|Khó thở, tím môi|Li bì, bỏ bú|Co giật" 63 c=red
+Chuyện này không hỏi AI: bé dưới ba tháng bị sốt, khó thở, tím môi, li bì, bỏ bú, co giật. Đưa con đi khám ngay.
+Liều thuốc cho bé tính theo cân nặng, và chỉ theo bác sĩ, dược sĩ. Đừng bao giờ lấy liều từ AI.
+== Còn mẹ thì sao? | calm
+@ screen : bot 13 happy ; ask "Viết tin nhắn nhờ chồng trông con 1 tiếng tối nay. Nói rõ tôi mệt, không trách." ; reply "Anh ơi, hôm nay em mệt lắm. Tối nay 8 giờ anh trông con giúp em 1 tiếng nhé, em cần ngủ một chút." +1
+Đôi khi điều khó nhất là mở miệng nhờ. Nhờ nó viết giúp một tin nhắn, nói rõ là em mệt.
+Còn nếu mẹ buồn kéo dài hơn hai tuần, khóc hoài, hay thấy không thương nổi con, thì đó là bệnh, và chữa được. Hãy nói với bác sĩ.
+@ yellow hearts : bot 24 up happy ; "Bài tập: xin 1 tiếng cho mình" 62 y20 s0.76
+Bài tập: hôm nay, xin một tiếng cho riêng mình. Mẹ khỏe thì con mới vui.
+Tập sau dành cho anh em chạy xe, giao hàng. Theo dõi AI cho mọi người nhé.

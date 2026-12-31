@@ -1,0 +1,32 @@
+title: AI cho mọi người #59: Trải nghiệm trợ lý AI cá nhân trên Windows
+about: Có sẵn những gì, cài thêm cái nào, và cách thử an toàn trong 15 phút đầu.
+series: AI cho mọi người | 59
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, trợ lý AI Windows, Copilot, AI trên máy tính
+short: 3-5 | Máy Windows / có trợ lý AI? | 15 phút đầu với trợ lý AI trên Windows
+== Mở trình duyệt, tìm thẻ, dán... | calm
+@ office : man 20 sad sit c=blue ; 💻 42 y56 s1.3 ; "Lại phải mở trang, dán, chép về" 60 y14 s0.75
+Mỗi lần cần hỏi AI, bạn mở trình duyệt, tìm đúng trang, chép chữ qua, rồi chép về. Mười lần một ngày là thấy mỏi.
+Sao không để trợ lý nằm ngay trên máy, gọi là có?
+== Có những lựa chọn nào? | happy
+@ paper : bot 13 point ; table "Loại,Ví dụ|Có sẵn trong Windows,Copilot của Microsoft|Ứng dụng của hãng,ChatGPT / Claude|Phần mềm của bên khác,Nhiều loại / xem kỹ nguồn" 63
+Có ba loại. Loại có sẵn trong Windows, là Copilot. Loại ứng dụng do chính các hãng AI làm cho máy tính. Và phần mềm của bên khác.
+Loại nào cũng được, miễn là bạn tải từ trang chính thức hoặc kho ứng dụng Microsoft.
+@ paper : bot 14 point ; steps "15 phút đầu tiên|Cài, đăng nhập, xem Cài đặt|Hỏi 1 câu về tệp đang mở|Thử dán ảnh màn hình|Xem nó xin quyền gì" 63
+Mười lăm phút đầu, làm bốn việc. Đăng nhập và xem phần cài đặt. Hỏi một câu về việc đang làm. Dán thử một ảnh màn hình. Và để ý xem nó xin những quyền gì.
+== Một trợ lý tốt thì thế nào? | mystery
+@ paper : bot 13 happy ; card "Trợ lý đáng tin|Hỏi trước khi làm việc lớn|Cho xem nó đã làm gì|Tắt được, thu quyền được|Nói rõ dữ liệu đi về đâu" 63
+Chọn trợ lý, đừng nhìn quảng cáo, hãy nhìn bốn điều. Nó có hỏi trước khi làm việc lớn không. Có cho xem lại nó đã làm gì không. Có tắt được không. Và có nói rõ dữ liệu của bạn đi về đâu không.
+Thiếu một trong bốn điều, thì khoan hãy cho nó vào máy.
+== Xin quá nhiều quyền | tense
+@ paper : bot 14 pointup sad ; card "Dừng lại nếu|Đòi tắt diệt virus|Tải từ đường link trong tin nhắn|Bắt nhập thẻ mới cho mở|Không biết công ty nào làm" 63 c=red
+Dừng lại ngay nếu phần mềm đòi tắt chương trình diệt virus, được gửi qua một đường link lạ, bắt nhập thẻ mới cho mở, hay không biết công ty nào làm ra.
+Kẻ xấu biết nhiều người đang tìm AI, nên phần mềm giả tên AI rất nhiều.
+@ office : man 20 happy sit c=blue ; bot 36 happy ; card "Trước và sau|Trước: 6 thao tác để hỏi|Sau: gọi, hỏi, làm tiếp" 76
+Khi đã quen, bạn chỉ cần gọi nó ra, hỏi, rồi làm tiếp việc của mình. Bạn vẫn là người làm chính, chỉ bớt đi những lần chạy qua chạy lại.
+@ yellow : bot 24 up happy ; "Bài tập: xem quyền của 1 ứng dụng" 62 y20 s0.67
+Bài tập: chưa cần cài gì mới. Mở phần cài đặt của ứng dụng AI bạn đang dùng, và đọc hết các quyền nó đang có.
+Tập sau: một ngày trọn vẹn làm việc cùng trợ lý AI. Theo dõi AI cho mọi người nhé.

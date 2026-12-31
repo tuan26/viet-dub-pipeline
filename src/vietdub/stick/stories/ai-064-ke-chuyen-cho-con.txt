@@ -1,0 +1,28 @@
+title: AI cho mọi người #64: Dùng AI kể chuyện cho con trước giờ ngủ
+about: Truyện có tên con, có bài học nhỏ, và con được chọn đoạn kết.
+series: AI cho mọi người | 64
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, truyện cho bé, kể chuyện bằng AI
+short: 3-5 | Con đòi kể chuyện? / Có ngay truyện riêng | Truyện trước giờ ngủ có chính con làm nhân vật
+== Kể nữa đi ba | calm
+@ bedroom night : kid 20 happy c=yellow ; man 42 sleepy c=blue ; "Kể nữa đi ba!" 40 y16 s0.9
+Kể nữa đi ba! Truyện Thạch Sanh kể lần thứ mười, ba ngủ trước con luôn rồi.
+Tối nay, thử một câu chuyện chưa ai từng nghe, vì nó được làm riêng cho con.
+== Đặt hàng một câu chuyện | happy
+@ screen : bot 13 happy point ; ask "Kể truyện 3 phút cho bé 5 tuổi. Nhân vật: bé Na và chú rùa sợ nước. Bài học: sợ cũng không sao, thử từng chút. Câu ngắn, kết nhẹ nhàng, dễ ngủ." ; reply "Ngày xưa có một chú rùa tên Tí. Tí biết bò, biết ngủ, mà không dám xuống nước..." +1
+Bạn đặt hàng thật rõ: con mấy tuổi, nhân vật là ai, bài học gì, và kết nhẹ nhàng cho dễ ngủ.
+Ngày xưa có một chú rùa tên Tí. Tí biết bò, biết ngủ, mà không dám xuống nước.
+@ sea clear : 🐢 40 y70 s1.4 ; girl 60 happy s0.8 ; "Hôm nay, chỉ nhúng 1 chân thôi" 50 y14 s0.8
+Bé Na bảo: hôm nay, mình chỉ nhúng một chân thôi nhé. Mai nhúng hai chân. Con nghe tới đây là hết sợ giờ học bơi.
+== Cho con chọn đoạn sau | happy
+@ bedroom night : kid 20 happy c=yellow ; woman 42 happy c=red ; "Gặp cá heo!" 24 y20 s0.8 ; "Hay gặp cá voi?" 60 y14 s0.8 +1
+Hay nhất là dừng giữa chừng, và hỏi con: theo con thì rùa Tí gặp ai? Con nói cá heo, thì mình kể tiếp chuyện cá heo.
+Con không chỉ nghe chuyện nữa. Con đang làm ra câu chuyện.
+@ paper : bot 14 pointup sad ; card "Ba mẹ nhớ|Đọc trước 1 lượt|Tự kể bằng giọng mình|Tắt màn hình trước khi ngủ" 63 c=red
+Ba mẹ nhớ đọc trước một lượt, vì có khi nó viết đoạn hơi đáng sợ. Rồi cất điện thoại, tự kể bằng giọng của mình.
+Con không cần giọng đọc hoàn hảo. Con cần giọng của ba, của mẹ.
+@ yellow : bot 24 up happy ; "Bài tập: 1 truyện có tên con" 62 y20 s0.79
+Bài tập tối nay: một câu chuyện có tên con, và để con tự đặt đoạn kết.
+Tập sau: làm thơ, viết lời bài hát tặng người thân. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #51: AI Agent là gì? Khi AI không chỉ nói mà còn làm
+about: Khác nhau giữa AI trò chuyện và AI biết làm việc, giải thích bằng chuyện đi chợ.
+series: AI cho mọi người | 51
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI Agent là gì, trợ lý AI
+short: 3-5 | AI Agent / là gì vậy? | AI Agent là gì? Hiểu bằng chuyện đi chợ
+== Chữ mới, nghe là sợ | calm
+@ street : man 20 think c=blue ; "AI Agent???" 60 y18 s1.1
+Dạo này đi đâu cũng nghe chữ AI Agent. Nghe như điệp viên trong phim.
+Thật ra nó chỉ có nghĩa là: một AI biết tự làm từng bước, để xong việc bạn giao.
+== Hỏi đường và nhờ đi chợ | happy
+@ street clear : woman 18 point c=red ; bot 40 happy ; "Trò chuyện: chỉ đường cho bạn" 60 y14 s0.75 ; "Agent: đi chợ giúp bạn" 60 y30 s0.75 +1
+Bạn hỏi AI thường: nấu canh chua cần gì? Nó đọc cho bạn danh sách. Còn đi chợ, vẫn là bạn.
+Bạn nói với một AI Agent: lo cho tôi nồi canh chua. Nó xem tủ lạnh còn gì, lập danh sách, chọn món, bỏ vào giỏ hàng, rồi hỏi bạn: tôi đặt mua nhé?
+@ paper : bot 14 point ; steps "Agent làm việc thế nào?|Nhận mục tiêu|Chia thành từng bước|Dùng công cụ để làm|Nhìn kết quả rồi làm tiếp" 63
+Nó cứ đi vòng như vậy: nhận mục tiêu, chia bước, dùng công cụ, nhìn kết quả, rồi làm tiếp. Khác nhau ở chỗ đó: một bên chỉ nói, một bên có tay để làm.
+== Tay của nó là gì? | mystery
+@ paper : bot 13 happy ; card "Công cụ của Agent|Tìm trên mạng|Mở và viết tệp|Bấm chuột, gõ phím|Gửi thư khi bạn cho phép" 63
+Tay của nó là các công cụ mà bạn cho phép dùng: tìm trên mạng, mở tệp, bấm chuột, gửi thư. Bạn không cho cái nào, thì nó không có cái đó.
+== Giỏi, nhưng phải trông | tense
+@ paper : bot 14 pointup sad ; card "Vì sao phải trông?|Nói sai: bạn đọc rồi bỏ|Làm sai: việc đã xảy ra|Nên phải hỏi trước việc lớn" 63 c=red
+Có một khác biệt quan trọng. AI trò chuyện nói sai, bạn đọc rồi bỏ qua. Agent làm sai, thì email đã gửi, tệp đã xóa mất rồi.
+Vì vậy, càng cho nó nhiều quyền, càng phải có chỗ dừng để hỏi bạn. Mình sẽ nói kỹ trong bài năm mươi tám.
+@ blue : man 18 happy c=blue ; card "Hợp để giao|Việc lặp lại, có quy tắc|Làm sai vẫn sửa được|Bạn kiểm tra nhanh được" 63
+Người mới chỉ nên giao những việc lặp lại, có quy tắc rõ, và làm sai thì vẫn sửa được. Như xếp tệp vào thư mục, gom số liệu, soạn sẵn thư nháp.
+@ yellow : bot 24 up happy ; "Bài tập: tìm 1 việc nhiều bước" 62 y20 s0.73
+Bài tập: nghĩ ra một việc bạn làm mỗi tuần, có từ năm bước trở lên, và viết từng bước ra giấy. Chúng ta sẽ dùng tới nó.
+Tập sau: máy nhìn màn hình của bạn bằng cách nào? Theo dõi AI cho mọi người nhé.

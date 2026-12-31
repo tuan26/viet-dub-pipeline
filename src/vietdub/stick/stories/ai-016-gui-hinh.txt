@@ -1,0 +1,31 @@
+title: AI cho mọi người #16: Gửi hình ảnh cho AI: chụp là hỏi được
+about: Máy giặt báo lỗi, nhãn tiếng nước ngoài, bài toán của con: chụp ảnh rồi hỏi AI.
+series: AI cho mọi người | 16
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, gửi ảnh cho AI, AI đọc hình ảnh
+short: 3-5 | Khó tả bằng lời? / Chụp gửi luôn | Chụp ảnh gửi AI: mẹo giải quyết việc nhà
+== Cái nút này để làm gì? | calm
+@ room : woman 18 think c=red ; 🧺 40 y60 s1.2 ; "Máy giặt nháy đèn, là sao?" 62 y14 s0.8
+Máy giặt bỗng nháy đèn, hiện ra hai chữ lạ. Bạn muốn hỏi, mà không biết tả làm sao cho người ta hiểu.
+Khó tả thì đừng tả. Chụp lại và gửi cho AI.
+== Ba bước gửi ảnh | happy
+@ paper : bot 14 point ; steps "Gửi ảnh cho AI|Bấm dấu cộng hoặc hình máy ảnh|Chụp, hoặc chọn ảnh có sẵn|Gõ thêm câu hỏi rồi gửi" 63
+Trong ô nhập chữ, tìm dấu cộng, hoặc hình máy ảnh. Bấm vào, chụp luôn hoặc chọn ảnh có sẵn. Rồi gõ thêm câu hỏi và gửi.
+@ screen : bot 13 happy point ; ask "[Ảnh máy giặt] Đèn này nháy nghĩa là gì? Tôi nên làm gì trước khi gọi thợ?" ; reply "Có vẻ là lỗi thoát nước. Thử rút điện, xem ống xả có bị gập, rồi vệ sinh lưới lọc. Hãy đối chiếu với sách hướng dẫn." +1
+Quan trọng là đừng gửi mỗi tấm ảnh. Hãy hỏi kèm: đèn này nghĩa là gì, tôi nên làm gì trước khi gọi thợ?
+Nó gợi ý vài chỗ để kiểm tra. Có khi chỉ là cái ống bị gập, và bạn đỡ được một lần gọi thợ.
+== Chụp gì thì có ích? | happy
+@ paper : bot 13 happy ; table "Chụp,Hỏi|Nhãn tiếng nước ngoài,Dịch và cách dùng|Đồ trong tủ lạnh,Nấu được món gì|Bài tập của con,Gợi ý bước đầu tiên|Góc phòng,Sắp xếp lại ra sao" 63
+Nhãn thuốc tiếng Nhật, hỏi nghĩa. Đồ trong tủ lạnh, hỏi nấu được gì. Bài tập của con, hỏi gợi ý bước đầu tiên. Góc phòng bừa bộn, hỏi cách sắp xếp.
+== Chụp sao cho nó đọc được? | calm
+@ blue : man 18 hold c=blue hold=📱 ; card "Ảnh tốt|Đủ sáng, không lóa|Chụp thẳng, chữ nằm ngang|Chỉ lấy phần cần hỏi" 64
+Ảnh mờ thì AI cũng đoán mò. Hãy chụp đủ sáng, chụp thẳng, chữ nằm ngang, và chỉ lấy phần cần hỏi.
+Nếu nó đọc sai một chữ, bạn chỉ cần nói lại: chữ đó là số tám, không phải chữ B.
+@ paper : bot 16 pointup sad ; card "Đừng gửi ảnh|Căn cước, thẻ ngân hàng|Mặt người khác khi chưa hỏi|Màn hình có mật khẩu" 64 c=red
+Trước khi gửi, nhìn kỹ xem trong ảnh có gì lọt vào không. Căn cước, thẻ ngân hàng, tờ giấy ghi mật khẩu, hay khuôn mặt người khác. Có thì cắt bỏ hoặc che đi.
+@ hospital : doctor 22 happy point ; card "Vết đau trên người?|AI không khám được qua ảnh|Hãy đi gặp bác sĩ" 66 c=red
+Và đừng dùng ảnh để nhờ AI chẩn bệnh. Một nốt ruồi lạ, một vết sưng, hãy đi khám. Tên thuốc và liều dùng thì hỏi dược sĩ.
+@ yellow : bot 24 up happy ; "Bài tập: chụp tủ lạnh, hỏi món" 62 y20 s0.73
+Bài tập: mở tủ lạnh, chụp một tấm, và hỏi: tối nay tôi nấu được món gì trong hai mươi phút?
+Tập sau: gửi cả một tài liệu dài cho AI đọc giúp. Theo dõi AI cho mọi người nhé.

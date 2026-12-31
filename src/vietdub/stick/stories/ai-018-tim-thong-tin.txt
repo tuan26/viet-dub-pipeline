@@ -1,0 +1,31 @@
+title: AI cho mọi người #18: Dùng AI để tìm thông tin: khác gì tìm trên Google?
+about: Khi nào hỏi AI, khi nào tìm trên mạng, và cách bắt AI đưa nguồn.
+series: AI cho mọi người | 18
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, tìm kiếm bằng AI, AI và Google
+short: 3-5 | Hỏi AI hay / tìm Google? | Hỏi AI hay tìm Google? Dùng đúng lúc mới hay
+== Mười trang web, một câu trả lời | calm
+@ room : man 20 think sit c=green ; 💻 42 y56 s1.2 ; "Mở 10 trang, vẫn chưa rõ" 62 y14 s0.8
+Bạn muốn biết nên mua nồi chiên cỡ nào cho nhà bốn người. Tìm trên mạng, mở mười trang, trang nào cũng toàn quảng cáo.
+Hỏi AI thì có ngay một câu trả lời gọn. Nhưng liệu có tin được không?
+== Hai công cụ, hai việc | happy
+@ paper : bot 13 point ; table "Cần gì?,Dùng cái nào|Hiểu một vấn đề,Hỏi AI|So sánh / gợi ý,Hỏi AI|Giá hôm nay / tin mới,Tìm trên mạng|Trang chính thức,Tìm trên mạng" 63
+Nhớ thế này cho dễ. Cần hiểu, cần so sánh, cần gợi ý thì hỏi AI. Cần giá hôm nay, tin mới, giấy tờ, địa chỉ chính thức thì tìm trên mạng.
+@ screen : bot 13 happy point ; ask "Nhà 4 người nên mua nồi chiên mấy lít? Hãy tìm trên mạng và ghi nguồn." ; reply "Thường khoảng 5 đến 6 lít là vừa. Nguồn: [1] trang hãng, [2] bài đánh giá. Bạn nên xem thêm công suất điện." +1
+Bây giờ nhiều trợ lý AI đã biết tự tìm trên mạng. Bạn chỉ cần thêm: hãy tìm trên mạng, và ghi nguồn.
+Rồi bấm thử vào nguồn. Nguồn mở được, nội dung khớp, thì mới tin.
+== Vì sao nó nói chuyện cũ? | mystery
+@ paper : bot 14 sad ; 📅 36 y40 s0.8 ; card "Kiến thức của AI|Học tới một ngày nào đó|Sau đó: phải tìm trên mạng" 70 s1.0
+Có lúc bạn hỏi tin mới, mà nó nói chuyện của năm ngoái. Vì nó học từ sách báo tới một ngày nhất định rồi dừng.
+Sau ngày đó, nó chỉ biết nếu có tra mạng. Nên khi hỏi chuyện mới, hãy nói rõ: thông tin mới nhất, tìm trên mạng giúp tôi.
+== Hỏi sao cho khách quan | calm
+@ screen : bot 13 think ; ask "Nêu 3 điểm tốt và 3 điểm dở của nồi chiên không dầu." ; reply "Tốt: ít dầu, nhanh, dễ rửa.|Dở: ít chỗ, thức ăn dễ khô, tốn thêm chỗ để." +1
+Nếu bạn hỏi: nồi chiên có tốt không, nó dễ chiều theo ý bạn. Hãy hỏi cả hai mặt: ba điểm tốt, ba điểm dở.
+Câu hỏi công bằng thì câu trả lời mới công bằng.
+@ paper : bot 16 pointup sad ; card "Ba thứ luôn vào trang chính thức|Thủ tục, giấy tờ|Số điện thoại ngân hàng|Lịch và giá vé" 64 c=red
+Có ba thứ đừng lấy từ AI: thủ tục giấy tờ, số điện thoại ngân hàng, và giá vé. Hãy vào thẳng trang chính thức. Số điện thoại sai có thể dẫn bạn tới kẻ lừa đảo.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi kèm nguồn" 62 y20 s0.9
+Bài tập: hỏi AI về một món đồ bạn định mua, bắt nó ghi nguồn, rồi mở từng nguồn ra xem.
+Tập sau, chúng ta học kỹ hơn: cách kiểm chứng câu trả lời của AI trong ba bước. Theo dõi AI cho mọi người nhé.

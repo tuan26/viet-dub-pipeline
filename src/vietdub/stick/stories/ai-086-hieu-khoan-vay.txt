@@ -1,0 +1,31 @@
+title: AI cho mọi người #86: Dùng AI hiểu một khoản vay trước khi ký
+about: Lãi trên dư nợ gốc hay dư nợ giảm dần, phí ẩn, và dấu hiệu tín dụng đen.
+series: AI cho mọi người | 86
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, vay tiền, lãi suất, trả góp
+short: 3-5 | Trả góp 0% / có thật là 0 đồng? | Vay 20 triệu, trả tổng cộng bao nhiêu?
+== Chỉ hai triệu một tháng | calm
+@ shop : man 24 happy c=blue ; 🛵 48 y62 s1.4 ; "Chỉ 2 triệu một tháng!" 62 y14 s0.9
+Chỉ hai triệu một tháng thôi anh! Nghe nhẹ tênh. Nhưng trong bao nhiêu tháng? Và cộng lại là bao nhiêu?
+Có đúng một con số bạn cần biết: tổng số tiền phải trả.
+== Hỏi tổng số tiền | happy
+@ screen : bot 13 happy point ; ask "Tôi vay 20 triệu, trả 2 triệu mỗi tháng trong 12 tháng, thêm phí hồ sơ 500 nghìn. Tổng tôi trả bao nhiêu? Đắt hơn mua trả thẳng mấy đồng?" ; reply "2 triệu x 12 = 24 triệu|Thêm phí 500 nghìn = 24 triệu 500|Đắt hơn 4 triệu 500 nghìn" +1
+Đưa cho nó ba con số: vay bao nhiêu, trả mỗi tháng bao nhiêu, mấy tháng. Thêm cả phí hồ sơ, bảo hiểm.
+Vay hai mươi triệu, trả hai mươi bốn triệu rưỡi. Giờ thì bạn quyết định được: có đáng thêm bốn triệu rưỡi không?
+@ paper : bot 14 point ; steps "Hỏi nhân viên 4 câu|Tổng tôi phải trả là bao nhiêu?|Lãi tính trên nợ ban đầu hay nợ còn lại?|Trả sớm có bị phạt không?|Có bắt mua bảo hiểm không?" 63
+Rồi hỏi nhân viên bốn câu này, và xin họ viết ra giấy.
+== Hai kiểu tính lãi | mystery
+@ paper : bot 13 think ; table "Vay 20 triệu 12 tháng / lãi 1% tháng,Tổng lãi|Tính trên nợ ban đầu,2.400.000|Tính trên nợ còn lại,1.300.000" 63
+Cùng ghi một phần trăm một tháng, mà khác xa. Tính trên nợ ban đầu thì lãi hai triệu tư. Tính trên phần nợ còn lại thì khoảng một triệu ba.
+Chỉ khác một câu trong hợp đồng, mà khác hơn một triệu đồng.
+== Tránh xa | tense
+@ paper : bot 14 pointup sad ; card "Bỏ chạy nếu thấy|Vay qua app, đòi xem danh bạ|Đóng phí trước mới giải ngân|Lãi tính theo ngày|Không có hợp đồng rõ ràng" 63 c=red
+Bỏ chạy nếu ứng dụng vay đòi xem danh bạ, bắt đóng phí trước, tính lãi theo ngày. Đó là tín dụng đen.
+Lỡ vướng vào rồi thì nói với người nhà, và trình báo công an. Đừng vay chỗ này để trả chỗ kia.
+Còn chuyện nên vay hay không, đừng để AI quyết. Nó không phải là người trả nợ.
+@ yellow : bot 24 up happy ; "Bài tập: tính TỔNG phải trả" 62 y20 s0.80
+Bài tập: lấy một khoản trả góp trong nhà, và tính đúng một con số: tổng phải trả.
+Tập sau: chỉ cho ba mẹ dùng AI. Theo dõi AI cho mọi người nhé.

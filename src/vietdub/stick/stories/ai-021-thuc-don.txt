@@ -1,0 +1,30 @@
+title: AI cho mọi người #21: Dùng AI lên thực đơn cho cả nhà một tuần
+about: Lên thực đơn 7 ngày, kèm danh sách đi chợ, theo khẩu vị và túi tiền gia đình.
+series: AI cho mọi người | 21
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI nấu ăn, thực đơn gia đình
+short: 3-6 | Hôm nay ăn gì? / Hỏi AI 1 lần | Hết đau đầu câu hỏi: hôm nay ăn gì?
+== Câu hỏi khó nhất trong ngày | calm
+@ kitchen : woman 22 think c=red ; "Hôm nay ăn gì?" 58 y14 s1.1
+Hôm nay ăn gì? Câu hỏi bốn chữ mà ngày nào cũng làm khó người nấu cơm. Hỏi cả nhà thì ai cũng trả lời: gì cũng được.
+Vậy thì hỏi AI, và chỉ cần hỏi một lần cho cả tuần.
+== Một lần hỏi, bảy bữa tối | happy
+@ screen : bot 13 happy point ; ask "Nhà 4 người, 1 bé 5 tuổi. Lên thực đơn 7 bữa tối, món Việt, nấu dưới 45 phút, khoảng 150 nghìn một bữa. Bà không ăn cay." ; reply "Thứ 2: cá kho, canh cải.|Thứ 3: gà xào sả, canh bí.|Thứ 4: thịt luộc, rau muống..." +1
+Bạn kể: nhà bốn người, một bé năm tuổi, món Việt, nấu dưới bốn mươi lăm phút, và bà không ăn cay.
+Nó xếp luôn bảy bữa. Món nào nhà không thích, bạn nói: đổi thứ Tư thành món đậu hũ.
+@ screen : bot 13 happy point ; ask "Gộp thành danh sách đi chợ, chia theo quầy." ; reply "Thịt cá: 1 kg cá, 1 con gà...|Rau: cải, bí, rau muống...|Đồ khô: nước mắm, tiêu..." +1
+Rồi câu hay nhất: gộp thành danh sách đi chợ, chia theo quầy.
+Vậy là đi chợ một lần, khỏi quên món nào.
+== Kể gì để hợp nhà mình? | calm
+@ paper : bot 14 point ; card "Nhớ kể với AI|Mấy người, tuổi bao nhiêu|Ai dị ứng, ai kiêng món gì|Trong tủ còn những gì|Có bao nhiêu thời gian" 63
+Bốn điều nên kể: nhà mấy người, ai dị ứng hay kiêng món gì, trong tủ còn gì, và bạn có bao nhiêu thời gian.
+Kể thêm món còn trong tủ, nó sẽ ưu tiên dùng trước, đỡ phải bỏ đi.
+@ paper : bot 16 pointup sad ; card "Phải tự xem lại|Giá chợ: AI chỉ đoán|Món dễ gây dị ứng|Ăn kiêng vì bệnh: hỏi bác sĩ" 64 c=red
+Có ba chỗ phải tự xem lại. Giá chợ thì nó chỉ đoán. Món có đậu phộng hay hải sản, hãy dò kỹ nếu nhà có người dị ứng. Còn ăn kiêng vì tiểu đường, huyết áp, thì hỏi bác sĩ.
+@ kitchen : woman 20 happy c=red ; bot 38 happy ; card "Trước và sau|Trước: ngày nào cũng nghĩ|Sau: nghĩ 1 lần, nhẹ cả tuần" 74
+Trước đây, bảy ngày bạn nghĩ bảy lần. Bây giờ, mỗi tuần nghĩ một lần, năm phút, rồi dán lên tủ lạnh.
+@ yellow : bot 24 up happy ; "Bài tập: thực đơn 3 ngày tới" 62 y20 s0.79
+Bài tập: nhờ AI lên thực đơn ba ngày tới, dùng đúng những thứ đang có trong tủ lạnh nhà bạn.
+Tập sau: lên kế hoạch cho một chuyến đi chơi. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #42: AI dành cho kế toán: giải thích, đối chiếu, viết công thức
+about: Dùng AI đúng chỗ trong nghề cần chính xác từng đồng.
+series: AI cho mọi người | 42
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho kế toán, Excel kế toán
+short: 3-5 | Kế toán dùng AI / đúng chỗ này | Kế toán có nên dùng AI? Có, nhưng đừng giao số
+== Lệch hai nghìn đồng | tense
+@ office night : woman 20 crazy sit c=blue ; 🧮 42 y56 s1.1 ; "Lệch 2.000 đồng ở đâu?!" 62 y14 s0.9
+Cuối tháng, sổ lệch đúng hai nghìn đồng. Hai nghìn thôi, mà mất cả buổi tối để tìm.
+Trong nghề này, sai một số là sai tất cả. Vậy AI giúp được gì?
+== Nhờ AI chỉ cách tìm | happy
+@ screen : bot 13 happy point ; ask "Tôi có 2 danh sách trong Excel: cột A là sổ của tôi, cột B là sao kê ngân hàng. Chỉ cách tô màu những số chỉ có ở một bên." ; reply "Dùng Định dạng có điều kiện, công thức:|=COUNTIF($B:$B;$A2)=0|Ô được tô màu là số chưa khớp." +1
+Quy tắc vàng cho kế toán: đừng nhờ AI cộng số. Hãy nhờ nó chỉ cách để Excel tìm ra chỗ lệch.
+Excel tính thì không nhầm, còn AI giúp bạn viết công thức. Mỗi bên làm đúng việc của mình.
+@ paper : bot 13 happy ; table "Sổ của tôi,Ngân hàng|1.250.000,1.250.000|680.000,680.000|312.000,310.000" 62 ; "Đây rồi!" 62 y80 s0.9 c=red
+Và đây: ba trăm mười hai nghìn, bên kia ghi ba trăm mười. Lệch hai nghìn đồng.
+== Ba việc hợp với AI | calm
+@ paper : bot 14 point ; steps "Nên nhờ AI|Viết công thức, sửa lỗi Excel|Giải thích quy định bằng lời dễ|Soạn email nhắc công nợ" 63
+Viết công thức, sửa lỗi Excel. Giải thích một quy định bằng lời dễ hiểu. Và soạn email nhắc công nợ cho khéo.
+@ paper : bot 14 pointup sad ; card "Không giao cho AI|Tính thuế rồi nộp luôn|Trả lời thuế suất theo trí nhớ|Giữ sổ sách có tên, mã số thuế" 63 c=red
+Còn thuế suất, hạn nộp, mức phạt thì thay đổi theo năm. AI có thể nhớ quy định cũ. Luôn mở văn bản đang có hiệu lực, hoặc trang của cơ quan thuế.
+@ screen : bot 13 think ; ask "Quy định này áp dụng từ ngày nào? Tên văn bản là gì, để tôi tự tra?" ; reply "Tôi không chắc văn bản này còn hiệu lực. Bạn hãy tra số hiệu trên cổng thông tin chính thức." +1
+Mỗi lần hỏi quy định, hãy hỏi kèm tên văn bản và ngày áp dụng, để tự tra lại.
+Nó không đưa được, thì câu trả lời đó chưa dùng được.
+@ yellow : bot 24 up happy ; "Bài tập: tô màu số lệch" 62 y20 s0.9
+Bài tập: tạo hai cột số giả, cố tình làm lệch một số, và thử công thức tô màu vừa rồi.
+Tập sau dành cho nhân viên hành chính. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,35 @@
+title: AI cho mọi người #01: AI là gì? Tại sao ai cũng nên biết dùng?
+about: Bài học đầu tiên cho người chưa từng dùng AI: hiểu AI trong vài phút, không cần giỏi công nghệ.
+series: AI cho mọi người | 1
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI là gì, trí tuệ nhân tạo
+short: 4-7 | AI là gì? / Hiểu trong 1 phút | AI là gì? Giải thích cho người chưa biết gì
+== Bạn có thấy mình trong đây không? | calm
+@ room : elder 22 think c=blue ; 📱 42 y52 s0.9 ; "AI là gì vậy con?" 60 y14 s0.9
+Tivi nói về AI. Đồng nghiệp nói về AI. Con cháu cũng nói về AI. Còn bạn thì gật đầu cho qua, vì ngại hỏi lại: rốt cuộc AI là cái gì?
+@ yellow : bot 50 up happy ; "Xin chào, mình là Miu!" 50 y12 s1.0 +1
+Nếu đúng là vậy thì bạn đến đúng chỗ rồi.
+Mình là Miu, một chú robot. Trong loạt bài này, mình sẽ cùng bạn học AI từ con số không, thật chậm và thật dễ.
+== Người trợ lý không ngủ | happy
+@ office : woman 22 sit c=red ; bot 44 hold happy hold=📄 ; card "Trợ lý AI|Viết giúp bạn|Dịch giúp bạn|Giải thích giúp bạn" 74
+Hãy tưởng tượng bạn có một người trợ lý, lúc nào cũng sẵn sàng. Bạn nhờ viết, nhờ dịch, nhờ giải thích, người đó đều làm ngay.
+AI chính là người trợ lý đó. Nó là một chương trình máy tính đã được cho đọc rất nhiều chữ, nên biết cách trả lời bằng lời lẽ giống con người.
+@ screen : bot 13 point ; ask "Hãy giúp tôi viết một lời chúc sinh nhật dành cho đồng nghiệp." ; reply "Chúc chị Lan tuổi mới nhiều sức khỏe, luôn vui vẻ. Cảm ơn chị vì đã luôn giúp đỡ mọi người!" +1
+Bạn chỉ cần gõ bằng tiếng Việt, như đang nhắn tin cho một người quen. Ví dụ: hãy giúp tôi viết một lời chúc sinh nhật dành cho đồng nghiệp.
+Vài giây sau, AI đưa ra một lời chúc. Bạn đọc lại, sửa vài chữ cho đúng ý mình, rồi gửi đi. Vậy là bạn đã dùng AI rồi đó.
+== Nó làm việc như thế nào? | mystery
+@ paper : bot 18 think ; "Hôm nay trời..." 62 y26 s1.1 ; card "Chữ tiếp theo là gì?|đẹp|mưa|nắng" 62 y60
+Bạn có thể hình dung thế này. Khi mình nói: hôm nay trời, bạn đoán ngay chữ tiếp theo là đẹp, hoặc mưa. AI cũng đoán chữ tiếp theo như vậy, nhưng nó đã đọc nhiều sách báo tới mức đoán rất khéo.
+Nó không phải là người. Nó không có cảm xúc, không có ý muốn riêng. Nó là một công cụ, giống cái máy tính bỏ túi, chỉ khác là máy này làm việc với chữ.
+== Vì sao nên học ngay? | happy
+@ village clear : farmer 18 happy ; woman 36 happy ; oldman 54 happy ; bot 76 happy ; "Dành cho tất cả mọi người" 50 y12 s0.9
+Cô bán hàng dùng AI để viết lời giới thiệu món mới. Bác về hưu dùng AI để hiểu tờ giấy khó đọc. Anh nhân viên dùng AI để soạn báo cáo nhanh hơn. Không ai trong số họ biết lập trình.
+Bạn cũng không cần giỏi tiếng Anh. Và dù bạn hai mươi hay bảy mươi tuổi, bây giờ bắt đầu vẫn chưa muộn.
+@ paper : bot 18 pointup sad ; card "Nhớ kỹ điều này|AI có thể trả lời sai|Việc quan trọng: phải kiểm tra" 66 c=red
+Nhưng có một điều phải nhớ ngay từ bài đầu tiên. AI có thể sai, mà nói sai với giọng rất tự tin. Những chuyện quan trọng như sức khỏe, tiền bạc, giấy tờ, bạn luôn phải kiểm tra lại.
+== Bài tập nhỏ hôm nay | calm
+@ blue : bot 20 happy point ; steps "Việc của bạn|Nghĩ một việc hay ngại làm|Viết nó ra giấy|Mang tới bài sau" 66
+Hôm nay bạn chưa cần cài gì cả. Hãy nghĩ ra một việc bạn hay ngại làm, ví dụ viết đơn, viết tin nhắn, và ghi nó ra giấy.
+Ở tập sau, mình sẽ chỉ cho bạn thấy AI giúp được những gì trong một ngày bình thường. Theo dõi AI cho mọi người để học tiếp nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #99: 5 chuyện nhỏ có AI giúp trong một xóm bình thường
+about: Năm tình huống minh họa về người bình thường dùng AI đúng chỗ, và điều AI không làm thay.
+series: AI cho mọi người | 99
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, ứng dụng AI trong đời sống
+short: 2-4 | 5 chuyện nhỏ / trong một xóm | AI trong một xóm nhỏ: chuyện ai cũng làm được
+== Một xóm bình thường | calm
+@ village dawn : bot 24 happy ; "Xóm của Miu" 56 y14 s1.0
+Hôm nay Miu không dạy gì cả. Miu dắt bạn đi một vòng quanh xóm. Xóm này do Miu tưởng tượng ra, nhưng biết đâu, bạn sẽ gặp người quen.
+== Đầu xóm | happy
+@ village clear : granny 24 happy ; 🍲 42 y66 s0.9 ; "Bà Tư bán bún: bảng giá chữ to" 56 y14 s0.75
+Đầu xóm là bà Tư bán bún. Cháu nội chỉ bà bấm micro, đọc giá, và nó viết thành bảng giá chữ to. Bún thì vẫn là bà nấu, không ai thay được.
+@ village clear : oldman 24 happy phone c=brown ; 🌿 44 y66 s1.0 ; "Ông Năm: hỏi tên cây trong vườn" 56 y14 s0.75
+Kế bên là ông Năm. Ông chụp từng cái cây trong vườn, hỏi tên. Nó nói sai hai cây, ông khoái lắm, đi khoe cả xóm.
+@ village clear : woman 24 happy c=blue ; student 40 happy c=yellow ; "Mẹ con chị Hạnh: học tiếng Anh" 56 y14 s0.75
+Chị Hạnh mỗi tối học năm câu tiếng Anh cùng con gái. Hai mẹ con nói sai cùng lúc, rồi cười cùng lúc.
+== Cuối xóm | calm
+@ village dusk : man 24 happy c=green ; granny 42 happy ; "Anh Tâm: đọc thư cho má nghe" 56 y14 s0.75
+Anh Tâm làm xa, mỗi tuần viết thư cho má. Trước đây anh chỉ biết viết: con khỏe. Giờ AI hỏi anh: hôm nay có gì vui? Và lá thư dài ra, bằng chính chuyện của anh.
+@ village night : woman 24 happy c=purple ; 📱 40 y58 s0.8 ; "Cô Út: cúp máy kẻ lừa đảo" 56 y14 s0.8
+Còn cô Út thì nhận được cuộc gọi: mẹ ơi, chuyển tiền gấp. Cô hỏi: mật khẩu nhà mình là gì? Đầu dây bên kia im lặng, rồi cúp.
+Không cần công nghệ gì cả. Chỉ cần nhớ đúng một bài.
+== Điều giống nhau | happy
+@ village night stars : granny 14 happy ; oldman 28 happy c=brown ; woman 42 happy c=blue ; man 56 happy c=green ; bot 74 happy ; "Máy làm phần máy, người làm phần người" 50 y12 s0.7
+Năm nhà, năm chuyện, và có một điều giống nhau. Máy làm phần của máy. Còn nấu bún, thương vườn, cười với con, viết cho má, thì người làm.
+@ yellow hearts : bot 24 up happy ; "Bài tập: chuyện nhỏ của bạn" 62 y20 s0.80
+Bài tập: kể một chuyện nhỏ của nhà bạn ở phần bình luận.
+Tập sau là tập một trăm. Miu có đôi lời muốn nói. Theo dõi AI cho mọi người nhé.

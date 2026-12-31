@@ -1,0 +1,35 @@
+title: AI cho mọi người #02: AI giúp được gì trong một ngày của bạn?
+about: Từ sáng tới tối, AI có thể đỡ cho bạn những việc nào? Ví dụ rất đời thường.
+series: AI cho mọi người | 2
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, ứng dụng AI, AI trong cuộc sống
+short: 3-7 | Một ngày / có AI giúp | Một ngày bình thường có AI giúp thì khác gì?
+== Một ngày nhiều việc lặt vặt | calm
+@ kitchen : woman 24 think c=red ; "Tối nay ăn gì?" 60 y14 s1.0 ; "Email chưa trả lời..." 66 y32 s0.8 +1
+Sáng nghĩ xem hôm nay nấu gì. Trưa ngồi nặn từng chữ để trả lời email. Tối con hỏi bài mà mình quên sạch.
+Những việc đó không khó. Chúng chỉ làm mình mệt. Và đó chính là loại việc mà AI giúp tốt nhất.
+== Từ sáng tới tối | happy
+@ kitchen : woman 12 happy c=red ; bot 28 happy ; 🥚 45 y62 s0.6 ; 🍅 54 y62 s0.6 ; card "Bữa sáng 15 phút|Trứng xào cà chua|Canh rau nấu nhanh" 76
+Sáu giờ sáng. Trong tủ lạnh còn trứng và cà chua. Bạn hỏi AI: nấu gì trong mười lăm phút? Nó gợi ý món, kèm cách làm từng bước.
+@ screen : bot 13 point ; ask "Viết giúp tôi email xin dời cuộc họp sang chiều thứ Năm, giọng lịch sự." ; reply "Kính gửi anh Nam, em xin phép dời cuộc họp sang chiều thứ Năm. Anh có tiện lúc 14 giờ không ạ?" +1
+Mười giờ. Bạn cần dời một cuộc họp mà ngại viết. Bạn nhờ: viết giúp tôi email xin dời cuộc họp, giọng lịch sự.
+Vài giây là có bản nháp. Bạn sửa lại giờ, sửa lại tên, rồi gửi.
+@ hospital : oldman 24 think ; 📄 44 y50 s1.2 ; bot 66 point L ; "Đọc giúp chữ khó hiểu" 50 y12 s0.9
+Ba giờ chiều. Ba bạn cầm tờ hướng dẫn toàn chữ chuyên môn. AI có thể giải thích lại bằng lời dễ hiểu, để ba biết nên hỏi thêm bác sĩ điều gì.
+@ room night : kid 24 sit think ; 📚 40 y60 s0.8 ; bot 64 happy ; "Giải thích, không làm hộ" 50 y12 s0.9
+Tám giờ tối. Con hỏi phân số là gì. AI có thể lấy ví dụ bằng cái bánh pizza cho con dễ hình dung. Một ngày, bốn việc, và bạn nhẹ đầu hơn nhiều.
+== Bốn nhóm việc AI làm tốt | calm
+@ paper : bot 17 happy point ; card "AI làm tốt việc gì?|Viết và sửa chữ|Tóm tắt, giải thích|Gợi ý ý tưởng|Dịch ngôn ngữ" 66
+Bạn chỉ cần nhớ bốn nhóm. Một là viết và sửa chữ. Hai là tóm tắt và giải thích. Ba là gợi ý khi bạn bí ý tưởng. Bốn là dịch ngôn ngữ.
+Gặp việc nào rơi vào bốn nhóm này, hãy thử nhờ AI trước, rồi mình hoàn thiện sau.
+@ paper : bot 17 sad ; card "Đừng giao hẳn cho AI|Khám và chữa bệnh|Quyết định tiền lớn|Việc pháp lý" 66 c=red
+Còn những việc này thì đừng giao hẳn cho nó: chẩn bệnh, quyết định một khoản tiền lớn, hay chuyện pháp lý. Ở đó, AI chỉ giúp bạn chuẩn bị câu hỏi, còn người quyết định phải là bạn và người có chuyên môn.
+== Trước và sau | happy
+@ blue : man 20 sad c=grey ; man 78 happy c=green ; arrow 32 55 64 55 c=green ; "30 phút nặn chữ" 22 y16 s0.8 ; "5 phút sửa nháp" 76 y16 s0.8 +1
+Trước đây, bạn ngồi nhìn trang giấy trắng, nghĩ mãi không ra câu mở đầu.
+Bây giờ, bạn có ngay một bản nháp để sửa. Sửa thì luôn dễ hơn là viết từ đầu.
+@ yellow : bot 24 up happy ; steps "Thử ngay hôm nay|Chọn một việc nhỏ|Để dành cho bài sau" 68
+Bài tập hôm nay: trong bốn nhóm việc vừa rồi, bạn hay gặp nhóm nào nhất? Chọn một việc nhỏ thôi, và để dành.
+Tập sau, chúng ta sẽ làm quen với ba cái tên bạn nghe nhiều nhất: ChatGPT, Claude và Gemini. Theo dõi AI cho mọi người để không lỡ bài nhé.

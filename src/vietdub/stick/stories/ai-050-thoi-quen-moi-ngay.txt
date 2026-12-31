@@ -1,0 +1,30 @@
+title: AI cho mọi người #50: Xây thói quen dùng AI mỗi ngày trong 10 phút
+about: Kế hoạch 7 ngày cho người mới, và cách dùng AI mà không bị phụ thuộc.
+series: AI cho mọi người | 50
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, thói quen dùng AI, học AI mỗi ngày
+short: 3-5 | 7 ngày đầu tiên / với AI | Học AI 50 bài rồi, làm sao để không quên?
+== Xem rồi quên | calm
+@ room : man 20 sleepy sit c=blue ; 📺 42 y54 s1.2 ; "Xem hay quá... rồi quên" 62 y14 s0.9
+Bạn đã đi được nửa chặng đường, năm mươi bài. Nhưng xem mà không làm, thì một tuần là quên gần hết.
+Hôm nay không học thêm gì mới. Hôm nay mình biến những gì đã học thành thói quen.
+== Bảy ngày, bảy việc nhỏ | happy
+@ paper : bot 13 point ; table "Ngày,Việc 10 phút|Thứ 2,Viết 1 tin nhắn khó|Thứ 3,Hỏi 1 chữ chưa hiểu|Thứ 4,Thực đơn 3 ngày|Thứ 5,Tóm tắt 1 bài dài|Thứ 6,Xếp việc tuần sau|Cuối tuần,Chỉ lại cho 1 người" 63
+Mỗi ngày mười phút, một việc nhỏ. Thứ Hai viết một tin nhắn khó. Thứ Ba hỏi một chữ chưa hiểu. Thứ Tư lên thực đơn. Thứ Năm tóm tắt một bài dài. Thứ Sáu xếp việc tuần sau.
+Cuối tuần là việc quan trọng nhất: chỉ lại cho một người khác. Dạy được người khác, là bạn đã thật sự hiểu.
+@ kitchen clear : woman 20 happy hold c=red hold=☕ ; card "Gắn vào việc sẵn có|Uống cà phê xong: hỏi 1 câu|Trước khi tắt máy: xếp việc mai" 74
+Mẹo để khỏi quên: gắn nó vào một việc bạn đang làm sẵn. Uống cà phê xong thì hỏi một câu. Trước khi tắt máy thì xếp việc ngày mai.
+== Sổ tay câu hỏi | calm
+@ paper : bot 13 happy ; card "Lưu lại câu hỏi hay|Câu nào ra kết quả tốt: chép lại|Để trong ghi chú điện thoại|Lần sau chỉ thay vài chữ" 63
+Hãy lập một cuốn sổ tay câu hỏi. Câu nào cho kết quả tốt thì chép lại. Một tháng sau, bạn có chừng hai mươi câu dùng đi dùng lại, và đó là tài sản riêng của bạn.
+== Dùng mà không lệ thuộc | mystery
+@ paper : bot 14 pointup sad ; card "Giữ đầu óc của mình|Nghĩ 2 phút trước khi hỏi|Tự viết những điều riêng tư|Mỗi tuần 1 ngày không AI" 63 c=orange
+Nhưng cũng phải giữ đầu óc của mình. Trước khi hỏi, hãy tự nghĩ hai phút. Thư cho người thương thì tự viết. Và mỗi tuần, thử một ngày không cần tới nó.
+AI giống như cái xe máy. Đi xa thì tiện, nhưng bạn vẫn phải đi bộ để đôi chân khỏe.
+@ blue : bot 18 happy ; card "Bạn đã biết|Hỏi sao cho trúng ý|Dò lại câu trả lời|Giữ thông tin riêng" 63
+Nhìn lại nhé. Bạn đã biết hỏi sao cho trúng ý, biết dò lại câu trả lời, biết giữ thông tin riêng. Năm mươi bài trước, bạn còn hỏi AI là gì.
+@ yellow : bot 24 up happy ; "Xong Phần 5!" 62 y18 s1.1 ; "Bài tập: bắt đầu tuần 7 ngày" 62 y38 s0.7 +1
+Bài tập: ngày mai bắt đầu tuần bảy ngày của bạn, và viết ở phần bình luận: ngày đầu bạn làm việc gì.
+Từ tập sau, chúng ta bước sang một chuyện rất mới: AI không chỉ trả lời, mà còn biết làm việc. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,29 @@
+title: AI cho mọi người #98: Kế hoạch 30 ngày học AI cho người mới bắt đầu
+about: Mỗi ngày 10 phút, 4 tuần, mỗi tuần một mục tiêu rõ ràng, không tốn tiền.
+series: AI cho mọi người | 98
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, lộ trình học AI, học AI miễn phí
+short: 3-5 | 30 ngày học AI / mỗi ngày 10 phút | Bắt đầu từ số 0: lộ trình 30 ngày, miễn phí
+== Bắt đầu từ đâu? | calm
+@ village dawn : woman 24 think c=pink ; "Gần 100 bài, xem từ đâu?" 58 y14 s0.8
+Gần một trăm bài, biết xem từ đâu? Nếu bạn vừa tới đây, hay muốn rủ một người bạn học cùng, thì đây là lộ trình ba mươi ngày.
+Mỗi ngày mười phút. Không tốn đồng nào.
+== Bốn tuần | happy
+@ paper : bot 13 point ; table "Tuần,Mục tiêu,Xem tập|1,Có tài khoản và hỏi được,1 - 8|2,Hỏi trúng ý và biết dò lại,11 - 20|3,Dùng cho việc nhà,21 - 30|4,Dùng cho việc làm,31 - 50" 63
+Tuần một: có tài khoản, và hỏi được câu đầu tiên. Xem tập một tới tập tám. Tuần hai: hỏi trúng ý, và biết dò lại. Tập mười một tới hai mươi.
+Tuần ba: dùng cho việc nhà. Tuần bốn: dùng cho việc làm, chọn đúng nghề của bạn mà xem.
+@ paper : bot 14 point ; steps "Mỗi ngày 10 phút|3 phút: xem 1 tập|5 phút: làm bài tập|2 phút: ghi lại 1 câu hay" 63
+Ba phút xem, năm phút làm, hai phút ghi lại. Phần làm phải dài hơn phần xem.
+== Chọn một dự án nhỏ | happy
+@ screen : bot 13 happy point ; ask "Tôi muốn sau 30 ngày làm được 1 thứ thật: tập công thức nấu ăn của mẹ. Chia thành 4 tuần, mỗi tuần 1 phần nhỏ." ; reply "Tuần 1: hỏi mẹ 5 món, ghi âm.|Tuần 2: chép thành công thức.|Tuần 3: nấu thử, chụp ảnh.|Tuần 4: dàn trang, in 5 cuốn." +1
+Người bỏ cuộc thường là vì học mà không có gì để làm. Hãy chọn một dự án nhỏ, thật ý nghĩa với bạn.
+Ví dụ một tập công thức nấu ăn của mẹ. Ba mươi ngày sau, bạn không chỉ biết dùng AI, bạn còn có một món quà.
+@ paper : bot 14 pointup sad ; card "Dễ bỏ cuộc vì|Học 2 tiếng ngày đầu|Tải cùng lúc 10 ứng dụng|Lỡ 1 ngày rồi nghỉ luôn" 63 c=orange
+Ba cách bỏ cuộc nhanh nhất: học hai tiếng ngay ngày đầu, tải một lúc mười ứng dụng, và lỡ một ngày thì nghỉ luôn. Lỡ thì mai học tiếp, không ai trừ điểm.
+@ street clear : woman 24 happy c=pink ; granny 40 happy ; "Rủ thêm 1 người học cùng" 54 y14 s0.8
+Và rủ thêm một người học cùng. Có người hỏi: hôm nay học chưa, thì khó mà bỏ lắm.
+@ yellow : bot 24 up happy ; "Ngày 1 là hôm nay!" 62 y20 s1.0
+Bài tập: viết ở phần bình luận chữ ngày một, và dự án nhỏ của bạn.
+Tập sau: nhìn lại những chuyện nhỏ mà AI đã giúp. Theo dõi AI cho mọi người nhé.

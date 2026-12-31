@@ -1,0 +1,30 @@
+title: AI cho mọi người #33: Dùng AI sửa lỗi chính tả và câu từ tiếng Việt
+about: Sửa lỗi mà không mất giọng của mình, và cách xem AI đã sửa những gì.
+series: AI cho mọi người | 33
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, sửa lỗi chính tả, AI sửa văn
+short: 3-4 | Sửa chính tả / trong 10 giây | Đừng gửi đi khi chưa nhờ AI đọc lại
+== Một dấu hỏi, cả phòng cười | calm
+@ office : woman 20 shock c=pink ; "Chúc anh mau khỏi / khỏe?" 60 y14 s0.8 ; 📄 42 y52 s1.0
+Gửi báo cáo xong mới thấy: chia sẻ viết thành chia xẻ, sáp nhập viết thành sát nhập. Bấm thu hồi thì đã trễ.
+Mười giây nhờ AI đọc lại, là tránh được cảnh này.
+== Sửa, và nói đã sửa gì | happy
+@ screen : bot 13 happy point ; ask "Sửa lỗi chính tả, dấu câu. Giữ nguyên giọng văn của tôi. Liệt kê những chỗ đã sửa: 'Công ty sẻ xát nhập 2 phòng, mong mọi người chia xẻ.'" ; reply "Công ty sẽ sáp nhập 2 phòng, mong mọi người chia sẻ.|Đã sửa: sẻ thành sẽ, xát nhập thành sáp nhập, chia xẻ thành chia sẻ." +1
+Có hai chữ rất quan trọng: giữ nguyên. Sửa lỗi chính tả, dấu câu, giữ nguyên giọng văn của tôi, và liệt kê những chỗ đã sửa.
+Nhìn danh sách, bạn biết nó sửa đúng hay sửa bậy. Và bạn cũng nhớ luôn cho lần sau.
+== Ba mức sửa | calm
+@ paper : bot 13 point ; table "Mức,Bạn nói|Nhẹ,Chỉ sửa chính tả|Vừa,Sửa câu lủng củng / giữ ý|Mạnh,Viết lại gọn hơn một nửa" 63
+Bạn chọn được ba mức. Nhẹ: chỉ sửa chính tả. Vừa: sửa câu lủng củng, giữ ý. Mạnh: viết lại cho gọn hơn một nửa.
+Không nói mức nào, nó thường viết lại hết, và bài của bạn nghe như của ai khác.
+@ screen : bot 13 happy ; ask "Câu nào trong bài này khó hiểu nhất với người đọc lần đầu? Vì sao?" ; reply "Câu 4: dài 52 chữ, có 3 ý. Nên tách làm 3 câu ngắn." +1
+Muốn viết hay lên thì hỏi câu này: câu nào trong bài khó hiểu nhất, vì sao?
+Bạn sửa bằng tay. Làm mười lần như vậy, bạn sẽ viết tốt hơn hẳn, kể cả khi không có AI.
+== Chỗ nó hay sửa nhầm | tense
+@ paper : bot 14 pointup sad ; card "Dễ bị sửa nhầm|Tên người, tên công ty|Từ chuyên ngành|Từ địa phương|Lời trích dẫn" 63 c=red
+Nó hay sửa nhầm tên riêng, từ chuyên ngành, từ địa phương. Và lời trích của người khác thì không được sửa, dù có sai.
+Dặn trước một câu: đừng đổi tên riêng và số liệu. Rồi vẫn liếc lại một lượt.
+@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin đã gửi" 62 y20 s0.76
+Bài tập: lấy một email bạn đã gửi tuần này, nhờ nó tìm lỗi. Có khi bạn sẽ giật mình.
+Tập sau, nhiều người chờ nhất: viết công thức Excel mà không cần nhớ công thức. Theo dõi AI cho mọi người nhé.

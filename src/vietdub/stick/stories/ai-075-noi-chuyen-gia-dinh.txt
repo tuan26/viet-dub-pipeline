@@ -1,0 +1,28 @@
+title: AI cho mọi người #75: Dùng AI chuẩn bị cho cuộc nói chuyện khó trong gia đình
+about: Xin lỗi, góp ý, nói lời khó nói: tập trước để không làm nhau đau.
+series: AI cho mọi người | 75
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, giao tiếp gia đình, cách xin lỗi
+short: 2-4 | Giận nhau rồi / mở lời sao đây? | Muốn làm hòa mà không biết nói gì
+== Hai ngày không nói chuyện | calm
+@ room night : man 24 sad R c=blue ; woman 72 sad L c=red ; "..." 48 y40 s1.4
+Hai ngày rồi, hai người đi qua nhau mà không nói câu nào. Ai cũng muốn làm hòa, mà không biết mở lời làm sao.
+== Tập trước một câu | happy
+@ screen : bot 13 happy point ; ask "Tôi quên ngày giỗ ba vợ, vợ buồn 2 ngày nay. Tôi muốn xin lỗi thật lòng, không bào chữa. Gợi ý cách mở lời. Chỉ ra câu nào nghe như đổ lỗi." ; reply "'Anh quên ngày giỗ ba. Anh biết ngày đó quan trọng với em. Anh xin lỗi.'|Tránh: 'Tại dạo này anh bận quá.'" +1
+Kể thật chuyện gì đã xảy ra. Và dặn: chỉ ra giúp tôi câu nào nghe như đổ lỗi.
+Anh quên ngày giỗ ba. Anh biết ngày đó quan trọng với em. Anh xin lỗi. Dừng ở đó. Đừng thêm: tại anh bận.
+@ paper : bot 14 point ; steps "Lời xin lỗi đủ 3 phần|Nói đúng việc mình đã làm|Nói mình hiểu người kia buồn|Nói mình sẽ làm gì khác đi" 63
+Lời xin lỗi có ba phần: nói đúng việc mình làm, nói mình hiểu người kia, và nói mình sẽ làm gì khác đi.
+== Nhìn từ phía bên kia | mystery
+@ screen : bot 13 think ; ask "Con gái 16 tuổi nói tôi 'không bao giờ nghe con'. Thử đứng về phía con, con đang muốn nói gì?" ; reply "Có thể con muốn được nghe hết câu trước khi nhận lời khuyên. Bạn thử hỏi: 'Con muốn mẹ giúp, hay chỉ muốn mẹ nghe?'" +1
+Có một câu hỏi rất hay: hãy đứng về phía người kia. Nó không biết rõ con bạn, nên chỉ đoán thôi, nhưng đủ để mình dịu lại.
+Con muốn mẹ giúp, hay chỉ muốn mẹ nghe? Câu này, bạn có thể hỏi ngay tối nay.
+== Đừng để máy nói thay | tense
+@ paper : bot 14 pointup sad ; card "Đừng|Chép nguyên tin AI viết để gửi|Chỉ kể phần có lợi cho mình|Hỏi AI: ai đúng, ai sai?" 63 c=red
+Đừng chép nguyên tin rồi gửi. Người thương mình nhận ra ngay. Và đừng hỏi AI ai đúng ai sai, vì nó chỉ nghe được một phía.
+Nếu trong nhà có bạo lực, thì đừng tập nói nữa. Hãy tìm nơi an toàn, và gọi người giúp. Tổng đài bảo vệ trẻ em là một một một.
+@ yellow hearts : bot 24 up happy ; "Bài tập: hỏi 'giúp, hay chỉ nghe?'" 62 y20 s0.65
+Bài tập tối nay: khi một người thân than thở, hãy hỏi: muốn mình giúp, hay chỉ muốn mình nghe?
+Tập sau dành cho học sinh, sinh viên mùa thi. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #92: Cùng một việc, giao cho 3 AI: tự so sánh thế nào?
+about: Cách tự chấm điểm ChatGPT, Claude, Gemini công bằng với việc của chính bạn.
+series: AI cho mọi người | 92
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, so sánh ChatGPT Claude Gemini
+short: 3-5 | Cái nào giỏi nhất? / Tự chấm đi | ChatGPT, Claude, Gemini: tự thi, tự chấm điểm
+== Ai giỏi nhất? | calm
+@ hall : bot 24 happy ; bot 46 happy ; bot 68 happy ; "Ai giỏi nhất đây?" 50 y12 s0.9
+Ngày nào trên mạng cũng có bảng xếp hạng: cái này nhất, cái kia nhì. Tuần sau lại đổi.
+Cách tốt nhất là tự làm giám khảo, với đúng việc của bạn.
+== Cuộc thi ba vòng | happy
+@ paper : bot 14 point ; steps "Đề thi của bạn|Vòng 1: viết 1 tin nhắn thật|Vòng 2: giải thích 1 điều khó|Vòng 3: hỏi điều bạn rất rành" 63
+Chuẩn bị ba đề. Đề một: viết một tin nhắn thật bạn đang cần. Đề hai: giải thích một điều khó. Đề ba: hỏi về điều bạn rất rành, để bắt lỗi.
+Gửi y nguyên từng chữ cho cả ba. Khác một chữ là không công bằng nữa.
+@ paper : bot 13 happy ; table "Chấm 1 tới 5,AI số 1,AI số 2,AI số 3|Đúng ý,...,...,...|Dễ đọc,...,...,...|Không bịa,...,...,..." 63
+Chấm ba cột: đúng ý, dễ đọc, không bịa. Mỗi ô từ một tới năm điểm.
+== Chấm cho công bằng | mystery
+@ paper : bot 13 think ; card "Mẹo của giám khảo|Che tên, nhờ người khác đọc|Thử 3 lần, không phải 1|Thử lại sau vài tháng" 63 c=orange
+Muốn công bằng, hãy chép ba câu trả lời ra giấy, che tên, và nhờ một người khác chọn. Có khi bạn sẽ bất ngờ.
+Thử ba lần, vì cùng một câu mà mỗi lần nó trả lời một khác. Và vài tháng sau thì thử lại, vì hãng nào cũng cập nhật.
+== Kết quả của Miu? | happy
+@ blue : bot 24 shrug happy ; "Miu không nói đâu!" 62 y18 s0.9 ; card "Vì thật ra|Người viết giỏi, người tính giỏi|Có người dùng 2 cái cùng lúc|Hợp với bạn là nhất" 64 y58
+Bạn hỏi Miu chọn cái nào? Miu không nói đâu. Vì người hay viết và người hay tính sẽ chọn khác nhau. Nhiều người dùng hai cái cùng lúc: cái này viết, cái kia soi lỗi.
+@ screen : bot 13 happy ; ask "Đây là câu trả lời của một AI khác. Tìm chỗ sai hoặc thiếu." ; reply "Đoạn 2 thiếu nguồn. Con số 70% nên kiểm tra lại."
+Đây là mẹo rất hay: lấy câu trả lời của AI này, đưa cho AI kia tìm lỗi. Hai cái cùng sai một chỗ thì vẫn có thể, nên chuyện lớn vẫn phải tìm nguồn thật.
+@ yellow : bot 24 up happy ; "Bài tập: tổ chức cuộc thi" 62 y20 s0.9
+Bài tập: tổ chức cuộc thi của bạn, và viết kết quả ở phần bình luận, kèm đề bài nhé.
+Tập sau: năm phút chỉnh lại quyền riêng tư. Theo dõi AI cho mọi người nhé.

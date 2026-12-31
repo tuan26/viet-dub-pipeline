@@ -1,0 +1,32 @@
+title: AI cho mọi người #05: Cách dùng Gemini miễn phí bằng tài khoản Google
+about: Có Gmail là dùng được Gemini. Hướng dẫn mở, hỏi, gửi ảnh và những lưu ý.
+series: AI cho mọi người | 5
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, Gemini, Google Gemini, cách dùng Gemini
+short: 3-6 | Có Gmail / là có Gemini | Có Gmail là dùng được AI này miễn phí
+== Có thể bạn đã có sẵn | calm
+@ room : woman 22 think c=red ; 📱 42 y52 s1.0 ; "Lại phải đăng ký nữa à?" 64 y16 s0.8
+Bạn ngại phải tạo thêm một tài khoản, nhớ thêm một mật khẩu? Vậy thì Gemini có thể là chỗ bắt đầu nhẹ nhàng nhất.
+Nó là trợ lý AI của Google. Nếu bạn đang dùng Gmail, hay một chiếc điện thoại Android, thì bạn đã có sẵn chìa khóa rồi.
+== Mở Gemini | happy
+@ paper : bot 15 point ; "gemini.google.com" 62 y30 s1.2 ; "Đăng nhập bằng Gmail" 62 y54 s0.9 +1
+Trên máy tính, bạn gõ địa chỉ: gemini chấm google chấm com. Đăng nhập bằng tài khoản Gmail của mình.
+Trên điện thoại, mở kho ứng dụng, tìm chữ Gemini, và nhớ xem tên nhà phát triển có phải là Google không.
+@ screen : bot 13 happy point ; ask "Cuối tuần này nhà tôi có 4 người, muốn đi chơi gần Hà Nội trong một ngày. Gợi ý giúp tôi." ; reply "Gợi ý: Ba Vì, Đường Lâm, Tam Đảo. Nhà bạn có trẻ nhỏ hay người lớn tuổi đi cùng không?" +1
+Rồi bạn hỏi, bằng tiếng Việt bình thường. Ví dụ: nhà tôi có bốn người, muốn đi chơi gần Hà Nội trong một ngày, gợi ý giúp tôi.
+Nó đưa ra vài chỗ, rồi hỏi lại để hiểu nhà bạn hơn. Bạn cứ trả lời tiếp, câu sau sẽ sát ý hơn câu trước.
+== Chụp ảnh rồi hỏi | happy
+@ kitchen : woman 20 hold hold=📱 ; 🌿 42 y56 s1.2 ; bot 66 happy L ; "Cây này là cây gì?" 50 y12 s0.9
+Bạn cũng có thể gửi ảnh. Thấy một cái cây lạ, một món đồ không biết dùng, bạn chụp lại, bấm vào nút thêm hình, rồi hỏi: đây là cái gì?
+Nhớ rằng nó đoán, và có thể đoán nhầm. Nhất là nấm và cây dại: đừng bao giờ ăn chỉ vì AI nói là ăn được.
+== Kiểm tra lại câu trả lời | tense
+@ screen : bot 13 think ; ask "Chỗ đó mở cửa mấy giờ? Cho tôi nguồn." ; reply "Theo trang chính thức là 8 giờ. Bạn nên gọi điện xác nhận trước khi đi." +1
+Với những thứ hay thay đổi, như giờ mở cửa, giá vé, thời tiết, bạn hãy hỏi thêm: cho tôi nguồn.
+Rồi bấm vào nguồn mà xem. Nếu nó không đưa được nguồn rõ ràng, thì coi như chưa chắc, và gọi điện hỏi thẳng cho yên tâm.
+@ paper : bot 16 pointup ; card "Bản miễn phí|Hỏi đáp, gửi ảnh, soạn văn bản|Có giới hạn lượt dùng|Tính năng có thể khác theo nơi ở" 64
+Bản miễn phí làm được phần lớn việc hằng ngày, nhưng có giới hạn lượt. Một số tính năng mới mở ở nước ngoài trước, nên máy bạn chưa có thì cũng đừng lo.
+@ paper : bot 16 pointup sad ; card "Giữ riêng tư|Xem phần Hoạt động|Tắt lưu nếu bạn muốn|Đừng gửi giấy tờ cá nhân" 64 c=red
+Về riêng tư, trong phần cài đặt có mục Hoạt động. Ở đó bạn xem lại được những gì mình đã hỏi, xóa đi, hoặc tắt việc lưu lại.
+@ yellow : bot 24 up happy ; "Bài tập: chụp 1 thứ và hỏi" 62 y20 s0.8
+Bài tập hôm nay: chụp một món đồ trong nhà mà bạn chưa hiểu hết công dụng, rồi hỏi Gemini cách dùng.
+Tập sau, chúng ta làm quen với Claude. Theo dõi AI cho mọi người để học tiếp nhé.

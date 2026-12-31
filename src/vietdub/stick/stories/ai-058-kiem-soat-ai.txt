@@ -1,0 +1,32 @@
+title: AI cho mọi người #58: Cách kiểm soát AI khi cho nó quyền làm việc trên máy
+about: Quyền tối thiểu, hỏi trước khi làm việc lớn, sao lưu và nút dừng.
+series: AI cho mọi người | 58
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, an toàn AI, kiểm soát AI Agent
+short: 3-6 | Giao quyền cho AI? / Giữ 4 dây cương | 4 điều phải làm trước khi cho AI đụng vào máy
+== Giao chìa khóa nhà | tense
+@ room : man 20 think c=blue ; 🔑 40 y44 s1.1 ; bot 56 happy L ; "Đưa hết chùm chìa khóa?" 62 y12 s0.8
+Bạn thuê người tới dọn bếp. Bạn đưa chìa khóa bếp, hay đưa luôn cả chìa khóa két sắt?
+Giao quyền cho AI trên máy tính cũng y như vậy.
+== Bốn sợi dây cương | happy
+@ paper : bot 14 point ; steps "4 dây cương|Cho đúng quyền cần dùng|Bắt hỏi trước việc lớn|Sao lưu trước khi làm|Biết nút dừng ở đâu" 63
+Một, chỉ cho đúng quyền cần dùng. Dọn thư mục ảnh thì chỉ cho vào thư mục ảnh. Hai, bắt nó hỏi trước khi làm việc lớn.
+Ba, sao lưu trước. Bốn, biết nút dừng nằm ở đâu, trước khi bấm nút chạy.
+@ screen : bot 13 happy point ; ask "Dọn thư mục Tải xuống. Chỉ được đề xuất, chưa được làm. KHÔNG xóa gì, chỉ chuyển vào thư mục 'Chờ xóa'. Hỏi tôi trước khi bắt đầu." ; reply "Tôi đề xuất: 40 ảnh vào Hình, 12 PDF vào Tài liệu, 25 tệp cũ vào Chờ xóa. Bạn đồng ý không?" +1
+Câu dặn mẫu đây: chỉ đề xuất, chưa được làm. Không xóa gì, chỉ chuyển vào thư mục chờ xóa. Hỏi tôi trước.
+Nhờ vậy, dù nó hiểu sai, bạn vẫn lấy lại được mọi thứ.
+== Việc nào phải dừng để hỏi? | calm
+@ paper : bot 13 think ; table "Để nó tự làm,Phải hỏi bạn trước|Đọc / tìm / soạn nháp,Gửi thư cho người khác|Xếp tệp vào thư mục,Xóa vĩnh viễn|Tính trên bản sao,Trả tiền / cài phần mềm" 63
+Chia làm hai cột. Đọc, tìm, soạn nháp thì để nó tự làm. Gửi đi, xóa, trả tiền, cài phần mềm thì phải hỏi bạn.
+Dễ nhớ nhất là: cái gì không rút lại được, thì phải hỏi.
+== Lừa AI để lừa bạn | tense
+@ paper : bot 14 sad pointup ; "Trang web có thể giấu lời dụ AI" 62 y18 s0.8 ; card "Phòng tránh|Không mở ngân hàng khi AI đọc trang lạ|Làm điều không nhờ: dừng ngay" 62 y58 c=red
+Có một mánh mới: kẻ xấu giấu câu lệnh trong trang web hay email. AI đọc vào, tưởng là lời bạn dặn, rồi làm theo.
+Vì vậy, đừng để nó vừa đọc trang lạ, vừa có quyền vào email hay ngân hàng của bạn. Thấy nó làm điều bạn không nhờ, dừng ngay.
+@ office : woman 20 happy sit c=red ; bot 36 happy ; card "Sau mỗi lần làm|Xem lại nó đã làm gì|Thu quyền không cần nữa" 74
+Làm xong, xem lại danh sách những gì nó đã làm, và thu lại quyền không cần nữa. Tin tưởng thì vẫn tin, nhưng chìa khóa thì cất.
+@ yellow : bot 24 up happy ; "Bài tập: tập sao lưu 1 thư mục" 62 y20 s0.73
+Bài tập: chép một thư mục quan trọng sang ổ cứng ngoài hoặc lên đám mây. Việc này có ích, dù bạn có dùng AI hay không.
+Tập sau: thử một trợ lý AI ngay trên máy Windows. Theo dõi AI cho mọi người nhé.

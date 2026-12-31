@@ -1,0 +1,32 @@
+title: AI cho mọi người #46: AI dành cho người bán hàng online: bài đăng, ảnh, tin nhắn
+about: Viết bài giới thiệu thật và có hồn, lên lịch đăng, trả lời khách nhanh.
+series: AI cho mọi người | 46
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI bán hàng online, viết bài bán hàng
+short: 2-4 | Bán online / hết bí bài đăng | Bài bán hàng bằng AI mà không giống AI
+== Bí bài | calm
+@ room : woman 20 think sit c=pink ; 📱 42 y54 s1.0 ; "Hôm nay đăng gì đây?" 62 y14 s0.9
+Mỗi sáng, câu hỏi lại quay về: hôm nay đăng gì? Nhờ AI viết thì ra một bài đầy chữ tuyệt vời, đẳng cấp, sang trọng. Đọc là biết máy viết, và khách lướt qua.
+== Đưa chuyện thật cho nó | happy
+@ screen : bot 13 happy point ; ask "Viết bài bán mắm cá linh. Chuyện thật: má tôi ủ 8 tháng, mùa nước nổi mới có, năm nay chỉ 60 hũ. Giọng mộc mạc miền Tây. Cấm dùng: tuyệt vời, đẳng cấp, số 1." ; reply "Mùa nước nổi năm rồi, má tui ủ được 60 hũ mắm cá linh. Tám tháng, tới bữa nay mới mở nắp..." +1
+Bí quyết là đưa chuyện thật. Má tôi ủ tám tháng, mùa nước nổi mới có, năm nay chỉ sáu mươi hũ. Rồi cấm nó dùng những chữ sáo rỗng.
+Đọc lên nghe được cả mùi bếp. Không ai chép được bài này, vì chuyện đó là của nhà bạn.
+@ paper : bot 14 point ; steps "Kể cho AI 3 điều thật|Ai làm ra món này?|Có gì khác chỗ khác?|Có điểm nào chưa hay?" 63
+Kể cho nó ba điều thật. Ai làm ra. Có gì khác. Và cả điểm chưa hay, ví dụ mắm nặng mùi, phải mở nắp ngoài sân. Nói thật, khách càng tin.
+== Một buổi, đủ bài cả tuần | happy
+@ paper : bot 13 happy ; table "Ngày,Đăng gì|Thứ 2,Chuyện của người làm|Thứ 4,Cách nấu với món này|Thứ 6,Khách kể lại (đã xin phép)|Chủ nhật,Hỏi đáp" 63
+Nhờ nó xếp lịch một tuần: hôm kể chuyện, hôm chỉ cách nấu, hôm đăng lời khách, hôm hỏi đáp. Ngồi một buổi, đủ bài cả tuần.
+Hình thì nên chụp thật. Hình AI vẽ hũ mắm đẹp hơn hàng thật, là khách nhận hàng sẽ thất vọng.
+== Ba ranh giới | tense
+@ paper : bot 14 pointup sad ; card "Không vượt qua|Bịa lời khen của khách|Nói thực phẩm chữa được bệnh|Hình giả, giọng giả người thật" 63 c=red
+Có ba ranh giới. Không bịa lời khen của khách. Không nói thực phẩm chữa được bệnh. Không dùng AI giả mặt, giả giọng người nổi tiếng để bán hàng.
+Đây không chỉ là chuyện tử tế. Đây còn là chuyện pháp luật.
+@ paper : bot 13 think ; card "Trả lời khách|Soạn sẵn 10 câu hay hỏi|Để người thật trả lời khi khách bực|Không hứa ngày giao nếu chưa chắc" 63
+Về tin nhắn, hãy soạn sẵn mười câu khách hay hỏi. Nhưng khi khách đang bực, thì chính bạn nên trả lời.
+@ yellow : bot 24 up happy ; "Bài tập: 1 bài từ 3 điều thật" 62 y20 s0.76
+Bài tập: viết ra ba điều thật về món bạn bán, và nhờ AI ghép thành một bài.
+Tập sau dành cho người chăm sóc khách hàng. Theo dõi AI cho mọi người nhé.

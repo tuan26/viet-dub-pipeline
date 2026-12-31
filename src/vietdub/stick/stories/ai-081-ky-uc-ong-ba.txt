@@ -1,0 +1,27 @@
+title: AI cho mọi người #81: Dùng AI ghi lại câu chuyện của ông bà
+about: Hỏi đúng câu, ghi âm, chép thành truyện nhỏ để con cháu giữ mãi.
+series: AI cho mọi người | 81
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, hồi ký gia đình, ghi lại ký ức ông bà
+short: 3-5 | Chuyện của bà / ai sẽ nhớ? | Ghi lại chuyện đời của ông bà trước khi quá muộn
+== Cuốn sách chưa ai chép | calm
+@ village dusk : granny 28 happy sit ; kid 50 sit think ; "Hồi đó, bà đi ghe ra chợ..." 50 y12 s0.8
+Hồi đó, bà đi ghe ra chợ từ lúc trời chưa sáng. Bà kể, cả nhà nghe, rồi ai lo việc nấy. Và không ai ghi lại.
+Mỗi người già là một cuốn sách. Cuốn sách đó chưa ai chép.
+== Hỏi câu nhỏ, được chuyện lớn | happy
+@ screen : bot 13 happy point ; ask "Bà tôi 82 tuổi, từng bán ghe ở miền Tây. Soạn 10 câu hỏi nhỏ, dễ trả lời, gợi nhớ mùi, tiếng, món ăn. Tránh chuyện buồn, trừ khi bà tự kể." ; reply "1. Sáng sớm trên ghe, bà nghe tiếng gì trước tiên?|2. Món nào bà bán chạy nhất?|3. Ai dạy bà chèo ghe?" +1
+Đừng hỏi: bà kể chuyện đời bà đi. Rộng quá, bà không biết bắt đầu từ đâu. Hãy hỏi câu nhỏ.
+Sáng sớm trên ghe, bà nghe tiếng gì trước tiên? Vậy là cả một buổi chợ hiện ra.
+@ paper : bot 14 point ; steps "Một buổi trưa với bà|Xin phép ghi âm|Hỏi 3 câu thôi|Chép thành chữ|Đọc lại cho bà nghe" 63
+Xin phép ghi âm. Hỏi ba câu thôi, đừng làm bà mệt. Chép thành chữ. Và quan trọng nhất: đọc lại cho bà nghe, để bà sửa.
+== Giữ nguyên giọng của bà | calm
+@ screen : bot 13 happy ; ask "Chép lại đoạn này thành truyện nửa trang. Giữ nguyên từ miền Tây của bà. Không thêm chi tiết bà không kể." ; reply "'Hồi đó tối thui hà. Nghe tiếng máy đuôi tôm lạch bạch là biết sắp tới chợ...'" +1
+Dặn thật kỹ: giữ nguyên từ của bà, không thêm chi tiết nào bà không kể.
+Tối thui hà. Hai chữ đó quý hơn mười câu văn đẹp. Vì nhiều năm sau, đọc lên là nghe thấy giọng của bà.
+@ paper : bot 14 pointup sad ; card "Trân trọng|Bà không muốn kể thì thôi|Hỏi trước khi đăng lên mạng|Giữ bản ghi âm ở 2 nơi" 63 c=red
+Có chuyện bà không muốn kể thì thôi. Muốn đăng lên mạng thì phải hỏi bà trước. Và cất bản ghi âm ở hai nơi khác nhau. Sau này, đó là thứ không mua lại được.
+@ yellow hearts : bot 24 up happy ; "Bài tập: gọi và hỏi 1 câu nhỏ" 62 y20 s0.76
+Bài tập: hôm nay gọi cho ông, cho bà, hay cho ba mẹ. Hỏi một câu: hồi nhỏ, món nào ngon nhất?
+Tập sau dành cho các mẹ có con nhỏ. Theo dõi AI cho mọi người nhé.

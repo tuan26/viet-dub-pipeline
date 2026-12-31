@@ -1,0 +1,30 @@
+title: AI cho mọi người #56: AI hướng dẫn bạn dùng phần mềm lạ từng bước
+about: Biến AI thành người ngồi cạnh chỉ bạn dùng Zalo, Excel, Canva hay phần mềm công ty.
+series: AI cho mọi người | 56
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, học phần mềm với AI, hướng dẫn sử dụng phần mềm
+short: 3-5 | Phần mềm mới? / Có người ngồi cạnh | Học phần mềm mới mà không phiền ai
+== Hỏi hoài cũng ngại | calm
+@ office : woman 20 think sit c=orange ; man 60 c=blue ; "Hỏi lần thứ 4 rồi, ngại quá" 60 y14 s0.8
+Công ty đổi phần mềm mới. Bạn đồng nghiệp chỉ một lần, nhanh như gió. Bạn hỏi lại lần hai, lần ba. Tới lần thứ tư thì ngại quá, thôi.
+AI thì hỏi lần thứ một trăm vẫn vui vẻ.
+== Người ngồi cạnh | happy
+@ screen : bot 13 happy point ; ask "Chỉ tôi làm thiệp trên Canva. Mỗi lần 1 bước. Tôi làm xong sẽ nhắn 'xong'. Kẹt thì tôi gửi ảnh màn hình." ; reply "Bước 1: mở Canva, gõ 'thiệp sinh nhật' vào ô tìm kiếm ở giữa trang. Làm xong bạn nhắn 'xong' nhé." +1
+Có ba điều nên dặn. Mỗi lần một bước. Tôi làm xong sẽ nhắn chữ xong. Và kẹt thì tôi gửi ảnh màn hình.
+Vậy là như có người ngồi cạnh, chờ bạn. Bạn đi nhanh, nó đi nhanh. Bạn chậm, nó chờ.
+@ screen : bot 13 think ; ask "[Ảnh màn hình] Tôi không thấy nút Tải xuống." ; reply "Trong ảnh, bạn bấm nút Chia sẻ ở góc trên bên phải, kéo xuống sẽ thấy Tải xuống."
+Kẹt chỗ nào, chụp chỗ đó. Tôi không thấy nút tải xuống. Nó nhìn ảnh, và chỉ: bấm Chia sẻ, rồi kéo xuống.
+== Khi nó chỉ sai | mystery
+@ paper : bot 13 sad ; card "Nó chỉ sai vì|Phần mềm vừa đổi giao diện|Máy bạn khác phiên bản|Phần mềm riêng, nó không biết" 63 c=orange
+Sẽ có lúc nó chỉ một cái nút không tồn tại. Vì phần mềm vừa đổi giao diện, hay máy bạn khác phiên bản. Hãy nói ngay: tôi không thấy nút đó, đây là màn hình của tôi.
+Với phần mềm riêng của công ty, nó không biết gì đâu. Hãy đưa cho nó tài liệu hướng dẫn trước, nếu công ty cho phép.
+== Làm luôn cuốn sổ hướng dẫn | happy
+@ screen : bot 13 happy ; ask "Viết lại những gì tôi vừa làm thành hướng dẫn 6 dòng cho người mới." ; reply "Cách làm thiệp trên Canva:|1. Mở Canva, tìm 'thiệp sinh nhật'|2. Chọn mẫu...|6. Chia sẻ, Tải xuống" +1
+Làm xong rồi, đừng đóng vội. Nhờ nó viết lại thành hướng dẫn sáu dòng.
+In ra, dán cạnh máy. Lần sau bạn không phải hỏi ai, mà còn chỉ được cho người khác.
+@ paper : bot 14 pointup sad ; card "Dừng lại hỏi người thật|Trước khi bấm Xóa, Khôi phục|Khi nó bảo tắt diệt virus|Khi nó bảo dán lệnh lạ" 63 c=red
+Có ba lúc phải dừng lại hỏi người rành máy: trước khi bấm Xóa hay Khôi phục, khi được bảo tắt phần mềm diệt virus, và khi được bảo dán một dòng lệnh mà bạn không hiểu.
+@ yellow : bot 24 up happy ; "Bài tập: học 1 tính năng mới" 62 y20 s0.79
+Bài tập: chọn phần mềm bạn mở mỗi ngày, và nhờ AI chỉ đúng một tính năng bạn chưa bao giờ dùng.
+Tập sau: để máy làm những việc lặp đi lặp lại. Theo dõi AI cho mọi người nhé.

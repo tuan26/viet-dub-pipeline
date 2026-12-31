@@ -1,0 +1,32 @@
+title: AI cho mọi người #03: ChatGPT, Claude, Gemini là gì? Nên bắt đầu với cái nào?
+about: So sánh dễ hiểu và công bằng ba trợ lý AI phổ biến, giúp bạn chọn một cái để bắt đầu.
+series: AI cho mọi người | 3
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, ChatGPT, Claude, Gemini, so sánh AI
+short: 2-5 | ChatGPT, Claude, Gemini / chọn cái nào? | ChatGPT, Claude hay Gemini: người mới nên chọn cái nào?
+== Ba cái tên, một mớ bối rối | calm
+@ street : man 18 think c=blue ; "ChatGPT" 48 y20 s1.0 ; "Claude" 66 y36 s1.0 ; "Gemini" 48 y52 s1.0
+Người thì khuyên dùng ChatGPT. Người thì bảo Claude viết hay. Người khác lại nói Gemini có sẵn trong điện thoại. Rốt cuộc chúng là gì, và mình nên chọn cái nào?
+== Giống như ba quán phở | happy
+@ street clear : bot 14 happy ; 🍜 40 y60 s1.0 ; 🍜 58 y60 s1.0 ; 🍜 76 y60 s1.0 ; "OpenAI" 40 y36 s0.7 ; "Anthropic" 58 y36 s0.7 ; "Google" 76 y36 s0.7
+Bạn hãy hình dung ba quán phở. Cùng là phở, nhưng mỗi quán một chủ, một cách nấu. ChatGPT là của công ty OpenAI. Claude là của Anthropic. Gemini là của Google.
+Cả ba đều là trợ lý AI. Cả ba đều nói được tiếng Việt, đều viết, dịch, tóm tắt, và đều có bản dùng miễn phí.
+@ paper : bot 15 point ; table "Tên,Hợp với ai|ChatGPT,Muốn nhiều hướng dẫn|Claude,Hay viết và đọc tài liệu dài|Gemini,Đã quen dùng đồ của Google" 64
+Vậy khác nhau chỗ nào? ChatGPT có nhiều người dùng, nên hỏi ai cũng dễ được chỉ. Claude được nhiều người thích khi viết và đọc tài liệu dài. Gemini tiện cho ai đã quen Gmail và điện thoại Android.
+Nhưng nói thật, với việc hằng ngày, cả ba đều đủ tốt. Người mới cứ chọn một cái, dùng quen tay, rồi thử cái khác sau.
+== Thử cùng một câu hỏi | mystery
+@ screen : bot 13 think ; ask "Gợi ý 3 món quà cho mẹ 60 tuổi, dưới 500 nghìn." ; reply "Khăn lụa mềm. Hộp trà hoa cúc. Chậu cây nhỏ để bàn. Mẹ bạn thích kiểu nào hơn?" +1
+Muốn biết mình hợp cái nào, có một cách rất công bằng. Bạn chuẩn bị một câu hỏi thật của mình, ví dụ gợi ý quà cho mẹ.
+Rồi bạn gửi đúng câu đó cho cả ba. Đọc ba câu trả lời, và tự hỏi: cái nào nói chuyện dễ hiểu với mình nhất?
+@ blue : woman 18 happy ; steps "Chấm điểm thế nào?|Có đúng ý mình không?|Có dễ đọc không?|Có bịa gì không?" 64
+Khi so sánh, bạn chỉ cần để ý ba điều. Có đúng ý mình hỏi không. Có dễ đọc không. Và có chỗ nào nghe lạ, cần kiểm tra lại không.
+Không có câu trả lời đúng cho mọi người. Cái tốt nhất là cái bạn thấy thoải mái khi dùng mỗi ngày.
+== Hai lưu ý trước khi chọn | tense
+@ paper : bot 16 pointup ; card "Trước khi dùng|Vào đúng trang chính thức|Các hãng cập nhật liên tục" 64 c=red
+Thứ nhất, hãy vào đúng trang chính thức. Có nhiều ứng dụng lấy tên na ná để thu tiền. Ở ba bài sau, mình sẽ đọc địa chỉ thật chậm cho bạn.
+Thứ hai, các hãng cập nhật liên tục. Hôm nay cái này hơn, tháng sau cái kia hơn. Vì vậy, đừng mất ngủ vì chọn sai. Cách bạn hỏi quan trọng hơn cái tên bạn chọn.
+@ yellow : bot 24 up happy ; "Chọn một cái và bắt đầu!" 60 y20 s0.9
+Tóm lại: ba quán phở, quán nào cũng no. Hãy chọn một quán để ăn thử trước.
+Tập sau, chúng ta cùng mở tài khoản ChatGPT từng bước một. Theo dõi AI cho mọi người nhé.

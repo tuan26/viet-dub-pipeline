@@ -1,0 +1,30 @@
+title: AI cho mọi người #73: Dùng AI kiểm tra tin giả trước khi chia sẻ
+about: Bốn câu hỏi 30 giây trước khi bấm chia sẻ, và giới hạn của AI khi kiểm tin.
+series: AI cho mọi người | 73
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, tin giả, kiểm tra tin giả
+short: 3-5 | Khoan chia sẻ! / Hỏi 4 câu này | 30 giây để biết tin này có đáng tin không
+== Chuyển gấp cho mọi người | tense
+@ room : granny 20 scared ; 📱 40 y50 s1.0 ; "Uống nước chanh trị hết bệnh! CHUYỂN GẤP!" 62 y14 s0.65 c=red
+Nhóm gia đình reo lên. Uống món này trị hết bệnh, chuyển gấp cho mọi người! Bà sợ con cháu không biết, nên bấm chia sẻ liền.
+Bà chia sẻ vì thương. Kẻ bịa tin biết điều đó, và lợi dụng nó.
+== Bốn câu hỏi | happy
+@ paper : bot 14 point ; steps "Trước khi chia sẻ|Ai nói? Có tên thật không?|Nói ngày nào?|Báo lớn có đăng không?|Nó muốn mình sợ hay giận?" 63
+Bốn câu, ba mươi giây. Ai nói, có tên thật không? Nói ngày nào? Báo lớn có đăng không? Và: nó có đang cố làm mình sợ, làm mình giận không?
+Tin nào hối bạn chuyển gấp, thường là tin nên dừng lại lâu nhất.
+@ screen : bot 13 happy point ; ask "Tin này có dấu hiệu tin giả nào? Hãy tìm nguồn chính thức: 'Từ mai, ai không cập nhật ứng dụng ngân hàng sẽ mất hết tiền.'" ; reply "Dấu hiệu: gây sợ, hối gấp, không ghi nguồn. Tôi không tìm thấy thông báo nào như vậy. Hãy gọi ngân hàng để chắc."
+Dán chữ của tin đó vào AI, hỏi có dấu hiệu tin giả nào, và nhờ tìm nguồn chính thức.
+== AI không phải quan tòa | mystery
+@ paper : bot 13 sad ; card "AI cũng có thể|Không biết chuyện vừa xảy ra|Tin theo trang tin giả|Trả lời nước đôi" 63 c=orange
+Nhưng AI không phải quan tòa. Nó có thể chưa biết chuyện vừa xảy ra sáng nay, hay đọc nhầm một trang tin giả. Nó chỉ giúp mình biết phải kiểm tra chỗ nào.
+@ paper : bot 13 think ; card "Hình và video thì sao?|Ảnh thật, chuyện cũ|Ảnh AI vẽ ra|Cắt mất đoạn trước, đoạn sau" 63
+Hình cũng lừa được. Ảnh thật nhưng chuyện từ mười năm trước. Ảnh do AI vẽ. Hay video bị cắt mất đoạn đầu, đoạn đuôi.
+== Nhắc người nhà sao cho khéo | calm
+@ screen : bot 13 happy ; ask "Dì tôi gửi tin giả trong nhóm gia đình. Viết tin nhắn nhắc khéo, không làm dì mất mặt." ; reply "Dì ơi, con cảm ơn dì đã lo cho cả nhà. Con mới tra thì tin này không đúng, con gửi dì bài của báo nhé."
+Còn nhắc người lớn trong nhà thì phải khéo. Nhắn riêng thôi, cảm ơn trước, rồi mới nói.
+@ yellow : bot 24 up happy ; "Bài tập: dừng 30 giây" 62 y20 s0.9
+Bài tập: hôm nay, trước khi chia sẻ bất cứ tin gì, dừng ba mươi giây.
+Tập sau: ảnh này là chụp hay là AI vẽ? Theo dõi AI cho mọi người nhé.

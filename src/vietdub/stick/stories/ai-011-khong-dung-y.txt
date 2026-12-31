@@ -1,0 +1,33 @@
+title: AI cho mọi người #11: Tại sao AI trả lời không đúng ý bạn?
+about: Bốn lý do khiến câu trả lời của AI chung chung, và cách sửa ngay.
+series: AI cho mọi người | 11
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, cách hỏi AI, AI trả lời sai ý
+short: 3-6 | AI không hiểu ý? / Vì 4 lý do này | Vì sao AI trả lời chung chung? Sửa thế này
+== Hỏi một đằng, trả lời một nẻo | calm
+@ office : woman 20 angry sit c=red ; 💻 42 y56 s1.2 ; "Có hỏi cái này đâu!" 62 y14 s0.9
+Bạn hỏi AI một câu, nó trả lời cả trang. Đọc xong, bạn chỉ muốn đóng máy: dài dòng, chung chung, không dùng được chữ nào.
+Khoan đã. Rất có thể lỗi không nằm ở máy, mà nằm ở chỗ bạn biết một điều, còn nó thì không.
+== Bốn lý do | happy
+@ paper : bot 15 point ; steps "Vì sao lệch ý?|Hỏi quá ngắn|Thiếu hoàn cảnh|Hỏi nhiều việc một lúc|Không nói muốn dạng gì" 63
+Có bốn lý do hay gặp. Một là hỏi quá ngắn. Hai là không kể hoàn cảnh. Ba là nhồi năm việc vào một câu. Bốn là không nói mình muốn nhận về cái gì.
+@ screen : bot 13 sad ; ask "Viết thông báo nghỉ lễ." ; reply "THÔNG BÁO|Kính gửi quý vị, nhân dịp lễ, chúng tôi xin thông báo nghỉ từ ngày... đến ngày..."
+Xem thử nhé. Bạn gõ: viết thông báo nghỉ lễ. Nó không biết bạn là công ty hay quán phở, nên viết ra một tờ giấy trống trơn.
+@ screen : bot 13 happy point ; ask "Tôi có quán phở nhỏ. Viết thông báo nghỉ mùng 1 đến mùng 3 Tết, 3 câu, giọng thân mật, để dán trước cửa." ; reply "Quán xin nghỉ mùng 1 đến mùng 3 để ăn Tết cùng gia đình. Mùng 4 mở lại như thường. Chúc cô bác năm mới vui khỏe!" +1
+Giờ sửa lại: tôi có quán phở nhỏ, nghỉ mùng một đến mùng ba, viết ba câu, giọng thân mật, để dán trước cửa.
+In ra dán được luôn. Vẫn là AI đó, chỉ khác câu hỏi.
+== Đừng nhồi nhiều việc | calm
+@ paper : bot 14 think ; card "Thay vì một câu dài|Lần 1: gợi ý 5 món|Lần 2: chọn món số 3|Lần 3: viết cách nấu" 64
+Khi có nhiều việc, hãy tách ra. Lần một: gợi ý năm món. Lần hai: tôi chọn món số ba. Lần ba: viết cách nấu.
+Mỗi lần một việc, bạn kiểm soát được từng bước. Sai ở đâu, sửa ngay ở đó.
+== Mẹo: để nó hỏi lại bạn | happy
+@ screen : bot 13 happy ; ask "Tôi muốn viết thư xin nghỉ việc. Trước khi viết, hãy hỏi tôi những gì bạn cần biết." ; reply "1. Bạn làm ở đó bao lâu?|2. Ngày nghỉ dự kiến?|3. Bạn muốn giọng thân hay trang trọng?" +1
+Còn nếu bạn không biết phải kể những gì thì sao? Có một câu thần kỳ: trước khi viết, hãy hỏi tôi những gì bạn cần biết.
+Vậy là nó hỏi, bạn trả lời. Bạn không phải nghĩ ra câu hỏi hay nữa.
+@ blue : woman 20 happy c=red ; bot 40 happy ; card "Trước và sau|Trước: 4 chữ, bực mình|Sau: 4 dòng, dùng được" 72
+Trước đây, bạn gõ bốn chữ rồi bực mình. Bây giờ, bạn mất thêm nửa phút để kể, và nhận về thứ dùng được ngay.
+@ yellow : bot 24 up happy ; "Bài tập: sửa lại 1 câu hỏi cũ" 62 y20 s0.76
+Bài tập: mở lại một cuộc trò chuyện từng làm bạn thất vọng. Hỏi lại, lần này kể thêm hoàn cảnh, và so hai câu trả lời.
+Tập sau, mình sẽ cho bạn một công thức đặt câu hỏi chỉ có bốn mảnh ghép. Theo dõi AI cho mọi người nhé.

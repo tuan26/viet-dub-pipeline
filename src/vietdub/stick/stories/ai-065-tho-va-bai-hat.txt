@@ -1,0 +1,27 @@
+title: AI cho mọi người #65: Dùng AI làm thơ và viết lời hát tặng người thân
+about: Gom kỷ niệm, chọn thể thơ, sửa vần: món quà nhỏ không tốn tiền.
+series: AI cho mọi người | 65
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, làm thơ bằng AI, viết lời bài hát
+short: 3-4 | Làm thơ tặng mẹ / ai cũng làm được | Tặng mẹ một bài thơ có chuyện thật của nhà mình
+== Món quà không mua được | calm
+@ room : man 20 think c=green ; 🎁 42 y56 s1.0 ; "Mẹ có đủ hết rồi..." 62 y14 s0.9
+Sinh nhật mẹ. Áo thì mẹ bảo còn nhiều, bánh thì mẹ kiêng đường. Tặng gì bây giờ?
+Tặng mẹ một bài thơ đi. Không cần hay như nhà thơ, chỉ cần đúng là mẹ.
+== Đưa kỷ niệm, nhận câu thơ | happy
+@ screen : bot 13 happy point ; ask "Làm 4 câu lục bát tặng mẹ. Chi tiết: mẹ dậy 4 giờ sáng nấu xôi bán, tay mẹ thơm mùi lá dứa. Giản dị." ; reply "Bốn giờ bếp đỏ lửa hồng,|Nồi xôi mẹ nấu ấm lòng ngõ quê.|Mùi lá dứa quyện tay về,|Con đi muôn nẻo vẫn mê hương này." +1
+Đưa cho nó kỷ niệm thật. Mẹ dậy bốn giờ sáng nấu xôi, tay mẹ thơm mùi lá dứa. Xin bốn câu lục bát, giản dị thôi.
+Bốn giờ bếp đỏ lửa hồng, nồi xôi mẹ nấu ấm lòng ngõ quê. Đọc tới đây là mẹ biết, con vẫn nhớ.
+== Sửa vần | calm
+@ paper : bot 13 think ; card "Lục bát: dò bằng tai|Một câu 6 chữ, một câu 8 chữ|Chữ thứ 6 của 2 câu phải vần|Đọc to, vấp chỗ nào sửa chỗ đó" 63
+AI làm thơ tiếng Việt hay trật vần. Câu lục sáu chữ, câu bát tám chữ, chữ thứ sáu của hai câu phải vần với nhau. Đọc to lên, vấp chỗ nào thì sửa chỗ đó.
+Chữ bạn tự sửa, dù vụng, lại là chữ đáng quý nhất.
+@ screen : bot 13 happy ; ask "Viết lời mới 1 đoạn hát ru cho bé Na, 4 câu, có con mèo mướp và trăng." ; reply "Ầu ơ, mèo mướp nằm yên,|Trăng lên đầu ngõ, ru hiền bé Na..."
+Lời ru cho con cũng vậy. Thêm con mèo mướp nhà mình vào, là thành lời ru của riêng nhà mình.
+@ paper : bot 14 pointup sad ; card "Đàng hoàng với người khác|Không lấy nhạc của người ta|Đừng nhận là tự viết hết|Đi thi thơ: đọc thể lệ" 63 c=red
+Hát trong nhà thì thoải mái. Nhưng đăng lên mạng, thì đừng lấy nhạc của người khác. Còn đi thi thơ, nhớ đọc thể lệ xem có cho dùng AI không.
+@ yellow hearts : bot 24 up happy ; "Bài tập: 4 câu, viết tay" 62 y20 s0.9
+Bài tập: làm bốn câu cho một người bạn thương, rồi chép tay ra giấy mà tặng.
+Tập sau: học tiếng Nhật, tiếng Hàn từ con số không. Theo dõi AI cho mọi người nhé.

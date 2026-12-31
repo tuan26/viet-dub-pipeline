@@ -1,0 +1,33 @@
+title: AI cho mọi người #12: Cách đặt câu hỏi để AI hiểu đúng: công thức 4 mảnh
+about: Tôi là ai, tôi cần gì, cho ai, dạng thế nào. Công thức dễ nhớ cho mọi câu hỏi.
+series: AI cho mọi người | 12
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, cách đặt câu hỏi cho AI, prompt tiếng Việt
+short: 3-5 | Công thức 4 mảnh / hỏi là trúng | Công thức hỏi AI trúng ý, ai cũng nhớ được
+== Prompt là gì mà ai cũng nói? | calm
+@ street : man 20 think c=blue ; "Prompt? Kỹ sư prompt?" 60 y18 s0.9
+Trên mạng có người bán cả khóa học viết prompt. Nghe to tát, nhưng prompt chỉ có nghĩa là: câu bạn nói với AI.
+Bạn không cần học thuộc câu lệnh nào. Bạn chỉ cần nhớ bốn mảnh ghép.
+== Bốn mảnh ghép | happy
+@ paper : bot 14 point ; steps "4 mảnh của câu hỏi|Tôi là ai?|Tôi cần gì?|Dành cho ai?|Muốn nhận dạng nào?" 63
+Mảnh một: tôi là ai. Mảnh hai: tôi cần gì. Mảnh ba: dành cho ai. Mảnh bốn: tôi muốn nhận về dạng nào.
+@ screen : bot 13 happy point ; ask "Tôi là cô giáo lớp 3. Tôi cần một câu đố vui về cây lúa. Cho học sinh 8 tuổi. Viết 4 câu thơ, kèm đáp án." ; reply "Thân em mảnh khảnh giữa đồng,|Áo xanh rồi lại áo vàng... Đố bé cây gì? (Cây lúa)" +1
+Ghép lại thử nhé. Tôi là cô giáo lớp ba. Tôi cần một câu đố về cây lúa. Cho học sinh tám tuổi. Viết bốn câu thơ, kèm đáp án.
+Bốn mảnh, bốn câu ngắn. Đọc lên nghe như đang nhờ một đồng nghiệp, chẳng có gì giống lập trình cả.
+== Thay mảnh, ra việc khác | happy
+@ screen : bot 13 point ; ask "Tôi bán bánh mì. Tôi cần tin nhắn trả lời khách chê bánh nguội. Khách quen, lớn tuổi. 2 câu, xin lỗi thật lòng." ; reply "Dạ cháu xin lỗi cô, sáng nay cháu sơ ý để bánh nguội. Lần tới cô ghé, cháu làm bù cô ổ nóng ạ." +1
+Giờ mình thay mảnh. Tôi bán bánh mì. Tôi cần trả lời khách chê bánh nguội. Khách quen, lớn tuổi. Hai câu, xin lỗi thật lòng.
+Cùng một công thức, từ lớp học sang tiệm bánh, vẫn chạy tốt.
+== Thiếu một mảnh có sao không? | mystery
+@ paper : bot 14 think ; card "Mảnh hay bị quên nhất|Dành cho ai?|Muốn nhận dạng nào?" 64 c=orange
+Không phải lúc nào cũng cần đủ bốn. Hỏi thời tiết thì cần gì giới thiệu bản thân. Nhưng khi nhờ viết, hai mảnh hay bị quên nhất là: dành cho ai, và muốn dạng nào.
+Dạng ở đây có thể là: ba gạch đầu dòng, một cái bảng, một tin nhắn ngắn, hay một bài nói trong hai phút.
+@ blue : man 18 happy c=green ; card "Ví dụ về dạng|3 gạch đầu dòng|Bảng 2 cột|Tin nhắn dưới 30 chữ|Các bước đánh số" 64
+Chỉ cần thêm mấy chữ này vào cuối câu, câu trả lời đã gọn hẳn: viết dưới ba mươi chữ, hoặc trình bày thành bảng hai cột.
+@ paper : bot 16 pointup sad ; card "Đừng kể quá đà|Không cần số căn cước|Không cần tên thật của khách" 64 c=red
+Khi giới thiệu mình là ai, chỉ cần nói vai trò. Đừng ghi số căn cước, địa chỉ nhà, hay tên thật của khách.
+@ yellow : bot 24 up happy ; "Ai? Gì? Cho ai? Dạng nào?" 62 y20 s0.9
+Bài tập: chép bốn câu này ra giấy, dán cạnh máy tính. Ai, gì, cho ai, dạng nào. Hôm nay dùng nó ít nhất một lần.
+Tập sau, chúng ta đi sâu vào mảnh quan trọng nhất: bối cảnh. Theo dõi AI cho mọi người nhé.

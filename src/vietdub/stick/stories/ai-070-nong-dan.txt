@@ -1,0 +1,28 @@
+title: AI cho mọi người #70: AI dành cho bà con nông dân: hỏi bệnh cây, ghi sổ, bán nông sản
+about: Chụp lá bệnh để hỏi, biết khi nào phải gọi cán bộ, viết lời giới thiệu nông sản.
+series: AI cho mọi người | 70
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI nông nghiệp, AI cho nông dân
+short: 2-4 | Lá vàng? / Chụp gửi hỏi thử | Lá lúa vàng vì sao? Hỏi AI đúng cách
+== Lá vàng cả vạt | calm
+@ wheat clear : farmer 30 sad ; "Sao vàng cả vạt vậy trời?" 56 y14 s0.9
+Sáng ra thăm ruộng, thấy lá vàng cả một vạt. Sâu? Thiếu phân? Hay ngập úng? Đoán sai là phun sai thuốc, tốn tiền mà lúa vẫn hỏng.
+== Chụp và kể | happy
+@ paper : bot 14 point ; steps "Chụp 3 tấm|Cả vạt ruộng từ xa|Một cây từ gốc tới ngọn|Mặt trên, mặt dưới của lá" 63
+Chụp ba tấm: cả vạt ruộng, một cây từ gốc tới ngọn, và hai mặt của chiếc lá.
+@ screen : bot 13 happy point ; ask "[3 ảnh] Lúa 40 ngày, đất phèn, tuần rồi mưa lớn, bón đạm 5 ngày trước. Lá vàng từ mép vào. Có thể do những gì? Tôi kiểm tra thêm gì để phân biệt?" ; reply "3 khả năng: ngập làm nghẹt rễ, vi khuẩn gây cháy bìa lá, thiếu kali. Nhổ 1 bụi xem rễ: rễ đen và hôi thì nghiêng về nghẹt rễ." +1
+Rồi kể: lúa bao nhiêu ngày, đất gì, mưa ra sao, mới bón gì. Đừng hỏi: phun thuốc gì. Hãy hỏi: kiểm tra thêm gì để biết chắc?
+Nhổ một bụi lên xem rễ. Chuyện này AI không làm được, chỉ bà con làm được.
+== Trước khi phun | tense
+@ paper : bot 14 pointup sad ; card "Đừng phun theo lời AI|Hỏi cán bộ khuyến nông|Đọc nhãn, đúng liều|Đủ ngày cách ly mới thu hoạch" 63 c=red
+Trước khi phun, hãy hỏi cán bộ khuyến nông ở địa phương. Đọc kỹ nhãn, đúng liều, và đủ ngày cách ly mới được thu hoạch. AI có thể nói sai tên thuốc, sai liều.
+== Sổ sách và bán hàng | happy
+@ screen : bot 13 happy ; ask "Ghi vào sổ vụ này: hôm nay 2 bao phân 1 triệu 6, công cắt cỏ 400 nghìn. Tới giờ chi hết bao nhiêu?" ; reply "Phân 1.600.000, công 400.000. Hôm nay 2.000.000. Từ đầu vụ: 7.450.000 đồng."
+Mỗi ngày nhắn một câu, là có cuốn sổ của cả vụ. Cuối vụ mới biết thật sự lời bao nhiêu. Tổng thì nhớ cộng lại bằng máy tính.
+@ village clear : farmer 20 happy ; 🥭 40 y66 s0.9 ; 🥭 48 y66 s0.9 ; card "Bán nông sản|Kể cách mình trồng|Chụp vườn thật|Ghi rõ ngày hái" 74
+Lúc bán, nhờ nó viết lời giới thiệu, từ chuyện thật của vườn mình: trồng ra sao, hái ngày nào. Người mua bây giờ rất thích biết ai trồng ra trái xoài họ ăn.
+@ yellow : bot 24 up happy ; "Bài tập: chụp 1 lá cây lạ" 62 y20 s0.9
+Bài tập: chụp một cái lá có đốm trong vườn, và hỏi: tôi cần xem thêm gì để biết chắc?
+Tập sau: chăm cây trong nhà, cho người hay làm chết cây. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #87: Cách dạy ba mẹ dùng AI mà không cáu
+about: Chuẩn bị máy, chọn việc đầu tiên đúng sở thích, và buổi học 15 phút.
+series: AI cho mọi người | 87
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+tags: AI cho mọi người, học AI, AI cho người mới, dạy ba mẹ dùng AI, người lớn tuổi học công nghệ
+short: 3-5 | Dạy ba mẹ / mà hay cáu? | Dạy ba mẹ dùng điện thoại mà không cãi nhau
+== Con nói rồi mà! | calm
+@ room : man 24 angry c=blue ; elder 48 sad c=brown ; "Con chỉ hôm qua rồi mà!" 50 y14 s0.9
+Con chỉ hôm qua rồi mà! Ba im lặng, bỏ điện thoại xuống, và từ đó không hỏi nữa.
+Ngày xưa, ba mẹ chỉ mình cầm đũa, chắc cũng phải mấy trăm lần.
+== Bắt đầu từ điều ba mẹ thích | happy
+@ paper : bot 14 point ; steps "Trước buổi học|Chỉnh chữ to, đăng nhập sẵn|Để ứng dụng ở màn hình chính|Chọn 1 điều ba mẹ thích" 63
+Trước buổi học, làm sẵn ba việc: chỉnh chữ to, đăng nhập sẵn, và chọn một điều ba mẹ thích. Đừng bắt đầu bằng chữ trí tuệ nhân tạo.
+@ room clear : elder 24 happy phone c=brown ; man 44 happy c=blue ; bot 64 happy ; "Hỏi về vọng cổ đi ba!" 50 y12 s0.9
+Ba mê vọng cổ? Vậy câu hỏi đầu tiên là về vọng cổ. Mẹ thích trồng rau? Hỏi về rau.
+Khi thấy nó biết điều mình yêu, ba mẹ sẽ tự hỏi câu thứ hai.
+== Quy tắc mười lăm phút | calm
+@ paper : bot 14 point ; steps "Buổi học 15 phút|Ba mẹ tự cầm máy, tự bấm|Mỗi buổi 1 việc thôi|Viết 3 bước ra giấy, chữ to|Kết thúc lúc còn vui" 63
+Ba mẹ phải tự cầm máy, tự bấm. Bạn giật lấy bấm giùm là hỏng buổi học. Mỗi buổi một việc, mười lăm phút, và dừng lúc còn đang vui.
+Viết ba bước ra giấy, chữ thật to, dán cạnh tivi.
+== Dặn điều quan trọng nhất | tense
+@ paper : bot 14 pointup sad ; card "Dặn ba mẹ|Bấm nhầm không sao cả|Chuyện tiền: gọi con trước|Chuyện thuốc: hỏi bác sĩ|Không đọc mã OTP cho ai" 63 c=red
+Và dặn bốn điều. Bấm nhầm không sao cả. Chuyện tiền thì gọi con trước. Chuyện thuốc thì hỏi bác sĩ. Mã OTP thì không đọc cho ai.
+Nói thêm một câu: ba mẹ hỏi con bao nhiêu lần cũng được. Câu này, ba mẹ đợi lâu rồi đó.
+@ yellow hearts : bot 24 up happy ; "Bài tập: 15 phút cuối tuần này" 62 y20 s0.73
+Bài tập: cuối tuần này, mười lăm phút, một việc ba mẹ thích. Và không được cáu.
+Tập sau: cả nhà cùng đặt quy tắc dùng AI. Theo dõi AI cho mọi người nhé.

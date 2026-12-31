@@ -1,0 +1,29 @@
+title: AI cho mọi người #41: AI dành cho giáo viên: soạn bài, ra đề, nhận xét học sinh
+about: Ba việc tốn thời gian nhất của thầy cô, làm nhanh hơn mà vẫn giữ cái tâm của mình.
+series: AI cho mọi người | 41
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho giáo viên, soạn giáo án
+short: 3-6 | Thầy cô ơi! / Bớt giờ soạn bài | Thầy cô dùng AI để có thêm giờ cho học sinh
+== Mười giờ đêm, chồng vở vẫn cao | calm
+@ room night : woman 20 sleepy sit c=purple ; 📚 42 y54 s1.4 ; "Còn 40 lời nhận xét nữa..." 62 y14 s0.8
+Mười giờ đêm, cô giáo vẫn còn bốn mươi lời nhận xét, một đề ôn tập, và giáo án ngày mai.
+AI không dạy thay cô được. Nhưng nó trả lại cho cô vài buổi tối.
+== Ra đề ba mức | happy
+@ screen : bot 13 happy point ; ask "Tôi dạy Khoa học lớp 5, bài vòng tuần hoàn của nước. Ra 6 câu hỏi: 2 dễ, 2 vừa, 2 khó. Dùng ví dụ ở miền Tây. Kèm đáp án." ; reply "Dễ: 1. Nước bốc hơi khi nào?|Vừa: 3. Vì sao mùa nắng ao cạn?|Khó: 5. Nếu không có mây thì sao?" +1
+Cô nói rõ: môn gì, lớp mấy, bài nào. Ra sáu câu, hai dễ, hai vừa, hai khó, dùng ví dụ ở quê các em.
+Học trò miền Tây học về nước bằng cái ao sau nhà, dễ hiểu hơn nhiều so với ví dụ trong sách nước ngoài.
+@ screen : bot 13 happy ; ask "Học sinh A: đọc tốt, còn rụt rè. Viết 2 câu nhận xét ấm áp, có 1 gợi ý cụ thể cho phụ huynh." ; reply "Con đọc rõ ràng và rất chăm chú. Ở nhà, ba mẹ có thể nhờ con đọc truyện cho cả nhà nghe để con mạnh dạn hơn." +1
+Nhận xét học sinh thì đừng ghi tên thật. Học sinh A, đọc tốt, còn rụt rè.
+Điều cô quan sát được là phần quý nhất. AI chỉ giúp viết nó thành câu.
+== Học sinh nộp bài AI thì sao? | mystery
+@ hall : woman 20 think c=purple ; student 46 shrug ; student 60 smug ; card "Ra bài khó chép hơn|Kể chuyện của chính em|Làm một phần tại lớp|Cho em giải thích lại" 82 s0.8 y40
+Nhiều thầy cô lo học sinh nhờ AI làm hộ. Phần mềm phát hiện văn AI hay nhầm, nên đừng chỉ dựa vào đó để kết tội một em.
+Thay vào đó, hãy ra bài gắn với chuyện của chính em, làm một phần tại lớp, và hỏi em giải thích lại bài của mình.
+@ paper : bot 14 pointup sad ; card "Thầy cô nhớ dò|Đáp án có đúng không|Kiến thức khớp sách giáo khoa|Không đưa tên, ảnh học sinh" 63 c=red
+Đề và đáp án thì phải tự giải lại một lượt. Kiến thức phải khớp sách giáo khoa. Và tuyệt đối không đưa tên, ảnh, điểm của học sinh lên.
+@ yellow : bot 24 up happy ; "Bài tập: 6 câu hỏi cho bài mai" 62 y20 s0.73
+Bài tập: nhờ AI ra sáu câu hỏi cho đúng bài ngày mai thầy cô dạy, rồi bỏ đi hai câu dở nhất.
+Tập sau dành cho các anh chị kế toán. Theo dõi AI cho mọi người nhé.

@@ -131,6 +131,7 @@ PEOPLE = {
     "conman": dict(c="black", hat="top", mustache=1), "rich": dict(c="dark", hat="bowler", mustache=1), "gangster": dict(c="dark", hat="fedora"), "police": dict(c="navy", hat="police"),
     "judge": dict(c="black", hair="wig", robe=1), "viet": dict(c="brown", hat="nonla"), "general": dict(c="red", hat="vhelm", beard=1), "ngo": dict(c="gold", hat="vhelm"),
     "mongol": dict(c="navy", hat="furcap", mustache=1), "han": dict(c="green", hat="hanhelm"), "oldman": dict(c="brown", hair="bald", beard=2), "granny": dict(c="purple", hair="bun"), "reporter": dict(c="grey", hat="fedora", glasses=1),
+    "bot": dict(c="teal", bot=1),  # Miu, the robot who teaches the AI lessons
 }
 
 
@@ -308,6 +309,8 @@ def person(pen: Pen, x: float, ground: float, t: float, who: str = "man", pose: 
         mid = (top[0] + low[0]) / 2, (top[1] + low[1]) / 2
         pen.shape([g((top[0] - 0.2 * u, top[1])), g((top[0] + 0.2 * u, top[1])), g(mid)], "white", width=edge * 0.5)
         pen.line([g((top[0], top[1] + 0.15 * u)), g(mid)], 0.12 * u, "red")
+    if o.get("bot"):
+        pen.oval(*g(((top[0] + low[0]) / 2, (top[1] + low[1]) / 2)), 0.2 * u, fill="yellow", width=edge * 0.6)
     hand = arm(0)
     if hold:
         hx, hy2 = g(hand)
@@ -333,6 +336,8 @@ def _shade(pen: Pen, x, y, rx, ry):
 
 def _head(pen: Pen, at, u, d, tilt, o, face, t, talk, hat, edge, seed):
     a, r = math.radians(tilt), 1.0 * u
+    if o.get("bot"):
+        return _bot_head(pen, at, a, r * 1.12, d, face, t, talk, edge, seed)
 
     def g(x, y):  # head coordinates: x to the front, y up, in head radii
         x, y = x * r * d, -y * r
@@ -383,6 +388,51 @@ def _head(pen: Pen, at, u, d, tilt, o, face, t, talk, hat, edge, seed):
             q = math.radians(200 - k * 44)
             pen.oval(*g(math.cos(q) * 0.98, math.sin(q) * 0.98), 0.32 * r, fill="white", width=edge * 0.8)
     _hat(pen, g, poly, r, edge, hat, t)
+
+
+def _bot_head(pen: Pen, at, a, r, d, face, t, talk, edge, seed):
+    """Two ears, a white shell and a dark screen that shows the face in light."""
+    def g(x, y):
+        x, y = x * r * d, -y * r
+        return at[0] + x * math.cos(a) - y * math.sin(a), at[1] + x * math.sin(a) + y * math.cos(a)
+
+    def rounded(w, h, k, x0=0.0, y0=0.0):
+        out = []
+        for cx, cy, q0 in ((w - k, h - k, 0), (k - w, h - k, 90), (k - w, k - h, 180), (w - k, k - h, 270)):
+            out += [g(x0 + cx + k * math.cos(math.radians(q0 + q)), y0 + cy + k * math.sin(math.radians(q0 + q))) for q in range(0, 91, 18)]
+        return out
+
+    twitch = 0.08 * max(0.0, math.sin(t * 1.9 + seed)) ** 8
+    for k in (-1, 1):
+        pen.shape([g(k * 1.12, 0.45), g(k * (1.02 + twitch), 1.5), g(k * 0.28, 0.85)], "white", "ink", edge)
+        pen.shape([g(k * 0.94, 0.7), g(k * (0.93 + twitch), 1.2), g(k * 0.55, 0.86)], "orange", None)
+        pen.oval(*g(k * 1.22, -0.05), 0.17 * r, 0.27 * r, "orange", width=edge * 0.8)
+    pen.shape(rounded(1.2, 0.98, 0.5), "white", "ink", edge)
+    pen.shape(rounded(0.98, 0.7, 0.36, 0.05, -0.02), "navy", "ink", edge * 0.7)
+    glow, w = "yellow" if face == "think" else "sky", edge * 1.1
+    eyes, blink = (-0.36, 0.46), (t + seed * 1.7) % 3.9 < 0.12
+    for x in eyes:
+        if face in ("happy", "laugh", "smug"):
+            pen.line([g(x - 0.2, 0.05), g(x, 0.29), g(x + 0.2, 0.05)], w, glow)
+        elif face in ("sleepy", "dead") or blink:
+            pen.line([g(x - 0.19, 0.12), g(x + 0.19, 0.12)], w, glow)
+        elif face == "love":
+            pen.shape([g(x, -0.12), g(x - 0.25, 0.17), g(x - 0.12, 0.35), g(x, 0.22), g(x + 0.12, 0.35), g(x + 0.25, 0.17)], "pink", None)
+        elif face in ("shock", "scared", "crazy"):
+            pen.oval(*g(x, 0.13), 0.21 * r, 0.24 * r, None, glow, w)
+        else:
+            pen.oval(*g(x, 0.13), 0.14 * r, 0.2 * r, glow, None)
+        if face in ("sad", "cry", "angry", "sick"):
+            up = 0.16 if (x > 0) == (face == "angry") else -0.16
+            pen.line([g(x - 0.2, 0.42 - up / 2), g(x + 0.2, 0.42 + up / 2)], w * 0.8, glow)
+    if talk:
+        pen.oval(*g(0.05, -0.36), 0.17 * r, (0.05 + 0.13 * abs(math.sin(t * 13))) * r, glow, None)
+    elif face in ("sad", "cry", "sick", "scared"):
+        pen.line([g(-0.12, -0.42), g(0.05, -0.31), g(0.22, -0.42)], w * 0.8, glow)
+    elif face in ("shock", "crazy"):
+        pen.oval(*g(0.05, -0.36), 0.1 * r, 0.12 * r, glow, None)
+    else:
+        pen.line([g(-0.14, -0.3), g(0.05, -0.42), g(0.24, -0.3)], w * 0.8, glow)
 
 
 def _face(pen, g, r, edge, face, t, talk, seed):

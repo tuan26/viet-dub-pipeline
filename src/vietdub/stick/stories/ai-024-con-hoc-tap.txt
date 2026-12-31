@@ -1,0 +1,29 @@
+title: AI cho mọi người #24: Dùng AI giúp con học, không làm bài hộ
+about: Cách để AI gợi ý từng bước, ra đề luyện tập và những quy tắc an toàn cho trẻ.
+series: AI cho mọi người | 24
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho con học, dạy con học với AI
+short: 3-5 | Con hỏi bài? / Đừng xin đáp án | Dạy con học với AI mà không bị lệ thuộc
+== Mẹ ơi, bài này làm sao? | calm
+@ room night : kid 20 think c=yellow ; woman 42 scared c=red ; "Mẹ quên hết rồi..." 60 y14 s0.9
+Chín giờ tối, con đưa ra một bài toán. Bạn nhìn, và nhận ra mình quên sạch từ hồi nào.
+AI giải được ngay. Nhưng nếu chỉ chép đáp án, thì người học là AI, chứ không phải con bạn.
+== Gợi ý, không cho đáp án | happy
+@ screen : bot 13 happy point ; ask "Con tôi lớp 4. Đừng cho đáp án. Hãy gợi ý từng bước, mỗi lần hỏi con 1 câu: Có 24 cái kẹo chia đều cho 6 bạn, mỗi bạn được mấy cái?" ; reply "Con thử vẽ 6 vòng tròn, mỗi vòng là 1 bạn. Lần đầu, con chia mỗi bạn 1 cái thì hết mấy cái kẹo?" +1
+Câu quan trọng nhất là: đừng cho đáp án, hãy gợi ý từng bước, mỗi lần hỏi con một câu.
+Nó sẽ không nói kết quả. Nó bảo con vẽ sáu vòng tròn, rồi chia thử. Con tự tìm ra, và con nhớ.
+@ room clear : kid 18 happy c=yellow ; woman 34 happy c=red ; bot 52 happy ; "A, con hiểu rồi!" 30 y16 s0.8 ; card "Vai của mỗi người|AI: gợi ý|Con: suy nghĩ|Ba mẹ: ngồi cạnh" 78 s1.0
+Vai của ba bên rất rõ. AI gợi ý, con suy nghĩ, còn ba mẹ ngồi cạnh. Bạn không cần giỏi toán, bạn chỉ cần có mặt.
+== Ra đề và kể chuyện | happy
+@ screen : bot 13 happy point ; ask "Ra 5 bài chia như trên, dễ tới khó, có nhân vật là con mèo. Đáp án để riêng ở cuối." ; reply "1. Mèo Mun có 12 con cá, chia 3 đĩa...|2. Có 20 cuộn len, chia 5 rổ...|...|Đáp án: 4, 4..." +1
+Con đã hiểu thì cho luyện thêm. Nhờ nó ra năm bài tương tự, từ dễ tới khó, có nhân vật con thích.
+Nhớ dò lại đáp án một lượt, vì AI vẫn có thể tính sai.
+== Quy tắc trong nhà | tense
+@ paper : bot 14 sad pointup ; card "An toàn cho trẻ|Dùng chung với ba mẹ|Không kể tên, trường, địa chỉ|Có giờ tắt máy|Không chép nguyên bài nộp cô" 63 c=red
+Mỗi ứng dụng có quy định tuổi riêng, thường từ mười ba tuổi trở lên. Con nhỏ hơn thì chỉ dùng khi ngồi cùng ba mẹ, bằng tài khoản của ba mẹ.
+Dạy con ba điều: không kể tên trường, địa chỉ. Không chép nguyên bài để nộp cô. Và thấy điều gì lạ thì gọi ba mẹ ngay.
+@ yellow : bot 24 up happy ; "Bài tập: học cùng con 15 phút" 62 y20 s0.76
+Bài tập: tối nay ngồi cùng con mười lăm phút, thử đúng một bài, theo kiểu chỉ gợi ý.
+Tập sau: hiểu những tờ giấy khó đọc trong ngăn kéo nhà bạn. Theo dõi AI cho mọi người nhé.

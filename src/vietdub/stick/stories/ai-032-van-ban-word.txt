@@ -1,0 +1,30 @@
+title: AI cho mọi người #32: Dùng AI soạn thảo văn bản Word: thông báo, biên bản, quy định
+about: Từ vài ý rời rạc tới văn bản có đề mục, rồi chép vào Word cho đẹp.
+series: AI cho mọi người | 32
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI soạn văn bản, Word và AI
+short: 2-4 | Soạn văn bản / từ vài ý rời | Từ mấy gạch đầu dòng thành văn bản hoàn chỉnh
+== Ý thì có, chữ thì không | calm
+@ office : man 20 think sit c=green ; 📝 42 y54 s1.2 ; "Sếp cần trước 3 giờ!" 62 y14 s0.9
+Sếp nói: em soạn giúp cái thông báo đổi giờ làm, trước ba giờ nhé. Trong đầu bạn có đủ ý, chỉ thiếu mỗi câu chữ.
+== Đưa ý, lấy bản nháp | happy
+@ screen : bot 13 happy point ; ask "Soạn thông báo nội bộ từ các ý: đổi giờ làm 8h thành 7h30, từ 1/7, do trời nóng, trưa nghỉ dài hơn 30 phút, ai có con nhỏ báo phòng nhân sự." ; reply "THÔNG BÁO V/v điều chỉnh giờ làm việc|1. Thời gian áp dụng: từ 01/7|2. Giờ làm mới: 7h30..." +1
+Bạn cứ gõ ý rời, không cần thành câu: đổi giờ làm, từ mùng một tháng bảy, do trời nóng, trưa nghỉ dài hơn.
+AI sắp lại thành thông báo có tiêu đề, có mục một, mục hai, đọc là hiểu.
+@ paper : bot 14 point ; steps "Đưa vào Word|Bấm nút sao chép|Dán vào Word|Chỉnh phông, căn lề|Lưu làm mẫu cho lần sau" 63
+Rồi bấm nút sao chép, dán vào Word, chỉnh phông chữ và căn lề. Xong thì lưu lại làm mẫu, lần sau chỉ sửa vài chỗ.
+== Dán vào bị lộn xộn? | calm
+@ screen : bot 13 think ; ask "Viết lại dạng chữ thường, không dùng dấu sao, không biểu tượng, để tôi dán vào Word." ; reply "Dạ, đây là bản chữ thường, chia mục bằng số 1, 2, 3." +1
+Nhiều khi dán vào Word lại thấy đầy dấu sao, dấu thăng. Đó là ký hiệu định dạng. Bạn chỉ cần dặn: viết dạng chữ thường, không dùng ký hiệu, để tôi dán vào Word.
+Một số ứng dụng còn tạo được luôn tệp Word cho bạn tải về. Có nút đó thì cứ dùng.
+@ paper : bot 13 think ; card "Biên bản họp cũng vậy|Gõ nhanh ý chính khi họp|Nhờ xếp: ai làm gì, hạn nào|Gửi mọi người xác nhận" 63
+Biên bản họp cũng làm y như vậy. Trong lúc họp gõ nhanh ý chính, sau đó nhờ AI xếp thành: ai làm gì, hạn khi nào.
+== Phần của bạn | tense
+@ paper : bot 14 pointup sad ; card "Đừng để AI tự quyết|Số văn bản, ngày ký|Căn cứ pháp lý|Quy định của cơ quan bạn" 63 c=red
+Văn bản hành chính nhà nước có quy định riêng về thể thức. AI có thể làm sai số hiệu, sai căn cứ, thậm chí bịa ra một nghị định.
+Căn cứ pháp lý nào bạn không tự mở ra xem được, thì đừng để trong văn bản.
+@ yellow : bot 24 up happy ; "Bài tập: 5 ý thành 1 thông báo" 62 y20 s0.73
+Bài tập: viết năm ý rời về một việc ở chỗ bạn làm, và nhờ AI xếp thành thông báo.
+Tập sau: để AI bắt lỗi chính tả giùm. Theo dõi AI cho mọi người nhé.

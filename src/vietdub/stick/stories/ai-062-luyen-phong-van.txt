@@ -1,0 +1,28 @@
+title: AI cho mọi người #62: Dùng AI luyện phỏng vấn xin việc tại nhà
+about: Tập trả lời với người phỏng vấn ảo, nhận góp ý, bớt run khi vào thật.
+series: AI cho mọi người | 62
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, luyện phỏng vấn, phỏng vấn xin việc
+short: 3-5 | Run khi phỏng vấn? / Tập ở nhà trước | 5 câu phỏng vấn, tập trước với AI
+== Đầu óc trắng xóa | tense
+@ office : man 20 scared sit c=blue ; woman 60 sit L c=grey say="Giới thiệu về em đi?" ; "..." 24 y22 s1.2
+Em giới thiệu về bản thân đi. Câu dễ nhất, mà đầu óc bỗng trắng xóa. Về tới nhà mới nghĩ ra câu hay.
+Run là vì lần đầu nói ra thành lời. Vậy thì lần đầu đó, hãy để ở nhà.
+== Người phỏng vấn ảo | happy
+@ screen : bot 13 happy point ; ask "Đóng vai người tuyển thu ngân siêu thị. Hỏi tôi 5 câu, mỗi lần 1 câu, chờ tôi trả lời. Cuối cùng nhận xét thẳng thắn." ; reply "Chào bạn. Câu 1: nếu cuối ca két bị thiếu 50 nghìn, bạn làm gì?" +1
+Nói rõ công việc bạn xin, và dặn: mỗi lần hỏi một câu, chờ tôi trả lời, cuối cùng nhận xét thẳng thắn.
+Cuối ca, két thiếu năm mươi nghìn, bạn làm gì? Trả lời bằng miệng, dùng giọng nói càng tốt, vì phỏng vấn thật không cho bạn gõ chữ.
+@ paper : bot 14 point ; steps "Kể theo 3 bước|Chuyện gì xảy ra|Tôi đã làm gì|Kết quả ra sao" 63
+Trả lời bí quá thì kể theo ba bước. Chuyện gì xảy ra. Tôi đã làm gì. Kết quả ra sao. Ngắn, thật, và có đầu có đuôi.
+== Đừng học thuộc | calm
+@ paper : bot 13 think ; card "Học ý, đừng học chữ|Học thuộc: nghe như đọc bài|Quên 1 chữ là đứng hình|Nhớ 3 ý: nói kiểu nào cũng được" 63 c=orange
+Đừng chép câu trả lời của AI rồi học thuộc. Người phỏng vấn nghe hàng trăm người, họ nhận ra ngay. Chỉ nhớ ba ý, rồi nói bằng lời của mình.
+@ screen : bot 13 happy ; ask "Tôi nên hỏi lại công ty 3 câu gì cho khôn?" ; reply "1. Tuần đầu em sẽ làm việc với ai?|2. Thế nào là làm tốt sau 3 tháng?|3. Ca làm xếp ra sao?"
+Cuối buổi, họ thường hỏi: em có câu nào không? Đừng nói không. Chuẩn bị sẵn ba câu.
+@ paper : bot 14 pointup sad ; card "Coi chừng việc giả|Đòi đóng tiền trước|Lương cao, việc nhẹ, tuyển gấp|Giữ căn cước gốc" 63 c=red
+Và coi chừng tuyển dụng giả. Đòi đóng tiền trước, việc nhẹ lương cao, đòi giữ căn cước gốc: gặp một trong ba thì đi về.
+@ yellow : bot 24 up happy ; "Bài tập: giới thiệu bản thân 30 giây" 62 y20 s0.61
+Bài tập: tự ghi âm ba mươi giây giới thiệu bản thân, nghe lại, rồi nói lại lần hai.
+Tập sau nhẹ nhàng hơn: lời chúc cho ngày đặc biệt. Theo dõi AI cho mọi người nhé.

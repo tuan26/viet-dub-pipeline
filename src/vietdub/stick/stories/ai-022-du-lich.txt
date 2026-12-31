@@ -1,0 +1,31 @@
+title: AI cho mọi người #22: Dùng AI lập kế hoạch du lịch cho cả gia đình
+about: Lịch trình vừa sức, có trẻ nhỏ và người lớn tuổi, cùng những thứ phải tự kiểm tra trước khi đi.
+series: AI cho mọi người | 22
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI du lịch, lập kế hoạch du lịch
+short: 3-6 | Đi chơi 3 ngày / AI lên lịch | Lên lịch du lịch gia đình trong 5 phút
+== Người lên kế hoạch mệt nhất nhà | calm
+@ room : man 20 think c=blue ; 🗺️ 42 y50 s1.2 ; "Đi đâu, ở đâu, ăn gì?" 62 y14 s0.9
+Chuyến đi thì ai cũng thích. Nhưng người lên kế hoạch thì thường đi về còn mệt hơn lúc ở nhà.
+Để AI làm phần nháp, còn bạn chọn phần vui.
+== Lịch trình vừa sức | happy
+@ screen : bot 13 happy point ; ask "Nhà tôi 5 người: bà 70 tuổi, 2 bé. Đi Đà Nẵng 3 ngày 2 đêm. Mỗi ngày tối đa 2 điểm, trưa phải nghỉ. Lập lịch trình." ; reply "Ngày 1: biển Mỹ Khê, tối ngắm cầu.|Ngày 2: Ngũ Hành Sơn, chiều nghỉ.|Ngày 3: phố cổ Hội An, về sớm." +1
+Bạn kể rõ: nhà năm người, bà bảy mươi tuổi, hai bé nhỏ. Mỗi ngày tối đa hai điểm. Trưa phải nghỉ.
+Nhờ hai điều kiện đó, lịch trình không còn kiểu chạy mười chỗ một ngày nữa.
+@ screen : bot 13 point ; ask "Nếu ngày 2 trời mưa thì sao? Và cho tôi danh sách đồ cần mang." ; reply "Mưa: đi bảo tàng, chợ có mái che.|Mang theo: áo mưa, thuốc của bà, nón, sạc..." +1
+Hỏi tiếp hai câu nữa. Nếu trời mưa thì sao? Và cần mang theo những gì?
+Kế hoạch dự phòng là thứ mình hay quên nhất, còn nó thì nhớ.
+== Chỗ nào phải tự dò? | tense
+@ paper : bot 14 sad pointup ; card "Đừng tin ngay|Giờ mở cửa, giá vé|Quán ăn: còn mở không?|Quãng đường đi mất bao lâu|Số điện thoại khách sạn" 63 c=red
+AI có thể gợi ý một quán đã đóng cửa từ lâu, hay nói đường đi hai mươi phút mà thật ra mất một tiếng.
+Vì vậy, giờ mở cửa, giá vé, quãng đường, bạn dò lại trên bản đồ và trang chính thức. Số điện thoại khách sạn cũng lấy từ trang chính thức.
+@ paper : bot 14 happy ; steps "Làm theo thứ tự|Hỏi AI lấy bản nháp|Dò từng điểm trên bản đồ|Hỏi ý cả nhà rồi mới đặt" 63
+Thứ tự nên làm là: lấy bản nháp, dò từng điểm trên bản đồ, hỏi ý cả nhà, rồi mới đặt phòng.
+== Bớt tiền mà vẫn vui | happy
+@ screen : bot 13 happy point ; ask "Tổng chi khoảng 8 triệu cho 5 người. Chia giúp tôi, và chỉ chỗ nào nên tiết kiệm." ; reply "Ở 3 triệu, ăn 3 triệu, đi lại 1 triệu, dự phòng 1 triệu. Có thể tiết kiệm bằng cách ăn sáng ở chợ." +1
+Bạn cũng có thể đưa ra ngân sách, và nhờ nó chia khoản nào cho cái gì.
+Con số chỉ để hình dung thôi, nhưng ít ra cả nhà có chỗ để bàn với nhau.
+@ yellow : bot 24 up happy ; "Bài tập: 1 ngày cuối tuần" 62 y20 s0.9
+Bài tập: nhờ AI lên lịch cho một ngày cuối tuần gần nhà, có một điểm chơi và một chỗ ăn trưa.
+Tập sau: học tiếng Anh với một người bạn không bao giờ mất kiên nhẫn. Theo dõi AI cho mọi người nhé.

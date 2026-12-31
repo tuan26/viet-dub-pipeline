@@ -1,0 +1,28 @@
+title: AI cho mọi người #95: Đăng nội dung làm bằng AI: bản quyền và gắn nhãn
+about: Khi nào phải ghi là AI, dùng hình AI để bán hàng được không, và cách làm cho đàng hoàng.
+series: AI cho mọi người | 95
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, nhãn AI, bản quyền AI, luật AI Việt Nam
+short: 3-4 | Đăng hình AI / có phải gắn nhãn? | Dùng AI làm video, ảnh: khi nào phải ghi rõ?
+== Đăng lên có sao không? | calm
+@ room : woman 20 think sit c=purple ; 💻 42 y56 s1.2 ; "Hình AI này đăng được không?" 60 y14 s0.8
+Bạn làm được một tấm hình rất đẹp bằng AI, muốn đăng lên trang bán hàng. Có được không? Có phải ghi gì không?
+Mình không phải luật sư. Đây là những điều căn bản để bạn không vướng rắc rối.
+== Khi nào phải gắn nhãn? | happy
+@ paper : bot 13 point ; table "Nội dung,Gắn nhãn AI?|Hình vẽ con mèo vui vui,Nên ghi cho rõ|Giọng AI đọc bài học,Nên ghi cho rõ|Mặt hoặc giọng giống người thật,Phải ghi|Cảnh giống sự kiện thật,Phải ghi" 63
+Luật Trí tuệ nhân tạo của Việt Nam có hiệu lực từ tháng ba năm hai nghìn không trăm hai mươi sáu. Hình, tiếng, video do AI làm ra mà giống người thật, giống sự kiện thật, thì phải gắn nhãn cho dễ nhận biết.
+Các mạng xã hội như YouTube, TikTok cũng có nút khai báo nội dung AI. Hãy bật nó lên. Người xem không ghét AI, người xem ghét bị lừa.
+== Hình đó có phải của mình? | mystery
+@ paper : bot 13 think ; card "Bản quyền: phần còn đang bàn|Hình do máy làm trọn: chưa rõ ràng|Đọc điều khoản của công cụ|Càng sửa tay nhiều càng là của bạn" 63 c=orange
+Hình do AI làm trọn vẹn thì có phải của mình không? Chuyện này nhiều nơi còn đang bàn. Hãy đọc điều khoản của công cụ, xem có cho dùng để kinh doanh không.
+Phần bạn tự viết, tự sửa, tự sắp xếp, mới là phần chắc chắn có bàn tay của bạn.
+== Bốn điều đừng làm | tense
+@ paper : bot 14 pointup sad ; card "Đừng|Bắt chước y hệt tranh của họa sĩ|Dùng nhân vật nổi tiếng để bán|Ghép mặt, giọng người khác|Hình đẹp hơn hàng thật" 63 c=red
+Đừng bắt nó vẽ y hệt tranh của một họa sĩ đang sống. Đừng dùng nhân vật nổi tiếng để bán hàng. Đừng ghép mặt, ghép giọng người khác. Và đừng để hình đẹp hơn hàng thật.
+@ blue : bot 20 happy ; "Giống như video này" 62 y18 s0.8 ; card "Miu cũng là hình vẽ|Hình do máy vẽ, giọng do máy đọc|Nội dung có người duyệt" 64 y58
+Nhân tiện, Miu xin khai báo luôn: Miu là hình vẽ, giọng này do máy đọc, còn nội dung thì có người duyệt trước khi đăng.
+@ yellow : bot 24 up happy ; "Bài tập: tìm nút khai báo AI" 62 y20 s0.79
+Bài tập: mở ứng dụng bạn hay đăng bài, tìm xem nút khai báo nội dung AI nằm ở đâu.
+Tập sau: tám câu người mới hay hỏi nhất. Theo dõi AI cho mọi người nhé.

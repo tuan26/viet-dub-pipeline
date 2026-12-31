@@ -1,0 +1,31 @@
+title: AI cho mọi người #45: AI dành cho chủ cửa hàng nhỏ: tạp hóa, quán ăn, tiệm tóc
+about: Bảng giá, thực đơn, nhập hàng, trả lời góp ý: việc gì cũng có thể nhờ.
+series: AI cho mọi người | 45
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho cửa hàng nhỏ, quản lý cửa hàng
+short: 3-5 | Quán nhỏ một mình / vẫn có trợ lý | Chủ quán nhỏ dùng AI vào 4 việc này
+== Một mình lo đủ thứ | calm
+@ shop : woman 20 sad c=orange ; 📦 42 y62 s1.0 ; 🧾 52 y50 s0.9 ; "Vừa bán, vừa nấu, vừa tính sổ" 58 y14 s0.8
+Chủ quán nhỏ thì vừa là người bán, vừa là người nấu, vừa là kế toán, vừa rửa chén. Thuê thêm người thì không đủ tiền.
+Nhưng một người phụ việc giấy tờ miễn phí thì bạn có thể có ngay.
+== Bốn việc của quán | happy
+@ paper : bot 14 point ; steps "Nhờ AI phụ quán|Viết thực đơn, bảng giá|Tính nhập bao nhiêu hàng|Trả lời lời khen, lời chê|Nghĩ món mới, khuyến mãi" 63
+Bốn việc. Viết thực đơn, bảng giá. Ước lượng nhập hàng. Trả lời lời khen, lời chê của khách. Và nghĩ món mới.
+@ screen : bot 13 happy point ; ask "Khách đánh giá 2 sao: 'Phở ngon mà chờ 30 phút.' Viết trả lời: xin lỗi, nói thật là trưa đó thiếu người, mời quay lại giờ vắng. 2 câu." ; reply "Dạ quán xin lỗi anh vì để anh chờ lâu, trưa đó quán thiếu người. Mời anh ghé lại khoảng 10 giờ hoặc sau 1 giờ, quán phục vụ kỹ hơn ạ." +1
+Ví dụ, khách chấm hai sao, vì phải chờ ba mươi phút. Bạn đang bực, đừng trả lời vội. Nhờ nó viết: xin lỗi, nói thật, và mời quay lại.
+Người đọc sau sẽ không nhớ hai ngôi sao. Họ nhớ cách quán trả lời.
+== Nhập hàng bớt đoán mò | calm
+@ paper : bot 13 think ; table "Bánh mì,Bán được,Bỏ đi|Thứ 2,80,20|Thứ 6,100,0|Chủ nhật,60,40" 62
+Mỗi ngày bạn ghi hai con số: bán được bao nhiêu, bỏ đi bao nhiêu. Hai tuần sau, đưa cho AI xem.
+Nó sẽ chỉ ra: thứ Sáu hết hàng sớm, Chủ nhật bỏ đi tới bốn mươi ổ. Vậy là bạn biết ngày nào nên làm thêm, ngày nào nên bớt.
+@ screen : bot 13 happy ; ask "Quán tôi còn dư bánh mì mỗi tối Chủ nhật. Nghĩ 3 món tận dụng, bán được 20 nghìn." ; reply "1. Bánh mì chiên bơ tỏi|2. Pudding bánh mì|3. Bánh mì nướng muối ớt" +1
+Bánh dư cũng thành món mới được. Nhưng đồ cũ hỏng thì phải bỏ, đừng tiếc.
+Vệ sinh an toàn là chuyện không có AI nào chịu thay bạn.
+@ paper : bot 14 pointup sad ; card "Tự quyết|Giá bán: tính cả công của bạn|Lời quảng cáo: phải thật|Giấy phép, thuế: hỏi cơ quan" 63 c=red
+Khi tính giá, nhớ cộng cả công của mình, vì AI hay quên hỏi. Quảng cáo thì phải thật. Còn giấy phép và thuế thì hỏi đúng cơ quan ở chỗ bạn.
+@ yellow : bot 24 up happy ; "Bài tập: ghi 2 con số mỗi ngày" 62 y20 s0.73
+Bài tập: từ hôm nay, ghi hai con số cho một món: bán được, và bỏ đi.
+Tập sau dành cho người bán hàng trên mạng. Theo dõi AI cho mọi người nhé.

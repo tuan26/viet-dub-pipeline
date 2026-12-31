@@ -1,0 +1,27 @@
+title: AI cho mọi người #79: Dùng AI làm tờ rơi, thực đơn, bảng giá
+about: Viết ít chữ, chọn mẫu, in thử, để ai đi ngang cũng đọc được trong 3 giây.
+series: AI cho mọi người | 79
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, làm menu, thiết kế tờ rơi, Canva
+short: 3-5 | Tờ rơi nhiều chữ / không ai đọc | Làm thực đơn đẹp không cần biết thiết kế
+== Ba giây | calm
+@ street : woman 20 sad c=orange ; 📄 44 y50 s1.4 ; man 66 walk c=grey ; "Nhiều chữ quá, thôi khỏi" 60 y14 s0.8
+Tờ rơi của quán có mười hai dòng chữ, năm màu, bốn kiểu chữ. Người ta liếc ba giây, rồi đi luôn.
+Ba giây thì đọc được mấy chữ? Khoảng mười chữ.
+== Bớt chữ trước, đẹp sau | happy
+@ screen : bot 13 happy point ; ask "Đây là 12 dòng trên tờ rơi quán chè. Chọn 1 câu to nhất, 3 món, 1 ưu đãi, địa chỉ. Bỏ hết phần còn lại." ; reply "CHÈ NHÀ NẤU, NGỌT VỪA|Chè bưởi, chè thái, sâm bổ lượng|Học sinh giảm 2 nghìn|Hẻm 12, có cây khế" +1
+Nhờ AI bớt chữ: một câu to nhất, ba món, một ưu đãi, và địa chỉ.
+Chè nhà nấu, ngọt vừa. Bốn dòng. Người đi ngang đọc kịp, và nhớ được cây khế.
+@ paper : bot 14 point ; steps "Đưa lên hình|Mở Canva, tìm mẫu 'thực đơn'|Thay chữ, giữ 2 màu|Dùng ảnh thật của quán|In thử 1 tờ, đứng xa 2 mét" 63
+Rồi mở một công cụ thiết kế có mẫu sẵn như Canva. Thay chữ, giữ hai màu, dùng ảnh món thật. In thử một tờ, dán lên tường, đứng xa hai mét. Đọc được là đạt.
+== Bảng giá dễ chọn | calm
+@ paper : bot 13 happy ; table "Món,Giá|Chè bưởi,18.000|Chè thái,25.000|Sâm bổ lượng,20.000" 62 ; "Nhiều người gọi nhất" 62 y18 s0.8
+Thực đơn cũng vậy, ít mà rõ. Mỗi nhóm vài món, giá thẳng hàng, và đánh dấu món nhiều người gọi nhất. Phải là thật nhé.
+@ paper : bot 14 pointup sad ; card "Dò trước khi in 500 tờ|Số điện thoại, địa chỉ|Giá từng món|Dấu tiếng Việt trong hình AI|Ngày hết hạn ưu đãi" 63 c=red
+Trước khi in năm trăm tờ, dò lại số điện thoại, địa chỉ, giá, và ngày hết ưu đãi. Chữ do AI vẽ thẳng trong hình hay sai dấu, nên hãy tự gõ chữ.
+Nhờ một người chưa thấy bao giờ đọc giúp. Mắt mình nhìn quen rồi, không thấy lỗi nữa.
+@ yellow : bot 24 up happy ; "Bài tập: 12 dòng còn 4 dòng" 62 y20 s0.80
+Bài tập: lấy một thông báo dài bạn từng viết, và rút còn bốn dòng.
+Tập sau: làm video ngắn cho công việc của bạn. Theo dõi AI cho mọi người nhé.

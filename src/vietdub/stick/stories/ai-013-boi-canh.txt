@@ -1,0 +1,32 @@
+title: AI cho mọi người #13: Cung cấp bối cảnh cho AI: kể bao nhiêu là đủ?
+about: AI không biết chuyện của bạn. Học cách kể đủ ý trong vài câu, không lộ thông tin riêng.
+series: AI cho mọi người | 13
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, bối cảnh cho AI, cách hỏi AI
+short: 3-5 | Kể thêm 3 câu / AI hiểu hẳn ra | Thêm 3 câu này, AI trả lời khác hẳn
+== Người mới tới làm ngày đầu | calm
+@ office : man 18 point c=blue ; student 40 think c=yellow ; "Làm cái kia đi em!" 30 y14 s0.8 ; "Cái kia... là cái nào ạ?" 68 y30 s0.7 +1
+Hãy tưởng tượng một bạn nhân viên mới tới ngày đầu. Bạn nói: làm cái kia đi em.
+Bạn ấy có giỏi mấy cũng đứng ngơ ngác. AI cũng vậy: mỗi lần mở cuộc trò chuyện mới, nó gần như là người mới tới.
+== Ba câu bối cảnh | happy
+@ paper : bot 14 point ; steps "Bối cảnh gồm gì?|Chuyện đang thế nào?|Mục tiêu là gì?|Điều gì phải tránh?" 63
+Bối cảnh chỉ là ba câu. Chuyện đang thế nào. Mục tiêu là gì. Và điều gì phải tránh.
+@ screen : bot 13 happy point ; ask "Con trai tôi 14 tuổi, dạo này ít nói, hay đóng cửa phòng. Tôi muốn mở lời mà không làm con thấy bị tra hỏi. Gợi ý 3 câu nói." ; reply "1. Tối nay mẹ nấu mì, con ăn cùng cho vui.|2. Mẹ không hỏi gì đâu, chỉ ngồi đây thôi.|3. Khi nào muốn kể, mẹ luôn nghe." +1
+Ví dụ: con trai tôi mười bốn tuổi, dạo này ít nói. Tôi muốn mở lời. Mà đừng để con thấy bị tra hỏi.
+Nhờ câu cuối cùng, nó tránh được kiểu: con có chuyện gì, nói mẹ nghe coi. Điều cần tránh thường quan trọng không kém điều mình muốn.
+== Cho xem mẫu | happy
+@ screen : bot 13 point ; ask "Đây là bài đăng tôi thích: 'Sáng nay trời lạnh, quán có trà gừng.' Viết bài về bánh chuối theo kiểu đó." ; reply "Chiều nay mưa nhỏ, bếp vừa ra lò mẻ bánh chuối." +1
+Có thứ bối cảnh còn mạnh hơn lời kể: một cái mẫu. Bạn đưa một câu mình thích, và nói: viết theo kiểu đó.
+Tả kiểu viết thì khó. Đưa mẫu thì dễ, và nó bắt chước rất nhanh.
+== Kể nhiều quá thì sao? | calm
+@ paper : bot 14 think ; table "Nên kể,Không cần kể|Tuổi và vai trò,Tên đầy đủ|Ngân sách khoảng bao nhiêu,Số tài khoản|Thời hạn,Chuyện riêng của người khác" 63
+Có người lại kể cả một trang. Không sai, nhưng hãy tự hỏi: chi tiết này có làm câu trả lời khác đi không? Không thì bỏ.
+Kể tuổi, vai trò, ngân sách, thời hạn. Đừng kể tên đầy đủ, số tài khoản, hay chuyện riêng của người khác.
+@ blue : woman 18 happy c=red ; card "Việc hay lặp lại?|Viết sẵn đoạn giới thiệu|Lưu trong ghi chú|Cần thì dán vào" 64
+Nếu ngày nào bạn cũng nhờ một loại việc, hãy viết sẵn một đoạn giới thiệu, lưu trong ghi chú, lúc cần thì dán vào.
+Một số ứng dụng còn có chỗ lưu sẵn thông tin về bạn trong phần cài đặt. Bật hay tắt là tùy bạn.
+@ yellow : bot 24 up happy ; "Bài tập: viết đoạn 3 câu về bạn" 62 y20 s0.71
+Bài tập: viết một đoạn ba câu giới thiệu công việc của bạn, lưu vào điện thoại. Từ mai, bạn khỏi phải kể lại từ đầu.
+Tập sau: làm sao để AI giải thích dễ hiểu, dễ tới mức kể lại được cho người khác. Theo dõi AI cho mọi người nhé.

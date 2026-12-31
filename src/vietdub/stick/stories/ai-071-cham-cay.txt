@@ -1,0 +1,26 @@
+title: AI cho mọi người #71: Dùng AI chăm cây trong nhà cho người hay làm chết cây
+about: Tìm đúng bệnh của cây, lịch tưới theo nhà mình, và cây nào cẩn thận với trẻ nhỏ.
+series: AI cho mọi người | 71
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, chăm cây cảnh, AI cây trồng
+short: 3-5 | Cây nào vào nhà / cũng chết? | Vì sao cây trong nhà cứ héo? Hỏi AI thế này
+== Chậu cây thứ năm | calm
+@ room : woman 20 sad c=green ; 🥀 42 y60 s1.3 ; "Tưới mỗi ngày mà vẫn chết!" 62 y14 s0.8
+Chậu cây thứ năm, và nó lại héo. Mà mình thương nó lắm, ngày nào cũng tưới.
+Có khi chính vì ngày nào cũng tưới đó.
+== Khám bệnh cho cây | happy
+@ screen : bot 13 happy point ; ask "[Ảnh] Cây lưỡi hổ, chậu nhựa không lỗ, để góc phòng tối, tưới mỗi ngày. Lá mềm và ngả vàng. Vì sao? Hỏi thêm nếu cần." ; reply "Dấu hiệu này hay gặp khi úng rễ. Thử nhấc cây ra: rễ nâu và nhũn thì cắt bỏ, thay đất khô, chậu có lỗ, 2 đến 3 tuần hãy tưới." +1
+Chụp cây, và kể bốn điều: cây gì, chậu ra sao, để ở đâu, tưới thế nào.
+Hóa ra là úng rễ. Lưỡi hổ là cây chịu khát, tưới mỗi ngày thì nó chết đuối.
+@ paper : bot 14 point ; steps "Trước khi tưới|Thò ngón tay xuống 2 đốt|Đất còn ẩm: khoan tưới|Đất khô: tưới đẫm 1 lần" 63
+Mẹo không cần công nghệ: thò ngón tay xuống đất hai đốt. Còn ẩm thì khoan tưới. Khô rồi thì tưới đẫm một lần.
+== Chọn cây hợp với nhà | calm
+@ screen : bot 13 happy ; ask "Phòng tôi ít nắng, tôi hay đi công tác, nhà có mèo. Gợi ý 3 cây khó chết và không độc với mèo." ; reply "Cây nhện, dương xỉ Boston, cau tiểu trâm. Tránh trầu bà và lưỡi hổ vì mèo gặm có thể ngộ độc." +1
+Lần sau, hỏi trước khi mua. Phòng ít nắng, chủ hay đi vắng, nhà có mèo: vậy cây nào hợp?
+Nhớ kể nếu nhà có trẻ nhỏ hay thú cưng, vì có nhiều cây cảnh đẹp mà độc. Trước khi mang về, tra lại thêm một nguồn nữa.
+@ paper : bot 14 pointup sad ; card "Nó đoán qua ảnh, có thể nhầm|Đừng ăn cây lạ vì AI bảo được|Thử trên 1 cây trước|Hỏi người bán cây gần nhà" 63 c=red
+Nó đoán qua ảnh nên vẫn có thể nhầm. Đừng ăn lá, ăn quả lạ chỉ vì nó bảo được.
+@ yellow : bot 24 up happy ; "Bài tập: thử ngón tay với 1 chậu" 62 y20 s0.69
+Bài tập: ra chậu cây gần nhất, thử ngón tay. Có khi hôm nay nó không khát đâu.
+Tập sau: sửa đồ trong nhà, và biết khi nào phải gọi thợ. Theo dõi AI cho mọi người nhé.

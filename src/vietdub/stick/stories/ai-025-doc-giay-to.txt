@@ -1,0 +1,30 @@
+title: AI cho mọi người #25: Dùng AI đọc và giải thích giấy tờ khó hiểu
+about: Hợp đồng, thông báo, hóa đơn: che thông tin riêng, hỏi đúng câu, biết phải hỏi ai tiếp theo.
+series: AI cho mọi người | 25
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI đọc giấy tờ, giải thích hợp đồng
+short: 3-5 | Giấy tờ khó hiểu / hỏi thế này | Trước khi ký giấy, hãy hỏi AI 4 câu này
+== Ký hay không ký? | tense
+@ office : oldman 20 think c=brown ; 📄 42 y50 s1.4 ; "Chữ nhỏ quá, thôi ký đại?" 62 y14 s0.8
+Tờ hợp đồng tám trang, chữ nhỏ xíu, người bán hàng thì đứng chờ. Nhiều người ký đại cho xong.
+Khoan ký. Xin một bản mang về nhà, và làm theo bài này.
+== Che, chụp, hỏi | happy
+@ paper : bot 14 point ; steps "Làm theo thứ tự|Che tên, số căn cước, số thẻ|Chụp từng trang cho rõ|Hỏi 4 câu bên dưới" 63
+Trước hết, che tên, số căn cước, số tài khoản. Lấy tờ giấy khác đặt lên là được. Rồi chụp từng trang cho rõ và gửi lên.
+@ screen : bot 13 happy point ; ask "Giải thích hợp đồng này bằng lời dễ hiểu: tôi phải trả gì, khi nào, muốn hủy thì mất bao nhiêu, và điều nào bất lợi cho tôi?" ; reply "Trả 500 nghìn mỗi tháng, 24 tháng. Hủy sớm phải đền 2 tháng tiền. Lưu ý điều 7: tự động gia hạn." +1
+Bốn câu cần hỏi là: tôi phải trả gì, trả khi nào, muốn hủy thì mất bao nhiêu, và điều nào bất lợi cho tôi.
+Tự động gia hạn, đó là loại chữ nhỏ mà ít ai để ý. Giờ thì bạn mở điều bảy ra, đọc tận mắt.
+== Hỏi xong thì làm gì? | calm
+@ screen : bot 13 point ; ask "Viết giúp tôi 3 câu để hỏi lại nhân viên trước khi ký." ; reply "1. Tôi tắt tự động gia hạn được không?|2. Nếu tăng giá, có báo trước không?|3. Tiền đền khi hủy, tính thế nào?" +1
+AI chưa phải là người quyết định. Nhưng nó giúp bạn biết phải hỏi gì. Bạn nhờ: viết giúp tôi ba câu để hỏi lại nhân viên.
+Người bán đàng hoàng sẽ trả lời rõ, và ghi vào giấy. Người chỉ hối ký, thì bạn đã có câu trả lời rồi đó.
+@ paper : bot 13 think ; table "Loại giấy,Hỏi AI để hiểu / rồi hỏi ai?|Hợp đồng / nhà đất,Luật sư hoặc công chứng|Đơn thuốc / bệnh án,Bác sĩ / dược sĩ|Thuế / bảo hiểm,Cơ quan thuế / bảo hiểm" 63
+Hiểu rồi thì hỏi đúng người. Hợp đồng nhà đất, hỏi luật sư hoặc phòng công chứng. Đơn thuốc, hỏi bác sĩ, dược sĩ. Thuế và bảo hiểm thì hỏi cơ quan đó.
+@ paper : bot 16 pointup sad ; card "Giấy báo lạ? Coi chừng|Đòi chuyển tiền gấp|Có đường link lạ|Dọa phạt, dọa khóa tài khoản" 64 c=red
+Còn nếu là giấy báo lạ, đòi chuyển tiền gấp, có đường link, thì đừng bấm gì cả. Hãy gọi số chính thức của cơ quan đó để hỏi.
+@ yellow : bot 24 up happy ; "Bài tập: đọc 1 tờ giấy cũ" 62 y20 s0.9
+Bài tập: lấy một tờ hợp đồng cũ trong nhà, hợp đồng mạng, hợp đồng điện thoại chẳng hạn. Che thông tin riêng, và xem bạn đã ký những gì.
+Tập sau: nhờ AI soạn đơn từ. Theo dõi AI cho mọi người nhé.

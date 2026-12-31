@@ -1,0 +1,30 @@
+title: AI cho mọi người #53: AI có thể điều khiển chuột và bàn phím không?
+about: Có, và đây là cách nó làm, điều nó còn vụng về, điều bạn không nên cho làm.
+series: AI cho mọi người | 53
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI điều khiển máy tính, computer use
+short: 2-4 | AI tự di chuột / có thật không? | Con chuột tự chạy: không phải ma, là AI
+== Con chuột tự chạy | mystery
+@ office night : woman 20 shock c=pink ; 💻 44 y56 s1.3 ; 🖱️ 62 y60 s0.8 bob ; "Ủa, ai bấm vậy?!" 60 y14 s0.9
+Con chuột tự chạy qua màn hình, tự bấm, tự gõ chữ. Không phải ma, cũng không phải phim. Đó là AI đang làm việc trên máy tính.
+== Nhìn, nghĩ, bấm | happy
+@ paper : bot 14 point ; steps "Vòng lặp của nó|Nhìn: chụp màn hình|Nghĩ: bước tiếp là gì?|Bấm chuột, gõ phím|Nhìn lại xem đúng chưa" 63
+Câu trả lời là có. Một số trợ lý AI đã làm được chuyện này. Cách làm rất giống bạn hồi mới học máy tính: nhìn, nghĩ, bấm, rồi nhìn lại xem đúng chưa.
+@ blue : table "Việc: đổi tên 50 tấm ảnh,Ai làm|Mở từng ảnh / gõ tên mới,AI|Xem trước 3 tấm đầu,Bạn|Gật đầu cho làm tiếp,Bạn" 60 y42 ; bot 14 happy
+Ví dụ, bạn có năm mươi tấm ảnh cần đổi tên. Nó làm thử ba tấm, bạn xem, gật đầu, rồi nó làm nốt.
+Bạn không ngồi bấm năm mươi lần nữa. Bạn làm người kiểm tra.
+== Nó còn vụng | calm
+@ paper : bot 13 sad ; card "Nói thật về nó|Chậm hơn người quen tay|Có lúc bấm trật|Bảng hiện bất ngờ là bối rối|Tốn nhiều lượt dùng hơn" 63 c=orange
+Nói thật thì nó còn vụng. Chậm hơn người đã quen tay, có lúc bấm trật, và một bảng thông báo hiện ra bất ngờ cũng làm nó bối rối.
+Tính năng này còn mới, mỗi hãng một kiểu, có nơi chỉ dành cho bản trả phí. Máy bạn chưa có cũng không thiếu gì cả.
+== Chuyện không cho làm | tense
+@ paper : bot 14 pointup sad ; card "Không giao chuột cho AI khi|Mở ngân hàng, ví điện tử|Gõ mật khẩu, mã OTP|Xóa dữ liệu gốc|Bấm Đồng ý hợp đồng" 63 c=red
+Có những lúc tuyệt đối không giao chuột: mở ngân hàng, gõ mật khẩu, xóa dữ liệu gốc, bấm đồng ý hợp đồng.
+Còn một mối nguy ít người biết: trang web lạ có thể giấu câu lệnh để lừa AI làm theo. Vì vậy, đừng để nó tự lang thang trên các trang không quen.
+@ office : man 20 happy sit c=blue ; bot 36 happy ; card "Ngồi cạnh khi nó làm|Biết phím dừng ở đâu|Làm trên bản sao" 76
+Lần đầu, hãy ngồi cạnh mà nhìn. Biết trước nút dừng ở đâu. Và cho nó làm trên bản sao, đừng làm trên bản gốc.
+@ yellow : bot 24 up happy ; "Bài tập: tìm việc bấm đi bấm lại" 62 y20 s0.69
+Bài tập: hôm nay, đếm xem có thao tác nào bạn bấm đi bấm lại hơn mười lần. Ghi nó lại.
+Tập sau: để AI đọc và xử lý cả chồng tài liệu. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,33 @@
+title: AI cho mọi người #10: Những điều AI không làm được và sai lầm cần tránh
+about: AI bịa thông tin, không biết chuyện riêng của bạn và không chịu trách nhiệm thay bạn.
+series: AI cho mọi người | 10
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI sai, hạn chế của AI, AI bịa thông tin
+short: 3-6 | AI nói dối / mà không biết? | Vì sao AI nói sai mà vẫn rất tự tin?
+== Tự tin, mà sai | tense
+@ office : man 22 shock c=blue ; 📄 42 y52 s1.0 ; "Cuốn sách này... không có thật?!" 60 y14 s0.8
+Có người nhờ AI tìm sách tham khảo. Nó đưa ra tên sách, tên tác giả, năm xuất bản, đầy đủ, đẹp đẽ. Chỉ có một vấn đề: cuốn sách đó không tồn tại.
+Nó không cố tình lừa ai. Vậy chuyện gì đã xảy ra?
+== Vì sao AI bịa? | mystery
+@ paper : bot 16 think ; card "AI giỏi...|Viết câu nghe hợp lý|Chứ không phải luôn nói đúng" 64
+Bạn còn nhớ bài đầu tiên không? AI đoán chữ tiếp theo. Nó giỏi viết ra câu nghe hợp lý. Mà nghe hợp lý thì chưa chắc đã đúng.
+Khi không biết, một người thật sẽ nói: tôi không biết. Còn AI thì có khi vẫn viết tiếp cho trơn tru. Người ta gọi đó là ảo giác của AI.
+@ screen : bot 13 point ; ask "Nếu không chắc thì nói không chắc, đừng đoán. Chỗ nào cần kiểm tra lại?" ; reply "Tôi chắc về ý 1 và 2. Riêng con số ở ý 3, bạn nên kiểm tra với nguồn chính thức." +1
+Có một câu bạn nên dùng thường xuyên: nếu không chắc thì nói không chắc, đừng đoán.
+Câu này không làm nó hết sai, nhưng giúp bạn biết chỗ nào cần dò lại.
+== Bốn điều nó không làm được | calm
+@ paper : bot 15 sad ; card "AI không thể|Biết chuyện bạn chưa kể|Chắc chắn đúng 100%|Chịu trách nhiệm thay bạn|Thay người thân của bạn" 64 c=red
+Một, nó không biết chuyện bạn chưa kể. Nó không biết sếp bạn khó tính, hay mẹ bạn dị ứng tôm. Hai, nó không chắc chắn đúng.
+Ba, nó không chịu trách nhiệm thay bạn. Email gửi đi mang tên bạn, không mang tên nó. Bốn, nó nói chuyện rất dịu dàng, nhưng nó không phải là người thân.
+== Ba sai lầm hay gặp | tense
+@ blue : woman 18 sad ; steps "Sai lầm của người mới|Chép nguyên, không đọc lại|Hỏi AI thay cho bác sĩ|Đưa hết thông tin riêng" 64 c=red
+Sai lầm thứ nhất: chép nguyên câu trả lời rồi gửi đi, không đọc lại. Có người gửi cho khách cả dòng: dưới đây là email bạn yêu cầu.
+Sai lầm thứ hai: đau trong người mà hỏi AI thay vì đi khám. Sai lầm thứ ba: đưa cho nó cả số căn cước, số thẻ, mật khẩu.
+@ office : man 20 happy sit c=blue ; bot 42 happy ; card "Cách dùng đúng|AI viết nháp|Bạn kiểm tra|Bạn quyết định" 74
+Cách dùng đúng rất đơn giản. AI viết nháp, bạn kiểm tra, bạn quyết định. Hãy coi nó như một người học việc: rất nhanh, rất chăm, nhưng luôn cần bạn xem lại.
+Hiểu được giới hạn này, bạn đã dùng AI tốt hơn rất nhiều người rồi.
+@ yellow : bot 24 up happy ; "Xong Phần 1!" 62 y18 s1.1 ; "Bài tập: thử bắt lỗi AI" 62 y38 s0.8 +1
+Vậy là bạn đã học xong phần một. Bạn biết AI là gì, có tài khoản, và biết cả chỗ yếu của nó.
+Bài tập: hỏi AI về một điều bạn rất rành, ví dụ quê bạn, nghề của bạn, và thử tìm chỗ nó nói sai. Tập sau, chúng ta học cách hỏi sao cho trúng ý. Theo dõi AI cho mọi người nhé.

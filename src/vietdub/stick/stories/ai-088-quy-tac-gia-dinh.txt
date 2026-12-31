@@ -1,0 +1,30 @@
+title: AI cho mọi người #88: 7 quy tắc dùng AI cho cả gia đình
+about: Một tờ giấy dán tủ lạnh giúp cả nhà dùng AI an toàn và vui vẻ.
+series: AI cho mọi người | 88
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+tags: AI cho mọi người, học AI, AI cho người mới, quy tắc dùng AI, AI cho gia đình
+short: 3-4 | 7 quy tắc AI / dán tủ lạnh | Nhà nào có con dùng AI nên dán tờ này
+== Nhà nào cũng cần luật | calm
+@ kitchen : man 16 happy c=blue ; woman 30 happy c=red ; kid 44 happy c=yellow ; bot 60 happy ; "Họp gia đình!" 50 y12 s1.0
+Nhà có luật ăn cơm, luật đi ngủ. Giờ có thêm một thành viên mới là AI, thì cũng nên có luật.
+Tối nay, cả nhà họp mười phút, và viết một tờ dán tủ lạnh.
+== Bảy quy tắc | happy
+@ paper : bot 13 point ; steps "Bốn điều đầu|Không đưa tên, trường, địa chỉ|Chuyện quan trọng: hỏi thêm người thật|Bài tập: gợi ý, không xin đáp án|Thấy sợ, thấy lạ: gọi ba mẹ" 63
+Một, không đưa tên, trường, địa chỉ. Hai, chuyện quan trọng thì hỏi thêm người thật. Ba, bài tập chỉ xin gợi ý. Bốn, thấy điều gì sợ, điều gì lạ, thì gọi ba mẹ ngay, và ba mẹ hứa không la.
+@ paper : bot 13 point ; card "Ba điều sau|Năm: không làm hình giả người khác|Sáu: không dùng ở bàn ăn, giờ ngủ|Bảy: chuyển tiền: hỏi mật khẩu nhà mình" 63
+Năm, không làm hình giả của người khác, dù chỉ để giỡn. Sáu, không dùng ở bàn ăn và giờ đi ngủ. Bảy, ai xin chuyển tiền thì phải hỏi mật khẩu bí mật của nhà mình.
+== Luật cho cả người lớn | calm
+@ kitchen : kid 20 point happy c=yellow ; man 42 shock c=blue phone ; "Ba ơi, đang ăn cơm!" 50 y12 s0.9
+Luật này áp dụng cho cả ba mẹ. Ba mà cầm điện thoại lúc ăn cơm, thì con có quyền nhắc.
+Con nít không làm theo lời mình nói. Con nít làm theo điều mình làm.
+@ screen : bot 13 happy ; ask "Viết lại 7 quy tắc này cho bé 7 tuổi đọc hiểu, vui vui, mỗi câu dưới 10 chữ." ; reply "1. Tên mình là bí mật với máy!|2. Chuyện lớn, hỏi người lớn!|3. Xin gợi ý, không xin đáp án!..."
+Nhờ AI viết lại cho trẻ dễ hiểu. Rồi để con tự vẽ, tự tô màu tờ quy tắc. Tự tay làm thì con mới nhớ.
+@ paper : bot 13 think ; card "Mỗi 3 tháng, họp lại|Con lớn hơn: nới ra|Có ứng dụng mới: thêm luật|Hỏi con: luật nào vô lý?" 63
+Ba tháng họp lại một lần. Con lớn thì nới ra. Và nhớ hỏi con: theo con, luật nào vô lý?
+@ yellow : bot 24 up happy ; "Bài tập: tờ giấy dán tủ lạnh" 62 y20 s0.79
+Bài tập: tối nay viết tờ quy tắc của nhà mình. Bảy điều cũng được, ba điều cũng được.
+Tập sau: AI, bạn tâm sự, và nỗi cô đơn. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,26 @@
+title: AI cho mọi người #76: Dùng AI ôn thi hiệu quả cho học sinh, sinh viên
+about: Lập lịch ôn, tự kiểm tra, giảng lại cho AI nghe: học thật chứ không chép.
+series: AI cho mọi người | 76
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, ôn thi với AI, cách học hiệu quả
+short: 3-5 | Còn 10 ngày thi? / Ôn thế này | Bắt AI hỏi mình, đừng hỏi AI
+== Đọc năm lần, vào phòng thi trống rỗng | calm
+@ room night : student 20 cry sit c=blue ; 📚 42 y56 s1.4 ; "Đọc 5 lần rồi mà..." 62 y14 s0.9
+Đọc đi đọc lại năm lần, tô vàng cả trang sách. Vào phòng thi, đầu óc trống rỗng.
+Vì đọc lại cho cảm giác là đã thuộc. Còn nhớ thật thì phải tự moi ra từ trong đầu.
+== Đổi vai: nó hỏi, mình trả lời | happy
+@ screen : bot 13 happy point ; ask "Đây là bài chiến dịch Điện Biên Phủ của em. Hỏi em 10 câu, mỗi lần 1 câu. Em trả lời xong mới nhận xét. Câu nào sai thì hỏi lại ở cuối." ; reply "Câu 1: Chiến dịch bắt đầu ngày nào? Em trả lời không nhìn sách nhé!" +1
+Đừng hỏi AI nữa. Hãy bắt nó hỏi mình. Mười câu, mỗi lần một câu, câu nào sai thì hỏi lại ở cuối.
+Trả lời không nhìn sách. Lúc cố nhớ mà nhăn mặt đó, chính là lúc đang học thật.
+@ blue : student 14 point happy c=blue ; bot 34 happy L ; card "Giảng lại cho Miu nghe|Nói bằng lời của em|Chỗ nào ấp úng: chưa hiểu|Miu hỏi lại như bạn lớp dưới" 76
+Cách thứ hai: giảng lại cho nó nghe, như giảng cho một em lớp dưới. Chỗ nào mình ấp úng, chỗ đó mình chưa hiểu.
+== Chia lịch mười ngày | calm
+@ screen : bot 13 happy ; ask "Còn 10 ngày thi Sử, Hóa, Anh. Yếu Hóa. Mỗi tối 2 tiếng. Lập lịch, có ngày ôn lại, có ngày nghỉ." ; reply "Ngày 1, 2: Hóa. Ngày 3: Anh. Ngày 4: ôn lại Hóa. Ngày 5: Sử. Ngày 6: nghỉ nửa buổi..." +1
+Nói rõ môn yếu, mỗi tối học được bao lâu, và nhờ nó chừa ngày ôn lại. Gặp lại bài cũ sau vài ngày thì nhớ lâu hơn hẳn.
+Và nhớ ngủ. Thức trắng đêm trước ngày thi là cách nhanh nhất để quên.
+@ paper : bot 14 pointup sad ; card "Học thật|Nhờ gợi ý, không xin đáp án|Đáp án phải khớp sách|Đừng mang AI vào phòng thi" 63 c=red
+Nhớ dò kiến thức với sách giáo khoa, vì nó có thể nói sai ngày tháng, sai công thức. Còn mang AI vào phòng thi là gian lận, mất nhiều hơn một điểm số.
+@ yellow : bot 24 up happy ; "Bài tập: 10 câu, không nhìn sách" 62 y20 s0.69
+Bài tập: lấy bài học hôm nay, và bắt AI hỏi em mười câu.
+Tập sau: dùng AI viết bài luận sao cho vẫn là bài của mình. Theo dõi AI cho mọi người nhé.

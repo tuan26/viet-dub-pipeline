@@ -1,0 +1,30 @@
+title: AI cho mọi người #26: Dùng AI soạn đơn từ: đơn xin nghỉ, đơn đề nghị, khiếu nại
+about: Soạn đơn đúng ý, đúng giọng trong vài phút, và những chỗ phải tự điền, tự dò.
+series: AI cho mọi người | 26
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI viết đơn, mẫu đơn xin nghỉ
+short: 3-5 | Viết đơn khó? / Kể là xong | Không biết viết đơn? Cứ kể cho AI nghe
+== Trang giấy trắng | calm
+@ room : man 20 think sit c=blue ; 📝 42 y54 s1.2 ; "Kính gửi... rồi gì nữa?" 62 y14 s0.9
+Kính gửi, hai chấm. Rồi ngồi đó. Chuyện thì biết rõ, mà viết thành đơn thì không biết bắt đầu từ đâu.
+Bạn chỉ cần kể chuyện. Phần sắp chữ thành đơn, để AI lo.
+== Kể chuyện, ra lá đơn | happy
+@ screen : bot 13 happy point ; ask "Viết đơn gửi ban quản lý chung cư: đèn cầu thang tầng 5 hỏng 2 tuần, có người suýt té. Mong sửa trong tuần này. Lịch sự nhưng dứt khoát." ; reply "Kính gửi Ban quản lý,|Tôi là cư dân tầng 5. Đèn cầu thang đã hỏng 2 tuần, có người suýt té. Kính đề nghị sửa trong tuần này..." +1
+Bạn kể như đang nói chuyện: đèn cầu thang hỏng hai tuần, có người suýt té, mong sửa trong tuần này. Lịch sự nhưng dứt khoát.
+Vài giây là có lá đơn đủ đầu đuôi: gửi ai, tôi là ai, chuyện gì, và tôi đề nghị gì.
+@ paper : bot 14 point ; steps "4 phần của lá đơn|Gửi ai|Tôi là ai|Chuyện gì đã xảy ra|Tôi đề nghị điều gì" 63
+Lá đơn nào cũng chỉ có bốn phần đó. Nhớ bốn phần này, bạn đọc bản nháp là biết ngay thiếu chỗ nào.
+== Chỗ nào để trống? | calm
+@ screen : bot 13 point ; ask "Những chỗ cần thông tin riêng, hãy để dấu [...] cho tôi tự điền." ; reply "Tôi tên là [...], số căn cước [...], ở căn hộ [...]" +1
+Tên thật, số căn cước, địa chỉ, bạn đừng gõ vào. Hãy dặn nó để ba chấm trong ngoặc vuông.
+Chép ra Word hoặc viết tay, rồi bạn tự điền vào sau.
+@ paper : bot 13 think ; card "Có mẫu sẵn thì dùng mẫu|Đơn nộp cơ quan nhà nước|Đơn theo mẫu của công ty|Tờ khai thuế, bảo hiểm" 64 c=orange
+Đơn nộp cho cơ quan nhà nước, hay theo mẫu của công ty, thường phải đúng mẫu của họ. Hãy tải mẫu từ trang chính thức, rồi chỉ nhờ AI viết phần nội dung.
+AI cũng hay ghi thêm điều luật cho oai. Điều luật nào bạn chưa dò được, thì xóa đi.
+@ blue : woman 18 happy c=red ; card "Đọc lại trước khi gửi|Đúng tên người nhận chưa?|Đúng ngày chưa?|Có chỗ nào nói quá không?" 64
+Trước khi gửi, đọc to lá đơn một lần. Đúng tên người nhận chưa, đúng ngày chưa, có chỗ nào nói quá sự thật không. Người ký tên là bạn, nên từng chữ phải là của bạn.
+@ yellow : bot 24 up happy ; "Bài tập: 1 lá đơn xin nghỉ phép" 62 y20 s0.71
+Bài tập: nhờ AI viết đơn xin nghỉ phép một ngày, rồi kiểm tra xem đủ bốn phần chưa.
+Tập sau: hỏi AI trước khi mua đồ, để khỏi tiếc tiền. Theo dõi AI cho mọi người nhé.

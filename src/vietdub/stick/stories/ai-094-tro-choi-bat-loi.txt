@@ -1,0 +1,25 @@
+title: AI cho mọi người #94: Trò chơi bắt lỗi AI cho cả gia đình
+about: Vừa chơi vừa tập nghi ngờ đúng cách, hợp cho trẻ em và người lớn.
+series: AI cho mọi người | 94
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, trò chơi gia đình, tư duy phản biện
+short: 2-4 | Ai bắt được / AI nói sai? | Trò chơi 15 phút giúp cả nhà hết tin AI mù quáng
+== Tối nay chơi gì? | happy
+@ room clear : man 16 happy c=blue ; woman 30 happy c=red ; kid 44 happy c=yellow ; granny 58 happy ; bot 76 happy ; "Ai bắt được Miu nói sai?" 50 y12 s0.8
+Tối nay cúp phim, cả nhà chơi trò này nhé. Luật rất dễ: AI nói, còn cả nhà đi bắt lỗi. Ai bắt được nhiều nhất thì khỏi rửa chén.
+== Ba vòng chơi | happy
+@ screen : bot 13 happy point ; ask "Nói 5 điều về con mèo, trong đó có đúng 1 điều sai. Đừng nói cho tôi biết điều nào sai, đợi cả nhà đoán." ; reply "1. Mèo ngủ nhiều hơn người.|2. Mèo không nếm được vị ngọt.|3. Mèo có 8 chân.|4. Mèo dùng ria để dò đường.|5. Mèo con mở mắt sau vài ngày." +1
+Vòng một, thật hay giả. Nó nói năm điều về con mèo, có một điều sai. Bé Bi la lên: mèo đâu có tám chân!
+Mèo không nếm được vị ngọt, nghe lạ mà lại đúng. Cả nhà học thêm được một chuyện.
+@ paper : bot 14 point ; steps "3 vòng chơi|Thật hay giả: 1 trong 5 câu sai|Sân nhà: hỏi chuyện bà rành nhất|Truy tìm: ai tìm ra nguồn trước" 63
+Vòng hai, sân nhà: hỏi nó về điều bà rành nhất, như món bánh quê bà. Bà sẽ bắt lỗi giỏi nhất nhà. Vòng ba: ai tìm ra nguồn thật trước thì thắng.
+== Bà thắng rồi | happy
+@ kitchen : granny 20 laugh ; bot 42 shock ; kid 58 laugh c=yellow ; "Bánh đó làm gì có trứng!" 42 y12 s0.8
+Nó tả món bánh quê bà, có trứng, có bơ. Bà cười: bánh đó làm gì có trứng! Hồi đó nhà nghèo, lấy đâu ra bơ.
+Miu thua. Và cả nhà hiểu một điều mà không ai phải giảng: nó nói trơn tru, nhưng bà mới là người đã làm cái bánh đó.
+@ paper : bot 13 think ; card "Sau trò chơi, hỏi con|Vì sao câu sai nghe như thật?|Mình kiểm tra bằng cách nào?|Khi nào nên hỏi bà?" 63
+Chơi xong, hỏi con ba câu. Vì sao câu sai nghe như thật? Mình kiểm tra bằng cách nào? Và khi nào thì nên hỏi bà, thay vì hỏi máy?
+@ yellow : bot 24 up happy ; "Bài tập: tối nay chơi 15 phút!" 62 y20 s0.73
+Bài tập: chơi thử tối nay, mười lăm phút. Kể cho Miu nghe ở phần bình luận: nhà bạn, ai bắt lỗi giỏi nhất?
+Tập sau: bản quyền, và nhãn AI. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,26 @@
+title: AI cho mọi người #83: AI dành cho tài xế, anh em giao hàng
+about: Nhắn khách bằng giọng nói, câu tiếng Anh cần dùng, tính tiền lời sau xăng xe.
+series: AI cho mọi người | 83
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, AI cho tài xế, shipper, chạy xe công nghệ
+short: 2-4 | Chạy cả ngày / lời bao nhiêu? | Tài xế, shipper dùng AI vào việc gì?
+== Chạy mười hai tiếng | calm
+@ street hot : man 24 sad hat=helmet c=green ; 🛵 46 y70 s1.4 ; "Chạy 12 tiếng, còn lại bao nhiêu?" 60 y14 s0.75
+Chạy mười hai tiếng, tối về đếm tiền thấy cũng được. Nhưng trừ xăng, trừ nhớt, trừ vỏ xe, thì còn lại bao nhiêu?
+== Lời thật sự | happy
+@ screen : bot 13 happy point ; ask "Hôm nay thu 420 nghìn, chạy 110 cây số, đổ xăng 65 nghìn, ăn 60 nghìn. Trừ hao mòn xe 300 đồng mỗi cây. Còn lời bao nhiêu, mỗi giờ được mấy, nếu chạy 10 tiếng?" ; reply "Hao mòn: 33.000.|420.000 - 65.000 - 60.000 - 33.000 = 262.000|Mỗi giờ khoảng 26.000 đồng" +1
+Đọc cho nó mấy con số, bằng giọng nói cũng được. Thu bao nhiêu, xăng, ăn, và đừng quên hao mòn xe.
+Bốn trăm hai, thật ra còn hai trăm sáu mươi hai. Mỗi giờ khoảng hai mươi sáu nghìn.
+@ paper : bot 13 happy ; table "Khung giờ,Lời mỗi giờ|6h - 9h,38.000|9h - 15h,17.000|17h - 20h,35.000" 63
+Ghi một tuần, bạn sẽ thấy giờ nào đáng chạy, giờ nào nên nghỉ. Nghỉ trưa mà không tiếc tiền, vì con số nói vậy.
+== Khách nước ngoài | happy
+@ screen : bot 13 happy ; ask "5 câu tiếng Anh cho tài xế xe máy, kèm cách đọc tiếng Việt." ; reply "1. Helmet, please. (heo-mịt, pờ-lít): mời đội nón|2. I'm at the gate. (am ét đờ gết): tôi ở cổng|3. Two minutes. (tu mí-nịt): 2 phút"
+Gặp khách nước ngoài thì chỉ cần năm câu. Mời đội nón. Tôi đang ở cổng. Hai phút nữa. Học lúc chờ đơn là vừa.
+== An toàn là số một | tense
+@ paper : bot 14 pointup sad ; card "Khi đang chạy|Không nhìn, không gõ điện thoại|Tấp vào lề rồi mới trả lời|Khách hối cũng không vượt đèn đỏ" 63 c=red
+Khi đang chạy thì không có AI nào hết. Tấp vào lề, dừng hẳn, rồi mới trả lời khách. Một đơn hàng không đáng để đổi.
+Và coi chừng khách nhờ chuyển tiền giùm, hay giao gói hàng mà không cho biết bên trong là gì. Thấy lạ thì từ chối, báo tổng đài.
+@ yellow : bot 24 up happy ; "Bài tập: tính lời thật 1 ngày" 62 y20 s0.76
+Bài tập: tối nay tính đúng một ngày, có trừ hao mòn xe.
+Tập sau dành cho thợ điện, thợ nước, thợ hồ. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,29 @@
+title: AI cho mọi người #52: AI nhìn màn hình máy tính như thế nào?
+about: Ảnh chụp màn hình, nhận ra nút bấm, và những gì nó có thể thấy ngoài ý muốn.
+series: AI cho mọi người | 52
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI nhìn màn hình, computer use
+short: 2-5 | AI nhìn thấy / màn hình của bạn? | AI nhìn màn hình của bạn bằng cách nào?
+== Nó có mắt không? | mystery
+@ office : man 20 think sit c=green ; 💻 42 y56 s1.3 ; 👀 42 y34 s0.9 ; "Nó đang nhìn mình hả?" 64 y14 s0.8
+Bạn hỏi: nút Lưu ở đâu? Và AI trả lời: góc trên bên trái, hình cái đĩa. Làm sao nó biết? Nó có mắt không?
+== Từ tấm ảnh tới cái nút | happy
+@ paper : bot 14 point ; steps "Nó nhìn như thế này|Chụp một tấm màn hình|Tìm chữ và hình cái nút|Đoán nút đó để làm gì|Chụp lại sau mỗi bước" 63
+Nó không có mắt. Nó nhận một tấm ảnh chụp màn hình, y như khi bạn chụp gửi cho bạn bè. Rồi nó tìm chữ, tìm hình cái nút, và đoán nút nào làm việc gì.
+Sau mỗi bước, nó chụp lại một tấm mới, để xem màn hình đã đổi chưa.
+@ screen : bot 13 happy point ; ask "[Ảnh màn hình Excel] Tôi muốn khóa dòng tiêu đề để kéo xuống vẫn thấy. Bấm ở đâu?" ; reply "1. Bấm thẻ Xem ở hàng trên cùng|2. Chọn Cố định ngăn|3. Chọn Cố định hàng trên cùng" +1
+Bạn tự thử được ngay hôm nay: chụp màn hình phần mềm đang dùng, gửi lên, hỏi bấm ở đâu.
+Nó nhìn hình, và chỉ từng bước. Không cần cài thêm gì cả.
+== Chụp màn hình trên Windows | calm
+@ paper : bot 14 point ; steps "Trên Windows|Bấm Windows + Shift + S|Kéo khung quanh chỗ cần hỏi|Dán vào khung chat: Ctrl + V" 63
+Trên Windows, bấm cùng lúc ba phím: Windows, Shift và chữ S. Kéo một khung quanh đúng chỗ cần hỏi. Rồi vào khung chat, bấm Control V để dán.
+== Nó thấy cả những gì bạn quên | tense
+@ paper : bot 14 pointup sad ; card "Trong ảnh có gì khác?|Tin nhắn hiện ở góc|Tên khách, số tài khoản|Thẻ trình duyệt đang mở" 63 c=red
+Nhưng máy ảnh thì thấy hết. Tin nhắn vừa hiện ở góc, tên khách trong bảng, tên các trang đang mở. Bạn không để ý, chứ ảnh thì có.
+Vì vậy, chỉ kéo khung đúng chỗ cần hỏi. Và khi dùng công cụ nhìn màn hình liên tục, hãy đóng hết những gì riêng tư trước.
+@ paper : bot 13 think ; card "Nó hay nhìn nhầm|Chữ quá nhỏ, quá mờ|Hai nút giống nhau|Phần mềm bản mới đổi giao diện" 63 c=orange
+Nó cũng hay nhìn nhầm: chữ quá nhỏ, hai nút giống nhau, hay phần mềm vừa đổi giao diện. Nó chỉ một nút mà bạn không thấy, thì chụp lại rồi hỏi tiếp.
+@ yellow : bot 24 up happy ; "Bài tập: Windows + Shift + S" 62 y20 s0.79
+Bài tập: chụp một góc màn hình có cái nút bạn chưa bao giờ dám bấm, và hỏi: nút này để làm gì?
+Tập sau: nhìn được rồi, vậy nó có tự bấm được không? Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,28 @@
+title: AI cho mọi người #43: AI dành cho nhân viên hành chính văn phòng
+about: Thông báo, lịch họp, trả lời câu hỏi lặp lại: gọn hơn mỗi ngày một giờ.
+series: AI cho mọi người | 43
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI hành chính văn phòng, AI nhân sự
+short: 3-6 | Việc không tên / để AI đỡ | Nghề ôm đủ thứ việc: AI đỡ được những gì?
+== Chị ơi, cho em hỏi | calm
+@ office : woman 20 scared sit c=pink ; man 46 ; woman 62 c=green ; man 80 c=orange ; "Wifi số mấy?" 38 y14 s0.7 ; "Xin nghỉ ở đâu?" 60 y26 s0.7 ; "Hết giấy rồi!" 82 y14 s0.7
+Chị ơi, mật khẩu wifi? Chị ơi, xin nghỉ phép ở đâu? Chị ơi, hết giấy in rồi!
+Làm hành chính là làm một trăm việc không tên. Hãy để AI đỡ bớt những việc cứ lặp đi lặp lại.
+== Một tờ hỏi đáp cho cả công ty | happy
+@ screen : bot 13 happy point ; ask "Đây là 12 câu mọi người hay hỏi tôi, kèm câu trả lời viết vội. Xếp thành trang Hỏi đáp dễ đọc, chia nhóm, mỗi câu trả lời tối đa 2 dòng." ; reply "NGHỈ PHÉP: Xin ở đâu? Điền mẫu số 2, gửi trước 3 ngày.|THIẾT BỊ: Hết giấy? Lấy ở tủ tầng 2..." +1
+Bạn ghi lại những câu người ta hỏi trong một tuần, kèm câu trả lời viết vội. Nhờ AI xếp thành một trang hỏi đáp, chia nhóm, dễ đọc.
+Dán lên nhóm chung, in một tờ để ở cửa. Tuần sau, số lần nghe câu chị ơi giảm hẳn.
+@ screen : bot 13 happy ; ask "Viết tin nhắn mời họp: thứ 4, 9h, phòng lớn, chuyện chuyển văn phòng. Mỗi trưởng nhóm mang theo danh sách đồ." ; reply "Mời các trưởng nhóm họp thứ 4, 9h, phòng lớn. Nội dung: chuyển văn phòng. Vui lòng mang danh sách đồ của nhóm." +1
+Mời họp, nhắc nộp giấy tờ, báo cúp nước: mỗi tin hai mươi giây.
+Tin nào cũng nên có đủ: ai, việc gì, khi nào, ở đâu.
+== Việc lớn thì làm danh sách | calm
+@ screen : bot 13 think ; ask "Công ty 25 người chuyển văn phòng trong 1 tháng. Lập danh sách việc theo tuần. Việc nào hay bị quên?" ; reply "Tuần 1: chốt ngày, báo bên mạng...|Hay quên: đổi địa chỉ trên hóa đơn, trả thẻ gửi xe, dời chuông cửa." +1
+Gặp việc lớn như chuyển văn phòng, tiệc cuối năm, hãy nhờ nó lập danh sách theo tuần.
+Và nhớ hỏi: việc nào hay bị quên?
+@ paper : bot 14 pointup sad ; card "Giữ kín|Lương của mọi người|Hồ sơ nhân viên|Căn cước, sổ bảo hiểm" 63 c=red
+Người làm hành chính giữ rất nhiều thông tin riêng. Bảng lương, hồ sơ nhân viên, căn cước, thì không gửi lên AI. Mất lòng tin một lần là khó lấy lại.
+@ yellow : bot 24 up happy ; "Bài tập: ghi 5 câu hay bị hỏi" 62 y20 s0.76
+Bài tập: ghi lại năm câu bạn hay bị hỏi nhất, và làm trang hỏi đáp đầu tiên.
+Tập sau dành cho anh chị bán hàng. Theo dõi AI cho mọi người nhé.

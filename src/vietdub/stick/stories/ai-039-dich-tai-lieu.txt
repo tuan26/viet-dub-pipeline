@@ -1,0 +1,31 @@
+title: AI cho mọi người #39: Dùng AI dịch tài liệu nước ngoài cho đúng nghĩa
+about: Dịch theo ngữ cảnh, giữ thuật ngữ, dịch ngược để kiểm tra.
+series: AI cho mọi người | 39
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, AI dịch thuật, dịch tiếng Anh, dịch tiếng Nhật
+short: 3-6 | Dịch bằng AI / sao cho đúng? | Mẹo dịch bằng AI mà không bị ngô nghê
+== Dịch đúng chữ, sai nghĩa | calm
+@ office : woman 20 think sit c=pink ; 📄 42 y52 s1.2 ; "'Break a leg' = gãy chân?!" 62 y14 s0.8
+Break a leg. Dịch từng chữ là: gãy một chân đi. Nhưng người Anh nói câu đó để chúc bạn diễn thành công.
+Dịch từng chữ thì dễ. Dịch đúng nghĩa, phải biết hoàn cảnh.
+== Nói rõ dịch cho ai | happy
+@ screen : bot 13 happy point ; ask "Dịch email tiếng Anh này sang tiếng Việt. Đây là khách hàng than phiền. Dịch tự nhiên, giữ nguyên tên và mã đơn. Cho biết khách đang bực tới mức nào." ; reply "Tôi đã chờ đơn A-203 hai tuần rồi...|Mức độ: khá bực nhưng còn lịch sự. Khách muốn có ngày giao cụ thể." +1
+Đừng chỉ nói: dịch giúp tôi. Hãy nói đây là gì, dịch cho ai, giữ nguyên chỗ nào.
+Bạn còn có thể hỏi thêm: khách đang bực tới mức nào? Máy dịch thường thì không trả lời được câu đó.
+@ screen : bot 13 happy ; ask "Viết trả lời bằng tiếng Anh: xin lỗi, thứ 5 giao. Kèm bản dịch ngược sang tiếng Việt cho tôi kiểm tra." ; reply "We are sorry for the delay. Your order will arrive on Thursday.|(Chúng tôi xin lỗi vì chậm trễ. Đơn của bạn sẽ tới vào thứ Năm.)" +1
+Rồi khi trả lời bằng tiếng nước ngoài, có một mẹo giữ mạng: xin luôn bản dịch ngược sang tiếng Việt.
+Đọc bản dịch ngược, bạn biết ngay nó có viết sai ý mình không.
+== Tài liệu dài và thuật ngữ | calm
+@ paper : bot 13 point ; steps "Dịch tài liệu dài|Lập bảng thuật ngữ trước|Dịch từng phần|Dặn: giữ đúng bảng thuật ngữ" 63
+Tài liệu dài thì một chữ hay bị dịch ba kiểu. Hãy lập bảng thuật ngữ trước, thống nhất từng chữ, rồi dịch từng phần theo bảng đó.
+@ paper : bot 13 think ; card "Tiếng Nhật, Hàn, Trung|Dặn mức lịch sự|Hỏi cách đọc tên người|Nhờ giải thích phép xã giao" 63
+Với tiếng Nhật, tiếng Hàn, mức lịch sự rất quan trọng. Hãy nói rõ: gửi cho sếp, hay gửi cho bạn. Tên người thì nhớ hỏi lại cách đọc.
+== Khi nào cần người dịch thật? | tense
+@ paper : bot 14 pointup sad ; card "Cần người dịch thật|Hồ sơ, bằng cấp công chứng|Hợp đồng|Bệnh án, đơn thuốc" 63 c=red
+Hồ sơ công chứng, hợp đồng, bệnh án, thì phải nhờ người dịch có chuyên môn. Ở đó, một chữ sai có thể trả giá rất đắt.
+AI giúp bạn hiểu trước nội dung, để làm việc với người dịch cho nhanh.
+@ yellow : bot 24 up happy ; "Bài tập: dịch xuôi rồi dịch ngược" 62 y20 s0.67
+Bài tập: dịch một câu chúc sang tiếng Anh, mở cuộc trò chuyện mới, dịch ngược lại, và xem nó còn giữ được tình cảm không.
+Tập sau: lập kế hoạch công việc. Theo dõi AI cho mọi người nhé.

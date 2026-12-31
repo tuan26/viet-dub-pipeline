@@ -1,0 +1,35 @@
+title: AI cho mọi người #60: Một ngày làm việc cùng trợ lý AI
+about: Ghép tất cả bài đã học vào một ngày thật, từ 8 giờ sáng tới lúc tắt máy.
+series: AI cho mọi người | 60
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+tags: AI cho mọi người, học AI, AI cho người mới, một ngày làm việc với AI, trợ lý AI
+short: 3-5 | 8 giờ sáng / tới lúc tắt máy | Một ngày đi làm có trợ lý AI trông như thế nào?
+== Thứ Hai, tám giờ sáng | calm
+@ office dawn : woman 20 happy sit c=red ; ☕ 40 y60 s0.8 ; "Thứ Hai, 8 giờ" 60 y14 s1.0
+Thứ Hai, tám giờ sáng. Đây là chị Hoa, nhân viên một công ty nhỏ. Sáu mươi bài trước, chị còn chưa biết AI là gì.
+Hôm nay, mình đi theo chị một ngày nhé.
+== Buổi sáng | happy
+@ screen : bot 13 happy point ; ask "Việc hôm nay: họp 10h, báo giá cho anh Tú, gom số tháng 5, trả lời 1 khách đang bực. Xếp thứ tự, chừa 1 giờ trống." ; reply "8h15: trả lời khách đang bực|8h30: báo giá anh Tú|10h: họp|1h30: gom số|3h: giờ trống" +1
+Tám giờ mười lăm. Chị trút hết việc trong đầu ra, nhờ AI xếp thứ tự, và chừa một giờ trống.
+Khách đang bực thì trả lời trước. Nó viết nháp, chị sửa lại một câu cho giống mình, rồi gửi.
+@ paper : bot 13 happy ; table "Giờ,Chị Hoa,Trợ lý AI|9h,Dò giá,Soạn báo giá|10h,Họp và nghe,Chờ|11h,Sửa tên sai,Xếp biên bản" 63
+Chín giờ, nó soạn thư báo giá, chị dò từng con số. Mười giờ, chị họp, và nghe thật kỹ. Mười một giờ, nó xếp ghi chú thành biên bản, chị sửa lại một cái tên bị nhầm.
+== Buổi chiều | calm
+@ office : woman 20 think sit c=red ; bot 36 happy ; card "1h30: gom số tháng 5|Power Query gộp 6 tệp|AI hỏi: vì sao thứ 3 thấp?|Chị nhớ: hôm đó cúp điện" 74
+Một giờ rưỡi. Excel gộp sáu tệp trong một phút. AI chỉ ra: thứ Ba tuần trước thấp bất thường. Chị cười: hôm đó cúp điện mà.
+Đó là lúc rõ nhất ai làm việc gì. Máy thấy con số. Người hiểu câu chuyện.
+@ office : woman 20 shock c=red ; bot 60 sad ; "Nó tính thiếu 1 tệp!" 58 y14 s0.9 c=red
+Ba giờ, chị phát hiện tổng bị thiếu một tệp. May mà có thói quen dò lại. Chị thêm tệp vào, bấm làm mới, và xong.
+AI có làm sai không? Có. Quan trọng là chị bắt được.
+== Năm giờ | happy
+@ room dusk : woman 20 happy c=red ; kid 34 happy c=yellow ; oldman 50 happy c=brown ; bot 76 happy ; "5 giờ: về đúng giờ" 50 y14 s0.9
+Năm giờ, chị tắt máy, về đúng giờ. Không phải vì chị làm nhiều hơn, mà vì chị bớt đi những việc nên bớt.
+Khoảng thời gian dư ra đó, chị không dùng để làm thêm. Chị ngồi ăn cơm với ba và con.
+@ paper : bot 14 happy ; card "Nhìn lại 60 bài|Hỏi cho rõ|Dò cho kỹ|Giữ điều riêng tư|Người quyết định là bạn" 63
+Sáu mươi bài, gom lại còn bốn điều. Hỏi cho rõ. Dò cho kỹ. Giữ điều riêng tư. Và người quyết định luôn là bạn.
+@ yellow : bot 24 up happy ; "Xong 60 bài!" 62 y18 s1.1 ; "Kể cho Miu nghe ngày của bạn" 62 y38 s0.7 +1
+Chúc mừng bạn đã đi hết giáo trình chính. Hãy viết ở phần bình luận: AI đã giúp bạn việc gì đầu tiên?
+Chưa hết đâu. Từ tập sau là phần mở rộng, với những tình huống nhỏ mà ai cũng gặp. Theo dõi AI cho mọi người nhé.
