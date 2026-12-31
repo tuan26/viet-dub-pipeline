@@ -23,7 +23,7 @@
   <form method="post" action="/find/story" id="one"><input type="hidden" name="csrf" value="{{ csrf }}"></form>
   <form method="post" action="/find/plan" id="plan" class="stack"><input type="hidden" name="csrf" value="{{ csrf }}">
   {% for name, group in stories|groupby('series')|sort(attribute='0', reverse=true) %}{% set free = group|rejectattr('video')|list|length %}
-  <details class="stack" {{ 'open' if name or not loop.first }}><summary><b>{{ 'Loạt bài: ' ~ name if name else 'Phim kể chuyện' }}</b> <span class="muted small">{{ group|length }} kịch bản, còn {{ free }} chưa làm</span></summary>
+  <details class="stack" {{ 'open' if loop.first }}><summary><b>{{ 'Loạt bài: ' ~ name if name else 'Phim kể chuyện' }}</b> <span class="muted small">{{ group|length }} kịch bản, còn {{ free }} chưa làm</span></summary>
   {% if admin and free %}<p class="actions" style="margin: 0"><button type="button" data-pick="7">Chọn 7 phim kế tiếp</button> <button type="button" data-pick="0">Chọn tất cả ({{ free }})</button> <button type="button" data-pick="-1">Bỏ chọn</button></p>{% endif %}
   <div class="scroll"><table>{% for s in group %}<tr>{% if admin %}<td>{% if not s.video %}<input type="checkbox" name="story" value="{{ s.key }}" aria-label="Chọn {{ s.title }}">{% endif %}</td>{% endif %}<td><b>{{ s.title }}</b><br><span class="muted small">{{ s.about }}</span></td><td class="small" style="white-space: nowrap">khoảng {{ s.minutes }} phút</td>
     <td class="small" style="white-space: nowrap">{% if s.video %}<a href="/video?id={{ s.video|urlencode }}">{{ 'Xem và duyệt' if s.state in ('NEEDS_REVIEW', 'QC_PASS') else 'Xem video' }}</a>{% if s.at %}<br><span class="muted">công khai {{ s.at|when }}</span>{% elif s.planned and s.state not in ('NEEDS_REVIEW', 'QC_PASS', 'READY') %}<br><span class="muted">đang làm</span>{% endif %}
@@ -33,7 +33,7 @@
   <div class="grid2">
     <label>Số phim đăng mỗi ngày <input type="number" name="films" min="1" max="10" value="2" required></label>
     <label>Phim dành cho trẻ em? <select name="kids" required><option value="">Chọn…</option><option value="no" {{ 'selected' if kids is sameas false }}>Không</option><option value="yes" {{ 'selected' if kids is sameas true }}>Có</option></select></label>
-    <label>Giọng đọc (<a href="/settings#voice">nghe thử</a>) <select name="voice">{% if not voice %}<option value="">Theo pipeline.toml</option>{% endif %}
+    <label><span>Giọng đọc (<a href="/settings#voice">nghe thử</a>)</span> <select name="voice">{% if not voice %}<option value="">Theo pipeline.toml</option>{% endif %}
       {% if local_voices %}<option value="{{ ROTATE }}" {{ 'selected' if voice == ROTATE }}>Xoay vòng: mỗi video một giọng</option>{% endif %}
       {% for region in ('Bắc', 'Trung', 'Nam') %}<optgroup label="Miền {{ region }}">{% for n in voices if n.region == region %}<option value="{{ n.id }}" {{ 'selected' if voice == n.id }}>{{ n.label }}</option>{% endfor %}</optgroup>{% endfor %}</select></label>
     <label>Đăng từ mấy giờ <input type="number" name="first" min="0" max="23" value="17" required></label>
