@@ -1,0 +1,27 @@
+title: AI cho mọi người #77: Dùng AI viết bài luận mà vẫn là bài của mình
+about: Ranh giới giữa nhờ giúp và gian lận, và 4 việc AI được làm khi bạn viết.
+series: AI cho mọi người | 77
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, viết luận với AI, sinh viên dùng AI
+short: 2-5 | Nhờ AI viết luận / có phải gian lận? | Dùng AI viết luận: ranh giới nằm ở đâu?
+== Bài điểm cao, không trả lời được | tense
+@ hall : woman 24 think c=purple say="Em giải thích đoạn này?" ; student 62 scared c=green
+Bài luận rất hay. Cô hỏi: em giải thích giúp cô đoạn này? Và bạn đứng im, vì chính bạn cũng không hiểu mình đã nộp cái gì.
+== Ranh giới nằm ở đâu? | happy
+@ paper : bot 13 point ; table "Được nhờ,Không nên|Gợi ý câu hỏi,Viết trọn bài rồi nộp|Phản biện ý của mình,Bịa trích dẫn|Sửa lỗi chính tả,Đổi chữ để che dấu vết|Giải thích chỗ khó,Giấu thầy cô" 63
+Dễ nhớ thôi. Nó giúp mình nghĩ tốt hơn thì được. Nó nghĩ thay mình thì không.
+Và trường nào có quy định riêng thì theo quy định đó. Không chắc thì hỏi thầy cô trước khi làm.
+@ screen : bot 13 happy point ; ask "Ý chính của em: 'Điện thoại làm người trẻ ít đọc sách.' Đừng viết hộ. Hãy phản biện: ý này yếu ở đâu?" ; reply "Bạn trẻ có thể đọc trên điện thoại. Em có số liệu nào không? Em định nghĩa 'đọc sách' là gì?" +1
+Hãy đưa ý của mình ra, và nói: đừng viết hộ, hãy chỉ ra chỗ yếu.
+Nó hỏi ba câu, và bạn phải nghĩ lại từ đầu. Đó là lúc bài luận trở thành của bạn.
+== Bẫy trích dẫn | tense
+@ paper : bot 14 pointup sad ; card "Trích dẫn từ AI|Có thể không tồn tại|Phải mở được tài liệu gốc|Phải tự đọc đoạn đó" 63 c=red
+Cẩn thận nhất là trích dẫn. AI có thể đưa ra một nghiên cứu nghe rất thật, mà không hề tồn tại. Không mở được tài liệu gốc thì không được ghi vào bài.
+@ paper : bot 14 point ; steps "Thứ tự nên làm|Tự viết nháp, dở cũng được|AI chỉ ra chỗ yếu|Tự viết lại|Ghi rõ đã dùng AI vào việc gì" 63
+Thứ tự nên là: tự viết nháp trước, dở cũng được. Rồi nhờ nó chỉ chỗ yếu. Rồi tự viết lại. Cuối bài, ghi một dòng: em đã dùng AI vào việc gì.
+Ghi ra như vậy không mất điểm danh dự. Giấu đi mới mất.
+@ yellow : bot 24 up happy ; "Bài tập: để AI cãi lại bạn" 62 y20 s0.9
+Bài tập: viết một câu bạn tin là đúng, và nhờ AI cãi lại bằng ba lý do.
+Tập sau: đặt tên cho quán, cho cửa hàng. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #74: Ảnh này thật hay do AI tạo? Cách nhận biết
+about: Nhìn tay, chữ, bóng đổ, và quan trọng hơn: tìm xem ảnh từ đâu ra.
+series: AI cho mọi người | 74
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+source: CafeF: Cảnh báo lừa đảo bằng cuộc gọi video deepfake | https://cafef.vn/canh-bao-thu-doan-lua-dao-bang-cuoc-goi-video-deepfake-188260609072458826.chn
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, nhận biết ảnh AI, ảnh giả
+short: 3-5 | Ảnh thật hay AI? / Nhìn 4 chỗ này | Ảnh AI hay ảnh thật? Đa số nhìn sai
+== Cụ bà và cái bánh kem | mystery
+@ room : man 20 think c=green ; 📱 42 y50 s1.2 ; 🎂 60 y44 s1.0 ; "Cụ 110 tuổi, 1 triệu lượt thích" 58 y14 s0.75
+Cụ bà một trăm mười tuổi bên bánh kem, chưa ai chúc mừng. Một triệu lượt thích. Chỉ có điều, cụ không có thật.
+Những trang như vậy câu lượt thương cảm, rồi sau đó bán hàng, hay lừa đảo.
+== Bốn chỗ hay lộ | happy
+@ paper : bot 14 point ; steps "Phóng to và nhìn|Ngón tay, răng, tai|Chữ trên áo, trên bảng|Bóng đổ, hình trong gương|Người đứng phía sau" 63
+Phóng to, và nhìn bốn chỗ. Ngón tay, răng, tai. Chữ trên áo, trên bảng hiệu. Bóng đổ và hình trong gương. Và những người đứng ở phía sau, hay bị méo.
+Nhưng nói thật: AI vẽ ngày càng giỏi. Không thấy lỗi, chưa có nghĩa là ảnh thật.
+@ paper : bot 14 point ; steps "Chắc hơn: tìm gốc|Tìm bằng hình ảnh trên Google|Ai đăng đầu tiên? Ngày nào?|Có báo nào chụp cảnh đó?" 63
+Nên cách chắc hơn là tìm gốc của nó. Dùng chức năng tìm bằng hình ảnh, xem ai đăng đầu tiên, ngày nào, và có báo nào cũng chụp cảnh đó không.
+== Hỏi AI có được không? | mystery
+@ screen : bot 13 think ; ask "[Ảnh] Ảnh này do AI tạo phải không?" ; reply "Tôi không thể khẳng định. Bàn tay bên trái có vẻ lạ, nhưng cũng có thể do góc chụp. Bạn nên tìm nguồn gốc ảnh." +1
+Hỏi AI thì sao? Nó cũng đoán thôi, và hay nhầm cả hai chiều. Câu trả lời thành thật nhất của nó là: tôi không chắc.
+Một số công cụ có gắn dấu ẩn vào ảnh AI, nhưng không phải ảnh nào cũng có.
+== Nếu là ảnh của mình | tense
+@ paper : bot 14 pointup sad ; card "Bị ghép ảnh, dọa tung lên mạng?|Đừng trả tiền|Chụp lại mọi tin nhắn|Báo công an, báo người thân" 63 c=red
+Có người bị ghép mặt vào ảnh xấu, rồi bị dọa tống tiền. Nếu gặp, đừng trả tiền, vì trả một lần sẽ có lần hai. Chụp lại mọi tin nhắn, báo công an, và kể cho người thân.
+Đó không phải lỗi của bạn.
+@ yellow : bot 24 up happy ; "Bài tập: soi 1 ảnh nhiều lượt thích" 62 y20 s0.63
+Bài tập: tìm một tấm ảnh nhiều lượt thích trên mạng, soi bốn chỗ, và tìm thử nguồn gốc.
+Tập sau: những cuộc nói chuyện khó trong gia đình. Theo dõi AI cho mọi người nhé.

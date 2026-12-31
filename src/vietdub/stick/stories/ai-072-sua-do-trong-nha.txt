@@ -1,0 +1,25 @@
+title: AI cho mọi người #72: Dùng AI sửa đồ lặt vặt trong nhà an toàn
+about: Vòi rỉ nước, cửa kêu, máy lạnh không mát: việc nào tự làm, việc nào gọi thợ.
+series: AI cho mọi người | 72
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, sửa đồ trong nhà, mẹo vặt gia đình
+short: 2-3 | Vòi nước rỉ? / Tự sửa được không? | Tự sửa hay gọi thợ? Hỏi AI câu này trước
+== Tí tách, tí tách | calm
+@ kitchen night : man 20 angry c=blue ; 🚰 44 y50 s1.2 ; 💧 48 y70 s0.6 drop ; "Tí tách... tí tách..." 62 y14 s0.9
+Hai giờ sáng, vòi nước tí tách. Gọi thợ thì mai mới tới, mà có khi chỉ là một miếng đệm vài nghìn đồng.
+== Hỏi an toàn trước, sửa sau | happy
+@ screen : bot 13 happy point ; ask "[Ảnh] Vòi bếp rỉ nước ở miệng vòi dù đã khóa. Tôi chưa sửa bao giờ. Việc này có tự làm an toàn không? Cần đồ gì? Khi nào phải dừng, gọi thợ?" ; reply "Tự làm được. Khóa van nước tổng trước. Cần: mỏ lết, miếng đệm mới. Dừng nếu ren bị gãy hoặc nước không khóa được."
+Câu đầu tiên luôn là: việc này tôi tự làm có an toàn không? Rồi mới tới: cần đồ gì, và khi nào phải dừng lại, gọi thợ?
+@ paper : bot 14 point ; steps "Trước khi tháo bất cứ gì|Khóa nước, cúp cầu dao|Chụp ảnh từng bước tháo|Xếp ốc theo thứ tự" 63
+Trước khi tháo, làm ba việc: khóa nước, cúp cầu dao. Chụp ảnh từng bước. Và xếp ốc theo thứ tự, để lúc lắp lại khỏi dư ra hai con.
+== Tự làm hay gọi thợ? | tense
+@ paper : bot 13 think ; table "Tự làm được,Gọi thợ|Vòi rỉ / cửa kêu,Điện chập / có mùi khét|Bồn rửa nghẹt nhẹ,Mùi gas|Lau lưới lọc máy lạnh,Nạp gas máy lạnh|Thay bóng đèn,Leo mái / tường nứt" 63
+Vòi rỉ, cửa kêu, lau lưới lọc thì tự làm. Điện chập, mùi gas, leo mái, thì gọi thợ.
+@ paper : bot 14 pointup sad ; card "Ngửi thấy mùi gas|Không bật, không tắt điện|Mở cửa, khóa van, ra ngoài|Rồi mới gọi điện" 63 c=red
+Riêng mùi gas thì khỏi hỏi AI. Đừng bật tắt công tắc nào. Khóa van, mở cửa, ra ngoài, rồi mới gọi điện.
+@ screen : bot 13 happy ; ask "Thợ báo thay bo mạch máy giặt 1 triệu 8. Tôi nên hỏi thợ những gì?" ; reply "1. Cho tôi xem chỗ hỏng?|2. Bảo hành mấy tháng?|3. Linh kiện chính hãng không?|4. Cho tôi giữ lại món cũ?"
+Cả khi gọi thợ, AI vẫn giúp được. Nhờ nó soạn vài câu hỏi, để bạn không phải gật đầu trong khi chẳng hiểu gì. Thợ giỏi thì rất vui khi được hỏi đúng.
+@ yellow : bot 24 up happy ; "Bài tập: tìm van nước, cầu dao" 62 y20 s0.73
+Bài tập: đi tìm van nước tổng và cầu dao tổng trong nhà bạn. Đừng đợi tới lúc nước ngập mới đi tìm.
+Tập sau: tin này thật hay giả? Theo dõi AI cho mọi người nhé.

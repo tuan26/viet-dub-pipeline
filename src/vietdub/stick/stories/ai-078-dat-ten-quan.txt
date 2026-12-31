@@ -1,0 +1,26 @@
+title: AI cho mọi người #78: Dùng AI đặt tên quán, tên cửa hàng dễ nhớ
+about: Đưa câu chuyện, lọc bằng tai, kiểm tra trùng tên trước khi làm bảng hiệu.
+series: AI cho mọi người | 78
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: LuatVietnam: Chính sách pháp lý về AI năm 2026 | https://luatvietnam.vn/linh-vuc-khac/tong-hop-cac-chinh-sach-phap-ly-ve-ai-du-lieu-va-chuyen-doi-so-nam-2026-883-117512-article.html
+tags: AI cho mọi người, học AI, AI cho người mới, đặt tên quán, đặt tên thương hiệu
+short: 2-4 | Đặt tên quán / đừng vội làm bảng | Tên quán hay mà bị trùng thì sao?
+== Quán chưa có tên | calm
+@ street clear : woman 20 think c=orange ; 🏪 48 y56 s1.8 ; "Quán... gì bây giờ?" 60 y14 s0.9
+Tiền thuê đã đóng, bàn ghế đã mua, chỉ còn thiếu cái tên. Hỏi mười người, được mười ý, và không ý nào ưng.
+== Đưa chuyện, xin hai mươi tên | happy
+@ screen : bot 13 happy point ; ask "Tôi mở quán chè, nấu theo công thức bà ngoại, ở hẻm nhỏ có cây khế. Khách là học sinh. Gợi ý 20 tên, 2 đến 3 chữ, dễ đọc, không tiếng Anh." ; reply "Chè Cây Khế, Hẻm Ngọt, Chè Bà Ngoại, Khế Ngọt, Chè Tan Trường..." +1
+Kể chuyện của quán: công thức của bà ngoại, hẻm nhỏ có cây khế, khách là học sinh. Rồi xin hẳn hai mươi tên.
+Mười tám tên sẽ dở, không sao. Bạn chỉ cần hai cái làm mình mỉm cười. Chè Tan Trường, nghe là thấy cổng trường liền.
+@ paper : bot 14 point ; steps "Lọc bằng tai|Đọc qua điện thoại, có nghe rõ?|Trẻ con đọc được không?|Hôm sau còn nhớ không?" 63
+Lọc bằng tai, đừng lọc bằng mắt. Đọc tên đó qua điện thoại cho một người bạn. Họ nghe rõ không? Hôm sau còn nhớ không?
+== Khoan làm bảng hiệu | tense
+@ paper : bot 14 pointup sad ; card "Kiểm tra trước|Tìm trên mạng, trên bản đồ|Tra nhãn hiệu đã đăng ký|Tên trang, tên miền còn không" 63 c=red
+Khoan đặt bảng hiệu. Tìm trên mạng, trên bản đồ, xem gần đó có ai trùng không. Rồi tra nhãn hiệu trên trang của Cục Sở hữu trí tuệ.
+AI không biết chắc tên nào đã có người đăng ký. Làm bảng xong mới bị đòi đổi tên thì đau lắm.
+@ screen : bot 13 happy ; ask "Tên 'Khế Ngọt' có nghĩa gì xấu ở vùng nào không? Đọc nhanh có bị nghe nhầm?" ; reply "Tôi không thấy nghĩa xấu. Đọc nhanh có thể nghe thành 'kế ngọt'. Bạn nên hỏi thêm vài người miền khác."
+Hỏi thêm một câu: tên này có nghĩa gì xấu ở vùng nào không, đọc nhanh có bị nghe nhầm không?
+@ yellow : bot 24 up happy ; "Bài tập: đọc tên qua điện thoại" 62 y20 s0.71
+Bài tập: chưa mở quán thì đặt tên cho nhóm chat gia đình. Xin hai mươi tên, và để cả nhà bầu chọn.
+Tập sau: làm thực đơn và tờ rơi cho quán. Theo dõi AI cho mọi người nhé.
