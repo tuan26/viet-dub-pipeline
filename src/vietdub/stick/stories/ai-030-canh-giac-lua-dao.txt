@@ -27,6 +27,6 @@ Dù nó nói là an toàn, bạn vẫn nên gọi số in ở mặt sau thẻ ng
 @ paper : bot 14 pointup sad ; steps "Lỡ chuyển rồi?|Gọi ngân hàng ngay|Giữ lại tin nhắn, số tài khoản|Trình báo công an gần nhất" 63 c=red
 Nếu lỡ chuyển rồi, gọi ngân hàng ngay lập tức, giữ lại mọi tin nhắn, và trình báo công an gần nhất. Đừng xấu hổ. Kẻ có lỗi là kẻ lừa đảo.
 Và coi chừng những người tự nhận là lấy lại tiền giúp bạn. Đó thường là cú lừa thứ hai.
-@ yellow : bot 24 up happy ; "Bài tập: đặt mật khẩu gia đình" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: đặt mật khẩu gia đình" 62 y20 s0.73
 Bài tập tối nay, quan trọng nhất từ đầu loạt bài: cả nhà cùng đặt một mật khẩu bí mật. Rồi gửi video này cho ba mẹ, cô chú của bạn.
 Vậy là xong phần ba. Từ tập sau, chúng ta mang AI tới văn phòng. Theo dõi AI cho mọi người nhé.

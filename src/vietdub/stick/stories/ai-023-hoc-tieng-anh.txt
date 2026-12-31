@@ -26,6 +26,6 @@ Nếu có thể, hãy bật chế độ giọng nói. Xin nó nói chậm, rồi
 @ paper : bot 16 think ; card "Nhớ dặn AI|Chỉ sửa 1 đến 2 lỗi mỗi lần|Giải thích bằng tiếng Việt|Dùng câu ngắn, từ dễ" 64
 Nhớ dặn nó: chỉ sửa một hai lỗi mỗi lần, giải thích bằng tiếng Việt, dùng từ dễ. Không dặn thì nó sửa hết, và bạn lại nản.
 AI giúp bạn tập, nhưng nói với người thật vẫn là đích đến. Khi đủ tự tin, hãy mở miệng với vị khách tiếp theo.
-@ yellow : bot 24 up happy ; "Bài tập: 1 cuộc trò chuyện 5 câu" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: 1 cuộc trò chuyện 5 câu" 62 y20 s0.69
 Bài tập hôm nay: một cuộc trò chuyện năm câu, về đúng công việc của bạn. Sai cũng được, miễn là nói.
 Tập sau: giúp con học, mà không làm bài hộ con. Theo dõi AI cho mọi người nhé.

@@ -23,6 +23,6 @@ Gặp việc lớn như chuyển văn phòng, tiệc cuối năm, hãy nhờ nó
 Và nhớ hỏi: việc nào hay bị quên?
 @ paper : bot 14 pointup sad ; card "Giữ kín|Lương của mọi người|Hồ sơ nhân viên|Căn cước, sổ bảo hiểm" 63 c=red
 Người làm hành chính giữ rất nhiều thông tin riêng. Bảng lương, hồ sơ nhân viên, căn cước, thì không gửi lên AI. Mất lòng tin một lần là khó lấy lại.
-@ yellow : bot 24 up happy ; "Bài tập: ghi 5 câu hay bị hỏi" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: ghi 5 câu hay bị hỏi" 62 y20 s0.76
 Bài tập: ghi lại năm câu bạn hay bị hỏi nhất, và làm trang hỏi đáp đầu tiên.
 Tập sau dành cho anh chị bán hàng. Theo dõi AI cho mọi người nhé.

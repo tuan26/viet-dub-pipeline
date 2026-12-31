@@ -25,6 +25,6 @@ Có những lúc tuyệt đối không giao chuột: mở ngân hàng, gõ mật
 Còn một mối nguy ít người biết: trang web lạ có thể giấu câu lệnh để lừa AI làm theo. Vì vậy, đừng để nó tự lang thang trên các trang không quen.
 @ office : man 20 happy sit c=blue ; bot 36 happy ; card "Ngồi cạnh khi nó làm|Biết phím dừng ở đâu|Làm trên bản sao" 76
 Lần đầu, hãy ngồi cạnh mà nhìn. Biết trước nút dừng ở đâu. Và cho nó làm trên bản sao, đừng làm trên bản gốc.
-@ yellow : bot 24 up happy ; "Bài tập: tìm việc bấm đi bấm lại" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: tìm việc bấm đi bấm lại" 62 y20 s0.69
 Bài tập: hôm nay, đếm xem có thao tác nào bạn bấm đi bấm lại hơn mười lần. Ghi nó lại.
 Tập sau: để AI đọc và xử lý cả chồng tài liệu. Theo dõi AI cho mọi người nhé.

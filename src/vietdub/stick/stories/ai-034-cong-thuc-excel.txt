@@ -26,6 +26,6 @@ Cộng có điều kiện, tra cứu theo mã hàng, tô màu ô nào thấp: t�
 == Luôn thử trước | tense
 @ paper : bot 14 pointup sad ; steps "Trước khi tin|Sao lưu tệp gốc|Tính tay thử 2, 3 dòng|Khớp rồi mới dùng cả bảng" 63 c=red
 Trước khi tin, hãy làm ba việc. Lưu một bản dự phòng. Tính tay thử hai ba dòng. Khớp rồi thì mới dùng cho cả bảng.
-@ yellow : bot 24 up happy ; "Bài tập: 1 công thức cho việc thật" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: 1 công thức cho việc thật" 62 y20 s0.65
 Bài tập: chọn một phép tính bạn vẫn bấm máy tính mỗi tuần, tả cho AI, và lấy công thức về dùng.
 Tập sau: để AI đọc cả bảng số liệu và nói cho bạn biết có gì đáng chú ý. Theo dõi AI cho mọi người nhé.

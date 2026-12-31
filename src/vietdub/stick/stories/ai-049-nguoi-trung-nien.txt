@@ -27,6 +27,6 @@ Về sức khỏe, hãy dùng nó để chuẩn bị đi khám: ghi lại đau m
 @ paper : bot 14 pointup sad ; card "Bốn chữ KHÔNG|Không chuyển tiền khi bị hối|Không đọc mã OTP cho ai|Không bấm link lạ|Không cài ứng dụng người lạ chỉ" 63 c=red
 Và bốn chữ không, xin cô chú nhớ kỹ. Không chuyển tiền khi bị hối. Không đọc mã OTP cho ai. Không bấm link lạ. Không cài ứng dụng do người lạ chỉ.
 Công an, ngân hàng không bao giờ bắt mình chuyển tiền qua điện thoại. Nghi thì cúp máy, gọi cho con.
-@ yellow : bot 24 up happy ; "Bài tập: hỏi 1 món ăn thời xưa" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 1 món ăn thời xưa" 62 y20 s0.73
 Bài tập: hỏi về một món ăn thời cô chú còn nhỏ. Nếu nó nói sai, xin cô chú cứ mắng nó. Cô chú rành hơn nó nhiều.
 Tập sau: làm sao để dùng AI thành thói quen mỗi ngày. Theo dõi AI cho mọi người nhé.

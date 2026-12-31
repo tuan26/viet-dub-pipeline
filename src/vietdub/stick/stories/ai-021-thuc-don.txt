@@ -25,6 +25,6 @@ Kể thêm món còn trong tủ, nó sẽ ưu tiên dùng trước, đỡ phải
 Có ba chỗ phải tự xem lại. Giá chợ thì nó chỉ đoán. Món có đậu phộng hay hải sản, hãy dò kỹ nếu nhà có người dị ứng. Còn ăn kiêng vì tiểu đường, huyết áp, thì hỏi bác sĩ.
 @ kitchen : woman 20 happy c=red ; bot 38 happy ; card "Trước và sau|Trước: ngày nào cũng nghĩ|Sau: nghĩ 1 lần, nhẹ cả tuần" 74
 Trước đây, bảy ngày bạn nghĩ bảy lần. Bây giờ, mỗi tuần nghĩ một lần, năm phút, rồi dán lên tủ lạnh.
-@ yellow : bot 24 up happy ; "Bài tập: thực đơn 3 ngày tới" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: thực đơn 3 ngày tới" 62 y20 s0.79
 Bài tập: nhờ AI lên thực đơn ba ngày tới, dùng đúng những thứ đang có trong tủ lạnh nhà bạn.
 Tập sau: lên kế hoạch cho một chuyến đi chơi. Theo dõi AI cho mọi người nhé.

@@ -24,6 +24,6 @@ Nhưng máy ảnh thì thấy hết. Tin nhắn vừa hiện ở góc, tên khá
 Vì vậy, chỉ kéo khung đúng chỗ cần hỏi. Và khi dùng công cụ nhìn màn hình liên tục, hãy đóng hết những gì riêng tư trước.
 @ paper : bot 13 think ; card "Nó hay nhìn nhầm|Chữ quá nhỏ, quá mờ|Hai nút giống nhau|Phần mềm bản mới đổi giao diện" 63 c=orange
 Nó cũng hay nhìn nhầm: chữ quá nhỏ, hai nút giống nhau, hay phần mềm vừa đổi giao diện. Nó chỉ một nút mà bạn không thấy, thì chụp lại rồi hỏi tiếp.
-@ yellow : bot 24 up happy ; "Bài tập: Windows + Shift + S" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: Windows + Shift + S" 62 y20 s0.79
 Bài tập: chụp một góc màn hình có cái nút bạn chưa bao giờ dám bấm, và hỏi: nút này để làm gì?
 Tập sau: nhìn được rồi, vậy nó có tự bấm được không? Theo dõi AI cho mọi người nhé.

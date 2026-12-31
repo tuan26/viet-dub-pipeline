@@ -27,6 +27,6 @@ Có ba ranh giới. Không bịa lời khen của khách. Không nói thực ph�
 Đây không chỉ là chuyện tử tế. Đây còn là chuyện pháp luật.
 @ paper : bot 13 think ; card "Trả lời khách|Soạn sẵn 10 câu hay hỏi|Để người thật trả lời khi khách bực|Không hứa ngày giao nếu chưa chắc" 63
 Về tin nhắn, hãy soạn sẵn mười câu khách hay hỏi. Nhưng khi khách đang bực, thì chính bạn nên trả lời.
-@ yellow : bot 24 up happy ; "Bài tập: 1 bài từ 3 điều thật" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 1 bài từ 3 điều thật" 62 y20 s0.76
 Bài tập: viết ra ba điều thật về món bạn bán, và nhờ AI ghép thành một bài.
 Tập sau dành cho người chăm sóc khách hàng. Theo dõi AI cho mọi người nhé.

@@ -25,6 +25,6 @@ Chép ra Word hoặc viết tay, rồi bạn tự điền vào sau.
 AI cũng hay ghi thêm điều luật cho oai. Điều luật nào bạn chưa dò được, thì xóa đi.
 @ blue : woman 18 happy c=red ; card "Đọc lại trước khi gửi|Đúng tên người nhận chưa?|Đúng ngày chưa?|Có chỗ nào nói quá không?" 64
 Trước khi gửi, đọc to lá đơn một lần. Đúng tên người nhận chưa, đúng ngày chưa, có chỗ nào nói quá sự thật không. Người ký tên là bạn, nên từng chữ phải là của bạn.
-@ yellow : bot 24 up happy ; "Bài tập: 1 lá đơn xin nghỉ phép" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 1 lá đơn xin nghỉ phép" 62 y20 s0.71
 Bài tập: nhờ AI viết đơn xin nghỉ phép một ngày, rồi kiểm tra xem đủ bốn phần chưa.
 Tập sau: hỏi AI trước khi mua đồ, để khỏi tiếc tiền. Theo dõi AI cho mọi người nhé.

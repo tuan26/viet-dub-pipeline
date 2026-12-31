@@ -26,6 +26,6 @@ Với tiếng Nhật, tiếng Hàn, mức lịch sự rất quan trọng. Hãy n
 @ paper : bot 14 pointup sad ; card "Cần người dịch thật|Hồ sơ, bằng cấp công chứng|Hợp đồng|Bệnh án, đơn thuốc" 63 c=red
 Hồ sơ công chứng, hợp đồng, bệnh án, thì phải nhờ người dịch có chuyên môn. Ở đó, một chữ sai có thể trả giá rất đắt.
 AI giúp bạn hiểu trước nội dung, để làm việc với người dịch cho nhanh.
-@ yellow : bot 24 up happy ; "Bài tập: dịch xuôi rồi dịch ngược" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: dịch xuôi rồi dịch ngược" 62 y20 s0.67
 Bài tập: dịch một câu chúc sang tiếng Anh, mở cuộc trò chuyện mới, dịch ngược lại, và xem nó còn giữ được tình cảm không.
 Tập sau: lập kế hoạch công việc. Theo dõi AI cho mọi người nhé.

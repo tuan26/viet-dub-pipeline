@@ -1,0 +1,27 @@
+title: AI cho mọi người #66: Dùng AI học tiếng Nhật, tiếng Hàn từ con số 0
+about: Dành cho người sắp đi làm, đi học, đi chơi: học câu cần dùng trước.
+series: AI cho mọi người | 66
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, học tiếng Nhật, học tiếng Hàn, học ngoại ngữ với AI
+short: 3-5 | Sắp sang Nhật, Hàn? / Học câu cần trước | 7 ngày học đủ câu để không lạc đường ở Nhật
+== Bảng chữ cái làm nản lòng | calm
+@ room : man 20 sick sit c=orange ; 📚 42 y56 s1.1 ; "A, i, u, e, o ???" 62 y14 s1.0
+Còn ba tháng nữa là bay. Mở sách ra, trang đầu là bốn mươi sáu chữ cái ngoằn ngoèo. Gấp sách lại.
+Mình đi ngược lại nhé: học câu cần dùng trước, chữ viết theo sau.
+== Mỗi ngày một tình huống | happy
+@ screen : bot 13 happy point ; ask "Tôi sắp sang Nhật làm việc, chưa biết gì. Mỗi ngày dạy 5 câu cho 1 tình huống. Hôm nay: xin lỗi và cảm ơn trong xưởng. Ghi cách đọc bằng chữ Việt." ; reply "1. Cảm ơn: arigatou gozaimasu (a-ri-ga-tô gô-dai-mát)|2. Xin lỗi: sumimasen (xư-mi-ma-xen)..." +1
+Nói rõ bạn đi đâu, làm gì. Mỗi ngày một tình huống, năm câu, ghi cách đọc bằng chữ Việt.
+Cảm ơn là: a ri ga tô, gô dai mát. Hôm nay năm câu, tuần sau là ba mươi lăm câu.
+@ paper : bot 13 happy ; table "Ngày,Tình huống|1,Chào hỏi và cảm ơn|2,Hỏi đường|3,Mua đồ|4,Đi khám bệnh|5,Khi không hiểu" 63
+Ngày năm rất quan trọng: câu dùng khi không hiểu. Xin nói chậm lại giúp tôi. Câu này sẽ cứu bạn mỗi ngày.
+== Tập cho tai và miệng | calm
+@ blue : woman 18 happy phone c=pink ; card "Dùng giọng nói|Nghe nó đọc 3 lần|Đọc theo, nhờ nó sửa|Tập với người bản xứ khi được" 63
+Cách đọc bằng chữ Việt chỉ gần đúng thôi. Bật giọng nói, nghe ba lần, đọc theo. Rồi tìm thêm bài nghe của người bản xứ.
+@ paper : bot 13 think ; card "Lịch sự có nhiều mức|Nói với sếp khác với bạn|Hỏi AI: câu này nói với ai?|Chưa chắc: dùng câu lịch sự" 63 c=orange
+Tiếng Nhật, tiếng Hàn có nhiều mức lịch sự. Học câu nào cũng hỏi: câu này nói với ai? Chưa chắc thì cứ chọn câu lịch sự.
+@ paper : bot 14 pointup sad ; card "Trước khi đi làm nước ngoài|Đọc kỹ hợp đồng tiếng Việt|Hỏi trung tâm có giấy phép|Lưu số đại sứ quán" 63 c=red
+Ngoài tiếng, nhớ chuẩn bị giấy tờ. Hợp đồng phải có bản tiếng Việt. Trung tâm phải có giấy phép. Và lưu sẵn số đại sứ quán Việt Nam.
+@ yellow : bot 24 up happy ; "Bài tập: 5 câu đầu tiên" 62 y20 s0.9
+Bài tập: chọn một nước bạn muốn tới, học năm câu, và nói cho người nhà nghe.
+Tập sau: biến cuộc họp dài thành một trang ghi chú. Theo dõi AI cho mọi người nhé.

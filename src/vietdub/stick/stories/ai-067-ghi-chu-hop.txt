@@ -1,0 +1,29 @@
+title: AI cho mọi người #67: Dùng AI ghi chú cuộc họp từ bản ghi âm
+about: Ghi âm có phép, chuyển thành chữ, rút ra ai làm gì, hạn nào.
+series: AI cho mọi người | 67
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, ghi chú cuộc họp, chuyển giọng nói thành văn bản
+short: 3-6 | Họp 2 tiếng / còn 1 trang | Họp xong không ai nhớ gì? Làm thế này
+== Họp xong, không ai nhớ | calm
+@ office : man 20 sleepy sit c=blue ; woman 40 sleepy sit c=pink ; man 60 sleepy sit c=green ; "Rồi... ai làm gì vậy?" 50 y14 s0.9
+Họp hai tiếng. Bước ra khỏi phòng, ba người nhìn nhau: rồi ai làm gì vậy?
+Người lo ghi chép thì không kịp nghĩ. Người mải nói thì quên ghi. Để máy nghe, còn mình nói chuyện.
+== Từ tiếng nói thành việc phải làm | happy
+@ paper : bot 14 point ; steps "4 bước|Xin phép mọi người ghi âm|Chuyển ghi âm thành chữ|Nhờ AI rút: ai, việc gì, hạn|Gửi mọi người xác nhận" 63
+Bước một không được bỏ: xin phép. Hôm nay em ghi âm để làm biên bản, mọi người đồng ý không ạ?
+Rồi chuyển thành chữ. Nhiều điện thoại và phần mềm họp đã có sẵn tính năng này.
+@ screen : bot 13 happy point ; ask "[Bản chữ cuộc họp] Rút ra bảng: ai, làm gì, hạn nào. Việc chưa có người nhận thì ghi CHƯA AI." ; reply "Lan: gửi báo giá, thứ 4.|Hùng: gọi xưởng in, mai.|Đặt chỗ hội thảo: CHƯA AI" +1
+Đưa phần chữ cho AI, và xin đúng ba cột: ai, làm gì, hạn nào.
+Dòng cuối hay nhất: đặt chỗ hội thảo, chưa ai nhận. Không có bảng này, tới sát ngày mới tá hỏa.
+== Nó nghe nhầm gì? | mystery
+@ paper : bot 13 sad ; table "Người nói,Máy nghe|Mười lăm,Năm mươi|Chị Hoa,Chị Hòa|Không giao thứ 6,Giao thứ 6" 63
+Máy hay nghe nhầm con số, tên người, và chữ không. Mà rơi mất chữ không, là thành ngược ý hoàn toàn.
+Vì vậy, dò kỹ con số và những câu có chữ không. Rồi gửi cả nhóm xác nhận trong ngày.
+@ paper : bot 14 pointup sad ; card "Không ghi âm khi|Có người chưa đồng ý|Bàn chuyện lương, kỷ luật|Công ty cấm đưa ra ngoài" 63 c=red
+Có những cuộc họp không nên ghi âm: chuyện lương, chuyện kỷ luật, chuyện mật. Lúc đó, một cây bút vẫn là tốt nhất.
+@ yellow : bot 24 up happy ; "Bài tập: ai, việc gì, hạn nào" 62 y20 s0.76
+Bài tập: sau cuộc nói chuyện kế tiếp, dù chỉ là bàn chuyện giỗ trong nhà, hãy viết ra ba cột: ai, việc gì, hạn nào.
+Tập sau: chuẩn bị đi khám bệnh cho khỏi quên. Theo dõi AI cho mọi người nhé.

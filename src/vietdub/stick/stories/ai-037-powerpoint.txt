@@ -25,6 +25,6 @@ Rồi nhờ nó đóng vai đồng nghiệp khó tính, hỏi bạn ba câu. T�
 Có ba lỗi hay gặp. Trang dày đặc chữ. Con số không biết lấy từ đâu ra. Và hình AI trông giả, làm người nghe mất tin. Một tấm ảnh thật, chụp bằng điện thoại, thường hay hơn.
 @ hall : man 24 point happy c=blue ; man 58 happy c=green ; woman 70 happy c=red ; kid 82 happy ; "Nói cho người nghe, không đọc" 50 y12 s0.8
 Quy tắc cuối cùng: nếu cúp điện, bạn vẫn nói được bài này không? Nói được, là bạn đã sẵn sàng.
-@ yellow : bot 24 up happy ; "Bài tập: dàn ý 3 trang chiếu" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: dàn ý 3 trang chiếu" 62 y20 s0.79
 Bài tập: lập dàn ý ba trang, về một điều bạn rất thích. Nói thử cho người nhà nghe.
 Tập sau: tóm tắt tài liệu PDF dài. Theo dõi AI cho mọi người nhé.

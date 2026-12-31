@@ -27,6 +27,6 @@ Dừng lại ngay nếu phần mềm đòi tắt chương trình diệt virus, �
 Kẻ xấu biết nhiều người đang tìm AI, nên phần mềm giả tên AI rất nhiều.
 @ office : man 20 happy sit c=blue ; bot 36 happy ; card "Trước và sau|Trước: 6 thao tác để hỏi|Sau: gọi, hỏi, làm tiếp" 76
 Khi đã quen, bạn chỉ cần gọi nó ra, hỏi, rồi làm tiếp việc của mình. Bạn vẫn là người làm chính, chỉ bớt đi những lần chạy qua chạy lại.
-@ yellow : bot 24 up happy ; "Bài tập: xem quyền của 1 ứng dụng" 62 y20 s0.7
+@ yellow : bot 24 up happy ; "Bài tập: xem quyền của 1 ứng dụng" 62 y20 s0.67
 Bài tập: chưa cần cài gì mới. Mở phần cài đặt của ứng dụng AI bạn đang dùng, và đọc hết các quyền nó đang có.
 Tập sau: một ngày trọn vẹn làm việc cùng trợ lý AI. Theo dõi AI cho mọi người nhé.

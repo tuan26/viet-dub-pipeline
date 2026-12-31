@@ -26,6 +26,6 @@ Bánh dư cũng thành món mới được. Nhưng đồ cũ hỏng thì phải 
 Vệ sinh an toàn là chuyện không có AI nào chịu thay bạn.
 @ paper : bot 14 pointup sad ; card "Tự quyết|Giá bán: tính cả công của bạn|Lời quảng cáo: phải thật|Giấy phép, thuế: hỏi cơ quan" 63 c=red
 Khi tính giá, nhớ cộng cả công của mình, vì AI hay quên hỏi. Quảng cáo thì phải thật. Còn giấy phép và thuế thì hỏi đúng cơ quan ở chỗ bạn.
-@ yellow : bot 24 up happy ; "Bài tập: ghi 2 con số mỗi ngày" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: ghi 2 con số mỗi ngày" 62 y20 s0.73
 Bài tập: từ hôm nay, ghi hai con số cho một món: bán được, và bỏ đi.
 Tập sau dành cho người bán hàng trên mạng. Theo dõi AI cho mọi người nhé.

@@ -26,6 +26,6 @@ Còn việc mỗi năm làm một lần thì cứ làm tay. Đừng tốn ba ng�
 Đi từng bậc thôi. Bậc một, nó chỉ cách, bạn làm. Bậc hai, nó làm, bạn duyệt từng bước. Bậc ba, nó làm, bạn chỉ xem kết quả. Đừng nhảy thẳng lên bậc ba.
 @ paper : bot 14 pointup sad ; card "Đừng quên|Ghi lại quy trình ra giấy|Có người biết làm tay khi hỏng|Mỗi tháng dò lại 1 lần" 63 c=red
 Và luôn có người còn nhớ cách làm bằng tay. Máy hỏng đúng ngày nộp báo cáo, thì bạn vẫn xoay được.
-@ yellow : bot 24 up happy ; "Bài tập: hỏi 3 câu cho 1 việc" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 3 câu cho 1 việc" 62 y20 s0.76
 Bài tập: lấy việc nhiều bước bạn đã ghi ở bài năm mươi mốt, hỏi ba câu vừa rồi, và quyết định: tự động, hay cứ làm tay.
 Tập sau rất quan trọng: giữ dây cương khi giao quyền cho AI. Theo dõi AI cho mọi người nhé.

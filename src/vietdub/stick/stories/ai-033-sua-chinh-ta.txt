@@ -25,6 +25,6 @@ Bạn sửa bằng tay. Làm mười lần như vậy, bạn sẽ viết tốt h
 @ paper : bot 14 pointup sad ; card "Dễ bị sửa nhầm|Tên người, tên công ty|Từ chuyên ngành|Từ địa phương|Lời trích dẫn" 63 c=red
 Nó hay sửa nhầm tên riêng, từ chuyên ngành, từ địa phương. Và lời trích của người khác thì không được sửa, dù có sai.
 Dặn trước một câu: đừng đổi tên riêng và số liệu. Rồi vẫn liếc lại một lượt.
-@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin đã gửi" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin đã gửi" 62 y20 s0.76
 Bài tập: lấy một email bạn đã gửi tuần này, nhờ nó tìm lỗi. Có khi bạn sẽ giật mình.
 Tập sau, nhiều người chờ nhất: viết công thức Excel mà không cần nhớ công thức. Theo dõi AI cho mọi người nhé.

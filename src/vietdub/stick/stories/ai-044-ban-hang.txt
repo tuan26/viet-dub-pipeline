@@ -24,6 +24,6 @@ Chi tiết nhỏ như nhà có em bé, chính là thứ làm khách nhớ tới 
 Con số thì lấy từ tài liệu của hãng, đừng để AI tự nghĩ ra.
 @ paper : bot 14 pointup sad ; card "Đừng|Hứa điều sản phẩm không có|Gửi 1 tin cho 200 người|Đưa danh bạ khách lên AI" 63 c=red
 Đừng hứa điều sản phẩm không có, dù câu AI viết nghe rất kêu. Đừng gửi một tin giống hệt cho hai trăm người. Và đừng đưa danh bạ khách lên.
-@ yellow : bot 24 up happy ; "Bài tập: 5 lượt với khách khó" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 5 lượt với khách khó" 62 y20 s0.76
 Bài tập: chọn câu từ chối bạn sợ nhất, và tập đúng năm lượt.
 Tập sau dành cho chủ cửa hàng nhỏ. Theo dõi AI cho mọi người nhé.

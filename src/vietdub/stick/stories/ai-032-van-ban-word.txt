@@ -25,6 +25,6 @@ Biên bản họp cũng làm y như vậy. Trong lúc họp gõ nhanh ý chính,
 @ paper : bot 14 pointup sad ; card "Đừng để AI tự quyết|Số văn bản, ngày ký|Căn cứ pháp lý|Quy định của cơ quan bạn" 63 c=red
 Văn bản hành chính nhà nước có quy định riêng về thể thức. AI có thể làm sai số hiệu, sai căn cứ, thậm chí bịa ra một nghị định.
 Căn cứ pháp lý nào bạn không tự mở ra xem được, thì đừng để trong văn bản.
-@ yellow : bot 24 up happy ; "Bài tập: 5 ý thành 1 thông báo" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 5 ý thành 1 thông báo" 62 y20 s0.73
 Bài tập: viết năm ý rời về một việc ở chỗ bạn làm, và nhờ AI xếp thành thông báo.
 Tập sau: để AI bắt lỗi chính tả giùm. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,27 @@
+title: AI cho mọi người #68: Dùng AI chuẩn bị trước khi đi khám bệnh
+about: Ghi triệu chứng gọn, soạn câu hỏi cho bác sĩ, hiểu lại lời dặn. AI không thay bác sĩ.
+series: AI cho mọi người | 68
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, chuẩn bị đi khám bệnh, AI sức khỏe
+short: 3-5 | Đi khám 5 phút / hỏi được gì? | Đừng hỏi AI bệnh gì, hãy hỏi AI điều này
+== Ra khỏi phòng mới nhớ | calm
+@ hospital : granny 20 sad ; doctor 50 L happy ; "Ủa, quên hỏi rồi..." 60 y14 s0.9
+Chờ hai tiếng, khám năm phút. Ra tới cổng mới nhớ: quên hỏi thuốc uống trước hay sau ăn.
+AI không khám bệnh cho mình được. Nhưng nó giúp mình dùng năm phút đó cho thật đáng.
+== Một tờ giấy mang theo | happy
+@ screen : bot 13 happy point ; ask "Mai tôi đưa mẹ 68 tuổi đi khám vì chóng mặt 5 ngày. Đừng đoán bệnh. Hỏi tôi những gì bác sĩ thường cần biết, rồi viết thành nửa trang." ; reply "Chóng mặt lúc nào: khi đứng dậy hay khi nằm? Có té ngã, nói khó, tê tay không? Đang uống thuốc gì?" +1
+Hãy dặn nó: đừng đoán bệnh. Hỏi tôi những gì bác sĩ cần biết, rồi viết thành nửa trang.
+Nó hỏi: chóng mặt lúc nào, có tê tay, nói khó không, đang uống thuốc gì. Bạn trả lời, in ra, đưa bác sĩ.
+@ paper : bot 14 point ; steps "3 câu nên hỏi bác sĩ|Có thể là gì, cần làm gì?|Thuốc uống sao, bao lâu?|Dấu hiệu nào phải quay lại ngay?" 63
+Và mang theo ba câu hỏi. Tôi cần làm gì? Thuốc uống thế nào, bao lâu? Dấu hiệu nào thì phải quay lại ngay?
+== Có những lúc không được chờ | tense
+@ paper : bot 14 pointup sad ; card "Gọi cấp cứu 115 ngay|Méo miệng, yếu tay, nói khó|Đau ngực, khó thở|Ngất, co giật" 63 c=red
+Nhưng có những lúc không được hỏi AI, không được chờ. Méo miệng, yếu tay chân, nói khó, đau ngực, khó thở, ngất. Gọi một một năm, hoặc tới bệnh viện ngay.
+== Về nhà, hiểu lại lời dặn | calm
+@ screen : bot 13 think ; ask "Bác sĩ dặn 'ăn giảm muối'. Giải thích dễ hiểu cho mẹ tôi, kèm ví dụ món Việt." ; reply "Bớt nước mắm, cà muối, mì gói. Có thể chấm nhạt hơn, thêm chanh, tiêu cho đậm vị." +1
+Về nhà, nhờ nó diễn lại lời dặn bằng lời dễ hiểu. Giảm muối là giảm những gì trong bữa cơm nhà mình?
+Còn đổi thuốc, thêm thuốc, bỏ thuốc thì luôn hỏi lại bác sĩ hoặc dược sĩ.
+@ yellow : bot 24 up happy ; "Bài tập: danh sách thuốc của ba mẹ" 62 y20 s0.65
+Bài tập: ghi danh sách thuốc ba mẹ đang uống, cất trong ví. Không cần AI, chỉ cần một tờ giấy, mà có ngày cứu được người.
+Tập sau: tập thể dục nhẹ tại nhà. Theo dõi AI cho mọi người nhé.

@@ -25,6 +25,6 @@ Làm xong rồi, đừng đóng vội. Nhờ nó viết lại thành hướng d�
 In ra, dán cạnh máy. Lần sau bạn không phải hỏi ai, mà còn chỉ được cho người khác.
 @ paper : bot 14 pointup sad ; card "Dừng lại hỏi người thật|Trước khi bấm Xóa, Khôi phục|Khi nó bảo tắt diệt virus|Khi nó bảo dán lệnh lạ" 63 c=red
 Có ba lúc phải dừng lại hỏi người rành máy: trước khi bấm Xóa hay Khôi phục, khi được bảo tắt phần mềm diệt virus, và khi được bảo dán một dòng lệnh mà bạn không hiểu.
-@ yellow : bot 24 up happy ; "Bài tập: học 1 tính năng mới" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: học 1 tính năng mới" 62 y20 s0.79
 Bài tập: chọn phần mềm bạn mở mỗi ngày, và nhờ AI chỉ đúng một tính năng bạn chưa bao giờ dùng.
 Tập sau: để máy làm những việc lặp đi lặp lại. Theo dõi AI cho mọi người nhé.

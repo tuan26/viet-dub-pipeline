@@ -26,6 +26,6 @@ Nếu nó đọc sai một chữ, bạn chỉ cần nói lại: chữ đó là s
 Trước khi gửi, nhìn kỹ xem trong ảnh có gì lọt vào không. Căn cước, thẻ ngân hàng, tờ giấy ghi mật khẩu, hay khuôn mặt người khác. Có thì cắt bỏ hoặc che đi.
 @ hospital : doctor 22 happy point ; card "Vết đau trên người?|AI không khám được qua ảnh|Hãy đi gặp bác sĩ" 66 c=red
 Và đừng dùng ảnh để nhờ AI chẩn bệnh. Một nốt ruồi lạ, một vết sưng, hãy đi khám. Tên thuốc và liều dùng thì hỏi dược sĩ.
-@ yellow : bot 24 up happy ; "Bài tập: chụp tủ lạnh, hỏi món" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: chụp tủ lạnh, hỏi món" 62 y20 s0.73
 Bài tập: mở tủ lạnh, chụp một tấm, và hỏi: tối nay tôi nấu được món gì trong hai mươi phút?
 Tập sau: gửi cả một tài liệu dài cho AI đọc giúp. Theo dõi AI cho mọi người nhé.

@@ -24,6 +24,6 @@ Vài chục tờ mỗi tháng thì gửi tay là đủ. Vài trăm tờ thì có
 @ paper : bot 14 pointup sad ; card "Kiểm tra bắt buộc|Tổng tiền có khớp không|Số 1 và số 7, số 3 và số 8|Hóa đơn bị đọc 2 lần" 63 c=red
 Cuối cùng vẫn phải có người đứng dò. Tổng tiền có khớp không. Số một với số bảy, số ba với số tám hay bị lẫn. Và có tờ nào bị đọc hai lần không.
 Hóa đơn có thông tin công ty, nên hãy hỏi trước xem công ty cho phép dùng công cụ nào.
-@ yellow : bot 24 up happy ; "Bài tập: 3 tờ hóa đơn siêu thị" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 3 tờ hóa đơn siêu thị" 62 y20 s0.73
 Bài tập: lấy ba tờ hóa đơn siêu thị trong ví, chụp lại, và nhờ nó xếp thành một bảng.
 Tập sau: gom nhiều bảng Excel thành một. Theo dõi AI cho mọi người nhé.

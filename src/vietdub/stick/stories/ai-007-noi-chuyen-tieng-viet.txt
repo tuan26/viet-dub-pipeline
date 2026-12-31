@@ -28,6 +28,6 @@ Gõ không dấu được không? Thường vẫn hiểu, nhưng có dấu thì 
 Có cần nói cảm ơn không? Tùy bạn. Lịch sự thì không mất gì, nhưng điều giúp ích thật sự là nói rõ ý mình.
 @ paper : bot 16 pointup sad ; card "Cẩn thận|Từ địa phương hiếm|Ca dao, thơ, trích dẫn|Tên làng xã sau sáp nhập" 64 c=red
 Tuy vậy, tiếng Việt vẫn có chỗ khó với nó. Từ địa phương hiếm, ca dao, thơ, hay tên xã phường mới sáp nhập, nó dễ nhầm. Gặp những thứ này, bạn nhớ dò lại.
-@ yellow : bot 24 up happy ; "Bài tập: kể 1 việc bằng 3 câu" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: kể 1 việc bằng 3 câu" 62 y20 s0.76
 Bài tập hôm nay: chọn một việc bạn cần giúp, và kể cho AI bằng ba câu. Tôi là ai, tôi cần gì, và điều gì cần lưu ý.
 Nếu bạn ngại gõ chữ thì tập sau là dành cho bạn: nói chuyện với AI bằng giọng nói. Theo dõi AI cho mọi người nhé.

@@ -24,6 +24,6 @@ Nhớ dò lại đáp án một lượt, vì AI vẫn có thể tính sai.
 @ paper : bot 14 sad pointup ; card "An toàn cho trẻ|Dùng chung với ba mẹ|Không kể tên, trường, địa chỉ|Có giờ tắt máy|Không chép nguyên bài nộp cô" 63 c=red
 Mỗi ứng dụng có quy định tuổi riêng, thường từ mười ba tuổi trở lên. Con nhỏ hơn thì chỉ dùng khi ngồi cùng ba mẹ, bằng tài khoản của ba mẹ.
 Dạy con ba điều: không kể tên trường, địa chỉ. Không chép nguyên bài để nộp cô. Và thấy điều gì lạ thì gọi ba mẹ ngay.
-@ yellow : bot 24 up happy ; "Bài tập: học cùng con 15 phút" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: học cùng con 15 phút" 62 y20 s0.76
 Bài tập: tối nay ngồi cùng con mười lăm phút, thử đúng một bài, theo kiểu chỉ gợi ý.
 Tập sau: hiểu những tờ giấy khó đọc trong ngăn kéo nhà bạn. Theo dõi AI cho mọi người nhé.

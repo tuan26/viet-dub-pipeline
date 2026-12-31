@@ -25,6 +25,6 @@ Có một khác biệt quan trọng. AI trò chuyện nói sai, bạn đọc r�
 Vì vậy, càng cho nó nhiều quyền, càng phải có chỗ dừng để hỏi bạn. Mình sẽ nói kỹ trong bài năm mươi tám.
 @ blue : man 18 happy c=blue ; card "Hợp để giao|Việc lặp lại, có quy tắc|Làm sai vẫn sửa được|Bạn kiểm tra nhanh được" 63
 Người mới chỉ nên giao những việc lặp lại, có quy tắc rõ, và làm sai thì vẫn sửa được. Như xếp tệp vào thư mục, gom số liệu, soạn sẵn thư nháp.
-@ yellow : bot 24 up happy ; "Bài tập: tìm 1 việc nhiều bước" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: tìm 1 việc nhiều bước" 62 y20 s0.73
 Bài tập: nghĩ ra một việc bạn làm mỗi tuần, có từ năm bước trở lên, và viết từng bước ra giấy. Chúng ta sẽ dùng tới nó.
 Tập sau: máy nhìn màn hình của bạn bằng cách nào? Theo dõi AI cho mọi người nhé.

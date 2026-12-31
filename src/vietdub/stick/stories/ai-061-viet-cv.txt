@@ -1,0 +1,27 @@
+title: AI cho mọi người #61: Dùng AI viết CV xin việc trung thực mà nổi bật
+about: Biến việc đã làm thành câu có con số, sửa theo từng nơi tuyển, không nói quá.
+series: AI cho mọi người | 61
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, viết CV bằng AI, xin việc
+short: 3-5 | CV của bạn / thiếu điều này | CV viết bằng AI: đừng để nó nói quá
+== Tôi chỉ là nhân viên bán hàng thôi | calm
+@ room : man 20 sad sit c=blue ; 📄 42 y54 s1.1 ; "Mình có gì đâu mà ghi..." 62 y14 s0.9
+Mình chỉ bán hàng ba năm, có gì đâu mà ghi. Ngồi trước tờ CV trắng, ai cũng thấy mình nhỏ đi.
+Bạn có nhiều thứ để ghi lắm. Chỉ là chưa ai hỏi đúng câu.
+== Để nó phỏng vấn bạn | happy
+@ screen : bot 13 happy point ; ask "Tôi bán hàng 3 năm ở tiệm giày. Hỏi tôi từng câu để tìm ra điều đáng ghi vào CV. Không bịa thêm." ; reply "Một ngày bạn phục vụ khoảng bao nhiêu khách? Bạn có từng chỉ việc cho người mới không?" +1
+Đừng bảo nó viết ngay. Hãy bảo nó hỏi bạn từng câu, để tìm ra điều đáng ghi.
+Bạn chợt nhớ: mỗi ngày bốn mươi khách, và từng dạy việc cho ba bạn mới.
+@ paper : bot 13 happy ; table "Trước,Sau|Bán giày,Tư vấn khoảng 40 khách mỗi ngày|Có giúp người mới,Hướng dẫn 3 nhân viên mới|Chăm chỉ,3 năm / nghỉ 2 ngày" 63
+Bán giày, thành: tư vấn khoảng bốn mươi khách mỗi ngày. Có giúp người mới, thành: hướng dẫn ba nhân viên mới. Vẫn là sự thật đó, nhưng giờ người ta thấy được.
+== Mỗi nơi một bản | calm
+@ screen : bot 13 happy ; ask "Đây là tin tuyển dụng và CV của tôi. Điểm nào khớp? Điểm nào tôi thiếu? Đừng thêm điều tôi không có." ; reply "Khớp: giao tiếp, xử lý đổi trả.|Thiếu: tiếng Anh cơ bản. Nên nói thật là đang học." +1
+Đưa cả tin tuyển dụng vào, và hỏi: tôi khớp chỗ nào, thiếu chỗ nào. Rồi đưa những điểm khớp lên đầu trang.
+Thiếu thì nói thật là đang học. Người tuyển dụng quý câu đó hơn là một lời nói quá bị lộ khi phỏng vấn.
+@ paper : bot 14 pointup sad ; card "Đọc lại CV|Câu nào bạn không kể được: xóa|1 trang là đủ|Không ghi số căn cước" 63 c=red
+Đọc từng dòng, và tự hỏi: nếu người ta hỏi kỹ câu này, mình có kể được không? Không kể được thì xóa.
+@ yellow : bot 24 up happy ; "Bài tập: 1 câu có con số" 62 y20 s0.9
+Bài tập: viết một câu về công việc của bạn, có một con số thật.
+Tập sau: tập phỏng vấn trước khi đi thật. Theo dõi AI cho mọi người nhé.

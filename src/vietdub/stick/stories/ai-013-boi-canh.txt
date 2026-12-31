@@ -27,6 +27,6 @@ Kể tuổi, vai trò, ngân sách, thời hạn. Đừng kể tên đầy đủ
 @ blue : woman 18 happy c=red ; card "Việc hay lặp lại?|Viết sẵn đoạn giới thiệu|Lưu trong ghi chú|Cần thì dán vào" 64
 Nếu ngày nào bạn cũng nhờ một loại việc, hãy viết sẵn một đoạn giới thiệu, lưu trong ghi chú, lúc cần thì dán vào.
 Một số ứng dụng còn có chỗ lưu sẵn thông tin về bạn trong phần cài đặt. Bật hay tắt là tùy bạn.
-@ yellow : bot 24 up happy ; "Bài tập: viết đoạn 3 câu về bạn" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: viết đoạn 3 câu về bạn" 62 y20 s0.71
 Bài tập: viết một đoạn ba câu giới thiệu công việc của bạn, lưu vào điện thoại. Từ mai, bạn khỏi phải kể lại từ đầu.
 Tập sau: làm sao để AI giải thích dễ hiểu, dễ tới mức kể lại được cho người khác. Theo dõi AI cho mọi người nhé.

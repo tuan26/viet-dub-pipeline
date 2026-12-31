@@ -26,6 +26,6 @@ Làm sếp lâu, ít ai dám nói ngược. AI thì dám, nếu bạn yêu cầu
 Nghe xong rồi vẫn quyết như cũ cũng được. Nhưng bạn đã quyết với đôi mắt mở.
 @ paper : bot 14 pointup sad ; card "Đừng giao cho AI|Chấm điểm, đuổi việc ai đó|Đọc hồ sơ riêng của nhân viên|Lời khen, lời cảm ơn" 63 c=red
 Chuyện tuyển ai, thưởng ai, cho ai nghỉ, thì con người phải quyết. Và lời khen, lời cảm ơn, hãy nói bằng miệng của bạn.
-@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin giao việc" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: soi lại 1 tin giao việc" 62 y20 s0.69
 Bài tập: lấy một tin giao việc bạn gửi tuần này, hỏi AI: chỗ nào dễ hiểu lầm?
 Tập sau dành cho cô chú trung niên. Mời bạn gửi cho ba mẹ mình nhé.

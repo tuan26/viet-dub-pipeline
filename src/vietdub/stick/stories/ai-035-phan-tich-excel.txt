@@ -25,6 +25,6 @@ AI thấy con số, nhưng không thấy chuyện ngoài đời. Thứ Ba bán t
 Nó đưa câu hỏi, còn câu trả lời nằm ở bạn.
 @ paper : bot 13 think ; card "Dò lại|Tổng của AI = tổng trong Excel?|Số dòng nó đọc có đủ không?|Công ty có cho gửi tệp này?" 63 c=red
 Luôn dò lại hai thứ: tổng nó tính có khớp tổng trong Excel không, và nó có đọc đủ số dòng không. Tệp quá dài, nó có thể chỉ đọc một phần.
-@ yellow : bot 24 up happy ; "Bài tập: hỏi 'có gì bất thường?'" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 'có gì bất thường?'" 62 y20 s0.69
 Bài tập: lấy một bảng nhỏ, ví dụ tiền điện nhà bạn sáu tháng, và hỏi: có gì bất thường?
 Tập sau: gom nhiều nguồn thành một bản báo cáo. Theo dõi AI cho mọi người nhé.

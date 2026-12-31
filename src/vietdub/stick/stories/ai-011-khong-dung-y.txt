@@ -28,6 +28,6 @@ Còn nếu bạn không biết phải kể những gì thì sao? Có một câu 
 Vậy là nó hỏi, bạn trả lời. Bạn không phải nghĩ ra câu hỏi hay nữa.
 @ blue : woman 20 happy c=red ; bot 40 happy ; card "Trước và sau|Trước: 4 chữ, bực mình|Sau: 4 dòng, dùng được" 72
 Trước đây, bạn gõ bốn chữ rồi bực mình. Bây giờ, bạn mất thêm nửa phút để kể, và nhận về thứ dùng được ngay.
-@ yellow : bot 24 up happy ; "Bài tập: sửa lại 1 câu hỏi cũ" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: sửa lại 1 câu hỏi cũ" 62 y20 s0.76
 Bài tập: mở lại một cuộc trò chuyện từng làm bạn thất vọng. Hỏi lại, lần này kể thêm hoàn cảnh, và so hai câu trả lời.
 Tập sau, mình sẽ cho bạn một công thức đặt câu hỏi chỉ có bốn mảnh ghép. Theo dõi AI cho mọi người nhé.

@@ -27,6 +27,6 @@ Có một mánh mới: kẻ xấu giấu câu lệnh trong trang web hay email. 
 Vì vậy, đừng để nó vừa đọc trang lạ, vừa có quyền vào email hay ngân hàng của bạn. Thấy nó làm điều bạn không nhờ, dừng ngay.
 @ office : woman 20 happy sit c=red ; bot 36 happy ; card "Sau mỗi lần làm|Xem lại nó đã làm gì|Thu quyền không cần nữa" 74
 Làm xong, xem lại danh sách những gì nó đã làm, và thu lại quyền không cần nữa. Tin tưởng thì vẫn tin, nhưng chìa khóa thì cất.
-@ yellow : bot 24 up happy ; "Bài tập: tập sao lưu 1 thư mục" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: tập sao lưu 1 thư mục" 62 y20 s0.73
 Bài tập: chép một thư mục quan trọng sang ổ cứng ngoài hoặc lên đám mây. Việc này có ích, dù bạn có dùng AI hay không.
 Tập sau: thử một trợ lý AI ngay trên máy Windows. Theo dõi AI cho mọi người nhé.

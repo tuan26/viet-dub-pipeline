@@ -26,6 +26,6 @@ Trong lúc đợi, bạn có thể mở ChatGPT hoặc Gemini. Vì vậy, có s�
 @ paper : bot 16 pointup sad ; card "Vẫn phải kiểm tra|Con số|Ngày tháng|Tên người" 64 c=red
 Và cũng như mọi AI khác, Claude có thể nhầm. Ba thứ phải dò lại bằng mắt mình là: con số, ngày tháng, và tên người.
 Tài liệu mật của công ty thì đừng gửi lên, trừ khi công ty đã cho phép.
-@ yellow : bot 24 up happy ; "Bài tập: tóm tắt 1 bài báo dài" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: tóm tắt 1 bài báo dài" 62 y20 s0.73
 Bài tập hôm nay: tìm một bài báo dài, chép nội dung vào, và nhờ tóm tắt thành ba câu. Rồi đọc bài gốc, xem nó có bỏ sót ý nào không.
 Vậy là bạn đã biết cả ba cái tên. Tập sau, chúng ta học cách nói chuyện với AI bằng tiếng Việt sao cho nó hiểu. Theo dõi AI cho mọi người nhé.

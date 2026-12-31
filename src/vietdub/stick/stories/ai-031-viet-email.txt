@@ -22,6 +22,6 @@ Còn khi nhận một email làm bạn nóng mặt, đừng trả lời ngay. D�
 @ paper : bot 14 pointup sad ; card "Trước khi bấm Gửi|Tên người nhận|Ngày, giờ, số tiền|Xóa câu thừa của AI|Đã đính kèm tệp chưa?" 63 c=red
 Trước khi bấm gửi, dò bốn thứ: tên người nhận, ngày giờ và số tiền, câu thừa kiểu dưới đây là email của bạn, và tệp đính kèm.
 AI không biết bạn đã hứa gì với khách. Nếu nó thêm một lời hứa mới, hãy xóa đi.
-@ yellow : bot 24 up happy ; "Bài tập: 1 email bạn đang né" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 1 email bạn đang né" 62 y20 s0.79
 Bài tập: viết cái email mà bạn đang né mấy hôm nay. Hai phút thôi.
 Tập sau: soạn văn bản Word gọn gàng cùng AI. Theo dõi AI cho mọi người nhé.

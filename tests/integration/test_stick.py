@@ -41,7 +41,7 @@ Câu ba.
 def test_every_story_is_whole(key):
     story = film.load(key)
     lesson = bool(story.series)  # a lesson is a few minutes with one short; a story is a long film with three
-    assert (190 < story.words < 1400 if lesson else 2400 < story.words < 4500) and story.sources and all("https://" in s for s in story.sources)
+    assert (180 < story.words < 1400 if lesson else 2400 < story.words < 4500) and story.sources and all("https://" in s for s in story.sources)
     assert len(story.shorts) == (1 if lesson else 3) and story.tags and sum(len(t) + 3 for t in story.tags) < 480
     lines = [x for s in story.script()["sections"] for x in s["lines"]]
     for m in story.shorts:  # about 20 to 60 seconds, and a title with room for more

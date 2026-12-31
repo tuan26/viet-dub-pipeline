@@ -24,6 +24,6 @@ Nhiều thầy cô lo học sinh nhờ AI làm hộ. Phần mềm phát hiện v
 Thay vào đó, hãy ra bài gắn với chuyện của chính em, làm một phần tại lớp, và hỏi em giải thích lại bài của mình.
 @ paper : bot 14 pointup sad ; card "Thầy cô nhớ dò|Đáp án có đúng không|Kiến thức khớp sách giáo khoa|Không đưa tên, ảnh học sinh" 63 c=red
 Đề và đáp án thì phải tự giải lại một lượt. Kiến thức phải khớp sách giáo khoa. Và tuyệt đối không đưa tên, ảnh, điểm của học sinh lên.
-@ yellow : bot 24 up happy ; "Bài tập: 6 câu hỏi cho bài mai" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: 6 câu hỏi cho bài mai" 62 y20 s0.73
 Bài tập: nhờ AI ra sáu câu hỏi cho đúng bài ngày mai thầy cô dạy, rồi bỏ đi hai câu dở nhất.
 Tập sau dành cho các anh chị kế toán. Theo dõi AI cho mọi người nhé.

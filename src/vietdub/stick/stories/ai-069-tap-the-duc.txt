@@ -1,0 +1,26 @@
+title: AI cho mọi người #69: Dùng AI lên lịch vận động nhẹ cho người bận rộn
+about: Lịch 10 phút mỗi ngày hợp tuổi và sức mình, và khi nào phải dừng.
+series: AI cho mọi người | 69
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, tập thể dục tại nhà, AI sức khỏe
+short: 3-5 | Bận quá? / 10 phút là đủ bắt đầu | Lịch tập 10 phút cho người ngồi cả ngày
+== Thẻ phòng tập, đi đúng hai lần | calm
+@ room : man 20 sad sit c=grey ; "Mua thẻ 1 năm, đi 2 lần" 62 y14 s0.9 ; 🏋️ 44 y56 s1.0
+Mua thẻ tập một năm, đi được đúng hai lần. Lần nào cũng quyết tâm thật lớn, và mệt thật nhanh.
+Lần này thử ngược lại: nhỏ tới mức không có cớ để bỏ.
+== Mười phút vừa sức | happy
+@ screen : bot 13 happy point ; ask "Tôi 48 tuổi, ngồi văn phòng, đau lưng nhẹ, lâu không tập. Lịch 7 ngày, mỗi ngày 10 phút, không dụng cụ, không nhảy. Nhắc tôi khi nào nên dừng." ; reply "Thứ 2: đi bộ 10 phút.|Thứ 3: xoay vai, giãn lưng.|Thứ 4: đứng lên ngồi xuống ghế, 3 lượt 8 cái..." +1
+Nói thật về mình: bao nhiêu tuổi, đau ở đâu, lâu chưa tập. Xin lịch mười phút, không dụng cụ, không nhảy.
+Đi bộ, xoay vai, đứng lên ngồi xuống ghế. Nghe dễ quá phải không? Dễ thì mai mới làm tiếp.
+@ paper : bot 14 point ; steps "Để khỏi bỏ cuộc|Gắn vào việc có sẵn|Đánh dấu X lên lịch treo|Lỡ 1 ngày thì mai làm tiếp" 63
+Gắn vào một việc có sẵn, như chờ nước sôi thì xoay vai. Làm xong đánh dấu lên lịch treo tường. Lỡ một ngày thì mai làm tiếp, đừng tự trách.
+== Khi nào phải dừng? | tense
+@ paper : bot 14 pointup sad ; card "Dừng ngay, đi khám|Đau ngực, khó thở|Chóng mặt|Đau nhói ở khớp" 63 c=red
+Đau ngực, khó thở, chóng mặt, đau nhói ở khớp: dừng ngay, và đi khám.
+Nếu bạn có bệnh tim, huyết áp, đang mang thai, hay mới mổ, thì hỏi bác sĩ trước khi bắt đầu. AI không nhìn thấy bạn tập đúng hay sai tư thế.
+@ village clear : oldman 24 walk happy ; granny 40 walk happy ; bot 60 walk happy ; "Có người đi cùng là tốt nhất" 50 y12 s0.8
+Và cách giữ thói quen tốt nhất thì không cần công nghệ: rủ một người đi cùng.
+@ yellow : bot 24 up happy ; "Bài tập: đứng dậy, vươn vai!" 62 y20 s0.79
+Bài tập, làm ngay bây giờ luôn: đứng dậy, vươn vai, hít sâu ba lần. Xong! Bạn vừa hoàn thành ngày đầu tiên.
+Tập sau, mình ra ruộng: AI cho bà con nông dân. Theo dõi AI cho mọi người nhé.

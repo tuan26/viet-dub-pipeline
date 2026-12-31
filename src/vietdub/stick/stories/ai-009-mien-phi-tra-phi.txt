@@ -28,6 +28,6 @@ Khi đăng ký dùng thử, hãy ghi ngay vào lịch ngày phải hủy. Quên 
 @ room : woman 22 happy sit c=red ; card "Trước khi bấm mua|Mua trên trang chính thức|Xem giá và ngày gia hạn|Biết chỗ bấm Hủy" 68
 Nếu quyết định mua, hãy mua ngay trên trang chính thức, chọn trả theo tháng trước, xem kỹ giá và ngày gia hạn. Giá thay đổi theo thời gian, nên mình không đọc con số ở đây.
 Và trước khi bấm mua, hãy tìm sẵn chỗ bấm hủy. Biết lối ra rồi hãy bước vào.
-@ yellow : bot 24 up happy ; "Bài tập: đếm số lần hết lượt" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: đếm số lần hết lượt" 62 y20 s0.79
 Bài tập hôm nay: trong bảy ngày tới, mỗi lần hết lượt thì vạch một gạch ra giấy. Cuối tuần, nhìn số gạch, bạn sẽ tự biết câu trả lời.
 Tập sau là bài quan trọng nhất phần một: những điều AI không làm được. Đừng bỏ lỡ nhé.

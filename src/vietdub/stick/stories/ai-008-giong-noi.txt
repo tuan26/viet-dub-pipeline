@@ -29,6 +29,6 @@ Khi đang lái xe thì đừng mải nói chuyện với AI. An toàn trước �
 @ paper : bot 16 pointup sad ; card "Giữ an toàn|Đừng đọc số thẻ, mã OTP|Để ý người đứng gần|Tắt khi dùng xong" 64 c=red
 Có vài điều cần giữ. Đừng đọc số thẻ, mật khẩu hay mã xác nhận thành tiếng. Để ý xem ai đang ở gần. Và nhớ bấm kết thúc khi nói xong, để micro tắt hẳn.
 Bản miễn phí có giới hạn thời gian nói. Hết thì bạn quay lại gõ chữ hoặc đợi.
-@ yellow : bot 24 up happy ; "Bài tập: chỉ ba mẹ thử 1 lần" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: chỉ ba mẹ thử 1 lần" 62 y20 s0.79
 Bài tập hôm nay: hỏi AI bằng giọng nói cách nấu một món bạn thích. Nếu ba mẹ ở gần, hãy ngồi cạnh và chỉ cho ba mẹ thử một lần.
 Tập sau, chúng ta trả lời câu hỏi ai cũng thắc mắc: miễn phí và trả phí khác nhau thế nào. Hẹn gặp bạn trong AI cho mọi người.

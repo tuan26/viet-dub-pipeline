@@ -1,0 +1,27 @@
+title: AI cho mọi người #63: Dùng AI viết lời chúc không bị sáo rỗng
+about: Tết, sinh nhật, đám cưới, thăm bệnh: thêm một chi tiết thật là đủ ấm.
+series: AI cho mọi người | 63
+source: OpenAI: ChatGPT Free Tier FAQ | https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Anthropic: Trung tâm trợ giúp Claude | https://support.claude.com/
+tags: AI cho mọi người, học AI, AI cho người mới, lời chúc hay, viết lời chúc bằng AI
+short: 3-5 | Lời chúc nào / cũng giống nhau? | Thêm 1 chi tiết này, lời chúc ấm hẳn
+== Chúc mừng, chúc mừng | calm
+@ room : woman 20 think c=pink ; 📱 42 y54 s1.0 ; "Vạn sự như ý (lần thứ 20)" 62 y14 s0.8
+Vạn sự như ý, an khang thịnh vượng. Tết nào bạn cũng nhận hai chục tin giống hệt nhau, và đọc xong là quên.
+Lời chúc được nhớ lâu, là lời chỉ gửi được cho đúng một người.
+== Một chi tiết thật | happy
+@ screen : bot 13 happy point ; ask "Viết lời chúc sinh nhật cô Sáu hàng xóm, 60 tuổi. Cô hay cho nhà tôi rau trong vườn, và cười rất to. 3 câu, thân mật, không dùng câu sáo." ; reply "Chúc mừng sinh nhật cô Sáu! Mỗi lần nghe tiếng cô cười bên kia rào là nhà con thấy vui. Chúc vườn rau của cô xanh hoài, và cô cười to thêm 60 năm nữa." +1
+Bí quyết là một chi tiết thật. Cô hay cho rau, và cười rất to.
+Lời chúc này không gửi được cho ai khác, ngoài cô Sáu. Vậy nên cô sẽ nhớ.
+@ paper : bot 14 point ; steps "Trước khi nhờ AI, nhớ lại|Người đó hay làm gì?|Có kỷ niệm nào chung?|Mình muốn cảm ơn điều gì?" 63
+Trước khi nhờ, hãy nhớ lại ba điều: người đó hay làm gì, có kỷ niệm nào chung, và mình muốn cảm ơn điều gì.
+== Lúc vui dễ, lúc buồn khó | calm
+@ screen : bot 13 think ; ask "Bạn tôi mới mất ba. Tôi muốn nhắn mà sợ nói sai. Gợi ý 2 câu ngắn, không khuyên nhủ." ; reply "'Mình nghe tin rồi. Mình không biết nói gì cho đúng, chỉ muốn bạn biết là mình ở đây.'" +1
+Khó nhất là lúc người ta buồn. Hãy dặn nó: ngắn thôi, và đừng khuyên nhủ.
+Nhưng nếu ở gần, một cái ôm vẫn hơn mọi tin nhắn. Hãy đến.
+@ paper : bot 14 pointup sad ; card "Đừng để lộ là máy viết|Đọc to, sửa cho giống mình|Xóa câu quá bóng bẩy|Đúng cách xưng hô" 63 c=red
+Trước khi gửi, đọc to lên. Câu nào mình không bao giờ nói ngoài đời, thì xóa. Và nhớ dò cách xưng hô, vì cô, dì, thím, mợ, nó hay lẫn.
+@ yellow hearts : bot 24 up happy ; "Bài tập: 1 lời cảm ơn hôm nay" 62 y20 s0.76
+Bài tập: chọn một người lâu rồi bạn chưa cảm ơn, nhớ một chi tiết thật, và gửi đi ngay hôm nay. Không cần đợi sinh nhật.
+Tập sau: kể chuyện cho con trước giờ ngủ. Theo dõi AI cho mọi người nhé.

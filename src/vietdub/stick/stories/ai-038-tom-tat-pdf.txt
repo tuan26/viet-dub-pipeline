@@ -27,6 +27,6 @@ Nếu nó nói lung tung, có thể tệp là bản chụp mờ. Thử dùng chu
 Khi đó, hãy xin bản gốc, hoặc gửi từng trang chụp rõ. Tệp quá dài thì chia theo chương.
 @ paper : bot 14 pointup sad ; card "Vẫn phải đọc bản gốc|Hợp đồng sắp ký|Quy định có phạt tiền|Hướng dẫn an toàn" 63 c=red
 Còn hợp đồng sắp ký, quy định có phạt tiền, hướng dẫn an toàn, thì tóm tắt chỉ để định hướng. Phần liên quan tới bạn, hãy đọc bản gốc.
-@ yellow : bot 24 up happy ; "Bài tập: tóm tắt để LÀM GÌ?" 62 y20 s0.8
+@ yellow : bot 24 up happy ; "Bài tập: tóm tắt để LÀM GÌ?" 62 y20 s0.80
 Bài tập: lấy một tệp PDF trong máy, và gửi câu hỏi có đủ hai phần: tôi là ai, và tôi cần tóm tắt để làm gì.
 Tập sau: dịch tài liệu nước ngoài. Theo dõi AI cho mọi người nhé.

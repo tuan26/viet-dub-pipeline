@@ -26,6 +26,6 @@ Nhìn kỹ bàn tay, số ngón, và chữ trong hình. Đó là những chỗ n
 @ paper : bot 14 sad pointup ; card "Không làm|Ghép mặt người khác|Hình giả sự kiện, tin tức|Hình giả sản phẩm để bán" 64 c=red
 Có những thứ không nên làm. Đừng ghép mặt người khác khi họ chưa đồng ý. Đừng làm hình giả tin tức. Và đừng dùng hình AI đẹp long lanh để bán một món hàng trông khác hẳn.
 Luật Trí tuệ nhân tạo ở Việt Nam đã có hiệu lực. Hình và giọng nói AI mô phỏng người thật, sự kiện thật, thì phải gắn nhãn cho người xem biết.
-@ yellow : bot 24 up happy ; "Bài tập: 1 tấm thiệp cho người thân" 62 y20 s0.75
+@ yellow : bot 24 up happy ; "Bài tập: 1 tấm thiệp cho người thân" 62 y20 s0.63
 Bài tập: làm một tấm thiệp cho người bạn thương, và tự tay ghi lời chúc lên đó.
 Tập sau rất quan trọng: nhận ra kẻ lừa đảo dùng AI. Mời cả ba mẹ bạn cùng xem nhé.
