@@ -1,0 +1,29 @@
+title: AI cho mọi người #54: AI tự động đọc và xử lý tài liệu: cả chồng hóa đơn
+about: Từ một tệp tới một trăm tệp: đọc, rút thông tin, xếp vào bảng và kiểm tra.
+series: AI cho mọi người | 54
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: VnEconomy: Luật Bảo vệ dữ liệu cá nhân | https://vneconomy.vn/nhung-diem-moi-trong-luat-bao-ve-du-lieu-ca-nhan-tu-112026.htm
+tags: AI cho mọi người, học AI, AI cho người mới, AI xử lý tài liệu, tự động hóa văn phòng
+short: 2-4 | 100 hóa đơn / gõ tay hết sao? | 100 tờ hóa đơn thành 1 bảng Excel
+== Một trăm tờ hóa đơn | calm
+@ office : woman 20 cry sit c=red ; 🧾 42 y58 s1.2 ; 🧾 48 y50 s1.2 ; 🧾 54 y58 s1.2 ; "Gõ tay hết 100 tờ?" 64 y14 s0.9
+Một trăm tờ hóa đơn. Tờ nào cũng phải đọc ngày, tên hàng, số tiền, rồi gõ vào bảng. Gõ tới tờ thứ sáu mươi thì mắt đã hoa.
+== Dạy nó một lần, làm nhiều lần | happy
+@ screen : bot 13 happy point ; ask "[3 ảnh hóa đơn] Với mỗi tờ, lấy: ngày, tên hàng, số tiền, số hóa đơn. Xếp vào bảng. Chỗ nào không đọc rõ thì ghi '???', đừng đoán." ; reply "05/6 / Giấy in A4 / 350.000 / HD-118|07/6 / Mực in / 890.000 / HD-121|09/6 / Bút bi / ??? / HD-125" +1
+Bắt đầu với ba tờ thôi. Nói rõ cần lấy những gì. Và câu quan trọng nhất: không đọc rõ thì ghi dấu hỏi, đừng đoán.
+Tờ thứ ba bị nhòe, nó ghi dấu hỏi. Tốt! Dấu hỏi thì mình tra lại được, chứ con số đoán bừa thì không ai biết mà sửa.
+@ paper : bot 14 point ; steps "Từ 3 tờ tới 100 tờ|Thử 3 tờ, sửa câu dặn|Làm từng nhóm 10 tờ|So tổng sau mỗi nhóm" 63
+Ba tờ đúng hết thì làm từng nhóm mười tờ. Sau mỗi nhóm, so lại tổng số tiền. Sai thì chỉ phải tìm trong mười tờ, không phải một trăm.
+== Khi muốn nó tự chạy | mystery
+@ paper : bot 13 think ; table "Cách làm,Hợp khi|Gửi tay từng nhóm,Vài chục tờ mỗi tháng|Phần mềm có sẵn AI,Vài trăm tờ mỗi tháng|Hệ thống riêng,Công ty lớn / có người kỹ thuật" 63
+Vài chục tờ mỗi tháng thì gửi tay là đủ. Vài trăm tờ thì có thể tìm phần mềm kế toán có sẵn tính năng đọc hóa đơn. Hệ thống riêng thì để công ty lớn lo.
+Đừng mua cái to khi việc còn nhỏ.
+== Người vẫn đứng ở cuối | tense
+@ paper : bot 14 pointup sad ; card "Kiểm tra bắt buộc|Tổng tiền có khớp không|Số 1 và số 7, số 3 và số 8|Hóa đơn bị đọc 2 lần" 63 c=red
+Cuối cùng vẫn phải có người đứng dò. Tổng tiền có khớp không. Số một với số bảy, số ba với số tám hay bị lẫn. Và có tờ nào bị đọc hai lần không.
+Hóa đơn có thông tin công ty, nên hãy hỏi trước xem công ty cho phép dùng công cụ nào.
+@ yellow : bot 24 up happy ; "Bài tập: 3 tờ hóa đơn siêu thị" 62 y20 s0.8
+Bài tập: lấy ba tờ hóa đơn siêu thị trong ví, chụp lại, và nhờ nó xếp thành một bảng.
+Tập sau: gom nhiều bảng Excel thành một. Theo dõi AI cho mọi người nhé.

@@ -1,0 +1,30 @@
+title: AI cho mọi người #55: AI giúp tự động tổng hợp nhiều file Excel
+about: Gom bảng của nhiều chi nhánh thành một, bấm một nút là cập nhật.
+series: AI cho mọi người | 55
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, tổng hợp Excel, Power Query, tự động hóa Excel
+short: 2-4 | 12 file Excel / gộp thành 1 | Gộp 12 file Excel không cần chép dán
+== Mười hai tệp, một buổi chiều | calm
+@ office : man 20 sad sit c=green ; 📊 40 y58 s0.8 ; 📊 48 y48 s0.8 ; 📊 56 y58 s0.8 ; 📊 64 y48 s0.8 ; "Chép dán tới bao giờ..." 62 y14 s0.9
+Mười hai cửa hàng gửi về mười hai tệp Excel. Tháng nào bạn cũng mở từng tệp, chép, dán, chép, dán. Và lần nào cũng lo sót một tệp.
+== Excel đã có sẵn đồ nghề | happy
+@ screen : bot 13 happy point ; ask "Tôi có 12 tệp Excel cùng cột, để chung 1 thư mục. Chỉ từng bước gộp thành 1 bảng, tháng sau chỉ cần bấm cập nhật. Tôi không biết lập trình." ; reply "Dùng Power Query, có sẵn trong Excel:|1. Dữ liệu, Lấy dữ liệu, Từ tệp, Từ thư mục|2. Chọn thư mục|3. Chọn Kết hợp và tải" +1
+Hỏi AI đúng nhu cầu của mình, và nó chỉ ra một món đồ nghề có sẵn trong Excel mà ít ai biết, tên là Power Query.
+Vào thẻ Dữ liệu, chọn Lấy dữ liệu, từ tệp, từ thư mục. Chọn thư mục, rồi bấm Kết hợp và tải. Tên nút có thể hơi khác tùy phiên bản.
+@ paper : bot 14 up happy ; arrow 40 50 62 50 c=green ; 📊 32 y50 s1.2 ; 📈 74 y50 s1.4 ; "12 tệp" 32 y26 s0.9 ; "1 bảng" 74 y26 s0.9
+Mười hai tệp thành một bảng. Tháng sau, bỏ tệp mới vào thư mục, bấm Làm mới, là xong.
+== Vì sao không để AI tự gộp? | mystery
+@ paper : bot 13 think ; table "Cách,Được,Mất|Dán vào AI,Nhanh,Dễ sót|Làm trong Excel,Dùng mãi,Khó lần đầu" 63
+Sao không dán cả mười hai tệp vào AI cho nhanh? Vì nhiều dòng quá, nó có thể đọc sót mà không báo.
+Để AI chỉ cách, để Excel làm. Mất công một lần, mà dùng được mãi, và tháng nào cũng ra kết quả giống nhau.
+== Trước khi gộp | calm
+@ paper : bot 14 point ; steps "Chuẩn bị|Các tệp phải cùng tên cột|Bỏ dòng tiêu đề trang trí|Ngày tháng cùng một kiểu" 63
+Muốn gộp trơn tru, mười hai tệp phải giống nhau: cùng tên cột, không có dòng trang trí ở trên, ngày tháng viết cùng kiểu.
+Hãy làm một tệp mẫu, gửi cho cả mười hai nơi. Một email, đỡ khổ cả năm.
+@ paper : bot 14 pointup sad ; card "Dò sau khi gộp|Đếm đủ 12 cửa hàng chưa|Tổng = cộng 12 tổng lại|Số có bị thành chữ không" 63 c=red
+Gộp xong, dò ba điều. Đủ mười hai cửa hàng chưa. Tổng có bằng mười hai tổng cộng lại không. Và có con số nào bị Excel hiểu thành chữ không.
+@ yellow : bot 24 up happy ; "Bài tập: gộp thử 2 tệp nhỏ" 62 y20 s0.8
+Bài tập: tạo hai tệp nhỏ, mỗi tệp ba dòng, bỏ chung một thư mục, và gộp thử.
+Tập sau: học một phần mềm lạ mà không cần khóa học. Theo dõi AI cho mọi người nhé.

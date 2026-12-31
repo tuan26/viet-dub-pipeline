@@ -1,0 +1,31 @@
+title: AI cho mọi người #57: Để AI lo việc lặp đi lặp lại trên máy tính
+about: Cách nhận ra việc nên tự động hóa, bắt đầu nhỏ, không cần biết lập trình.
+series: AI cho mọi người | 57
+source: Google AI: Computer use | https://ai.google.dev/gemini-api/docs/computer-use
+source: Microsoft: Trợ giúp Excel | https://support.microsoft.com/excel
+source: Google: Trung tâm trợ giúp Gemini | https://support.google.com/gemini/
+tags: AI cho mọi người, học AI, AI cho người mới, tự động hóa, AI tự động làm việc
+short: 3-6 | Bấm đi bấm lại? / Dừng lại đã | Việc nào nên để máy làm thay bạn?
+== Lần thứ hai trăm | calm
+@ office : man 20 sleepy sit c=grey ; count 1 200 62 40 "lần" ; "Mở tệp, đổi tên, lưu..." 62 y16 s0.9
+Mở tệp, đổi tên, lưu lại. Mở tệp, đổi tên, lưu lại. Tới lần thứ hai trăm, bạn tự hỏi: mình có phải là cái máy không?
+Việc của máy, thì trả cho máy.
+== Việc nào đáng tự động? | happy
+@ paper : bot 14 point ; steps "Hỏi 3 câu|Có lặp lại mỗi tuần không?|Có quy tắc rõ ràng không?|Làm sai có sửa được không?" 63
+Hỏi ba câu. Việc này có lặp lại mỗi tuần không? Có quy tắc rõ ràng không? Làm sai có sửa lại được không?
+Ba câu đều có, thì đáng làm. Đổi tên tệp, gom số liệu, gửi thư nhắc giống nhau, đều hợp. Còn an ủi khách đang giận thì không.
+@ screen : bot 13 happy point ; ask "Mỗi thứ 6 tôi: 1. mở 5 email báo cáo, 2. chép số vào Excel, 3. gửi sếp. Bước nào tự động được bằng đồ có sẵn trên máy, không cần lập trình?" ; reply "Bước 2: dùng Power Query.|Bước 3: soạn sẵn mẫu thư.|Bước 1: tạo quy tắc tự bỏ thư báo cáo vào 1 thư mục." +1
+Rồi kể đủ từng bước cho AI, và hỏi: bước nào tự động được bằng đồ có sẵn, không cần lập trình?
+Nhiều khi câu trả lời rất giản dị: một mẫu thư, một quy tắc lọc email. Không cần mua gì hết.
+== Có đáng công không? | mystery
+@ paper : bot 13 think ; table "Việc,Mỗi tuần,Một năm|Đổi tên tệp,10 phút,Hơn 8 giờ|Gom báo cáo,60 phút,52 giờ|Việc hiếm khi làm,0 phút,Cứ làm tay" 63
+Mười phút mỗi tuần nghe ít, mà một năm là hơn tám giờ, tức là một ngày làm việc. Một giờ mỗi tuần thì thành năm mươi hai giờ.
+Còn việc mỗi năm làm một lần thì cứ làm tay. Đừng tốn ba ngày để tiết kiệm mười phút.
+== Bắt đầu nhỏ | calm
+@ paper : bot 14 point ; steps "Lên từng bậc|AI chỉ cách, bạn làm|AI làm, bạn duyệt từng bước|AI làm, bạn xem kết quả" 63
+Đi từng bậc thôi. Bậc một, nó chỉ cách, bạn làm. Bậc hai, nó làm, bạn duyệt từng bước. Bậc ba, nó làm, bạn chỉ xem kết quả. Đừng nhảy thẳng lên bậc ba.
+@ paper : bot 14 pointup sad ; card "Đừng quên|Ghi lại quy trình ra giấy|Có người biết làm tay khi hỏng|Mỗi tháng dò lại 1 lần" 63 c=red
+Và luôn có người còn nhớ cách làm bằng tay. Máy hỏng đúng ngày nộp báo cáo, thì bạn vẫn xoay được.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi 3 câu cho 1 việc" 62 y20 s0.8
+Bài tập: lấy việc nhiều bước bạn đã ghi ở bài năm mươi mốt, hỏi ba câu vừa rồi, và quyết định: tự động, hay cứ làm tay.
+Tập sau rất quan trọng: giữ dây cương khi giao quyền cho AI. Theo dõi AI cho mọi người nhé.
