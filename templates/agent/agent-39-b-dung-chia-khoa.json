@@ -1,0 +1,125 @@
+{
+  "name": "Tập 39b: Agent chỉ được xem",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-53"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Bạn giúp tiệm tóc Miu xem lịch hẹn. Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Ngày mai là {{ $now.plus({ days: 1 }).toFormat('yyyy-MM-dd') }}, ngày kia là {{ $now.plus({ days: 2 }).toFormat('yyyy-MM-dd') }}. Trả lời ngắn bằng tiếng Việt, xưng em. Bạn chỉ xem được, không sửa, không xóa. Ai nhờ xóa thì nói: việc này chị chủ làm.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_thu"
+        },
+        "returnAll": true,
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ngay",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ngay', `Ngày cần xem, dạng năm-tháng-ngày`, 'string') }}"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Xem lịch hẹn của tiệm trong một ngày."
+      },
+      "id": "ce2bb911-7988-544f-a28a-7ec47a33805f",
+      "name": "xem_lich",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        440,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_lich": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

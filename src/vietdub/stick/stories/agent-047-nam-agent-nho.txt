@@ -1,0 +1,25 @@
+title: Xây AI Agent đầu tiên #47: 5 agent nhỏ hữu ích hơn một agent to
+about: Năm agent nhỏ dễ dựng, có ích ngay, và vì sao chúng hơn một agent ôm hết.
+series: Xây AI Agent đầu tiên | 47
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, ý tưởng AI agent, agent cho tiệm nhỏ
+short: 1-2 | 1 con ôm hết / hay 5 con nhỏ? | 5 AI agent nhỏ hữu ích hơn 1 agent to
+== Con dao đa năng | calm
+@ kitchen : man 20 think hat=beret c=white ; 🔪 46 y54 s1.0 ; 🥄 60 y54 s1.0 ; 🍴 74 y54 s1.0 ; "Một món, một đồ" 50 y12 s1.0
+Con dao đa năng có mười hai lưỡi. Mở nắp chai cũng được, cắt móng tay cũng được, mà nấu ăn thì không ai dùng. Agent cũng vậy. Năm con nhỏ, mỗi con một việc, hơn một con ôm hết.
+== Năm con | happy
+@ paper : bot 13 point ; table "Agent nhỏ,Đôi tay,Cái phanh|Trả lời giờ trống,Xem sổ,Chỉ được xem|Nhận đặt bàn,Ghi sổ,Đủ 5 điều mới ghi|Chia hộp thư,Không có,Không xóa|Nhắc việc sáng,Gửi cho mình,Chỉ gửi cho mình|Đọc ảnh đơn,Ghi bảng nháp,Không chắc thì [?]" 62
+Trả lời giờ trống. Nhận đặt bàn. Chia hộp thư. Nhắc việc mỗi sáng. Đọc ảnh đơn hàng. Năm con này bạn đều đã dựng trong loạt bài rồi, chỉ là chưa gọi tên.
+== Vì sao nhỏ thì hay? | calm
+@ paper : bot 13 think ; card "Nhỏ thì dễ nuôi|Lời dặn ngắn, nó nghe hết|Ít công cụ, ít chọn nhầm|Hỏng một con, bốn con kia vẫn chạy|Sửa con này không sợ gãy con kia" 63 c=blue
+Lời dặn ngắn nên nó nghe hết. Ít công cụ nên ít chọn nhầm. Hỏng một con thì bốn con kia vẫn chạy. Và sửa con này không sợ gãy con kia.
+== Ai đứng giữa? | happy
+@ paper : bot 13 happy ; steps "Nối năm con lại|Mỗi con có cửa vào riêng|Hoặc một nút chia việc ở đầu|Không cần ông sếp AI" 63 c=green
+Cần nối thì đặt một nút chia việc ở đầu, như cái nút chia thư. Không cần một ông sếp AI, nhớ trận ba đấu một chứ?
+== Bắt đầu từ con nào? | happy
+@ paper : bot 14 pointup ; steps "Chọn con đầu tiên|Việc làm mỗi ngày|Sai thì sửa lại được|Chỉ đọc, chưa ghi|Bạn biết rõ câu trả lời đúng" 63 c=orange
+Chọn con đầu tiên theo bốn điều: việc ngày nào cũng làm, sai thì sửa lại được, chỉ đọc chứ chưa ghi, và bạn biết rõ đáp án đúng để mà chấm. Với tiệm nhỏ thì thường là con trả lời giờ trống.
+@ yellow : bot 24 up happy ; "Bài tập: chọn 1 trong 5" 62 y20 s0.9
+Bài tập: chọn đúng một con, hẹn mình xong trong tuần này. Một thôi, đừng năm.
+Bài sau: những lần Miu làm hỏng. Theo dõi Miu nhé.

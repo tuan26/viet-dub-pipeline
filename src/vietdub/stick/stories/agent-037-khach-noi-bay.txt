@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #37: Khách nói bậy, khách phá: agent nên làm gì?
+about: Ba kiểu khách, ba lối trả lời: hỏi thường, đang giận, và phá phách.
+series: Xây AI Agent đầu tiên | 37
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, chatbot bị chửi, AI chăm sóc khách
+short: 1-2 | Khách chửi bot / bot nói gì? | Khách nói bậy với AI agent: 3 lối trả lời
+== Ê con robot | tense
+@ shop : bot 22 sad ; man 74 angry c=red phone ; "Ê con robot, hát nghe coi!" 50 y12 s0.8
+Mở chatbot ra là sẽ có người phá. Ê con robot, hát tao nghe coi! Để agent tự ứng biến, có ngày nó hát thật, rồi người ta chụp màn hình đăng khắp nơi.
+@ paper : bot 9 point happy s0.85 ; view "a37b"
+Miu không cho nó ứng biến. Câu nào vào cũng phải qua một nút hỏi: khách kiểu nào? Rồi rẽ ba đường.
+== Ba đường | happy
+@ paper : bot 13 point ; table "Khách,Ai trả lời|Hỏi bình thường,Agent|Đang giận,Câu xin lỗi soạn sẵn / báo chủ tiệm ngay|Phá phách,Một câu cố định / không có AI" 63
+Hỏi bình thường thì agent trả lời. Khách đang giận thì gửi câu xin lỗi soạn sẵn, và báo chủ tiệm ngay. Phá phách thì đúng một câu cố định, không có AI nào trong đó.
+@ paper : bot 9 point happy s0.85 ; view "a37a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Dạ em chỉ giúp được chuyện mua bánh thôi ạ. Phá mười lần cũng nghe đúng câu đó. Chán, họ bỏ đi.
+== Đừng lầm hai người này | tense
+@ paper : bot 13 think ; card "Giận khác với phá|Bánh hôm qua cứng như đá!|Câu này là khách thật|Coi nhầm là mất khách" 63 c=red
+Chỗ dễ sai nhất: khách giận khác với người phá. Bánh hôm qua cứng như đá, làm ăn kiểu gì vậy, đó là khách thật, tiền thật. Trong lượt thử này nó phân đúng cả ba câu.
+@ paper : bot 13 happy ; steps "Tả nút chia cho rõ|Giận: có nhắc tới món hàng, tới chuyện đã mua|Phá: không dính gì tới tiệm|Phân vân: coi là khách giận" 62 c=green
+Nên tả thật rõ. Có nhắc tới món hàng, tới chuyện đã mua thì là giận. Không dính gì tới tiệm mới là phá. Còn phân vân thì coi như khách đang giận.
+== Không cãi | calm
+@ shop : woman 22 happy c=pink ; bot 74 happy ; "Im lặng, lịch sự, một lần" 50 y12 s0.85
+Và dặn nó không bao giờ cãi. Người cãi nhau với khách thì còn là chuyện hai người. Máy cãi nhau với khách là chuyện cả xóm coi.
+@ yellow : bot 24 up happy ; "Bài tập: viết câu cố định" 62 y20 s0.8
+Bài tập: viết câu cố định của tiệm bạn. Ngắn, lịch sự, không mỉa mai.
+Bài sau: có người giấu lệnh trong trang web để dụ agent. Theo dõi Miu nhé.

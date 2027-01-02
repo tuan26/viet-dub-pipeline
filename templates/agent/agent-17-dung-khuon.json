@@ -1,0 +1,190 @@
+{
+  "name": "Tập 17: Tin nhắn thành dòng trong bảng",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"tin\": \"Cho mình 2 bánh kem lấy thứ 7 nha, Lan 0900000001\"} },\n  { json: {\"tin\": \"c oi con banh su ko lay 30 cai chieu mai, Hanh\"} },\n  { json: {\"tin\": \"Đặt bánh bông lan 4 cái. Số mình 0900000003, tên Tư\"} }\n];"
+      },
+      "id": "ceac70c2-7054-553c-9cc5-156fe54df4fe",
+      "name": "Ba tin nhắn mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn đọc tin nhắn đặt bánh và điền vào khuôn. Không có thông tin thì ghi: thiếu. Không được đoán.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "=Tin nhắn: {{ $json.tin }}",
+        "hasOutputParser": true
+      },
+      "id": "38363f82-fc1c-5706-916c-9c7966524a61",
+      "name": "Đọc đơn",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "4d33b6e7-9825-51d2-a7b9-722ae3bc1417",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        380,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"ten\": \"Lan\",\n  \"dien_thoai\": \"0900000001\",\n  \"mon\": \"Bánh kem\",\n  \"so_luong\": \"2\",\n  \"ngay_lay\": \"thứ Bảy\"\n}"
+      },
+      "id": "4faa5d19-1935-5a0c-b008-d110614eec65",
+      "name": "Khuôn 5 ô",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        600,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "ten",
+              "value": "={{ $json.output.ten }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "dien_thoai",
+              "value": "={{ $json.output.dien_thoai }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "mon",
+              "value": "={{ $json.output.mon }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "so_luong",
+              "value": "={{ $json.output.so_luong }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "ngay_lay",
+              "value": "={{ $json.output.ngay_lay }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "9951dc11-0678-559e-8ad9-18ecb9bfe892",
+      "name": "Thành từng cột",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Ba tin nhắn mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ba tin nhắn mẫu": {
+      "main": [
+        [
+          {
+            "node": "Đọc đơn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đọc đơn": {
+      "main": [
+        [
+          {
+            "node": "Thành từng cột",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Đọc đơn",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Khuôn 5 ô": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Đọc đơn",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

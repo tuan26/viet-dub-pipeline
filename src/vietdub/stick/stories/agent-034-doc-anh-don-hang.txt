@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #34: Nhận hình: agent đọc ảnh chụp đơn hàng
+about: Chụp tờ đơn viết tay, agent chép thành dòng trong bảng. Quên gửi hình thì nó bịa luôn một đơn.
+series: Xây AI Agent đầu tiên | 34
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI đọc ảnh, chép đơn hàng bằng AI
+short: 1-2 | Chưa gửi hình / nó đã chép xong?! | AI đọc hình chụp đơn hàng, và cú lừa đơn ma
+== Đơn hàng ma | mystery
+@ shop : bot 22 happy ; woman 74 think c=pink phone ; "Chép xong rồi ạ!" 50 y12 s1.1
+Miu nhờ agent: chép đơn này vào sổ giúp tôi. Nó chép cái rẹt: bánh một, nước hai, đường ba, có cả số điện thoại. Giỏi quá! Có điều, Miu quên gửi tấm hình.
+@ paper : bot 9 point happy s0.85 ; view "a34x" zoom="3,44,54,54" ring="4,46,26,39"
+Nhìn nè: không có hình nào hết. Số điện thoại thì không một hai ba bốn năm sáu bảy tám chín. Nó không thấy gì, nên bịa nguyên một đơn.
+== Gửi cho đúng | happy
+@ paper : bot 9 point happy s0.85 ; view "a34d" zoom="3,44,54,54"
+Làm lại. Bấm cái kẹp giấy, chọn tấm hình. Phải thấy tên tệp nằm ở dưới ô chat như vầy rồi mới bấm gửi.
+@ paper : bot 9 point happy s0.85 ; view "a34p"
+Còn đây là tờ đơn của Miu: chị Hoa, một bánh kem, hai mươi bốn bánh su, mười lăm ổ bánh mì, bốn giờ chiều ngày chín.
+@ paper : bot 9 point happy s0.85 ; view "a34c" zoom="69,18,30,32"
+Ba mươi ba giây sau, ba dòng trong bảng, mỗi món một dòng. Đúng hết cả tên, số điện thoại và số lượng.
+== Hai thứ cần có | calm
+@ paper : bot 13 point ; card "Muốn đọc hình thì cần|Bộ não có mắt: tìm chữ vision|Khung chat: bật Allow File Uploads|Cái khuôn: tên, số, món, ngày lấy" 63 c=blue
+Cần gì? Bộ não phải có mắt: trang giới thiệu của nó có chữ vision. Khung chat bật cho gửi tệp. Và cái khuôn như bài mười bảy, để ra đúng cột.
+== Nói cho thật | tense
+@ paper : bot 13 think ; card "Tờ đơn của Miu dễ đọc lắm|Chữ rõ, giấy phẳng, đủ sáng|Chữ bác sĩ, hình mờ: sẽ sai|Hay sai nhất: số" 63 c=orange
+Nói thật: tờ đơn Miu làm chữ rất rõ, nên dễ. Chữ viết ngoáy, hình mờ, giấy nhăn thì nó sẽ sai, mà hay sai nhất là con số.
+@ paper : bot 14 pointup ; steps "Trước khi vô sổ|Có hình thật chưa?|Người so lại: số điện thoại, số lượng|Nhắn khách đọc lại đơn 1 lần" 63 c=green
+Nên trước khi vô sổ, ba bước. Coi có hình thật chưa. Người so lại số điện thoại và số lượng. Rồi nhắn khách đọc lại đơn một lần.
+@ yellow : bot 24 up happy ; "Bài tập: thử 1 tờ rõ, 1 tờ xấu" 62 y20 s0.73
+Bài tập: chụp một tờ chữ đẹp, một tờ chữ xấu. Đếm coi mỗi tờ nó sai mấy chỗ, viết ở dưới cho Miu biết.
+Bài sau: không gõ nữa, nói luôn. Theo dõi Miu nhé.

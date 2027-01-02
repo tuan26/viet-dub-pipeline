@@ -1,0 +1,151 @@
+{
+  "name": "Tập 46: Não chính sập thì dùng não phụ",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-60"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là nhân viên Tiệm bánh Miu. Chỉ trả lời bằng thông tin dưới đây, không dùng hiểu biết riêng:\n- Bánh kem 350.000 đồng, đặt trước 1 ngày. Bánh mì 15.000 đồng. Bánh su 8.000 đồng.\n- Mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai.\n\nTrả lời một câu ngắn, xưng em. Không có ở trên thì trả lời đúng câu này: Dạ cái này em chưa biết, để em hỏi chị chủ rồi nhắn lại mình nhé.",
+          "enableStreaming": false
+        },
+        "needsFallback": true
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ],
+      "onError": "continueErrorOutput"
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "2eac2d2c-1609-5ee4-aef7-33723b703d98",
+      "name": "Não chính",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        60,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "b8b10859-810b-5e2b-9bd9-15f046380aa2",
+      "name": "Não phụ",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        240,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "output",
+              "value": "Dạ hệ thống đang bận. Mình gọi số của tiệm giúp em, hoặc để lại số, chị chủ gọi lại trong 30 phút ạ.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "1cddbf3d-1ac0-5d04-b86e-4c92b0f21c85",
+      "name": "Cả hai đều sập",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        620,
+        160
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trợ lý": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Cả hai đều sập",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não chính": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não phụ": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 1
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

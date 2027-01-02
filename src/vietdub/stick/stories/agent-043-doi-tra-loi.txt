@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #43: Agent đợi trả lời rồi làm tiếp
+about: Agent gửi thư hỏi khách rồi đứng đợi, có trả lời mới làm tiếp, không có thì gọi bạn.
+series: Xây AI Agent đầu tiên | 43
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, n8n send and wait, nhắc lịch hẹn tự động
+short: 1-3 | Hỏi xong / nó biết đợi | AI agent biết đợi: hỏi khách rồi mới làm tiếp
+== Người hỏi xong rồi bỏ đi | calm
+@ shop : woman 24 happy c=pink phone ; bot 74 happy walk ; "Ủa, em hỏi rồi đi đâu?" 50 y12 s0.9
+Nhiều máy tự động hỏi khách một câu rồi đi luôn. Khách trả lời, không ai nghe. Hôm nay mình dạy nó đứng đợi.
+@ paper : bot 9 point happy s0.85 ; view "a43b" zoom="25,0,50,50"
+Lá thư này tới tay chị Lan: mình hẹn mười giờ ngày mai, mình có tới được không? Có đúng một cái nút.
+@ paper : bot 9 point happy s0.85 ; view "a43c" zoom="25,0,50,50"
+Chị bấm vào, gõ tự nhiên: bận đột xuất, dời qua bốn giờ chiều được không tiệm?
+== Máy đứng yên | mystery
+@ paper : bot 9 point happy s0.85 ; view "a43a" ring="42.9,44.9,6.3,11.1" zoom="21.05,25.45,50,50"
+Trong lúc đó, quy trình dừng ngay ở nút này. Viền đỏ nghĩa là đang đợi. Đợi năm phút hay hai ngày đều được, máy không tốn sức.
+@ paper : bot 9 point happy s0.85 ; view "a43d" ring="81,35.7,6.3,11.1" zoom="50,16.25,50,50"
+Có câu trả lời, nó chạy tiếp. AI đọc, hiểu là khách muốn đổi giờ, rẽ vào nhánh báo chủ tiệm. Khách gõ kiểu gì cũng được, không cần bấm phím một, phím hai.
+== Dựng | happy
+@ paper : bot 13 point ; steps "Dựng nút biết đợi|Nút Send Email, chọn Send and Wait|Kiểu trả lời: Free Text|Đặt giới hạn đợi: 2 ngày|Sau đó: một nút chia 4 nhánh" 63 c=green
+Dùng nút gửi email, chọn Send and Wait for Response. Kiểu trả lời chọn Free Text, tức là gõ tự do. Đặt giới hạn đợi hai ngày. Sau đó là nút chia nhánh bạn đã quen.
+== Nếu không ai trả lời | tense
+@ paper : bot 13 think ; table "Khách nói,Máy làm|Tới được,Giữ lịch|Đổi giờ,Báo chủ tiệm gọi lại|Hủy,Trả giờ này lại thành trống|Im lặng 2 ngày,Nhắc bạn gọi điện" 63 c=orange
+Nhánh thứ tư hay bị quên: khách im lặng. Đừng để nó đợi mãi. Hai ngày không ai trả lời thì nhắc bạn gọi điện.
+@ paper : bot 13 happy ; card "Nhớ 1 điều|Nút trong thư mở về máy n8n của bạn|n8n chỉ nằm trong máy nhà: khách mở không được|Cần n8n có địa chỉ trên mạng" 62 c=red
+Một điều phải nhớ: cái nút trong thư mở về n8n của bạn. Miu thử bằng hộp thư trong máy nên bấm được. Gửi cho khách thật thì n8n phải có địa chỉ trên mạng.
+@ yellow : bot 24 up happy ; "Bài tập: câu hỏi nào đáng đợi?" 62 y20 s0.73
+Bài tập: viết một câu bạn hay phải hỏi khách, và bốn hướng khách có thể trả lời.
+Bài sau: sửa agent khi khách đang nhắn. Theo dõi Miu nhé.

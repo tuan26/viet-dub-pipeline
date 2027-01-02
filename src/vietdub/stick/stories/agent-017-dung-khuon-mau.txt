@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #17: Bắt agent trả lời đúng khuôn mẫu
+about: Biến tin nhắn lộn xộn thành dòng đủ cột bằng khuôn mẫu có sẵn.
+series: Xây AI Agent đầu tiên | 17
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI đọc đơn hàng, Structured Output Parser
+short: 1-2 | Tin nhắn lộn xộn / thành bảng đủ cột | Bắt AI trả lời đúng khuôn: tin nhắn thành bảng
+== Ba kiểu đặt bánh | calm
+@ paper : bot 13 happy ; "2 bánh kem lấy thứ 7 nha, Lan 0900000001" 62 y28 s0.62 ; "c oi con banh su ko lay 30 cai" 62 y44 s0.62 ; "bông lan 4 cái. Số mình 09.. tên Tư" 62 y60 s0.62
+Ba khách nhắn ba kiểu. Người có dấu, người không dấu, người quên ghi ngày. Bạn phải ngồi chép vào bảng từng chữ. Để agent làm.
+@ paper : bot 9 point happy s0.85 ; view "a17b" zoom="68,10,31,31"
+Nó trả ra ba dòng, cột nào ra cột đó: tên, điện thoại, món, số lượng. Chỗ nào khách không nói, nó ghi chữ thiếu.
+== Cái khuôn | happy
+@ paper : bot 9 point happy s0.85 ; view "a17a" ring="67.6,63.4,7.1,12.5" zoom="46.15,44.65,50,50"
+Bí quyết là cái ô tròn bên phải, tên Structured Output Parser. Gọi nó là cái khuôn bánh.
+@ paper : bot 9 point happy s0.85 ; view "a17c" zoom="30,18,42,42"
+Trong khuôn, bạn đưa đúng một bản mẫu: tên, điện thoại, món, số lượng, ngày lấy. Agent phải đổ bột cho vừa khuôn này, không được thêm ô, không được bớt ô.
+@ paper : bot 13 point ; card "Bật ở đâu?|Trong nút AI Agent|Gạt Require Specific Output Format|Ô khuôn hiện ra ở dưới" 63
+Vào nút AI Agent, gạt Require Specific Output Format. Bên dưới mọc ra thêm một sợi dây để gắn khuôn.
+== Coi chừng | tense
+@ paper : bot 13 think ; table "Nó làm vậy,Sửa|Ô món ghi luôn 2 bánh kem,Dặn: món không kèm số|Thiếu thì bịa cho đủ,Dặn: không có thì ghi thiếu|Thứ 7 là ngày mấy?,Để người xem lại" 63 c=orange
+Nhìn kỹ dòng đầu: ô món nó ghi luôn hai bánh kem, thừa số hai. Khuôn giữ được hình dáng, không giữ được nội dung. Nên phải dặn thêm: món không kèm số, không có thì ghi thiếu, đừng đoán.
+@ paper : bot 13 happy ; card "Được khuôn rồi thì|Ghi thẳng vào bảng|Lọc dòng có chữ thiếu|Tự hỏi lại khách đúng ô đó" 63 c=green
+Đã vào khuôn thì mọi việc sau đều dễ. Ghi thẳng vào bảng. Lọc dòng nào có chữ thiếu rồi hỏi lại khách đúng ô đó.
+@ yellow : bot 24 up happy ; "Bài tập: chép 3 tin nhắn thật" 62 y20 s0.76
+Bài tập: chép ba tin nhắn đặt hàng thật, xóa tên và số, cho nó đổ khuôn.
+Bài sau: agent đi tìm thông tin trên mạng. Theo dõi Miu nhé.

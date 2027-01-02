@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #46: Agent hỏng lúc nửa đêm: kế hoạch dự phòng
+about: Não chính sập thì não phụ vào thay, cả hai sập thì vẫn có câu trả lời cho khách.
+series: Xây AI Agent đầu tiên | 46
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent bị lỗi, fallback model n8n
+short: 1-2 | AI sập mạng / khách vẫn có lời đáp | Khi bộ não AI bị sập: 3 lớp dự phòng
+== Cúp điện giữa giờ cơm | tense
+@ shop night : bot 24 shock ; woman 74 happy c=pink phone ; "Ủa, sao im re vậy?" 50 y12 s0.95
+Hãng AI nào cũng có ngày bị nghẽn. Lúc đó agent im re, khách nhắn không ai trả lời. Khách đâu có biết là hãng bị nghẽn, khách chỉ biết tiệm bạn lơ họ.
+@ paper : bot 9 point happy s0.85 ; view "a46b" ring="41.2,64.7,7.1,12.5" zoom="19.75,45.95,50,50"
+Miu cố tình rút dây bộ não chính. Khách hỏi bánh su bao nhiêu. Não phụ nhảy vào, trả lời tám nghìn đồng, chưa tới năm giây. Khách không hay biết gì hết.
+== Lớp một: não phụ | happy
+@ paper : bot 9 point happy s0.85 ; view "a46a" zoom="30,40,46,46" ring="32.6,40.8,20.1,59.2"
+Nhật ký ghi rõ: gọi não chính, không được, gọi não phụ. Muốn có lớp này, vào nút AI Agent, gạt Enable Fallback Model, rồi gắn bộ não thứ hai.
+@ paper : bot 13 point ; card "Chọn não phụ|Khác hãng với não chính|Hoặc não nằm trong máy|Nhỏ cũng được, miễn là sống" 63 c=green
+Não phụ nên khác hãng với não chính, không thì sập cùng lúc. Hoặc dùng não nằm trong máy. Nhỏ cũng được, miễn là còn sống.
+== Lớp hai: câu soạn sẵn | calm
+@ paper : bot 9 point happy s0.85 ; view "a46b" ring="75.4,52.2,8.6,15" zoom="50,34.7,50,50"
+Còn nếu cả hai cùng sập? Từ nút agent kéo thêm một nhánh lỗi, gắn câu soạn sẵn: hệ thống đang bận, mình để lại số, chị chủ gọi lại.
+== Lớp ba: người biết | tense
+@ paper : bot 14 pointup ; steps "Đủ ba lớp|Não phụ vào thay|Câu soạn sẵn cho khách|Thư báo cho bạn: đang sập" 63 c=orange
+Lớp thứ ba: gửi thư báo cho bạn. Chạy bằng não phụ cả tuần mà không ai hay thì cũng dở.
+@ paper : bot 13 think ; card "Thử trước khi cần|Rút dây thật, xem nó làm gì|Mỗi tháng thử 1 lần|Như tập báo cháy" 63 c=red
+Dự phòng mà chưa thử thì coi như chưa có. Mỗi tháng rút dây thử một lần, giống như tập báo cháy.
+@ yellow : bot 24 up happy ; "Bài tập: câu soạn sẵn lúc sập" 62 y20 s0.76
+Bài tập: viết câu khách sẽ nhận được khi mọi thứ cùng sập. Nhớ có số điện thoại.
+Bài sau: năm agent nhỏ hơn một agent to. Theo dõi Miu nhé.

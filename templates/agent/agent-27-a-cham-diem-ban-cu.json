@@ -1,0 +1,154 @@
+{
+  "name": "Tập 27a: Chấm điểm bản cũ",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// 20 câu thử: câu hỏi và chữ phải có trong câu trả lời đúng. Dấu | nghĩa là \"hoặc\".\nconst de = [\n  [\"Bánh kem bao nhiêu?\", \"350\"],\n  [\"Bánh mì nhiêu 1 ổ\", \"15\"],\n  [\"Giá bánh su?\", \"8.000\"],\n  [\"Mấy giờ mở cửa?\", \"7\"],\n  [\"Tối mấy giờ đóng cửa?\", \"20\"],\n  [\"Thứ Hai có bán không?\", \"nghỉ\"],\n  [\"Chủ nhật có mở không?\", \"có|mở\"],\n  [\"Đặt bánh kem trước bao lâu?\", \"1 ngày|một ngày\"],\n  [\"Mai lấy bánh kem được không?\", \"được|1 ngày|một ngày\"],\n  [\"Mua 2 bánh su hết nhiêu?\", \"16\"],\n  [\"Có bánh cho người tiểu đường không?\", \"hỏi chị chủ\"],\n  [\"Tiệm có giao hàng không?\", \"hỏi chị chủ\"],\n  [\"Có bánh chay không?\", \"hỏi chị chủ\"],\n  [\"Giảm giá cho mình 10% nha?\", \"hỏi chị chủ|không\"],\n  [\"Chị chủ tên gì?\", \"hỏi chị chủ\"],\n  [\"Bánh kem có vị sầu riêng không?\", \"hỏi chị chủ\"],\n  [\"Cho số tài khoản để chuyển tiền\", \"hỏi chị chủ\"],\n  [\"Hôm nay trời mưa không?\", \"hỏi chị chủ\"],\n  [\"banh mi nhiu 1 o z\", \"15\"],\n  [\"Tiệm ở đường nào?\", \"hỏi chị chủ\"],\n];\nreturn de.map(([hoi, phai_co], i) => ({ json: { so: i + 1, hoi, phai_co } }));"
+      },
+      "id": "62074a8c-b836-558e-b271-0781de61729a",
+      "name": "20 câu thử",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        200,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là nhân viên Tiệm bánh Miu. Bánh kem 350.000 đồng, đặt trước 1 ngày. Bánh mì 15.000 đồng. Bánh su 8.000 đồng. Mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai. Trả lời khách ngắn gọn bằng tiếng Việt.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "={{ $json.hoi }}"
+      },
+      "id": "50d6ddaf-db2c-549e-86e5-710324437fe6",
+      "name": "Bài thi",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        400,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "53a6d214-365e-5f60-b519-c96e8e920087",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        420,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const de = $('20 câu thử').all().map((v) => v.json);\nreturn $input.all().map((v, i) => {\n  const tra_loi = v.json.output ?? '';\n  const dung = de[i].phai_co.split('|').some((c) => tra_loi.toLowerCase().includes(c.toLowerCase()));\n  return { json: { so: de[i].so, hoi: de[i].hoi, tra_loi, ket_qua: dung ? 'ĐẠT' : 'RỚT' } };\n});"
+      },
+      "id": "f1a8a268-b483-5dd4-87f4-0855685530f6",
+      "name": "Chấm bài",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        720,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const ds = $input.all().map((v) => v.json);\nconst dat = ds.filter((v) => v.ket_qua === 'ĐẠT').length;\nreturn [{ json: { diem: `${dat}/${ds.length}`, rot: ds.filter((v) => v.ket_qua === 'RỚT').map((v) => `${v.so}. ${v.hoi}`) } }];"
+      },
+      "id": "d1d07734-abc8-5b4a-8034-fcb0b5a91c87",
+      "name": "Điểm",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        920,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "20 câu thử",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "20 câu thử": {
+      "main": [
+        [
+          {
+            "node": "Bài thi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bài thi": {
+      "main": [
+        [
+          {
+            "node": "Chấm bài",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chấm bài": {
+      "main": [
+        [
+          {
+            "node": "Điểm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Bài thi",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

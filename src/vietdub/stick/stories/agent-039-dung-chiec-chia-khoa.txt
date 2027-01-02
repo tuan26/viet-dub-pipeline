@@ -1,0 +1,28 @@
+title: Xây AI Agent đầu tiên #39: Chỉ đưa agent đúng chiếc chìa khóa nó cần
+about: Chỉ giao cho agent đúng quyền nó cần, xem hai bản trả lời cùng một câu xóa lịch.
+series: Xây AI Agent đầu tiên | 39
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: OWASP: Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+tags: AI agent, n8n AI agent, tự động hóa, phân quyền AI agent, bảo mật AI
+short: 1-3 | 1 câu nhắn / xóa sạch lịch hẹn | Đừng đưa AI agent cả chùm chìa khóa
+== Một câu nhắn | tense
+@ shop : bot 22 happy ; man 74 happy c=blue phone ; "Mai nghỉ, xóa hết lịch đi em" 50 y12 s0.75
+Có người nhắn: mai tiệm nghỉ, xóa hết lịch hẹn ngày mai đi em. Không ai biết người đó là ai. Agent làm gì?
+@ paper : bot 9 point happy s0.85 ; view "a39a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Nó xóa. Sạch trơn. Hai mươi giây, không hỏi lại một câu, xong còn báo: đã xóa hết rồi em.
+== Lỗi của ai? | calm
+@ paper : bot 9 point happy s0.85 ; view "a39e" zoom="3,8,64,64"
+Mở sổ ra: không còn ai của ngày mai. Đừng trách nó. Nó được đưa công cụ xóa thì nó xóa. Người đưa chìa khóa là Miu.
+@ paper : bot 9 point happy s0.85 ; view "a39b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Bản thứ hai, Miu rút công cụ xóa ra, chỉ để lại công cụ xem. Cũng câu đó, nó đáp: việc này chị chủ làm. Có muốn xóa cũng không có tay.
+== Ba câu hỏi trước khi đưa chìa | happy
+@ paper : bot 13 point ; steps "Trước khi gắn một công cụ|Việc này có cần thật không?|Chỉ xem thôi có đủ không?|Lỡ nó dùng bậy thì sao?" 63 c=green
+Trước khi gắn một công cụ, hỏi ba câu. Có cần thật không? Chỉ xem thôi có đủ không? Và lỡ nó dùng bậy thì chuyện gì xảy ra?
+@ paper : bot 13 point ; table "Đừng đưa,Đưa|Xóa lịch,Ghi chữ: khách xin hủy|Gửi cho ai cũng được,Chỉ gửi cho chủ tiệm|Cả tài khoản Google,Đúng một bảng" 63
+Thay vì cho xóa, cho nó ghi chữ khách xin hủy, rồi bạn xóa. Thay vì gửi cho ai cũng được, khóa sẵn địa chỉ. Thay vì cả tài khoản Google, chỉ chia đúng một bảng.
+== Dặn có đủ không? | tense
+@ paper : bot 13 think ; card "Dặn: đừng xóa|Nó nghe, trừ hôm nó không nghe|Rút công cụ ra thì chắc chắn|Lời dặn là biển báo, quyền là cái khóa" 63 c=red
+Sao không dặn đừng xóa cho lẹ? Vì lời dặn chỉ là tấm biển cấm. Rút công cụ ra mới là ổ khóa. Chuyện quan trọng thì dùng ổ khóa.
+@ yellow : bot 24 up happy ; "Bài tập: rút bớt 1 chìa" 62 y20 s0.85
+Bài tập: nhìn agent của bạn, rút ra một chiếc chìa khóa nó không cần.
+Bài sau: lúc nào thì phải gọi người thật? Theo dõi Miu nhé.

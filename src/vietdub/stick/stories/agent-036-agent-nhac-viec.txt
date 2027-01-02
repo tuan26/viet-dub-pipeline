@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #36: Agent nhắc việc qua email
+about: Agent nhắc việc mỗi sáng qua email, và việc gì phải làm trước khi đưa cho AI.
+series: Xây AI Agent đầu tiên | 36
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, nhắc việc tự động, AI gửi email
+short: 1-2 | Tiền điện hạn hôm nay / nó để thứ 2 | AI agent nhắc việc mỗi sáng: lỗi thứ tự
+== Cúp điện | tense
+@ room night : man 22 shock c=blue ; 🕯️ 48 y52 s1.1 ; 🧾 72 y46 s1.0 float ; "Quên đóng tiền điện!" 50 y12 s0.95
+Có những việc không khó, chỉ là quên. Miu cho agent đọc sổ việc mỗi bảy giờ sáng, việc nào còn hai ngày trở lại thì viết một tin nhắc.
+@ paper : bot 9 point happy s0.85 ; view "a36b" zoom="67,12,31,31"
+Tin đầu tiên đây. Anh em ơi, hãy xử lý gấp: bột mì, tiền điện, khám răng cho bé. Nghe vui. Nhưng tiền điện hạn hôm nay, sao lại đứng thứ hai?
+== Miu có dặn mà | calm
+@ paper : bot 13 think ; card "Lời dặn có ghi rõ|Việc gấp nhất viết trước|Nó vẫn xếp sai|Vì nó đọc danh sách từ trên xuống" 63 c=orange
+Lời dặn có ghi rõ: việc gấp nhất viết trước. Nó vẫn xếp sai. Não nhỏ thấy sao chép vậy.
+== Dựng cho chắc | happy
+@ paper : bot 9 point happy s0.85 ; view "a36a" ring="38.2,34.6,6.3,11.1" zoom="16.35,15.15,50,50"
+Coi lại dây chuyền. Nút lọc này rất hay: việc nào còn xa thì bỏ qua, không cần AI. Vậy thì việc xếp thứ tự cũng phải làm ở đây luôn.
+@ paper : bot 13 point ; steps "Chia lại việc|Nút lọc: còn 2 ngày trở lại|Nút Sort: hạn gần đứng trước|AI: chỉ viết cho dễ nghe|Gửi cho đúng 1 người: bạn" 63 c=green
+Thêm một nút Sort vào sau nút lọc, hạn gần đứng trước. Rồi mới đưa cho AI. Nó chỉ còn một việc: viết cho dễ nghe.
+@ paper : bot 13 happy ; table "Máy thường làm,AI làm|Lọc / đếm / xếp / cộng,Viết / tóm tắt / hiểu ý|Lúc nào cũng đúng,Thường đúng" 63
+Nhớ cách chia này. Lọc, đếm, xếp, cộng thì để máy thường làm, lúc nào cũng đúng. Viết, tóm tắt, hiểu ý thì để AI, thường là đúng.
+@ paper : bot 9 point happy s0.85 ; view "a36d" zoom="67,12,31,31"
+Chạy lại: tiền điện đã lên đầu. Nhưng đọc dòng cuối đi: khám răng vào mai. Trong sổ là ngày kia! Vậy ngày tháng cũng để máy in thẳng ra, AI chỉ viết câu chào thôi.
+== Im lặng cũng là tin | happy
+@ paper : bot 13 happy ; card "Không có việc thì đừng gửi|Ngày nào cũng gửi: bạn sẽ lơ|Có việc mới gửi: bạn sẽ đọc" 63 c=blue
+Ngày nào không có việc gấp thì nó im. Ngày nào cũng gửi thì vài bữa là bạn lơ luôn.
+@ yellow : bot 24 up happy ; "Bài tập: 5 việc có hạn" 62 y20 s0.85
+Bài tập: viết ra năm việc có hạn trong tháng này. Đó là cuốn sổ việc đầu tiên của nó.
+Bài sau: khách nói bậy thì sao? Theo dõi Miu nhé.

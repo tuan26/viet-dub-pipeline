@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #07: Cho agent cái máy tính: công cụ đầu tiên
+about: Gắn công cụ đầu tiên cho agent: cái máy tính, so trước và sau bằng số thật.
+series: Xây AI Agent đầu tiên | 7
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, công cụ cho AI agent, Calculator n8n
+short: 1-2 | Tính nhẩm: lệch / gần 900 nghìn | Cho AI agent cái máy tính: hết cộng sai
+== Lệch gần chín trăm nghìn | tense
+@ paper : bot 9 point happy s0.85 ; view "a07a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Mười bảy bánh kem giá ba trăm bốn mươi tám nghìn rưỡi, cộng hai mươi ba bánh mì giá mười lăm nghìn bảy trăm rưỡi. Agent đáp gọn lỏn: năm triệu bốn trăm mười hai nghìn rưỡi. Nhanh, tự tin, và sai.
+@ paper : bot 9 point happy s0.85 ; view "a07b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Gắn cho nó cái máy tính, hỏi lại y câu đó: sáu triệu hai trăm tám mươi sáu nghìn bảy trăm rưỡi. Lần này đúng. Chênh gần chín trăm nghìn đồng.
+== Vì sao? | calm
+@ paper : bot 13 think ; card "Nó không dốt toán|Nó đoán chữ số tiếp theo|Đoán thì có lúc trúng|Tiền thì không được đoán" 63 c=blue
+Nó không dốt. Chỉ là nó đoán con số nghe cho giống. Mà tiền của tiệm thì không được đoán.
+== Gắn tay | happy
+@ paper : bot 9 point happy s0.85 ; view "a07c" ring="68.3,63.4,7.1,12.5" zoom="46.85,44.65,50,50"
+Bấm dấu cộng dưới chữ Tool, tìm Calculator, chọn. Xong. Đó là công cụ dễ nhất trong n8n, không cần cài đặt gì.
+@ paper : bot 9 point happy s0.85 ; view "a07b" zoom="30,40,40,40" ring="32.6,40.8,20.1,59.2"
+Nhìn nhật ký: não nghĩ, bấm máy tính, não đọc kết quả rồi trả lời. Thấy dòng may tính ở đây là yên tâm nó có bấm thật.
+== Một dòng dặn đi kèm | happy
+@ paper : bot 14 pointup ; card "Dặn thêm một dòng|Có phép tính là phải dùng máy tính|Không được tính nhẩm" 63 c=green
+Nhớ dặn thêm: có phép tính là phải dùng máy tính, không được tính nhẩm. Đưa công cụ mà không dặn thì có lúc nó lười, tự nhẩm luôn.
+@ paper : bot 13 point ; card "Tự kiểm lại|17 × 348.500 = 5.924.500|23 × 15.750 = 362.250|Cộng: 6.286.750" 63
+Và bạn tự bấm lại một lần cho chắc. Năm triệu chín trăm hai mươi bốn nghìn rưỡi, cộng ba trăm sáu mươi hai nghìn hai trăm rưỡi. Khớp.
+@ yellow : bot 24 up happy ; "Bài tập: cho nó tính 1 đơn thật" 62 y20 s0.71
+Bài tập: lấy một đơn hàng thật, cho nó tính khi chưa có và khi đã có máy tính. So hai kết quả.
+Bài sau: cho agent mở sổ lịch hẹn. Theo dõi Miu nhé.

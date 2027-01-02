@@ -1,0 +1,28 @@
+title: Xây AI Agent đầu tiên #25: Quy trình con làm công cụ cho agent
+about: Biến một quy trình có sẵn thành công cụ cho agent, và lỗi quên bấm Publish.
+series: Xây AI Agent đầu tiên | 25
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, Call n8n Workflow Tool, công cụ cho AI agent
+short: 1-2 | Quy trình cũ / thành tay cho agent | Biến quy trình cũ thành công cụ cho AI agent
+== Hệ thống đang gặp sự cố | tense
+@ paper : bot 9 point happy s0.85 ; view "a25d" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi phí giao tới Bình Thạnh. Agent đáp: hệ thống đang gặp sự cố. Nghe ghê không? Mà thật ra chỉ vì Miu quên bấm đúng một cái nút.
+@ paper : bot 9 point happy s0.85 ; view "a25a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Bấm nút đó rồi, hỏi lại: mười lăm nghìn đồng. Nút gì, lát nữa Miu chỉ.
+== Công thức của bạn | happy
+@ paper : bot 13 think ; card "Phí giao tính sao?|Quận gần: 15.000|Quận khác: 30.000|Đơn từ 500.000: miễn phí" 63 c=blue
+Cách tính phí giao của mỗi tiệm một kiểu. Viết hết vào lời dặn thì dài, mà não nhỏ tính hay lộn. Nên làm riêng một quy trình nhỏ, lúc nào cũng tính đúng.
+@ paper : bot 9 point happy s0.85 ; view "a25c" ring="58.3,44.7,8.6,15" zoom="37.6,27.2,50,50"
+Quy trình con chỉ có hai nút. Một nút để người khác gọi vào, một nút tính phí. Đưa vào quận nào, đơn bao nhiêu, nó trả ra số tiền.
+@ paper : bot 9 point happy s0.85 ; view "a25b" ring="68.3,63.4,7.1,12.5" zoom="46.85,44.65,50,50"
+Rồi qua agent, bấm dấu cộng ở Tool, chọn Call n8n Workflow Tool, trỏ tới quy trình con đó. Vậy là agent có thêm một cánh tay do chính bạn làm.
+== Cái nút bị quên | tense
+@ paper : bot 9 point happy s0.85 ; view "a25d" zoom="52,42,48,48"
+Mở nhật ký lần hỏng ra: workflow is not active. Nghĩa là quy trình con chưa bật. n8n bản mới bắt phải bấm Publish cho quy trình con thì nơi khác mới gọi được.
+@ paper : bot 14 pointup ; steps "Nhớ 3 bước|Chạy thử quy trình con một mình|Bấm Publish cho nó|Mô tả rõ: dùng khi khách hỏi phí giao" 63 c=green
+Nên nhớ ba bước. Chạy thử quy trình con một mình. Bấm Publish. Và mô tả rõ khi nào thì dùng.
+@ paper : bot 13 happy ; card "Vì sao nên tách ra?|Sửa phí giao: sửa một chỗ|Agent nào cũng gọi chung được|Hỏng chỗ nào biết chỗ đó" 63
+Tách ra thì lợi lắm. Đổi phí giao chỉ sửa một chỗ. Agent nào cũng gọi chung được. Hỏng chỗ nào biết chỗ đó.
+@ yellow : bot 24 up happy ; "Bài tập: 1 công thức của tiệm bạn" 62 y20 s0.67
+Bài tập: tiệm bạn có công thức nào tính hoài không? Phí giao, tiền cọc, tiền công. Đó là quy trình con đầu tiên.
+Bài sau: MCP, cái ổ cắm chung. Theo dõi Miu nhé.

@@ -1,0 +1,25 @@
+title: Xây AI Agent đầu tiên #16: Agent biết nói "tôi không biết"
+about: Dạy agent nói "em không biết" thay vì bịa, so hai lời dặn trên cùng một câu.
+series: Xây AI Agent đầu tiên | 16
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI bịa thông tin, AI agent trả lời sai
+short: 1-2 | Nó bịa ra món / cho người bệnh | Dạy AI agent nói "em không biết"
+== Câu trả lời nguy hiểm | tense
+@ paper : bot 9 point happy s0.85 ; view "a16a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi: tiệm có bánh cho người tiểu đường không? Agent đáp: có ạ, tiệm có bánh ít đường và bánh không đường dành riêng cho người tiểu đường. Nghe chu đáo quá. Nhưng tiệm không hề bán món đó. Nó bịa. Mà người hỏi là người bệnh.
+@ paper : bot 9 point happy s0.85 ; view "a16b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Cũng bộ não đó, đổi lời dặn: dạ cái này em chưa biết, để em hỏi chị chủ rồi nhắn lại mình nhé.
+== Khác nhau mấy dòng? | happy
+@ paper : bot 13 point ; card "Hai dòng thêm vào|Chỉ dùng thông tin dưới đây|Không có ở dưới thì nói:|để em hỏi chị chủ" 63
+Lời dặn cũ chỉ nói: bạn là nhân viên, trả lời khách. Nhân viên mà, ai hỏi cũng ráng trả lời cho vừa lòng. Lời dặn mới thêm hai ý: chỉ dùng thông tin dưới đây, và không có thì nói đúng câu này.
+== Ba mảnh ghép | happy
+@ paper : bot 14 pointup ; steps "Chống bịa|Đưa danh sách điều nó biết|Khóa lại: chỉ dùng điều đó|Cho sẵn câu để nói khi không biết" 63 c=green
+Ba mảnh ghép. Đưa danh sách điều nó biết. Khóa lại: chỉ dùng chừng đó. Và cho sẵn một câu để nói khi bí. Thiếu mảnh thứ ba thì nó bí quá lại bịa.
+@ shop : bot 22 happy ; granny 72 happy phone ; "Nó nói không biết, bà tin hơn" 50 y12 s0.8
+Lạ một điều: khách lại tin nó hơn. Người chịu nói không biết thì lúc nói biết mới đáng tin.
+== Vẫn chưa đủ | calm
+@ paper : bot 13 think ; card "Bớt bịa, không phải hết bịa|Thử 10 câu nằm ngoài danh sách|Chuyện sức khỏe: luôn gọi người thật|Ghi lại câu nó không biết" 63 c=orange
+Cách này bớt bịa nhiều, chứ không hết hẳn. Nhớ thử mười câu nằm ngoài danh sách. Chuyện sức khỏe thì luôn gọi người thật. Và ghi lại mấy câu nó không biết: đó chính là những điều khách đang cần.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi món tiệm không bán" 62 y20 s0.71
+Bài tập: hỏi agent của bạn ba món tiệm không hề có. Đếm xem nó bịa mấy lần.
+Bài sau: bắt nó trả lời đúng khuôn. Theo dõi Miu nhé.

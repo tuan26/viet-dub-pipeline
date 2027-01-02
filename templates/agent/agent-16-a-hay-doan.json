@@ -1,0 +1,83 @@
+{
+  "name": "Tập 16a: Agent hay đoán",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-19"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là nhân viên Tiệm bánh Miu. Trả lời khách ngắn gọn bằng tiếng Việt.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

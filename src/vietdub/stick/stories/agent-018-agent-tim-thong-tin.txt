@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #18: Agent tìm thông tin trên mạng
+about: Agent tìm bài, mở ra đọc rồi mới trả lời, kèm nguồn để bạn dò lại.
+series: Xây AI Agent đầu tiên | 18
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI tìm kiếm trên mạng, HTTP Request tool
+short: 1-2 | Nó phải mở bài / đọc rồi mới nói | AI agent tìm thông tin có dẫn nguồn
+== Hỏi phường nghỉ Tết | calm
+@ paper : bot 9 point happy s0.85 ; view "a18a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Hỏi: phường Hoa Mai nghỉ Tết từ ngày nào tới ngày nào? Agent đáp: từ bốn tháng hai đến hết mười tháng hai, và ghi luôn nguồn là bài nào.
+@ paper : bot 9 point happy s0.85 ; view "a18a" zoom="30,40,40,40" ring="32.6,40.8,20.1,59.2"
+Xem nhật ký mới thấy hay: nó tìm tin, nghĩ, mở đúng bài đó ra đọc, nghĩ lần nữa rồi mới trả lời.
+@ paper : bot 9 point happy s0.85 ; view "a18c"
+Bấm vào nguồn, đối chiếu. Khớp. Nói thật với bạn: mấy trang này Miu tự dựng trong máy để thử cho an toàn, phường Hoa Mai không có thật.
+== Hai bàn tay | happy
+@ paper : bot 9 point happy s0.85 ; view "a18b" ring="76.2,63.4,7.1,12.5" zoom="50,44.65,50,50"
+Agent cần hai công cụ. Một cái để tìm, trả về danh sách bài. Một cái để mở bài ra đọc. Cả hai đều là nút HTTP Request, loại gắn được làm công cụ.
+@ paper : bot 13 think ; card "Có tìm mà không đọc thì sao?|Nó chỉ thấy cái tựa|Rồi đoán phần còn lại|Dẫn nguồn mà chưa từng mở" 63 c=red
+Nếu chỉ cho nó tìm mà không cho đọc, nó sẽ nhìn cái tựa rồi đoán. Nguồn thì có ghi, mà nó chưa từng mở. Loại này khó phát hiện nhất.
+== Lời dặn | happy
+@ paper : bot 13 point ; steps "Dặn 4 điều|Luôn tìm trước, đọc sau|Chỉ trả lời bằng điều có trong bài|Cuối câu ghi nguồn|Không thấy thì nói không thấy" 63 c=green
+Dặn bốn điều. Tìm trước, đọc sau. Chỉ trả lời bằng điều có trong bài. Cuối câu ghi nguồn. Không thấy thì nói không thấy.
+@ paper : bot 13 happy ; card "Dùng với mạng thật|Cần một dịch vụ tìm kiếm có khóa API|n8n có sẵn nhiều nút như vậy|Phần đọc trang giữ nguyên" 63
+Muốn tìm trên mạng thật, bạn đăng ký một dịch vụ tìm kiếm, n8n có sẵn nhiều nút, rồi thay vào chỗ công cụ tìm. Phần còn lại giữ nguyên.
+@ yellow : bot 24 up happy ; "Bài tập: bấm vào nguồn" 62 y20 s0.9
+Bài tập: hỏi AI bạn đang dùng một câu có ngày tháng, rồi bấm vào nguồn, tìm đúng câu đó.
+Bài sau: cho agent chia hộp thư. Theo dõi Miu nhé.

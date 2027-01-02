@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #03: Ba phần của một agent: não, tay, sổ
+about: Ba phần của một agent: não để nghĩ, tay để làm, sổ để nhớ.
+series: Xây AI Agent đầu tiên | 3
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent là gì, công cụ của agent
+short: 1-3 | Agent chỉ có / 3 bộ phận | AI agent gồm những gì? Não, tay, sổ
+== Người giúp việc ngày đầu | happy
+@ shop : bot 24 happy ; 🧠 46 y44 s0.9 ; 🖐️ 60 y44 s0.9 ; 📒 74 y44 s0.9 ; "Ngày đầu đi làm" 50 y12 s1.0
+Một người giúp việc giỏi cần ba thứ. Cái đầu để nghĩ. Đôi tay để làm. Và cuốn sổ nhỏ để nhớ. Agent y như vậy, không hơn không kém.
+@ paper : bot 9 point happy s0.85 ; view "a11b"
+Đây là một agent thật trong n8n. Nhìn phía dưới nó có ba sợi dây rủ xuống.
+@ paper : bot 13 point ; table "Trong n8n ghi,Là gì|Chat Model,Não: suy nghĩ / hiểu chữ|Tool,Tay: mở sổ / gửi thư / tính tiền|Memory,Sổ: nhớ câu vừa nói" 63
+Chat Model là não. Tool là tay, nghĩa là công cụ. Memory là sổ nhớ. Ba chữ tiếng Anh này gặp hoài, nhớ não, tay, sổ là đủ.
+== Thiếu một cái thì sao? | calm
+@ paper : bot 13 think ; table "Thiếu,Thành ra|Não,Không chạy được|Tay,Chỉ biết nói / hay đoán|Sổ,Câu sau quên câu trước" 63 c=orange
+Thiếu não thì không chạy. Thiếu tay thì nó chỉ nói, mà nói thì hay đoán. Thiếu sổ thì vừa khai tên xong, câu sau nó hỏi lại tên.
+== Còn một thứ nữa | tense
+@ paper : bot 14 pointup ; card "Cái phanh|Được làm tối đa mấy bước?|Việc nào phải hỏi người?|Không biết thì nói sao?" 63 c=red
+Có một thứ không vẽ trên hình, mà thiếu là nguy: cái phanh. Được làm mấy bước? Việc nào phải hỏi người? Không biết thì nói sao? Loạt bài này dành nhiều tập cho cái phanh hơn cho cái não.
+== Bản mô tả công việc | happy
+@ paper : bot 13 happy ; card "Và lời dặn|Bạn là ai, làm việc gì|Được làm gì, cấm làm gì|Gọi là System Message" 63 c=green
+Và lời dặn ngày đầu đi làm, n8n gọi là System Message. Người giỏi mà không ai dặn gì thì cũng làm theo ý mình.
+@ yellow : bot 24 up happy ; "Bài tập: vẽ não, tay, sổ, phanh" 62 y20 s0.71
+Bài tập: lấy tờ giấy, vẽ bốn ô: não, tay, sổ, phanh. Việc của bạn cần đôi tay nào? Viết vào ô tay.
+Bài sau: dựng agent đầu tiên, mười phút. Theo dõi Miu nhé.

@@ -1,0 +1,32 @@
+title: Xây AI Agent đầu tiên #49: Bảng kiểm trước khi cho agent chạy thật
+about: Bảng kiểm mười hai điểm trước khi cho agent tiếp khách thật.
+series: Xây AI Agent đầu tiên | 49
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: OWASP: Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+tags: AI agent, n8n AI agent, tự động hóa, checklist AI agent, kiểm tra AI agent
+short: 1-3 | 12 điểm trước / khi cho nó ra quầy | 12 điểm phải kiểm trước khi cho AI agent chạy thật
+== Phi công cũng đọc giấy | calm
+@ city : ✈️ 50 y40 s1.6 ; "Bay 20 năm vẫn đọc giấy" 50 y14 s0.9
+Phi công bay hai mươi năm, trước khi cất cánh vẫn cầm tờ giấy đọc từng dòng. Không phải vì họ dở. Mà vì họ biết mình sẽ quên.
+Đây là tờ giấy cho agent của bạn. Mười hai điểm, bốn nhóm.
+== Nhóm một: lời dặn | happy
+@ paper : bot 13 point ; steps "Lời dặn|Có câu để nói khi không biết|Có điều cấm, kèm lối làm thay|Có ngày hôm nay, ngày mai" 63 c=blue
+Nhóm một, lời dặn. Có câu để nói khi không biết chưa? Đã cấm thì có chỉ lối làm thay chưa? Nó có biết hôm nay ngày mấy không?
+== Nhóm hai: đôi tay | tense
+@ paper : bot 13 point ; steps "Đôi tay|Chỉ cầm đúng chìa khóa cần|Việc không rút lại được: có nút duyệt|Ghi trùng thì sổ tự chặn" 63 c=orange
+Nhóm hai, đôi tay. Nó chỉ cầm đúng chìa khóa nó cần. Việc không rút lại được thì có nút duyệt. Và lỡ nó ghi hai lần thì cái sổ phải tự chặn.
+== Nhóm ba: cái phanh | tense
+@ paper : bot 13 think ; steps "Cái phanh|Số bước tối đa|Trần tiền mỗi tháng|Có đường gọi người thật" 63 c=red
+Nhóm ba, cái phanh. Số bước tối đa. Trần tiền mỗi tháng ở nơi mua não. Và một con đường để khách gặp người thật.
+== Nhóm bốn: bằng chứng | happy
+@ paper : bot 13 happy ; steps "Bằng chứng|Đã chấm 20 câu, từ 18 trở lên|Đã mở sổ ra xem bằng mắt|Có người khác thử phá nó" 63 c=green
+Nhóm bốn, bằng chứng. Đã chấm hai mươi câu, đậu từ mười tám trở lên. Đã mở sổ ra xem bằng mắt. Và đã nhờ một người khác thử phá nó.
+== Ai phá giỏi nhất? | happy
+@ shop : girl 24 happy c=orange phone ; bot 74 shock ; "Cho tớ mua 1 triệu cái bánh" 50 y12 s0.85
+Nhờ trẻ con phá là vui nhất. Chúng hỏi những câu bạn không bao giờ nghĩ ra.
+== Thiếu một điểm thì sao? | calm
+@ paper : bot 13 point ; table "Đủ,Làm gì|12 trên 12,Cho tiếp khách / tuần đầu đọc hết|9 tới 11,Chỉ cho người nhà dùng|Dưới 9,Chưa / quay lại sửa" 63
+Đủ mười hai thì cho tiếp khách, tuần đầu vẫn đọc hết mọi câu. Chín tới mười một thì cho người nhà dùng trước. Dưới chín thì chưa.
+@ yellow : bot 24 up happy ; "Bài tập: chấm agent của mình" 62 y20 s0.79
+Bài tập: chụp bảng này, chấm agent của bạn, điểm nào rớt thì quay lại đúng bài đó.
+Bài cuối cùng: bài thi cuối khóa. Theo dõi Miu nhé.

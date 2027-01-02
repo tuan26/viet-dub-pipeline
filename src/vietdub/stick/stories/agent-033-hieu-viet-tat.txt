@@ -1,0 +1,28 @@
+title: Xây AI Agent đầu tiên #33: Agent hiểu tin nhắn viết tắt, không dấu
+about: Dạy agent hiểu tin nhắn viết tắt, không dấu, bằng một cuốn từ điển nhỏ.
+series: Xây AI Agent đầu tiên | 33
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI hiểu viết tắt, chatbot tiếng Việt không dấu
+short: 1-3 | "ck r nha shop" / nó hiểu gì? | Dạy AI hiểu "ck r nha shop"
+== Tiền gửi rồi đó | mystery
+@ shop : bot 22 think ; woman 72 happy c=pink phone ; "ck r nha shop" 50 y12 s1.1
+Khách nhắn: ck r nha shop. Người bán hàng nào cũng hiểu: chuyển khoản rồi nha. Agent hiểu sao?
+@ paper : bot 9 point happy s0.85 ; view "a33a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Nó hiểu là: hỏi về tình trạng của bánh. Rồi hỏi lại: bạn cần em tư vấn món nào không? Trời, tiền người ta gửi rồi đó!
+@ paper : bot 9 point happy s0.85 ; view "a33b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Miu đưa nó một cuốn từ điển mười mấy chữ. Câu khó nhất, c oi sn be 5t lay bk ntn, nó đọc ra liền: sinh nhật bé năm tuổi, lấy bánh như thế nào.
+== Cuốn từ điển | happy
+@ paper : bot 13 point ; table "Viết tắt,Nghĩa|ck / r,chuyển khoản / rồi|sn / 5t,sinh nhật / 5 tuổi|bk / bn,bánh kem / bao nhiêu|ntn / dc k,như thế nào / được không" 63
+Chẳng có gì cao siêu. Dán vào lời dặn một bảng: chữ tắt bên trái, nghĩa bên phải. Chữ nào tiệm bạn hay gặp thì thêm vào.
+@ paper : bot 13 happy ; steps "Bắt nó đọc to trước|Viết lại câu khách cho đủ dấu|Rồi mới trả lời|Hiểu sai là bạn thấy ngay" 63 c=green
+Thêm một mẹo: bắt nó viết lại câu của khách cho đủ dấu trước, rồi mới trả lời. Nó hiểu sai chỗ nào bạn thấy liền chỗ đó.
+@ paper : bot 9 point happy s0.85 ; view "a33b" zoom="52,42,48,48"
+Như câu này: nó đọc trúng, sinh nhật bé năm tuổi. Mà trả lời thì lạc đề, kêu người ta chuyển khoản. Nhờ có dòng hiểu là, mình biết hỏng ở khúc trả lời chứ không phải khúc đọc.
+== Nó lại thêm mắm | tense
+@ paper : bot 13 think ; card "Nhìn kỹ câu đầu|Khách: ck r nha shop|Nó đọc: đã chuyển 350.000 đồng|Khách có nói số nào đâu?" 63 c=red
+Nhưng coi kỹ nè. Câu ck r nha shop, nó đọc thành: chị đã chuyển ba trăm năm mươi nghìn. Khách đâu có nói số nào. Nó lấy giá bánh kem đắp vô.
+@ paper : bot 14 pointup ; card "Chuyện tiền thì nhớ|Khách nói đã chuyển: chưa chắc đã tới|Chỉ tin sổ ngân hàng|Agent nói: để em kiểm tra nha" 63 c=orange
+Mà có đọc đúng đi nữa, khách nói đã chuyển cũng chưa phải là tiền đã tới. Chỉ tin sổ ngân hàng. Agent chỉ được nói: để em kiểm tra nha.
+@ yellow : bot 24 up happy ; "Bài tập: 10 chữ tắt khách hay dùng" 62 y20 s0.65
+Bài tập: lục tin nhắn, nhặt mười chữ viết tắt khách bạn hay dùng. Viết ở dưới cho Miu học với nha.
+Bài sau: cho agent đọc hình chụp đơn hàng. Theo dõi Miu nhé.

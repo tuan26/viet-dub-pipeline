@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #22: Agent họp nhóm: người viết và người soát
+about: Hai agent nối nhau: một người viết, một người soát, xem nó bắt được lỗi gì.
+series: Xây AI Agent đầu tiên | 22
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, nhiều AI agent, AI soát bài
+short: 2-3 | Một đứa viết / một đứa bắt lỗi | Hai AI agent: người viết và người soát
+== Tự khen mình hay | calm
+@ room clear : bot 20 happy ; bot 72 angry ; 📝 46 y52 s1.0 ; "Câu này ở đâu ra?" 50 y12 s1.0
+Ai viết xong cũng thấy bài mình hay. AI cũng vậy. Nên Miu cho thêm một đứa thứ hai, chuyên đi bắt lỗi.
+== Đứa viết | happy
+@ paper : bot 9 point happy s0.85 ; view "a22c" zoom="67,12,31,31"
+Đứa thứ nhất viết bài bán bánh su: hương vị ngọt ngào truyền thống, đừng đợi đến cuối tuần, vị bánh tươi ngon nhất. Nghe kêu lắm. Mà thứ Bảy chính là cuối tuần!
+@ paper : bot 9 point happy s0.85 ; view "a22d" zoom="67,16,31,31"
+Đứa thứ hai bắt ngay: thiếu giá tám nghìn, thêm chữ không có trong sự thật, và cái câu đừng đợi cuối tuần là vô lý. Rồi nó sửa lại.
+== Dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "a22b" ring="66.9,28.4,20,15" zoom="50,10.9,50,50"
+Hai nút AI Agent nối đuôi nhau, xài chung một bộ não. Khác nhau đúng ở lời dặn.
+@ paper : bot 13 point ; table "Người viết,Người soát|Viết cho hay,Soát cho đúng|Không biết hết sự thật,Cầm tờ sự thật duy nhất|Tối đa 4 câu,Liệt kê lỗi / rồi sửa" 63
+Mấu chốt: người soát phải cầm tờ giấy ghi sự thật. Giá bao nhiêu, khuyến mãi gì, ngày nào. Không có tờ đó thì nó chỉ soát được dấu phẩy.
+== Nó vẫn lọt lưới | tense
+@ paper : bot 13 think ; card "Bản sửa vẫn có chỗ bậy|Hãy gọi ngay để đảm bảo số lượng|Sự thật không nói gì về chuyện hết bánh|Người đọc lại lần cuối vẫn là bạn" 63 c=orange
+Nhưng đọc kỹ bản sửa: hãy gọi ngay để đảm bảo được số lượng. Trong tờ sự thật đâu có câu đó. Hai cái đầu vẫn hơn một, mà chưa hơn được bạn.
+@ paper : bot 13 happy ; table "Đáng dùng khi,Không đáng khi|Bài đăng cho nhiều người đọc,Tin nhắn một câu|Có giá / có ngày,Viết nháp cho mình" 63
+Gấp đôi thời gian, gấp đôi lượng chữ. Nên chỉ dùng cho bài nhiều người đọc, có giá tiền, có ngày giờ.
+@ yellow : bot 24 up happy ; "Bài tập: tờ sự thật 5 dòng" 62 y20 s0.8
+Bài tập: viết tờ sự thật năm dòng cho món bán chạy nhất của bạn. Từ nay bài nào cũng soát theo tờ đó.
+Bài sau: agent trưởng nhóm giao việc. Theo dõi Miu nhé.

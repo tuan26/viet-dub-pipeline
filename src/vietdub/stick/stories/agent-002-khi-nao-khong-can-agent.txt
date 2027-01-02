@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #02: Khi nào chỉ cần quy trình, không cần agent?
+about: Việc nào chỉ cần quy trình cố định, việc nào mới cần agent.
+series: Xây AI Agent đầu tiên | 2
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent, tự động hóa
+short: 1-2 | Đừng làm agent / cho việc này | Khi nào KHÔNG cần AI agent? Hỏi 3 câu
+== Mướn bếp trưởng để luộc trứng | calm
+@ kitchen : man 20 think hat=beret c=white ; 🥚 46 y56 s1.0 ; 💸 62 y44 s1.0 float ; "Bếp trưởng ơi, luộc trứng" 52 y12 s0.85
+Nhà bạn cần luộc trứng mỗi sáng. Bạn mướn một bếp trưởng. Ông ấy suy nghĩ, nếm nước, rồi hôm thì sáu phút, hôm thì mười phút. Trong khi một cái đồng hồ hẹn giờ là đủ.
+== Ba câu hỏi | happy
+@ paper : bot 14 pointup ; steps "Hỏi trước khi làm agent|Các bước có lúc nào cũng y như nhau?|Viết được thành nếu... thì... không?|Sai một lần có đau không?" 63
+Trước khi dựng agent, hỏi ba câu. Các bước có lúc nào cũng y như nhau? Viết ra thành nếu thế này thì thế kia được không? Và sai một lần có đau không?
+@ paper : bot 13 point ; table "Việc,Dùng gì|8 giờ tối gửi báo cáo,Quy trình cố định|Đơn trên 1 triệu thì báo sếp,Quy trình cố định|Khách nhắn đủ kiểu / cần hiểu,AI một bước|Phải tự chọn mở sổ nào,Agent" 63
+Gửi báo cáo lúc tám giờ: quy trình. Đơn trên một triệu thì báo sếp: quy trình. Khách nhắn đủ kiểu, cần hiểu ý: thêm một bước AI. Còn phải tự chọn mở sổ nào, hỏi thêm gì: lúc đó mới cần agent.
+== Vì sao đừng vội? | calm
+@ paper : bot 13 think ; card "Agent là tự do|Tự do thì hay|Mà cũng khó đoán|Chậm hơn, tốn hơn, khó dò lỗi hơn" 63 c=orange
+Agent được tự quyết định. Đó vừa là cái hay, vừa là cái dở. Cùng một câu, hôm nay nó làm ba bước, ngày mai năm bước. Hỏng thì bạn phải dò xem nó đã nghĩ gì.
+== Kết hợp | happy
+@ paper : bot 13 happy ; steps "Cách làm an toàn|Khung ngoài: quy trình cố định|Ở giữa: một chỗ cho AI suy nghĩ|Cuối: việc quan trọng có người duyệt" 63
+Cách Miu hay làm: khung ngoài là quy trình cứng. Ở giữa chừa đúng một chỗ cho AI suy nghĩ. Và việc quan trọng ở cuối thì có người bấm duyệt.
+@ room clear : granny 24 happy ; ⏲️ 48 y54 s1.1 ; "Nồi cơm điện là đủ rồi" 54 y12 s0.9
+Bà ngoại nói đúng: có nồi cơm điện thì đâu cần người canh lửa.
+@ yellow : bot 24 up happy ; "Bài tập: viết nếu... thì..." 62 y20 s0.80
+Bài tập: lấy việc bạn định giao cho agent, thử viết ra bằng nếu, thì. Viết được hết thì bạn khỏi cần agent.
+Bài sau: ba phần của một agent. Theo dõi Miu nhé.

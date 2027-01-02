@@ -1,0 +1,25 @@
+title: Xây AI Agent đầu tiên #40: Chuyển cho người thật đúng lúc
+about: Dạy agent biết lúc nào phải gọi người thật, và gửi kèm tóm tắt để khách khỏi kể lại.
+series: Xây AI Agent đầu tiên | 40
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, chuyển cho nhân viên thật, human handoff
+short: 1-2 | Có chuyện này / AI phải gọi bạn | Khi nào AI agent phải gọi người thật?
+== Xin gặp người thật | tense
+@ room clear : granny 24 angry phone ; "Cho tôi gặp NGƯỜI THẬT!" 54 y14 s0.85
+Ai cũng từng gặp cái tổng đài máy, bấm hoài không gặp được người. Đừng để agent của bạn thành cái tổng đài đó.
+@ paper : bot 9 point happy s0.85 ; view "a40a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách nhắn: bánh kem hôm qua bị bể, tôi muốn trả tiền lại. Nó không cãi, không hứa. Nó đáp: em đã báo chị chủ, chị gọi lại mình trong ba mươi phút.
+== Báo bằng cách nào? | happy
+@ paper : bot 9 point happy s0.85 ; view "a40c" zoom="2,10,32,32"
+Cái tay tên gọi người thật gửi cho chủ tiệm một lá thư tóm tắt: khách giận vì bánh hôm qua bị bể, đòi trả tiền, số điện thoại đây. Bạn gọi lại là biết chuyện liền, khách khỏi kể từ đầu.
+== Bốn lúc phải gọi | tense
+@ paper : bot 13 point ; steps "Gọi người thật NGAY khi|Khách giận|Khách đòi trả tiền|Có chuyện sức khỏe|Khách xin gặp người" 63 c=red
+Bốn lúc phải gọi ngay. Khách giận. Khách đòi trả tiền. Có chuyện sức khỏe. Và khách xin gặp người, hỏi một lần là phải cho, đừng bắt hỏi lần hai.
+@ paper : bot 13 happy ; table "Thư báo cần có,Ví dụ|Chuyện gì,Bánh kem bị bể|Khách muốn gì,Trả tiền lại|Gọi số nào,0900 000 009|Nó đã hứa gì chưa,Chưa hứa gì" 63 c=blue
+Thư báo cần bốn dòng. Dòng cuối hay bị quên nhất: nó đã lỡ hứa gì với khách chưa?
+== Lời hứa ba mươi phút | calm
+@ paper : bot 13 think ; card "Hứa thì phải giữ|Nó nói 30 phút thì bạn phải gọi|Ban đêm: đổi thành sáng mai 8 giờ|Không giữ được thì đừng viết số" 63 c=orange
+Nó nói ba mươi phút là lời hứa của bạn đó. Ban đêm thì dặn nó nói: tám giờ sáng mai chị gọi. Không giữ được thì đừng viết con số.
+@ yellow : bot 24 up happy ; "Bài tập: ai nhận cuộc gọi?" 62 y20 s0.78
+Bài tập: viết tên một người thật sẽ nhận cuộc gọi, và giờ người đó rảnh. Chưa có người thì chưa mở agent.
+Bài sau là bài dài: ghép tất cả thành trợ lý chăm sóc khách. Theo dõi Miu nhé.

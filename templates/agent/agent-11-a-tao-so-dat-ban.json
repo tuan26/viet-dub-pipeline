@@ -1,0 +1,80 @@
+{
+  "name": "Tập 11a: Tạo sổ đặt bàn",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "dat_ban",
+        "columns": {
+          "column": [
+            {
+              "name": "ten",
+              "type": "string"
+            },
+            {
+              "name": "dien_thoai",
+              "type": "string"
+            },
+            {
+              "name": "ngay",
+              "type": "string"
+            },
+            {
+              "name": "gio",
+              "type": "string"
+            },
+            {
+              "name": "so_nguoi",
+              "type": "string"
+            },
+            {
+              "name": "ghi_chu",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "cf36251a-6325-535b-8a93-ca7944cd0b04",
+      "name": "Tạo sổ nếu chưa có",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Tạo sổ nếu chưa có",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

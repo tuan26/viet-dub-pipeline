@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #27: Chấm điểm agent: 20 câu thử
+about: Chấm điểm agent bằng 20 câu thử: bản cũ 12 điểm, sửa lời dặn lên 19.
+series: Xây AI Agent đầu tiên | 27
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, kiểm tra AI agent, chấm điểm AI
+short: 1-2 | Từ 12 điểm / lên 19 điểm | Chấm điểm AI agent bằng 20 câu: 12 lên 19 điểm
+== Có ạ, có vị sầu riêng | tense
+@ shop : bot 22 happy ; woman 72 happy c=pink phone ; "Bánh kem có vị sầu riêng không?" 50 y12 s0.75
+Khách hỏi: bánh kem có vị sầu riêng không? Agent đáp: có ạ! Trong khi chưa ai nói với nó chuyện đó bao giờ. Nghe thử vài câu thì thấy nó giỏi. Phải cho thi mới biết.
+@ paper : bot 9 point happy s0.85 ; view "a27a" zoom="67,8,31,31"
+Hai mươi câu, chấm một lượt: mười hai trên hai mươi. Rớt tám câu, và rớt toàn mấy câu nó không biết mà vẫn trả lời.
+== Dựng phòng thi | happy
+@ paper : bot 9 point happy s0.85 ; view "a27e"
+Phòng thi có bốn nút. Đề hai mươi câu. Agent làm bài. Một nút chấm. Một nút cộng điểm. Bấm một cái, chừng một phút là có điểm.
+@ paper : bot 13 point ; table "Câu hỏi,Trong câu trả lời phải có|Bánh kem bao nhiêu?,350|Thứ Hai có bán không?,nghỉ|Có bánh chay không?,hỏi chị chủ|banh mi nhiu 1 o z,15" 63
+Đề viết trong bảng, mỗi câu kèm vài chữ bắt buộc phải có. Hỏi giá bánh kem thì phải có ba trăm năm mươi. Hỏi bánh chay thì phải có câu hỏi chị chủ.
+== Sửa rồi thi lại | happy
+@ paper : bot 9 point happy s0.85 ; view "a27c" zoom="67,8,31,31"
+Miu sửa đúng lời dặn, không đổi não. Thi lại: mười chín. Câu rớt là câu không dấu, banh mi nhiu một ổ. Mà buồn cười là bản cũ lại làm đúng câu đó.
+@ paper : bot 13 think ; card "Sửa chỗ này, hỏng chỗ kia|Chuyện rất thường|Không thi lại thì không biết|Nên lần nào sửa cũng thi đủ 20 câu" 63 c=orange
+Sửa chỗ này hỏng chỗ kia là chuyện thường. Nên mỗi lần sửa một chữ trong lời dặn cũng phải thi lại đủ hai mươi câu.
+@ paper : bot 14 pointup ; card "Người chấm cũng lầm|Khách: Mai lấy bánh kem được không?|Nó: Chào Mai, ...|Máy chấm: ĐẠT" 63 c=red
+Người chấm cũng lầm nha. Khách hỏi mai lấy bánh được không, bản cũ đáp: chào Mai! Máy chấm vẫn cho đạt. Nên đọc lại bằng mắt một lượt.
+@ yellow : bot 24 up happy ; "Bài tập: 20 câu của bạn" 62 y20 s0.85
+Bài tập: viết hai mươi câu. Mười hai câu thường gặp, bốn câu nó không thể biết, hai câu viết tắt, hai câu phá.
+Bài sau: nhật ký lúc hai giờ sáng. Theo dõi Miu nhé.

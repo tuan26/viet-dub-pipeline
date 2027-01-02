@@ -1,0 +1,191 @@
+{
+  "name": "Tập 41a: Tạo sổ đơn hàng mẫu",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "don_hang",
+        "columns": {
+          "column": [
+            {
+              "name": "ma",
+              "type": "string"
+            },
+            {
+              "name": "ten",
+              "type": "string"
+            },
+            {
+              "name": "mon",
+              "type": "string"
+            },
+            {
+              "name": "tien",
+              "type": "string"
+            },
+            {
+              "name": "tinh_trang",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "cf36251a-6325-535b-8a93-ca7944cd0b04",
+      "name": "Tạo sổ nếu chưa có",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const don = [['1001', 'Lan', 'Bánh kem', 350000, 'Đang làm, 16 giờ hôm nay xong'], ['1002', 'Hùng', 'Bánh mì, 20 ổ', 300000, 'Đã giao hôm qua'], ['1003', 'Tư', 'Bánh su, 30 cái', 240000, 'Chờ xác nhận']];\nreturn don.map(([ma, ten, mon, tien, tinh_trang]) => ({ json: { ma, ten, mon, tien: String(tien), tinh_trang } }));"
+      },
+      "id": "80598582-b512-5425-9846-ab8e85be6f6b",
+      "name": "Ba đơn mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "don_hang"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ma": "={{ $json.ma }}",
+            "ten": "={{ $json.ten }}",
+            "mon": "={{ $json.mon }}",
+            "tien": "={{ $json.tien }}",
+            "tinh_trang": "={{ $json.tinh_trang }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ma",
+              "displayName": "ma",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "ten",
+              "displayName": "ten",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "mon",
+              "displayName": "mon",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "tien",
+              "displayName": "tien",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "tinh_trang",
+              "displayName": "tinh_trang",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "218ea177-79b4-5a64-9f58-1b1ef593df87",
+      "name": "Ghi vào sổ",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Tạo sổ nếu chưa có",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo sổ nếu chưa có": {
+      "main": [
+        [
+          {
+            "node": "Ba đơn mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ba đơn mẫu": {
+      "main": [
+        [
+          {
+            "node": "Ghi vào sổ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

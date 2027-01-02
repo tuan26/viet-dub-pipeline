@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #12: Agent gọi sai công cụ: vì sao và sửa thế nào
+about: Agent lấy nhầm công cụ vì mô tả mơ hồ: sửa mô tả là hết.
+series: Xây AI Agent đầu tiên | 12
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, mô tả công cụ AI agent
+short: 1-2 | Hết bánh rồi / nó nói còn | AI agent dùng sai công cụ: sửa 1 câu
+== Còn em, tám nghìn | tense
+@ paper : bot 9 point happy s0.85 ; view "a12a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi: bánh su còn không em? Agent đáp: còn em, tám nghìn. Nhưng trong tủ bánh su hết sạch từ trưa. Khách chạy tới nơi thì sao?
+== Nó lấy nhầm tay | calm
+@ paper : bot 9 point happy s0.85 ; view "a12c" zoom="42,50,50,50" ring="60.4,63.4,7.1,12.5"
+Mở ra xem. Nó có hai công cụ tên dữ liệu một, dữ liệu hai. Cái nào cũng ghi mô tả y như nhau: lấy dữ liệu bánh. Nó đành bốc đại. Trúng ngay bảng giá, không phải cái tủ.
+@ kitchen : bot 22 think ; 🧂 46 y56 s0.9 ; 🍚 60 y56 s0.9 ; "Hũ nào là muối?" 52 y12 s1.0
+Giống bếp có hai cái hũ trắng, không hũ nào dán nhãn. Nêm canh bằng đường là chuyện sớm muộn.
+== Dán nhãn lại | happy
+@ paper : bot 13 point ; steps "Mô tả công cụ: 3 ý|Nó cho biết điều gì|Khi nào thì dùng|Nó KHÔNG cho biết điều gì" 63
+Viết lại mô tả, đủ ba ý. Nó cho biết điều gì. Khi nào thì dùng. Và nó không cho biết điều gì. Ý thứ ba chặn được nhiều vụ nhầm nhất.
+@ paper : bot 13 happy ; steps "Dán nhãn mới|Xem GIÁ TIỀN. Không biết còn hay hết|Xem trong tủ CÒN BAO NHIÊU bánh" 63 c=green
+Công cụ một thành: xem giá tiền, không cho biết còn hay hết. Công cụ hai thành: xem trong tủ còn bao nhiêu bánh.
+@ paper : bot 9 point happy s0.85 ; view "a12b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Hỏi lại đúng câu cũ. Em xin lỗi khách, bánh su đã hết rồi. Nhìn nhật ký, nó mở đúng cái tủ.
+== Khi nó chọn sai, sửa gì trước? | calm
+@ paper : bot 13 think ; steps "Sửa theo thứ tự|Mô tả công cụ|Tên công cụ|Bớt công cụ thừa|Cuối cùng mới đổi não" 63 c=orange
+Agent chọn sai thì nhiều người đổi ngay sang não đắt tiền. Khoan. Sửa mô tả, sửa tên, bớt công cụ thừa. Ba thứ đó không tốn đồng nào.
+@ yellow : bot 24 up happy ; "Bài tập: dán nhãn 2 cái hũ" 62 y20 s0.85
+Bài tập: viết lại mô tả hai công cụ của bạn cho đủ ba ý.
+Bài sau: cả cái tên cũng quan trọng. Theo dõi Miu nhé.

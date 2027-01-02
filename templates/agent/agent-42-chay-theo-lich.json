@@ -1,0 +1,163 @@
+{
+  "name": "Tập 42: Báo cáo tự tới mỗi sáng",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "d84a356b-cbec-55b2-8a9a-73ca4f141d18",
+      "name": "7 giờ mỗi sáng",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Ngày mai là {{ $now.plus({ days: 1 }).toFormat('yyyy-MM-dd') }}, ngày kia là {{ $now.plus({ days: 2 }).toFormat('yyyy-MM-dd') }}. Mở sổ bằng xem_lich, rồi viết bản tin cho chủ tiệm tóc: ngày mai có mấy khách, mấy giờ, ai, và còn giờ nào trống. Chỉ viết điều có trong sổ. Dưới 60 chữ, tiếng Việt, không dùng dấu sao.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "Viết bản tin lịch hẹn ngày mai."
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_thu"
+        },
+        "returnAll": true,
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ngay",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ngay', `Ngày cần xem, dạng năm-tháng-ngày`, 'string') }}"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Xem lịch hẹn của tiệm trong một ngày."
+      },
+      "id": "ce2bb911-7988-544f-a28a-7ec47a33805f",
+      "name": "xem_lich",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        440,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "Lịch ngày mai",
+        "emailFormat": "text",
+        "text": "={{ $json.output }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "6ce5e31d-a1e3-5444-b533-e766e601008f",
+      "name": "Gửi chủ tiệm",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        560,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "7 giờ mỗi sáng": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trợ lý": {
+      "main": [
+        [
+          {
+            "node": "Gửi chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_lich": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

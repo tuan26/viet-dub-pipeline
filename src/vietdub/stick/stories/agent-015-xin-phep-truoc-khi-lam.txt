@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #15: Xin phép trước khi làm: nút duyệt của con người
+about: Gắn nút duyệt của con người trước công cụ gửi thư: agent phải hỏi, bạn bấm mới gửi.
+series: Xây AI Agent đầu tiên | 15
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, human in the loop n8n, duyệt trước khi gửi
+short: 2-3 | Chưa bấm Cho gửi / nó chưa được gửi | AI agent phải xin phép trước khi gửi thư
+== Lỡ gửi rồi thì sao? | tense
+@ office : man 20 shock sit c=blue ; ✉️ 50 y46 s1.0 float ; "Gửi cho 300 khách rồi?!" 56 y14 s0.9
+Nói sai thì xin lỗi được. Gửi sai thì thư đã nằm trong máy người ta. Nên việc nào không rút lại được, agent phải xin phép.
+== Cái nút | happy
+@ paper : bot 9 point happy s0.85 ; view "a15a" ring="58.8,47.8,18.8,11" zoom="43.2,28.3,50,50"
+Nhìn sợi dây bên phải. Giữa trợ lý và công cụ gửi thư có một ô đứng chắn ngang, tên Hỏi chủ tiệm trước. Muốn gửi, nó phải đi qua cửa này.
+@ paper : bot 9 point happy s0.85 ; view "a15b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Miu bảo: viết thư báo chị Lan bánh xong, mời qua lấy. Nó viết xong thì dừng lại, đưa nguyên lá thư ra và hỏi: cho gửi không? Hai nút, Cho gửi và Không.
+@ paper : bot 13 think ; card "Nhìn kỹ lá thư này|Nhờ: lấy TRƯỚC 20 giờ|Nó viết: lấy trước VÀO 20 giờ|Đọc lướt là bỏ lọt" 63 c=orange
+Đọc kỹ đi bạn. Miu dặn trước hai mươi giờ, nó viết thành lấy trước vào hai mươi giờ. Khách mà tới đúng tám giờ tối thì tiệm đóng cửa. Đó là lý do phải có người đọc.
+@ paper : bot 9 point happy s0.85 ; view "a15c" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Bấm Cho gửi thì thư mới đi. Bấm Không thì nó hỏi lại cần sửa gì.
+== Việc nào cần cửa? | calm
+@ paper : bot 13 point ; table "Việc,Cửa|Xem sổ / tìm tin,Không cần|Ghi thêm một dòng,Không cần / sửa lại được|Gửi cho khách / đăng bài,Cần|Xóa / trả tiền / hủy đơn,Luôn luôn cần" 63
+Việc chỉ xem thì khỏi hỏi. Việc sửa lại được thì cũng khỏi. Gửi đi, xóa đi, trả tiền, thì luôn luôn phải qua cửa. Hỏi mọi thứ thì bạn sẽ bấm Đồng ý như cái máy, hết tác dụng.
+@ paper : bot 14 pointup ; card "Dựng trong n8n|Bấm dấu cộng ở chữ Tool|Tìm nhóm Human review|Kéo công cụ nguy hiểm vào dưới nó" 63 c=green
+Trong n8n bản mới, khi thêm công cụ có nhóm Human review. Chọn cách hỏi: qua khung chat, qua email. Rồi treo công cụ nguy hiểm xuống dưới nó.
+@ yellow : bot 24 up happy ; "Bài tập: việc nào không rút lại được?" 62 y20 s0.59
+Bài tập: liệt kê ba việc không rút lại được trong công việc của bạn. Ba việc đó phải có cửa.
+Bài sau: dạy agent nói em không biết. Theo dõi Miu nhé.

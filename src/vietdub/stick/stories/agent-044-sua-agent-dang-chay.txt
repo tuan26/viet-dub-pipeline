@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #44: Sửa agent khi đang có khách dùng
+about: Sửa agent trong lúc khách đang nhắn: bản thử, bản chạy, và cách quay lại bản cũ.
+series: Xây AI Agent đầu tiên | 44
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, n8n publish, phiên bản workflow
+short: 1-2 | Sửa giá rồi / khách vẫn thấy giá cũ | Sửa AI agent khi khách đang nhắn: 1 nút hay quên
+== Hai cái giá | mystery
+@ paper : bot 9 point happy s0.85 ; view "a44c" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Bánh kem lên giá. Miu sửa lời dặn, hỏi thử: bánh kem bao nhiêu? Nó đáp: ba trăm tám mươi nghìn. Xong, đi ngủ!
+@ paper : bot 9 point happy s0.85 ; view "a44d" zoom="0,30,70,70" ring="0,71,34,20"
+Cùng lúc đó, khách mở trang chat, hỏi y chang câu đó. Nó đáp: ba trăm năm mươi nghìn. Ủa, hai cái giá? Sáng mai chị chủ cãi nhau với khách là cái chắc.
+== Nhà bếp và bàn ăn | happy
+@ paper : bot 13 point ; table "Bản nháp,Bản chạy|Trong bếp / bạn đang nếm,Ngoài bàn / khách đang ăn|Sửa tới đâu đổi tới đó,Bấm Publish mới đổi" 63
+Trong n8n luôn có hai bản. Bản nháp là nồi canh trong bếp, bạn nêm nếm sao cũng được. Bản chạy là tô canh ngoài bàn khách. Bấm Publish thì canh mới mới bưng ra.
+@ paper : bot 9 point happy s0.85 ; view "a44e" zoom="60,0,40,40" ring="87.3,2,11.5,6.5"
+Nhìn góc phải trên. Nút Publish có chấm màu cam, nghĩa là bạn sửa rồi mà chưa bưng ra. Hết chấm cam là khách đang dùng đúng bản mới.
+== Cái này là hay, không phải dở | calm
+@ paper : bot 13 happy ; card "Nhờ có hai bản|Sửa giữa ban ngày, khách không hay|Thử 20 câu rồi mới bưng ra|Sửa hỏng cũng chưa ai thấy" 63 c=green
+Nghe phiền, mà nhờ vậy bạn sửa giữa ban ngày khách cũng không hay. Cứ sửa, chấm lại hai mươi câu như bài hai mươi bảy, đậu rồi mới bấm.
+== Bưng ra rồi mới thấy mặn | tense
+@ paper : bot 9 point happy s0.85 ; view "a44b" zoom="58,18,42,42" ring="74.5,53.3,21,5.4"
+Lỡ bưng ra rồi mới thấy mặn? Mở mục lịch sử phiên bản. Mỗi lần lưu là một bản, bấm ba chấm để lấy lại bản cũ. Nhưng đọc dòng chữ nhỏ: bản miễn phí Miu dùng chỉ giữ một ngày.
+@ paper : bot 14 pointup ; steps "Nên trước khi sửa|Tải tệp về máy, Download|Ghi ngày vào tên tệp|Hỏng thì nhập tệp cũ lại" 63 c=blue
+Nên trước khi sửa lớn, tải quy trình về máy, ghi ngày vào tên tệp. Ba tháng sau vẫn quay lại được.
+@ yellow : bot 24 up happy ; "Bài tập: đổi 1 con số rồi so" 62 y20 s0.79
+Bài tập: đổi một con số trong lời dặn, khoan bấm Publish, rồi hỏi cả hai bên. Thấy tận mắt hai cái giá là nhớ cả đời.
+Bài sau: đưa agent cho đồng nghiệp dùng. Theo dõi Miu nhé.

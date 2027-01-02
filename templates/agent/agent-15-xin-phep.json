@@ -1,0 +1,176 @@
+{
+  "name": "Tập 15: Xin phép trước khi gửi",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "responseMode": "responseNodes"
+        }
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-18"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn giúp chủ Tiệm bánh Miu viết và gửi thư cho khách. Ký tên: Tiệm bánh Miu. Nếu chủ tiệm không cho gửi thì thôi, hỏi lại cần sửa gì.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "message": "=Trợ lý muốn gửi thư này, cho gửi không?\n\nTới: {{ $tool.parameters.toi }}\nNội dung: {{ $tool.parameters.noi_dung }}",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Cho gửi",
+            "disapproveLabel": "Không"
+          }
+        },
+        "options": {}
+      },
+      "id": "8e98ccb7-4467-5049-81f0-7882b199118e",
+      "name": "Hỏi chủ tiệm trước",
+      "type": "@n8n/n8n-nodes-langchain.chatHitlTool",
+      "typeVersion": 1.3,
+      "position": [
+        440,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Gửi một lá thư cho khách.",
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "={{ $fromAI('toi', `Địa chỉ email của khách`, 'string') }}",
+        "subject": "={{ $fromAI('tieu_de', `Tiêu đề thư`, 'string') }}",
+        "emailFormat": "text",
+        "text": "={{ $fromAI('noi_dung', `Nội dung thư, tiếng Việt, ngắn, xưng tiệm`, 'string') }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "a53ddd72-f0b5-53da-bf37-a06717a7ed9b",
+      "name": "gui_email",
+      "type": "n8n-nodes-base.emailSendTool",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        430
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "message": "={{ $json.output }}",
+        "options": {}
+      },
+      "id": "751dccb4-cb44-5987-8360-3bdcb06dad8f",
+      "name": "Báo lại",
+      "type": "@n8n/n8n-nodes-langchain.chat",
+      "typeVersion": 1.3,
+      "position": [
+        620,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trợ lý": {
+      "main": [
+        [
+          {
+            "node": "Báo lại",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hỏi chủ tiệm trước": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "gui_email": {
+      "ai_tool": [
+        [
+          {
+            "node": "Hỏi chủ tiệm trước",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

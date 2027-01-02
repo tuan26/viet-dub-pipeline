@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #35: Nhận giọng nói: nói vào, agent làm
+about: Khách gửi tiếng nói, máy chép thành chữ, agent hiểu rồi mới trả lời.
+series: Xây AI Agent đầu tiên | 35
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI nghe tiếng Việt, chuyển giọng nói thành chữ
+short: 1-2 | Nói "trống" / máy nghe "chống" | Cho AI agent nghe giọng nói tiếng Việt
+== Trống hay chống? | mystery
+@ room clear : granny 24 happy phone ; 🎤 50 y54 s1.0 ; "Mai còn giờ nào trống?" 50 y12 s0.9
+Ngoại không gõ chữ được, ngoại bấm nút nói: ngày mai tiệm còn giờ nào trống không? Chị muốn cắt tóc. Máy nghe ra sao?
+@ paper : bot 9 point happy s0.85 ; view "a35c" zoom="67,12,31,31"
+Nó chép thành chống, xê hát ô ngờ, như chống đỡ. Sai một chữ! Nhưng agent đọc cả câu, hiểu là hỏi giờ trống, và tự sửa lại cho đúng.
+== Nghe xong rồi hứa suông | tense
+@ paper : bot 9 point happy s0.85 ; view "a35x" zoom="3,44,54,54" ring="3,62,27,28"
+Lần đầu nó nghe đúng, rồi đáp: em mở sổ ra xem cho chị nhé. Xong nó ngồi im. Nhìn nhật ký bên phải: nó có mở cuốn sổ nào đâu.
+@ paper : bot 9 point happy s0.85 ; view "a35a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Miu thêm một câu: phải mở sổ ngay trong lượt đó, cấm nói là sẽ xem. Chạy lại, hai mươi giây, nó đáp: ngày mai còn mười giờ trống. Đúng y trong sổ.
+== Dây chuyền | happy
+@ paper : bot 9 point happy s0.85 ; view "a35b" zoom="8,8,84,60"
+Thật ra chỉ thêm đúng một trạm ở giữa: một chỗ chép tiếng nói thành chữ. Phần còn lại là con agent lễ tân bạn đã quen mặt.
+@ paper : bot 13 point ; card "Trạm chép chữ: 2 kiểu|Thuê ngoài: dễ, tính tiền theo phút|Cài trong máy: miễn phí, phải mày mò|Chữ cần tìm: speech to text, tiếng Việt" 63 c=blue
+Trạm này có hai kiểu. Thuê ngoài thì dễ, trả tiền theo phút. Cài trong máy như Miu thì miễn phí mà phải mày mò. Chữ để tìm là speech to text, nhớ coi có tiếng Việt không.
+== Máy hay nghe nhầm chỗ nào? | calm
+@ paper : bot 13 think ; table "Dễ nhầm,Ví dụ|Chữ gần giống,trống / chống|Con số,mười bốn / mười bảy|Tên riêng,Hạnh / Hạnh Nguyên|Chỗ ồn,mất luôn nửa câu" 63
+Máy hay nhầm chữ gần giống, con số, tên riêng, và chỗ ồn. Miu mới thử một câu đọc rõ trong phòng yên thôi, ngoài chợ chắc chắn tệ hơn.
+@ paper : bot 14 pointup ; steps "Nên luôn làm vậy|Nhắc lại: em nghe là...|Ngày, giờ, số tiền: hỏi cho chắc|Nghe không ra: xin khách gõ" 63 c=green
+Nên luôn cho nó nhắc lại câu đã nghe. Dính tới ngày, giờ, tiền thì hỏi lại cho chắc. Nghe không ra thì xin khách gõ, đừng đoán.
+@ yellow : bot 24 up happy ; "Bài tập: đọc 5 số cho máy nghe" 62 y20 s0.73
+Bài tập: đọc to năm số điện thoại cho máy chép, đếm coi đúng mấy số. Nhớ dùng số bịa thôi nha.
+Bài sau: agent nhắc việc mỗi sáng. Theo dõi Miu nhé.

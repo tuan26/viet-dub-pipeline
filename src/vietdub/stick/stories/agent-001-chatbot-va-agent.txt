@@ -1,0 +1,28 @@
+title: Xây AI Agent đầu tiên #01: Chatbot và agent: thử cùng một việc xem khác gì
+about: Cùng một câu hỏi, chatbot đoán, agent mở sổ ra xem: khác nhau tận mắt.
+series: Xây AI Agent đầu tiên | 1
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: AI agent, n8n AI agent, tự động hóa, AI agent là gì, chatbot và agent
+short: 1-3 | Một đứa đoán / một đứa mở sổ | Chatbot và AI agent khác gì? Thử cùng 1 câu
+== Hai lễ tân, một câu hỏi | mystery
+@ shop : bot 20 happy ; woman 72 think c=pink phone ; "Ngày mai còn giờ nào trống?" 50 y12 s0.85
+Khách nhắn tới tiệm tóc: ngày mai còn giờ nào trống? Miu dựng hai lễ tân máy, hỏi đúng câu đó. Cùng một bộ não, cùng một lời dặn.
+@ paper : bot 9 point happy s0.85 ; view "a01a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Đứa thứ nhất trả lời ngay: tiệm trống từ tám giờ tới mười bảy giờ. Nghe ngọt xớt. Mà sai. Nó chưa hề nhìn vào sổ.
+@ paper : bot 9 point happy s0.85 ; view "a01c" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Đứa thứ hai nói: còn mười giờ và mười sáu giờ. Đúng y trong sổ.
+== Khác nhau ở đâu? | happy
+@ paper : bot 9 point happy s0.85 ; view "a01c" zoom="30,40,40,40" ring="32.6,40.8,20.1,59.2"
+Nhìn sổ ghi việc của nó. Nó nghĩ một cái. Nó mở công cụ xem giờ trống. Đọc xong, nó nghĩ thêm một cái nữa, rồi mới trả lời.
+@ paper : bot 13 point ; table "Chatbot,Agent|Chỉ biết nói,Biết làm|Nghĩ một lần,Nghĩ / làm / xem lại / nghĩ tiếp|Không biết thì đoán,Không biết thì đi tìm" 63
+Chatbot chỉ biết nói. Agent biết làm, rồi nhìn kết quả, rồi nghĩ tiếp. Gọn lại: agent là một bộ não có thêm đôi tay.
+== Cái giá phải trả | calm
+@ paper : bot 13 think ; table "Đo thật,Chatbot,Agent|Thời gian,8 giây,21 giây|Chữ AI phải đọc / viết,khoảng 117,khoảng 456" 63 c=orange
+Đổi lại, nó lâu hơn và tốn hơn. Miu đo trên máy mình: tám giây so với hai mươi mốt giây. Lượng chữ gấp gần bốn lần. Nên không phải việc gì cũng cần agent.
+@ paper : bot 9 point happy s0.85 ; view "a01d" ring="68.3,63.4,7.1,12.5" zoom="46.85,44.65,50,50"
+Trong loạt này bạn sẽ tự dựng nó bằng n8n. Ô tròn bên phải chính là đôi tay. Miu chạy bằng bộ não miễn phí nằm ngay trong máy, loại nhỏ, nên bạn sẽ thấy cả lúc nó làm dở.
+@ yellow : bot 24 up happy ; "Bài tập: 1 câu khách hay hỏi" 62 y20 s0.79
+Bài tập: viết ra một câu khách hay hỏi, mà muốn trả lời thì phải mở sổ. Đó là agent đầu tiên của bạn.
+Bài sau: khi nào thì đừng làm agent? Theo dõi Miu nhé.

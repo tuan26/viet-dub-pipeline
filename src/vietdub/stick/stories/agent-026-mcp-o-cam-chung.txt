@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #26: Nối agent với phần mềm qua MCP
+about: MCP là gì: một ổ cắm chung để agent nào cũng dùng được đồ nghề của bạn.
+series: Xây AI Agent đầu tiên | 26
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, MCP là gì, n8n MCP, AI agent
+short: 1-2 | Một ổ cắm / cho mọi AI | MCP là gì? Ổ cắm chung cho AI agent
+== Mỗi máy một kiểu sạc | calm
+@ room clear : man 22 think c=blue ; 🔌 46 y48 s1.0 ; 🔌 60 y56 s1.0 ; 🔋 74 y48 s1.0 ; "Cái nào sạc cái nào?" 50 y12 s0.9
+Nhớ hồi mỗi cái điện thoại một kiểu sạc không? Ngăn kéo toàn dây. Công cụ cho AI cũng từng vậy: làm cho chỗ này thì chỗ kia không dùng được. MCP là cái ổ cắm chung.
+== Bên có đồ nghề | happy
+@ paper : bot 9 point happy s0.85 ; view "a26a"
+Đây là cái ổ cắm của tiệm bánh. Miu treo vào đó hai món đồ nghề: xem giá bánh, và xem trong tủ còn bao nhiêu. Bấm Publish, ổ có điện.
+== Bên đi cắm | happy
+@ paper : bot 9 point happy s0.85 ; view "a26c" ring="68.3,63.4,7.1,12.5" zoom="46.85,44.65,50,50"
+Bên này là agent. Nó không có sẵn đồ nghề nào cả, chỉ có một cái phích cắm. Cắm vào địa chỉ của ổ kia là nó tự thấy hết hai món.
+@ paper : bot 9 point happy s0.85 ; view "a26b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Hỏi: bánh su còn không, bao nhiêu một cái? Nhật ký cho thấy nó dùng cả hai món. Mà nó trả lời thiếu: báo hết bánh, quên nói giá. Đồ nghề đúng, cái miệng vẫn phải dặn thêm.
+== Được gì? | happy
+@ paper : bot 13 point ; table "Ba agent cùng xem giá,Gắn thẳng,Ổ chung|Gắn đồ nghề,3 lần,1 lần|Đổi giá,Sửa 3 chỗ,Sửa 1 chỗ|Ứng dụng AI khác,Làm lại,Cắm vào là dùng" 63
+Ba con agent cùng cần xem giá thì chỉ gắn một lần. Đổi giá thì sửa một chỗ. Và ứng dụng AI nào biết MCP cũng cắm vào được, không riêng n8n.
+== Ổ điện thì phải có nắp che | tense
+@ paper : bot 13 think ; card "Coi chừng|Ổ của Miu để hở, vì chỉ nằm trong máy|Đưa lên mạng: bắt buộc có chìa khóa|Cắm vào ổ người lạ: đừng" 63 c=red
+Ổ điện thì phải có nắp. Cái của Miu để hở được vì nó chỉ nằm trong máy này. Đưa lên mạng thì phải đặt chìa khóa ở mục Authentication. Và đừng cắm agent của mình vào ổ của người lạ.
+@ paper : bot 13 happy ; card "Có cần ngay không?|Chỉ 1 agent: chưa cần|2 agent trở lên: nên|Nhiều ứng dụng AI khác nhau: rất nên" 63 c=green
+Mới có một agent thì chưa cần đâu, gắn thẳng cho gọn. Từ hai agent trở lên mới nên nghĩ tới.
+@ yellow : bot 24 up happy ; "Bài tập: 3 món đồ nghề dùng chung" 62 y20 s0.67
+Bài tập: viết ra ba món đồ nghề mà agent nào của bạn cũng sẽ cần.
+Bài sau: chấm điểm agent bằng hai mươi câu thử. Theo dõi Miu nhé.

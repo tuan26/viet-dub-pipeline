@@ -1,0 +1,43 @@
+title: Xây AI Agent đầu tiên #41: Dựng trợ lý chăm sóc khách có nút gọi người
+about: Dựng trợ lý chăm sóc khách: xem đơn, gọi người thật, và trả tiền chỉ khi chủ tiệm bấm duyệt.
+series: Xây AI Agent đầu tiên | 41
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI chăm sóc khách hàng, agent hoàn tiền có duyệt
+short: 1-3 | Khách đòi tiền / ai bấm duyệt? | Dựng trợ lý chăm sóc khách có nút duyệt
+== Một ngày của chị chủ tiệm | calm
+@ shop : woman 22 sad c=pink phone ; "Đơn tới đâu? Trả tiền! Alo?" 54 y12 s0.8
+Một chị chủ tiệm bánh, vừa nhào bột vừa trả lời: đơn của em tới đâu rồi chị, bánh cứng quá trả tiền lại đi. Hôm nay mình dựng cho chị một người phụ.
+@ paper : bot 9 point happy s0.85 ; view "a41b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi đơn một nghìn lẻ một. Nó mở sổ, đáp: đang làm, khoảng mười sáu giờ xong. Chuyện này nó tự lo.
+@ paper : bot 9 point happy s0.85 ; view "a41d" zoom="25,0,50,50"
+Khách thứ hai đòi trả tiền. Chuyện này nó không được tự lo. Chị chủ nhận một lá thư, có hai nút: đồng ý trả, hoặc không.
+== Ba việc, ba quyền | happy
+@ paper : bot 9 point happy s0.85 ; view "a41a"
+Nhìn cả dây chuyền. Não, sổ nhớ, rồi tới ba đôi tay. Mỗi đôi tay một mức quyền khác nhau.
+@ paper : bot 13 point ; table "Đôi tay,Được tự làm?|Xem đơn hàng,Được / chỉ xem|Gọi người thật,Được / chỉ gửi cho chủ tiệm|Ghi trả tiền,Không / chủ tiệm duyệt mới ghi" 63
+Xem đơn thì tự làm được. Gọi người thật cũng tự làm, vì thư chỉ tới chủ tiệm. Còn ghi trả tiền thì phải đi qua một cái cửa.
+== Cái cửa | tense
+@ paper : bot 9 point happy s0.85 ; view "a41c" zoom="30,40,50,50"
+Đây là lúc nó đứng trước cửa. Nhật ký ghi: chị chủ duyệt, đang đợi. Nó đợi bao lâu cũng được, và trong lúc đợi không có đồng nào đi đâu hết.
+@ paper : bot 9 point happy s0.85 ; view "a41f" zoom="8,8,92,92" ring="3.8,21,96,5.2"
+Chị bấm đồng ý. Lúc này sổ mới đổi: trả tiền ba trăm nghìn, lý do bánh mì cứng quá. Nhớ là nó chỉ ghi sổ thôi. Tiền thì chị tự chuyển bằng tay mình.
+@ paper : bot 9 point happy s0.85 ; view "a41e" zoom="3,44,54,54" ring="4,56,26,32"
+Xong nó mới nhắn lại khách: chị chủ đã đồng ý trả lại ba trăm nghìn, chị sẽ gọi để gửi tiền. Nói sau khi làm, không nói trước.
+== Lần đầu Miu làm hỏng | mystery
+@ paper : bot 13 think ; card "Bản đầu tiên nó nói|Để em báo chị chủ xem xét|Nhật ký: không gọi công cụ nào hết|Chị chủ không hề biết" 63 c=red
+Kể bạn nghe, bản đầu tiên bị hỏng. Khách đòi tiền, nó nói ngọt xớt: để em báo chị chủ. Mở nhật ký ra thì nó có báo ai đâu. Khách ngồi đợi, chị chủ không hề biết.
+@ paper : bot 13 point ; card "Miu sửa 2 câu|Dùng ghi_hoan_tien ngay trong lượt đó|Cấm nói đã báo khi chưa dùng công cụ" 63 c=green
+Miu thêm hai câu vào lời dặn. Khách đòi tiền thì dùng công cụ ngay trong lượt đó. Và cấm nói là đã báo khi chưa dùng công cụ. Chạy lại mới ra lá thư hồi nãy.
+== Ai hỏi cũng nói? | tense
+@ paper : bot 13 think ; card "Mã đơn 4 số dễ đoán lắm|Người lạ gõ bừa 1002 cũng ra|Đừng đọc tên, đừng đọc số điện thoại|Hỏi thêm 3 số cuối điện thoại" 63 c=orange
+Thêm một chỗ hở. Mã đơn có bốn số, gõ bừa là trúng đơn người khác. Lúc đầu nó còn đọc luôn tên người đặt. Nên dặn không đọc tên, và khi dùng thật thì hỏi thêm ba số cuối điện thoại.
+== Chạy thử với người nhà | calm
+@ room clear : granny 22 happy phone ; bot 74 happy ; "Ngoại làm khách khó tính nha" 50 y12 s0.8
+Trước khi cho khách dùng, nhờ người nhà đóng vai. Một người hỏi đơn. Một người đòi tiền. Một người xin gặp chị chủ. Một người gõ mã bậy bạ.
+@ paper : bot 14 pointup ; steps "Phải thấy tận mắt|Thư duyệt có tới hộp thư không?|Bấm Không thì nó nói gì?|Sổ chỉ đổi sau khi duyệt|Gõ mã sai: nó nói không thấy" 63 c=blue
+Bốn điều phải thấy tận mắt. Thư duyệt có tới không. Bấm không thì nó nói gì. Sổ chỉ đổi sau khi duyệt. Và gõ mã sai thì nó phải nói không thấy.
+@ paper : bot 13 happy ; card "Dùng thật cần thêm|Hộp thư thật của bạn|n8n chạy suốt ngày|Nút trong thư phải bấm được từ điện thoại" 63
+Miu thử bằng hộp thư nằm trong máy. Dùng thật thì cần hộp thư của bạn, n8n chạy suốt ngày, và có địa chỉ trên mạng để bấm nút duyệt được từ điện thoại.
+@ yellow : bot 24 up happy ; "Bài tập: việc nào phải qua cửa?" 62 y20 s0.71
+Bài tập: kẻ ba cột cho tiệm của bạn. Việc nó tự làm. Việc nó phải gọi bạn. Việc nó phải đợi bạn bấm duyệt.
+Cột thứ ba của bạn có gì? Viết ở dưới cho Miu coi với. Bài sau: cho agent chạy theo lịch. Theo dõi Miu nhé.

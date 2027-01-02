@@ -1,0 +1,44 @@
+title: Xây AI Agent đầu tiên #50: Bài thi cuối khóa: agent cho công việc của bạn
+about: Bài thi cuối khóa: bảy chặng để dựng agent cho chính công việc của bạn.
+series: Xây AI Agent đầu tiên | 50
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, học AI agent, tự xây AI agent
+short: 1-3 | Bài thi: agent / của riêng bạn | Bài thi cuối khóa: tự dựng AI agent cho việc của bạn
+== Không có đề mẫu | epic
+@ stage : bot 22 up happy ; 📜 46 y48 s1.1 ; "BÀI THI CUỐI KHÓA" 58 y12 s1.1
+Bốn mươi chín bài, bạn đã dựng agent của Miu. Bài cuối này, Miu không dựng gì hết. Đề bài là công việc của bạn, và chỉ bạn mới có đáp án.
+Bảy chặng, mỗi ngày một chặng, một tuần là xong.
+== Chặng một: chọn việc | happy
+@ paper : bot 13 point ; steps "Ngày 1: chọn việc|Ngày nào cũng làm|Sai thì sửa lại được|Bạn biết rõ đáp án đúng" 63 c=blue
+Ngày đầu chỉ chọn việc. Ngày nào cũng làm, sai thì sửa lại được, và bạn biết rõ đáp án đúng. Viết ra một câu: agent này giúp ai, làm gì.
+== Chặng hai: có cần agent không? | calm
+@ paper : bot 13 think ; card "Ngày 2: hỏi 3 câu|Các bước lúc nào cũng y nhau?|Viết được thành nếu... thì...?|Sai một lần có đau không?" 63 c=orange
+Ngày hai, hỏi lại ba câu của bài hai. Nếu viết được hết thành nếu, thì, thì dựng quy trình thường, và bạn vẫn đậu. Chọn đúng đồ nghề cũng là giỏi.
+== Chặng ba: vẽ | happy
+@ paper : bot 13 happy ; table "Ngày 3: vẽ 4 ô,Tự hỏi|Não,Nhỏ có đủ không?|Tay,Cần đúng 1 / 2 công cụ nào?|Sổ,Cần nhớ mấy câu?|Phanh,Việc nào phải hỏi mình?" 63
+Ngày ba, vẽ bốn ô ra giấy. Não. Tay. Sổ. Phanh. Chưa mở máy vội. Vẽ không ra thì dựng cũng không ra.
+== Chặng bốn: lời dặn | happy
+@ paper : bot 13 point ; steps "Ngày 4: viết lời dặn|Việc|Điều biết|Cách nói|Điều cấm, kèm lối làm thay|Câu nói khi không biết" 63 c=green
+Ngày bốn, viết lời dặn năm phần. Viết phần không biết trước tiên.
+== Chặng năm: dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "a01d"
+Ngày năm mới mở n8n. Khung chat, trợ lý, một bộ não, một đôi tay. Bốn nút thôi. Chạy được rồi mới thêm sổ nhớ và cái phanh.
+== Chặng sáu: chấm | tense
+@ paper : bot 13 think ; table "Ngày 6: 20 câu,Mấy câu|Khách hay hỏi,12|Hỏi điều nó không biết,4|Viết tắt / không dấu,2|Phá / đòi điều cấm,2" 63 c=red
+Ngày sáu, chấm điểm. Mười hai câu hay gặp. Bốn câu nó không thể biết. Hai câu viết tắt. Hai câu phá. Đậu mười tám trở lên mới đi tiếp.
+== Chặng bảy: cho người nhà dùng | happy
+@ room clear : granny 22 happy phone ; bot 74 happy ; "Ngoại thử cho con nha" 50 y12 s0.9
+Ngày bảy, đưa cho một người không biết gì về nó. Ngồi cạnh, im lặng mà nhìn. Họ kẹt ở đâu, bạn sửa ở đó.
+== Bảng tự chấm | calm
+@ paper : bot 13 point ; table "Mức,Bạn đã|Đậu,Nó chạy / đúng 18 trên 20|Khá,Có phanh / có đường gọi người|Giỏi,Người khác dùng được không cần bạn" 63
+Tự chấm nhé. Nó chạy, đúng mười tám trên hai mươi: đậu. Có phanh, có đường gọi người: khá. Người khác dùng được mà không cần bạn ngồi cạnh: giỏi.
+== Nếu kẹt | happy
+@ paper : bot 13 happy ; card "Kẹt thì về đâu?|Chọn sai công cụ: bài 12, 13|Bịa: bài 16|Chạy hoài: bài 14|Khách phá: bài 37, 38" 63 c=blue
+Kẹt thì quay về đúng bài. Chọn sai công cụ, bài mười hai. Bịa, bài mười sáu. Chạy hoài, bài mười bốn. Khách phá, bài ba mươi bảy.
+== Lời cuối | happy
+@ paper : bot 14 pointup ; card "Điều đáng giá nhất|Không phải cái máy|Là bạn đã hiểu việc của mình|đủ rõ để dạy lại" 63 c=green
+Đi hết khóa này, thứ đáng giá nhất không phải cái máy. Là bạn đã hiểu công việc của mình rõ tới mức dạy lại được cho người khác. Chỗ đó không AI nào làm thay.
+@ yellow : bot 24 up happy ; "Agent này giúp ai, làm gì?" 62 y20 s0.8
+Viết xuống dưới một câu thôi: agent của tôi giúp ai, làm gì. Miu sẽ đọc.
+Cảm ơn bạn đã đi cùng năm mươi bài. Hẹn gặp ở loạt tiếp theo nhé.

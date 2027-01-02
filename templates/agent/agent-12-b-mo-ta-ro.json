@@ -1,0 +1,133 @@
+{
+  "name": "Tập 12b: Công cụ mô tả rõ",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-15"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn trả lời khách của Tiệm bánh Miu. Muốn biết gì thì dùng công cụ, không được đoán. Trả lời ngắn bằng tiếng Việt, xưng em.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Xem GIÁ TIỀN của từng loại bánh. Dùng khi khách hỏi bao nhiêu tiền. Không cho biết còn hàng hay hết.",
+        "jsCode": "return 'Bánh kem 350.000 đồng. Bánh mì 15.000 đồng. Bánh su 8.000 đồng.';"
+      },
+      "id": "d3d1d690-3d57-5360-b4fb-1875fd1e15c7",
+      "name": "xem_bang_gia",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        440,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Xem trong tủ CÒN BAO NHIÊU bánh. Dùng khi khách hỏi còn bánh không, hết chưa.",
+        "jsCode": "return 'Còn trong tủ: bánh kem 2 cái, bánh mì 40 ổ, bánh su 0 cái.';"
+      },
+      "id": "8883e963-c4fa-5efb-a4e7-39c343820cc7",
+      "name": "xem_banh_con_trong_tu",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        620,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_bang_gia": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_banh_con_trong_tu": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

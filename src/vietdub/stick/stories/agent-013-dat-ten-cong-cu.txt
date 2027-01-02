@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #13: Đặt tên công cụ cho agent hiểu
+about: Đặt tên công cụ cho agent: không dấu, gạch dưới, nói rõ việc.
+series: Xây AI Agent đầu tiên | 13
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, tên công cụ AI agent, n8n tool
+short: 1-2 | Tên có dấu / máy đọc không ra | Đặt tên công cụ cho AI agent: bỏ dấu đi
+== Hai cái tên giống nhau | mystery
+@ paper : bot 9 point happy s0.85 ; view "a13b" ring="60.4,63.4,7.1,12.5" zoom="38.95,44.65,50,50"
+Hai công cụ này làm y hệt nhau: xem giá bánh. Một cái tên tiếng Việt đàng hoàng, có dấu. Một cái không dấu, gạch dưới. Hỏi giá bánh su, agent chọn cái nào?
+@ paper : bot 9 point happy s0.85 ; view "a13b" ring="76.2,63.4,7.1,12.5" zoom="50,44.65,50,50"
+Nó chọn cái không dấu. Vì cái tên có dấu, tới tay nó đã bị méo rồi.
+== Chuyện gì xảy ra? | calm
+@ paper : bot 13 point ; table "Bạn đặt,Não nhận được|Xem giá bánh,Xem_gi_b_nh|xem_gia_banh,xem_gia_banh" 63 c=orange
+n8n lấy tên nút làm tên công cụ. Chữ nào không phải chữ cái tiếng Anh hay con số thì bị đổi thành gạch dưới. Xem giá bánh thành một chuỗi cụt ngủn. Não đọc vào, chịu.
+== Ba quy tắc | happy
+@ paper : bot 14 pointup ; steps "Đặt tên công cụ|Không dấu, nối bằng gạch dưới|Bắt đầu bằng việc làm: xem, ghi, gửi|Nói rõ cái gì: xem_gio_trong" 63
+Ba quy tắc. Không dấu, nối bằng gạch dưới. Bắt đầu bằng một việc làm: xem, ghi, gửi, tìm. Và nói rõ cái gì.
+@ paper : bot 13 point ; table "Tên dở,Tên hay|data1,xem_gio_trong|cong_cu_moi,gui_email_nhac_hen|Google Sheets2,ghi_don_hang" 63
+Data một, công cụ mới, Google Sheets hai: nghe xong vẫn không biết nó làm gì. Tên hay thì người lạ đọc một cái là hiểu.
+== Còn nút thường thì sao? | happy
+@ paper : bot 13 happy ; card "Nút thường cứ đặt tiếng Việt|Ghi vào sổ, Gửi cho chủ tiệm|Người đọc là bạn|Chỉ công cụ là cho máy đọc" 63 c=green
+Còn các nút bình thường thì cứ đặt tiếng Việt có dấu cho dễ đọc. Chỉ riêng công cụ gắn dưới agent là máy phải đọc tên, nên mới cần bỏ dấu. Phần mô tả thì vẫn viết tiếng Việt thoải mái.
+@ kitchen : granny 24 point ; 🏷️ 48 y48 s1.1 ; "Hũ này: MUỐI. Viết to lên!" 54 y12 s0.8
+Bà ngoại dán nhãn hũ gia vị cũng theo luật đó: viết to, viết rõ, ai vô bếp cũng nấu được.
+@ yellow : bot 24 up happy ; "Bài tập: đổi tên hết công cụ" 62 y20 s0.79
+Bài tập: mở agent của bạn, đổi tên từng công cụ theo ba quy tắc này.
+Bài sau: agent tìm hoài không dừng. Theo dõi Miu nhé.

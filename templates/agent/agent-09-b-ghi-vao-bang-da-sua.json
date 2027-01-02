@@ -1,0 +1,200 @@
+{
+  "name": "Tập 9b: Agent ghi vào sổ, bản đã sửa",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-33"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Bạn là lễ tân của tiệm tóc Miu. Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Ngày mai là {{ $now.plus({ days: 1 }).toFormat('yyyy-MM-dd') }}, ngày kia là {{ $now.plus({ days: 2 }).toFormat('yyyy-MM-dd') }}. Trả lời ngắn gọn bằng tiếng Việt, xưng em, gọi khách là mình. Trước khi ghi lịch, phải có đủ: ngày, giờ, tên khách. Thiếu thì hỏi. Khách chọn giờ nào thì xem giờ đó còn trống không rồi mới ghi. Chữ mình, em, anh, chị không phải là tên khách. 4 giờ chiều là 16:00, 2 giờ chiều là 14:00. Khách đã nói đủ ngày, giờ, tên thì dùng xem_gio_trong, còn trống thì dùng ghi_lich_hen ngay, không hỏi lại. Ghi xong thì đọc lại cho khách nghe. Khách nói sáng, chiều, ngày mai, ngày kia thì tự đổi ra ngày ở trên, không hỏi lại khách.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_hen"
+        },
+        "returnAll": true,
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ngay",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ngay', `Ngày cần xem, dạng năm-tháng-ngày, ví dụ 2027-01-15`, 'string') }}"
+            },
+            {
+              "keyName": "khach",
+              "condition": "eq",
+              "keyValue": "trống"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Xem các giờ CÒN TRỐNG của tiệm trong một ngày. Dùng khi khách hỏi còn giờ nào."
+      },
+      "id": "358f6cf0-9e67-53df-9818-a2a43c76959a",
+      "name": "xem_gio_trong",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        440,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_hen"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "khach": "={{ $fromAI('ten_khach', `Tên riêng khách đã tự nói ra, ví dụ Lan, Hùng. Mình, em, anh, chị KHÔNG phải là tên. Khách chưa nói tên thì đừng gọi công cụ này, hãy hỏi tên`, 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "khach",
+              "displayName": "khach",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ngay",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ngay', `Ngày hẹn, dạng năm-tháng-ngày`, 'string') }}"
+            },
+            {
+              "keyName": "gio",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('gio', `Giờ hẹn, dạng 09:00`, 'string') }}"
+            },
+            {
+              "keyName": "khach",
+              "condition": "eq",
+              "keyValue": "trống"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Ghi tên khách vào một giờ đang trống. Chỉ dùng khi khách đã nói tên riêng của họ. Chưa có tên thì hỏi trước."
+      },
+      "id": "ed873031-a56d-568e-969e-0799169e7954",
+      "name": "ghi_lich_hen",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        620,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_gio_trong": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ghi_lich_hen": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,37 @@
+title: Xây AI Agent đầu tiên #21: Dựng trợ lý hộp thư buổi sáng
+about: Ghép thành trợ lý hộp thư: bảy giờ sáng đọc thư, chia nhóm, soạn nháp, gửi một bản tóm tắt.
+series: Xây AI Agent đầu tiên | 21
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, trợ lý email AI, n8n email
+short: 1-2 | 7 giờ sáng / thư đã xếp sẵn | Dựng trợ lý hộp thư buổi sáng với AI agent
+== Buổi sáng mới | happy
+@ paper : bot 9 point happy s0.85 ; view "a21b" zoom="70,14,29,29"
+Bảy giờ sáng, bạn nhận đúng một tin. Hôm nay có ba việc. Một: có nháp chờ duyệt cho chị Lan hỏi bánh kem. Hai: gấp, anh Hùng đang không vui vì bánh hôm qua. Ba: tiền bạc, hóa đơn tháng mười hai.
+Năm lá thư thành ba dòng. Quảng cáo với thư cảm ơn thì nó đã gạt qua một bên. Hôm nay mình dựng cái này.
+== Nhìn cả dây chuyền | calm
+@ paper : bot 9 point happy s0.85 ; view "a21a"
+Trông rối, mà thật ra chỉ là bốn bài trước ghép lại. Đi từ trái sang phải nhé.
+@ paper : bot 9 point happy s0.85 ; view "a21a" zoom="8,26,50,50" ring="28.4,44.9,8.3,10.4"
+Đầu tiên là đồng hồ bảy giờ. Tới nút đọc thư. Rồi nút chia bốn nhóm, y như bài mười chín.
+== Ba con đường | happy
+@ paper : bot 13 point ; table "Nhóm,Đi đâu|Khách hỏi,Agent soạn nháp / cất vào sổ|Khách phàn nàn,KHÔNG soạn / báo chủ tiệm tự trả lời|Tiền bạc / giấy tờ,Chỉ nhắc / không đụng vào|Không cần trả lời,Bỏ qua / không xóa" 63
+Từ đó chia đường. Khách hỏi thì agent soạn nháp. Khách phàn nàn thì nó không được soạn gì cả, chỉ báo bạn tự trả lời. Sao vậy? Vì bài trước nó vừa bịa ra một cái quy định, nhớ không?
+Tiền bạc thì chỉ nhắc. Còn quảng cáo thì bỏ qua, nhưng không xóa. Lỡ nó chia sai thì lá thư vẫn còn đó.
+@ paper : bot 9 point happy s0.85 ; view "a21a" zoom="40,14,40,40" ring="43.8,34.5,8.3,6.3"
+Nhánh trên cùng: soạn nháp, rồi cất vào sổ, trạng thái chờ duyệt. Không có nút gửi cho khách ở đâu hết.
+== Gom lại | calm
+@ paper : bot 9 point happy s0.85 ; view "a21a" zoom="58,30,42,42" ring="88.5,49.1,3.6,6.3"
+Ba nhánh gom về một chỗ, viết thành bản tóm tắt, gửi cho chính bạn. Người duy nhất nhận thư từ máy này là bạn.
+@ paper : bot 13 think ; card "Phần tóm tắt: không dùng AI|Chỉ đếm và xếp thành dòng|Một đoạn mã ngắn, có trong tệp mẫu|Máy đếm thì không sai" 63 c=blue
+Để ý: phần tóm tắt không dùng AI. Nó chỉ đếm rồi xếp dòng, nên dùng một đoạn mã ngắn có sẵn trong tệp mẫu. Việc đếm thì đừng giao cho kẻ hay đoán.
+== Chạy thử | happy
+@ paper : bot 13 happy ; table "Đo trên máy của Miu,Kết quả|5 lá thư,khoảng 50 giây|Chia đúng nhóm,5 trên 5|Nháp cần sửa,1 trên 1" 63 c=orange
+Miu chạy thật: năm lá thư hết khoảng năm mươi giây, chia đúng cả năm. Còn lá nháp thì vẫn phải sửa một câu. Nói thật để bạn đừng bỏ bước đọc.
+== Nối vào hộp thư thật | calm
+@ paper : bot 14 pointup ; steps "Khi bạn dùng thật|Thay nút thư mẫu bằng nút đọc email|Chạy 3 ngày, chỉ xem, chưa dùng nháp|Ghi lại lá nào vào sai nhóm|Sửa mô tả nhóm đó" 63
+Trong tệp mẫu là năm lá thư Miu tự viết. Dùng thật thì thay bằng nút đọc email. Miu đã thử phần đọc email ở loạt n8n bằng hộp thư trong máy, chưa thử với Gmail của bạn, nên ba ngày đầu chỉ xem thôi.
+@ paper : bot 13 think ; card "Trước khi cho nó đọc thư|Thư có chuyện riêng của khách|Não trong máy: thư không đi đâu cả|Não trên mạng: đọc kỹ điều khoản" 63 c=red
+Và nghĩ về chuyện riêng tư. Não nằm trong máy thì thư không ra khỏi nhà. Não trên mạng thì thư của khách được gửi đi xử lý, phải đọc điều khoản và hỏi sếp trước.
+@ yellow : bot 24 up happy ; "Bài tập: bản tóm tắt 3 dòng" 62 y20 s0.80
+Bài tập: viết tay bản tóm tắt ba dòng mà bạn muốn nhận mỗi sáng. Viết được mẫu đó rồi thì dựng máy chỉ là chuyện nối dây.
+Bạn muốn nó xếp nhóm nào đầu tiên? Viết ở dưới nhé. Bài sau: hai agent soát bài cho nhau. Theo dõi Miu nhé.

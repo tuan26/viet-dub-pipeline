@@ -1,0 +1,130 @@
+{
+  "name": "Tập 8: Agent đọc lịch hẹn",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-9"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Bạn là lễ tân của tiệm tóc Miu. Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Trả lời ngắn gọn bằng tiếng Việt, xưng em, gọi khách là mình. Khách hỏi giờ trống thì mở sổ ra xem, không được đoán.",
+          "enableStreaming": false
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_hen"
+        },
+        "returnAll": true,
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ngay",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ngay', `Ngày cần xem, dạng năm-tháng-ngày, ví dụ 2027-01-15`, 'string') }}"
+            },
+            {
+              "keyName": "khach",
+              "condition": "eq",
+              "keyValue": "trống"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Xem các giờ CÒN TRỐNG của tiệm trong một ngày. Dùng khi khách hỏi còn giờ nào."
+      },
+      "id": "358f6cf0-9e67-53df-9818-a2a43c76959a",
+      "name": "xem_gio_trong",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        440,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_gio_trong": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

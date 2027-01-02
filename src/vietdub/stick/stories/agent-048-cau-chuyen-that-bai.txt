@@ -1,0 +1,31 @@
+title: Xây AI Agent đầu tiên #48: Câu chuyện thất bại: agent làm quá tay
+about: Bốn lần agent làm hỏng thật trong lúc Miu quay loạt bài này, và bốn bài học.
+series: Xây AI Agent đầu tiên | 48
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent thất bại, rủi ro AI agent
+short: 2-3 | 4 lần nó / làm hỏng thật | 4 lần AI agent của Miu làm hỏng việc
+== Miu xin khai thật | calm
+@ stage : bot 20 sad ; "Miu xin khai thật" 56 y14 s1.1
+Người ta hay khoe lúc agent chạy ngon. Hôm nay Miu kể bốn lần nó hỏng, toàn chuyện xảy ra lúc dựng loạt bài này.
+== Một: vị khách tên Mình | happy
+@ paper : bot 9 point happy s0.85 ; view "a09e" zoom="3,8,78,78" ring="3.8,21,76,5.2"
+Khách nhắn: đặt cho mình mười giờ sáng mai nha. Agent ghi vào sổ ngay. Tên khách: Mình. Chữ M viết hoa đàng hoàng. Sáng mai tiệm sẽ đứng đợi một người tên là Mình.
+== Hai: ghi sổ ba lần | tense
+@ paper : bot 9 point happy s0.85 ; view "a11h" zoom="3,8,92,92" ring="3.8,17,92,5.2"
+Agent nhận đặt bàn được dặn: khách xác nhận rồi mới ghi. Nó ghi ba lần. Dòng đầu tiên còn ghi lúc chưa biết tên, nên tên là dấu chấm hỏi. Và khách nói sáu rưỡi, nó ghi sáu giờ.
+== Ba: món bánh không có thật | tense
+@ paper : bot 9 point happy s0.85 ; view "a16a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi bánh cho người tiểu đường. Nó nói có, còn mời giới thiệu từng loại. Tiệm không hề bán món đó.
+== Bốn: cái quy định tự chế | tense
+@ paper : bot 9 point happy s0.85 ; view "a20b" zoom="68,38,31,31"
+Khách chê bánh cứng. Nó soạn thư nói theo quy định của tiệm thì không hoàn tiền. Tiệm chưa từng có quy định nào như vậy.
+== Bốn bài học | happy
+@ paper : bot 13 point ; table "Nó hỏng vì,Bài học|Tưởng chữ Mình là tên,Tả ô cần điền thật kỹ|Lời dặn không cản được tay,Khóa bằng cách ghi / đừng chỉ dặn|Muốn làm vừa lòng khách,Cho nó câu: em chưa biết|Cấm mà không chỉ lối,Cấm điều này thì nói làm điều kia" 62
+Bốn bài học. Ô nào cần điền thì tả thật kỹ. Lời dặn không cản được đôi tay, phải khóa bằng cách ghi sổ. Cho nó sẵn câu em chưa biết. Và đã cấm điều này thì phải chỉ nó làm điều kia.
+@ paper : bot 13 think ; card "Điểm chung của cả bốn|Câu trả lời nghe rất trơn tru|Không có chữ đỏ nào báo lỗi|Chỉ lộ ra khi mở sổ xem" 63 c=red
+Đáng sợ nhất là điểm chung: cả bốn lần, nó nói năng rất trơn tru, máy không báo lỗi gì hết. Chỉ khi mở sổ ra xem mới thấy.
+@ paper : bot 13 happy ; card "Não nhỏ hay não to?|Miu dùng não nhỏ chạy trong máy|Não to sẽ vấp ít hơn|Nhưng ít hơn không phải là không" 63 c=blue
+Miu dùng bộ não nhỏ chạy trong máy, nên nó vấp nhiều. Não to hơn sẽ vấp ít hơn. Nhưng ít hơn không phải là không.
+@ yellow : bot 24 up happy ; "Mở sổ ra xem, đừng nghe nó kể" 62 y20 s0.7
+Bài tập: mở sổ agent của bạn ra, đọc mười dòng gần nhất bằng mắt mình.
+Bài sau: bảng kiểm mười hai điểm trước khi cho chạy thật. Theo dõi Miu nhé.

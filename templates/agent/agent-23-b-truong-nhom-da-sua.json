@@ -1,0 +1,198 @@
+{
+  "name": "Tập 23b: Trưởng nhóm đưa đủ bài",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-28"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là trưởng nhóm của Tiệm bánh Miu. Việc viết bài thì giao cho tho_viet_bai. Việc tính tiền thì giao cho tho_tinh_tien. Không tự làm. Có đủ kết quả thì trả lời hai phần. BÀI ĐĂNG: chép nguyên văn bài của tho_viet_bai. TIỀN: kết quả của tho_tinh_tien. Cấm nói đã viết xong mà không chép bài ra.",
+          "enableStreaming": false
+        }
+      },
+      "id": "c6e86ea9-dbc3-550b-a026-fc01083389c2",
+      "name": "Trưởng nhóm",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "72beeb1d-e349-5c64-bc8d-0132b80e8bce",
+      "name": "Não trưởng nhóm",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Người viết bài đăng. Đưa vào chủ đề và thông tin cần có trong bài.",
+        "text": "={{ $fromAI('viec', `Việc cần làm, ghi đủ thông tin`, 'string') }}",
+        "options": {
+          "systemMessage": "Bạn viết bài đăng cho Tiệm bánh Miu. Tối đa 4 câu, tiếng Việt, gần gũi. Chỉ viết bài, không giải thích.",
+          "enableStreaming": false
+        }
+      },
+      "id": "b989cfda-7509-5ca5-9b66-fd35f4ae97b0",
+      "name": "tho_viet_bai",
+      "type": "@n8n/n8n-nodes-langchain.agentTool",
+      "typeVersion": 3,
+      "position": [
+        420,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Người tính tiền. Đưa vào phép tính hoặc đơn hàng kèm giá.",
+        "text": "={{ $fromAI('viec', `Việc cần làm, ghi đủ thông tin`, 'string') }}",
+        "options": {
+          "systemMessage": "Bạn tính tiền. Phải dùng may_tinh. Chỉ trả lời kết quả và cách tính.",
+          "enableStreaming": false
+        }
+      },
+      "id": "a33b96af-4990-58a0-956a-3a4db2fe1a31",
+      "name": "tho_tinh_tien",
+      "type": "@n8n/n8n-nodes-langchain.agentTool",
+      "typeVersion": 3,
+      "position": [
+        700,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "5dbe4973-3a00-57bb-81ca-a6af1102a841",
+      "name": "Não của thợ",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        420,
+        500
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "59006fad-61db-5530-bb30-eeee1cf88ce4",
+      "name": "may_tinh",
+      "type": "@n8n/n8n-nodes-langchain.toolCalculator",
+      "typeVersion": 1,
+      "position": [
+        800,
+        500
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trưởng nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não trưởng nhóm": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trưởng nhóm",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "tho_viet_bai": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trưởng nhóm",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "tho_tinh_tien": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trưởng nhóm",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não của thợ": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "tho_viet_bai",
+            "type": "ai_languageModel",
+            "index": 0
+          },
+          {
+            "node": "tho_tinh_tien",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "may_tinh": {
+      "ai_tool": [
+        [
+          {
+            "node": "tho_tinh_tien",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

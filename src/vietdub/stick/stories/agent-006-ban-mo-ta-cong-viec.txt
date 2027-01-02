@@ -1,0 +1,24 @@
+title: Xây AI Agent đầu tiên #06: Viết bản mô tả công việc cho agent
+about: Bản mô tả công việc năm phần cho agent, so trước và sau trên cùng một câu hỏi.
+series: Xây AI Agent đầu tiên | 6
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, system prompt, lời dặn cho AI agent
+short: 1-2 | Dặn 5 phần / nó khác liền | Viết lời dặn cho AI agent: 5 phần là đủ
+== Cùng một câu, hai người | mystery
+@ paper : bot 9 point happy s0.85 ; view "a06a" zoom="46,40,54,54"
+Khách hỏi: bánh kem bao nhiêu, mua hai cái có bớt không? Agent chưa ai dặn gì trả lời một trang. Nào là tùy địa điểm, nào là hãy gọi điện cho cửa hàng. Trời, chính nó là cửa hàng!
+@ paper : bot 9 point happy s0.85 ; view "a06b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Cũng bộ não đó, sau khi được dặn: bánh kem ba trăm năm mươi nghìn một cái, em không được giảm giá đâu chị, để em hỏi chị chủ. Ba câu, đúng việc.
+== Năm phần | happy
+@ paper : bot 13 point ; steps "Bản mô tả công việc|VIỆC: trả lời khách về bánh, giá, giờ|BIẾT: bảng giá, giờ mở cửa|NÓI: tối đa 3 câu, xưng em|CẤM: hứa giảm giá, đoán|KHÔNG BIẾT: để em hỏi chị chủ" 62
+Lời dặn có năm phần. Việc của bạn. Điều bạn biết. Cách nói. Điều cấm. Và khi không biết thì nói gì. Phần cuối là phần người ta hay quên nhất, mà lại quan trọng nhất.
+@ paper : bot 9 point happy s0.85 ; view "a06c" ring="35.6,73,31.7,18.4" zoom="32,48,40,48"
+Dán vào đâu? Bấm vào nút Trợ lý, phần Options, thêm System Message. Ô này lúc đầu chỉ có một câu tiếng Anh. Xóa đi, dán năm phần của bạn vào.
+== Mẹo nhỏ | happy
+@ paper : bot 13 happy ; card "Cho nó biết hôm nay ngày mấy|Nó không có đồng hồ|Chèn ngày giờ vào đầu lời dặn|{{ $now.toFormat('yyyy-MM-dd') }}" 63 c=green
+Một mẹo: AI không có đồng hồ. Muốn nó biết hôm nay ngày mấy thì phải chèn vào. Dòng trong hai dấu ngoặc nhọn này, n8n tự đổi thành ngày hôm nay.
+@ paper : bot 13 think ; table "Viết thế này,Đừng viết thế này|Tối đa 3 câu,Ngắn gọn súc tích|Xưng em / gọi mình,Thân thiện / chuyên nghiệp|Không hứa giảm giá,Cẩn thận về giá" 63
+Viết điều đo được. Tối đa ba câu thì nó hiểu. Ngắn gọn súc tích thì nó đoán.
+@ yellow : bot 24 up happy ; "Bài tập: viết phần KHÔNG BIẾT" 62 y20 s0.76
+Bài tập: viết năm phần cho việc của bạn. Viết phần không biết trước tiên.
+Bài sau: cho agent cái máy tính bỏ túi. Theo dõi Miu nhé.

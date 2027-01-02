@@ -1,0 +1,31 @@
+title: Xây AI Agent đầu tiên #09: Cho agent ghi vào bảng
+about: Cho agent tự ghi lịch hẹn vào bảng, và vì sao nó ghi tên khách là "Mình".
+series: Xây AI Agent đầu tiên | 9
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent ghi bảng, đặt lịch tự động
+short: 1-2 | Tên khách: / "Mình" là ai? | AI agent ghi lịch hẹn: khách tên "Mình" là ai?
+== Vị khách bí ẩn | mystery
+@ shop : bot 22 happy ; man 74 happy c=blue phone ; "Đặt cho mình 10 giờ mai nha" 50 y12 s0.8
+Khách nhắn: đặt cho mình mười giờ sáng mai nha. Agent đáp: em đặt xong rồi. Nhanh ghê! Mở sổ ra xem.
+@ paper : bot 9 point happy s0.85 ; view "a09e" zoom="3,8,78,78" ring="3.8,21,76,5.2"
+Mười giờ sáng mai, tên khách: Mình. Nó tưởng mình là tên người ta. Sáng mai tiệm gọi: mời anh Mình vô ghế, cả tiệm nhìn nhau.
+== Sửa ở đâu? | calm
+@ paper : bot 13 point ; card "Tả lại ô: tên khách|Cũ: Tên của khách|Mới: Tên riêng khách tự nói ra|Ví dụ: Lan, Hùng|Mình, em, chị KHÔNG phải tên" 63
+Không phải sửa lời dặn dài ngoằng. Mỗi ô mà AI phải điền đều có chỗ để tả ô đó là gì. Lúc đầu Miu tả có ba chữ: tên của khách. Sửa thành: tên riêng khách tự nói ra, ví dụ Lan, Hùng. Chữ mình, em, chị không phải là tên.
+== Thử lại | happy
+@ paper : bot 9 point happy s0.85 ; view "a09f" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Giờ nó hỏi tên trước. Khách nói tên Phong, nó mới ghi. Nhìn nhật ký: xem giờ trống trước, ghi sau. Đúng thứ tự.
+@ paper : bot 9 point happy s0.85 ; view "a09h" zoom="3,8,78,78" ring="3.8,31.3,76,5.2"
+Mở sổ: mười sáu giờ, Phong. Lần này thì đúng là một con người.
+== Hai cánh tay | happy
+@ paper : bot 9 point happy s0.85 ; view "a09g"
+Nó có hai cánh tay. Một cánh để xem, một cánh để ghi. Cánh để ghi chỉ ghi được vào ô đang trống, nên dù nó có lú, lịch của chị Lan vẫn còn nguyên.
+@ paper : bot 13 think ; card "Khóa từ trong sổ|Điều kiện: ô khách đang là chữ trống|Không trống thì không ghi được|Chắc hơn mọi lời dặn" 63 c=green
+Đó là mẹo quan trọng nhất hôm nay: khóa ngay trong cách ghi. Điều kiện là ô đó phải đang trống. Chắc hơn mọi lời dặn.
+== Một chỗ còn dở | calm
+@ paper : bot 13 think ; card "Để ý câu của khách|Phải nói lại cả ngày giờ lẫn tên|Vì nó quên câu trước rồi|Nó chưa có sổ nhớ" 63 c=orange
+Có để ý không, khách phải nói lại từ đầu: tên Phong, bốn giờ chiều mai. Tại nó quên mất câu trước rồi.
+@ yellow : bot 24 up happy ; "Bài tập: tả 3 ô cho kỹ" 62 y20 s0.85
+Bài tập: chọn ba ô trong sổ của bạn, tả mỗi ô một câu: là gì, ví dụ, và cái gì không phải.
+Bài sau: gắn sổ nhớ cho nó. Theo dõi Miu nhé.

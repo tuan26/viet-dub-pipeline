@@ -1,0 +1,26 @@
+title: Xây AI Agent đầu tiên #30: Giảm chi phí agent mà không giảm chất lượng
+about: Năm cách bớt tiền cho agent mà không làm nó dở đi, có số đo từng cách.
+series: Xây AI Agent đầu tiên | 30
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, giảm chi phí AI, tiết kiệm token
+short: 1-2 | Bớt công cụ / bớt hơn nửa tiền | 5 cách giảm tiền cho AI agent
+== Đi chợ mang theo cả tủ bếp | calm
+@ street clear : woman 20 sad c=pink ; 🧳 44 y60 s1.2 ; 🍳 58 y54 s0.9 ; 🔪 70 y54 s0.8 ; 🥢 80 y54 s0.8 ; "Đi mua hành mà?" 50 y12 s0.9
+Đi mua bó hành mà vác theo cả tủ bếp. Agent mười công cụ cũng vậy. Khách hỏi một câu, nó phải đọc hết mười tờ hướng dẫn. Miu đo: một nghìn bốn trăm sáu mươi mốt mẩu chữ. Để lại đúng một công cụ: năm trăm hai mươi lăm. Bớt gần hai phần ba, chưa đổi gì hết.
+== Năm cách | happy
+@ paper : bot 13 point ; steps "Xếp theo dễ làm|Bớt công cụ thừa|Cắt ngắn lời dặn|Cho sổ nhớ mỏng lại|Việc dễ giao não nhỏ|Câu hỏi lặp: trả lời sẵn" 63
+Năm cách, dễ làm trước. Bớt công cụ thừa. Cắt ngắn lời dặn. Cho sổ nhớ mỏng lại. Việc dễ giao não nhỏ. Và câu hỏi lặp hoài thì trả lời sẵn.
+== Đo thử | happy
+@ paper : bot 13 point ; table "Đổi gì,Trước,Sau|10 công cụ còn 1,1.461,525|Lời dặn ngắn lại 5 lần,988,224|Nhớ 20 lượt còn 5,1.524,549" 63 c=green
+Đây là số Miu đo trên cùng một câu hỏi. Ba cách đầu, cách nào cũng bớt hơn nửa. Mà không cách nào tốn tiền.
+@ paper : bot 13 think ; card "Cắt lời dặn: cắt gì?|Giữ: giá, giờ, điều cấm, câu không biết|Bỏ: câu khen, câu lặp lại|Bỏ: bạn là chuyên gia hàng đầu" 63 c=orange
+Cắt lời dặn thì cắt mấy câu kiểu bạn là chuyên gia hàng đầu thế giới. Giá tiền, giờ mở cửa, điều cấm, câu nói khi không biết thì giữ lại hết.
+== Câu hỏi lặp | happy
+@ shop : bot 22 point ; granny 74 happy phone ; "Mấy giờ mở cửa con?" 50 y12 s0.95
+Còn câu mấy giờ mở cửa, một ngày khách hỏi ba chục lần. Câu đó đâu cần AI. Đặt một nút lọc ở đầu: thấy chữ mở cửa thì gửi luôn câu soạn sẵn.
+== Đừng tiết kiệm chỗ này | tense
+@ paper : bot 14 pointup ; card "Không được bớt|Nút duyệt của người|Câu: em chưa biết|20 câu chấm điểm" 63 c=red
+Có ba thứ không được bớt: nút duyệt của người, câu em chưa biết, và hai mươi câu chấm điểm. Cắt xong cách nào cũng phải thi lại đủ hai mươi câu.
+@ yellow : bot 24 up happy ; "Bài tập: bỏ bớt 1 công cụ" 62 y20 s0.8
+Bài tập: mở agent của bạn, bỏ một công cụ cả tuần không ai đụng tới.
+Bài sau là bài dài: dựng trợ lý nghiên cứu. Theo dõi Miu nhé.

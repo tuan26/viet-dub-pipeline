@@ -1,0 +1,117 @@
+{
+  "name": "Tập 22: Người viết và người soát",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-27"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn viết bài đăng cho Tiệm bánh Miu. Tối đa 4 câu, tiếng Việt, gần gũi. Chỉ viết bài, không giải thích.",
+          "enableStreaming": false
+        }
+      },
+      "id": "25fe220e-c0ca-5396-9ee1-171997844460",
+      "name": "Người viết",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là người soát bài khó tính. Sự thật duy nhất: bánh su 8.000 đồng một cái, mua 10 cái tặng 1, áp dụng thứ Bảy. Soát từng câu: câu nào không có trong sự thật thì gạch bỏ. Trả lời hai phần: LỖI: (liệt kê ngắn) và BẢN SỬA: (bài đã sửa, tối đa 4 câu).",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "=Soát bài này:\n{{ $json.output }}"
+      },
+      "id": "2bd40354-c593-5b13-83bf-d3ec3abad269",
+      "name": "Người soát",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        560,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.5,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "4d33b6e7-9825-51d2-a7b9-722ae3bc1417",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        380,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Người viết",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Người viết": {
+      "main": [
+        [
+          {
+            "node": "Người soát",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Người viết",
+            "type": "ai_languageModel",
+            "index": 0
+          },
+          {
+            "node": "Người soát",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,39 @@
+title: Xây AI Agent đầu tiên #31: Dựng trợ lý nghiên cứu tự tìm, tự tóm, tự dẫn nguồn
+about: Dựng trợ lý nghiên cứu: tự tìm, đọc ba trang, tóm tắt có nguồn và nói rõ chỗ chưa tìm thấy.
+series: Xây AI Agent đầu tiên | 31
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI nghiên cứu, AI tóm tắt có nguồn
+short: 1-2 | Đọc 3 trang / trong 1 phút | Dựng trợ lý nghiên cứu bằng AI agent
+== Bán hoa Tết cần gì? | calm
+@ street clear : woman 24 think c=pink ; 🌸 48 y60 s1.2 ; 🌼 60 y62 s1.1 ; "Bán hoa Tết cần giấy gì?" 52 y12 s0.9
+Một chị muốn bán hoa Tết. Phải xin phép ở đâu, chợ hoa mở mấy ngày, phường nghỉ ngày nào, thuê chỗ bao nhiêu? Bốn câu, tìm cả buổi chiều. Giao cho agent, một phút bốn giây.
+@ paper : bot 9 point happy s0.85 ; view "a31a" zoom="52,42,48,48"
+Nó trả lời ba câu, câu nào cũng kèm nguồn. Còn câu thứ tư, tiền thuê chỗ, nó ghi: chưa tìm thấy. Đó là dòng Miu thích nhất.
+== Vì sao thích dòng đó? | happy
+@ paper : bot 13 happy ; card "CHƯA TÌM THẤY|Nó không bịa một con số|Bạn biết mình còn phải hỏi gì|Một cuộc gọi là xong" 63 c=green
+Vì bạn biết chính xác mình còn thiếu gì. Gọi một cuộc lên phường hỏi tiền thuê chỗ là đủ bộ. Nếu nó bịa một con số, bạn đâu có gọi.
+== Nó đã làm gì trong một phút? | mystery
+@ paper : bot 9 point happy s0.85 ; view "a31a" zoom="30,40,46,46" ring="32.6,40.8,20.1,59.2"
+Mở nhật ký. Nó tìm một lần. Nghĩ. Rồi mở ba trang, đọc hết. Nghĩ lần nữa, rồi mới viết. Đọc ba trang mới nói, chứ không nhìn cái tựa mà phán.
+== Dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "a31b"
+Cái máy thì bạn biết rồi: khung chat, não, một tay tìm, một tay đọc. Y như bài mười tám. Khác ở lời dặn.
+@ paper : bot 13 point ; steps "Lời dặn cho người đi tìm|Chia câu hỏi thành từng ý nhỏ|Mỗi ý: tìm, mở trang, đọc|Mỗi ý 1 dòng, kèm nguồn|Ý nào không có: CHƯA TÌM THẤY|Tối đa 12 bước" 63
+Lời dặn có năm ý. Chia câu hỏi thành từng ý nhỏ. Mỗi ý phải tìm, mở trang, đọc. Mỗi ý một dòng kèm nguồn. Ý nào không có thì ghi chưa tìm thấy. Và tối đa mười hai bước, kẻo nó đi lạc.
+== Hỏi sao cho nó tìm được? | calm
+@ paper : bot 13 think ; table "Hỏi thế này,Nên hỏi|Tìm hiểu về bán hoa,Xin phép / chợ hoa / ngày nghỉ / tiền thuê|Ở Việt Nam,Ở phường Hoa Mai|Mới nhất,Tết 2027" 63 c=orange
+Hỏi chung chung thì nó tìm chung chung. Kể rõ mấy ý cần biết, nói rõ ở đâu, và năm nào.
+== Ba lớp kiểm | tense
+@ paper : bot 14 pointup ; steps "Trước khi tin|Bấm từng nguồn, tìm đúng câu đó|Trang của ai? Đăng ngày nào?|Việc liên quan tiền, giấy tờ: gọi hỏi" 63 c=red
+Trước khi tin thì kiểm ba lớp. Bấm từng nguồn, tìm đúng câu đó. Coi trang đó của ai, đăng ngày nào. Và chuyện tiền, chuyện giấy tờ thì gọi điện hỏi lại.
+@ paper : bot 9 point happy s0.85 ; view "a18c"
+Nói thật với bạn: phường Hoa Mai không có thật. Mấy trang này Miu tự viết, để trong máy, cho bạn thấy nó chạy. Ra mạng thật sẽ rối hơn: trang cũ, trang quảng cáo, trang chép lại của nhau.
+== Khi ra mạng thật | calm
+@ paper : bot 13 point ; table "Gặp,Dặn thêm|Trang cũ,Chỉ lấy bài đăng trong 1 năm|Hai trang nói khác nhau,Ghi cả hai / nói rõ khác chỗ nào|Trang quảng cáo,Ưu tiên trang của cơ quan / trường / báo" 63
+Nên dặn thêm. Chỉ lấy bài trong một năm. Hai trang nói khác nhau thì ghi cả hai. Ưu tiên trang của cơ quan nhà nước, của trường, của báo.
+== Dùng vào việc gì? | happy
+@ paper : bot 13 happy ; card "Ba việc nên giao|So giá 3 nơi bán nguyên liệu|Gom thủ tục của một loại giấy tờ|Đọc 5 bài, tóm thành 1 trang" 63 c=blue
+Giao nó ba kiểu việc: so giá vài nơi, gom thủ tục một loại giấy tờ, đọc năm bài tóm thành một trang. Còn chẩn bệnh, kiện tụng, đầu tư thì đừng, đi hỏi người có nghề.
+@ yellow : bot 24 up happy ; "Bài tập: 4 ý cần biết" 62 y20 s0.9
+Bài tập: chọn một chuyện bạn đang định làm, viết ra bốn ý cần biết. Hỏi AI, và bắt nó ghi rõ ý nào chưa tìm thấy.
+Bạn định tìm chuyện gì? Viết ở dưới nhé. Bài sau: dạy agent nói tiếng Việt cho ra người Việt. Theo dõi Miu nhé.

@@ -1,0 +1,148 @@
+{
+  "name": "Tập 18: Agent tìm thông tin",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-22"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Bạn tìm thông tin cho người dùng. Luôn dùng tim_tin trước, rồi dùng doc_trang để đọc bài hợp nhất. Chỉ trả lời bằng điều có trong bài. Trả lời ngắn bằng tiếng Việt, cuối câu ghi Nguồn: địa chỉ bài đã đọc. Không thấy thì nói không thấy.",
+          "enableStreaming": false,
+          "maxIterations": 6
+        }
+      },
+      "id": "24d95513-1f0a-58a7-bf68-e909991cd183",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "7d7ef611-f1df-51ac-b2c6-44c933d954d9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Tìm trên trang tin. Trả về danh sách bài có liên quan, kèm địa chỉ từng bài.",
+        "url": "=http://localhost:8099/tim?hoi={{ encodeURIComponent($fromAI('tu_khoa', `2 đến 4 chữ quan trọng nhất cần tìm`, 'string')) }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "44854c8e-f4b2-532f-8542-a5f77820007c",
+      "name": "tim_tin",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        440,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "toolDescription": "Mở một bài và đọc nội dung. Đưa vào địa chỉ bắt đầu bằng http.",
+        "url": "={{ $fromAI('dia_chi', `Địa chỉ đầy đủ của bài cần đọc, lấy từ tim_tin`, 'string') }}",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "text"
+            }
+          }
+        }
+      },
+      "id": "547041e2-56b9-5f14-8b41-844bdbe236aa",
+      "name": "doc_trang",
+      "type": "n8n-nodes-base.httpRequestTool",
+      "typeVersion": 4.2,
+      "position": [
+        620,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "tim_tin": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "doc_trang": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

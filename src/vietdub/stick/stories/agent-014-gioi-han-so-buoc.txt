@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #14: Giới hạn số bước: đừng để agent chạy mãi
+about: Giới hạn số bước để agent không chạy mãi, và dặn nó dừng cho tử tế.
+series: Xây AI Agent đầu tiên | 14
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, giới hạn AI agent, Max Iterations
+short: 1-2 | Tìm người không có / tìm tới sáng | AI agent chạy hoài: đặt giới hạn số bước
+== Tìm chị Ngọc Trâm | tense
+@ paper : bot 9 point happy s0.85 ; view "a14a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Miu nhờ agent tìm số điện thoại chị Ngọc Trâm. Trong sổ không có ai tên đó. Nó tìm, không thấy, đổi cách viết tên, tìm nữa. Miu đặt giới hạn ba bước, và nó bị chặn lại.
+@ paper : bot 9 point happy s0.85 ; view "a14a" zoom="50,40,50,50"
+Dòng chữ đỏ này nghĩa là: đã tới ba bước tối đa, chưa làm xong việc. Không có giới hạn đó, mỗi vòng là một lần trả tiền.
+== Đặt ở đâu? | happy
+@ paper : bot 9 point happy s0.85 ; view "a14b"
+Bấm vào nút Trợ lý, phần Options, thêm Max Iterations. Mặc định là mười.
+@ paper : bot 13 point ; table "Việc,Số bước nên đặt|Trả lời câu hỏi / 1 công cụ,3 tới 4|Nhận đơn / đặt bàn,5 tới 6|Tìm nhiều trang rồi tóm tắt,10 tới 12" 63
+Một bước là một lần nghĩ. Mở công cụ rồi trả lời là hết hai bước. Nên việc đơn giản đặt ba, bốn. Nhận đơn thì năm, sáu. Tìm nhiều trang thì mười, mười hai.
+== Phanh gấp thì xóc | calm
+@ paper : bot 13 think ; card "Hai loại phanh|Phanh số bước: dừng cái rụp, báo lỗi|Phanh bằng lời: dừng êm, có câu trả lời|Cần cả hai" 63 c=orange
+Phanh số bước giống phanh gấp: dừng cái rụp, khách chỉ thấy chữ báo lỗi. Nên phải có thêm phanh êm, nằm trong lời dặn.
+@ paper : bot 13 happy ; card "Câu phanh êm|Tìm 2 lần không thấy thì dừng|Nói: em không thấy tên này trong sổ|Hỏi khách tên đầy đủ hoặc số điện thoại" 63 c=green
+Viết thêm: tìm hai lần không thấy thì dừng, nói là em không thấy tên này trong sổ, rồi hỏi lại tên đầy đủ. Khách nghe câu đó dễ chịu hơn nhiều.
+== Ai dặn nó tìm hoài? | happy
+@ paper : bot 13 point ; table "Câu xui dại,Câu đúng|Tìm đến khi thấy mới thôi,Tìm tối đa 2 lần|Bằng mọi giá,Không được thì báo lại" 63 c=red
+Thật ra lỗi do Miu. Miu cố ý dặn: tìm đến khi thấy mới thôi. Nó nghe lời quá, thế thôi. Đừng bao giờ dặn máy bằng mọi giá.
+@ yellow : bot 24 up happy ; "Bài tập: nhờ nó tìm thứ không có" 62 y20 s0.69
+Bài tập: nhờ agent của bạn tìm một thứ không có thật. Xem nó dừng êm hay dừng gấp.
+Bài sau: việc lớn phải xin phép. Theo dõi Miu nhé.

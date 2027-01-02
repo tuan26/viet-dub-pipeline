@@ -1,0 +1,25 @@
+title: Xây AI Agent đầu tiên #28: Ghi nhật ký: agent đã làm gì lúc 2 giờ sáng?
+about: Xem lại từng bước agent đã làm khi bạn đang ngủ, và đọc nhật ký trong hai phút.
+series: Xây AI Agent đầu tiên | 28
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, xem log AI agent, n8n executions
+short: 1-2 | 2 giờ sáng / nó làm gì? | Xem nhật ký AI agent: đêm qua nó làm gì?
+== Bạn ngủ, nó thì không | mystery
+@ city night : bot 24 happy ; 🌙 74 y30 s1.0 ; "2 giờ sáng" 50 y14 s1.1
+Hai giờ sáng, bạn ngủ. Agent vẫn đang trả lời khách. Sáng dậy, khách nhắn: hôm qua em hứa với chị vậy mà! Nó hứa gì? Mở nhật ký ra.
+@ paper : bot 9 point happy s0.85 ; view "a28a" zoom="3,8,54,54"
+n8n ghi lại từng lần chạy. Bấm chữ Executions ở trên cùng. Mỗi dòng là một câu khách nhắn: lúc nào, mất bao lâu, xong hay lỗi.
+== Đọc một lần chạy | happy
+@ paper : bot 9 point happy s0.85 ; view "a28a"
+Bấm vào một dòng, cả quy trình hiện lại đúng như lúc đó. Nút nào xanh là đã đi qua. Nút nào xám là chưa đụng tới. Ở đây cái tay ghi sổ màu xám: lần này nó không ghi gì hết.
+@ paper : bot 13 point ; steps "Đọc trong 2 phút|Khách nói gì?|Nó có mở đồ nghề nào không?|Đồ nghề trả về gì?|Câu trả lời có khớp không?" 63
+Đọc theo bốn câu. Khách nói gì. Nó có mở đồ nghề nào không. Đồ nghề trả về gì. Và câu trả lời có khớp với cái đó không.
+@ paper : bot 13 think ; table "Thấy gì,Thường là do|Không mở đồ nghề mà vẫn trả lời,Đoán / sửa lời dặn|Mở nhầm đồ nghề,Mô tả mơ hồ|Mở đúng / trả lời sai,Não yếu hoặc dữ liệu rối|Mở đi mở lại,Thiếu câu dặn dừng" 63 c=orange
+Từ đó ra bệnh. Không mở đồ nghề mà vẫn trả lời là đoán. Mở nhầm là mô tả mơ hồ. Mở đúng mà trả lời sai thì coi lại não, hoặc dữ liệu rối.
+== Giữ bao lâu? | calm
+@ paper : bot 13 happy ; card "Nhớ 3 điều|Nhật ký có lời khách: giữ kín|Chỉ giữ số ngày bạn cần|Đặt thư báo khi có lỗi" 63 c=blue
+Trong nhật ký có lời khách, có số điện thoại. Đừng cho người lạ xem, và đừng giữ mãi. Còn lỗi thì cho nó tự gửi thư báo, như bài xử lý lỗi bên loạt n8n.
+@ yellow : bot 24 up happy ; "Bài tập: đọc 5 lần chạy" 62 y20 s0.85
+Bài tập: mở Executions, đọc năm lần chạy bất kỳ theo bốn câu hỏi kia. Mỗi lần hai phút thôi.
+Bài sau: một agent tốn bao nhiêu tiền? Theo dõi Miu nhé.

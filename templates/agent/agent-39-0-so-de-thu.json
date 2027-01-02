@@ -1,0 +1,161 @@
+{
+  "name": "Tập 39: Tạo sổ để thử",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "gio_thu",
+        "columns": {
+          "column": [
+            {
+              "name": "ngay",
+              "type": "string"
+            },
+            {
+              "name": "gio",
+              "type": "string"
+            },
+            {
+              "name": "khach",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "cf36251a-6325-535b-8a93-ca7944cd0b04",
+      "name": "Tạo sổ nếu chưa có",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Sổ giờ mẫu của tiệm tóc cho ngày mai và ngày kia. Cột khach ghi \"trống\" là còn nhận.\nconst n = (k) => DateTime.now().plus({ days: k }).toFormat('yyyy-MM-dd');\nconst gio = (ngay, g, khach) => ({ json: { ngay, gio: g, khach } });\nreturn [\n  gio(n(1), '09:00', 'Lan'), gio(n(1), '10:00', 'trống'), gio(n(1), '14:00', 'Hạnh'), gio(n(1), '16:00', 'trống'),\n  gio(n(2), '09:00', 'trống'), gio(n(2), '14:00', 'Minh')\n];"
+      },
+      "id": "7296461d-431e-56cb-99dc-18bb907cbc9a",
+      "name": "Sáu dòng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "gio_thu"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ngay": "={{ $json.ngay }}",
+            "gio": "={{ $json.gio }}",
+            "khach": "={{ $json.khach }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ngay",
+              "displayName": "ngay",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "gio",
+              "displayName": "gio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "khach",
+              "displayName": "khach",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "218ea177-79b4-5a64-9f58-1b1ef593df87",
+      "name": "Ghi vào sổ",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Tạo sổ nếu chưa có",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo sổ nếu chưa có": {
+      "main": [
+        [
+          {
+            "node": "Sáu dòng mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sáu dòng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Ghi vào sổ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

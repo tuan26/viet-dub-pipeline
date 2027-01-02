@@ -1,0 +1,311 @@
+{
+  "name": "Tập 43: Đợi trả lời rồi làm tiếp",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "ten",
+              "value": "Lan",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "gio",
+              "value": "10:00 ngày mai",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "0ee1df83-7292-58f9-97db-63283fc7f18f",
+      "name": "Một lịch hẹn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        200,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "email",
+        "operation": "sendAndWait",
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "lan@example.com",
+        "subject": "Tiệm tóc Miu nhắc lịch hẹn",
+        "message": "=Chào {{ $json.ten }}, mình hẹn {{ $json.gio }}. Mình có tới được không? Bấm nút rồi nhắn lại giúp tiệm nhé.",
+        "responseType": "freeText",
+        "options": {
+          "messageButtonLabel": "Trả lời tiệm",
+          "limitWaitTime": {
+            "values": {
+              "limitType": "afterTimeInterval",
+              "resumeAmount": 2,
+              "resumeUnit": "days"
+            }
+          },
+          "appendAttribution": false
+        }
+      },
+      "id": "ca5bdf5b-8b29-5f1e-8fcc-3f402e25f89b",
+      "name": "Hỏi và đợi",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        400,
+        0
+      ],
+      "webhookId": "miu-doi-43"
+    },
+    {
+      "parameters": {
+        "inputText": "={{ $json.data?.text ?? 'không trả lời' }}",
+        "categories": {
+          "categories": [
+            {
+              "category": "Tới được",
+              "description": "Khách đồng ý giữ lịch"
+            },
+            {
+              "category": "Đổi giờ",
+              "description": "Khách muốn giờ khác, ngày khác"
+            },
+            {
+              "category": "Hủy",
+              "description": "Khách không tới nữa"
+            },
+            {
+              "category": "Không rõ",
+              "description": "Không trả lời hoặc không hiểu"
+            }
+          ]
+        },
+        "options": {
+          "enableAutoFixing": false
+        }
+      },
+      "id": "f5b567c9-161b-57ec-b0a0-4b496343ab72",
+      "name": "Khách muốn gì?",
+      "type": "@n8n/n8n-nodes-langchain.textClassifier",
+      "typeVersion": 1.1,
+      "position": [
+        620,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "4e761d18-24b8-5338-bc5a-442b38f6dfd4",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        640,
+        280
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "Giữ lịch",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "c752365c-c537-52c0-bac1-3cec54f552ae",
+      "name": "Giữ lịch",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        -240
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=Gọi khách đổi giờ. Khách viết: {{ $json.data.text }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "490e61e0-f411-5034-899a-aba9f8fb8caa",
+      "name": "Báo chủ tiệm đổi giờ",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "Trả giờ này lại thành trống",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "c5f1b9fa-364d-5861-8bbf-ed09c3c9976b",
+      "name": "Trả lại giờ trống",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "Khách chưa trả lời, gọi điện",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "18cf17e3-3eac-54ee-b406-8398122e0e91",
+      "name": "Gọi điện cho khách",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        980,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Một lịch hẹn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Một lịch hẹn": {
+      "main": [
+        [
+          {
+            "node": "Hỏi và đợi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hỏi và đợi": {
+      "main": [
+        [
+          {
+            "node": "Khách muốn gì?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Khách muốn gì?": {
+      "main": [
+        [
+          {
+            "node": "Giữ lịch",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Báo chủ tiệm đổi giờ",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Trả lại giờ trống",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Gọi điện cho khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Khách muốn gì?",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

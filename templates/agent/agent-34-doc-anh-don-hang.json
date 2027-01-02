@@ -1,0 +1,205 @@
+{
+  "name": "Tập 34: Đọc ảnh chụp đơn hàng",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "allowFileUploads": true,
+          "allowedFilesMimeTypes": "image/*"
+        }
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-44"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn đọc ảnh chụp tờ giấy đặt bánh. Chép đúng chữ nhìn thấy, không đoán. Chỗ nào mờ hay không chắc thì ghi [?].",
+          "enableStreaming": false,
+          "passthroughBinaryImages": true
+        },
+        "promptType": "define",
+        "text": "={{ $json.chatInput }}",
+        "hasOutputParser": true
+      },
+      "id": "d29b6542-afcc-5a48-8c45-b36eb0e36f98",
+      "name": "Đọc ảnh",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "3987e044-522c-5b94-8a1c-4d93e9fd26b9",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        180,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "jsonSchemaExample": "{\n  \"ten\": \"Lan\",\n  \"dien_thoai\": \"0900000001\",\n  \"mon\": [\n    {\n      \"ten_mon\": \"Bánh kem\",\n      \"so_luong\": 2\n    }\n  ],\n  \"ngay_lay\": \"9/1\",\n  \"cho_khong_chac\": \"không\"\n}"
+      },
+      "id": "0b195d02-2915-5a7e-801c-422f959214e3",
+      "name": "Khuôn đơn hàng",
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        400,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "fieldToSplitOut": "output.mon",
+        "include": "allOtherFields",
+        "options": {}
+      },
+      "id": "221b381d-f508-598d-97c1-4978e0f6b64e",
+      "name": "Mỗi món một dòng",
+      "type": "n8n-nodes-base.splitOut",
+      "typeVersion": 1,
+      "position": [
+        560,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "ten",
+              "value": "={{ $json.output.ten }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "dien_thoai",
+              "value": "={{ $json.output.dien_thoai }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "mon",
+              "value": "={{ $json['output.mon'].ten_mon }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "so_luong",
+              "value": "={{ $json['output.mon'].so_luong }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "ngay_lay",
+              "value": "={{ $json.output.ngay_lay }}",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "cho_khong_chac",
+              "value": "={{ $json.output.cho_khong_chac }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "932f1579-22d2-5be8-913f-ab71c2afd7e6",
+      "name": "Thành dòng trong bảng",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Đọc ảnh",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đọc ảnh": {
+      "main": [
+        [
+          {
+            "node": "Mỗi món một dòng",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mỗi món một dòng": {
+      "main": [
+        [
+          {
+            "node": "Thành dòng trong bảng",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Đọc ảnh",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Khuôn đơn hàng": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "Đọc ảnh",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

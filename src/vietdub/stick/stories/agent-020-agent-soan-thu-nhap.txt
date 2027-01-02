@@ -1,0 +1,28 @@
+title: Xây AI Agent đầu tiên #20: Agent soạn thư nháp, người bấm gửi
+about: Agent soạn nháp, người đọc và bấm gửi: vì sao bước đọc không được bỏ.
+series: Xây AI Agent đầu tiên | 20
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI viết email, thư nháp tự động
+short: 1-2 | Thư nháp này / suýt mất khách | AI soạn thư nháp, người bấm gửi: đừng bỏ bước này
+== Lá thư lịch sự mà chết người | tense
+@ paper : bot 9 point happy s0.85 ; view "a20b" zoom="68,38,31,31"
+Khách chê hai mươi ổ bánh mì cứng. Agent soạn thư trả lời: theo quy định của tiệm, chúng tôi sẽ giữ lại số bánh để kiểm tra, và không thể hoàn tiền. Lịch sự, trôi chảy. Chỉ có điều tiệm không hề có quy định đó!
+Miu dặn nó: không hứa hoàn tiền. Nó hiểu thành: từ chối hoàn tiền, rồi tự bịa luôn một cái quy định. Gửi lá này đi là mất khách.
+== Nên mới cần sổ nháp | happy
+@ paper : bot 9 point happy s0.85 ; view "a20a" ring="53.3,28.4,20,15" zoom="38.3,10.9,50,50"
+Vì vậy nút cuối cùng ở đây không phải là nút gửi. Nó là nút cất vào sổ.
+@ paper : bot 9 point happy s0.85 ; view "a20c" zoom="3,8,62,62"
+Mỗi dòng có thư của khách, bản nháp, và chữ chờ duyệt. Bạn uống cà phê, đọc từng cái, sửa, rồi mới gửi.
+== Sửa lời dặn | happy
+@ paper : bot 13 point ; card "Dặn lại cho đủ|Khách đòi tiền: chỉ xin lỗi|Nói: chị chủ sẽ gọi lại|Không được nói tiệm có quy định" 63 c=green
+Cấm thôi chưa đủ, phải nói nên làm gì thay vào. Khách đòi tiền thì chỉ xin lỗi, và nói chị chủ sẽ gọi. Thêm một dòng: không được nói tiệm có quy định nào.
+@ paper : bot 9 point happy s0.85 ; view "a20d" zoom="60,14,40,40"
+Chạy lại: thư xin lỗi ngoan rồi, hết bịa quy định. Mà coi lá thứ nhất kìa: bảy trăm nghìn một tầng. Giá đúng là ba trăm năm mươi. Hết lỗi này lòi lỗi kia, nên người vẫn phải đọc.
+@ paper : bot 13 happy ; card "Chừa chỗ trống|Điều không biết: [CHỦ TIỆM ĐIỀN]|Nhìn ngoặc vuông là biết phải điền|Còn ngoặc là chưa được gửi" 63 c=blue
+Cái hay nên giữ: chỗ nào không biết thì nó để ngoặc vuông cho chủ tiệm điền. Còn ngoặc là chưa được gửi.
+== Đọc nháp nhanh | calm
+@ paper : bot 14 pointup ; steps "Đọc nháp trong 20 giây|Có hứa gì không?|Có nói quy định nào không?|Ngày, giờ, số tiền|Còn ngoặc vuông không?" 63 c=orange
+Đọc nháp không cần đọc hết. Dò bốn chỗ: có hứa gì, có nói quy định nào, ngày giờ số tiền, và còn ngoặc vuông không.
+@ yellow : bot 24 up happy ; "Bài tập: thư khó nhất tháng này" 62 y20 s0.71
+Bài tập: lấy lá thư khó trả lời nhất tháng này, xóa tên khách, cho agent soạn nháp. Gạch chân chỗ nó hứa giùm bạn.
+Bài sau là bài dài: ghép hết lại thành trợ lý hộp thư buổi sáng. Theo dõi Miu nhé.

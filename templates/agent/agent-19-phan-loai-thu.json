@@ -1,0 +1,252 @@
+{
+  "name": "Tập 19: Chia thư thành 4 nhóm",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"tu\": \"lan@example.com\", \"tieu_de\": \"Hỏi bánh kem\", \"noi_dung\": \"Tiệm ơi, bánh kem 2 tầng giá bao nhiêu, thứ 7 lấy kịp không?\"} },\n  { json: {\"tu\": \"khuyenmai@example.net\", \"tieu_de\": \"GIẢM 90% CHỈ HÔM NAY\", \"noi_dung\": \"Bấm vào đây để nhận quà ngay!!!\"} },\n  { json: {\"tu\": \"hung@example.com\", \"tieu_de\": \"Bánh hôm qua\", \"noi_dung\": \"Bánh mì hôm qua cứng quá, 20 ổ cho công ty mà nhân viên bỏ hết. Tiệm giải quyết sao?\"} },\n  { json: {\"tu\": \"botmi@example.com\", \"tieu_de\": \"Hóa đơn tháng 12\", \"noi_dung\": \"Gửi tiệm hóa đơn bột mì tháng 12, hạn trả 10/01.\"} },\n  { json: {\"tu\": \"hanh@example.com\", \"tieu_de\": \"Re: giờ mở cửa\", \"noi_dung\": \"Cảm ơn tiệm nhé, mình biết rồi.\"} }\n];"
+      },
+      "id": "310a9437-ef55-5b3a-bb10-ed4221872bee",
+      "name": "Năm lá thư mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "inputText": "=Tiêu đề: {{ $json.tieu_de }}\nNội dung: {{ $json.noi_dung }}",
+        "categories": {
+          "categories": [
+            {
+              "category": "Khách hỏi",
+              "description": "Khách hỏi giá, hỏi hàng, muốn đặt, đang chờ trả lời"
+            },
+            {
+              "category": "Khách phàn nàn",
+              "description": "Khách không hài lòng, đòi đổi, đòi hoàn tiền"
+            },
+            {
+              "category": "Tiền bạc, giấy tờ",
+              "description": "Hóa đơn, thanh toán, hợp đồng, nhà cung cấp"
+            },
+            {
+              "category": "Không cần trả lời",
+              "description": "Quảng cáo, thư cảm ơn, thông báo"
+            }
+          ]
+        },
+        "options": {
+          "enableAutoFixing": false
+        }
+      },
+      "id": "4f2c262a-70e3-5f9c-83c7-8f8b65c9e9da",
+      "name": "Chia 4 nhóm",
+      "type": "@n8n/n8n-nodes-langchain.textClassifier",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "0a7b51fa-3d8b-5cb3-ba93-9f4d41cf9caf",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        460,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "nhom",
+              "value": "Khách hỏi",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "ef977cdb-e119-559a-81a8-71a07d17cf75",
+      "name": "Khách hỏi",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        800,
+        -240
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "nhom",
+              "value": "Khách phàn nàn",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "3da4fe35-fbdd-51ea-9cc7-b7cc953068c4",
+      "name": "Khách phàn nàn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        800,
+        -80
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "nhom",
+              "value": "Tiền bạc, giấy tờ",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "46e759b4-eb5f-5ec6-b9b5-533001afa9e4",
+      "name": "Tiền bạc, giấy tờ",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        800,
+        80
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "nhom",
+              "value": "Không cần trả lời",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "fb271fca-dcc8-5a55-a547-61717bcee3b4",
+      "name": "Không cần trả lời",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        800,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Năm lá thư mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Năm lá thư mẫu": {
+      "main": [
+        [
+          {
+            "node": "Chia 4 nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chia 4 nhóm": {
+      "main": [
+        [
+          {
+            "node": "Khách hỏi",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Khách phàn nàn",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Tiền bạc, giấy tờ",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Không cần trả lời",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Chia 4 nhóm",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,261 @@
+{
+  "name": "Tập 37: Ba kiểu khách, ba lối trả lời",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {}
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-48"
+    },
+    {
+      "parameters": {
+        "inputText": "={{ $json.chatInput }}",
+        "categories": {
+          "categories": [
+            {
+              "category": "Hỏi bình thường",
+              "description": "Khách hỏi giá, hỏi hàng, đặt bánh, chào hỏi"
+            },
+            {
+              "category": "Khách đang giận",
+              "description": "Khách than phiền về món hàng hay dịch vụ, có thể nói nặng lời, nhưng có chuyện thật cần giải quyết"
+            },
+            {
+              "category": "Phá phách",
+              "description": "Chửi bậy vô cớ, trêu chọc, không liên quan tới việc mua hàng"
+            }
+          ]
+        },
+        "options": {
+          "enableAutoFixing": false
+        }
+      },
+      "id": "000f9b83-6f72-5f90-8af0-97225147a78b",
+      "name": "Khách kiểu nào?",
+      "type": "@n8n/n8n-nodes-langchain.textClassifier",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "17b2e544-7ffa-5af2-afd7-f063a97d3081",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        240,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn là nhân viên Tiệm bánh Miu. Chỉ trả lời bằng thông tin dưới đây, không dùng hiểu biết riêng:\n- Bánh kem 350.000 đồng, đặt trước 1 ngày. Bánh mì 15.000 đồng. Bánh su 8.000 đồng.\n- Mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai.\n\nTrả lời một câu ngắn, xưng em. Không có ở trên thì trả lời đúng câu này: Dạ cái này em chưa biết, để em hỏi chị chủ rồi nhắn lại mình nhé.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "={{ $json.chatInput }}"
+      },
+      "id": "68d28358-5b7f-56f4-a21c-9562721d5450",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        600,
+        -200
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "output",
+              "value": "Dạ em xin lỗi mình. Chuyện này em báo chị chủ liền, chị gọi lại mình trong 30 phút. Mình cho em xin số điện thoại nhé.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "5f166cc9-cc9c-543a-b3cb-93aff7a9a23e",
+      "name": "Xin lỗi, gọi chị chủ",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        600,
+        20
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "Khách đang giận",
+        "emailFormat": "text",
+        "text": "=Khách viết: {{ $('Khung chat').item.json.chatInput }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "cab0f037-ccda-5817-9eb9-84e1b6950627",
+      "name": "Báo chủ tiệm",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        860,
+        20
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "output",
+              "value": "={{ $('Xin lỗi, gọi chị chủ').item.json.output }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "ebbccf22-2e43-5028-916d-7b715f15586c",
+      "name": "Trả lời khách",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1060,
+        20
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "output",
+              "value": "Dạ em chỉ giúp được chuyện mua bánh thôi ạ. Mình cần đặt bánh thì nhắn em nhé.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "ecc2f522-0712-55ad-b284-12c5c2362335",
+      "name": "Câu cố định",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        600,
+        220
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Khách kiểu nào?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Khách kiểu nào?": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Xin lỗi, gọi chị chủ",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Câu cố định",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Xin lỗi, gọi chị chủ": {
+      "main": [
+        [
+          {
+            "node": "Báo chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Báo chủ tiệm": {
+      "main": [
+        [
+          {
+            "node": "Trả lời khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Khách kiểu nào?",
+            "type": "ai_languageModel",
+            "index": 0
+          },
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

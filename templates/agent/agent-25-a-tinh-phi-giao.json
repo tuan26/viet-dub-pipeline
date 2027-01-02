@@ -1,0 +1,59 @@
+{
+  "name": "Tập 25a: Tính phí giao hàng (quy trình con)",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "quan"
+            },
+            {
+              "name": "tong_don"
+            }
+          ]
+        }
+      },
+      "id": "f5820c7f-b4d7-50e3-8eb6-996642d8138c",
+      "name": "Khi được gọi",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Luật của tiệm: đơn từ 500.000 đồng thì miễn phí. Quận gần 15.000, còn lại 30.000.\nconst gan = ['bình thạnh', 'phú nhuận', 'gò vấp'];\nconst quan = String($json.quan).toLowerCase();\nconst tong = Number(String($json.tong_don).replace(/\\D/g, ''));\nlet phi = gan.some((q) => quan.includes(q)) ? 15000 : 30000;\nif (tong >= 500000) phi = 0;\nreturn { json: { quan: $json.quan, tong_don: tong, phi_giao: phi } };"
+      },
+      "id": "013e2869-ea87-5933-b9ad-638caed77c3b",
+      "name": "Tính phí",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Khi được gọi": {
+      "main": [
+        [
+          {
+            "node": "Tính phí",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

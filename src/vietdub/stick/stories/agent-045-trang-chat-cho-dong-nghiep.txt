@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #45: Đưa agent cho đồng nghiệp dùng
+about: Biến agent thành một trang chat có đường dẫn, và ba điều phải khóa trước khi gửi ai.
+series: Xây AI Agent đầu tiên | 45
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, n8n hosted chat, chia sẻ chatbot
+short: 1-2 | Gửi 1 đường dẫn / cả tiệm dùng được | Đưa AI agent cho đồng nghiệp dùng bằng 1 đường dẫn
+== Không ai muốn mở n8n | happy
+@ office : man 20 think c=blue ; woman 76 sad c=pink ; "Bấm vô đâu đây trời?" 50 y12 s0.9
+Bạn khoe agent với đồng nghiệp. Họ mở n8n lên, thấy một đống ô với dây, rồi lặng lẽ đóng lại. Họ đâu cần coi bếp, họ chỉ muốn ăn.
+@ paper : bot 9 point happy s0.85 ; view "a45a"
+Nên đưa họ cái này: một trang chat sạch sẽ, có tên, có lời chào, có chỗ gõ. Gửi một đường dẫn là xong.
+== Bật lên | happy
+@ paper : bot 9 point happy s0.85 ; view "a45b" zoom="0,10,48,48" ring="3,31.5,40,8"
+Mở nút khung chat. Bật dòng Make Chat Publicly Available, chọn kiểu Hosted Chat. Đường dẫn hiện ở trên cùng. Bấm Publish thì nó mới sống.
+@ paper : bot 13 happy ; card "Đặt cho dễ hiểu|Tên: Trợ lý Tiệm bánh Miu|Nói rõ: đây là máy trả lời|Gợi sẵn 1 câu hỏi mẫu" 63 c=blue
+Viết ba thứ cho người mới: tên trang, câu nói rõ đây là máy trả lời, và một câu hỏi mẫu để họ bấm thử. Không có câu mẫu là họ ngồi nhìn.
+== Câu đầu tiên đã trật | mystery
+@ paper : bot 13 think ; card "Hỏi: bánh kem bao nhiêu?|Giá nằm ngay trong lời dặn|Nó đáp: dạ cái này em chưa biết|Nhát quá cũng là lỗi" 63 c=orange
+Lúc Miu thử, câu đầu tiên đã trật. Hỏi giá bánh kem, giá nằm ngay trong lời dặn, mà nó đáp: em chưa biết. Dặn đừng bịa kỹ quá, nó đâm ra nhát.
+@ paper : bot 13 point ; card "Viết lại thành 2 ngăn|ĐIỀU BẠN BIẾT: mỗi dòng 1 giá|CÁCH TRẢ LỜI: có thì nói ngay|Không có: nói câu soạn sẵn" 63 c=green
+Miu chia lời dặn ra hai ngăn: điều bạn biết, và cách trả lời. Có thì nói ngay, không có mới nói câu soạn sẵn. Hỏi lại là nó đọc giá liền.
+== Khóa trước khi gửi | tense
+@ paper : bot 14 pointup ; steps "3 điều phải khóa|Authentication: đặt tên và mật khẩu|Chỉ gắn công cụ xem, khoan gắn ghi|Đặt trần tiền ở hãng AI" 63 c=red
+Đường dẫn mà không khóa thì ai có cũng xài được, và tiền thì bạn trả. Mục Authentication, đổi từ None sang có mật khẩu. Chỉ gắn công cụ để xem. Và đặt trần tiền mỗi tháng.
+@ paper : bot 13 think ; card "Vì sao máy khác mở không được?|Đường dẫn có chữ localhost|Nghĩa là: chỉ trong máy này|Cần n8n có địa chỉ trên mạng" 63 c=orange
+Đồng nghiệp bấm mà không mở được? Nhìn đường dẫn, thấy chữ localhost là nó chỉ sống trong máy của bạn. Muốn người khác vào thì n8n phải nằm ở nơi có địa chỉ trên mạng.
+@ yellow : bot 24 up happy ; "Bài tập: viết câu chào" 62 y20 s0.8
+Bài tập: viết câu chào và một câu hỏi mẫu cho agent của bạn. Đưa một người chưa biết gì dùng thử, ngồi im mà nhìn họ.
+Bài sau: bộ não sập thì sao? Theo dõi Miu nhé.

@@ -1,0 +1,245 @@
+{
+  "name": "Tập 36b: Agent nhắc việc, hạn gần đứng trước",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "d84a356b-cbec-55b2-8a9a-73ca4f141d18",
+      "name": "7 giờ mỗi sáng",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const n = (k) => DateTime.now().plus({ days: k }).toFormat('yyyy-MM-dd');\n// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nconst viec = [['Trả tiền bột mì', 1], ['Gia hạn tên miền', 9], ['Đóng tiền điện', 0], ['Khám răng cho bé', 2]];\nreturn viec.map(([ten, k]) => ({ json: { viec: ten, han: n(k), con_ngay: k } }));"
+      },
+      "id": "f0ada51c-7c6e-519a-a940-6c6801a37d36",
+      "name": "Sổ việc",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        200,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.con_ngay }}",
+              "rightValue": 2,
+              "operator": {
+                "type": "number",
+                "operation": "lte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "e16859f2-8fe8-5f7e-8249-55f25f1ed5a9",
+      "name": "Còn 2 ngày trở lại",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        400,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "sortFieldsUi": {
+          "sortField": [
+            {
+              "fieldName": "con_ngay",
+              "order": "ascending"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "1a1977f3-4686-58aa-9b6e-f919df1dc5b2",
+      "name": "Hạn gần đứng trước",
+      "type": "n8n-nodes-base.sort",
+      "typeVersion": 1,
+      "position": [
+        600,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const ds = $input.all().map((v) => `${v.json.viec}, hạn ${v.json.han}, còn ${v.json.con_ngay} ngày`);\nreturn ds.length ? [{ json: { ds: ds.join('\\n') } }] : [];"
+      },
+      "id": "0986819f-1097-5549-8537-f10f82381146",
+      "name": "Gom thành một",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        800,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Viết tin nhắc việc buổi sáng. Giữ đúng thứ tự đã cho. Xưng mình, gọi người đọc là bạn. Mỗi việc một dòng, có hạn. Không thêm việc nào ngoài danh sách. Thân mật, dưới 60 chữ, tiếng Việt, không dùng dấu sao.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "=Việc:\n{{ $json.ds }}"
+      },
+      "id": "01569c5e-48f6-5f02-94ce-b70452a00e9b",
+      "name": "Viết lời nhắc",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        1000,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.4,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "6ed7b7ae-5098-526f-8b8e-5f8ae2f7e2f8",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        1020,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "Việc hôm nay",
+        "emailFormat": "text",
+        "text": "={{ $json.output }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "9b8884db-38a8-530e-999e-2efeb92d9f7b",
+      "name": "Gửi cho mình",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1320,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "7 giờ mỗi sáng": {
+      "main": [
+        [
+          {
+            "node": "Sổ việc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sổ việc": {
+      "main": [
+        [
+          {
+            "node": "Còn 2 ngày trở lại",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Còn 2 ngày trở lại": {
+      "main": [
+        [
+          {
+            "node": "Hạn gần đứng trước",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hạn gần đứng trước": {
+      "main": [
+        [
+          {
+            "node": "Gom thành một",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gom thành một": {
+      "main": [
+        [
+          {
+            "node": "Viết lời nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Viết lời nhắc": {
+      "main": [
+        [
+          {
+            "node": "Gửi cho mình",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Viết lời nhắc",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #04: Dựng agent đầu tiên trong n8n
+about: Dựng agent đầu tiên trong n8n: khung chat, nút AI Agent, một bộ não.
+series: Xây AI Agent đầu tiên | 4
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: Ollama: qwen3.5 | https://ollama.com/library/qwen3.5
+tags: AI agent, n8n AI agent, tự động hóa, dựng AI agent n8n, AI Agent node
+short: 1-2 | Agent đầu tiên / chỉ 3 nút | Dựng AI agent đầu tiên trong n8n: 3 nút
+== Ba nút, mười phút | happy
+@ paper : bot 9 point happy s0.85 ; view "a04b"
+Đây là agent đầu tiên của bạn. Chỉ có ba nút. Khung chat để nói. Trợ lý ở giữa. Và bộ não treo ở dưới. Dựng chừng mười phút.
+== Dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "a04d"
+Mở một quy trình mới, bấm dấu cộng, gõ AI Agent rồi chọn. n8n tự gắn luôn khung chat đằng trước cho bạn. Bấm dấu cộng dưới chữ Chat Model để chọn não.
+@ paper : bot 9 point happy s0.85 ; view "a04c" zoom="30,8,40,40"
+Miu chọn Ollama, là bộ não chạy ngay trong máy. Ô Model ghi qwen ba chấm năm, bản bốn tỉ. Nút Enable Thinking thì tắt cho nhanh.
+@ paper : bot 13 point ; table "Não,Cần gì|Ollama trong máy,Máy từ 8 GB RAM / miễn phí / chậm|OpenAI / Gemini / Claude,Khóa API / trả theo lượng chữ" 63
+Bạn dùng não nào cũng được. Não trong máy thì miễn phí, hơi chậm. Não trên mạng thì cần khóa API và trả tiền theo lượng chữ. Cách dựng y như nhau, chỉ đổi đúng một nút.
+== Nói câu đầu tiên | happy
+@ paper : bot 9 point happy s0.85 ; view "a04a" zoom="46,40,54,54"
+Bấm Open chat, gõ: bạn giúp được gì cho tiệm bánh nhỏ của mình? Nó trả lời. Dài dằng dặc, hơn một phút mới xong.
+@ paper : bot 13 think ; card "Nó chạy, nhưng chưa xài được|Nói dài|Chưa biết tiệm bạn bán gì|Chưa có tay, chưa có sổ" 63 c=orange
+Vậy là sống rồi. Nhưng nó giống người mới tới, đứng giữa tiệm, chưa ai dặn gì. Nó chưa biết tiệm bạn bán bánh gì, giá bao nhiêu.
+@ paper : bot 13 happy ; card "Kẹt thì dò|Chat Model còn trống|Ollama chưa mở|Khóa API sai: lỗi 401" 63 c=blue
+Nếu kẹt: dò xem ô Chat Model đã chọn chưa, Ollama đã mở chưa, hay khóa API có chép thiếu chữ không.
+@ yellow : bot 24 up happy ; "Bài tập: cho nó sống dậy" 62 y20 s0.9
+Bài tập: dựng đúng ba nút này, hỏi một câu, chụp màn hình để dành. Sau này nhìn lại vui lắm.
+Bài sau: chọn bộ não nào cho hợp? Theo dõi Miu nhé.

@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #29: Tính tiền một agent: mỗi cuộc trò chuyện tốn bao nhiêu
+about: Tự tính một agent tốn bao nhiêu mỗi tháng, bằng số đo thật và một phép nhân.
+series: Xây AI Agent đầu tiên | 29
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, chi phí AI agent, token là gì
+short: 1-2 | Khách nói 1 câu / AI đọc 20 lần | Một AI agent tốn bao nhiêu tiền mỗi tháng?
+== Cái đồng hồ nhảy số | mystery
+@ street clear : bot 20 happy ; 🚕 50 y58 s1.5 ; 💸 74 y40 s0.9 float ; "Đồng hồ nhảy số" 50 y12 s1.0
+Agent giống đi taxi: không thấy đồng hồ thì về nhà mới giật mình. Khách hỏi một câu ngắn, bánh kem bao nhiêu, mua hai cái có bớt không. Miu đo thử: câu đó hai mươi bảy mẩu chữ. Mà AI phải đọc tới năm trăm hai mươi lăm mẩu.
+@ paper : bot 13 point ; table "AI phải đọc,Số mẩu chữ|Câu của khách,27|Thêm lời dặn 102 chữ,224|Thêm 1 công cụ,525|Thêm 10 công cụ,1.461" 63
+Gần hai mươi lần! Vì lần nào nó cũng đọc lại cả lời dặn, cả tờ hướng dẫn của từng công cụ, rồi mới tới câu của khách.
+== Mẩu chữ là gì? | calm
+@ paper : bot 13 happy ; card "Mẩu chữ, tiếng Anh là token|AI cắt câu ra từng mẩu nhỏ|1 chữ Việt thường là 1 tới 3 mẩu|Hãng tính tiền theo mẩu" 63 c=blue
+Hãng nào cũng tính tiền theo mẩu chữ, họ gọi là token. Đọc vào một giá, viết ra một giá, viết thường đắt hơn.
+== Nhân ba bước | happy
+@ paper : bot 14 pointup ; steps "Tính cho tiệm của bạn|Mỗi câu khách: nghĩ 2 lần, khoảng 1.100 mẩu|100 câu một ngày: 110.000 mẩu|30 ngày: 3,3 triệu mẩu" 63 c=green
+Tính nhé. Có dùng công cụ thì mỗi câu nó nghĩ hai lần, khoảng một nghìn một trăm mẩu. Một ngày một trăm câu là một trăm mười nghìn. Một tháng là ba phẩy ba triệu mẩu.
+@ paper : bot 13 point ; card "Nhân với giá|Mở trang giá của hãng bạn dùng|Tìm dòng: 1 triệu token|Ví dụ 10.000 đồng: tháng 33.000 đồng" 63
+Mở trang giá của hãng bạn dùng, tìm giá cho một triệu token, nhân lên. Giả sử mười nghìn đồng một triệu thì mỗi tháng ba mươi ba nghìn. Mười nghìn là Miu ví dụ thôi, giá thật bạn tự coi, họ đổi hoài.
+== Đừng quên | tense
+@ paper : bot 13 think ; card "Mấy khoản hay quên|Cuộc nói dài: nhớ càng nhiều, đọc càng nhiều|Chạy vòng vòng: mỗi vòng trả 1 lần|Não trong máy: trả bằng tiền điện" 63 c=red
+Có ba khoản hay quên. Nói càng dài, nó đọc lại càng nhiều. Chạy vòng vòng thì mỗi vòng trả một lần. Còn não trong máy thì miễn phí, trả bằng tiền điện và thời gian chờ.
+@ paper : bot 14 pointup ; card "Làm ngay hôm nay|Vào trang hãng, đặt trần mỗi tháng|Chạm trần là dừng|Ngủ mới ngon" 63 c=orange
+Và làm ngay hôm nay: vào trang của hãng, đặt mức trần mỗi tháng. Chạm trần là dừng. Có vậy ngủ mới ngon.
+@ yellow : bot 24 up happy ; "Bài tập: nhân cho tiệm của bạn" 62 y20 s0.73
+Bài tập: một ngày bạn nhận bao nhiêu câu hỏi? Làm phép nhân ba bước này, ra một con số của riêng mình.
+Bài sau: năm cách bớt tốn. Theo dõi Miu nhé.

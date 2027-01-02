@@ -1,0 +1,24 @@
+title: Xây AI Agent đầu tiên #24: Khi nhiều agent lại tệ hơn một agent
+about: Thi thật: đội ba agent với một agent, xem bên nào nhanh và đúng hơn.
+series: Xây AI Agent đầu tiên | 24
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, multi agent hay single agent
+short: 1-2 | 3 agent thua / 1 agent | 3 AI agent thua 1 AI agent: khi nào nên dừng?
+== Trận đấu | epic
+@ stage : bot 18 happy ; bot 34 happy s0.8 ; bot 48 happy s0.8 ; bot 80 point happy ; "3 đấu 1" 56 y18 s1.1
+Cùng một đề: viết bài bán bánh su tám nghìn, và tính bốn mươi lăm cái bao nhiêu tiền. Bên trái, đội ba agent có sếp đàng hoàng. Bên phải, một agent, một cái máy tính.
+@ paper : bot 13 point ; table "Đo thật,Đội 3 agent,1 agent|Thời gian,49 giây,16 giây|Lượng chữ,khoảng 743,khoảng 236|Tính tiền,Đúng,Đúng|Đưa bài ra,Quên,Có" 63
+Kết quả. Đội ba người mất bốn mươi chín giây, và quên đưa bài. Một mình nó mất mười sáu giây, có đủ cả hai. Ba thua một.
+@ paper : bot 9 point happy s0.85 ; view "a24a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Đây là bài của đứa làm một mình. Không hay xuất sắc, nhưng đủ, đúng, và nhanh gấp ba.
+== Vì sao? | calm
+@ paper : bot 13 think ; card "Họp cũng tốn sức|Sếp nghĩ giao ai|Thợ nghĩ cách làm|Sếp nghĩ cách nói lại|Mỗi lần chuyền là một lần rơi" 63 c=orange
+Vì họp cũng tốn sức. Sếp phải nghĩ giao cho ai, thợ nghĩ cách làm, rồi sếp nghĩ cách nói lại. Mỗi lần chuyền tay là một lần có thể rơi.
+== Khi nào mới cần đội? | happy
+@ paper : bot 13 point ; table "Thấy dấu hiệu này,Nghĩ tới|Hơn 8 công cụ / hay chọn nhầm,Chia bớt cho thợ|Hai việc cần hai giọng khác hẳn,Hai agent|Cần người soát độc lập,Người viết / người soát|Chỉ vì nhìn cho oai,Đừng" 63
+Chia đội khi có lý do thật. Một agent ôm quá nhiều công cụ, hay chọn nhầm. Hai việc cần hai giọng khác hẳn. Hoặc cần một người soát độc lập. Còn chỉ vì nhìn cho oai thì đừng.
+@ paper : bot 14 pointup ; steps "Cách lớn lên từ từ|Một agent, một công cụ|Thêm công cụ khi cần|Chấm điểm 20 câu|Rớt nhiều rồi mới tách ra" 63 c=green
+Cứ lớn lên từ từ. Một agent, một công cụ. Cần thì thêm. Chấm điểm. Khi rớt nhiều rồi mới tách ra.
+@ yellow : bot 24 up happy ; "Bài tập: bớt đi một agent" 62 y20 s0.85
+Bài tập: nếu bạn đang có hai agent, thử gộp lại làm một, hỏi cùng năm câu. Biết đâu bớt được một đứa.
+Miu đo một lần trên máy của Miu thôi, máy bạn có thể khác. Bài sau: biến một quy trình cũ thành công cụ. Theo dõi Miu nhé.

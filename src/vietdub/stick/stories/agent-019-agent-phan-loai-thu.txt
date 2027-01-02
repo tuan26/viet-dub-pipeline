@@ -1,0 +1,24 @@
+title: Xây AI Agent đầu tiên #19: Agent đọc email và phân loại
+about: Chia hộp thư thành bốn nhóm bằng một nút, để biết thư nào cần đọc trước.
+series: Xây AI Agent đầu tiên | 19
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, phân loại email bằng AI, Text Classifier
+short: 1-2 | 5 lá thư / 4 cái rổ | AI chia hộp thư thành 4 nhóm trong n8n
+== Năm lá thư buổi sáng | calm
+@ paper : bot 9 point happy s0.85 ; view "a19a" ring="51.9,46.3,15.6,19.5" zoom="34.7,31.05,50,50"
+Sáng ra có năm lá thư. Hỏi giá bánh. Quảng cáo giảm chín mươi phần trăm. Khách chê bánh cứng. Hóa đơn bột mì. Và một lá cảm ơn. Agent đọc hết, thả vào bốn cái rổ.
+@ paper : bot 13 point ; table "Rổ,Lá thư|Khách hỏi,Bánh kem 2 tầng giá bao nhiêu?|Khách phàn nàn,Bánh mì hôm qua cứng quá|Tiền bạc / giấy tờ,Hóa đơn tháng 12|Không cần trả lời,Quảng cáo / thư cảm ơn" 63
+Cả năm lá đều vào đúng rổ. Lá khách phàn nàn nổi lên đầu, bạn đọc nó trước khi uống cà phê.
+== Cái nút | happy
+@ paper : bot 9 point happy s0.85 ; view "a19b" zoom="30,8,44,44"
+Nút này tên Text Classifier. Bạn viết tên từng rổ và tả rổ đó chứa gì. Nó đọc thư, chọn một rổ, thư chạy ra đúng nhánh đó.
+@ paper : bot 14 pointup ; steps "Tả cái rổ cho rõ|Tên rổ ngắn|Mô tả: khách viết gì thì vào đây|Không để 2 rổ giống nhau|Luôn có 1 rổ: không rõ" 63
+Tả càng rõ, chia càng đúng. Đừng để hai rổ na ná nhau. Và luôn có một rổ cho thứ không rõ, để nó khỏi phải nhét đại.
+== Cần agent không? | calm
+@ paper : bot 13 think ; card "Đây không hẳn là agent|Nó chỉ làm một việc: chọn rổ|Nhanh, rẻ, dễ dò lỗi|Đủ dùng thì đừng làm to hơn" 63 c=blue
+Nói cho đúng, đây chưa phải agent đầy đủ. Nó chỉ chọn rổ. Mà vậy lại hay: nhanh, rẻ, sai chỗ nào thấy ngay chỗ đó. Nhớ bài hai chứ? Đủ dùng thì đừng làm to hơn.
+@ paper : bot 13 happy ; card "Trước khi giao hộp thư thật|Cho chia thử 20 thư cũ|Đếm lá vào sai rổ|Chưa xóa, chưa trả lời gì cả" 63 c=orange
+Trước khi giao hộp thư thật, cho nó chia thử hai mươi lá cũ, đếm xem sai mấy lá. Mấy lá này là thư mẫu Miu viết, còn nối hộp thư thật thì coi lại loạt n8n, bài về email.
+@ yellow : bot 24 up happy ; "Bài tập: 4 cái rổ của bạn" 62 y20 s0.85
+Bài tập: viết tên bốn cái rổ cho hộp thư của bạn, mỗi rổ một câu mô tả.
+Bài sau: agent soạn sẵn thư nháp. Theo dõi Miu nhé.

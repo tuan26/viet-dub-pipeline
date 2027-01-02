@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #08: Cho agent đọc lịch hẹn
+about: Cho agent mở sổ lịch hẹn, và vì sao nó không hiểu chữ "ngày kia".
+series: Xây AI Agent đầu tiên | 8
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent đọc lịch hẹn, đặt lịch tự động
+short: 1-2 | Ngày kia là / ngày mấy vậy? | AI agent đọc lịch hẹn: vấp ở chữ "ngày kia"
+== Ngày kia là ngày nào? | mystery
+@ paper : bot 9 point happy s0.85 ; view "a08a" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Khách hỏi: ngày kia, chín giờ sáng còn chỗ không em? Agent đáp: bạn cho em biết ngày kia là ngày mấy. Khách mà biết thì khách đâu có nói ngày kia!
+@ paper : bot 9 point happy s0.85 ; view "a08b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Sửa đúng một dòng trong lời dặn. Hỏi lại y câu đó: ngày kia, bốn tháng một, chín giờ sáng còn trống. Nhìn nhật ký thấy nó có mở sổ ra xem.
+== Cái sổ và cái tay | happy
+@ paper : bot 9 point happy s0.85 ; view "a08c" ring="68.3,63.4,7.1,12.5" zoom="46.85,44.65,50,50"
+Sổ hẹn là một cái bảng trong n8n: ngày, giờ, tên khách. Giờ nào chưa có ai thì ghi chữ trống. Cái tay này chỉ làm một việc: lọc ra các dòng trống của đúng ngày khách hỏi.
+@ paper : bot 13 point ; card "Ai điền ô ngày?|Ô ngày để cho AI tự điền|Dặn rõ dạng: năm-tháng-ngày|Ví dụ 2027-01-15" 63 c=blue
+Ô ngày thì để agent tự điền. Nhớ dặn rõ dạng viết: năm, tháng, ngày, kèm một ví dụ. Không có ví dụ là mỗi lần nó viết một kiểu, sổ tìm không ra.
+== Cái dòng quan trọng | tense
+@ paper : bot 13 think ; table "Dặn nó,Kết quả|Không dặn gì,Hỏi ngược khách|Hôm nay là ngày mấy,Vẫn đếm không ra ngày kia|Ngày mai là... / ngày kia là...,Đúng" 63 c=orange
+Lúc đầu Miu chỉ cho nó biết hôm nay ngày mấy. Nó vẫn bí, vì não nhỏ đếm ngày dở lắm. Viết sẵn luôn ngày mai là ngày mấy, ngày kia là ngày mấy thì nó mới đúng.
+@ paper : bot 9 point happy s0.85 ; view "a08d" ring="35.6,73,31.7,18.4" zoom="32,48,40,48"
+Mấy ngày đó không gõ tay đâu. n8n tự tính, chép hai dòng xanh xanh trong tệp mẫu là xong.
+@ paper : bot 13 happy ; card "Bài học chung|Cái gì máy tính được chắc chắn|thì tính sẵn rồi đưa cho AI|Đừng bắt AI đếm" 63 c=green
+Bài học chung nè: cái gì máy thường tính được chắc chắn thì tính sẵn, rồi đưa cho AI. Đừng bắt nó đếm.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi AI thứ Bảy tuần sau" 62 y20 s0.69
+Bài tập: hỏi AI bạn đang dùng: thứ Bảy tuần sau là ngày mấy? Rồi mở lịch ra dò.
+Bài sau: cho nó cây bút, tự ghi vào sổ. Theo dõi Miu nhé.

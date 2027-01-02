@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #42: Agent chạy theo lịch
+about: Cho agent tự chạy mỗi sáng, mở sổ và gửi bản tin, không cần ai hỏi.
+series: Xây AI Agent đầu tiên | 42
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI agent tự động theo lịch, n8n schedule
+short: 1-2 | Không ai hỏi / nó vẫn báo | AI agent chạy theo lịch: bản tin 7 giờ sáng
+== Đồng hồ thay người hỏi | happy
+@ room clear : man 22 happy c=blue sit ; ☕ 48 y56 s0.9 ; ⏰ 72 y46 s1.1 ; "7 giờ sáng" 50 y12 s1.1
+Từ đầu khóa tới giờ, bạn hỏi thì agent mới làm. Hôm nay không ai hỏi. Bảy giờ sáng, nó tự dậy.
+@ paper : bot 9 point happy s0.85 ; view "a42b" zoom="67,12,31,31"
+Nó mở sổ rồi viết: ngày mai có hai khách, Lan chín giờ, Hạnh mười bốn giờ, còn trống mười giờ và mười sáu giờ. Bạn vừa uống cà phê vừa đọc.
+== Dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "a42a" ring="22.6,28.4,8.6,15" zoom="1.9,10.9,50,50"
+Khác với mấy bài trước đúng một chỗ: cái khung chat được thay bằng cái đồng hồ, nút Schedule Trigger.
+@ paper : bot 13 think ; card "Không ai hỏi thì nó biết làm gì?|Ô Prompt: chọn Define below|Gõ sẵn câu lệnh|Viết bản tin lịch hẹn ngày mai" 63 c=blue
+Mà không ai hỏi thì sao nó biết làm gì? Ở nút agent, chỗ Prompt, chọn Define below, rồi gõ sẵn câu lệnh: viết bản tin lịch hẹn ngày mai.
+== Hôm đầu tiên | mystery
+@ paper : bot 9 point happy s0.85 ; view "a42x" zoom="67,12,31,31"
+Kể nghe vui. Lần đầu Miu chạy, nó báo: ngày mai không có khách nào. Miu hết hồn. Hóa ra con agent ở bài chìa khóa vừa xóa sạch sổ trước đó mấy phút. Nó báo đúng, chỉ là cái sổ bị hỏng.
+@ paper : bot 13 happy ; card "Bản tin cũng là cái chuông|Số khách tự nhiên bằng 0: nghi ngay|Sáng nay không có tin: máy tắt rồi|Nên lúc nào cũng gửi, dù không có gì" 62 c=orange
+Vậy nên bản tin còn là cái chuông báo. Số khách tự nhiên bằng không thì nghi ngay. Còn sáng không thấy tin thì máy đã tắt. Bản tin kiểu này ngày nào cũng phải gửi, dù không có gì.
+== Trước khi đi ngủ | tense
+@ paper : bot 14 pointup ; steps "Nhớ 3 điều|Múi giờ: Asia/Ho_Chi_Minh|Bấm Publish thì mới chạy theo giờ|Máy phải mở vào lúc 7 giờ" 63 c=green
+Ba điều hay quên. Múi giờ phải là Hồ Chí Minh. Phải bấm Publish thì nó mới chạy theo giờ. Và lúc bảy giờ máy phải đang mở.
+@ yellow : bot 24 up happy ; "Bài tập: bản tin sáng của bạn" 62 y20 s0.76
+Bài tập: mỗi sáng bạn hay mở thứ gì ra coi trước tiên? Viết câu lệnh cho bản tin đó.
+Bài sau: dạy agent biết đợi. Theo dõi Miu nhé.

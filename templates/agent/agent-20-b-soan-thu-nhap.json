@@ -1,0 +1,197 @@
+{
+  "name": "Tập 20: Soạn thư nháp",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"tu\": \"lan@example.com\", \"tieu_de\": \"Hỏi bánh kem\", \"noi_dung\": \"Tiệm ơi, bánh kem 2 tầng giá bao nhiêu, thứ 7 lấy kịp không?\"} },\n  { json: {\"tu\": \"hung@example.com\", \"tieu_de\": \"Bánh hôm qua\", \"noi_dung\": \"Bánh mì hôm qua cứng quá, 20 ổ cho công ty mà nhân viên bỏ hết. Tiệm giải quyết sao?\"} }\n];"
+      },
+      "id": "310a9437-ef55-5b3a-bb10-ed4221872bee",
+      "name": "Năm lá thư mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn soạn thư nháp cho Tiệm bánh Miu. Biết: bánh kem 350.000 đồng một tầng, đặt trước 1 ngày; mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai. Điều gì không biết thì viết [CHỦ TIỆM ĐIỀN]. Không hứa giảm giá, không hứa hoàn tiền. Thư 3 đến 5 câu, xưng tiệm, gọi khách bằng mình. Chỉ viết nội dung thư, không viết gì khác.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "=Thư của khách:\nTiêu đề: {{ $json.tieu_de }}\n{{ $json.noi_dung }}"
+      },
+      "id": "7166d6c2-663d-5676-9bd9-0667aaf55596",
+      "name": "Soạn nháp",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.4,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "0a7b51fa-3d8b-5cb3-ba93-9f4d41cf9caf",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        460,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "thu_nhap"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "tu": "={{ $('Năm lá thư mẫu').item.json.tu }}",
+            "tieu_de": "={{ $('Năm lá thư mẫu').item.json.tieu_de }}",
+            "noi_dung": "={{ $('Năm lá thư mẫu').item.json.noi_dung }}",
+            "nhap": "={{ $json.output }}",
+            "trang_thai": "chờ duyệt"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "tu",
+              "displayName": "tu",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "tieu_de",
+              "displayName": "tieu_de",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "noi_dung",
+              "displayName": "noi_dung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "nhap",
+              "displayName": "nhap",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "trang_thai",
+              "displayName": "trang_thai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "ebf45a00-e5fc-54ae-b231-d065fb0abc1c",
+      "name": "Cất vào sổ thư nháp",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        760,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Năm lá thư mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Năm lá thư mẫu": {
+      "main": [
+        [
+          {
+            "node": "Soạn nháp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn nháp": {
+      "main": [
+        [
+          {
+            "node": "Cất vào sổ thư nháp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Soạn nháp",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

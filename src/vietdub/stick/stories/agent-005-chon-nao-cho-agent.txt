@@ -1,0 +1,27 @@
+title: Xây AI Agent đầu tiên #05: Chọn não cho agent: nhanh, rẻ hay giỏi?
+about: Chọn bộ não cho agent: nhanh, rẻ hay giỏi, thử bằng chính việc của mình.
+series: Xây AI Agent đầu tiên | 5
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: Ollama: qwen3.5 | https://ollama.com/library/qwen3.5
+tags: AI agent, n8n AI agent, tự động hóa, chọn mô hình AI, Ollama
+short: 1-2 | Não to chưa chắc / đã hợp việc | Chọn "não" nào cho AI agent? Đừng chọn đại
+== Mua xe tải đi chợ | calm
+@ street clear : woman 16 happy c=pink ; 🛵 40 y60 s1.2 ; 🚚 68 y56 s1.7 ; "Mua bó rau, chạy xe nào?" 50 y12 s0.9
+Mua bó rau thì chạy xe máy, chở tủ lạnh mới cần xe tải. Não AI cũng vậy. Ai cũng muốn cái giỏi nhất, rồi trả tiền xe tải đi mua rau.
+== Ba thứ để cân | happy
+@ paper : bot 13 point ; table "Cần,Chọn|Trả lời khách / phân loại thư,Não nhỏ / nhanh / rẻ|Nhiều bước / nhiều công cụ,Não vừa|Viết khó / suy luận dài,Não lớn|Giấy tờ riêng tư,Não chạy trong máy" 63
+Trả lời khách, phân loại thư thì não nhỏ là đủ. Nhiều bước, nhiều công cụ thì não vừa. Viết khó, suy luận dài mới cần não lớn. Còn giấy tờ riêng thì chọn não chạy trong máy.
+== Một điều kiện bắt buộc | tense
+@ paper : bot 14 pointup ; card "Phải biết dùng công cụ|Trang mô hình có chữ tools|Không có: nó chỉ biết nói|Muốn đọc ảnh: tìm chữ vision" 63 c=red
+Có một điều kiện bắt buộc: não phải biết dùng công cụ. Trên trang giới thiệu mô hình, tìm chữ tools. Không có chữ đó thì gắn tay vào cũng vô ích. Muốn nó xem được hình thì tìm chữ vision.
+== Miu dùng gì? | happy
+@ paper : bot 9 point happy s0.85 ; view "a04c" zoom="30,8,40,40"
+Trong loạt này Miu dùng qwen ba chấm năm, bản nhỏ bốn tỉ, chạy trong máy, không có card đồ họa. Khoảng tám chữ một giây.
+@ paper : bot 13 think ; card "Nó hay vấp ở đâu?|Đếm ngày: ngày kia là ngày mấy|Lời dặn dài quá thì bỏ sót|Tính nhẩm" 63 c=orange
+Não nhỏ có chỗ yếu, và Miu sẽ cho bạn thấy hết: đếm ngày hay lẫn, lời dặn dài thì bỏ sót, tính nhẩm thì trật. Dựng được với nó thì lên não lớn chỉ có dễ hơn.
+== Cách chọn không tốn tiền | happy
+@ paper : bot 13 point ; steps "Thử bằng việc của bạn|Viết 10 câu khách hay hỏi|Cho não nhỏ làm trước|Rớt quá 2 câu mới đổi não to hơn|Chấm lại đúng 10 câu đó" 63
+Đừng chọn theo bảng xếp hạng. Viết mười câu khách mình hay hỏi. Cho não nhỏ làm trước. Rớt nhiều mới đổi não to hơn, rồi chấm lại đúng mười câu đó.
+@ yellow : bot 24 up happy ; "Bài tập: 10 câu của khách" 62 y20 s0.85
+Bài tập: viết mười câu đó hôm nay. Từ giờ tới cuối khóa bạn sẽ xài hoài.
+Bài sau: viết bản mô tả công việc cho agent. Theo dõi Miu nhé.

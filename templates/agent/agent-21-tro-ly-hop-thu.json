@@ -1,0 +1,455 @@
+{
+  "name": "Tập 21: Trợ lý hộp thư buổi sáng",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      },
+      "id": "d84a356b-cbec-55b2-8a9a-73ca4f141d18",
+      "name": "7 giờ mỗi sáng",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"tu\": \"lan@example.com\", \"tieu_de\": \"Hỏi bánh kem\", \"noi_dung\": \"Tiệm ơi, bánh kem 2 tầng giá bao nhiêu, thứ 7 lấy kịp không?\"} },\n  { json: {\"tu\": \"khuyenmai@example.net\", \"tieu_de\": \"GIẢM 90% CHỈ HÔM NAY\", \"noi_dung\": \"Bấm vào đây để nhận quà ngay!!!\"} },\n  { json: {\"tu\": \"hung@example.com\", \"tieu_de\": \"Bánh hôm qua\", \"noi_dung\": \"Bánh mì hôm qua cứng quá, 20 ổ cho công ty mà nhân viên bỏ hết. Tiệm giải quyết sao?\"} },\n  { json: {\"tu\": \"botmi@example.com\", \"tieu_de\": \"Hóa đơn tháng 12\", \"noi_dung\": \"Gửi tiệm hóa đơn bột mì tháng 12, hạn trả 10/01.\"} },\n  { json: {\"tu\": \"hanh@example.com\", \"tieu_de\": \"Re: giờ mở cửa\", \"noi_dung\": \"Cảm ơn tiệm nhé, mình biết rồi.\"} }\n];"
+      },
+      "id": "310a9437-ef55-5b3a-bb10-ed4221872bee",
+      "name": "Năm lá thư mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "inputText": "=Tiêu đề: {{ $json.tieu_de }}\nNội dung: {{ $json.noi_dung }}",
+        "categories": {
+          "categories": [
+            {
+              "category": "Khách hỏi",
+              "description": "Khách hỏi giá, hỏi hàng, muốn đặt, đang chờ trả lời"
+            },
+            {
+              "category": "Khách phàn nàn",
+              "description": "Khách không hài lòng, đòi đổi, đòi hoàn tiền"
+            },
+            {
+              "category": "Tiền bạc, giấy tờ",
+              "description": "Hóa đơn, thanh toán, hợp đồng, nhà cung cấp"
+            },
+            {
+              "category": "Không cần trả lời",
+              "description": "Quảng cáo, thư cảm ơn, thông báo"
+            }
+          ]
+        },
+        "options": {
+          "enableAutoFixing": false
+        }
+      },
+      "id": "4f2c262a-70e3-5f9c-83c7-8f8b65c9e9da",
+      "name": "Chia 4 nhóm",
+      "type": "@n8n/n8n-nodes-langchain.textClassifier",
+      "typeVersion": 1.1,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "0a7b51fa-3d8b-5cb3-ba93-9f4d41cf9caf",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        460,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "Bạn soạn thư nháp cho Tiệm bánh Miu. Biết: bánh kem 350.000 đồng một tầng, đặt trước 1 ngày; mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai. Điều gì không biết thì viết [CHỦ TIỆM ĐIỀN]. Không hứa giảm giá, không hứa hoàn tiền. Thư 3 đến 5 câu, xưng tiệm, gọi khách bằng mình. Chỉ viết nội dung thư, không viết gì khác.",
+          "enableStreaming": false
+        },
+        "promptType": "define",
+        "text": "=Thư của khách:\nTiêu đề: {{ $json.tieu_de }}\n{{ $json.noi_dung }}"
+      },
+      "id": "df6c86f6-e3a1-5c5b-b2b5-599fd7caef73",
+      "name": "Soạn nháp",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        860,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "thu_nhap"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "tu": "={{ $('Năm lá thư mẫu').item.json.tu }}",
+            "tieu_de": "={{ $('Năm lá thư mẫu').item.json.tieu_de }}",
+            "noi_dung": "={{ $('Năm lá thư mẫu').item.json.noi_dung }}",
+            "nhap": "={{ $json.output }}",
+            "trang_thai": "chờ duyệt"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "tu",
+              "displayName": "tu",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "tieu_de",
+              "displayName": "tieu_de",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "noi_dung",
+              "displayName": "noi_dung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "nhap",
+              "displayName": "nhap",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "trang_thai",
+              "displayName": "trang_thai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "31b91799-8f09-5fd5-a79d-a60a6e7bccf5",
+      "name": "Cất vào sổ thư nháp",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        1180,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=GẤP: {{ $json.tu }} đang không vui. {{ $json.tieu_de }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "24ae9408-dadf-54ae-b976-c93e31a0822c",
+      "name": "Chủ tiệm tự trả lời",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        860,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=Tiền bạc: {{ $json.tieu_de }} ({{ $json.tu }})",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "80bb7f9a-4e2c-53c4-8fee-24196d5827f6",
+      "name": "Việc tiền bạc",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        860,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=Có nháp chờ duyệt: {{ $json.tu }}, {{ $json.tieu_de }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "9e014a8e-ca5f-5030-bca0-3dfd03395221",
+      "name": "Đã có nháp",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        1400,
+        -160
+      ]
+    },
+    {
+      "parameters": {
+        "numberInputs": 3
+      },
+      "id": "b83c62ae-0912-5e0c-ad1e-7fa5a5726428",
+      "name": "Gom lại",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3.2,
+      "position": [
+        1620,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const viec = $input.all().map((v, i) => `${i + 1}. ${v.json.viec}`);\nreturn [{ json: { tom_tat: 'Chào buổi sáng! Hôm nay có ' + viec.length + ' việc:\\n' + viec.join('\\n') } }];"
+      },
+      "id": "c932fbbc-8e4c-5dbc-9a09-4d00605f686c",
+      "name": "Viết bản tóm tắt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1840,
+        60
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "=Hộp thư sáng {{ $now.toFormat('dd/MM') }}",
+        "emailFormat": "text",
+        "text": "={{ $json.tom_tat }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "e93bb098-c26d-556b-b677-dd332239b2f0",
+      "name": "Gửi cho chủ tiệm",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        2060,
+        60
+      ]
+    }
+  ],
+  "connections": {
+    "7 giờ mỗi sáng": {
+      "main": [
+        [
+          {
+            "node": "Năm lá thư mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Năm lá thư mẫu": {
+      "main": [
+        [
+          {
+            "node": "Chia 4 nhóm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chia 4 nhóm": {
+      "main": [
+        [
+          {
+            "node": "Soạn nháp",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Chủ tiệm tự trả lời",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Việc tiền bạc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn nháp": {
+      "main": [
+        [
+          {
+            "node": "Cất vào sổ thư nháp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Cất vào sổ thư nháp": {
+      "main": [
+        [
+          {
+            "node": "Đã có nháp",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đã có nháp": {
+      "main": [
+        [
+          {
+            "node": "Gom lại",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chủ tiệm tự trả lời": {
+      "main": [
+        [
+          {
+            "node": "Gom lại",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Việc tiền bạc": {
+      "main": [
+        [
+          {
+            "node": "Gom lại",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Gom lại": {
+      "main": [
+        [
+          {
+            "node": "Viết bản tóm tắt",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Viết bản tóm tắt": {
+      "main": [
+        [
+          {
+            "node": "Gửi cho chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Chia 4 nhóm",
+            "type": "ai_languageModel",
+            "index": 0
+          },
+          {
+            "node": "Soạn nháp",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

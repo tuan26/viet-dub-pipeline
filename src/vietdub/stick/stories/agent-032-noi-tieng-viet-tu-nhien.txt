@@ -1,0 +1,25 @@
+title: Xây AI Agent đầu tiên #32: Agent nói tiếng Việt tự nhiên hơn
+about: Dạy agent nói tiếng Việt ngắn, xưng em, không sáo, và cái bẫy khi giọng quá ngọt.
+series: Xây AI Agent đầu tiên | 32
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, AI nói tiếng Việt tự nhiên, lời dặn cho chatbot
+short: 1-2 | Bớt giọng máy / mà coi chừng | Dạy AI agent nói tiếng Việt như người thật
+== Bạn có thể cho em biết... | calm
+@ paper : bot 9 point happy s0.85 ; view "a32a" zoom="52,42,48,48"
+Khách nhắn đúng một câu: giao trễ ba mươi phút rồi đó em! Agent trả lời năm câu dài ngoằng, có cả nhà cung cấp, phương án giao hàng, kèm hai cái bánh kem nhảy múa. Khách đang đói mà.
+@ paper : bot 9 point happy s0.85 ; view "a32b" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Dặn lại cách nói, nó đáp: dạ em xin lỗi anh, chỉ còn mười phút nữa là tới nhà. Ngắn, ấm, giống người. Khoan. Mười phút ở đâu ra vậy?
+== Cái bẫy của giọng ngọt | tense
+@ paper : bot 13 think ; card "Hay hơn mà nguy hơn|Nó đâu biết shipper đang ở đâu|Nói như người thật nên ai cũng tin|Khách xưng chị, nó gọi anh" 63 c=red
+Nó đâu có biết người giao hàng đang ở đâu. Nó bịa. Hồi nói giọng máy, khách còn nghi. Giờ nói như người thật, khách tin liền. Mà khách xưng chị, nó gọi bằng anh nữa chứ.
+== Dặn cách nói | happy
+@ paper : bot 13 point ; steps "Muốn nghe cho giống người|Tối đa 2 câu|Xưng em, khách xưng sao gọi vậy|Cho 3 câu mẫu của chính bạn|Cấm vài chữ sáo" 63 c=green
+Muốn nghe giống người thì dặn bốn điều. Tối đa hai câu. Khách xưng sao gọi vậy. Cho nó ba câu mẫu bạn từng nhắn cho khách. Và cấm vài chữ sáo.
+@ paper : bot 13 happy ; table "Chữ sáo,Người ta nói|Rất vui được phục vụ bạn,Dạ em đây chị|Chân thành xin lỗi vì sự bất tiện,Dạ em xin lỗi chị|Vui lòng cung cấp thông tin,Chị cho em xin số nha" 63
+Chữ nào nghe như loa thông báo thì bỏ. Rất vui được phục vụ bạn, thành: dạ em đây chị. Vui lòng cung cấp thông tin, thành: chị cho em xin số nha.
+== Khóa cái miệng ngọt | tense
+@ paper : bot 14 pointup ; card "Thêm một dòng này|Không biết đơn đang ở đâu|thì KHÔNG nói mấy phút|Chỉ nói: để em hỏi bên giao liền" 63 c=orange
+Giọng càng thật thì càng phải khóa. Thêm một dòng: không biết đơn đang ở đâu thì không được nói mấy phút, chỉ nói để em hỏi bên giao liền.
+@ yellow : bot 24 up happy ; "Bài tập: 3 câu bạn từng nhắn khách" 62 y20 s0.65
+Bài tập: lục lại tin nhắn, chép ba câu bạn từng nhắn cho khách mà bạn thấy ưng. Đó là câu mẫu cho agent.
+Bài sau: ck r nha shop nghĩa là gì? Theo dõi Miu nhé.

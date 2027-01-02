@@ -1,0 +1,77 @@
+{
+  "name": "Tập 26a: Ổ cắm MCP của tiệm",
+  "nodes": [
+    {
+      "parameters": {
+        "authentication": "none",
+        "path": "tiem-miu"
+      },
+      "id": "77829153-4bec-5bd2-b66f-a45beb9d429e",
+      "name": "Ổ cắm MCP",
+      "type": "@n8n/n8n-nodes-langchain.mcpTrigger",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        0
+      ],
+      "webhookId": "tiem-miu"
+    },
+    {
+      "parameters": {
+        "description": "Xem giá tiền của từng loại bánh ở Tiệm bánh Miu.",
+        "jsCode": "return 'Bánh kem 350.000 đồng. Bánh mì 15.000 đồng. Bánh su 8.000 đồng.';"
+      },
+      "id": "9b64a5d8-54de-5f83-87da-f536e2b7c316",
+      "name": "xem_gia_banh",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        160,
+        230
+      ]
+    },
+    {
+      "parameters": {
+        "description": "Xem trong tủ còn bao nhiêu bánh.",
+        "jsCode": "return 'Còn trong tủ: bánh kem 2 cái, bánh mì 40 ổ, bánh su 0 cái.';"
+      },
+      "id": "79782031-38a7-5db8-bc0d-4e5e508a3ad5",
+      "name": "xem_banh_con_trong_tu",
+      "type": "@n8n/n8n-nodes-langchain.toolCode",
+      "typeVersion": 1.3,
+      "position": [
+        380,
+        230
+      ]
+    }
+  ],
+  "connections": {
+    "xem_gia_banh": {
+      "ai_tool": [
+        [
+          {
+            "node": "Ổ cắm MCP",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_banh_con_trong_tu": {
+      "ai_tool": [
+        [
+          {
+            "node": "Ổ cắm MCP",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

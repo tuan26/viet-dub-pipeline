@@ -1,0 +1,43 @@
+title: Xây AI Agent đầu tiên #11: Dựng trợ lý nhận đặt bàn cho quán ăn
+about: Dựng trợ lý nhận đặt bàn từ đầu tới cuối: hỏi đủ, đọc lại, ghi sổ, biết từ chối đoàn đông.
+series: Xây AI Agent đầu tiên | 11
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: n8n Docs | https://docs.n8n.io/
+tags: AI agent, n8n AI agent, tự động hóa, chatbot đặt bàn, AI cho quán ăn
+short: 1-3 | Hỏi 1 lần / sổ ghi 3 dòng | Dựng trợ lý AI nhận đặt bàn cho quán ăn
+== Một khách, ba dòng | mystery
+@ shop : bot 22 happy ; man 74 happy c=blue phone ; "Cho mình 4 người, 6 rưỡi" 50 y12 s0.85
+Khách nhắn đúng một chuyện: tối mai bốn người, khoảng sáu rưỡi. Anh Phong, có em bé. Trợ lý trả lời ngọt lắm: bàn đã giữ cho mình rồi ạ.
+@ paper : bot 9 point happy s0.85 ; view "a11h" zoom="3,8,90,90" ring="3.8,15.6,95,15.8"
+Mở sổ ra: ba dòng! Dòng đầu tên là dấu hỏi, số điện thoại cũng dấu hỏi. Hai dòng sau y chang nhau. Mà sáu rưỡi nó ghi thành mười tám giờ.
+@ paper : bot 13 think ; card "Tối mai sẽ ra sao?|Quán chừa 3 bàn cho 1 khách|Khách tới sau bị từ chối oan|Không có chữ đỏ nào báo lỗi" 63 c=red
+Tối mai quán chừa ba bàn cho một khách, rồi lắc đầu với người tới sau. Mà không có chữ đỏ nào báo lỗi hết.
+== Ghép mấy bài cũ lại | happy
+@ paper : bot 9 point happy s0.85 ; view "a11b"
+Đây là dây chuyền. Não, sổ nhớ của bài mười, và một cánh tay để ghi sổ của bài chín. Chỉ vậy thôi, phần còn lại nằm ở lời dặn.
+@ paper : bot 13 point ; card "Hỏi cho đủ 5 điều|Tên|Số điện thoại|Ngày|Giờ|Mấy người" 63 c=blue
+Nhận đặt bàn cần đủ năm điều: tên, số điện thoại, ngày, giờ, mấy người. Thiếu cái nào hỏi cái đó, mỗi lần một hai điều. Đừng hỏi năm câu một lượt, khách bỏ đi mất.
+== Chỗ hỏng thứ nhất: ghi vội | tense
+@ paper : bot 13 think ; card "Vì sao có dấu hỏi?|Khách mới nói 3 điều|Nó nóng ruột ghi liền|Ô nào trống thì điền dấu ?" 63 c=orange
+Dấu hỏi ở đâu ra? Khách mới nói có ba điều, nó nóng ruột ghi liền, ô nào chưa biết thì điền dấu hỏi. Miu thêm một câu: chưa có tên hoặc số điện thoại thì cấm ghi.
+@ paper : bot 9 point happy s0.85 ; view "a11i" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Giờ nó biết chờ. Ghi nhận bốn người, sáu giờ rưỡi, rồi xin tên với số điện thoại.
+== Chỗ hỏng thứ hai: giờ | calm
+@ paper : bot 13 point ; table "Khách nói,Sổ phải ghi|6 giờ rưỡi tối,18:30|7 giờ kém 15 tối,18:45|Giờ tối,cộng thêm 12" 63
+Sáu rưỡi mà ghi mười tám giờ là khách đứng chờ nửa tiếng. Người mình nói giờ nhiều kiểu lắm, nên cứ dán mấy ví dụ vô lời dặn. Thêm ba ví dụ, chạy lại là đúng.
+== Chỗ hỏng thứ ba: ghi trùng | tense
+@ paper : bot 13 pointup ; card "Đừng dặn, hãy khóa|Cũ: Insert, lần nào cũng thêm dòng|Mới: Upsert, có rồi thì sửa|Khớp theo: số điện thoại + ngày" 63 c=green
+Ghi trùng thì khỏi dặn, khóa luôn. Ở nút ghi sổ, đổi Insert thành Upsert: cùng số điện thoại, cùng ngày, thì sửa dòng cũ chứ không thêm dòng mới.
+@ paper : bot 9 point happy s0.85 ; view "a11c" zoom="3,8,90,90" ring="3.8,15.6,95,5.6"
+Chạy lại. Một khách, một dòng. Phong, mười tám giờ ba mươi. Cột bên phải còn có số người và ghi chú có em bé.
+== Đoàn mười lăm người | mystery
+@ paper : bot 9 point happy s0.85 ; view "a11g" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Quán có luật: trên mười người thì chị chủ tự nhận. Bản đầu nó quên luật, nhận luôn. Miu đưa luật đó lên đầu, soạn sẵn nguyên câu cho nó nói. Giờ thì nó từ chối đúng y câu đó.
+== Chỗ vẫn còn dở | calm
+@ paper : bot 9 point happy s0.85 ; view "a11e" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Nói thiệt nha, vẫn chưa hoàn hảo. Miu dặn hỏi khách đúng chưa rồi mới ghi, mà nó ghi trước, hỏi sau. Có lần nó còn đọc nhầm ngày mai thành hôm nay, dù sổ ghi đúng.
+@ paper : bot 14 pointup ; steps "Nên tuần đầu|Mỗi tối chị chủ mở sổ xem 1 lần|Nhắn khách: ngày, giờ, mấy người|Khách bảo sai: sửa tay" 63 c=blue
+Nên tuần đầu đừng thả tay. Mỗi tối chị chủ mở sổ coi một lần, nhắn khách đọc lại ngày, giờ, mấy người. Sai thì sửa tay. Hết một tuần êm xuôi hãy tin nó.
+@ yellow : bot 24 up happy ; "Bài tập: 5 điều của nghề bạn" 62 y20 s0.79
+Bài tập: nghề của bạn khi nhận khách cần đủ mấy điều? Liệt kê ra, rồi viết luôn một câu từ chối cho ca khó.
+Tệp mẫu có cả bản hỏng lẫn bản đã sửa, tải về mà so. Bài sau: nó cầm nhầm công cụ. Theo dõi Miu nhé.

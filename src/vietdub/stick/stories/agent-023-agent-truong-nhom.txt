@@ -1,0 +1,29 @@
+title: Xây AI Agent đầu tiên #23: Agent trưởng nhóm giao việc cho agent khác
+about: Một agent trưởng nhóm giao việc cho hai agent thợ, và chỗ nó làm rơi việc.
+series: Xây AI Agent đầu tiên | 23
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+tags: AI agent, n8n AI agent, tự động hóa, multi agent, AI Agent Tool n8n
+short: 1-2 | Sếp AI nhận việc / rồi quên đưa bài | Agent trưởng nhóm giao việc cho agent khác
+== Cả một phòng ban | happy
+@ paper : bot 9 point happy s0.85 ; view "a23b" ring="40.2,17,15.6,11.7" zoom="23,0,50,50"
+Ở trên là trưởng nhóm. Ở dưới là hai người thợ: một viết bài, một tính tiền. Người thợ tính tiền còn có máy tính riêng. Nhìn oai như một phòng ban.
+@ paper : bot 9 point happy s0.85 ; view "a23a" zoom="3,42,54,54" ring="3.8,40.8,28.8,59.2"
+Miu giao: viết bài bán bánh su, và tính giùm bốn mươi lăm cái bao nhiêu tiền. Trưởng nhóm trả lời: bài đăng đã được viết, tổng tiền ba trăm sáu mươi nghìn. Ủa, rồi bài đăng đâu?
+== Việc rơi ở đâu? | mystery
+@ paper : bot 9 point happy s0.85 ; view "a23a" zoom="30,40,42,42" ring="32.6,40.8,20.1,59.2"
+Mở nhật ký. Thợ viết bài có làm. Thợ tính tiền có bấm máy. Cả hai đều nộp bài đầy đủ. Chỉ có ông sếp đứng giữa nói lại là: xong rồi, mà quên đưa bài ra.
+@ paper : bot 13 think ; card "Bệnh của người đứng giữa|Thợ làm đúng|Sếp tóm tắt lại, rơi mất phần chính|Càng nhiều tầng càng dễ rơi" 63 c=orange
+Ngoài đời cũng vậy mà. Nhắn qua ba người thì câu chuyện chỉ còn một nửa.
+== Sửa | happy
+@ paper : bot 13 point ; steps "Dặn trưởng nhóm|Chép nguyên văn bài của thợ viết|Rồi mới tới số tiền|Không được nói đã xong mà không đưa ra" 63 c=green
+Sửa bằng lời dặn cho trưởng nhóm: chép nguyên văn bài của thợ viết, rồi mới tới số tiền. Không được nói đã xong mà không đưa ra.
+@ paper : bot 9 point happy s0.85 ; view "a23c" zoom="3,44,54,54" ring="3.8,40.8,28.8,59.2"
+Chạy lại: bài đăng nằm nguyên văn ở trên, số tiền ở dưới, ba trăm sáu mươi nghìn. Không rơi món nào. Đổi lại lần này mất bảy mươi giây.
+@ paper : bot 13 happy ; card "Gắn thợ vào n8n thế nào?|Dấu cộng ở chữ Tool|Chọn AI Agent Tool|Mỗi thợ có não, có lời dặn riêng" 63 c=blue
+Muốn có thợ thì bấm dấu cộng ở chữ Tool, chọn AI Agent Tool. Mỗi người thợ có lời dặn riêng, và có thể có công cụ riêng.
+== Có đáng không? | calm
+@ paper : bot 13 think ; card "Đo thật|49 giây|Khoảng 743 chữ máy|Cho một việc rất nhỏ" 63
+Việc nhỏ xíu này tốn bốn mươi chín giây. Vậy một agent làm một mình thì sao, nhanh hơn hay dở hơn? Miu cũng tò mò y như bạn.
+@ yellow : bot 24 up happy ; "Bài tập: vẽ sơ đồ 1 sếp, 2 thợ" 62 y20 s0.73
+Bài tập: vẽ sơ đồ một sếp hai thợ cho việc của bạn. Ghi rõ mỗi thợ nộp cái gì.
+Bài sau: đem đội này thi với một agent duy nhất. Theo dõi Miu nhé.

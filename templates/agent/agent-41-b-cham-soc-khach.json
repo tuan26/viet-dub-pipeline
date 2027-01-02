@@ -1,0 +1,309 @@
+{
+  "name": "Tập 41: Trợ lý chăm sóc khách",
+  "nodes": [
+    {
+      "parameters": {
+        "options": {
+          "responseMode": "responseNodes"
+        }
+      },
+      "id": "e86f0434-baa1-57c8-9653-6bce0ca74667",
+      "name": "Khung chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-chat-56"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=Bạn là trợ lý chăm sóc khách của Tiệm bánh Miu. Hôm nay là {{ $now.toFormat('yyyy-MM-dd') }}, bây giờ là {{ $now.toFormat('HH:mm') }}. Ngày mai là {{ $now.plus({ days: 1 }).toFormat('yyyy-MM-dd') }}, ngày kia là {{ $now.plus({ days: 2 }).toFormat('yyyy-MM-dd') }}.\n\nĐIỀU BẠN BIẾT\nBánh kem 350.000 đồng, đặt trước 1 ngày. Bánh mì 15.000 đồng. Bánh su 8.000 đồng. Mở cửa 7 giờ đến 20 giờ, nghỉ thứ Hai.\n\nCÁCH LÀM\nKhách hỏi đơn hàng: xin mã đơn, rồi dùng xem_don_hang. Không thấy thì nói không thấy, không đoán. Không đọc tên người đặt ra.\nKhách đòi trả tiền: xin mã đơn, dùng xem_don_hang, rồi dùng ghi_hoan_tien ngay trong lượt đó, điền mã đơn, số tiền của đơn và lý do khách nói. Công cụ này tự hỏi chị chủ giùm em. Cấm nói là đã báo chị chủ khi chưa dùng công cụ. Chị đồng ý thì nói: chị chủ đồng ý trả lại tiền cho mình rồi, chị sẽ gọi để gửi tiền. Chị không duyệt thì nói: chị chủ sẽ gọi lại mình.\nKhách giận, nói chuyện sức khỏe, xin gặp người: dùng goi_nguoi_that ngay.\n\nCÁCH NÓI\nMột, hai câu ngắn, xưng em, không dùng dấu sao. Không hứa điều gì chưa làm xong. Không biết thì nói: để em hỏi chị chủ rồi nhắn lại mình nhé.",
+          "enableStreaming": false,
+          "maxIterations": 8
+        }
+      },
+      "id": "e66f5549-ceda-5cb3-87db-7628a98e9c10",
+      "name": "Trợ lý",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        300,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "send",
+        "message": "={{ $json.output }}",
+        "options": {}
+      },
+      "id": "4f9878da-6644-5c68-bafb-4f1f3ca0bcd6",
+      "name": "Báo lại",
+      "type": "@n8n/n8n-nodes-langchain.chat",
+      "typeVersion": 1.3,
+      "position": [
+        760,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "model": "qwen3.5:4b",
+        "options": {
+          "think": false,
+          "temperature": 0.2,
+          "numCtx": 8192,
+          "keepAlive": "60m"
+        }
+      },
+      "id": "2b252059-f202-5733-9429-02ce4636777f",
+      "name": "Não: Qwen trên máy",
+      "type": "@n8n/n8n-nodes-langchain.lmChatOllama",
+      "typeVersion": 1,
+      "position": [
+        120,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 20
+      },
+      "id": "89bca74f-d875-5784-b855-a5dc6a45d87d",
+      "name": "Sổ nhớ",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.3,
+      "position": [
+        280,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "don_hang"
+        },
+        "returnAll": true,
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ma",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ma_don', `Mã đơn 4 số`, 'string') }}"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Xem tình trạng một đơn hàng theo mã đơn 4 số."
+      },
+      "id": "b57077bd-79c1-58e7-9b94-cabcfbacef01",
+      "name": "xem_don_hang",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        440,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "descriptionType": "manual",
+        "toolDescription": "Gọi người thật vào nói chuyện với khách. Dùng khi khách giận, khách đòi trả tiền, chuyện sức khỏe, hoặc khách xin gặp người.",
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "={{ $fromAI('tieu_de', `Tóm tắt chuyện gì trong 8 chữ`, 'string') }}",
+        "emailFormat": "text",
+        "text": "={{ $fromAI('noi_dung', `Khách nói gì, cần gì, đã hứa gì chưa. Kèm số điện thoại nếu có`, 'string') }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "b2d6e23a-c0e6-529a-9e92-197006a03f50",
+      "name": "goi_nguoi_that",
+      "type": "n8n-nodes-base.emailSendTool",
+      "typeVersion": 2.1,
+      "position": [
+        620,
+        260
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "=Duyệt trả tiền đơn {{ $tool.parameters.ma_don }}?",
+        "message": "=Khách đòi trả tiền.\nĐơn: {{ $tool.parameters.ma_don }}\nSố tiền: {{ $tool.parameters.so_tien }}\nLý do: {{ $tool.parameters.ly_do }}",
+        "approvalOptions": {
+          "values": {
+            "approvalType": "double",
+            "approveLabel": "Đồng ý trả",
+            "disapproveLabel": "Không"
+          }
+        },
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "dcb8a9b7-c978-5ea4-90da-583f0d45623a",
+      "name": "Chị chủ duyệt",
+      "type": "n8n-nodes-base.emailSendHitlTool",
+      "typeVersion": 2.1,
+      "position": [
+        800,
+        260
+      ],
+      "webhookId": "miu-duyet-41"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "don_hang"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "tinh_trang": "=Trả tiền: {{ $fromAI('so_tien', `Số tiền trả lại`, 'string') }}. Lý do: {{ $fromAI('ly_do', `Lý do khách đưa ra`, 'string') }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "tinh_trang",
+              "displayName": "tinh_trang",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "ma",
+              "condition": "eq",
+              "keyValue": "={{ $fromAI('ma_don', `Mã đơn 4 số`, 'string') }}"
+            }
+          ]
+        },
+        "descriptionType": "manual",
+        "toolDescription": "Ghi vào sổ là đơn này được trả tiền. Công cụ tự hỏi chị chủ trước. Có kết quả trả về nghĩa là chị chủ ĐÃ ĐỒNG Ý."
+      },
+      "id": "b45b6096-d83b-51d4-9cfb-01f20c6f4e5b",
+      "name": "ghi_hoan_tien",
+      "type": "n8n-nodes-base.dataTableTool",
+      "typeVersion": 1,
+      "position": [
+        800,
+        460
+      ]
+    }
+  ],
+  "connections": {
+    "Khung chat": {
+      "main": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Trợ lý": {
+      "main": [
+        [
+          {
+            "node": "Báo lại",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Não: Qwen trên máy": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sổ nhớ": {
+      "ai_memory": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "xem_don_hang": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "goi_nguoi_that": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chị chủ duyệt": {
+      "ai_tool": [
+        [
+          {
+            "node": "Trợ lý",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ghi_hoan_tien": {
+      "ai_tool": [
+        [
+          {
+            "node": "Chị chủ duyệt",
+            "type": "ai_tool",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}
