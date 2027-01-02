@@ -20,7 +20,7 @@ Giờ thêm nút Send Email. Ô To Email không gõ địa chỉ, mà kéo ô em
 @ paper : bot 9 point happy s0.85 ; view "n30b" ring="32.8,67.9,34.6,7.9" zoom="27,42,48,48"
 Tiêu đề cũng vậy: kéo tên và ngày vào. Dòng nhỏ bên dưới cho bạn xem trước: bánh của Lan sẵn sàng ngày mười tháng một.
 @ paper : bot 9 up happy s0.85 ; view "n30a" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
-Bấm chạy. Hai khách, hai lá thư, mỗi lá đúng một tên.
+Bấm chạy. Hai khách, hai lá thư, mỗi lá đúng một tên. Nói thật: Miu thử bằng một hộp thư nằm ngay trong máy, nên phần Gmail bạn thử kỹ một lá trước nhé.
 == Trước khi gửi cho khách thật | tense
 @ paper : bot 14 pointup ; steps "Thử theo thứ tự|Gửi cho chính mình|Gửi cho một người nhà|Xem mục Thư rác|Rồi mới gửi khách" 63 c=red
 Thư gửi rồi không lấy lại được. Nên lần đầu, sửa mọi địa chỉ thành của chính bạn. Đọc kỹ tên, ngày, số tiền. Rồi mới tới khách.
