@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #32: AI tốn bao nhiêu điện?
+about: Một câu hỏi tốn ít điện, nhưng cả thế giới hỏi thì thành chuyện lớn.
+series: Khái niệm AI trong 3 phút | 32
+source: Google Cloud: Measuring the environmental impact of AI inference | https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference
+source: IEA: Energy demand from AI | https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai
+tags: khái niệm AI, học AI, AI là gì, AI tốn điện, môi trường AI
+short: 3-4 | 1 câu hỏi AI / tốn bao nhiêu điện? | AI tốn bao nhiêu điện? So với ấm nước sôi
+== Người nói nhiều, người nói ít | mystery
+@ village : man 18 shock c=blue ; woman 76 shrug c=pink ; "Hỏi AI tốn điện kinh khủng!" 46 y12 s0.8 ; "Có tí xíu mà!" 62 y28 s0.8 +1
+Người này nói: hỏi AI một câu tốn điện kinh khủng. Người kia nói: có tí xíu.
+Cả hai đều đúng một nửa. Mình lấy số ra xem.
+== Một câu hỏi | happy
+@ paper : bot 13 point ; table "Việc,Tốn điện khoảng|1 câu hỏi chữ,0‚24 Wh|Xem tivi 9 giây,0‚24 Wh|Đun sôi 1 lít nước,100 Wh" 63
+Google công bố: một câu hỏi bằng chữ cỡ trung bình tốn khoảng không phẩy hai bốn oát giờ. Bằng xem tivi chưa tới chín giây.
+@ kitchen : bot 18 happy ; ☕ 46 y56 s1.1 ; "1 ấm nước = 400 câu hỏi" 60 y14 s0.9
+Đun sôi một lít nước tốn cỡ một trăm oát giờ. Tính ra một ấm nước bằng khoảng bốn trăm câu hỏi. Vậy thì một người hỏi vài chục câu một ngày không đáng lo.
+== Cả thế giới | tense
+@ city night : ⚡ 24 y40 s1.0 ; ⚡ 46 y34 s1.2 ; ⚡ 70 y40 s1.0 ; "Cả thế giới cùng hỏi" 50 y12 s1.0
+Nhưng hàng tỷ câu mỗi ngày, cộng thêm việc dạy máy, cộng làm hình, làm phim, thì khác hẳn.
+@ paper : bot 13 think ; table "Mọi trung tâm dữ liệu,Phần điện thế giới|Năm 2024,khoảng 1‚5%|Năm 2030 / dự báo,gần 3%" 63
+Cơ quan Năng lượng Quốc tế tính: năm hai nghìn không trăm hai mươi bốn, mọi trung tâm dữ liệu dùng khoảng một phẩy năm phần trăm điện thế giới. Dự báo tới năm hai nghìn không trăm ba mươi, gần ba phần trăm. Không phải tất cả là AI, nhưng AI là lý do chính làm nó tăng.
+== Đọc con số cho tỉnh | calm
+@ paper : bot 14 pointup ; card "Ba điều cần nhớ|Số do chính hãng tự đo|Chỉ tính câu hỏi bằng chữ|Hình và video nặng hơn nhiều" 63 c=orange
+Ba điều cần nhớ khi đọc. Con số này do chính hãng tự đo. Nó chỉ tính câu hỏi bằng chữ. Làm hình, nhất là làm video, nặng hơn rất nhiều.
+@ paper : bot 13 happy ; steps "Muốn nhẹ hơn thì|Hỏi một lần cho đủ ý|Việc nhỏ dùng mô hình nhỏ|Đừng làm 20 cái hình để chơi" 63 c=green
+Bạn không cần nhịn hỏi. Chỉ cần hỏi cho đủ ý, việc nhỏ thì dùng mô hình nhỏ, và đừng bấm làm hai chục tấm hình chỉ để chơi.
+@ yellow : bot 24 up happy ; "Một người: ít. Cả thế giới: nhiều" 62 y20 s0.65
+Nhớ một câu: một người thì ít, cả thế giới thì nhiều.
+Bài sau: thông minh vậy mà đếm chữ cái lại sai. Theo dõi Miu nhé.

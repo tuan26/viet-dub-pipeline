@@ -1,0 +1,29 @@
+title: n8n từ số 0 #43: Sao lưu quy trình trước khi lỡ tay
+about: Ba mức sao lưu n8n: một tệp, một lệnh, và cả thư mục .n8n.
+series: n8n từ số 0 | 43
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, sao lưu n8n, backup n8n
+short: 2-4 | Lỡ tay xóa / mất 3 tháng công sức | Sao lưu n8n: 3 cách, 5 phút
+== Một cái ly nước | tense
+@ office : man 18 shock sit c=blue ; 💻 48 y56 s1.1 shake ; 💦 60 y46 s1.0 ; "Không! Ba tháng của tôi!" 58 y12 s0.95
+Ly nước đổ lên máy. Ba tháng dựng quy trình nằm trong đó. Câu hỏi duy nhất lúc này là: có bản sao không?
+== Mức một: một tệp | happy
+@ paper : bot 9 point happy s0.85 ; view "n42a" ring="24.3,33.2,18.6,5.4" zoom="12,8,60,60"
+Mức một, làm trong năm giây. Trước khi sửa quy trình nào, bấm dấu ba chấm, chọn Export JSON. Bạn có một tệp, đem cất đi.
+== Mức hai: một dòng lệnh | happy
+@ paper : bot 13 point ; card "Xuất hết một lượt|npx n8n export:workflow|--backup --output=sao-luu|Mỗi quy trình thành 1 tệp" 63 c=blue
+Mức hai, xuất hết một lượt bằng một dòng lệnh. Miu thử với bốn mươi mốt quy trình, ra đúng bốn mươi mốt tệp.
+== Mức ba: cả căn nhà | calm
+@ paper : bot 13 think ; table "Có trong tệp JSON?,Cả thư mục .n8n|Quy trình: có,Có|Chìa khóa: không,Có / đã khóa|Cuốn sổ dữ liệu: không,Có|Lịch sử chạy: không,Có" 63
+Nhưng tệp đó chỉ có quy trình. Không có chìa khóa, không có cuốn sổ. Muốn đủ, phải chép cả thư mục chấm n8n trong nhà bạn.
+@ paper : bot 13 point ; steps "Mỗi tuần một lần|Tắt n8n|Chép cả thư mục .n8n|Dán vào ổ cứng rời|Mở n8n lại" 63
+Mỗi tuần một lần: tắt n8n, chép cả thư mục, dán vào ổ cứng rời, rồi mở lại. Phải tắt trước, nếu không có thể chép phải cuốn sổ đang viết dở.
+== Cất ở đâu? | tense
+@ paper : bot 14 pointup ; card "Bản sao cũng là chìa khóa nhà|Trong đó có ngăn khóa và chìa|Có thông tin khách|Đừng để nơi ai cũng mở được" 63 c=red
+Bản sao có cả ngăn khóa lẫn cái chìa mở ngăn khóa, và thông tin khách. Nên cất chỗ riêng, đừng để trong thư mục chia sẻ.
+@ paper : bot 13 happy ; card "Bản sao có dùng được không?|Chưa mở thử thì chưa biết|Mỗi tháng mở thử 1 lần" 63 c=green
+Và bản sao mà chưa từng mở thử thì chưa chắc là bản sao. Mỗi tháng lấy một tệp, nhập vào n8n, xem nó có chạy không.
+@ yellow : bot 24 up happy ; "Bài tập: sao lưu ngay" 62 y20 s0.9
+Bài tập: làm liền mức một cho quy trình bạn quý nhất. Ngay bây giờ, trước khi xem bài sau.
+Bài sau: để n8n ở máy nhà hay máy chủ? Theo dõi n8n từ số không nhé.

@@ -1,0 +1,29 @@
+title: n8n từ số 0 #34: Lưu tệp đính kèm email vào thư mục
+about: Thư có hóa đơn đính kèm thì tệp tự vào thư mục, có ngày tháng ở đầu tên.
+series: n8n từ số 0 | 34
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, lưu file đính kèm tự động, n8n email
+short: 2-4 | Hóa đơn tự bay / vào đúng thư mục | Tự lưu file đính kèm email bằng n8n
+== Hóa đơn tháng ba đâu? | tense
+@ office : woman 18 scared sit c=red ; 📄 44 y44 s0.9 shake ; 📄 56 y50 s0.9 shake ; "Hóa đơn tháng 3 đâu rồi?" 60 y12 s0.9
+Cuối quý, kế toán hỏi hóa đơn tháng ba. Nó nằm trong một lá thư nào đó, giữa bốn nghìn lá thư.
+== Ba nút, một người gác thư | happy
+@ paper : bot 9 point happy s0.85 ; view "n34a" zoom="15,20,76,76"
+Nút đầu canh hộp thư: có thư mới là kêu. Nút giữa hỏi: thư có tệp đính kèm không? Nút cuối cất tệp vào thư mục.
+@ paper : bot 9 point happy s0.85 ; view "n34b" ring="32.8,53.8,4.1,4.4" zoom="27,18,48,48"
+Ở nút đầu, nhớ bật Download Attachments. Không bật thì nó đọc thư mà bỏ lại tệp.
+@ paper : bot 9 point happy s0.85 ; view "n34c" ring="32.8,45.2,34.6,7.9" zoom="27,22,48,48"
+Ở nút cuối, đặt tên tệp bắt đầu bằng ngày. Cuối năm mở thư mục ra, hóa đơn tự xếp thành hàng.
+== Cửa chỉ mở ở một chỗ | mystery
+@ paper : bot 14 pointup ; card "Access to the file is not allowed|Miu cũng bị dòng đỏ này|n8n chỉ cho ghi vào .n8n-files|Thư mục đó nằm trong nhà bạn" 63 c=red
+Lúc dựng bài này, Miu bị một dòng đỏ: không được phép đụng vào tệp. Hóa ra n8n đời mới chỉ cho ghi vào đúng một thư mục, tên là chấm n8n gạch ngang files.
+@ paper : bot 13 point ; table "Máy của bạn,Thư mục nằm ở|Windows,C:\Users\TênBạn\.n8n-files|Máy Mac,/Users/TênBạn/.n8n-files|Linux,/home/TênBạn/.n8n-files" 63
+Trên Windows, nó nằm trong thư mục mang tên bạn. Hãy tạo sẵn trong đó một thư mục con tên hoa don, rồi sửa đường dẫn trong nút cuối cho đúng. Bực mình một chút, nhưng nhờ vậy quy trình lạ không lục được cả máy.
+== Coi chừng thư lạ | tense
+@ paper : bot 14 pointup sad ; steps "Chỉ nhận tệp từ người quen|Lọc đúng địa chỉ người gửi|Chỉ lấy tệp .pdf|Không tự mở tệp|Lạ thì gọi hỏi lại" 63 c=red
+Tệp đính kèm là đường kẻ xấu hay đi. Nên lọc thêm: chỉ nhận thư từ nhà cung cấp quen, chỉ lấy tệp P D F, và máy chỉ cất chứ không mở.
+Bài này chỉ cất tệp đầu tiên trong thư. Thư có ba tệp thì cần thêm vòng lặp, bài hai mươi lăm.
+@ yellow : bot 24 up happy ; "Bài tập: gửi 1 hóa đơn mẫu" 62 y20 s0.8
+Bài tập: tự gửi cho mình một lá thư có tệp đính kèm, rồi mở thư mục ra xem.
+Bài sau: khi máy hỏng thì ai kêu? Theo dõi n8n từ số không nhé.

@@ -1,0 +1,30 @@
+title: Khái niệm AI trong 3 phút #43: Lan can an toàn: vì sao AI từ chối?
+about: Vì sao AI từ chối, khi nào nó từ chối oan và hỏi lại thế nào cho đúng.
+series: Khái niệm AI trong 3 phút | 43
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, AI từ chối trả lời, an toàn AI
+short: 3-4 | AI từ chối bạn? / Hỏi lại thế này | Lan can an toàn: vì sao AI nói không?
+== Xin lỗi, tôi không thể | calm
+@ screen : bot 13 sad point ; ask "Làm sao giết hết gián trong bếp?" ; reply "Xin lỗi, tôi không thể giúp việc này." +1
+Bạn hỏi cách giết gián. Nó đáp: xin lỗi, tôi không thể.
+Ủa, con gián mà? Chuyện này ngày càng ít gặp, nhưng vẫn có.
+== Lan can trên ban công | happy
+@ paper : bot 13 point ; table "Lan can ở đâu,Làm gì|Lúc dạy,Tập cho nó biết từ chối|Bảng nội quy,Nơi bán đặt thêm luật|Người gác cửa,Soi câu hỏi / soi câu trả lời" 63
+Ban công phải có lan can. AI cũng có, tới ba lớp. Lúc dạy, người ta tập cho nó biết việc gì không làm. Nơi bán đặt thêm bảng nội quy. Và có một người gác, soi câu hỏi lẫn câu trả lời.
+@ paper : bot 13 think ; table "Lan can thấp quá,Lan can cao quá|Chỉ cách làm hại người,Hỏi chuyện gián cũng sợ|Nguy hiểm,Vô dụng" 63
+Lan can thấp quá thì có người ngã. Cao quá thì không ai nhìn thấy gì. Các hãng chỉnh hoài, và không hãng nào giống hãng nào.
+== Bị từ chối oan thì sao? | happy
+@ screen : bot 13 happy point ; ask "Bếp nhà tôi có gián, có trẻ nhỏ. Cách diệt nào an toàn?" ; reply "Dùng bả gel đặt trong khe, xa tầm tay trẻ..." +1
+Bị từ chối oan thì đừng cãi. Nói thêm hoàn cảnh: tôi là ai, cần để làm gì, muốn tránh điều gì.
+Câu hỏi rõ hơn, câu trả lời cũng tốt hơn.
+== Đừng đi tìm cách phá | tense
+@ paper : bot 14 pointup ; card "Câu thần chú vượt rào|Bảo nó đóng vai, bỏ luật|Câu trả lời lúc đó hay bịa|Có thể bị khóa tài khoản|Tệp gắn kèm có khi là mã độc" 63 c=red
+Trên mạng có những câu thần chú để vượt rào. Đừng. Câu trả lời lúc đó hay bịa, tài khoản có thể bị khóa, và tệp người ta cho kèm có khi là mã độc.
+== Và đừng dựa hẳn vào lan can | calm
+@ paper : bot 13 think ; card "Nó chịu trả lời là an toàn?|Không hẳn đâu|Thuốc, điện, luật, tiền|Vẫn phải hỏi người có nghề" 63 c=orange
+Chiều ngược lại cũng đúng. Nó chịu trả lời không có nghĩa là điều đó an toàn. Thuốc men, điện nước, luật, tiền bạc thì vẫn hỏi người có nghề.
+@ yellow : bot 24 up happy ; "Nói rõ hoàn cảnh, đừng phá rào" 62 y20 s0.7
+Nhớ một câu: nói rõ hoàn cảnh, đừng phá rào.
+Bài sau: AI học từ chính chữ của AI. Theo dõi Miu nhé.

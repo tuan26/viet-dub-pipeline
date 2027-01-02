@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #39: Multi-agent: một đội AI chia việc
+about: Nhiều agent chia nhau việc: khi nào đáng, khi nào chỉ thêm tốn.
+series: Khái niệm AI trong 3 phút | 39
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, multi-agent là gì, nhiều AI làm việc
+short: 2-3 | 1 AI chưa đủ? / Gọi cả đội | Multi-agent là gì? Một đội AI chia việc
+== Nấu cỗ một mình | happy
+@ kitchen : woman 16 scared c=pink ; 🍲 40 y56 s0.8 ; 🍗 52 y56 s0.8 ; 🥗 64 y56 s0.8 ; 🍚 76 y56 s0.8 ; "Mười mâm, một mình!" 58 y12 s1.0
+Nấu cơm cho nhà mình thì một người đủ. Nấu cỗ mười mâm thì phải có người rửa rau, người đứng bếp, người dọn bàn. AI cũng vậy.
+== Một đội có ai? | happy
+@ paper : bot 13 point ; table "Vai,Làm gì|Trưởng nhóm,Chia việc / gom kết quả|Người tìm,Đi đọc tài liệu|Người viết,Soạn bản nháp|Người soi lỗi,Chỉ ra chỗ sai" 63
+Multi agent là một đội như vậy. Một con làm trưởng nhóm, chia việc. Một con đi tìm tài liệu. Một con viết. Một con chỉ chuyên soi lỗi.
+Thật ra có khi cùng một mô hình thôi, nhưng mỗi con được đưa lời dặn khác và bàn làm việc riêng.
+== Lợi ở đâu? | calm
+@ paper : bot 13 happy ; card "Được ba điều|Nhiều việc chạy cùng lúc|Mỗi con chỉ lo một bàn giấy|Con soi lỗi nhìn bằng mắt mới" 63 c=blue
+Được ba điều. Nhiều việc chạy cùng lúc nên nhanh. Mỗi con chỉ cầm đúng phần của mình nên đỡ rối. Và con soi lỗi không phải con viết, nên nó thấy lỗi dễ hơn.
+== Nhưng đông thì tốn | tense
+@ office : bot 16 angry ; bot 44 angry ; bot 72 angry ; "Ai làm phần này?" 30 y12 s0.8 ; "Tôi tưởng anh!" 68 y12 s0.8
+Đông người thì phải họp. Con này tưởng con kia làm. Một con hiểu sai, cả đội sai theo. Và năm con thì tiền cũng gấp mấy lần.
+@ paper : bot 13 think ; table "Một con đủ,Nên gọi đội|Viết một lá thư,Đọc 50 tài liệu cùng lúc|Việc nối tiếp nhau,Việc chia rời được|Chưa dựng xong 1 con,1 con chạy tốt mà vẫn chậm" 63
+Một lá thư thì một con đủ. Năm chục tài liệu cần đọc cùng lúc thì gọi đội. Còn nếu một con bạn dựng chưa chạy ổn, thì năm con chỉ hỏng gấp năm.
+@ paper : bot 14 pointup ; steps "Trước khi dựng đội|Thử với 1 con|Chỉ ra nó yếu ở đâu|Thêm đúng 1 con cho chỗ đó" 63 c=orange
+Cứ bắt đầu từ một con. Nó yếu chỗ nào thì thêm đúng một con cho chỗ đó. Thường là con soi lỗi.
+@ yellow : bot 24 up happy ; "Nấu cơm thì đừng gọi cả đội" 62 y20 s0.75
+Nhớ một câu: nấu cơm nhà thì đừng gọi cả đội nấu cỗ.
+Bài sau: bên trong một con agent, nó làm việc ra sao. Theo dõi Miu nhé.

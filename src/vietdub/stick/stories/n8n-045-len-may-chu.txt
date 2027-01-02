@@ -1,0 +1,27 @@
+title: n8n từ số 0 #45: Đưa n8n lên máy chủ nhỏ
+about: Bản đồ đường đi khi đưa n8n lên máy chủ thuê: sáu chặng và những chỗ dễ ngã.
+series: n8n từ số 0 | 45
+source: n8n Docs | https://docs.n8n.io/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n VPS, cài n8n Docker
+short: 2-3 | Dọn n8n lên máy chủ / theo 6 chặng | Đưa n8n lên máy chủ: bản đồ cho người mới
+== Dọn nhà thì phải có bản đồ | happy
+@ street : man 16 happy c=blue walk ; 📦 44 y64 s0.9 ; 📦 54 y64 s0.9 ; 🖥️ 78 y56 s1.2 ; "Dọn nhà thôi!" 56 y12 s1.0
+Bạn đã trả lời ba câu ở bài trước, và quyết định dọn n8n lên máy chủ. Bài này là bản đồ đường đi, chứ không phải chỉ từng phím bấm. Vì mỗi nơi cho thuê có màn hình khác nhau.
+== Sáu chặng | happy
+@ paper : bot 13 point ; steps "Ba chặng đầu|Thuê máy Linux, từ 2 GB bộ nhớ|Mua một tên miền, trỏ về máy đó|Cài bằng Docker theo trang n8n" 63
+Chặng một: thuê một máy Linux, bộ nhớ từ hai gi ga trở lên. Miu đo, n8n dùng cỡ bảy trăm năm mươi mê ga. Chặng hai: mua tên miền, trỏ về máy đó. Chặng ba: cài bằng Docker, theo đúng trang hướng dẫn của n8n.
+@ paper : bot 13 point ; steps "Ba chặng sau|Bật HTTPS: có ổ khóa|Dọn quy trình, sổ, chìa khóa qua|Tắt bản ở nhà" 63
+Chặng bốn: bật HTTPS, để địa chỉ có hình ổ khóa. Chặng năm: đem quy trình, sổ và chìa khóa qua. Chặng sáu: tắt bản ở nhà.
+== Vì sao phải tắt bản ở nhà? | mystery
+@ shop : woman 18 shock c=pink phone ; 📧 46 y42 s0.8 ; 📧 58 y46 s0.8 ; "Sao nhắc tôi 2 lần?" 58 y12 s1.0
+Nhiều người quên chặng sáu. Hai nơi cùng chạy, khách nhận hai lá thư nhắc hẹn, tiệm ghi hai lần một đơn.
+== Chỗ dễ ngã | tense
+@ paper : bot 13 point ; table "Dễ ngã,Cách tránh|Quên đem chìa khóa theo,Chép cả thư mục .n8n|Giờ bị lệch,Đặt múi giờ Asia/Ho_Chi_Minh|Chuông vẫn ghi localhost,Đặt địa chỉ WEBHOOK_URL|Không ai cập nhật,Hẹn lịch mỗi tháng" 63 c=red
+Bốn chỗ dễ ngã. Quên đem chìa khóa của ngăn khóa theo, thế là mọi hộp thư phải nhập lại. Máy chủ hay để giờ nước ngoài. Địa chỉ chuông vẫn ghi localhost. Và không ai cập nhật.
+== Không có người lo thì sao? | calm
+@ paper : bot 14 pointup ; card "Nói thật với bạn|Miu chưa thuê máy chủ thật cho bài này|Lệnh cài: lấy ở trang n8n|Chưa quen thì nhờ người, hoặc Cloud" 63 c=orange
+Nói thật: phần này Miu đi theo tài liệu, chưa thuê máy chủ thật để quay. Nên lệnh cài thì hãy lấy ở trang của n8n, vì nó thay đổi. Chưa từng đụng Linux thì nhờ người quen, hoặc dùng bản Cloud cho yên tâm.
+@ yellow : bot 24 up happy ; "Bài tập: vẽ 6 chặng" 62 y20 s0.9
+Bài tập: chép sáu chặng ra giấy, ghi cạnh mỗi chặng: mình tự làm được, hay cần ai giúp.
+Bài sau là bài bắt buộc trước khi mở cửa ra đường: khóa cửa n8n. Theo dõi n8n từ số không nhé.

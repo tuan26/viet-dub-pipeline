@@ -1,0 +1,31 @@
+title: n8n từ số 0 #22: Nút Code: khi nào cần, và nhờ AI viết giùm
+about: Khi nào cần nút Code, và cách nhờ AI viết đoạn mã ngắn rồi tự kiểm tra.
+series: n8n từ số 0 | 22
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Code n8n, nhờ AI viết code
+short: 5-7 | Không biết lập trình / vẫn dùng được nút Code | Nhờ AI viết code cho n8n, mình chỉ kiểm tra
+== Con số nhìn mỏi mắt | calm
+@ shop : woman 18 think c=pink phone ; "350000 là bao nhiêu ta?" 58 y14 s0.9
+Ba trăm năm mươi nghìn mà máy viết liền một cục: ba, năm, rồi bốn số không. Khách đọc phải đếm từng số không.
+Bạn muốn nó hiện là ba trăm năm mươi chấm không không không đồng. Không nút nào làm sẵn việc đó. Giờ tới lượt nút Code.
+== Nút Code là gì? | calm
+@ paper : bot 13 point ; card "Nút Code|Một ô trống để viết mã|Làm việc mà nút có sẵn không làm|Dùng khi hết cách khác" 63 c=blue
+Nút Code là một ô trống, cho bạn viết mã. Nghe sợ, nhưng hôm nay mình không viết. Mình nhờ AI viết, còn mình kiểm tra.
+@ paper : bot 13 think ; steps "Hỏi theo thứ tự này|Có nút nào làm sẵn không?|Một dòng biểu thức đủ chưa?|Chưa thì mới tới nút Code" 63
+Nhớ thứ tự này. Trước hết tìm nút có sẵn. Rồi thử một dòng biểu thức như bài bảy. Không được nữa mới dùng Code.
+== Nhờ AI cho đúng cách | happy
+@ screen : bot 13 happy point ; ask "Viết mã cho nút Code của n8n, chế độ chạy từng dòng. Vào: ten, mon, tong là số. Ra: ten, mon, tien dạng 350.000 đồng." ; reply "Đây là ba dòng mã, dán vào ô JavaScript." +1
+Muốn AI viết đúng, hãy nói đủ bốn điều: viết cho nút Code của n8n, chạy từng dòng, dữ liệu vào có những ô nào, và kết quả muốn ra sao.
+Nó trả về ba dòng. Bạn chép, dán vào ô trống.
+@ paper : bot 9 point happy s0.85 ; view "n22b" ring="22.5,44.5,55,14" zoom="20,20,60,60"
+Ở ô Mode, chọn Run Once for Each Item, nghĩa là chạy cho từng dòng. Không hiểu hết ba dòng mã cũng không sao.
+== Kiểm tra mới là việc của bạn | happy
+@ paper : bot 13 up happy ; table "ten,mon,tien|Lan,Bánh kem,350.000 đồng|Hùng,Bánh mì,300.000 đồng|Cô Tư,Bánh bông lan,240.000 đồng|Chú Ba,Bánh mì,75.000 đồng" 63
+Bấm chạy, rồi nhìn kết quả. Ba trăm năm mươi chấm không không không đồng. Sáu đơn vào, sáu dòng ra.
+@ paper : bot 14 pointup ; card "Kiểm tra 3 điều|Đủ số dòng không?|Thử 1 dòng mình biết đáp án|Thử 1 dòng trống hoặc sai" 63 c=red
+Ba điều phải xem: đủ số dòng chưa, một dòng mình biết trước đáp án có đúng không, và dòng bị trống thì nó làm gì.
+Và đừng dán mã lạ trên mạng mà bạn không biết nó làm gì. Cứ hỏi AI: đoạn này có gửi dữ liệu đi đâu không?
+@ yellow : bot 24 up happy ; "Bài tập: viết hoa tên khách" 62 y20 s0.80
+Bài tập: nhờ AI viết mã để tên khách nào cũng viết hoa chữ đầu. Chạy thử, rồi tự kiểm tra ba điều trên.
+Bài sau: hôm nay, hôm qua, bảy ngày trước. Theo dõi n8n từ số không nhé.

@@ -1,0 +1,175 @@
+{
+  "name": "Bài 25: Làm từng nhóm nhỏ",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"mon\": \"Bánh kem\", \"so_luong\": 1, \"tong\": 350000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hùng\", \"mon\": \"Bánh mì\", \"so_luong\": 20, \"tong\": 300000, \"khu_vuc\": \"Bắc\", \"da_giao\": true} },\n  { json: {\"ten\": \"Cô Tư\", \"mon\": \"Bánh bông lan\", \"so_luong\": 4, \"tong\": 240000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Minh\", \"mon\": \"Bánh kem\", \"so_luong\": 2, \"tong\": 700000, \"khu_vuc\": \"Trung\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hạnh\", \"mon\": \"Bánh su\", \"so_luong\": 30, \"tong\": 240000, \"khu_vuc\": \"Bắc\", \"da_giao\": false} },\n  { json: {\"ten\": \"Chú Ba\", \"mon\": \"Bánh mì\", \"so_luong\": 5, \"tong\": 75000, \"khu_vuc\": \"Nam\", \"da_giao\": true} }\n];"
+      },
+      "id": "5db1f221-7326-5752-bd20-d4f29d52e967",
+      "name": "Đơn hàng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "batchSize": 2,
+        "options": {}
+      },
+      "id": "5135b13d-b478-5211-aa2c-e5e48166cc79",
+      "name": "Mỗi lượt 2 khách",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "bao_cao",
+              "value": "=Đã nhắn {{ $input.all().length }} khách",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "7c517081-2851-5a34-8efc-ba13920443e3",
+      "name": "Báo đã xong",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        680,
+        -130
+      ],
+      "executeOnce": true
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_nhan",
+              "value": "=Chào {{ $json.ten }}, bánh sắp xong rồi!",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "2a318d8e-6d39-5a0d-b281-b654d6e852d8",
+      "name": "Viết lời nhắn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        680,
+        70
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 1
+      },
+      "id": "4d133b32-88c8-5591-9ce6-29f0a1667e71",
+      "name": "Nghỉ 1 giây",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        900,
+        70
+      ],
+      "webhookId": "miu-nghi"
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn hàng mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn hàng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Mỗi lượt 2 khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mỗi lượt 2 khách": {
+      "main": [
+        [
+          {
+            "node": "Báo đã xong",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Viết lời nhắn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Viết lời nhắn": {
+      "main": [
+        [
+          {
+            "node": "Nghỉ 1 giây",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Nghỉ 1 giây": {
+      "main": [
+        [
+          {
+            "node": "Mỗi lượt 2 khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

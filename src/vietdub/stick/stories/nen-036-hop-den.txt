@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #36: Hộp đen: vì sao không ai giải thích hết được AI
+about: Người làm ra AI biết nó được dạy thế nào, nhưng không chỉ ra hết vì sao nó trả lời vậy.
+series: Khái niệm AI trong 3 phút | 36
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, hộp đen AI, giải thích AI
+short: 2-3 | Người tạo ra AI / cũng không hiểu hết nó | Hộp đen AI là gì?
+== Hỏi người thợ | mystery
+@ lab : bot 20 think ; reporter 76 think ; ⬛ 48 y48 s1.6 ; "Vì sao nó nói vậy?" 50 y12 s1.0
+Phóng viên hỏi người làm ra AI: vì sao nó trả lời câu này như vậy? Người đó gãi đầu: tôi không chắc. Nghe lạ, nhưng là thật.
+== Người làm vườn, không phải thợ máy | happy
+@ paper : bot 13 point ; table "Cái đồng hồ,Cái cây|Lắp từng bánh răng,Gieo hạt / tưới nước|Biết rõ từng chi tiết,Biết cách trồng|Hỏng là biết chỗ nào,Không chỉ ra từng chiếc lá" 63
+Cái đồng hồ thì người thợ lắp từng bánh răng, hỏng là biết chỗ nào. AI thì giống cái cây hơn. Người ta gieo hạt, tưới nước, cho nó đọc rất nhiều, và nó tự lớn.
+Bên trong là hàng tỷ con số. Không con số nào có dán nhãn: đây là chỗ nhớ thủ đô nước Pháp.
+== Nó tự giải thích được không? | mystery
+@ screen : bot 13 happy point ; ask "Vì sao bạn trả lời vậy?" ; reply "Vì mình đã cân nhắc ba yếu tố..." +1
+Vậy thì hỏi thẳng nó: vì sao bạn nói vậy? Nó sẽ kể rất trôi chảy.
+Nhưng đó là lời kể nghe hợp lý, chưa chắc là chuyện đã xảy ra bên trong. Con người cũng vậy thôi: nhiều khi mình làm trước, rồi nghĩ ra lý do sau.
+== Người ta đang soi vào trong | calm
+@ lab : man 20 happy c=white ; 🔬 46 y50 s1.2 ; 🧠 70 y48 s1.2 ; "Chỗ này sáng lên khi nói về cầu" 54 y12 s0.75
+Có cả một ngành đi soi bên trong, giống như chụp não. Họ tìm được vài chỗ sáng lên khi nói về một cây cầu, hay khi nó định nói dối. Tiến bộ nhanh, nhưng còn xa mới hiểu hết.
+== Vậy có dùng được không? | happy
+@ paper : bot 13 think ; table "Dùng thế nào,Ví dụ|Kiểm được kết quả: cứ dùng,Viết thư / tóm tắt / dịch|Phải giải thích lý do: cẩn thận,Từ chối hồ sơ / chẩn bệnh" 63
+Bạn cũng đâu hiểu hết cái tủ lạnh. Việc nào kiểm tra được kết quả thì cứ dùng. Còn việc phải giải thích cho người ta: vì sao hồ sơ bị từ chối, vì sao uống thuốc này, thì câu máy nói vậy là không đủ.
+@ yellow : bot 24 up happy ; "Không hiểu hết thì kiểm tra kỹ" 62 y20 s0.7
+Nhớ một câu: không hiểu hết bên trong thì phải kiểm kỹ bên ngoài.
+Bài sau: bảng xếp hạng AI, đọc sao cho khỏi bị dắt. Theo dõi Miu nhé.

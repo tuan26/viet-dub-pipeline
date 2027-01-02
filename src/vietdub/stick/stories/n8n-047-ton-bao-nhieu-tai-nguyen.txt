@@ -1,0 +1,29 @@
+title: n8n từ số 0 #47: Một quy trình tốn bao nhiêu tài nguyên?
+about: Số đo thật: n8n dùng bao nhiêu bộ nhớ, ổ cứng, và khi nào cần nâng máy.
+series: n8n từ số 0 | 47
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n cần bao nhiêu RAM, cấu hình n8n
+short: 2-3 | Máy cũ 8 GB / chạy n8n nổi không? | n8n tốn bao nhiêu máy? Số đo thật
+== Máy cũ có chạy nổi không? | calm
+@ room : granny 18 think ; 💻 46 y56 s1.1 ; "Máy bà chạy nổi không con?" 58 y12 s0.9
+Nhiều bạn hỏi: máy mình cũ rồi, chạy nổi n8n không? Thay vì đoán, Miu lấy thước ra đo.
+== Số đo thật | happy
+@ paper : bot 13 point ; table "Đo cái gì,Miu đo được|Bộ nhớ đang dùng,khoảng 750 MB|Ổ cứng cho phần mềm,khoảng 2‚7 GB|Dữ liệu của 41 quy trình,3‚5 MB" 63
+Trên máy thử của Miu, n8n đang mở dùng khoảng bảy trăm năm mươi mê ga bộ nhớ. Phần mềm chiếm gần ba gi ga ổ cứng. Còn dữ liệu của bốn mươi mốt quy trình chỉ bằng một tấm hình điện thoại.
+@ paper : bot 13 happy ; card "Máy nào thì đủ?|8 GB bộ nhớ: thoải mái|4 GB: được, đừng mở nhiều thẻ|Ổ cứng: chừa 5 GB trống" 63 c=blue
+Nghĩa là máy tám gi ga thì thoải mái. Bốn gi ga cũng được, miễn đừng mở hai chục thẻ trình duyệt cùng lúc.
+== Một lần chạy nặng bao nhiêu? | happy
+@ paper : bot 9 point happy s0.85 ; view "n37b" ring="5.5,25,24,38" zoom="2,14,62,62"
+Nhìn lịch sử chạy: tính tiền một đơn mất chưa tới một phần mười giây. Một ngày một trăm đơn, máy bạn không thở mạnh.
+== Cái gì mới làm nó nặng? | tense
+@ paper : bot 13 think ; table "Nặng vì,Nhẹ bằng cách|Mở sổ 50.000 dòng,Lọc ngay lúc lấy|Ôm tệp hình / video,Chỉ giữ đường dẫn|Chuông kêu mỗi phút,10 phút là đủ|Chạy 20 cái lúc 7:00,Dời mỗi cái vài phút" 63
+Thứ làm nó nặng là: ôm năm chục nghìn dòng một lúc, ôm tệp hình và video, chuông kêu mỗi phút, hay hai mươi quy trình cùng dậy lúc bảy giờ.
+Dời mỗi cái lệch nhau vài phút là xong, khỏi mua máy mới.
+== Khi nào cần nâng cấp? | calm
+@ paper : bot 14 pointup ; steps "Dấu hiệu|Mở trang n8n thấy ì|Quy trình dừng giữa chừng|Lịch sử báo: out of memory" 63 c=orange
+Dấu hiệu cần nâng: trang n8n ì ra, quy trình dừng giữa chừng, lịch sử báo hết bộ nhớ. Thấy thì chia nhóm như bài hai mươi lăm trước, rồi mới tính chuyện mua.
+Số của Miu là trên máy thử. Máy bạn có thể khác, mở Task Manager ra xem cho chắc.
+@ yellow : bot 24 up happy ; "Bài tập: tự đo" 62 y20 s1.0
+Bài tập: mở Task Manager, tìm dòng Node, xem máy bạn đang dùng bao nhiêu.
+Bài sau: việc nào KHÔNG nên tự động hóa? Theo dõi n8n từ số không nhé.

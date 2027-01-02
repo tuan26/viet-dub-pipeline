@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #38: Chưng cất mô hình: thầy lớn dạy trò nhỏ
+about: Chưng cất là cho mô hình nhỏ học theo câu trả lời của mô hình lớn.
+series: Khái niệm AI trong 3 phút | 38
+source: Distilling the Knowledge in a Neural Network | https://arxiv.org/abs/1503.02531
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, chưng cất mô hình, distillation
+short: 2-3 | AI nhỏ xíu / sao khôn vậy? | Chưng cất mô hình: thầy lớn dạy trò nhỏ
+== Trò nhỏ mà giỏi | happy
+@ room clear : bot 18 point happy s1.3 ; bot 72 happy s0.65 ; 📖 48 y58 s0.9 ; "Thầy giải, trò chép" 50 y12 s1.0
+Có những AI nhỏ tới mức nằm gọn trong điện thoại, mà trả lời khôn không ngờ. Nó học ở đâu? Ở thầy nó, một AI lớn hơn nhiều.
+== Học từ lời giải, không chỉ đáp số | happy
+@ paper : bot 13 point ; table "Học thường,Chưng cất|Đọc hàng tỷ trang thô,Đọc lời giải của thầy|Chỉ biết đáp án đúng,Biết thầy phân vân chỗ nào|Rất lâu / rất đắt,Nhanh hơn / rẻ hơn" 63
+Học thường là tự đọc cả thư viện. Chưng cất là ngồi cạnh thầy giỏi, chép lời giải. Thầy không chỉ nói đáp án, mà còn cho thấy: câu này chắc, câu kia phân vân.
+@ kitchen : woman 16 happy c=pink ; 🍲 44 y56 s1.1 ; 🥣 70 y58 s0.7 ; "Nồi nước to cô còn một chén" 58 y12 s0.8
+Giống nấu nước dùng: một nồi to, cô lại còn một chén, mà vẫn đậm vị. Vì vậy người ta gọi là chưng cất.
+== Được gì, mất gì? | calm
+@ paper : bot 13 think ; table "Được,Mất|Nhỏ / nhanh / rẻ,Biết ít chuyện hơn|Chạy trên điện thoại,Việc lạ thì lúng túng|Giỏi đúng việc được dạy,Học luôn lỗi của thầy" 63
+Được: nhỏ, nhanh, rẻ, chạy được trên điện thoại. Mất: chuyện ngoài bài thì lúng túng. Và thầy sai chỗ nào, trò sai y chỗ đó.
+== Học lén | mystery
+@ office night : bot 18 think ; 🤫 46 y42 s1.0 ; "Hỏi thầy nhà bên 1 triệu câu" 58 y12 s0.8
+Có chuyện cãi nhau nữa: một hãng lén hỏi AI của hãng khác hàng triệu câu, rồi lấy câu trả lời dạy AI của mình. Nhiều hãng cấm điều đó trong điều khoản.
+== Với bạn thì sao? | happy
+@ paper : bot 13 happy ; card "Khi chọn AI để dùng|Bản nhỏ: dịch, tóm tắt, phân loại|Bản lớn: việc khó, việc lạ|Chữ mini, flash, lite là bản nhỏ" 63 c=blue
+Khi thấy chữ mini, flash, hay lite sau tên, đó thường là bản nhỏ. Dịch, tóm tắt, phân loại thì bản nhỏ dư sức. Việc khó, việc lạ thì gọi bản lớn.
+@ yellow : bot 24 up happy ; "Nhỏ mà có thầy giỏi" 62 y20 s0.9
+Nhớ một câu: nhỏ mà có thầy giỏi thì vẫn làm được khối việc.
+Bài sau: khi một AI chưa đủ, người ta gọi cả đội. Theo dõi Miu nhé.

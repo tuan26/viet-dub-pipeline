@@ -1,0 +1,31 @@
+title: n8n từ số 0 #30: Gửi email tự động bằng n8n
+about: Nối hộp thư vào n8n và gửi cho mỗi khách một email có tên riêng.
+series: n8n từ số 0 | 30
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, gửi email tự động n8n, SMTP Gmail
+short: 2-3 | Mỗi khách một email / có tên riêng | Gửi email tự động bằng n8n, từng bước
+== Kính gửi quý khách | calm
+@ office : woman 18 sleepy sit c=red ; 📧 44 y56 s1.0 ; "Kính gửi... quý khách?" 58 y14 s0.9
+Một lá thư ghi: kính gửi quý khách. Một lá thư ghi: chào Lan, bánh kem của mình xong ngày mười. Bạn mở lá nào?
+== Chuẩn bị hộp thư | happy
+@ paper : bot 13 point ; steps "Với Gmail cần làm trước|Bật xác minh 2 bước|Tạo Mật khẩu ứng dụng|Chép 16 chữ cái đó lại" 63
+Với Gmail, bạn không dùng mật khẩu thường được. Vào tài khoản Google, bật xác minh hai bước, rồi tạo một mật khẩu ứng dụng. Nó gồm mười sáu chữ cái, chỉ dành cho n8n.
+@ paper : bot 9 point happy s0.85 ; view "n30c" ring="32.5,65.5,50.2,5.6" zoom="28,20,58,58"
+Trong n8n, tạo credential kiểu SMTP. Điền địa chỉ thư, dán mười sáu chữ đó, ô Host gõ smtp chấm gmail chấm com, ô Port giữ bốn sáu năm.
+Mục đó không hiện? Thường là do chưa bật xác minh hai bước, hoặc tài khoản do công ty, trường học quản lý.
+== Viết một lá, gửi nhiều người | happy
+@ paper : bot 9 point happy s0.85 ; view "n30b" ring="32.8,53.8,34.6,5" zoom="27,30,48,48"
+Giờ thêm nút Send Email. Ô To Email không gõ địa chỉ, mà kéo ô email của khách vào.
+@ paper : bot 9 point happy s0.85 ; view "n30b" ring="32.8,67.9,34.6,7.9" zoom="27,42,48,48"
+Tiêu đề cũng vậy: kéo tên và ngày vào. Dòng nhỏ bên dưới cho bạn xem trước: bánh của Lan sẵn sàng ngày mười tháng một.
+@ paper : bot 9 up happy s0.85 ; view "n30a" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
+Bấm chạy. Hai khách, hai lá thư, mỗi lá đúng một tên.
+== Trước khi gửi cho khách thật | tense
+@ paper : bot 14 pointup ; steps "Thử theo thứ tự|Gửi cho chính mình|Gửi cho một người nhà|Xem mục Thư rác|Rồi mới gửi khách" 63 c=red
+Thư gửi rồi không lấy lại được. Nên lần đầu, sửa mọi địa chỉ thành của chính bạn. Đọc kỹ tên, ngày, số tiền. Rồi mới tới khách.
+@ paper : bot 13 think ; card "Gmail có giới hạn|Mỗi ngày chỉ gửi được vài trăm lá|Chỉ gửi người đã mua, đã đăng ký|Ai xin ngừng thì ngừng" 63 c=orange
+Hộp thư thường chỉ hợp để báo đơn, nhắc hẹn. Muốn gửi hàng nghìn lá quảng cáo thì cần dịch vụ khác, và cần khách đồng ý.
+@ yellow : bot 24 up happy ; "Bài tập: gửi cho chính bạn" 62 y20 s0.8
+Bài tập: gửi cho chính bạn một lá thư có tên bạn và ngày hôm nay.
+Bài sau là một bài lớn: nhắc lịch hẹn từ đầu tới cuối. Theo dõi n8n từ số không nhé.

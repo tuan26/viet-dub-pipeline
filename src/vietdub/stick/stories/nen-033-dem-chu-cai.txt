@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #33: Vì sao AI đếm sai chữ cái?
+about: AI đọc theo miếng chữ chứ không theo từng chữ cái, nên hay đếm sai.
+series: Khái niệm AI trong 3 phút | 33
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: OpenAI: Help Center | https://help.openai.com/
+tags: khái niệm AI, học AI, AI là gì, AI đếm sai, strawberry mấy chữ r
+short: 3-4 | Học sinh lớp 1 làm được / AI lại sai | Vì sao AI đếm sai chữ cái?
+== Câu đố lớp một | happy
+@ room : kid 18 happy ; bot 76 think ; "strawberry có mấy chữ r?" 46 y14 s0.85 ; "Hai!" 76 y34 s1.1 +1
+Chữ strawberry, nghĩa là dâu tây, có mấy chữ r? Cháu bé lớp một ngồi đếm: ba.
+Có thời gian, nhiều AI rất giỏi trả lời tỉnh bơ: hai. Nó viết được bài luận mà đếm ba chữ cái không xong.
+== Nó không thấy chữ cái | mystery
+@ paper : bot 13 point ; table "Bạn thấy,Nó thấy|s-t-r-a-w-b-e-r-r-y,[str] [aw] [berry]|10 chữ cái,3 miếng chữ" 63
+Lý do nằm ở bài hai: token. Bạn thấy mười chữ cái. Nó chỉ thấy vài miếng chữ, mỗi miếng là một con số. Chữ r nằm bên trong miếng, nó không nhìn thấy.
+@ kitchen : woman 16 think c=pink ; 🥧 46 y56 s1.1 ; 🥧 66 y56 s1.1 ; "Trong nhân có mấy hạt tiêu?" 58 y14 s0.85
+Giống như đưa bạn ba cái bánh gói kín, rồi hỏi: trong nhân có mấy hạt tiêu? Bạn chỉ có thể đoán.
+== Giờ còn sai không? | calm
+@ paper : bot 13 think ; card "Bản mới khá hơn nhiều|Biết nháp: đánh vần từng chữ|Biết viết mã để đếm|Câu đố quen thì nó đã thuộc" 63 c=blue
+Các bản mới khá hơn nhiều, vì nó biết nháp: đánh vần ra từng chữ rồi mới đếm. Nhưng gặp chữ dài, chữ lạ, hay cả đoạn văn, nó vẫn dễ sai.
+== Vậy nhờ nó đếm thế nào? | happy
+@ screen : bot 13 happy point ; ask "Viết mã để đếm giùm: đoạn này có bao nhiêu từ?" ; reply "Mình đã chạy mã: 148 từ." +1
+Nhờ nó đếm thì nói rõ: viết mã mà đếm, hoặc đánh số từng cái ra.
+Máy tính đếm thì không sai. Nên để AI đi gọi máy tính.
+@ paper : bot 14 pointup ; card "Cùng một bệnh|Viết đúng 100 chữ: hay lệch|Câu có vần, có luật bằng trắc|Nói lái, đảo chữ, ô chữ" 63 c=orange
+Cùng một bệnh này, nên nhờ nó viết đúng một trăm chữ thì hay lệch. Làm thơ lục bát thì lỗi vần. Nói lái thì trật lất.
+Chuyện nhỏ thôi, nhưng nó dạy mình một điều: giỏi việc khó không có nghĩa là giỏi việc dễ.
+@ yellow : bot 24 up happy ; "Nó thấy miếng, không thấy chữ cái" 62 y20 s0.65
+Nhớ một câu: nó thấy từng miếng, không thấy từng chữ cái.
+Bài sau: còn làm toán thì sao? Theo dõi Miu nhé.

@@ -1,0 +1,49 @@
+title: Khái niệm AI trong 3 phút #50: Hỏi nhanh đáp gọn: 20 câu về cách AI hoạt động
+about: Hai mươi câu hỏi hay gặp nhất về cách AI hoạt động, mỗi câu một hơi thở.
+series: Khái niệm AI trong 3 phút | 50
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: OpenAI: Help Center | https://help.openai.com/
+tags: khái niệm AI, học AI, AI là gì, hỏi đáp AI, AI cho người mới
+short: 2-9 | 20 câu hỏi về AI / mỗi câu 10 giây | Hỏi nhanh đáp gọn: AI hoạt động ra sao?
+== Hai mươi câu, một hơi | happy
+@ city : bot 20 up happy ; 🎤 44 y52 s0.9 ; ⏱️ 66 y44 s1.1 ; "20 câu, sẵn sàng chưa?" 56 y12 s0.95
+Bài cuối của loạt khái niệm. Hai mươi câu hỏi, mỗi câu một hơi. Bạn thử tự trả lời trước khi Miu nói nhé.
+== Nó là gì? | happy
+@ screen : bot 13 happy point ; ask "1. AI có hiểu mình nói không?" ; reply "Nó đoán chữ tiếp theo rất giỏi. Gọi đó là hiểu hay không thì còn cãi." +1
+Một. AI có hiểu mình nói không?
+Nó đoán chữ tiếp theo rất giỏi. Gọi vậy là hiểu hay không thì người ta còn cãi.
+@ screen : bot 13 happy point ; ask "2. Nó tìm câu trả lời trên mạng hả?" ; reply "Không phải lúc nào cũng vậy. Thường là từ những gì đã học." +1
+Hai. Nó tìm trên mạng hả?
+Không phải lúc nào cũng vậy. Nhiều khi nó trả lời từ những gì đã học. Cần tin mới thì bảo nó tìm.
+@ screen : bot 13 happy point ; ask "3. Vì sao hỏi 2 lần ra 2 câu khác nhau?" ; reply "Vì mỗi lần nó chọn chữ có chút ngẫu nhiên." +1
+Ba. Hỏi hai lần sao ra hai câu khác nhau?
+Vì mỗi lần chọn chữ, có một chút ngẫu nhiên.
+@ screen : bot 13 happy point ; ask "4. Vì sao nó bịa?" ; reply "Vì nó viết cho giống thật, chứ không mở sách ra tra." +1
+Bốn. Vì sao nó bịa?
+Vì nó viết cho giống thật, chứ không mở sách ra tra.
+== Nó nhớ gì? | calm
+@ paper : bot 13 point ; table "Câu hỏi,Trả lời gọn|5. Nó nhớ mình không?,Có / nếu bật bộ nhớ|6. Sao nói lâu nó quên?,Bàn giấy có hạn|7. Nó biết chuyện hôm qua?,Chỉ khi đi tìm" 63
+Năm. Nó nhớ mình không? Có, nếu bạn bật bộ nhớ. Sáu. Sao nói chuyện lâu nó quên? Vì bàn giấy có hạn. Bảy. Nó biết chuyện hôm qua không? Chỉ khi nó đi tìm.
+@ paper : bot 13 point ; table "Câu hỏi,Trả lời gọn|8. Nó học từ câu mình gõ?,Tùy nơi / xem Cài đặt|9. Xóa là mất liền?,Thường phải đợi thêm|10. Nhân viên hãng đọc được?,Có thể / nên che tên" 63
+Tám. Nó có học từ câu mình gõ không? Tùy nơi, vào Cài đặt mà xem. Chín. Xóa là mất liền hả? Thường phải đợi thêm. Mười. Người của hãng có đọc được không? Có thể. Nên chuyện riêng thì che tên.
+== Được nửa đường rồi | happy
+@ street : bot 20 run happy ; 💧 46 y58 s0.8 ; "10 câu nữa thôi!" 60 y14 s1.0
+Mười câu rồi đó. Bạn đúng được mấy câu? Uống miếng nước, mình đi tiếp.
+== Dùng sao cho khôn? | happy
+@ paper : bot 13 happy ; table "Câu hỏi,Trả lời gọn|11. Phải lễ phép không?,Không / nhưng phải rõ|12. Câu lệnh dài hay ngắn?,Vừa đủ ý|13. Hỏi tiếng Việt được?,Được / đủ dùng" 63
+Mười một. Có phải lễ phép với nó không? Không bắt buộc, nhưng phải rõ ràng. Mười hai. Câu lệnh dài hay ngắn? Vừa đủ ý. Mười ba. Hỏi tiếng Việt được không? Được, với việc hằng ngày là đủ.
+@ paper : bot 13 happy ; table "Câu hỏi,Trả lời gọn|14. Bản trả tiền đáng không?,Khi bạn dùng mỗi ngày|15. Cái nào giỏi nhất?,Cái ít phải sửa nhất|16. Nó tính tiền được không?,Bảo nó dùng mã" 63
+Mười bốn. Bản trả tiền có đáng không? Khi bạn dùng mỗi ngày và thấy thiếu. Mười lăm. Cái nào giỏi nhất? Cái mà bạn ít phải sửa nhất. Mười sáu. Nó cộng tiền được không? Được, nếu bảo nó dùng mã.
+== Nên lo điều gì? | tense
+@ paper : bot 14 pointup ; table "Câu hỏi,Trả lời gọn|17. Nó lấy mất việc không?,Lấy từng phần việc|18. Con nít dùng được?,Có người lớn ngồi cạnh|19. Hỏi bệnh được không?,Để hiểu / không để chữa" 63 c=orange
+Mười bảy. Nó có lấy mất việc không? Nó lấy từng phần của công việc, nên hãy học giao phần đó. Mười tám. Con nít dùng được không? Được, khi có người lớn ngồi cạnh. Mười chín. Hỏi bệnh được không? Hỏi để hiểu, không phải để tự chữa.
+@ village : granny 20 happy phone ; woman 44 happy c=pink ; "20. Má học được không con?" 60 y14 s0.85
+Câu hai mươi, câu Miu thích nhất: má lớn tuổi rồi, học được không con?
+Được chứ má. Má biết nhờ người ta làm giùm là má biết dùng AI rồi. Chỉ cần nhớ kiểm tra lại.
+== Năm mươi bài, ba câu | calm
+@ paper : bot 13 happy ; card "Cả loạt bài gói trong 3 câu|Nó đoán chữ, nên phải kiểm tra|Đưa đúng giấy thì nó giỏi hơn|Việc không lùi được: người bấm" 63 c=green
+Năm mươi bài, gói lại trong ba câu. Nó đoán chữ, nên phải kiểm tra. Đưa đúng tờ giấy thì nó giỏi hơn hẳn. Và việc nào không lùi lại được thì người bấm nút.
+@ yellow : bot 24 up happy ; "Bạn đúng mấy câu?" 62 y20 s1.0
+Bạn đúng mấy câu trên hai mươi? Viết ở dưới nhé. Còn câu thứ hai mươi mốt của bạn là gì, Miu sẽ làm bài riêng.
+Cảm ơn bạn đã đi hết loạt khái niệm. Hẹn gặp ở loạt bài sau.

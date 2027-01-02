@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #46: Ngữ cảnh quan trọng hơn câu lệnh
+about: Đưa đúng tài liệu và hoàn cảnh giúp AI hơn hẳn việc gọt giũa câu lệnh.
+series: Khái niệm AI trong 3 phút | 46
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, context engineering, ngữ cảnh AI
+short: 3-4 | Câu lệnh thần kỳ? / Không bằng 1 tệp đúng | Ngữ cảnh quan trọng hơn câu lệnh
+== Hai cách nhờ một việc | happy
+@ office : man 18 think sit c=blue ; bot 76 shrug ; "Bạn là chuyên gia 20 năm..." 46 y14 s0.8 ; "Viết về cái gì ạ?" 70 y30 s0.8 +1
+Anh này học thuộc câu lệnh thần kỳ: bạn là chuyên gia hai mươi năm kinh nghiệm, hãy viết thật xuất sắc.
+Nhưng anh quên nói khách là ai, bán món gì, hôm trước hai bên nói chuyện tới đâu.
+== Trên bàn có gì? | happy
+@ paper : bot 13 point ; table "Trau chuốt câu lệnh,Chuẩn bị ngữ cảnh|Bạn là chuyên gia...,Đây là 3 lá thư khách gửi|Viết thật hay,Đây là 1 lá thư tôi ưng ý|Đừng sai nhé,Giá nằm trong tệp này" 63
+Ngữ cảnh là tất cả những gì nằm trên bàn trước mặt nó: tài liệu, ví dụ, hoàn cảnh. Ba lá thư khách đã gửi, một lá thư mẫu bạn ưng ý, và bảng giá, hơn mười dòng khen nó là chuyên gia.
+@ kitchen : woman 16 happy c=pink ; 🥩 40 y58 s0.8 ; 🧅 52 y58 s0.8 ; 🥕 64 y58 s0.8 ; "Đồ tươi thì khỏi nêm nhiều" 58 y12 s0.85
+Nấu ăn cũng vậy. Nguyên liệu tươi thì nêm vừa là ngon. Đồ ôi thì gia vị gì cũng chịu.
+== Nhiều quá cũng hỏng | tense
+@ paper : bot 14 pointup sad ; card "Đừng đổ cả tủ hồ sơ lên bàn|Nó lạc giữa 300 trang|Bản cũ lẫn bản mới|Chuyện riêng của người khác" 63 c=red
+Nhưng đừng đổ cả tủ hồ sơ lên bàn. Ba trăm trang thì nó lạc. Bản giá cũ lẫn với bản mới thì nó lấy nhầm. Và trong đó có chuyện riêng của người khác.
+@ paper : bot 13 happy ; steps "Dọn bàn trước khi nhờ|Việc này cần đọc gì?|Chỉ đưa bản mới nhất|Kèm 1 ví dụ đẹp|Nói rõ ai sẽ đọc" 63 c=green
+Hỏi mình: nếu nhờ một bạn mới vào làm, mình phải đưa bạn ấy tờ giấy nào? Đưa đúng mấy tờ đó. Chỉ bản mới nhất. Kèm một ví dụ đẹp. Và nói rõ ai sẽ đọc.
+== Làm một lần, dùng hoài | happy
+@ paper : bot 13 point ; card "Tờ giới thiệu 1 trang|Tiệm mình là ai, bán gì|Khách là ai, xưng hô thế nào|Điều không bao giờ nói" 63 c=blue
+Viết sẵn một tờ giới thiệu, một trang thôi. Tiệm mình là ai, khách là ai, xưng hô thế nào, điều gì không bao giờ nói. Lần nào nhờ viết cũng đính kèm.
+@ yellow : bot 24 up happy ; "Đưa đúng giấy, khỏi cần thần chú" 62 y20 s0.65
+Nhớ một câu: đưa đúng tờ giấy thì khỏi cần câu thần chú.
+Bài sau: tờ hướng dẫn mà AI tự lấy ra khi cần. Theo dõi Miu nhé.

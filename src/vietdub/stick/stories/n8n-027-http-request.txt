@@ -1,0 +1,28 @@
+title: n8n từ số 0 #27: HTTP Request: gọi dịch vụ khác lấy thông tin
+about: Nút HTTP Request hỏi một dịch vụ khác, và cách đọc câu trả lời.
+series: n8n từ số 0 | 27
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, HTTP Request n8n, gọi API
+short: 2-4 | Nút này hỏi được / cả nghìn dịch vụ | HTTP Request trong n8n: hỏi một câu, nhận một câu
+== Ngày nào cũng mở trang đó ra xem | calm
+@ office : man 18 sleepy sit c=blue ; 💻 44 y56 s1.0 ; "Có bản mới chưa ta?" 58 y14 s0.9
+Có người sáng nào cũng mở một trang, nhìn một con số, rồi đóng lại. Tỷ giá, thời tiết, giá vàng, hay phần mềm có bản mới chưa. Việc đó giao cho máy được.
+== Cửa sổ dành cho máy | happy
+@ paper : bot 13 point ; table "Cửa cho người,Cửa cho máy|Có hình / có màu,Chỉ có chữ và số|Mở bằng trình duyệt,Mở bằng HTTP Request|Gọi là trang web,Gọi là API" 63
+Nhiều nơi có hai cửa. Cửa cho người: có hình, có màu. Cửa cho máy: chỉ có chữ và số, gọi là A P I. Nút HTTP Request gõ cửa thứ hai.
+@ paper : bot 9 point happy s0.85 ; view "n27b" ring="32.8,39.1,34.6,5" zoom="27,18,48,48"
+Chỉ cần dán địa chỉ vào ô URL. Địa chỉ này là kho phần mềm công khai, hỏi xem n8n mới nhất là bản mấy.
+@ paper : bot 9 up happy s0.85 ; view "n27c" ring="68.8,20,28.9,13" zoom="48,6,52,52"
+Nó trả về cả trăm dòng. Mình lấy đúng hai ô: bản mới nhất, và cần Node bản mấy. Xong, khỏi mở trang mỗi sáng.
+== Ghép thêm cái chuông | happy
+@ paper : bot 13 happy ; steps "Thành người canh tin|Chuông: 8 giờ sáng|HTTP Request: hỏi một câu|If: khác hôm qua không?|Khác thì gửi email" 63
+Ghép thêm cái chuông mỗi sáng, một nút If, một nút gửi thư, là bạn có một người canh tin không nghỉ phép.
+== Đọc ba con số báo lỗi | tense
+@ paper : bot 13 point ; table "Số,Nghĩa là|200,Được rồi|401 / 403,Chưa có chìa khóa|404,Sai địa chỉ|429,Hỏi nhanh quá" 63
+Khi hỏng, nó trả về một con số. Bốn trăm lẻ một là chưa có chìa khóa. Bốn trăm lẻ bốn là sai địa chỉ. Bốn trăm hai mươi chín là bạn hỏi nhanh quá, nghỉ chút đi.
+@ paper : bot 14 pointup ; card "Hỏi cho lịch sự|Nơi đó có cho máy hỏi không?|Đừng hỏi mỗi giây|Đừng gửi dữ liệu khách đi" 63 c=red
+Và hỏi cho lịch sự. Chỉ hỏi nơi cho phép. Đừng hỏi mỗi giây một lần. Và đừng gửi thông tin khách của bạn sang nơi lạ.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi thử 1 nơi" 62 y20 s0.8
+Bài tập: tải mẫu của bài này về, bấm chạy, xem n8n của bạn có đang cũ không.
+Bài sau: đổi vai, để nơi khác bấm chuông nhà mình. Theo dõi n8n từ số không nhé.

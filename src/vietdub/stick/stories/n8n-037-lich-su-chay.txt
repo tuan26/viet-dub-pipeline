@@ -1,0 +1,30 @@
+title: n8n từ số 0 #37: Xem lịch sử chạy: tìm lỗi trong 1 phút
+about: Đọc trang Executions để biết lần nào hỏng, hỏng ở đâu và vì sao.
+series: n8n từ số 0 | 37
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, Executions n8n, tìm lỗi n8n
+short: 2-4 | Tìm ra lỗi / trong 1 phút | Trang Executions: camera an ninh của n8n
+== Tua lại camera | mystery
+@ shop night : man 18 think c=blue ; 🎥 52 y40 s1.2 ; "Tua lại xem nào..." 58 y12 s1.0
+Mất cái bánh, chủ tiệm tua lại camera. Quy trình hỏng, bạn cũng tua lại được. Chỗ đó tên là Executions.
+== Xanh và đỏ | happy
+@ paper : bot 9 point happy s0.85 ; view "n37a" ring="46.6,8,7.7,4.4" zoom="25,0,50,50"
+Mở quy trình, bấm chữ Executions ở giữa phía trên.
+@ paper : bot 9 point happy s0.85 ; view "n37b" ring="5.5,34,24,10" zoom="2,14,55,55"
+Mỗi dòng là một lần chạy. Viền xanh là xong, viền đỏ là hỏng. Bốn lần, hỏng một lần.
+@ paper : bot 9 point s0.85 ; view "n37c" ring="69,79,30,15" zoom="42,42,58,58"
+Bấm vào dòng đỏ. Nút nào viền đỏ là hỏng ở đó, và lời nhắn nằm ở góc dưới: đơn này thiếu giá bánh.
+== Xem dữ liệu lúc hỏng | calm
+@ paper : bot 9 point happy s0.85 ; view "n37d" ring="3.5,42,19,12" zoom="0,24,52,52"
+Mở nút đỏ ra, nhìn bên trái: lúc đó dữ liệu đi vào chỉ có số lượng là hai, không có ô giá. Vậy lỗi không ở nút này, mà ở nơi gửi đơn.
+@ paper : bot 9 up happy s0.85 ; view "n37c" ring="79,12,12.2,8" zoom="45,0,55,55"
+Hay nhất là nút Debug in editor. Nó đem đúng dữ liệu của lần hỏng đó vào cho bạn sửa và chạy thử lại. Khỏi phải đoán.
+== Ba câu hỏi một phút | happy
+@ paper : bot 13 point ; steps "Hỏng thì hỏi 3 câu|Nút nào đỏ?|Lời nhắn nói gì?|Dữ liệu đi vào có đủ không?" 63
+Từ nay, hễ hỏng thì hỏi ba câu. Nút nào đỏ? Lời nhắn nói gì? Dữ liệu đi vào có đủ không? Chín phần mười là ra.
+@ paper : bot 14 pointup ; card "Lịch sử cũng chứa thông tin khách|Tên, số điện thoại nằm trong đó|n8n tự dọn bản cũ sau một thời gian|Chụp màn hình hỏi bạn: che lại" 63 c=red
+Trong lịch sử có tên và số điện thoại của khách. Khi chụp màn hình lên nhóm nhờ giúp, nhớ che lại.
+@ yellow : bot 24 up happy ; "Bài tập: tìm dòng đỏ" 62 y20 s0.8
+Bài tập: mở Executions của một quy trình đang chạy, tìm dòng đỏ gần nhất, trả lời ba câu hỏi trên.
+Bài sau: thử quy trình mà không phải chờ khách thật. Theo dõi n8n từ số không nhé.

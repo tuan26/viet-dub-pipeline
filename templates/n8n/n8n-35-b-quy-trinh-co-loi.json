@@ -1,0 +1,52 @@
+{
+  "name": "Bài 35: Kiểm kho (cố ý hỏng)",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "kiem-kho",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "73b733fc-a933-54e5-8cee-292318a6b4ab",
+      "name": "Kiểm kho",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "kiem-kho"
+    },
+    {
+      "parameters": {
+        "errorMessage": "Kho hết bột mì"
+      },
+      "id": "04e939af-680e-5647-8e89-c209cd14980d",
+      "name": "Báo lỗi",
+      "type": "n8n-nodes-base.stopAndError",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Kiểm kho": {
+      "main": [
+        [
+          {
+            "node": "Báo lỗi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

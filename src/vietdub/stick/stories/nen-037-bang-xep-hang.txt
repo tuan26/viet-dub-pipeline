@@ -1,0 +1,25 @@
+title: Khái niệm AI trong 3 phút #37: Bảng xếp hạng AI: đọc sao cho khỏi bị dắt
+about: Cách đọc bảng điểm AI và tự chấm bằng năm việc của mình.
+series: Khái niệm AI trong 3 phút | 37
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, so sánh AI, benchmark AI
+short: 2-3 | Hạng nhất bảng này / hạng bét việc của bạn | Bảng xếp hạng AI: đừng vội tin
+== Ai cũng nhất | happy
+@ street : bot 16 up happy ; bot 46 up happy c=red ; bot 76 up happy c=green ; 🏆 29 y52 s0.6 ; 🏆 59 y52 s0.6 ; 🏆 89 y52 s0.6 ; "Chúng tôi số 1!" 50 y10 s0.9
+Tuần nào cũng có một AI mới, và cái nào cũng ghi: số một thế giới. Sao nhiều hạng nhất quá vậy?
+== Mỗi bảng đo một thứ | calm
+@ paper : bot 13 point ; table "Kiểu chấm,Đo cái gì|Đề thi có đáp án,Giải toán / viết mã / kiến thức|Người dùng bấm chọn,Câu nào đọc thích hơn|Làm việc thật nhiều bước,Có làm xong không" 63
+Có bảng cho thi đề có sẵn đáp án. Có bảng cho người ta đọc hai câu trả lời rồi bấm chọn câu thích hơn. Có bảng cho nó làm một việc thật nhiều bước. Ba bảng, ba người hạng nhất.
+@ paper : bot 13 think ; card "Nhất môn nào?|Giỏi toán: chưa chắc nấu ngon|Giỏi viết mã: chưa chắc viết thư hay" 63 c=blue
+Học sinh giỏi toán chưa chắc nấu ăn ngon. Nhất bảng viết mã chưa chắc viết thư tiếng Việt nghe xuôi tai.
+== Bốn chiêu hay gặp | tense
+@ paper : bot 14 pointup ; table "Chiêu,Hỏi lại|Chỉ khoe bảng mình thắng,Mấy bảng kia đâu?|Hơn 0‚3 điểm,Hơn vậy có thấy được không?|Đề thi đã bị lộ,Đề có mới không?|So bản đắt với bản rẻ,Cùng giá không?" 63 c=red
+Bốn chiêu hay gặp. Chỉ khoe bảng mình thắng. Hơn không phẩy ba điểm mà vẽ cột cao gấp đôi. Đề thi cũ nên máy đã học thuộc. Và lấy bản đắt của mình so với bản rẻ của người ta.
+== Tự chấm, mất nửa tiếng | happy
+@ paper : bot 13 happy ; steps "Bảng xếp hạng của riêng bạn|Lấy 5 việc bạn hay nhờ|Đưa y hệt cho 2, 3 AI|Che tên, nhờ người nhà chấm|Xem ai phải sửa ít nhất" 63 c=green
+Bảng đáng tin nhất là bảng của bạn. Lấy năm việc bạn hay nhờ, đưa y hệt cho hai ba AI. Che tên đi, nhờ người nhà chấm. Cái nào bạn phải sửa ít nhất thì nó hạng nhất.
+Hơn nhau chút xíu thì chọn cái rẻ hơn, quen tay hơn. Và nửa năm chấm lại một lần, vì thứ tự thay đổi luôn.
+@ yellow : bot 24 up happy ; "Nhất với việc của bạn mới là nhất" 62 y20 s0.65
+Nhớ một câu: nhất với việc của bạn mới là nhất.
+Bài sau: thầy lớn dạy trò nhỏ. Theo dõi Miu nhé.

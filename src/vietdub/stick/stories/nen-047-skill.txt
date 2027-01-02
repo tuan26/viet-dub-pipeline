@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #47: Skill của AI: tờ hướng dẫn dùng lại nhiều lần
+about: Skill là tờ hướng dẫn cho một việc, AI tự mở ra đọc khi gặp đúng việc đó.
+series: Khái niệm AI trong 3 phút | 47
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, skill AI là gì, Claude Skills
+short: 2-3 | Dạy AI 1 lần / xài cả năm | Skill của AI là gì? Cuốn sổ công thức
+== Dặn lại lần thứ năm mươi | calm
+@ office : woman 18 sleepy sit c=red ; "Nhớ: ngày trước, tháng sau..." 58 y14 s0.85 ; 💬 46 y56 s0.9
+Lần nào nhờ làm báo cáo, bạn cũng dặn lại: ngày trước tháng sau, tiền có dấu chấm, tên tiệm viết hoa, kết luận ba dòng. Lần thứ năm mươi rồi.
+== Cuốn sổ công thức | happy
+@ paper : bot 13 point ; card "Skill là một thư mục nhỏ|Tên: làm báo cáo tuần|Khi nào dùng|Làm theo từng bước|Kèm mẫu, kèm ví dụ" 63 c=blue
+Skill là một tờ hướng dẫn, viết một lần, để sẵn đó. Tên là gì, khi nào dùng, làm từng bước ra sao, kèm một tệp mẫu.
+@ kitchen : woman 16 happy c=pink ; 📕 44 y56 s0.9 ; 📗 56 y56 s0.9 ; 📘 68 y56 s0.9 ; "Hôm nay nấu phở: lấy cuốn đỏ" 58 y12 s0.8
+Giống kệ sách nấu ăn. Người đầu bếp không đọc hết mỗi sáng. Hôm nay có khách gọi phở thì mới rút đúng cuốn đó ra. AI cũng chỉ liếc cái tên, cần mới mở.
+== Khác gì mấy thứ kia? | calm
+@ paper : bot 13 think ; table "Thứ,Là gì|Lời dặn,Nói miệng / xong là hết|Bảng nội quy,Luôn treo trước mặt|Công cụ,Đôi tay|Skill,Sổ hướng dẫn / cần mới mở" 63
+Lời dặn thì nói xong là hết. Bảng nội quy thì lúc nào cũng treo trước mặt. Công cụ là đôi tay. Còn skill là cuốn sổ chỉ cách dùng đôi tay đó cho một việc.
+Cách làm này bắt đầu phổ biến từ Claude, giờ nhiều nơi cũng có thứ tương tự, gọi bằng tên khác.
+== Viết cái đầu tiên | happy
+@ paper : bot 13 happy ; steps "Cách dễ nhất|Làm một lần cùng AI cho ưng ý|Bảo nó viết lại thành hướng dẫn|Đọc, sửa, lưu|Lần sau gọi tên ra dùng" 63 c=green
+Đừng ngồi viết từ đầu. Làm một lần với AI cho ưng ý, rồi bảo: viết lại cách mình vừa làm thành hướng dẫn. Bạn đọc, sửa, lưu. Chưa có chỗ gắn skill thì cứ lưu thành tệp, lần sau đính kèm.
+@ paper : bot 14 pointup ; card "Skill của người lạ|Là lời dặn cho AI của bạn|Có khi kèm mã chạy được|Đọc hết rồi mới cài" 63 c=red
+Còn skill tải của người lạ thì cẩn thận. Nó là lời dặn cho AI của bạn, có khi kèm cả mã chạy được. Đọc hết rồi hãy cài.
+@ yellow : bot 24 up happy ; "Dặn lần thứ 3 thì viết ra" 62 y20 s0.85
+Nhớ một câu: dặn tới lần thứ ba thì viết ra giấy.
+Bài sau: AGI là gì mà ai cũng nói? Theo dõi Miu nhé.

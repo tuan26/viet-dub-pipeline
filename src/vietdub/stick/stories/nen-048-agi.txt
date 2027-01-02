@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #48: AGI là gì? Điều đang bàn và điều chưa ai biết
+about: AGI là gì, điều người ta đồng ý, điều đang cãi, và cách nghe tin cho tỉnh.
+series: Khái niệm AI trong 3 phút | 48
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, AGI là gì, trí tuệ nhân tạo tổng quát
+short: 3-4 | AGI sắp tới? / Nghe tin sao cho tỉnh | AGI là gì? Tin, phỏng đoán và quảng cáo
+== Năm sau sẽ có | mystery
+@ city : man 16 up happy c=blue ; man 76 shrug c=brown ; "Sang năm có AGI!" 30 y14 s0.85 ; "50 năm nữa!" 72 y26 s0.85 +1
+Một ông nói: sang năm có AGI. Ông khác nói: năm mươi năm nữa.
+Có khi cả hai đều đúng, vì hai ông đang nói hai thứ khác nhau.
+== AGI là gì? | calm
+@ paper : bot 13 point ; table "AI hôm nay,AGI|Giỏi việc này / dở việc kia,Giỏi hầu hết việc trí óc|Cần người giao việc,Việc mới cũng tự học được|Đang có,Chưa ai đồng ý là đã có" 63
+AGI là AI làm được hầu hết những việc trí óc mà người làm được, kể cả việc mới nó chưa từng gặp. AI hôm nay thì giỏi kinh ngạc chỗ này, mà vấp buồn cười ở chỗ kia.
+@ paper : bot 13 think ; card "Vì sao cãi hoài?|Chưa có định nghĩa chung|Chưa có bài thi chung|Người nói thường đang bán hàng" 63 c=orange
+Người ta cãi hoài, vì chưa có định nghĩa chung. Người này nói làm được việc văn phòng là đủ. Người kia nói phải biết cả rửa chén trong một căn bếp lạ.
+== Phân ba rổ | happy
+@ paper : bot 13 happy ; table "Rổ,Ví dụ|Đã thấy,AI viết được mã / dịch được|Dự đoán,Năm 20XX sẽ thay nghề này|Quảng cáo,Sắp có AGI / mua ngay" 63
+Nghe tin về AI, hãy bỏ vào ba rổ. Rổ một: chuyện đã thấy, thử được ngay. Rổ hai: dự đoán, có thể đúng có thể sai. Rổ ba: quảng cáo. Nhớ hỏi: người nói câu này được lợi gì?
+== Có nên lo không? | calm
+@ village : woman 18 think c=pink ; kid 34 think ; "Con nên học nghề gì hả mẹ?" 58 y14 s0.85
+Con hỏi: vậy con nên học nghề gì? Không ai biết chắc. Kể cả người làm ra AI.
+@ paper : bot 13 point ; steps "Việc nên làm dù AGI có tới hay không|Biết dùng AI cho việc của mình|Biết kiểm tra, biết hỏi|Giữ nghề cần gặp người|Học đều, mỗi tuần một chút" 63 c=green
+Nhưng có những việc đáng làm dù nó tới hay không. Biết dùng AI cho việc của mình. Biết kiểm tra. Giữ cái nghề cần gặp người, hiểu người. Và mỗi tuần học một chút.
+@ paper : bot 14 pointup ; card "Đừng vì một tin mà|Bỏ học, bỏ nghề|Mua khóa học đắt tiền|Dồn tiền vào một chỗ" 63 c=red
+Đừng vì một dòng tin mà bỏ học, bỏ nghề, hay dồn tiền mua khóa học đắt đỏ.
+@ yellow : bot 24 up happy ; "Đã thấy, dự đoán, hay quảng cáo?" 62 y20 s0.65
+Nhớ hỏi một câu: cái này đã thấy, là dự đoán, hay là quảng cáo?
+Bài sau: năm điều phim ảnh kể sai về AI. Theo dõi Miu nhé.

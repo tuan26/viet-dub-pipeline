@@ -1,0 +1,130 @@
+{
+  "name": "Bài 26: Nhắc lại sau 2 ngày",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_nhan",
+              "value": "Chào Lan, tiệm gửi bảng giá bánh kem nhé!",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "luc",
+              "value": "={{ $now.toFormat('HH:mm:ss') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "c7db8b29-dc2a-56b9-a200-7a2918e4b236",
+      "name": "Lời chào lần đầu",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "amount": 20
+      },
+      "id": "cc9822a8-0e11-5aa5-bcfb-a35cd724e7ae",
+      "name": "Đợi rồi mới nhắc",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        460,
+        0
+      ],
+      "webhookId": "miu-doi"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_nhan",
+              "value": "Lan ơi, mình cần tiệm tư vấn thêm không?",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "luc",
+              "value": "={{ $now.toFormat('HH:mm:ss') }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "953d45a0-54ca-53d7-b061-d6d687cdc270",
+      "name": "Lời nhắc lần hai",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        700,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Lời chào lần đầu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lời chào lần đầu": {
+      "main": [
+        [
+          {
+            "node": "Đợi rồi mới nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đợi rồi mới nhắc": {
+      "main": [
+        [
+          {
+            "node": "Lời nhắc lần hai",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

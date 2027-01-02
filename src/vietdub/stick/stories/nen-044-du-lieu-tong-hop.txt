@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #44: Dữ liệu tổng hợp: AI học từ AI
+about: AI học từ dữ liệu do AI khác viết: khi nào có lợi, khi nào thành bản sao của bản sao.
+series: Khái niệm AI trong 3 phút | 44
+source: Nature: AI models collapse when trained on recursively generated data | https://www.nature.com/articles/s41586-024-07566-y
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, dữ liệu tổng hợp, synthetic data
+short: 2-3 | AI học từ AI / rồi sẽ ra sao? | Dữ liệu tổng hợp: bản sao của bản sao
+== Chụp lại tấm hình chụp | mystery
+@ office : man 18 think c=blue ; 🖨️ 46 y56 s1.2 ; 📄 64 y52 s0.8 ; 📄 76 y52 s0.8 ; "Bản thứ 10 mờ hết rồi" 58 y14 s0.9
+Đem tờ giấy đi chụp. Lấy bản chụp đem chụp tiếp. Tới bản thứ mười, chữ nhòe, mặt người thành cục đen. AI học từ chữ của AI cũng có thể như vậy.
+== Vì sao lại làm vậy? | calm
+@ paper : bot 13 point ; card "Vì sao cần dữ liệu tự làm?|Chữ hay của con người có hạn|Chuyện hiếm: tai nạn, bệnh lạ|Không đụng thông tin thật" 63 c=blue
+Người ta vẫn làm, vì có lý do. Chữ hay của con người thì có hạn. Chuyện hiếm như tai nạn, bệnh lạ thì ít mẫu. Và dùng khách hàng giả thì không lộ thông tin người thật.
+@ paper : bot 13 happy ; table "Làm tử tế,Làm ẩu|Có người chọn lọc,Lấy hết / khỏi xem|Trộn với dữ liệu thật,Chỉ toàn bản sao|Kiểm được: toán / mã,Không ai kiểm" 63
+Làm tử tế thì rất tốt: có người chọn lọc, trộn với dữ liệu thật, và chỉ dùng thứ kiểm tra được như bài toán, đoạn mã.
+== Khi bản sao ăn bản sao | tense
+@ paper : bot 13 sad ; steps "Nghiên cứu trên tạp chí Nature, 2024|Dạy máy bằng chữ của máy|Lặp lại nhiều đời|Chuyện hiếm biến mất trước|Cuối cùng nói lảm nhảm" 63 c=red
+Năm hai nghìn không trăm hai mươi bốn, tạp chí Nature đăng một nghiên cứu: dạy máy bằng chữ của máy, lặp nhiều đời. Những điều hiếm biến mất trước. Cuối cùng nó nói lảm nhảm.
+Vì vậy chữ do người thật viết, về chuyện có thật, ngày càng quý.
+== Liên quan gì tới bạn? | happy
+@ shop : woman 18 happy c=pink phone ; 📒 46 y56 s0.9 ; "Cô Tư thích ít ngọt" 60 y14 s0.9
+Rất liên quan. Nếu bài đăng của tiệm toàn nhờ AI viết từ con số không, nó sẽ giống mọi tiệm khác. Hãy đưa cho nó chuyện thật: cô Tư thích ít ngọt, hôm qua mẻ bánh bị cháy.
+@ paper : bot 13 happy ; table "Dùng dữ liệu giả để,Đừng dùng để|Thử quy trình / thử phần mềm,Viết báo cáo số thật|Tập làm bảng tính,Làm lời khen của khách" 63
+Dữ liệu giả hợp để thử quy trình, tập bảng tính. Nhưng đừng bao giờ dùng nó làm lời khen của khách, hay số liệu thật.
+@ yellow : bot 24 up happy ; "Chuyện thật của bạn mới quý" 62 y20 s0.75
+Nhớ một câu: máy viết được mọi thứ, trừ chuyện thật của bạn.
+Bài sau: làm sao biết hình này do AI làm? Theo dõi Miu nhé.

@@ -1,0 +1,51 @@
+title: Khái niệm AI trong 3 phút #41: Kể lại lịch sử AI bằng 10 câu chuyện nhỏ
+about: Bảy mươi lăm năm AI gói trong mười câu chuyện, từ Turing tới các agent hôm nay.
+series: Khái niệm AI trong 3 phút | 41
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+source: Attention Is All You Need | https://arxiv.org/abs/1706.03762
+tags: khái niệm AI, học AI, AI là gì, lịch sử AI, Alan Turing, AlphaGo
+short: 2-3 | AI không mới / nó 75 tuổi rồi | Lịch sử AI qua 10 câu chuyện nhỏ
+== Ông cụ bảy mươi lăm tuổi | happy
+@ room clear : oldman 18 happy sit ; kid 34 happy sit ; 📖 56 y56 s1.0 ; "AI mới ra hả ông?" 66 y14 s0.9
+Cháu hỏi: AI mới ra mấy năm nay hả ông? Không đâu. Nó hơn bảy mươi lăm tuổi rồi, gần bằng tuổi ông. Để ông kể cho nghe, mười chuyện thôi.
+== Một. Câu hỏi của Turing, 1950 | mystery
+@ office : man 18 think sit c=brown ; 📜 46 y54 s0.9 ; "Máy có biết nghĩ không?" 60 y14 s0.9
+Năm một nghìn chín trăm năm mươi, một người Anh tên Alan Turing hỏi: máy có biết nghĩ không? Ông thấy khó trả lời quá, nên đổi thành một trò chơi.
+@ paper : bot 13 point ; card "Trò chơi bắt chước|Bạn nhắn tin qua tấm màn|Bên kia là người hay máy?|Đoán không ra: máy thắng" 63 c=blue
+Bạn nhắn tin với ai đó sau tấm màn. Nếu không đoán được bên kia là người hay máy, thì máy thắng.
+== Hai. Cái tên ra đời, 1956 | happy
+@ village clear : man 20 happy c=blue ; man 44 happy c=brown ; man 68 happy c=green ; "Một mùa hè là xong!" 46 y12 s1.0
+Mùa hè năm một nghìn chín trăm năm mươi sáu, mấy nhà khoa học họp ở trường Dartmouth, nước Mỹ. Họ đặt cho nó cái tên: trí tuệ nhân tạo. Họ tin một mùa hè là có bước tiến lớn. Họ chỉ tính sai mấy chục năm.
+== Ba. Cô ELIZA biết lắng nghe, 1966 | mystery
+@ screen : bot 13 happy point ; ask "Tôi đang buồn." ; reply "Vì sao bạn buồn?" +1
+Năm một nghìn chín trăm sáu mươi sáu, có một chương trình tên ELIZA. Nó chỉ biết lật câu của bạn thành câu hỏi.
+Vậy mà người ta ngồi tâm sự với nó thật lòng. Ngay từ đó, người ta đã dễ tin rằng máy hiểu mình.
+== Bốn. Mùa đông AI | calm
+@ field grey : bot 20 sad shiver ; ❄️ 44 y36 s0.9 drop ; ❄️ 60 y30 s0.9 drop ; ❄️ 76 y38 s0.9 drop ; "Hết tiền rồi..." 58 y12 s1.0
+Hứa nhiều quá, làm không được. Những năm bảy mươi và cuối tám mươi, người ta cắt tiền, bỏ dự án. Gọi là mùa đông AI, và có tới hai mùa đông.
+Nhớ chuyện này mỗi khi nghe ai hứa: sang năm AI sẽ làm được tất cả.
+== Năm. Vua cờ thua máy, 1997 | tense
+@ office : man 18 shock sit c=brown ; ♟️ 48 y54 s1.2 ; 🖥️ 74 y48 s1.4 ; "Chiếu hết" 60 y12 s1.1
+Năm một nghìn chín trăm chín mươi bảy, máy Deep Blue thắng vua cờ Kasparov. Cả thế giới giật mình. Nhưng cái máy đó chỉ biết đánh cờ. Bảo nó phân biệt con mèo với con chó thì nó chịu.
+== Sáu. Máy học nhìn, 2012 | happy
+@ paper : bot 13 happy point ; 🐱 46 y36 s1.2 ; 🐶 66 y36 s1.2 ; 🐟 86 y36 s1.2 ; "Hơn một triệu tấm hình" 66 y66 s0.9
+Năm hai nghìn không trăm mười hai, một nhóm ở Canada không dạy luật cho máy nữa. Họ cho nó xem hơn một triệu tấm hình rồi để nó tự rút ra. Nó thắng cuộc thi nhìn hình, bỏ xa người về nhì. Từ đó ai cũng đi theo lối này.
+== Bảy. Nước cờ lạ, 2016 | mystery
+@ room clear : man 18 think sit c=grey ; ⚫ 46 y54 s0.8 ; ⚪ 54 y54 s0.8 ; ⚫ 62 y54 s0.8 ; "Nước này... ai dạy nó?" 58 y14 s0.9
+Năm hai nghìn không trăm mười sáu, AlphaGo đấu cờ vây với Lee Sedol. Ở nước thứ ba mươi bảy, nó đi một nước mà mọi chuyên gia tưởng là sai. Hóa ra là nước thắng. Lần đầu, người học cờ từ máy.
+== Tám. Tám trang giấy, 2017 | calm
+@ paper : bot 13 point ; card "Transformer, 2017|Một bài báo của nhóm ở Google|Đọc cả câu cùng lúc|Biết chữ nào liên quan chữ nào|Chữ T trong ChatGPT là nó" 63 c=blue
+Năm hai nghìn không trăm mười bảy, một nhóm ở Google viết một bài báo, tả cách để máy đọc cả câu cùng lúc, và biết chữ nào liên quan tới chữ nào. Tên nó là Transformer. Chữ T cuối trong tên ChatGPT là nó đó.
+== Chín. Ngày cả thế giới mở khung chat, 2022 | happy
+@ city : woman 16 happy c=pink phone ; man 46 happy c=blue phone ; granny 78 happy phone ; "Ê, thử cái này đi!" 46 y12 s1.0
+Cuối tháng mười một năm hai nghìn không trăm hai mươi hai, ChatGPT mở cửa. Chỉ hai tháng, cả trăm triệu người dùng. Công nghệ thì đã có từ trước. Cái mới là ai cũng gõ được, không cần biết lập trình.
+== Mười. Máy bắt đầu đi làm việc | calm
+@ paper : bot 13 happy ; steps "Từ nói sang làm|Biết dùng công cụ|Biết đọc hình, nghe tiếng|Biết chia việc nhiều bước|Vẫn cần người duyệt" 63
+Và bây giờ, nó không chỉ trả lời. Nó mở lịch, đọc tệp, viết mã, làm nhiều bước. Chuyện thứ mười đang được viết, và bạn đang ở trong đó.
+== Mười chuyện, ba bài học | happy
+@ paper : bot 13 point ; table "Chuyện cũ,Bài học|Mùa đông AI,Đừng vội tin lời hứa|ELIZA,Giống người chưa chắc là hiểu|Deep Blue,Chỉ giỏi một việc thôi" 63
+Nhìn lại thì có ba bài học. Lời hứa thường chạy trước sự thật. Nghe giống người chưa chắc là hiểu. Và giỏi một việc chưa phải giỏi mọi việc.
+Ba câu đó đúng từ năm một nghìn chín trăm năm mươi, tới hôm nay vẫn đúng.
+@ yellow : bot 24 up happy ; "75 năm, 10 câu chuyện" 62 y20 s0.9
+Bạn thích chuyện số mấy nhất? Viết ở dưới cho Miu biết.
+Bài sau: khi một trang web lén dặn AI làm bậy. Theo dõi Miu nhé.

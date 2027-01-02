@@ -1,0 +1,54 @@
+title: n8n từ số 0 #31: Dựng hệ thống nhắc lịch hẹn từ đầu tới cuối
+about: Dựng trọn hệ thống nhắc hẹn: mỗi sáng mở sổ, tìm ai hẹn ngày mai, gửi thư, rồi đánh dấu đã nhắc.
+series: n8n từ số 0 | 31
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nhắc lịch hẹn tự động, n8n cho tiệm
+short: 8-10 | Khách quên hẹn? / Máy nhắc giùm | Nhắc lịch hẹn tự động bằng 5 nút n8n
+== Ghế trống lúc chín giờ | tense
+@ shop : woman 18 sad c=pink ; 🪑 48 y58 s1.3 ; ⏰ 70 y48 s1.0 ; "9 giờ rồi, khách đâu?" 56 y12 s0.9
+Chín giờ, ghế trống. Gọi thì khách nói: trời ơi, tôi quên. Người ta không cố ý đâu. Chỉ là không ai nhắc.
+Nha khoa, tiệm tóc, lớp học, chỗ sửa xe, ai cũng gặp. Hôm nay mình dựng trọn một người chuyên nhắc hẹn. Năm nút thôi.
+== Vẽ ra giấy trước | calm
+@ paper : bot 13 point ; steps "Mỗi sáng lúc 8 giờ|Mở sổ lịch hẹn|Ai hẹn ngày mai mà chưa nhắc?|Gửi thư nhắc|Ghi lại: đã nhắc" 63
+Trước khi mở máy, nói ra bằng lời. Mỗi sáng tám giờ, mở sổ. Tìm ai hẹn ngày mai mà chưa nhắc. Gửi thư. Rồi ghi lại là đã nhắc.
+Bước cuối là bước hay bị quên nhất, và thiếu nó thì hỏng cả hệ thống. Lát nữa bạn sẽ thấy vì sao.
+== Bước một: cuốn sổ | happy
+@ paper : bot 9 point happy s0.85 ; view "n31a" zoom="12,12,78,78"
+Mình cần một cuốn sổ. Trong tệp mẫu có một quy trình nhỏ, bấm một cái là nó tạo sổ và ghi sẵn ba lịch hẹn để bạn thử.
+@ paper : bot 9 point happy s0.85 ; view "n31b" ring="3.7,12,96,21" zoom="3,3,90,90"
+Ba người: Lan và Hạnh hẹn ngày mai, Minh hẹn tuần sau. Cột ngày viết kiểu năm trước, tháng giữa, ngày cuối, để máy không hiểu lầm.
+@ paper : bot 13 point ; table "Cột,Để làm gì|ten / email,Gửi cho ai|ngay_hen / gio,Khi nào|da_nhac,Nhắc rồi hay chưa" 63
+Nhớ cột cuối: đã nhắc. Lúc đầu ghi là chưa.
+== Bước hai: tìm đúng người | happy
+@ paper : bot 9 point happy s0.85 ; view "n31c" ring="48.1,45.6,7.5,13.2" zoom="26.85,27.2,50,50"
+Giờ tới quy trình chính. Chuông kêu tám giờ sáng. Nút thứ hai mở sổ, lấy ra hết. Nút thứ ba là người gác cổng.
+@ paper : bot 9 point happy s0.85 ; view "n31d" ring="22.5,23,56,29" zoom="20,6,62,62"
+Người gác hỏi hai câu: có phải hẹn ngày mai không? Và đã nhắc chưa? Phải đúng cả hai mới cho qua.
+Ngày mai thì mình đã học ở bài hai mươi ba: lấy hôm nay, cộng một ngày.
+@ paper : bot 13 happy ; table "Khách,Hẹn ngày mai?,Chưa nhắc?,Kết quả|Lan,Đúng,Đúng,Nhắc|Minh,Không,Đúng,Để sau|Hạnh,Đúng,Đúng,Nhắc" 63
+Kết quả: Lan và Hạnh đi tiếp. Minh ở lại, tuần sau mới tới lượt.
+== Bước ba: gửi lời nhắc | happy
+@ paper : bot 9 point happy s0.85 ; view "n31c" ring="65.7,45.6,7.5,13.2" zoom="44.45,27.2,50,50"
+Nút gửi thư thì bạn biết rồi. Chào Lan, mình có hẹn lúc chín giờ ngày mai. Bận thì trả lời thư này để đổi giờ nhé.
+Câu cuối quan trọng lắm. Nhắc không phải để ép khách tới, mà để họ kịp báo nếu không tới được. Ghế trống có thể dành cho người khác.
+== Bước bốn: ghi lại là đã nhắc | tense
+@ paper : bot 9 point happy s0.85 ; view "n31c" ring="84.5,45.6,7.5,13.2" zoom="50,27.2,50,50"
+Nút cuối cùng quay lại sổ, sửa cột đã nhắc thành chữ rồi. Nó tìm đúng dòng nhờ mã số của từng khách.
+@ paper : bot 9 up happy s0.85 ; view "n31g" ring="48.5,10,22,22" zoom="25,2,65,65"
+Mở sổ ra xem: dòng một và dòng ba đã đổi thành rồi. Minh vẫn là chưa. Đúng như ý.
+@ paper : bot 9 happy s0.85 ; view "n31h" ring="48.1,45.6,7.5,13.2" zoom="26.85,27.2,50,50"
+Giờ bấm chạy thêm lần nữa. Chuông kêu, sổ mở, nhưng tới người gác thì dừng. Không ai bị nhắc lần hai. Đó là lý do cần bước cuối.
+== Trước khi dùng thật | tense
+@ paper : bot 14 pointup ; steps "Kiểm tra cho chắc|Đổi 3 email mẫu thành của bạn|Xem thư có đúng giờ, đúng ngày|Chỉnh múi giờ như bài 13|Bấm Publish" 63 c=red
+Trước khi dùng thật: đổi ba email mẫu thành của chính bạn, đọc kỹ lá thư nhận được, chỉnh múi giờ như bài mười ba, rồi mới bấm Publish.
+Và nhớ: máy chạy n8n phải bật lúc tám giờ sáng. Hôm nào máy tắt là hôm đó không ai được nhắc.
+@ paper : bot 13 think ; card "Vẫn cần người|Khách trả lời thì ai đọc?|Khách không dùng email thì gọi|Cuối ngày liếc lại cuốn sổ" 63 c=orange
+Máy nhắc, nhưng người vẫn phải đọc thư trả lời. Và các bác lớn tuổi không xem email, thì cứ gọi điện. Máy làm giùm phần dễ, để bạn có thời giờ gọi những cuộc cần gọi.
+== Đổi cho hợp với bạn | happy
+@ paper : bot 13 happy ; table "Nơi nào,Đổi thành|Lớp học,Nhắc buổi học ngày mai|Nha khoa,Nhắc trước 2 ngày|Tiệm sửa xe,Nhắc thay nhớt sau 3 tháng|Trong nhà,Nhắc uống thuốc / đóng tiền điện" 63
+Đổi một con số là ra việc khác. Lớp học nhắc buổi mai. Nha khoa nhắc trước hai ngày. Tiệm xe nhắc thay nhớt sau ba tháng.
+Riêng nhắc uống thuốc cho người nhà thì chỉ nên là nhắc thêm, đừng giao hẳn cho máy.
+@ yellow : bot 24 up happy ; "Bài tập: 3 lịch hẹn của bạn" 62 y20 s0.80
+Bài tập: thay ba lịch mẫu bằng ba lịch thật của bạn, và để máy nhắc chính bạn trong một tuần.
+Bài sau: nối với Google Sheets, để cả nhà cùng xem một cuốn sổ. Theo dõi n8n từ số không nhé.

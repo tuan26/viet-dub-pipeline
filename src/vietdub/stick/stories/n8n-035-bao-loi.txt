@@ -1,0 +1,32 @@
+title: n8n từ số 0 #35: Quy trình báo lỗi: ai kêu khi máy hỏng?
+about: Dựng một quy trình chuyên báo khi quy trình khác bị hỏng.
+series: n8n từ số 0 | 35
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, error workflow n8n, báo lỗi tự động
+short: 2-4 | Máy hỏng 3 ngày / không ai biết | Quy trình báo lỗi: ai kêu khi máy hỏng?
+== Ba ngày im lặng | tense
+@ shop : woman 18 shock c=pink phone ; "3 ngày nay không có đơn nào?" 58 y12 s0.85
+Ba ngày không có đơn. Bà chủ tưởng ế. Thật ra quy trình đã hỏng từ ba hôm trước, và nó hỏng trong im lặng.
+== Thuê một người gác đêm | happy
+@ paper : bot 13 point ; card "Error Workflow|Một quy trình riêng|Chỉ thức dậy khi có chỗ hỏng|Một cái canh cho tất cả" 63 c=blue
+n8n cho bạn dựng một người gác đêm. Bình thường nó ngủ. Có quy trình nào hỏng, nó thức dậy và gọi bạn.
+@ paper : bot 9 point happy s0.85 ; view "n35d" ring="26.2,44.7,8.6,15" zoom="5.5,27.2,50,50"
+Nút đầu tên là Error Trigger. Nút giữa soạn tin: quy trình nào, hỏng ở nút nào, lý do gì. Nút cuối gửi thư.
+@ paper : bot 9 point happy s0.85 ; view "n35b" ring="18.5,29,63,7" zoom="15,5,70,70"
+Rồi sang quy trình cần canh, mở Settings, ở dòng Error Workflow, chọn tên người gác. Bấm Save.
+== Cố ý làm hỏng để thử | happy
+@ paper : bot 9 point s0.85 ; view "n35a" ring="58.3,44.7,8.6,15" zoom="37.6,27.2,50,50"
+Mình có một quy trình kiểm kho, cố ý cho nó hỏng, báo là kho hết bột mì. Bấm Publish cả hai, rồi cho nó chạy.
+@ paper : bot 9 up happy s0.85 ; view "n35c" zoom="30,8,70,70"
+Xem lịch sử của người gác: vừa thức dậy, và gửi thư đi rồi. Dòng nhỏ ghi rõ: bị đánh thức bởi lỗi ở quy trình khác.
+@ screen : bot 13 happy point ; reply "MÁY HỎNG: Kiểm kho. Hỏng ở nút Báo lỗi. Lý do: Kho hết bột mì."
+Lá thư nhận được: máy hỏng, quy trình kiểm kho, hỏng ở nút báo lỗi, lý do là kho hết bột mì. Đọc xong biết phải làm gì liền.
+== Hai điều hay quên | tense
+@ paper : bot 14 pointup ; card "Hay quên lắm|Bấm thử bằng tay thì không báo|Chỉ báo khi chạy thật|Máy tắt hẳn thì không ai báo" 63 c=red
+Hay quên lắm: bấm thử bằng tay thì người gác không dậy, nó chỉ canh lúc chạy thật. Và nếu cả máy tắt, thì người gác cũng ngủ luôn.
+@ paper : bot 13 happy ; steps "Cho chắc ăn|Mỗi sáng gửi 1 thư: máy vẫn chạy|Hôm nào không có thư: có chuyện" 63
+Cho chắc ăn, làm thêm một lá thư mỗi sáng: máy vẫn chạy. Hôm nào không thấy thư là biết có chuyện.
+@ yellow : bot 24 up happy ; "Bài tập: gắn người gác" 62 y20 s0.8
+Bài tập: gắn người gác này vào quy trình quan trọng nhất của bạn, rồi cố ý làm hỏng một lần.
+Bài sau: hỏng một lần thì đừng vội bỏ cuộc. Theo dõi n8n từ số không nhé.

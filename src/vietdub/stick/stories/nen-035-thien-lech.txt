@@ -1,0 +1,30 @@
+title: Khái niệm AI trong 3 phút #35: Thiên lệch: AI học cả tật xấu của người
+about: AI học từ chữ của con người nên học luôn định kiến, và cách hỏi để bớt lệch.
+series: Khái niệm AI trong 3 phút | 35
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, thiên lệch AI, AI bias
+short: 3-4 | Nó vẽ giám đốc / lúc nào cũng là đàn ông | Thiên lệch của AI: nó học tật xấu từ ai?
+== Vẽ cho tôi một giám đốc | mystery
+@ screen : bot 13 happy point ; ask "Vẽ 10 giám đốc" ; reply "Đây: 9 người đàn ông mặc vest." +1
+Nhờ AI vẽ mười giám đốc, có khi nó vẽ chín ông mặc vest.
+Nhờ vẽ y tá thì toàn là nữ. Không ai dặn nó vậy. Vậy nó học từ đâu?
+== Đứa trẻ nhìn người lớn | calm
+@ room : man 18 angry c=blue ; kid 46 think ; 📺 74 y54 s1.2 ; "À, ra là phải vậy" 46 y14 s0.9
+Đứa trẻ không tự nghĩ ra định kiến. Nó nhìn người lớn. AI đọc hàng tỷ trang chữ của con người, từ sách cũ tới lời cãi nhau trên mạng. Trong đó có gì, nó học cái đó.
+@ paper : bot 13 point ; table "Lệch vì,Ví dụ|Chữ nhiều tiếng Anh,Lễ cưới: váy trắng / nhà thờ|Sách cũ,Bác sĩ là ông / y tá là cô|Ít người viết,Món quê bạn: nó kể sai" 63
+Chữ tiếng Anh nhiều, nên nói tới đám cưới là nó nghĩ váy trắng, nhà thờ. Sách cũ nhiều, nên bác sĩ thành ông. Quê bạn ít ai viết, nên nó kể sai.
+== Chỗ nào thì nguy? | tense
+@ office : reporter 18 think ; 📄 44 y54 s0.9 ; 📄 56 y54 s0.9 ; 📄 68 y54 s0.9 ; "Nhận ai, loại ai?" 58 y14 s1.0
+Vẽ hình lệch thì buồn cười. Nhưng nếu dùng nó để lọc hồ sơ xin việc, xét cho vay, chấm bài, thì có người bị loại chỉ vì cái tên hay cái quê.
+@ paper : bot 14 pointup sad ; card "Đừng để máy quyết một mình|Tuyển người, cho vay|Chấm điểm, kỷ luật|Người phải xem và chịu trách nhiệm" 63 c=red
+Những việc đụng tới đời người khác, đừng để máy quyết một mình.
+== Hỏi cho bớt lệch | happy
+@ screen : bot 13 happy point ; ask "Ba cách nhìn khác nhau về chuyện này? Ai sẽ không đồng ý, vì sao?" ; reply "Người lớn tuổi có thể thấy... Người ở quê có thể thấy..." +1
+Bạn hỏi khéo thì nó bớt lệch. Hỏi: có ba cách nhìn nào khác nhau?
+Hỏi thêm: ai sẽ không đồng ý, vì sao? Và nói rõ hoàn cảnh: đám cưới ở miền Tây, khách hàng là các bác lớn tuổi.
+@ paper : bot 13 think ; card "Còn một cái lệch nữa|Nó hay chiều theo ý bạn|Hỏi: có đúng không?|Nên hỏi: sai ở chỗ nào?" 63 c=orange
+Còn một cái lệch nữa: nó hay chiều ý người hỏi. Nên đừng hỏi: tôi nghĩ vậy có đúng không? Hãy hỏi: tôi sai ở chỗ nào?
+@ yellow : bot 24 up happy ; "Nó là tấm gương, có vết xước" 62 y20 s0.75
+Nhớ một câu: nó là tấm gương soi con người, mà gương thì có vết xước.
+Bài sau: vì sao chính người làm ra nó cũng không giải thích hết được. Theo dõi Miu nhé.

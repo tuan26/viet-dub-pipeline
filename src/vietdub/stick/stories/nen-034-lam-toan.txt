@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #34: Vì sao AI làm toán lúc đúng lúc sai?
+about: AI đoán đáp số chứ không tính, trừ khi nó được dùng máy tính.
+series: Khái niệm AI trong 3 phút | 34
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: OpenAI: Help Center | https://help.openai.com/
+tags: khái niệm AI, học AI, AI là gì, AI làm toán, AI tính sai
+short: 2-3 | AI giải toán khó / mà cộng hóa đơn lại sai | Vì sao AI làm toán lúc đúng lúc sai?
+== Hóa đơn lệch một nghìn | tense
+@ shop : man 18 shock c=blue phone ; 🧾 46 y54 s1.0 ; "Sao lệch một triệu?!" 60 y14 s0.95
+Một chủ tiệm dán hóa đơn bốn chục dòng, nhờ AI cộng. Nó trả lời liền, rất gọn gàng. Lệch một triệu.
+== Đoán, chứ không tính | mystery
+@ paper : bot 13 point ; table "Phép tính,Nó làm sao|7 x 8,Thuộc lòng: 56|25 + 17,Gặp nhiều rồi: 42|4.827 x 359,Đoán cho giống đáp số" 63
+Bảy nhân tám thì nó thuộc lòng. Hai lăm cộng mười bảy thì gặp nhiều rồi. Nhưng bốn nghìn tám trăm hai mươi bảy nhân ba trăm năm mươi chín thì chưa ai viết sẵn, nên nó đoán một con số trông cho giống.
+@ paper : bot 13 sad ; table "4.827 x 359,Kết quả|Nó đoán,1.733.893|Máy tính,1.732.893" 63
+Đoán rất giỏi: số đầu đúng, số cuối đúng, độ dài đúng. Chỉ sai một chữ số ở giữa. Và sai kiểu đó thì không ai thấy.
+== Vậy sao nó đi thi toán được giải? | calm
+@ paper : bot 13 think ; card "Giải toán khác với tính toán|Giải: lập luận từng bước|Tính: cộng trừ cho đúng|Nó mạnh ở việc đầu" 63 c=blue
+Nghe nói AI thi toán được huy chương mà? Đúng. Vì giải toán khó là lập luận từng bước, việc đó nó mạnh. Còn cộng bốn chục con số là việc của cái máy tính bỏ túi.
+== Cho nó cái máy tính | happy
+@ screen : bot 13 happy point ; ask "Dùng mã để cộng cột Số tiền. Cho biết có bao nhiêu dòng, và tổng." ; reply "Đã chạy mã: 40 dòng, tổng 18.450.000 đồng." +1
+Cách chữa: bảo nó dùng mã để tính. Nhiều nơi nó tự làm rồi, nhưng nói rõ vẫn chắc hơn.
+Luôn hỏi kèm số dòng. Nếu hóa đơn bốn mươi dòng mà nó nói ba mươi tám, là biết sót.
+@ paper : bot 14 pointup ; steps "Trước khi tin con số|Số dòng có đủ không?|Thử cộng tay 3 dòng|Kết quả có hợp lý không?" 63 c=red
+Trước khi tin, xem đủ dòng chưa, cộng tay vài dòng, và tự hỏi: con số này có hợp lý không? Tiền điện nhà bạn không thể là tám chục triệu.
+@ yellow : bot 24 up happy ; "Tính tiền thì gọi máy tính" 62 y20 s0.75
+Nhớ một câu: lập luận thì hỏi AI, tính tiền thì gọi máy tính.
+Bài sau: AI học luôn cả tật xấu của người. Theo dõi Miu nhé.

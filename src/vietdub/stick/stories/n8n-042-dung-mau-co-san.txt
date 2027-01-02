@@ -1,0 +1,29 @@
+title: n8n từ số 0 #42: Dùng mẫu có sẵn: lấy về, hiểu, rồi sửa
+about: Nhập một tệp quy trình mẫu vào n8n, kiểm tra rồi mới sửa và chạy.
+series: n8n từ số 0 | 42
+source: n8n Docs | https://docs.n8n.io/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+tags: n8n, tự động hóa, n8n tiếng Việt, mẫu n8n, import workflow
+short: 2-3 | Đừng dựng từ số không / hãy lấy mẫu về sửa | Nhập mẫu n8n có sẵn: 4 điều kiểm tra trước
+== Nấu theo công thức của người khác | happy
+@ kitchen : woman 16 happy c=pink ; 📖 42 y54 s1.0 ; 🍲 64 y56 s1.0 ; "Nhà mình không ăn cay..." 58 y12 s0.9
+Lấy công thức người ta về, bạn đâu có nấu y nguyên. Nhà mình không ăn cay thì bớt ớt. Quy trình mẫu cũng vậy: lấy về, hiểu, rồi sửa.
+== Nhập tệp vào | happy
+@ paper : bot 9 point happy s0.85 ; view "n42a" ring="42.5,41,11,13" zoom="18,8,60,60"
+Mẫu n8n là một tệp có đuôi chấm json. Mở một quy trình trống, bấm dấu ba chấm cạnh tên, chọn Import, rồi From file.
+@ paper : bot 9 up happy s0.85 ; view "n42b" ring="35,37,36,32" zoom="22,18,60,60"
+Chọn tệp là cả quy trình hiện ra. Có bảng hỏi về công cụ AI thì bấm Skip cũng được.
+@ paper : bot 13 point ; card "Loạt bài này có mẫu sẵn|Mỗi bài một tệp, tên theo số bài|Nhập vào là chạy thử được|Khóa và hộp thư: bạn tự gắn" 63 c=blue
+Loạt bài này cũng có tệp mẫu cho từng bài. Trong tệp không có khóa của ai cả, nên những nút cần hộp thư thì bạn tự chọn hộp thư của mình.
+== Xem bốn điều trước khi bấm | tense
+@ paper : bot 14 pointup ; steps "Mẫu lạ thì xem trước|Nút HTTP gửi dữ liệu đi đâu?|Nút Code làm gì? Hỏi AI|Email nhận là của ai?|Nút nào xóa, nút nào gửi?" 63 c=red
+Mẫu lấy trên mạng thì đừng bấm chạy liền. Xem nút HTTP gửi dữ liệu tới đâu. Nút Code làm gì, chép ra hỏi AI. Email nhận có phải của người lạ không. Và nút nào xóa, nút nào gửi.
+@ screen : bot 13 happy point ; ask "Giải thích quy trình n8n này cho người không biết lập trình. Có chỗ nào gửi dữ liệu ra ngoài không?" ; reply "Có 6 nút. Nút thứ 4 gửi tên và số điện thoại tới một địa chỉ lạ." +1
+Mẹo hay: mở tệp mẫu, chép nội dung, nhờ AI giải thích bằng lời thường.
+Nó chỉ cho bạn chỗ đáng ngờ. Nhưng quyết định thì vẫn là bạn.
+== Sửa từng chút một | calm
+@ paper : bot 13 happy ; steps "Cách sửa không bị rối|Chạy thử bản gốc trước|Đổi một nút|Chạy lại|Đổi nút tiếp theo" 63
+Đừng đổi năm chỗ một lúc. Chạy bản gốc trước, đổi một nút, chạy lại. Hỏng thì biết ngay là hỏng vì nút vừa đổi.
+@ yellow : bot 24 up happy ; "Bài tập: nhập 1 mẫu" 62 y20 s0.9
+Bài tập: tải một mẫu trong loạt bài này, nhập vào, đổi đúng một câu chữ, rồi chạy.
+Bài sau: lỡ tay xóa mất thì sao? Theo dõi n8n từ số không nhé.

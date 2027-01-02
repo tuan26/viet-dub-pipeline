@@ -1,0 +1,28 @@
+title: n8n từ số 0 #44: Chạy trên máy nhà hay trên máy chủ?
+about: So sánh ba chỗ đặt n8n: máy nhà, máy chủ thuê và n8n Cloud.
+series: n8n từ số 0 | 44
+source: n8n Docs | https://docs.n8n.io/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n self host, n8n cloud
+short: 2-4 | Tắt máy đi ngủ / quy trình cũng ngủ | n8n: máy nhà, máy chủ hay Cloud?
+== Bảy giờ sáng, máy đang ngủ | calm
+@ room night : bot 18 sleepy ; 💻 46 y56 s1.1 ; ⏰ 66 y50 s1.0 ; "7 giờ rồi... khò khò" 56 y12 s0.95
+Bạn hẹn báo cáo bảy giờ sáng. Nhưng tối qua bạn gập máy đi ngủ, và quy trình cũng ngủ theo. Không ai dậy gửi báo cáo cả.
+== Ba chỗ đặt | happy
+@ paper : bot 13 point ; table "Chỗ đặt,Tiền,Ai lo máy,Chạy suốt?|Máy nhà,Không mất,Bạn,Khi máy bật|Máy chủ thuê,Trả mỗi tháng,Bạn,Có|n8n Cloud,Trả mỗi tháng,Họ,Có" 62
+Có ba chỗ. Máy nhà: không tốn tiền, nhưng máy tắt là nghỉ. Máy chủ thuê: chạy suốt, mà bạn phải tự lo. n8n Cloud: trả tiền để người ta lo giùm.
+== Hỏi ba câu | happy
+@ paper : bot 13 think ; steps "Chọn bằng 3 câu hỏi|Có cần chạy lúc bạn ngủ không?|Người ngoài có cần bấm vào không?|Có ai biết lo máy chủ không?" 63
+Trả lời ba câu. Có cần chạy lúc bạn ngủ không? Người ngoài có cần mở phiếu, bấm chuông không? Và có ai biết chăm máy chủ không?
+@ paper : bot 13 happy ; table "Tình huống,Nên chọn|Chỉ cần lúc mở máy,Máy nhà|Chạy suốt / không ai lo máy,n8n Cloud|Chạy suốt / có người lo,Máy chủ thuê" 63
+Cả hai câu đầu là không thì máy nhà là đủ. Có mà không ai biết lo máy, hãy dùng Cloud. Có người biết lo thì mới thuê máy chủ.
+== Đường ở giữa | calm
+@ room : man 18 happy c=blue ; 🖥️ 48 y56 s1.1 ; 🔌 66 y58 s0.8 ; "Máy cũ cắm điện suốt" 58 y12 s0.95
+Còn một đường ở giữa: cái máy tính cũ để ở góc nhà, cắm điện suốt. Việc nội bộ như nhắc hẹn, báo cáo sáng, vậy là chạy được rồi.
+Nhớ tắt chế độ tự ngủ của máy, và chấp nhận là hôm nào cúp điện thì nghỉ.
+== Đừng vội | tense
+@ paper : bot 14 pointup ; card "Lời khuyên thật lòng|Học trên máy nhà trước|Dùng đều 1 tháng hãy tính tiếp|Máy chủ không ai chăm: nguy hiểm" 63 c=red
+Đừng vội thuê máy chủ tuần đầu tiên. Cứ học trên máy nhà. Dùng đều một tháng, thấy thật sự cần, hãy dọn nhà. Một máy chủ không ai chăm còn nguy hiểm hơn không có.
+@ yellow : bot 24 up happy ; "Bài tập: trả lời 3 câu" 62 y20 s0.9
+Bài tập: viết câu trả lời cho ba câu hỏi trên, cho từng quy trình của bạn.
+Bài sau: nếu đã quyết dọn nhà, thì dọn thế nào. Theo dõi n8n từ số không nhé.

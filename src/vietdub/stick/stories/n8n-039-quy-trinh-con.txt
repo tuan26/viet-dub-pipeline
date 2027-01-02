@@ -1,0 +1,30 @@
+title: n8n từ số 0 #39: Chia quy trình lớn thành quy trình con
+about: Tách đoạn hay dùng thành quy trình con để nhiều nơi cùng gọi.
+series: n8n từ số 0 | 39
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, sub-workflow n8n, quy trình con
+short: 2-5 | Sửa 1 chỗ / 10 nơi cùng đổi | Quy trình con trong n8n: viết một lần, gọi mọi nơi
+== Chép mười lần | calm
+@ office : woman 18 sad sit c=red ; 📄 42 y44 s0.7 ; 📄 52 y48 s0.7 ; 📄 62 y44 s0.7 ; 📄 72 y48 s0.7 ; "Đổi tên tiệm, sửa 10 chỗ" 58 y12 s0.85
+Mười quy trình đều có lời cảm ơn khách. Một hôm tiệm đổi tên. Bạn phải mở từng cái, sửa mười lần, và quên một cái.
+== Gọi thợ tới làm | happy
+@ paper : bot 13 point ; card "Quy trình con|Một người thợ chuyên một việc|Đưa nguyên liệu vào|Nhận lại thành phẩm" 63 c=blue
+Quy trình con là một người thợ chuyên đúng một việc. Nơi nào cần thì gọi, đưa nguyên liệu vào, nhận thành phẩm ra.
+@ paper : bot 9 point happy s0.85 ; view "n39a" zoom="22,18,60,60"
+Đây là người thợ viết lời cảm ơn. Nút đầu của nó không phải cái chuông, mà là: khi được quy trình khác gọi.
+@ paper : bot 9 point happy s0.85 ; view "n39b" ring="5,33,41,49" zoom="0,22,66,66"
+Ở đó, khai rõ thợ cần gì: tên khách, và món.
+@ paper : bot 9 up happy s0.85 ; view "n39c" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
+Bên quy trình mẹ, thêm nút Execute Sub-workflow, chọn tên người thợ. Xong.
+== Kết quả | happy
+@ paper : bot 9 happy s0.85 ; view "n39d" ring="68.8,18,28.9,45" zoom="46,6,54,54"
+Sáu khách đi vào, sáu lời cảm ơn đi ra. Tiệm đổi tên thì sửa ở người thợ, mười nơi cùng đổi theo.
+== Khi nào nên tách? | calm
+@ paper : bot 13 think ; table "Nên tách,Đừng tách|Dùng ở 2 nơi trở lên,Chỉ dùng 1 lần|Quy trình dài hơn 15 nút,Mới có 4 nút|Một việc có tên rõ ràng,Tách ra mà không biết gọi là gì" 63
+Chỉ tách khi đoạn đó dùng ở hai nơi trở lên, hoặc quy trình dài quá nhìn không hết. Bốn nút mà tách làm ba quy trình thì chỉ thêm rối.
+@ paper : bot 14 pointup ; card "Sửa thợ là động tới mọi nơi|Ghi lại ai đang gọi nó|Thử lại 1 nơi sau khi sửa|Thêm gì thì thêm, đừng đổi tên ô" 63 c=red
+Mặt trái: sửa sai một chỗ thì mười nơi cùng sai. Nên ghi chú ai đang gọi nó, và sửa xong phải thử lại.
+@ yellow : bot 24 up happy ; "Bài tập: tìm đoạn bị chép" 62 y20 s0.8
+Bài tập: trong các quy trình của bạn, đoạn nào đang bị chép lại? Đó là người thợ đầu tiên của bạn.
+Bài sau: ba tháng nữa mở ra, bạn còn hiểu không? Theo dõi n8n từ số không nhé.

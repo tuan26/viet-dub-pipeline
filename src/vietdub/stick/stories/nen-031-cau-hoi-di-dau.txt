@@ -1,0 +1,47 @@
+title: Khái niệm AI trong 3 phút #31: Một câu hỏi của bạn đi đâu trong 3 giây?
+about: Theo dấu một câu hỏi từ ngón tay bạn tới máy chủ rồi quay về trong vài giây.
+series: Khái niệm AI trong 3 phút | 31
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, AI hoạt động thế nào, token
+short: 3-4 | 3 giây đó / câu hỏi của bạn đi đâu? | Hành trình của một câu hỏi gửi cho AI
+== Ba dấu chấm | mystery
+@ room night : woman 18 think c=pink phone ; 💬 46 y44 s1.1 beat ; "..." 62 y14 s1.6
+Bạn gõ: tối nay nấu gì với trứng và cà chua? Bấm gửi. Ba dấu chấm nhấp nháy. Rồi chữ hiện ra.
+Trong mấy giây đó, câu hỏi của bạn vừa đi một chuyến dài hơn bạn đi cả năm. Mình đi theo nó nhé.
+== Chặng một: rời khỏi nhà | happy
+@ street : 📱 20 y50 s1.0 ; 🔒 38 y50 s0.8 ; 📡 58 y46 s1.0 ; 🌊 78 y56 s1.0 ; "Khóa lại rồi mới đi" 48 y14 s0.95
+Trước khi rời điện thoại, câu hỏi được khóa vào một cái hộp. Ai bắt được giữa đường cũng chỉ thấy chữ lộn xộn. Rồi nó chạy qua trạm phát sóng, qua dây cáp, có khi qua cả đáy biển.
+== Chặng hai: bàn bảo vệ | calm
+@ office : man 20 point c=navy ; 🧾 48 y54 s0.9 ; "Ai đó? Còn lượt không?" 60 y14 s0.9
+Tới nơi, gặp bàn bảo vệ. Tài khoản này là ai? Hôm nay còn lượt không? Câu này có gì nguy hiểm không? Ổn thì cho vào.
+== Chặng ba: gom đồ lên bàn | happy
+@ paper : bot 13 point ; steps "Trên bàn lúc này có|Bảng nội quy của hãng|Đoạn trò chuyện phía trên|Điều nó nhớ về bạn, nếu bật|Câu hỏi vừa gửi" 63
+Câu hỏi của bạn không đi một mình vào gặp AI. Máy gom thêm bảng nội quy, cả đoạn trò chuyện phía trên, và những điều nó nhớ về bạn nếu bạn bật bộ nhớ.
+Cho nên nói chuyện càng dài, mỗi câu hỏi càng nặng. Vì lần nào cũng phải đọc lại từ đầu.
+== Chặng bốn: băm nhỏ | calm
+@ paper : bot 13 happy point ; table "Bạn gõ,Nó thấy / số ví dụ|tối,8452|nay,1190|nấu,30517|trứng,27764" 63
+Rồi chữ bị băm ra thành từng miếng nhỏ, gọi là token. Mỗi miếng đổi thành một con số. AI không thấy chữ trứng, nó thấy một con số.
+== Chặng năm: xếp hàng | tense
+@ lab : bot 16 think ; bot 30 think ; bot 44 think ; 🖥️ 72 y50 s1.6 ; "Tới lượt ai?" 54 y12 s1.1
+Máy chạy AI rất đắt, nên nhiều câu hỏi được gom lại, chạy chung một chuyến như xe buýt. Giờ đông người, ba dấu chấm nhấp nháy lâu hơn là vì vậy.
+== Chặng sáu: đoán từng chữ | happy
+@ paper : bot 13 point ; table "Đã viết,Chữ kế tiếp có thể là|Tối nay bạn nấu,món / canh / trứng|Tối nay bạn nấu canh,cà / trứng / chua|Tối nay bạn nấu canh cà,chua" 63
+Giờ mới tới phần chính. AI nhìn cả bàn giấy, đoán một chữ. Viết ra. Nhìn lại tất cả, kể cả chữ vừa viết, đoán chữ kế tiếp. Cứ thế, hàng trăm lần.
+Vì vậy bạn thấy chữ chạy ra dần dần. Không phải để làm đẹp đâu. Nó đang viết tới đâu, gửi bạn tới đó.
+== Chặng bảy: có khi rẽ ngang | mystery
+@ paper : bot 13 think ; table "Câu hỏi,Nó rẽ đi đâu|Giá vàng hôm nay?,Tìm trên mạng|Cộng 40 con số này,Mở máy tính / chạy mã|Trong tệp này viết gì?,Lật đúng trang" 63
+Nếu bạn hỏi giá vàng hôm nay, nó phải dừng lại đi tìm trên mạng. Nếu nhờ cộng bốn chục con số, nó mở máy tính. Xong mới quay về viết tiếp. Lúc đó thì không phải ba giây, mà mười giây, ba mươi giây.
+== Chặng cuối: về nhà | happy
+@ kitchen : woman 18 happy c=pink phone ; 🍅 44 y56 s0.8 ; 🥚 54 y56 s0.8 ; 🍲 70 y54 s1.1 ; "Canh cà chua trứng!" 58 y14 s0.95
+Từng miếng chữ được khóa vào hộp, chạy về, mở ra trên màn hình của bạn. Canh cà chua trứng. Mất ba giây, đi có khi cả chục nghìn cây số.
+== Còn lại gì ở đó? | tense
+@ paper : bot 14 pointup ; card "Sau khi trả lời xong|Cuộc trò chuyện được lưu lại|Có nơi dùng để dạy máy|Tắt được trong Cài đặt|Xóa không phải lúc nào cũng mất liền" 63 c=red
+Câu trả lời về rồi, nhưng bản ghi vẫn còn ở đó. Có nơi dùng nó để dạy máy, trừ khi bạn tắt trong phần cài đặt. Bấm xóa thì thường phải một thời gian sau mới xóa hẳn.
+@ paper : bot 13 happy ; steps "Biết đường đi rồi thì|Chuyện mới: mở cuộc mới cho nhẹ|Số liệu: bảo nó đi tìm, đi tính|Chuyện riêng: che tên trước khi gửi" 63
+Biết đường đi rồi thì dùng khôn hơn. Sang chuyện mới thì mở cuộc trò chuyện mới, cho nhẹ. Cần số liệu thì bảo nó đi tìm, đi tính, đừng đoán. Và chuyện riêng thì che tên trước khi gửi.
+Chi tiết bên trong mỗi hãng một khác, nhưng đường đi chung là như vậy.
+@ yellow : bot 24 up happy ; "3 giây, 7 chặng đường" 62 y20 s0.9
+Lần sau thấy ba dấu chấm nhấp nháy, bạn biết nó đang ở đâu rồi đó.
+Bài sau: một câu hỏi như vậy tốn bao nhiêu điện? Theo dõi Miu nhé.

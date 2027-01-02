@@ -1,0 +1,53 @@
+{
+  "name": "Bài 37: Tính tiền bánh",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "tinh-tien",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "97b0b085-47b2-5ee1-9829-54a663aa39ee",
+      "name": "Có đơn",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "tinh-tien"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const { gia, so_luong } = $json.query;\nif (!gia) throw new Error('Đơn này thiếu giá bánh');\nreturn { json: { tong: Number(gia) * Number(so_luong) } };"
+      },
+      "id": "b4b1d4a2-8422-5255-a5bc-c1cd608b4af8",
+      "name": "Tính tiền",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Có đơn": {
+      "main": [
+        [
+          {
+            "node": "Tính tiền",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

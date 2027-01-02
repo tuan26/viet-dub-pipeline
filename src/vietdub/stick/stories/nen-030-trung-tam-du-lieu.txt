@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #30: Trung tâm dữ liệu: AI sống ở đâu?
+about: Đám mây thật ra là những nhà máy đầy máy tính, ăn điện và thở ra hơi nóng.
+series: Khái niệm AI trong 3 phút | 30
+source: IEA: Energy demand from AI | https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, trung tâm dữ liệu, AI chạy ở đâu
+short: 2-3 | AI không ở / trên mây | AI sống ở đâu? Bên trong trung tâm dữ liệu
+== Chỉ tay lên trời | happy
+@ field : granny 18 point happy ; kid 32 up happy ; ☁️ 62 y28 s1.6 float ; "AI ở trên mây hả con?" 62 y54 s0.9
+Bà chỉ lên trời hỏi: người ta nói AI ở trên mây, mây nào vậy con? Câu hỏi hay. Vì nó chẳng ở trên trời đâu.
+== Đám mây có địa chỉ | calm
+@ lab : bot 13 point ; card "Trung tâm dữ liệu|Một tòa nhà to như siêu thị|Hàng nghìn máy tính xếp kệ|Chạy ngày đêm, không có cửa sổ" 63 c=blue
+Nó ở trong những tòa nhà rất to, có địa chỉ hẳn hoi, gọi là trung tâm dữ liệu. Bên trong là hàng nghìn máy tính xếp trên kệ như hàng hóa trong siêu thị.
+@ paper : bot 13 happy ; steps "Nhà máy này cần gì?|Điện: rất nhiều|Nước hoặc gió để làm mát|Dây cáp nhanh ra thế giới|Người canh suốt đêm" 63
+Nó cần bốn thứ. Điện, rất nhiều điện. Nước hay gió để làm mát. Dây cáp nhanh. Và người canh suốt đêm.
+== Vì sao lại nóng? | happy
+@ room : man 18 sad c=blue ; 💻 46 y56 s1.1 ; 🔥 46 y40 s0.7 ; "Nóng quá trời!" 62 y14 s1.0
+Bạn để máy tính trên đùi, xem phim một lúc là nóng đùi. Giờ tưởng tượng mấy chục nghìn cái máy mạnh hơn nhiều, để chung một phòng, chạy không nghỉ.
+Nên phân nửa câu chuyện của nhà máy AI là chuyện làm mát.
+== Xa bạn có sao không? | calm
+@ paper : bot 13 think ; table "Câu hỏi,Trả lời|Xa nửa vòng trái đất?,Chậm thêm chưa tới 1 giây|Cúp điện ở đó?,Có máy phát và tòa nhà khác|Dữ liệu nằm nước nào?,Tùy hãng / đọc điều khoản" 63
+Xa nửa vòng trái đất thì câu trả lời chỉ chậm thêm chưa tới một giây. Cúp điện thì có máy phát, có tòa nhà khác đỡ.
+Còn dữ liệu của bạn nằm ở nước nào là chuyện đáng hỏi, nhất là khi làm việc cho cơ quan, bệnh viện.
+@ paper : bot 14 pointup ; card "Nhớ vậy để làm gì?|Mỗi câu hỏi là một chuyến đi thật|Tới máy thật, tốn điện thật|Chuyện riêng thì nghĩ rồi hãy gửi" 63 c=orange
+Biết vậy để làm gì? Để nhớ rằng bấm gửi là gửi thật, tới một cái máy thật, của một công ty thật.
+@ yellow : bot 24 up happy ; "Đám mây = máy của người khác" 62 y20 s0.75
+Nhớ một câu: đám mây là máy tính của người khác.
+Bài sau: đi theo một câu hỏi của bạn từ đầu tới cuối. Theo dõi Miu nhé.
