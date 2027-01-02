@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #02: Token là gì? Vì sao AI đếm chữ kiểu lạ
+about: Token là mẩu chữ mà AI đọc, và nó ảnh hưởng tới tiền và độ dài.
+series: Khái niệm AI trong 3 phút | 2
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, token là gì, token AI
+short: 3-5 | AI không đọc chữ / nó đọc mẩu vụn | Token là gì mà AI tính tiền theo nó?
+== Đếm chữ mà cũng sai? | mystery
+@ screen : bot 13 think ; ask "Từ strawberry có mấy chữ r?" ; reply "Có 2 chữ r ạ!" +1
+Người ta từng cười vì AI đếm sai số chữ r trong một từ tiếng Anh. Viết được cả bài thơ, mà đếm không xong ba chữ r.
+Lý do nằm ở chỗ: nó không hề nhìn thấy từng chữ cái.
+== Những mẩu vụn | happy
+@ paper : bot 13 point ; card "Bạn thấy: strawberry|AI có thể thấy: str - aw - berry|Mỗi mẩu là một token" 63
+Trước khi đọc, máy cắt câu của bạn thành từng mẩu nhỏ, giống như xé bánh mì. Mỗi mẩu gọi là một token.
+Từ nào hay gặp thì giữ nguyên một mẩu. Từ lạ thì bị xé thành nhiều mẩu. Nó chỉ thấy mẩu vụn, nên đếm chữ cái là chuyện khó.
+@ paper : bot 13 think ; table "Cùng một ý,Số mẩu|Viết tiếng Anh,Thường ít hơn|Viết tiếng Việt,Thường nhiều hơn" 63
+Tiếng Việt có dấu, lại ít gặp hơn lúc máy học, nên cùng một ý thường tốn nhiều mẩu hơn tiếng Anh. Nhiều hơn bao nhiêu thì tùy từng hãng.
+== Liên quan gì tới mình? | calm
+@ shop : woman 14 think c=pink ; 🧾 40 y54 s1.1 ; 🪙 60 y54 s1.0 ; "Tính tiền theo mẩu" 56 y14 s0.9
+Dùng gói miễn phí hay gói tháng trong khung chat thì bạn không phải đếm. Nhưng khi nối AI vào phần mềm, người ta tính tiền theo token.
+Chữ bạn gửi vào cũng tính, chữ nó viết ra cũng tính, và chữ viết ra thường đắt hơn.
+@ paper : bot 13 point ; steps "Bớt tốn mà vẫn hay|Chỉ gửi đoạn cần hỏi|Dặn: trả lời trong 5 dòng|Việc mới thì mở trang chat mới" 63
+Ba cách đỡ tốn. Chỉ gửi đoạn cần hỏi, đừng dán cả quyển. Dặn nó trả lời ngắn. Việc mới thì mở trang mới, để nó khỏi đọc lại chuyện cũ.
+@ paper : bot 14 pointup ; card "Cần đếm chính xác?|Đừng nhờ AI đếm bằng mắt|Nhờ Word, Excel, máy tính" 63 c=red
+Còn cần đếm chữ cho chính xác, hãy dùng Word. Đúng người đúng việc.
+@ yellow : bot 24 up happy ; "Token = mẩu chữ" 62 y20 s0.9
+Nhớ một câu: token là mẩu chữ. Nghe ai nói mô hình đọc được một triệu token, là bạn hiểu rồi.
+Bài sau: vì sao nói chuyện dài thì nó quên. Theo dõi Miu nhé.

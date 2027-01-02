@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #22: Nhiệt độ của AI: nghiêm túc hay bay bổng
+about: Nhiệt độ là mức bay bổng: thấp thì đều đặn, cao thì nhiều ý lạ.
+series: Khái niệm AI trong 3 phút | 22
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, nhiệt độ AI, temperature là gì
+short: 3-4 | Hỏi 2 lần / ra 2 câu khác nhau? | Vì sao AI trả lời mỗi lần mỗi khác?
+== Hỏi lại thì nó đổi ý | mystery
+@ screen : bot 13 happy ; ask "Đặt tên cho quán cà phê" ; reply "Lần 1: Góc Nhỏ" +1 ; reply "Lần 2: Mây Chiều" +1
+Hỏi: đặt tên cho quán cà phê. Lần đầu nó nói Góc Nhỏ. Hỏi lại y chang câu đó, nó nói Mây Chiều. Nó đổi ý à?
+Không. Nó đang gieo một con xúc xắc.
+== Con xúc xắc có điều chỉnh | happy
+@ paper : bot 13 point ; 🎲 34 y30 s1.0 spin ; table "Cà phê ...,Khả năng|sữa đá,50%|đen,30%|muối,15%|tỏi,5%" 66
+Nhớ bài một: nó chấm điểm từng chữ có thể đi tiếp. Nhưng nó không phải lúc nào cũng lấy chữ cao điểm nhất. Nó gieo xúc xắc, chữ nào điểm cao thì dễ trúng hơn.
+@ paper : bot 13 point ; table "Nhiệt độ,Nó sẽ|Thấp,Gần như luôn chọn: sữa đá|Vừa,Lúc sữa đá / lúc đen|Cao,Có hôm ra: cà phê tỏi" 63
+Nhiệt độ là cái nút chỉnh con xúc xắc. Vặn thấp, nó gần như luôn chọn sữa đá. Vặn cao, có hôm nó mời bạn cà phê tỏi.
+== Việc nào thì vặn bên nào? | calm
+@ paper : bot 13 think ; table "Cần đều đặn: thấp,Cần ý lạ: cao|Lấy thông tin từ hóa đơn,Đặt tên / nghĩ ý tưởng|Xếp loại thư,Viết thơ / kể chuyện|Viết mã,Nghĩ quà sinh nhật" 63
+Lấy thông tin từ hóa đơn, xếp loại thư, thì vặn thấp cho đều tay. Đặt tên, kể chuyện, nghĩ quà, thì vặn cao cho có ý lạ.
+@ paper : bot 14 pointup ; card "Hai điều hay hiểu lầm|Thấp không có nghĩa là đúng|Nó chỉ lặp lại đều hơn|Thấp nhất vẫn có lúc lệch chút" 63 c=red
+Coi chừng: vặn thấp không có nghĩa là đúng hơn. Nếu nó đang sai, thì nó sai một cách rất đều đặn.
+== Trong khung chat thì chỉnh ở đâu? | happy
+@ screen : bot 13 happy point ; ask "Cho tôi 10 cái tên thật khác nhau: 3 tên bình thường, 4 tên lạ, 3 tên kỳ quặc." ; reply "Bình thường: Góc Nhỏ... Lạ: Tiệm Mưa... Kỳ quặc: Quán Không Wifi..." +1
+Khung chat thường không cho bạn cái nút này, nó nằm trong phần dành cho người nối phần mềm, và có mô hình mới bỏ hẳn nút đó. Nhưng bạn chỉnh được bằng lời.
+Xin mười ý thật khác nhau, có bình thường, có kỳ quặc. Rồi bạn là người chọn.
+@ yellow : bot 24 up happy ; "Đều tay hay bay bổng?" 62 y20 s0.9
+Nhớ một câu: thấp thì đều tay, cao thì bay bổng.
+Bài sau: AI nhớ bạn bằng cách nào. Theo dõi Miu nhé.

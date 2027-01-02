@@ -1,0 +1,25 @@
+title: Khái niệm AI trong 3 phút #06: Ngày chốt kiến thức: vì sao nó không biết chuyện hôm qua
+about: Vì sao AI có thể nói chuyện cũ như chuyện mới, và khi nào phải bật tìm kiếm.
+series: Khái niệm AI trong 3 phút | 6
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, knowledge cutoff, ngày chốt kiến thức
+short: 2-4 | AI không biết / chuyện hôm qua | AI trả lời chuyện cũ? Bật 1 nút này
+== Người vừa ngủ dậy | happy
+@ bedroom dawn : man 30 shock sit c=blue ; 📰 56 y54 s1.0 ; "Ủa, năm nay là năm mấy rồi?" 58 y14 s0.8
+Hãy tưởng tượng một người rất thông minh, ngủ một giấc cả năm, rồi thức dậy trả lời câu hỏi của bạn ngay. Chuyện trước lúc ngủ thì rành. Chuyện sau đó thì không biết gì.
+== Ngày nó gấp sách lại | happy
+@ paper : bot 13 point ; card "Ngày chốt kiến thức|Trước ngày này: đã đọc|Sau ngày này: chưa từng nghe|Mỗi mô hình một ngày khác nhau" 63
+Bài trước nữa mình nói AI đi học bằng cách đọc. Nhưng đọc tới một ngày nào đó thì phải gấp sách lại để ra làm việc. Đó là ngày chốt kiến thức.
+Hỏi nó giá vàng hôm nay mà không cho tra cứu, thì nó chỉ nhớ giá cũ. Nguy hiểm là nó có thể nói giá cũ mà không báo cho bạn.
+@ screen : bot 13 happy point ; ask "Tìm trên mạng giúp tôi: hôm nay phí trước bạ xe máy là bao nhiêu? Kèm nguồn và ngày đăng." ; reply "Mình đang tìm... Theo trang (có đường dẫn), cập nhật ngày..."
+Cách chữa: bật nút tìm kiếm, hoặc nói thẳng: tìm trên mạng giúp tôi. Nó sẽ mở trang web ra đọc, rồi mới trả lời.
+== Khi nào phải bật? | calm
+@ paper : bot 13 think ; table "Phải tìm,Khỏi cần tìm|Giá cả / lịch / thời tiết,Sửa câu / viết thư|Luật / quy định / thủ tục,Giải thích khái niệm|Tin tức / phiên bản mới,Lên ý tưởng" 63
+Cái gì hay đổi thì phải tìm: giá, lịch, quy định, phiên bản phần mềm. Cái gì không đổi thì khỏi: sửa câu, viết thư, giải thích.
+@ paper : bot 14 pointup ; steps "Đọc kết quả tìm kiếm|Bấm vào nguồn thật|Xem ngày đăng bài|Ưu tiên trang chính chủ" 63 c=red
+Tìm rồi vẫn phải nhìn ba thứ. Nguồn có thật không, bài đăng ngày nào, và có phải trang chính chủ không. Một bài cũ ba năm vẫn có thể đứng đầu kết quả.
+@ screen : bot 13 happy ; ask "Kiến thức của bạn dừng ở thời điểm nào?" ; reply "Dữ liệu huấn luyện của mình dừng khoảng... Chuyện mới hơn mình cần tra cứu."
+Bạn cũng có thể hỏi thẳng nó. Câu trả lời chỉ là gần đúng thôi, nhưng đủ để bạn cảnh giác.
+@ yellow : bot 24 up happy ; "Hay đổi thì phải tìm" 62 y20 s0.9
+Bài sau: vì sao có lúc AI ngồi suy nghĩ cả phút mới trả lời. Theo dõi Miu nhé.

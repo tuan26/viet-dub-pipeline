@@ -1,0 +1,30 @@
+title: Khái niệm AI trong 3 phút #15: API là gì? Chuyện người bồi bàn
+about: API là người bồi bàn giữa hai phần mềm: có thực đơn, có gọi món, có hết món.
+series: Khái niệm AI trong 3 phút | 15
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: OpenAI: Help Center | https://help.openai.com/
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, API là gì, giải thích API
+short: 3-4 | API là gì? / Hỏi anh bồi bàn | API là gì? Giải thích trong quán phở
+== Trong quán phở | happy
+@ kitchen : man 16 happy c=white hold=🍜 ; woman 46 happy c=pink sit ; "Một tô tái, không hành!" 58 y14 s0.9
+Bạn vào quán phở. Bạn không xông vào bếp tự nấu. Bạn gọi anh bồi bàn: một tô tái, không hành. Một lát sau, tô phở ra.
+Bạn vừa dùng A P I xong.
+== Anh bồi bàn của phần mềm | happy
+@ paper : bot 13 point ; table "Trong quán,Giữa hai phần mềm|Bạn,Ứng dụng của bạn|Anh bồi bàn,API|Thực đơn,Danh sách việc gọi được|Nhà bếp,Phần mềm bên kia" 63
+Hai phần mềm muốn nhờ nhau thì cũng không được xông vào bếp của nhau. Phải qua người bồi bàn. Người đó tên là A P I.
+Có thực đơn đàng hoàng: gọi được món gì, phải nói rõ những gì. Gọi đúng thì có món. Gọi món không có trong thực đơn thì nó lắc đầu.
+@ paper : bot 13 happy ; card "Bạn dùng nó mỗi ngày|Xem thời tiết trên điện thoại|Trả tiền bằng mã QR|Đăng nhập bằng Google" 63 c=blue
+Bạn dùng nó mỗi ngày mà không hay. Ứng dụng thời tiết gọi sang đài khí tượng. Quét mã trả tiền, cửa hàng gọi sang ngân hàng. Tất cả đều qua người bồi bàn.
+== Ba câu anh bồi hay nói | mystery
+@ paper : bot 13 think ; table "Con số,Nghĩa là|200,Món ra rồi đây|401,Anh chưa có thẻ khách|404,Không có món này|429,Gọi chậm lại / bếp đang quá tải" 63
+Khi tự nối phần mềm, bạn sẽ gặp mấy con số. Hai trăm: món ra rồi. Bốn trăm lẻ một: chưa có thẻ khách. Bốn trăm lẻ bốn: không có món này.
+Bốn trăm hai mươi chín: gọi nhanh quá, bếp làm không kịp. Gặp số này thì đợi một chút, đừng bấm liên tục.
+== Liên quan gì tới AI? | calm
+@ office : woman 18 happy sit c=red ; bot 62 happy ; "Bảng tính gọi AI qua API" 56 y14 s0.85
+ChatGPT hay Claude cũng có người bồi bàn. Nhờ vậy, bảng tính, trang web, hay quy trình n8n của bạn gọi được AI, mà không cần ai mở khung chat.
+@ paper : bot 14 pointup ; card "Nhớ trước khi gọi|Mỗi món có thể tính tiền|Phải có thẻ: khóa API|Gói chat tháng thường không gồm API" 63 c=red
+Chú ý: gọi kiểu này thường tính tiền theo lượng dùng. Và gói tháng bạn trả để chat thường không bao gồm phần này, hai hóa đơn khác nhau.
+@ yellow : bot 24 up happy ; "API = người bồi bàn" 62 y20 s0.9
+Nhớ một câu: A P I là người bồi bàn.
+Bài sau: cái thẻ khách mà ai lộ ra là mất tiền. Theo dõi Miu nhé.

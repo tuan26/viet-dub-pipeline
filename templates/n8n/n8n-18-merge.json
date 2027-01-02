@@ -1,0 +1,102 @@
+{
+  "name": "Bài 18: Ghép đơn với số điện thoại",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"mon\": \"Bánh kem\", \"so_luong\": 1, \"tong\": 350000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hùng\", \"mon\": \"Bánh mì\", \"so_luong\": 20, \"tong\": 300000, \"khu_vuc\": \"Bắc\", \"da_giao\": true} },\n  { json: {\"ten\": \"Cô Tư\", \"mon\": \"Bánh bông lan\", \"so_luong\": 4, \"tong\": 240000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Minh\", \"mon\": \"Bánh kem\", \"so_luong\": 2, \"tong\": 700000, \"khu_vuc\": \"Trung\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hạnh\", \"mon\": \"Bánh su\", \"so_luong\": 30, \"tong\": 240000, \"khu_vuc\": \"Bắc\", \"da_giao\": false} },\n  { json: {\"ten\": \"Chú Ba\", \"mon\": \"Bánh mì\", \"so_luong\": 5, \"tong\": 75000, \"khu_vuc\": \"Nam\", \"da_giao\": true} }\n];"
+      },
+      "id": "40792905-5dfc-59cd-b8b0-9589a79ed6bd",
+      "name": "Đơn hàng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        -100
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"dien_thoai\": \"0900 000 001\"} },\n  { json: {\"ten\": \"Hùng\", \"dien_thoai\": \"0900 000 002\"} },\n  { json: {\"ten\": \"Cô Tư\", \"dien_thoai\": \"0900 000 003\"} },\n  { json: {\"ten\": \"Minh\", \"dien_thoai\": \"0900 000 004\"} },\n  { json: {\"ten\": \"Hạnh\", \"dien_thoai\": \"0900 000 005\"} },\n  { json: {\"ten\": \"Chú Ba\", \"dien_thoai\": \"0900 000 006\"} }\n];"
+      },
+      "id": "1d520ca5-21d9-5961-a2f4-be699b393004",
+      "name": "Danh bạ khách",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        100
+      ]
+    },
+    {
+      "parameters": {
+        "mode": "combine",
+        "fieldsToMatchString": "ten",
+        "options": {}
+      },
+      "id": "81a17169-44ad-5758-83ac-665849572ba8",
+      "name": "Ghép theo tên",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        500,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn hàng mẫu",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Danh bạ khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn hàng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Ghép theo tên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Danh bạ khách": {
+      "main": [
+        [
+          {
+            "node": "Ghép theo tên",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

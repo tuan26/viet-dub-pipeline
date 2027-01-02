@@ -1,0 +1,35 @@
+title: n8n từ số 0 #03: Dạo một vòng màn hình n8n: nút nào để làm gì
+about: Năm chỗ cần nhớ trên màn hình n8n, còn lại chưa cần quan tâm.
+series: n8n từ số 0 | 3
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, giao diện n8n, học n8n
+short: 3-7 | n8n nhiều nút quá? / Nhớ 5 chỗ thôi | Màn hình n8n: chỉ cần nhớ 5 chỗ
+== Nhiều nút quá! | calm
+@ paper : woman 9 shock s0.85 c=red ; view "n03d"
+Mở n8n lên, thấy chữ tiếng Anh với đủ thứ nút, ai cũng ngợp. Miu cũng từng vậy.
+Tin vui là: hầu hết việc trong mười bài đầu, chỉ cần nhớ năm chỗ.
+== Năm chỗ cần nhớ | happy
+@ paper : bot 9 point happy s0.85 ; view "n03a" ring="95.1,13.1,3.2,5.6" zoom="50,0,50,50"
+Chỗ thứ nhất: dấu cộng bên phải. Bấm vào đây để thêm một người thợ mới.
+@ paper : bot 9 point happy s0.85 ; view "n03b" ring="70.4,22.8,27.1,3.1" zoom="63,10,37,90"
+Một ngăn kéo mở ra, với ô tìm kiếm. Bạn không cần thuộc tên các ngăn. Cứ gõ vào ô này.
+@ paper : bot 9 happy s0.85 ; view "n03c" ring="65.5,31,32,8" zoom="63,10,37,60"
+Ví dụ gõ chữ if, là hiện ra nút chia đường. Bấm vào, nó nhảy ra bàn làm việc.
+@ paper : bot 9 point happy s0.85 ; view "n03a" ring="47.3,86.1,9.2,5.6" zoom="26.9,50,50,50"
+Chỗ thứ hai, quan trọng nhất: nút Execute, nghĩa là chạy thử. Làm gì xong cũng bấm nó.
+@ paper : bot 9 point happy s0.85 ; view "n03a" ring="5.4,85.6,3.2,5.6" zoom="0,50,50,50"
+Chỗ thứ ba: cái khung bốn góc. Khi lỡ kéo lung tung, không thấy quy trình đâu nữa, bấm đây là mọi thứ về lại giữa màn hình.
+== Hai chỗ còn lại | calm
+@ paper : bot 9 point happy s0.85 ; view "n03a" ring="46.6,8,7.7,4.4" zoom="25.45,0,50,50"
+Chỗ thứ tư: chữ Executions. Đây là cuốn nhật ký, ghi lại mọi lần quy trình đã chạy, lần nào xong, lần nào hỏng.
+@ paper : bot 9 point happy s0.85 ; view "n03a" ring="88.8,2.5,6.4,5" zoom="50,0,50,50"
+Chỗ thứ năm: nút Publish. Bấm nó thì quy trình mới chính thức đi làm, tự chạy mà không cần bạn. Chưa bấm thì nó chỉ đang tập thôi.
+@ paper : bot 13 point ; steps "Nhớ 5 chỗ|Dấu cộng: thêm nút|Execute: chạy thử|Khung bốn góc: đưa về giữa|Executions: nhật ký|Publish: cho đi làm" 63
+Chép lại năm dòng này, dán cạnh màn hình. Tuần sau bạn sẽ không cần nhìn nó nữa.
+== Mẹo đặt tên | happy
+@ paper : bot 9 think s0.85 ; view "n03a" ring="14.5,2.8,12.3,4.4" zoom="0,0,50,50"
+Một thói quen tốt: đặt tên cho quy trình ngay khi bắt đầu. Bấm vào tên ở góc trên, gõ tên tiếng Việt cho dễ nhớ. Ba tháng sau, bạn sẽ cảm ơn mình.
+@ yellow : bot 24 up happy ; "Bài tập: tìm đủ 5 chỗ" 62 y20 s0.8
+Bài tập: mở n8n, tìm đủ năm chỗ, mỗi chỗ bấm thử một lần. Không có nút nào ở đây làm nổ máy cả.
+Bài sau: quy trình đầu tiên, chỉ hai nút. Theo dõi n8n từ số không nhé.

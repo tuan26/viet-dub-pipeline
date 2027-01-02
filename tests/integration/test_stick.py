@@ -54,8 +54,27 @@ def test_every_story_is_whole(key):
 
 def test_lessons_are_numbered_without_gaps():
     lessons = [film.load(s["key"]) for s in film.library() if s["series"]]
-    assert [x.number for x in lessons] == list(range(1, len(lessons) + 1))
-    assert len({x.title for x in lessons}) == len(lessons) and len({x.series for x in lessons}) == 1
+    assert len({x.title for x in lessons}) == len(lessons)
+    for series in {x.series for x in lessons}:
+        group = [x for x in lessons if x.series == series]
+        assert [x.number for x in group] == list(range(1, len(group) + 1)), series
+        assert len({x.key.split("-")[0] for x in group}) == 1, series  # one prefix, so files of a series stay together
+
+
+def test_screenshot_moves_closer_and_circles_the_button():
+    """A view shows the whole screen first, then a closer part with a ring; every screenshot is used by some lesson."""
+    story = film.parse('title: a\n== b\n@ paper : bot 9 s0.85 ; view "n04d" zoom="40,30,50,50" ring="57.6,44.7,8.6,15"\nMột.', "k")
+    shot = story.parts[0]["shots"][0]
+    scene = film.Scene({"place": shot.place, "mode": shot.mode, "effects": [], "camera": shot.camera, "items": shot.items, "mood": "calm",
+                        "badge": "", "frames": 120, "cues": [0.1], "ends": [4.5]}, 1)
+    wide, near = scene.frame(20), scene.frame(118)
+    red = [((f[..., 2] > 200) & (f[..., 1] < 90) & (f[..., 0] < 90)).sum() for f in (wide, near)]
+    assert red[0] < 500 < 4000 < red[1] and abs(wide.astype(int) - near).mean() > 3
+    for bad in ('view "nothing"', 'view "n04d" ring="1,2,3"', 'view "n04d" zoom="90,10,30,30"', 'view "../film"'):
+        with pytest.raises(VietdubError):
+            film.parse(f"title: a\n== b\n@ paper : {bad}\nx", "k")
+    used = {i["text"] for s in film.library() for p in film.load(s["key"]).parts for shot in p["shots"] for i in shot.items if i["type"] == "view"}
+    assert used == {p.stem for p in film.SHOTS.glob("*.webp")}
 
 
 def test_lesson_pictures(tmp_path):

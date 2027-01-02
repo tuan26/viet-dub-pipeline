@@ -1,0 +1,33 @@
+title: n8n từ số 0 #04: Quy trình đầu tiên: bấm một cái, máy chào bạn
+about: Dựng quy trình hai nút và thấy dấu tích xanh đầu tiên.
+series: n8n từ số 0 | 4
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, quy trình n8n đầu tiên, học n8n
+short: 2-5 | Quy trình đầu tiên / 2 nút là xong | Dựng quy trình n8n đầu tiên trong 3 phút
+== Dấu tích xanh đầu tiên | happy
+@ paper : bot 9 up happy s0.85 ; view "n04d" ring="57.6,44.7,8.6,15" zoom="36.9,27.2,50,50"
+Hai cái dấu tích xanh này là thứ bạn sẽ có sau ba phút nữa. Nhỏ thôi, nhưng ai làm tự động hóa cũng bắt đầu từ đây.
+== Nút thứ nhất: cái chuông | happy
+@ paper : bot 9 point happy s0.85 ; view "n04a" ring="45.5,38,13,18" zoom="27,22,50,50"
+Tạo một quy trình mới. Giữa màn hình có ô Add first step, nghĩa là thêm bước đầu tiên. Bấm vào đó.
+@ paper : bot 9 point happy s0.85 ; view "n04b" ring="66,34.5,32,9" zoom="63,10,37,80"
+n8n hỏi: cái gì sẽ làm quy trình này chạy? Chọn dòng đầu, Trigger manually, nghĩa là tự tay bấm. Nó giống cái chuông ở quầy: có người bấm thì bếp mới làm.
+== Nút thứ hai: lời chào | happy
+@ paper : bot 9 point happy s0.85 ; view "n04c" ring="57.6,44.7,8.6,15" zoom="36.9,27.2,50,50"
+Bấm dấu cộng bên phải cái chuông, gõ chữ edit fields, chọn nó. Nút này dùng để viết thông tin.
+@ paper : bot 9 point happy s0.85 ; view "n04e" ring="32.8,33.6,34.6,18.1" zoom="30,20,40,50"
+Bấm Add Field. Ô trên đặt tên là lời chào, viết liền không dấu. Ô dưới gõ câu bạn muốn máy nói.
+== Bấm chạy | happy
+@ paper : bot 9 point happy s0.85 ; view "n04d" ring="47.3,86.1,9.2,5.6" zoom="26.9,50,50,50"
+Bấm Execute. Dây chuyển xanh, hai dấu tích hiện ra. Trên dây hiện một item, nghĩa là có một món hàng vừa chạy qua.
+@ paper : bot 9 happy s0.85 ; view "n04e" ring="68.5,16,29,16" zoom="66,8,34,40"
+Bấm đúp vào nút thứ hai, nhìn bên phải. Đó là thứ nút này làm ra: câu chào của bạn.
+@ paper : bot 13 think ; card "Vừa rồi là gì?|Chuông: khi nào thì chạy|Nút: làm việc gì|Dây: chuyền kết quả đi tiếp" 63
+Mọi quy trình trên đời, dù to cỡ nào, cũng chỉ có ba thứ đó. Chuông báo khi nào chạy. Nút làm việc. Dây chuyền kết quả đi tiếp.
+== Nếu không thấy màu xanh | tense
+@ paper : bot 14 pointup sad ; card "Hay vướng ở đây|Hai nút chưa nối dây|Quên bấm Execute|Quên đặt tên cho ô" 63 c=red
+Nếu không thấy màu xanh, xem ba chỗ: hai nút đã nối dây chưa, đã bấm Execute chưa, và ô tên có bị bỏ trống không.
+@ yellow : bot 24 up happy ; "Bài tập: đổi câu chào" 62 y20 s0.8
+Bài tập: đổi câu chào thành lời nhắn cho một người trong nhà, rồi gọi họ lại xem bạn bấm nút.
+Bài sau: nhìn vào bên trong sợi dây. Theo dõi n8n từ số không nhé.

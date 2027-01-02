@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #20: Fine-tuning là gì, và vì sao bạn chưa cần
+about: Fine-tuning dạy cách làm chứ không dạy kiến thức, nên đa số chưa cần.
+series: Khái niệm AI trong 3 phút | 20
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, fine-tuning là gì, huấn luyện lại AI
+short: 2-4 | Huấn luyện AI riêng? / Khoan đã | Fine-tuning: vì sao bạn chưa cần
+== Dạy AI của riêng mình | happy
+@ office : man 18 happy sit c=blue say="Anh muốn con AI riêng của công ty!" ; bot 66 think
+Nhiều chủ tiệm nói: anh muốn huấn luyện một con AI riêng, biết hết về công ty anh. Nghe rất hợp lý. Mà chín phần mười là chọn nhầm cách.
+== Khóa học thêm dạy được gì? | happy
+@ paper : bot 13 point ; table "Học thêm dạy tốt,Học thêm dạy dở|Giọng văn,Bảng giá hôm nay|Một kiểu trình bày,Nội quy mới sửa|Một việc lặp đi lặp lại,Chuyện phải trích dẫn nguồn" 63
+Fine tuning là lấy một bộ não đã học xong, cho học thêm một khóa với ví dụ của bạn. Nó học rất tốt cách làm: giọng văn, kiểu trình bày, một việc lặp lại.
+Nhưng nó học dở kiến thức hay thay đổi. Giá đổi thứ Hai, là thứ Hai phải đóng tiền học lại.
+@ kitchen : woman 16 happy c=white ; 🍲 46 y56 s0.9 ; "Học thêm = luyện tay nghề" 58 y14 s0.85
+Giống như cho đầu bếp đi học thêm. Học xong, tay nghề khác hẳn. Nhưng hôm nay chợ có cá gì, thì vẫn phải nhìn vào tờ giấy đi chợ.
+== Cái giá phải trả | calm
+@ paper : bot 13 think ; card "Muốn học thêm phải có|Vài trăm ví dụ tốt, làm bằng tay|Tiền học, và tiền dùng|Mô hình mới ra: làm lại" 63 c=orange
+Muốn làm, bạn phải có ít nhất vài chục, thường là vài trăm ví dụ thật tốt. Có tiền học, tiền dùng. Và vài tháng sau mô hình mới ra, lại làm lại.
+== Thử ba thứ này trước | happy
+@ paper : bot 13 point ; steps "Đi từ rẻ tới đắt|Viết lời dặn rõ hơn|Cho xem 3 tới 5 ví dụ mẫu|Cho mở tài liệu: RAG|Cuối cùng mới tới fine-tuning" 63
+Hãy đi từ rẻ tới đắt. Viết lời dặn rõ hơn. Đưa ba tới năm ví dụ mẫu. Cho nó mở tài liệu. Ba bước này giải quyết được phần lớn việc, trong một buổi chiều.
+@ paper : bot 14 pointup ; card "Khi có người chào bán|Hỏi: dùng lời dặn đã thử chưa?|Hỏi: giá đổi thì cập nhật sao?|Hỏi: cho tôi thử 10 câu thật" 63 c=red
+Khi có người chào bán dịch vụ huấn luyện riêng, hỏi ba câu: đã thử bằng lời dặn chưa? Giá đổi thì cập nhật sao? Và cho tôi thử mười câu thật.
+@ yellow : bot 24 up happy ; "Dạy cách làm, không dạy tin tức" 62 y20 s0.68
+Nhớ một câu: học thêm là dạy cách làm, không phải dạy tin tức.
+Bài sau là bài dài: lấy một tiệm bánh thật, xem nên chọn cách nào. Theo dõi Miu nhé.

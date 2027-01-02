@@ -1,0 +1,30 @@
+title: n8n từ số 0 #20: Nút Summarize: cộng tổng theo từng món
+about: Cộng tổng tiền và đếm số đơn theo từng món, như Pivot Table.
+series: n8n từ số 0 | 20
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Summarize n8n, báo cáo tự động
+short: 2-4 | Món nào bán chạy? / 1 nút biết liền | Báo cáo theo món: thay Pivot Table bằng 1 nút
+== Món nào nuôi tiệm? | calm
+@ kitchen : woman 14 think c=pink ; 🎂 36 y54 s0.9 ; 🍞 54 y54 s0.9 ; "Món nào nuôi tiệm mình?" 60 y14 s0.85
+Bánh mì bán suốt ngày, bánh kem lâu lâu mới có một cái. Vậy món nào thật sự nuôi tiệm? Cảm giác hay đánh lừa mình lắm.
+== Gom từng món vào rổ | happy
+@ paper : bot 9 point happy s0.85 ; view "n20a" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
+Nút Summarize làm việc như người chia rổ. Đơn bánh kem bỏ vào rổ bánh kem, đơn bánh mì bỏ vào rổ bánh mì. Rồi cộng từng rổ.
+@ paper : bot 9 point happy s0.85 ; view "n20b" ring="33,23.5,35,22" zoom="27,10,48,48"
+Dặn nó hai việc. Một: cộng, chữ Sum, ô tổng.
+@ paper : bot 9 point happy s0.85 ; view "n20b" ring="33,53,35,22" zoom="27,38,48,48"
+Hai: đếm, chữ Count, đếm theo ô tên. Rồi kéo xuống dưới, ô Fields to Split By, gõ chữ món. Đó là tên của các cái rổ.
+@ paper : bot 9 up happy s0.85 ; view "n20b" ring="68.8,16,29,32" zoom="60,8,40,45"
+Kết quả: bánh kem một triệu không trăm năm mươi nghìn, chỉ với hai đơn. Bánh mì cũng hai đơn, ba trăm bảy mươi lăm nghìn.
+== Đọc con số cho khôn | mystery
+@ paper : bot 13 think ; card "Đừng vội kết luận|Đây mới là tiền thu, chưa phải tiền lời|Sáu đơn thì quá ít|Hôm đó có phải ngày lễ?" 63 c=orange
+Vậy bỏ bánh mì, chỉ làm bánh kem? Khoan đã. Đây mới là tiền thu, chưa trừ bột, trứng, công. Và sáu đơn thì quá ít để quyết chuyện lớn.
+Máy cộng đúng. Nhưng câu hỏi đúng hay sai, là ở mình.
+@ paper : bot 13 happy ; table "Chữ trong n8n,Nghĩa là|Sum,Cộng lại|Count,Đếm số dòng|Average,Trung bình|Max / Min,Lớn nhất / nhỏ nhất" 63
+Ngoài cộng và đếm, còn có Average là trung bình, Max là lớn nhất, Min là nhỏ nhất. Cùng một nút, đổi một chữ.
+@ paper : bot 13 point ; card "Để ý tên cột mới|sum_tong|count_ten|Nút sau phải gọi đúng tên này" 63 c=blue
+Để ý: tên cột đã đổi thành sum gạch dưới tổng. Nút phía sau phải gọi đúng tên mới này. Quên là hiện chữ undefined ngay.
+@ yellow : bot 24 up happy ; "Bài tập: cộng theo khu vực" 62 y20 s0.8
+Bài tập: đổi cái rổ từ món sang khu vực. Miền nào mua nhiều nhất?
+Bài sau là bài dài thứ hai: dựng cuốn sổ bán hàng tự chạy. Theo dõi n8n từ số không nhé.

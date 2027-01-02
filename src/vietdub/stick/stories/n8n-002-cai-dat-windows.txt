@@ -1,0 +1,34 @@
+title: n8n từ số 0 #02: Cài n8n trên máy tính Windows từng bước
+about: Cài Node.js, gõ một dòng lệnh, mở n8n trong trình duyệt và tạo tài khoản chủ.
+series: n8n từ số 0 | 2
+source: n8n Docs | https://docs.n8n.io/
+source: n8n Docs: Install with npm | https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, cài n8n, cài n8n trên Windows
+short: 5-7 | Cài n8n / chỉ 1 dòng lệnh | Cài n8n trên Windows cho người sợ dòng lệnh
+== Cái màn hình đen | tense
+@ office : woman 20 scared sit c=red ; 💻 44 y56 s1.2 ; "Màn hình đen này là gì?!" 60 y14 s0.9
+Nhiều người bỏ cuộc ngay ở bước này, vì thấy cái màn hình đen đen. Hôm nay mình chỉ gõ vào đó đúng một dòng.
+@ paper : bot 13 point ; steps "Ba bước hôm nay|Cài Node.js, bản 24|Gõ một dòng lệnh|Mở trình duyệt, tạo tài khoản" 63
+Có ba bước. Cài một thứ tên là Node. Gõ một dòng lệnh. Rồi mở trình duyệt ra, tạo tài khoản.
+== Bước 1: cài Node | calm
+@ paper : bot 13 point ; card "Node.js là cái bếp|n8n là món ăn nấu trên bếp đó|Tải ở trang nodejs.org|Chọn bản 24, tệp cho Windows|Bấm Next tới khi xong" 63 c=blue
+Node giống như cái bếp, còn n8n là món ăn. Có bếp thì mới nấu được. Vào trang nodejs chấm org, tải bản hai mươi bốn cho Windows, rồi cài như mọi phần mềm khác.
+Vì sao là bản hai mươi bốn? Vì n8n bây giờ đòi đúng đời bếp đó. Cũ quá hay mới quá đều có thể báo lỗi.
+== Bước 2: một dòng lệnh | happy
+@ paper : bot 13 point ; steps "Mở dòng lệnh|Bấm phím Windows|Gõ chữ: cmd|Bấm Enter" 63
+Bấm phím Windows, gõ ba chữ c, m, d, rồi bấm Enter. Cái cửa sổ đen hiện ra. Nó không làm hỏng máy đâu, nó chỉ đang đợi bạn nói.
+@ screen : bot 13 happy point ; ask "npx n8n" ; reply "Editor is now accessible via:|http://localhost:5678" +1
+Gõ đúng một dòng: n, p, x, khoảng trắng, n8n. Bấm Enter. Nếu nó hỏi có cài không, gõ chữ y rồi Enter.
+Lần đầu phải tải, có thể mất mấy phút. Khi hiện dòng chữ có localhost năm sáu bảy tám, là xong.
+== Bước 3: tạo tài khoản | happy
+@ paper : bot 9 point happy s0.85 ; view "n02a" ring="34,4,32,96"
+Mở trình duyệt, gõ địa chỉ localhost, hai chấm, năm sáu bảy tám. Điền email, tên, và mật khẩu. Mật khẩu phải có một chữ hoa và một con số.
+Tài khoản này nằm ngay trên máy của bạn. Ghi mật khẩu lại cho kỹ, vì bạn chính là người giữ chìa khóa.
+== Hai điều hay quên | tense
+@ paper : bot 14 pointup sad ; card "Nhớ giùm Miu|Đóng cửa sổ đen là n8n tắt|Tắt máy thì quy trình cũng nghỉ|Mở lại: gõ lại đúng dòng đó" 63 c=red
+Đóng cửa sổ đen là n8n tắt theo. Tắt máy thì quy trình cũng nghỉ. Muốn mở lại, gõ lại đúng dòng đó, mọi thứ bạn làm vẫn còn nguyên.
+Nếu báo lỗi, đừng cài đi cài lại. Chép nguyên dòng chữ lỗi, hỏi AI: lỗi này nghĩa là gì, chỉ tôi từng bước.
+@ yellow : bot 24 up happy ; "Bài tập: mở được n8n" 62 y20 s0.8
+Bài tập: mở được n8n, rồi tắt đi, rồi mở lại. Làm được hai lần là hết sợ.
+Bài sau: dạo một vòng màn hình, xem nút nào làm gì. Theo dõi n8n từ số không nhé.

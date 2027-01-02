@@ -1,0 +1,31 @@
+title: n8n từ số 0 #19: Nút Sort và Limit: lấy 3 món bán chạy nhất
+about: Xếp đơn từ lớn tới nhỏ rồi lấy ba đơn đầu.
+series: n8n từ số 0 | 19
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Sort n8n, nút Limit n8n
+short: 2-4 | 3 đơn lớn nhất / tìm trong 1 giây | Lấy top 3 đơn lớn nhất với 2 nút n8n
+== Gọi ai trước khi tiệm đông? | calm
+@ shop : woman 16 happy c=pink phone ; ⏰ 44 y56 s0.9 ; "Còn 10 phút, gọi được 3 người" 58 y14 s0.75
+Còn mười phút nữa là đông khách, bạn chỉ kịp gọi ba cuộc. Gọi ai? Tất nhiên là ba đơn lớn nhất.
+== Xếp hàng rồi mới lấy | happy
+@ paper : bot 9 point happy s0.85 ; view "n19a" ring="57.5,44.7,9,18" zoom="36,24,56,56"
+Hai nút đi liền nhau. Nút Sort xếp hàng theo ý mình. Nút Limit chỉ cho mấy người đầu hàng đi qua.
+@ paper : bot 9 point happy s0.85 ; view "n19b" ring="32,30,36,30" zoom="28,14,48,54"
+Mở nút Sort: xếp theo ô tổng. Thứ tự chọn Descending, nghĩa là từ lớn xuống nhỏ. Ngược lại là Ascending, từ nhỏ lên lớn.
+@ paper : bot 9 point happy s0.85 ; view "n19c" ring="32,16,36,28" zoom="28,6,48,48"
+Nút Limit: Max Items gõ số ba. Keep chọn First Items, là lấy từ đầu hàng.
+@ paper : bot 9 up happy s0.85 ; view "n19c" ring="68.8,16,29,34" zoom="60,8,40,50"
+Ra liền: Minh bảy trăm nghìn, Lan ba trăm năm mươi, Hùng ba trăm.
+== Đổi chỗ hai nút thì sao? | mystery
+@ paper : bot 13 think ; table "Thứ tự,Kết quả|Sort rồi Limit,3 đơn lớn nhất|Limit rồi Sort,3 đơn đầu danh sách" 63
+Đố bạn: đổi chỗ hai nút thì sao? Lấy ba đơn đầu trước, rồi mới xếp, thì ra ba đơn đầu sổ, xếp đẹp, mà sai hoàn toàn.
+Nó không báo lỗi. Trông còn rất gọn gàng. Trong tự động hóa, thứ tự của các nút cũng quan trọng như bản thân từng nút.
+== Số mà máy xếp như chữ | tense
+@ paper : bot 14 pointup sad ; card "Nếu thấy 75 đứng trên 700|Ô đó đang là chữ, không phải số|Đổi sang number ở nút Edit Fields|Xong mới đem đi xếp" 63 c=red
+Nếu bạn thấy bảy mươi lăm nghìn đứng trên bảy trăm nghìn, là vì máy đang xếp như xếp chữ trong từ điển. Đổi ô đó thành số trước, rồi mới xếp.
+@ paper : bot 13 happy ; card "Dùng lại được khắp nơi|3 món bán chậm nhất|5 khách lâu chưa ghé|10 bài viết được xem nhiều" 63 c=blue
+Bộ đôi này dùng được khắp nơi. Ba món bán chậm nhất. Năm khách lâu rồi chưa ghé. Chỉ cần đổi ô xếp và đổi chiều.
+@ yellow : bot 24 up happy ; "Bài tập: 2 đơn nhỏ nhất" 62 y20 s0.8
+Bài tập: lấy ra hai đơn nhỏ nhất. Bạn chỉ cần đổi đúng hai chỗ.
+Bài sau: cộng tiền theo từng món bánh. Theo dõi n8n từ số không nhé.

@@ -1,0 +1,49 @@
+title: n8n từ số 0 #11: Dựng trọn máy phân loại đơn hàng với 7 nút
+about: Gom mười bài đầu thành một quy trình thật: lọc, chia đường, viết việc, gom danh sách.
+series: n8n từ số 0 | 11
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, dự án n8n, tự động hóa bán hàng
+short: 4-5 | 6 đơn lộn xộn / thành việc rõ ràng | Dựng máy phân loại đơn hàng từ đầu tới cuối
+== Kết quả trước đã | happy
+@ paper : bot 9 up happy s0.85 ; view "n11b" ring="68.8,16,29,42" zoom="60,8,40,55"
+Đây là thứ mình sẽ có cuối bài. Một danh sách việc, ghi rõ: gọi Lan xác nhận bánh kem, chủ tiệm làm. Gói ba mươi bánh su cho Hạnh, nhân viên làm.
+Sáng mở cửa, ai cũng biết mình phải làm gì. Không ai phải hỏi ai.
+@ paper : bot 9 happy s0.85 ; view "n11a"
+Còn đây là cỗ máy làm ra nó. Bảy nút, mà bạn đã biết gần hết rồi. Mình dựng từng khúc, khúc nào chạy rồi mới làm tiếp.
+== Vẽ ra giấy trước | calm
+@ paper : bot 13 point ; steps "Nói bằng tiếng người|Lấy hết đơn hôm nay|Bỏ đơn đã giao|Đơn lớn: chủ tiệm gọi|Đơn nhỏ: nhân viên gói|Gom lại một danh sách" 63
+Đừng mở n8n vội. Lấy giấy ra, nói bằng tiếng người. Lấy hết đơn. Bỏ đơn đã giao. Đơn lớn thì chủ tiệm gọi, đơn nhỏ thì nhân viên gói. Gom lại một danh sách.
+Năm câu đó chính là năm khúc của quy trình. Câu nào nói không ra, là chỗ đó mình chưa nghĩ kỹ.
+== Khúc 1: lấy đơn và lọc | happy
+@ paper : bot 9 point happy s0.85 ; view "n10a" zoom="18,20,66,66"
+Khúc một, y như bài mười: cái chuông, đơn hàng mẫu, rồi cái rây chỉ giữ đơn chưa giao. Bấm chạy. Sáu vào, bốn ra. Đúng thì mới đi tiếp.
+Đây là thói quen quan trọng nhất hôm nay: dựng một khúc, chạy một lần. Đừng dựng cả bảy nút rồi mới bấm.
+== Khúc 2: chia đường | happy
+@ paper : bot 9 point happy s0.85 ; view "n11a" ring="53,44,9,14" zoom="36,24,46,46"
+Khúc hai: nối thêm nút If, hỏi đơn có từ ba trăm nghìn không. Bốn đơn còn lại chia đôi: hai lên, hai xuống.
+Lúc nãy ở bài tám là ba với ba, sao giờ còn hai với hai? Vì hai đơn đã giao bị rây bỏ từ trước. Con số đổi là phải giải thích được vì sao.
+== Khúc 3: viết việc cho từng người | happy
+@ paper : bot 13 point ; table "Nhánh,Câu viết ra|Trên,Gọi Lan xác nhận Bánh kem|Dưới,Gói 30 Bánh su cho Hạnh" 63
+Khúc ba: mỗi nhánh một nút Edit Fields. Nhánh trên viết: gọi, tên khách, xác nhận, món bánh. Nhánh dưới viết: gói mấy cái, món gì, cho ai.
+Cả hai đều có chung hai ô, tên y hệt nhau: việc, và ai làm. Nhớ cho kỹ: tên phải giống nhau từng chữ.
+@ paper : bot 9 think s0.85 ; view "n11b" ring="68.8,20,29,6" zoom="60,8,40,45"
+Vì sao? Vì lát nữa gom lại, tên giống nhau thì nằm chung một cột. Tên khác nhau thì thành bốn cột, chỗ có chỗ trống, nhìn rất rối.
+== Khúc 4: gom lại | happy
+@ paper : bot 9 point happy s0.85 ; view "n11a" ring="85.9,46.7,6.3,11" zoom="55,24,45,45"
+Khúc bốn là nút mới: Merge, nghĩa là nhập hai dòng người thành một. Nhánh trên cắm vào lỗ số một, nhánh dưới cắm vào lỗ số hai.
+Chế độ để mặc định là Append, nghĩa là xếp nối đuôi nhau. Hai cộng hai, ra bốn việc.
+== Làm hỏng để hiểu | mystery
+@ paper : bot 13 think ; card "Mình thử phá nhé|Không có đơn lớn nào thì sao?|Tất cả đã giao thì sao?|Tên khách bị bỏ trống?" 63 c=orange
+Giờ tới phần vui: phá nó. Hôm nào không có đơn lớn, nhánh trên trống trơn, danh sách vẫn ra, chỉ có việc cho nhân viên. Tốt.
+Hôm nào tất cả đã giao hết, danh sách trống. Cũng đúng. Nhưng chủ tiệm có thể tưởng máy hỏng, nên sau này mình sẽ cho nó nói: hôm nay không có việc.
+Còn tên khách bỏ trống, thì câu viết ra sẽ cụt ngủn: gọi, xác nhận bánh kem. Gọi ai? Lỗi này phải chặn từ cái phiếu đặt hàng, và mình sẽ làm ở bài mười bốn.
+== Được gì, chưa được gì | calm
+@ paper : bot 13 happy ; table "Đã có,Còn thiếu|Lọc và chia việc,Tự chạy mỗi sáng|Câu việc rõ ràng,Lấy đơn thật|Danh sách gọn,Gửi cho từng người" 63
+Nhìn lại cho công bằng. Máy đã biết lọc, biết chia, biết viết. Nhưng bạn vẫn phải tự bấm, và đơn hàng vẫn là đơn giả.
+Mười bài tới sẽ lấp đúng ba chỗ thiếu đó.
+@ paper : bot 14 point ; steps "Trước khi nghỉ|Đặt tên từng nút bằng tiếng Việt|Xuất ra tệp để dành: Export JSON|Chụp hình lại khoe bạn bè" 63
+Trước khi nghỉ, làm ba việc. Đặt tên từng nút bằng tiếng Việt. Bấm ba chấm ở góc trên, chọn Export JSON để cất một bản. Và chụp hình lại, vì bạn vừa dựng xong cỗ máy thật đầu tiên.
+@ yellow hearts : bot 24 up happy ; "Bài tập: đổi thành việc của bạn" 62 y20 s0.71
+Bài tập: thay đơn bánh bằng việc của bạn. Học sinh chưa nộp bài, hàng sắp hết, khách chưa trả lời. Khung vẫn y như vậy.
+Bài sau: cho máy tự chạy lúc bảy giờ sáng. Theo dõi n8n từ số không nhé.

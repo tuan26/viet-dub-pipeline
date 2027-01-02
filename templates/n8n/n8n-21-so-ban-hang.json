@@ -1,0 +1,287 @@
+{
+  "name": "Bài 21: Sổ bán hàng tự động",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Đặt bánh ở Tiệm bánh Miu",
+        "formDescription": "Điền xong, tiệm sẽ gọi lại cho bạn.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn muốn đặt bánh gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Bánh kem"
+                  },
+                  {
+                    "option": "Bánh su"
+                  },
+                  {
+                    "option": "Bánh bông lan"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ngày lấy bánh",
+              "fieldType": "date"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi phiếu"
+        }
+      },
+      "id": "07e3221f-20d3-54a0-b4e4-7374287b16d5",
+      "name": "Phiếu đặt bánh",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-dat-banh"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "khach_dat_banh"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ten": "={{ $json['Tên của bạn'] }}",
+            "dien_thoai": "={{ $json['Số điện thoại'] }}",
+            "mon": "={{ $json['Bạn muốn đặt bánh gì?'] }}",
+            "ngay_lay": "={{ $json['Ngày lấy bánh'] }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ten",
+              "displayName": "ten",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "dien_thoai",
+              "displayName": "dien_thoai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "mon",
+              "displayName": "mon",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "ngay_lay",
+              "displayName": "ngay_lay",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "3ee95f63-401a-5a45-beea-9b3e177d4901",
+      "name": "Ghi vào sổ",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 20
+            }
+          ]
+        }
+      },
+      "id": "d84a356b-cbec-55b2-8a9a-73ca4f141d18",
+      "name": "8 giờ tối mỗi ngày",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "khach_dat_banh"
+        },
+        "returnAll": true
+      },
+      "id": "35937385-27e5-592f-b930-12522b2fb2d7",
+      "name": "Đọc sổ khách",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        240,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "aggregation": "count",
+              "field": "ten"
+            }
+          ]
+        },
+        "fieldsToSplitBy": "mon",
+        "options": {}
+      },
+      "id": "c597dfca-ce28-50b6-a99d-861157b44d39",
+      "name": "Đếm theo món",
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1,
+      "position": [
+        480,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "aggregate": "aggregateAllItemData",
+        "options": {}
+      },
+      "id": "002b2b84-33de-51cd-bd7f-5cc1e8191fe1",
+      "name": "Gom thành một tin",
+      "type": "n8n-nodes-base.aggregate",
+      "typeVersion": 1,
+      "position": [
+        720,
+        220
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "bao_cao",
+              "value": "=Hôm nay sổ có: {{ $json.data.map(x => x.mon + ' ' + x.count_ten + ' phiếu').join(', ') }}.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "71993319-856a-5c2d-9a4a-52411f77ae38",
+      "name": "Viết báo cáo",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        960,
+        220
+      ]
+    }
+  ],
+  "connections": {
+    "Phiếu đặt bánh": {
+      "main": [
+        [
+          {
+            "node": "Ghi vào sổ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "8 giờ tối mỗi ngày": {
+      "main": [
+        [
+          {
+            "node": "Đọc sổ khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đọc sổ khách": {
+      "main": [
+        [
+          {
+            "node": "Đếm theo món",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đếm theo món": {
+      "main": [
+        [
+          {
+            "node": "Gom thành một tin",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gom thành một tin": {
+      "main": [
+        [
+          {
+            "node": "Viết báo cáo",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

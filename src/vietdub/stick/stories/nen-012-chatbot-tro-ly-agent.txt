@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #12: Chatbot, trợ lý, agent: ba thứ khác nhau chỗ nào?
+about: Phân biệt chatbot, trợ lý và agent bằng chuyện đi đặt tiệc.
+series: Khái niệm AI trong 3 phút | 12
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: OpenAI: Help Center | https://help.openai.com/
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, agent là gì, AI agent
+short: 2-4 | Chatbot hay agent? / Khác ở đôi tay | Chatbot, trợ lý, agent khác nhau thế nào?
+== Nhờ đặt tiệc sinh nhật | happy
+@ room clear : woman 16 happy c=pink phone ; 🎂 44 y56 s1.0 ; "Thứ Bảy, 10 người, 2 triệu" 58 y14 s0.85
+Bạn cần đặt tiệc sinh nhật: thứ Bảy, mười người, hai triệu. Bạn nhờ ba người. Cả ba đều thông minh như nhau, mà kết quả khác hẳn.
+== Ba người, ba kiểu giúp | happy
+@ paper : bot 13 point ; card "Người 1: chatbot|'Nên chọn quán có chỗ đậu xe'|Nói rất hay|Bạn vẫn phải tự làm hết" 63
+Người thứ nhất là chatbot. Bạn hỏi, nó khuyên: nên chọn quán có chỗ đậu xe. Rất hay, rồi bạn tự đi làm hết.
+@ paper : bot 13 point ; card "Người 2: trợ lý|Biết bạn hay ăn chay ngày rằm|Mở lịch, soạn sẵn tin nhắn|Bạn bấm gửi" 63 c=blue
+Người thứ hai là trợ lý. Nó biết bạn hay ăn chay, mở được lịch, soạn sẵn tin nhắn. Bạn đọc lại rồi bấm gửi.
+@ paper : bot 13 point ; card "Người 3: agent|Tìm 5 quán, loại 3|Hết bàn thì tự đổi quán khác|Xong mới về báo" 63 c=orange
+Người thứ ba là agent. Nó tìm năm quán, loại ba, quán ưng ý hết bàn thì tự tìm quán khác, xong mới về báo. Bạn giao mục tiêu, nó tự tìm đường.
+== Càng tự do, càng phải canh | mystery
+@ paper : bot 13 think ; table "Loại,Nó tự quyết,Bạn phải canh|Chatbot,Chữ nghĩa,Đọc lại|Trợ lý,Một vài bước,Bấm duyệt|Agent,Cả con đường,Đặt giới hạn trước" 63
+Để ý: càng về sau, nó càng tự quyết nhiều hơn. Vậy nên cũng càng phải canh kỹ hơn. Agent mà hiểu sai ý, nó sai liền mười bước chứ không phải một.
+@ paper : bot 14 pointup ; steps "Giao việc cho agent|Nói rõ: xong là thế nào|Giới hạn: tiền, thời gian|Việc gì phải hỏi trước" 63 c=red
+Giao việc cho agent, nói ba điều. Thế nào là xong. Giới hạn bao nhiêu tiền, bao lâu. Và việc gì phải hỏi bạn trước, ví dụ trả tiền, hay gửi thư cho khách.
+@ office : man 18 happy sit c=blue ; "Cái tên không quan trọng" 58 y14 s0.9 ; 🏷️ 46 y56 s1.0
+Ngoài đời, người ta dùng ba chữ này khá lộn xộn. Nhiều thứ gọi là agent mà chỉ là chatbot mặc áo mới. Đừng nhìn tên, hãy hỏi: nó tự làm được tới đâu?
+@ yellow : bot 24 up happy ; "Nói - Giúp - Tự làm" 62 y20 s0.9
+Ba chữ cho dễ nhớ: nói, giúp, tự làm.
+Bài sau: làm sao một bộ não biết nói mà mọc ra được đôi tay. Theo dõi Miu nhé.

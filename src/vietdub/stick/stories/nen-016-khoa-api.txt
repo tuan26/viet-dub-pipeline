@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #16: Khóa API: chìa khóa nhà của bạn
+about: Khóa API là chìa khóa nhà: cất ở đâu, giới hạn tiền thế nào, lộ rồi thì làm gì.
+series: Khái niệm AI trong 3 phút | 16
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, khóa API, bảo mật API key
+short: 3-5 | Lộ dòng chữ này / là mất tiền | Khóa API: 3 điều phải làm trước khi dùng
+== Chụp màn hình khoe bạn | tense
+@ room night : student 18 happy phone ; 💻 44 y56 s1.1 ; "Khoe cái đã!" 58 y14 s1.0
+Một bạn nối được AI vào trang web, mừng quá, chụp màn hình khoe lên nhóm. Trong hình có một dòng chữ dài bắt đầu bằng s k.
+Sáng hôm sau, tài khoản báo hết tiền. Dòng chữ đó chính là chìa khóa nhà.
+== Ai cầm chìa là chủ | happy
+@ paper : bot 13 point ; card "Khóa API là gì?|Một dòng chữ dài|Ai có nó, máy tưởng là bạn|Người ta dùng, bạn trả tiền" 63 c=red
+Khóa A P I là một dòng chữ dài, để người bồi bàn nhận ra bạn. Nhưng nó không nhìn mặt. Ai đọc đúng dòng chữ đó, nó cũng tưởng là bạn.
+Người ta dùng, bạn trả tiền. Trên mạng có những con bọ chuyên đi dò các dòng chữ như vậy, suốt ngày đêm.
+@ paper : bot 13 think ; table "Đừng để ở,Hãy để ở|Hình chụp / khung chat,Trình giữ mật khẩu|Tệp gửi cho người khác,Mục Credentials của n8n|Kho mã công khai,Tệp .env không chia sẻ" 63
+Đừng để nó trong hình chụp, trong khung chat, trong tệp gửi cho người khác. Hãy để ở chỗ sinh ra để giữ khóa: trình giữ mật khẩu, hoặc mục Credentials của n8n.
+== Ba việc làm trước khi dùng | calm
+@ paper : bot 13 point ; steps "Trước khi dùng|Đặt trần tiền mỗi tháng|Mỗi nơi dùng một khóa riêng|Ghi tên: khóa này cho việc gì" 63
+Trước khi dùng, làm ba việc. Đặt mức tiền tối đa mỗi tháng. Mỗi nơi dùng một khóa riêng. Và ghi tên cho từng khóa.
+Khóa riêng để làm gì? Để khi lộ một cái, bạn thay đúng cái đó, mấy chỗ khác vẫn chạy.
+== Lỡ lộ rồi thì sao? | tense
+@ office : woman 18 scared sit c=red ; 🔑 46 y54 s1.2 shake ; "Lỡ gửi rồi!" 58 y14 s1.0
+Lỡ gửi cho người ta rồi? Xóa tin nhắn không đủ đâu. Coi như chìa khóa đã rơi ngoài chợ.
+@ paper : bot 14 pointup ; steps "Làm ngay trong 5 phút|Vào trang của hãng, xóa khóa cũ|Tạo khóa mới, thay vào|Xem lại tiền đã dùng" 63 c=red
+Vào trang của hãng, xóa khóa cũ. Tạo khóa mới, thay vào. Rồi xem lại tiền đã dùng mấy ngày qua.
+Và nhớ: không ai cần bạn gửi khóa để hỗ trợ cả. Kể cả Miu.
+@ yellow : bot 24 up happy ; "Chìa khóa không đem khoe" 62 y20 s0.8
+Bài sau: cho AI mở sách khi đi thi. Theo dõi Miu nhé.

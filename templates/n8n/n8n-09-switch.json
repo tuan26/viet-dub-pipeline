@@ -1,0 +1,244 @@
+{
+  "name": "Bài 9: Chia đơn theo ba miền",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"mon\": \"Bánh kem\", \"so_luong\": 1, \"tong\": 350000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hùng\", \"mon\": \"Bánh mì\", \"so_luong\": 20, \"tong\": 300000, \"khu_vuc\": \"Bắc\", \"da_giao\": true} },\n  { json: {\"ten\": \"Cô Tư\", \"mon\": \"Bánh bông lan\", \"so_luong\": 4, \"tong\": 240000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Minh\", \"mon\": \"Bánh kem\", \"so_luong\": 2, \"tong\": 700000, \"khu_vuc\": \"Trung\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hạnh\", \"mon\": \"Bánh su\", \"so_luong\": 30, \"tong\": 240000, \"khu_vuc\": \"Bắc\", \"da_giao\": false} },\n  { json: {\"ten\": \"Chú Ba\", \"mon\": \"Bánh mì\", \"so_luong\": 5, \"tong\": 75000, \"khu_vuc\": \"Nam\", \"da_giao\": true} }\n];"
+      },
+      "id": "5db1f221-7326-5752-bd20-d4f29d52e967",
+      "name": "Đơn hàng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.khu_vuc }}",
+                    "rightValue": "Bắc",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Miền Bắc"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.khu_vuc }}",
+                    "rightValue": "Trung",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Miền Trung"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.khu_vuc }}",
+                    "rightValue": "Nam",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Miền Nam"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "6c58a3e7-ef6f-5dcf-a2d5-314cc087d5bc",
+      "name": "Khách ở miền nào?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        440,
+        -16
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_tu",
+              "value": "Kho Hà Nội",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "ff53228a-55c5-50f6-8b48-fdc0c41883c0",
+      "name": "Kho Hà Nội",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        720,
+        -180
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_tu",
+              "value": "Kho Đà Nẵng",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "f8cfc9c3-c201-5893-9453-881538530d6d",
+      "name": "Kho Đà Nẵng",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        720,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_tu",
+              "value": "Kho Sài Gòn",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "c332a454-2cea-50ae-8b92-a658c6de8aa6",
+      "name": "Kho Sài Gòn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        720,
+        180
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn hàng mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn hàng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Khách ở miền nào?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Khách ở miền nào?": {
+      "main": [
+        [
+          {
+            "node": "Kho Hà Nội",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Kho Đà Nẵng",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Kho Sài Gòn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

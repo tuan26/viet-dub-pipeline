@@ -1,0 +1,64 @@
+{
+  "name": "Bài 14: Phiếu đặt bánh",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Đặt bánh ở Tiệm bánh Miu",
+        "formDescription": "Điền xong, tiệm sẽ gọi lại cho bạn.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn muốn đặt bánh gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Bánh kem"
+                  },
+                  {
+                    "option": "Bánh su"
+                  },
+                  {
+                    "option": "Bánh bông lan"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ngày lấy bánh",
+              "fieldType": "date"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi phiếu"
+        }
+      },
+      "id": "07e3221f-20d3-54a0-b4e4-7374287b16d5",
+      "name": "Phiếu đặt bánh",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-dat-banh"
+    }
+  ],
+  "connections": {},
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

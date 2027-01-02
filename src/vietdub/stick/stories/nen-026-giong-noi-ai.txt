@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #26: AI tạo giọng nói hoạt động ra sao?
+about: AI tạo giọng nói ra sao, giọng giả giống tới đâu, và mật khẩu gia đình.
+series: Khái niệm AI trong 3 phút | 26
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, giọng nói AI, giả giọng AI
+short: 2-3 | Giọng con mình / mà không phải con? | Giọng AI giống tới đâu? Hẹn nhau 1 mật khẩu
+== Con đây mẹ ơi | tense
+@ bedroom night : granny 20 scared phone say="Con hả? Giọng con mà..." ; 📱 52 y54 s1.0 shake
+Nửa đêm, điện thoại reo. Giọng y như con mình: mẹ ơi con gặp chuyện, chuyển tiền gấp. Mà con thì đang ngủ ở phòng bên.
+== Máy tập nói | happy
+@ paper : bot 13 point ; steps "Chữ thành tiếng|Đọc câu, đoán chỗ nghỉ, chỗ nhấn|Vẽ ra bức tranh của âm thanh|Đổi bức tranh thành tiếng" 63
+Trước đây máy ghép từng tiếng đã thu sẵn, nên nghe cà giật. Bây giờ nó đọc cả câu, đoán chỗ nào nghỉ, chỗ nào nhấn. Rồi vẽ ra một bức tranh của âm thanh, và đổi bức tranh đó thành tiếng.
+@ paper : bot 13 think ; table "Cho nó nghe,Nó bắt được|Vài giây tới vài phút,Màu giọng|Câu dài / đủ cảm xúc,Cách nhấn nhá|Ồn ào / rè,Giọng cũng rè theo" 63
+Muốn bắt chước một người, nó chỉ cần nghe một đoạn ngắn. Có công cụ chỉ cần vài giây. Vài giây thì nhà ai cũng có, trong một đoạn phim đăng lên mạng.
+== Dùng vào việc tử tế | calm
+@ paper : bot 13 happy ; card "Giọng AI giúp được|Đọc sách cho người mắt kém|Lồng tiếng phim dạy học|Giữ giọng cho người sắp mất tiếng nói" 63 c=blue
+Nó giúp được nhiều: đọc sách cho người mắt kém, lồng tiếng bài học, giữ lại giọng cho người bệnh sắp không nói được nữa. Giọng bạn đang nghe đây cũng là giọng máy.
+@ paper : bot 13 point ; card "Nhái giọng ai đó?|Giọng của mình: được|Giọng người khác: phải xin phép|Nói rõ cho người nghe biết" 63
+Nhái giọng mình thì được. Giọng người khác thì phải xin phép, và nói rõ cho người nghe biết.
+== Mật khẩu gia đình | happy
+@ room clear : granny 14 happy ; woman 32 happy c=pink ; kid 50 happy ; "Mật khẩu nhà mình là..." 62 y14 s0.9
+Cách phòng rẻ nhất: tối nay cả nhà hẹn nhau một câu bí mật. Ai gọi xin tiền gấp mà không nói được câu đó, thì cúp máy.
+@ paper : bot 14 pointup ; steps "Nghe giọng quen đòi tiền gấp|Cúp máy|Tự gọi lại số đã lưu|Hỏi câu bí mật" 63 c=red
+Nghe giọng quen mà đòi tiền gấp, làm ba bước: cúp máy, tự gọi lại số đã lưu, hỏi câu bí mật. Người nhà thật sẽ không giận bạn đâu.
+@ yellow : bot 24 up happy ; "Tai cũng có thể bị lừa" 62 y20 s0.9
+Nhớ một câu: bây giờ, tai cũng có thể bị lừa.
+Bài sau: chiều ngược lại, máy nghe bạn nói và chép thành chữ. Theo dõi Miu nhé.

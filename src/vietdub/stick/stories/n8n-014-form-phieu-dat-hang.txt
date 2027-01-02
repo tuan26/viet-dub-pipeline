@@ -1,0 +1,35 @@
+title: n8n từ số 0 #14: Form: tự làm phiếu đăng ký không cần Google Form
+about: Tự làm phiếu đặt bánh chạy thật trong trình duyệt, không cần dịch vụ khác.
+series: n8n từ số 0 | 14
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n Form, tạo phiếu đặt hàng
+short: 2-4 | Tự làm phiếu đặt hàng / không cần web | Tự làm phiếu đặt hàng chạy thật trong 5 phút
+== Ghi đơn vào mảnh giấy | calm
+@ shop : woman 16 scared c=pink phone ; 📝 44 y58 s1.0 ; "Anh tên gì? Số mấy? Bánh gì?" 58 y14 s0.8
+Khách gọi, bạn kẹp điện thoại vào vai, tay ghi vào mảnh giấy. Tối về tìm: số này của ai, bảy hay một, bánh kem hay bánh su?
+== Một cái phiếu của riêng mình | happy
+@ paper : bot 9 happy s0.85 ; view "n14d" ring="29,10,42,90" zoom="20,0,60,100"
+Hôm nay khách tự điền. Đây là phiếu đặt bánh của tiệm, chạy thật trong trình duyệt. Có tên, số điện thoại, chọn bánh, ngày lấy.
+@ paper : bot 9 point happy s0.85 ; view "n14a" ring="47.6,44.7,8.6,15" zoom="26.9,27.2,50,50"
+Và phía sau nó chỉ có đúng một nút, tên là Form Trigger. Ai gửi phiếu, cái chuông này reo.
+@ paper : bot 9 point happy s0.85 ; view "n14b" ring="32,50,36,48" zoom="26,20,50,78"
+Mở nút ra. Ô trên đặt tên phiếu, ô dưới viết một câu dặn khách. Kéo xuống phần Form Elements, mỗi lần bấm thêm là có một câu hỏi mới.
+== Câu hỏi nào, kiểu nào? | calm
+@ paper : bot 13 point ; table "Hỏi gì,Chọn kiểu|Tên / số điện thoại,Text|Loại bánh,Dropdown: chọn sẵn|Ngày lấy,Date: bấm trên lịch" 63
+Chỗ nào chọn được thì đừng bắt khách gõ. Loại bánh cho chọn sẵn, thì không ai gõ sai chữ bánh su thành bánh xu nữa.
+Nhớ bài mười một không? Tên bỏ trống là hỏng cả danh sách. Nên câu nào bắt buộc, bật Required lên. Khách quên thì phiếu không cho gửi.
+== Gửi thử | happy
+@ paper : bot 9 happy s0.85 ; view "n14e" zoom="20,0,60,60"
+Bấm Execute, phiếu tự mở ra. Điền thử một khách tên Lan rồi bấm gửi. Nó báo đã nhận.
+@ paper : bot 9 point happy s0.85 ; view "n14g" ring="68.8,16,29,18" zoom="60,8,40,40"
+Quay lại n8n, phiếu của Lan đã nằm ở đây, thành một dòng gọn gàng.
+== Hai địa chỉ khác nhau | tense
+@ paper : bot 9 pointup s0.85 ; view "n14b" ring="32,20,36,16" zoom="26,8,48,48"
+Có hai địa chỉ. Test là để mình tập, chỉ sống trong lúc bấm Execute. Production là địa chỉ thật cho khách, chỉ mở cửa sau khi bấm Publish.
+Và vì n8n đang nằm trên máy bạn, khách ở ngoài chưa vào được đâu. Muốn đưa cho khách thật, phải đặt nó lên máy chủ. Hôm nay cứ dùng trong tiệm đã.
+@ paper : bot 14 pointup sad ; card "Hỏi ít thôi|Chỉ hỏi điều cần để giao bánh|Không hỏi ngày sinh, căn cước|Nói rõ: hỏi số để gọi lại" 63 c=red
+Và hỏi ít thôi. Chỉ hỏi điều cần để giao bánh. Mỗi câu hỏi thừa là thêm một người khách bỏ ngang.
+@ yellow : bot 24 up happy ; "Bài tập: phiếu 4 câu hỏi" 62 y20 s0.8
+Bài tập: làm một phiếu bốn câu cho việc của bạn, và nhờ một người trong nhà điền thử. Nhìn họ vấp ở câu nào.
+Bài sau: phiếu gửi rồi, cất vào đâu? Theo dõi n8n từ số không nhé.

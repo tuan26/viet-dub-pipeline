@@ -1,0 +1,29 @@
+title: n8n từ số 0 #06: Nút Edit Fields: sửa và thêm thông tin
+about: Dùng nút Edit Fields để thêm cột mới mà không làm mất cột cũ.
+series: n8n từ số 0 | 6
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, Edit Fields, nút Set n8n
+short: 3-5 | Thêm cột mới / mà mất hết cột cũ? | Lỗi Edit Fields ai mới học cũng gặp
+== Thêm một cột, mất sáu cột | tense
+@ room : man 20 shock c=blue ; 💻 42 y56 s1.1 ; "Tên khách đâu hết rồi?!" 60 y14 s0.9
+Bạn chỉ muốn thêm một cột tên cửa hàng. Bấm chạy, và ôi thôi: tên khách, món bánh, tiền, biến mất sạch.
+Ai học n8n cũng vấp cái này một lần. Hôm nay mình vấp luôn cho xong.
+== Nút viết thông tin | happy
+@ paper : bot 9 point happy s0.85 ; view "n06a" ring="67.5,44.7,9,18" zoom="47,28.7,50,50"
+Nút Edit Fields giống như người dán nhãn: mỗi khay đi qua, nó dán thêm một tờ giấy nhỏ.
+@ paper : bot 9 point happy s0.85 ; view "n06b" ring="32.8,29.4,34.6,53.3" zoom="14.1225,20.0725,71.955,71.955"
+Ở đây Miu dán hai tờ. Một tờ ghi cửa hàng là Tiệm bánh Miu. Một tờ ghi trạng thái: mới nhận.
+@ paper : bot 9 pointup happy s0.85 ; view "n06b" ring="32,84,20,12" zoom="30,60,40,40"
+Và đây là cái công tắc cứu mạng: Include Other Input Fields. Bật nó lên, nghĩa là giữ lại mọi thứ đã có trên khay. Tắt nó, chỉ còn lại hai tờ giấy mới.
+== Khi nào thì tắt? | calm
+@ paper : bot 13 think ; table "Công tắc,Kết quả trên khay|Bật,Cột cũ và cột mới|Tắt,Chỉ có cột mới" 63
+Vậy sao họ không bật sẵn luôn? Vì cũng có lúc mình muốn bỏ bớt. Ví dụ gửi danh sách cho người giao hàng, họ chỉ cần tên và địa chỉ, không cần biết khách trả bao nhiêu.
+Bỏ bớt thông tin không cần cũng là cách giữ riêng tư cho khách.
+@ paper : bot 9 happy s0.85 ; view "n06b" ring="68.8,16,29,40" zoom="62,8,38,60"
+Chạy lại và nhìn bên phải: mỗi đơn giờ có thêm hai dòng mới ở cuối. Cột cũ còn nguyên.
+@ paper : bot 13 point ; card "Đặt tên trường|Viết liền, không dấu: trang_thai|Giống nhau ở mọi nút|Đừng đổi tên giữa chừng" 63 c=blue
+Một mẹo nhỏ: đặt tên trường viết liền, không dấu, dùng gạch dưới. Và giữ y một tên từ đầu tới cuối. Chữ t hoa và chữ t thường, máy coi là hai tên khác nhau.
+@ yellow : bot 24 up happy ; "Bài tập: tắt rồi bật công tắc" 62 y20 s0.76
+Bài tập: tắt công tắc, chạy, nhìn kết quả. Rồi bật lên, chạy lại. Tự thấy một lần là nhớ luôn.
+Bài sau: viết lời nhắn có tên từng khách. Theo dõi n8n từ số không nhé.

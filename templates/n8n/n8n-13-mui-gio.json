@@ -1,0 +1,64 @@
+{
+  "name": "Bài 13: Xem giờ của máy",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "gio_cua_may",
+              "value": "={{ $now.toFormat('HH:mm dd/MM/yyyy') }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "mui_gio",
+              "value": "={{ $now.zoneName }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "1e73f9bf-8c77-596f-aa39-e011fbd9b76b",
+      "name": "Bây giờ là mấy giờ?",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Bây giờ là mấy giờ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "America/New_York"
+  },
+  "pinData": {}
+}

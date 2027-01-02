@@ -1,0 +1,32 @@
+title: n8n từ số 0 #16: Data Table: cuốn sổ nằm ngay trong n8n
+about: Tạo cuốn sổ trong n8n, thêm cột, rồi cho quy trình mở sổ ra đọc.
+series: n8n từ số 0 | 16
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n Data Table, bảng dữ liệu n8n
+short: 2-4 | Cuốn sổ nằm / ngay trong n8n | Tạo sổ khách hàng trong n8n, khỏi cần Excel
+== Sổ ở đâu? | calm
+@ room : man 20 think c=blue ; 📒 42 y56 s1.1 ; "Sổ khách nằm ở đâu ta?" 58 y14 s0.9
+Một phần nằm trong tin nhắn, một phần trong Excel, một phần trong đầu bà chủ. Hôm nào bà chủ nghỉ là tiệm không biết ai là ai.
+== Tạo sổ trong một phút | happy
+@ paper : bot 9 point happy s0.85 ; view "n03d" ring="58,40,10,7" zoom="20,10,60,60"
+Ở trang chính, bấm thẻ Data tables, rồi bấm nút Create data table.
+@ paper : bot 9 point happy s0.85 ; view "n16a" ring="26.5,37,47,12" zoom="20,20,60,60"
+Đặt tên sổ. Viết liền, không dấu: khách đặt bánh. Chọn From scratch, nghĩa là sổ trắng. Nếu đã có sẵn tệp CSV thì chọn dòng dưới.
+@ paper : bot 9 point happy s0.85 ; view "n16b" ring="72,8,27,39" zoom="52,0,48,50"
+Rồi thêm từng cột, bấm Add Column. Gõ tên cột, chọn kiểu: string là chữ, number là số. Số điện thoại thì chọn chữ nhé, không thì mất số không ở đầu.
+@ paper : bot 9 happy s0.85 ; view "n16c" ring="14,10,86,6" zoom="13,0,87,87"
+Bốn cột: tên, điện thoại, món, ngày lấy. Ba cột mã số, ngày tạo, ngày sửa thì n8n tự lo, bạn không cần đụng vào.
+== Cho máy đọc sổ | happy
+@ paper : bot 9 point happy s0.85 ; view "n16d" ring="57.6,44.7,8.6,15" zoom="36.9,27.2,50,50"
+Giờ dựng quy trình đọc sổ. Cái chuông, rồi nút Data table. Bấm chạy, ba dòng trong sổ chạy ra.
+@ paper : bot 9 point happy s0.85 ; view "n16e" ring="32,29.8,36,9.5" zoom="27,16,46,46"
+Việc cần làm chọn chữ Get, nghĩa là lấy ra. Bật Return All thì lấy hết. Không bật, nó chỉ lấy một phần, và bạn sẽ thắc mắc sao thiếu khách.
+== Sổ này hợp với gì? | calm
+@ paper : bot 13 think ; table "Hợp,Không hợp|Danh sách khách / phiếu,Hàng triệu dòng|Nhớ việc đã làm,Kế toán / hóa đơn|Dùng trong nhà,Nhiều người cùng sửa" 63
+Sổ này hợp với danh sách nhỏ, và để máy nhớ việc đã làm. Nếu nhiều người cùng mở cùng sửa, thì Google Sheets tiện hơn. Mình sẽ nối nó ở bài ba mươi hai.
+@ paper : bot 14 pointup sad ; card "Giữ sổ cho khách|Chỉ giữ điều cần dùng|Sao lưu mỗi tuần|Xong việc lâu rồi thì xóa" 63 c=red
+Và đây là thông tin của người ta. Chỉ giữ điều cần dùng, sao lưu đều, và đơn cũ quá thì xóa đi.
+@ yellow : bot 24 up happy ; "Bài tập: 1 cuốn sổ 3 cột" 62 y20 s0.8
+Bài tập: tạo một cuốn sổ ba cột cho việc của bạn, tự thêm hai dòng, rồi cho quy trình đọc ra.
+Bài sau: một khách gửi phiếu hai lần, sổ có bị trùng không? Theo dõi n8n từ số không nhé.

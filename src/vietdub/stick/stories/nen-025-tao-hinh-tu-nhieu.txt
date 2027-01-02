@@ -1,0 +1,25 @@
+title: Khái niệm AI trong 3 phút #25: AI tạo hình từ đống nhiễu: làm sao được?
+about: AI vẽ bằng cách gỡ nhiễu từng lớp, và vì sao nó hay vẽ sai tay, sai chữ.
+series: Khái niệm AI trong 3 phút | 25
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, AI tạo ảnh, diffusion là gì
+short: 2-3 | AI vẽ tranh / từ tivi mất sóng | AI vẽ tranh như thế nào? Bí mật ở màn hình nhiễu
+== Nhìn mây ra con thỏ | happy
+@ field clear : girl 18 happy up ; ☁️ 50 y24 s1.8 float ; ☁️ 76 y18 s1.2 float ; "Con thỏ kìa!" 52 y48 s0.9
+Hồi nhỏ, nằm nhìn mây, có đứa nói: con thỏ kìa. Từ lúc đó, ai nhìn cũng ra con thỏ. AI vẽ tranh bằng đúng trò chơi này.
+== Gỡ nhiễu từng lớp | happy
+@ paper : bot 13 point ; steps "Lúc đi học|Lấy một tấm hình đẹp|Rắc nhiễu lên, từng chút|Tập đoán: gỡ nhiễu sao cho lại đẹp" 63 c=blue
+Lúc đi học, người ta cho nó xem một tấm hình, rồi rắc nhiễu lên từng chút, như tivi mất sóng. Việc của nó là học cách gỡ nhiễu, để hình rõ trở lại.
+@ paper : bot 13 point ; steps "Lúc vẽ cho bạn|Bắt đầu từ toàn nhiễu|Nghe bạn nói: con mèo đội nón lá|Gỡ từng lớp về phía con mèo" 63
+Lúc vẽ cho bạn, nó bắt đầu bằng một màn hình toàn nhiễu. Bạn nói: con mèo đội nón lá. Nó nhìn đống nhiễu, tưởng tượng ra con mèo, rồi gỡ từng lớp, mấy chục lần, tới khi con mèo hiện ra.
+Mỗi lần bắt đầu bằng một đống nhiễu khác nhau, nên cùng một câu mà mỗi lần ra một con mèo khác.
+== Vì sao tay có sáu ngón? | mystery
+@ paper : bot 13 think ; table "Hay sai,Vì sao|Bàn tay,Trong ảnh tay luôn mỗi kiểu một khác|Chữ trong hình,Nó vẽ nét / không đánh vần|Số lượng,Nó nhớ cảm giác / không đếm" 62
+Nó học cái vẻ của bàn tay, chứ không đếm ngón. Nó vẽ nét chữ, chứ không đánh vần. Các bản mới đã đỡ nhiều, nhưng chữ tiếng Việt có dấu thì vẫn phải soi.
+@ paper : bot 13 happy ; card "Mẹo cho bạn|Để AI vẽ hình, không có chữ|Tự gõ chữ vào bằng Canva|Xem kỹ tay, mắt, bảng hiệu" 63
+Mẹo của người làm nghề: để AI vẽ hình thôi, còn chữ thì tự gõ vào sau. Dấu tiếng Việt sẽ không bao giờ sai.
+@ paper : bot 14 pointup ; card "Vẽ có trách nhiệm|Không ghép mặt người thật|Không giả hình tin tức|Ghi rõ: hình do AI tạo" 63 c=red
+Và vẽ cho tử tế. Không ghép mặt người thật vào chuyện họ không làm. Không giả hình tin tức. Hình nhìn như thật thì ghi rõ là AI tạo.
+@ yellow : bot 24 up happy ; "Nhìn nhiễu ra con mèo" 62 y20 s0.9
+Bài sau: giọng nói của AI, sao nghe giống người đến vậy. Theo dõi Miu nhé.

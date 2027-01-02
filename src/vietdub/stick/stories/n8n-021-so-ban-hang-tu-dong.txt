@@ -1,0 +1,48 @@
+title: n8n từ số 0 #21: Dựng sổ bán hàng tự động từ phiếu tới báo cáo
+about: Ghép phiếu, sổ, đồng hồ và báo cáo thành một hệ thống nhỏ cho cửa hàng.
+series: n8n từ số 0 | 21
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, dự án n8n, hệ thống bán hàng nhỏ
+short: 3-4 | Khách tự đặt / tối tự có báo cáo | Dựng hệ thống đặt bánh tự ghi sổ, tự báo cáo
+== Một ngày của tiệm | happy
+@ village dawn : woman 20 happy c=pink ; bot 40 happy ; 🎂 60 y62 s0.9 ; "Một ngày ở Tiệm bánh Miu" 54 y12 s0.9
+Ban ngày, khách điền phiếu, sổ tự ghi. Tám giờ tối, máy mở sổ, đếm từng món, viết sẵn một câu báo cáo. Bà chủ chỉ việc đọc.
+@ paper : bot 9 up happy s0.85 ; view "n21c" ring="68.8,16,29,18" zoom="60,8,40,40"
+Đây là câu báo cáo máy viết ra thật: sổ có bánh kem hai phiếu, bánh bông lan một phiếu, bánh su một phiếu. Mình dựng nó trong bài này.
+== Hai cỗ máy, một cuốn sổ | happy
+@ paper : bot 9 point happy s0.85 ; view "n21a" zoom="8,22,92,72"
+Nhìn kỹ, đây là hai dây chuyền riêng, không có sợi dây nào nối nhau. Trên là dây của khách. Dưới là dây của buổi tối.
+Chúng nói chuyện với nhau qua cuốn sổ. Dây trên ghi vào, dây dưới đọc ra. Một dây hỏng, dây kia vẫn sống.
+== Dây trên: nhận phiếu | happy
+@ paper : bot 9 point happy s0.85 ; view "n21a" ring="12,33,24,20" zoom="6,20,48,48"
+Dây trên là y nguyên bài mười lăm: phiếu đặt bánh, rồi ghi vào sổ. Bạn có thể chép nó qua: bôi hai nút, bấm Ctrl C, rồi Ctrl V vào quy trình mới.
+Đúng vậy, n8n cho chép dán nút như chép chữ. Gửi cho bạn bè, họ dán vào là có y như vậy.
+== Dây dưới: năm người thợ | happy
+@ paper : bot 9 point happy s0.85 ; view "n21b" ring="10,59,13,20" zoom="4,42,50,50"
+Dây dưới có năm người thợ. Người thứ nhất: cái đồng hồ, tám giờ tối mỗi ngày.
+@ paper : bot 9 point happy s0.85 ; view "n21b" ring="25,59,28,20" zoom="14,42,50,50"
+Người thứ hai mở sổ, lấy hết ra, bốn phiếu. Người thứ ba đếm theo món, còn ba dòng: bánh kem, bánh bông lan, bánh su.
+@ paper : bot 13 think ; card "Nếu dừng ở đây|3 dòng, thành 3 tin nhắn|Bà chủ nhận 3 tiếng ting|Phải gom lại làm 1" 63 c=orange
+Nếu dừng ở đây rồi gửi tin, bà chủ sẽ nhận ba tin nhắn. Nhớ bài năm không? Ba cái khay thì nút sau làm ba lần.
+@ paper : bot 9 point happy s0.85 ; view "n21b" ring="54,59,15,20" zoom="36,42,50,50"
+Nên cần người thứ tư, nút Aggregate: gom ba khay thành một khay lớn. Nhìn con số trên dây, từ ba xuống còn một.
+@ paper : bot 9 point happy s0.85 ; view "n21c" ring="34,46,34,16" zoom="28,26,48,48"
+Người thứ năm viết câu báo cáo. Biểu thức này hơi dài, và Miu không mong bạn tự nghĩ ra. Hãy nhờ AI.
+@ screen : bot 13 happy point ; ask "Trong n8n, tôi có $json.data là danh sách, mỗi dòng có mon và count_ten. Viết biểu thức ghép thành: Bánh kem 2 phiếu, Bánh su 1 phiếu." ; reply "{{ $json.data.map(x => x.mon + ' ' + x.count_ten + ' phiếu').join(', ') }}" +1
+Cách hỏi: nói rõ mình đang có gì, tên ô là gì, và đưa một câu mẫu mình muốn. Ba thứ đó đủ thì AI viết trúng ngay.
+Dán vào, bấm chạy, đọc kết quả. Đúng thì dùng, sai thì chép nguyên kết quả sai gửi lại cho nó sửa.
+== Thử như một khách thật | happy
+@ paper : bot 13 point ; steps "Thử trọn một vòng|Gửi 1 phiếu mới|Mở sổ: có thêm dòng chưa?|Chạy dây dưới|Số phiếu có tăng không?" 63
+Giờ thử trọn một vòng. Gửi một phiếu mới. Mở sổ xem có thêm dòng chưa. Chạy dây dưới. Con số có tăng lên một không? Tăng là cả hệ thống đã thông.
+== Chỗ còn dở | mystery
+@ paper : bot 13 sad ; card "Miu nói thật|Nó đếm cả sổ, chưa lọc riêng hôm nay|Báo cáo còn nằm trong n8n|Tắt máy là nghỉ" 63 c=orange
+Miu nói thật ba chỗ còn dở. Nó đang đếm cả cuốn sổ, chưa lọc riêng phiếu của hôm nay. Báo cáo viết xong vẫn nằm trong n8n, chưa gửi đi đâu. Và máy tính tắt là nó nghỉ.
+Không sao. Một thứ nhỏ mà chạy được, tốt hơn một thứ hoàn hảo nằm trong đầu.
+@ paper : bot 13 happy ; table "Chỗ dở,Sẽ học ở|Lọc theo ngày,Bài 23|Gửi email / Telegram,Bài 30 / 33|Chạy khi tắt máy,Bài 45" 63
+Ba chỗ dở đó, ba bài sau sẽ chữa. Bài hai mươi ba học về ngày tháng. Bài ba mươi và ba mươi ba gửi báo cáo ra ngoài. Bài bốn mươi lăm đưa lên máy chủ.
+@ room clear : woman 16 happy c=pink ; granny 34 happy ; man 52 happy c=blue ; bot 72 up happy ; "Mình tự dựng đó!" 50 y12 s1.0
+Hai mươi mốt bài trước, bạn còn sợ cái màn hình đen. Giờ bạn có một hệ thống nhỏ của riêng mình.
+@ yellow hearts : bot 24 up happy ; "Bài tập: hệ thống của bạn" 62 y20 s0.8
+Bài tập: lấy tờ giấy ở bài một ra, cái việc ngày nào cũng làm đó. Vẽ hai dây chuyền và một cuốn sổ cho nó. Chụp lại, để ở phần bình luận nhé.
+Chặng sau, mình mở cửa cho n8n nói chuyện với thế giới bên ngoài. Hẹn gặp bạn trong n8n từ số không.

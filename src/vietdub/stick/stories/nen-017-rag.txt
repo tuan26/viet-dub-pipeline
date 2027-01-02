@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #17: RAG là gì? Cho AI mở sách khi đi thi
+about: RAG là cho AI tra tài liệu của bạn rồi mới trả lời, kèm trích dẫn.
+series: Khái niệm AI trong 3 phút | 17
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, RAG là gì, AI đọc tài liệu
+short: 2-4 | RAG là gì? / Cho AI mở sách đi thi | RAG là gì? Hiểu trong 1 phút
+== Hai học trò đi thi | happy
+@ room clear : student 20 scared sit ; student 58 happy sit c=green ; 📖 72 y58 s0.9 ; "Thi đóng sách... thi mở sách" 50 y12 s0.85
+Hai học trò cùng giỏi như nhau. Một bạn thi đóng sách, phải nhớ hết. Một bạn được mở sách ra tra. Ai trả lời đúng hơn về nội quy công ty bạn?
+== Mở sách, rồi mới nói | happy
+@ paper : bot 13 point ; steps "RAG có 3 bước|Tìm: đoạn nào nói về chuyện này?|Dán đoạn đó lên bàn|Trả lời dựa trên đoạn đó" 63
+R A G là cho AI thi mở sách. Khi bạn hỏi, máy đi tìm trong tài liệu của bạn xem đoạn nào nói về chuyện đó. Dán đoạn đó lên bàn. Rồi AI mới trả lời.
+Nó không thuộc lòng tài liệu của bạn đâu. Nó chỉ biết lật đúng trang.
+@ screen : bot 13 happy point ; ask "Nghỉ cưới được mấy ngày?" ; reply "Theo Nội quy, mục 4.2, trang 11: 3 ngày, có lương."
+Hỏi: nghỉ cưới được mấy ngày? Nó đáp: theo nội quy, mục bốn chấm hai, trang mười một. Có số trang, bạn lật ra kiểm tra được ngay.
+== Hay hơn học thuộc ở chỗ nào? | calm
+@ paper : bot 13 think ; table "Chuyện xảy ra,Với RAG|Nội quy đổi,Thay tệp là xong|Muốn kiểm tra,Có trích dẫn|Tài liệu dài 500 trang,Chỉ lật đoạn cần" 63
+Nội quy đổi, bạn thay tệp mới, không phải dạy lại từ đầu. Muốn kiểm tra thì có trích dẫn. Tài liệu năm trăm trang, nó chỉ lật đoạn cần.
+== Khi nào nó vẫn sai? | tense
+@ paper : bot 14 pointup ; card "Hay hỏng ở khâu tìm|Lật nhầm trang|Tài liệu cũ lẫn với mới|Sách không có mà vẫn cố trả lời" 63 c=red
+Nó vẫn sai, và thường sai ở khâu tìm. Lật nhầm trang. Bản cũ nằm lẫn với bản mới. Hoặc trong sách không có, mà nó vẫn cố trả lời.
+@ screen : bot 13 happy ; ask "Chỉ trả lời theo tài liệu. Không có thì nói: tài liệu không nhắc tới." ; reply "Đã rõ. Mỗi câu mình sẽ ghi số trang."
+Nên luôn dặn: chỉ trả lời theo tài liệu, không có thì nói là không có.
+@ paper : bot 13 happy ; card "Muốn thử ngay?|NotebookLM|Projects trong Claude, ChatGPT|Tải tệp lên rồi hỏi" 63 c=blue
+Muốn thử ngay mà không phải dựng gì, hãy dùng NotebookLM, hoặc mục Projects trong Claude hay ChatGPT. Tải một tệp lên, rồi hỏi.
+@ yellow : bot 24 up happy ; "RAG = thi mở sách" 62 y20 s0.9
+Bài sau: làm sao máy biết đoạn nào nói về chuyện nào. Theo dõi Miu nhé.

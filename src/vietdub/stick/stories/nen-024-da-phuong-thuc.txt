@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #24: AI đa phương thức: nhìn, nghe, nói, đọc
+about: AI không chỉ đọc chữ: gửi hình, tiếng, tệp thế nào để được giúp đúng.
+series: Khái niệm AI trong 3 phút | 24
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, AI đa phương thức, AI đọc ảnh
+short: 2-3 | Chụp 1 tấm hình / khỏi gõ 10 dòng | Đừng gõ nữa, hãy chụp cho AI xem
+== Tả cái bóng đèn bằng lời | happy
+@ room : man 18 think c=blue phone ; 💡 46 y48 s1.2 ; "Cái đuôi nó xoắn xoắn, nhỏ nhỏ..." 56 y12 s0.75
+Bóng đèn hỏng, bạn ngồi tả cho AI: cái đuôi nó xoắn xoắn, nhỏ nhỏ, hơi vàng. Mười dòng chữ mà nó vẫn đoán sai. Chụp một tấm hình, xong trong ba giây.
+== Mắt, tai, và miệng | happy
+@ paper : bot 13 point ; table "Bạn đưa,Nó làm được|Ảnh,Đọc chữ / nhận ra đồ vật|Ghi âm,Chép thành chữ / tóm tắt|Tệp PDF / bảng tính,Đọc / so sánh|Giọng nói,Trò chuyện như gọi điện" 63
+Trước đây AI chỉ đọc chữ. Giờ nó nhìn được hình, nghe được tiếng, mở được tệp. Người ta gọi là đa phương thức, nghĩa là nhiều đường vào.
+@ paper : bot 13 think ; card "Bên trong nó làm sao?|Cắt hình thành nhiều ô nhỏ|Mỗi ô đổi thành con số|Đọc các ô như đọc chữ" 63 c=blue
+Bí mật vẫn là mẩu vụn. Nó cắt tấm hình thành nhiều ô nhỏ, đổi mỗi ô thành con số, rồi đọc các ô đó chung với chữ bạn gõ.
+== Gửi hình sao cho khôn | calm
+@ screen : bot 13 happy point ; ask "(ảnh tủ lạnh) Gợi ý 3 món cho 4 người từ đồ trong hình. Món nào thiếu gì thì ghi ra." ; reply "1. Trứng chiên cà chua: đủ đồ. 2. Canh bí: thiếu hành..."
+Gửi hình thì vẫn phải kèm lời dặn. Đừng gửi trơ một tấm hình. Nói rõ: tôi muốn gì từ hình này.
+@ paper : bot 13 point ; steps "Chụp cho nó dễ đọc|Đủ sáng, không lóa|Chụp thẳng, gần|Nhiều chữ: chụp từng phần" 63
+Chụp đủ sáng, chụp thẳng, chụp gần. Trang nhiều chữ thì chụp từng phần.
+== Mắt nó cũng hay nhìn nhầm | tense
+@ paper : bot 14 pointup ; card "Hay nhầm chỗ này|Đếm đồ vật nhiều và chen nhau|Chữ viết tay, số mờ|Kim đồng hồ, trái và phải" 63 c=red
+Mắt nó vẫn hay nhầm. Đếm một đống trái cây, đọc chữ viết tay, xem đồng hồ kim, phân biệt trái phải. Số tiền đọc từ hóa đơn thì luôn dò lại.
+@ paper : bot 13 sad ; card "Che đi trước khi gửi|Mặt người khác, mặt trẻ em|Căn cước, số thẻ|Địa chỉ trên gói hàng" 63 c=orange
+Và trước khi gửi, nhìn xem trong hình có gì thừa không: mặt người khác, số căn cước, địa chỉ trên gói hàng. Che lại rồi hãy gửi.
+@ yellow : bot 24 up happy ; "Chụp, rồi dặn rõ" 62 y20 s0.9
+Tối nay thử chụp cái tủ lạnh, hỏi xem nấu được món gì.
+Bài sau: máy vẽ tranh từ một đống nhiễu. Theo dõi Miu nhé.

@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #03: Cửa sổ ngữ cảnh: trí nhớ ngắn của AI
+about: Cái bàn làm việc có giới hạn của AI, và cách nói chuyện dài mà nó không quên.
+series: Khái niệm AI trong 3 phút | 3
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, context window là gì, cửa sổ ngữ cảnh
+short: 2-3 | Nói chuyện dài / là AI quên? | Vì sao AI quên điều bạn vừa dặn?
+== Mới dặn xong mà! | calm
+@ office : man 20 angry sit c=blue ; 💻 44 y56 s1.1 ; "Tôi dặn từ đầu rồi mà!" 58 y14 s0.9
+Đầu buổi bạn dặn: viết ngắn thôi nhé. Nói qua nói lại một tiếng, nó lại viết dài lê thê. Nó lì à? Không. Tờ giấy dặn của bạn đã rớt khỏi bàn.
+== Cái bàn làm việc | happy
+@ paper : bot 13 point ; 📄 40 y56 s0.8 ; 📄 52 y56 s0.8 ; 📄 64 y56 s0.8 ; 📄 88 y80 s0.7 drop ; "Cái bàn chỉ rộng chừng này" 60 y18 s0.8
+Tưởng tượng AI ngồi trước một cái bàn. Mọi thứ bạn nói, mọi tệp bạn gửi, mọi câu nó trả lời, đều nằm trên bàn đó.
+Bàn có rộng mấy cũng có mép. Giấy nhiều quá thì tờ cũ bị cất bớt hoặc tóm gọn lại. Cái bàn đó tên là cửa sổ ngữ cảnh.
+@ paper : bot 13 think ; table "Nằm trên bàn,Nghĩa là|Câu bạn vừa gõ,Nó thấy|Tệp bạn gửi,Nó thấy|Cuộc trò chuyện hôm qua,Thường là không" 63
+Thứ gì không nằm trên bàn thì nó không thấy. Một cuộc trò chuyện mới là một cái bàn trống, trừ khi bạn bật tính năng ghi nhớ.
+== Bàn rộng vẫn có chuyện | mystery
+@ room clear : bot 20 think ; 📚 50 y56 s1.3 ; "Đọc hết, nhưng có nhớ hết?" 56 y14 s0.85
+Bây giờ có những cái bàn để vừa cả mấy quyển sách. Nhưng bàn bừa bộn thì tìm gì cũng khó. Chi tiết nhỏ nằm giữa đống giấy vẫn dễ bị bỏ sót.
+== Cách nói chuyện dài | happy
+@ paper : bot 13 point ; steps "Nói dài mà nó không quên|Một việc, một trang chat|Dặn quan trọng thì nhắc lại|Lâu lâu bảo: tóm tắt lại|Chép tóm tắt sang trang mới" 63
+Bốn mẹo. Mỗi việc một trang chat. Lời dặn quan trọng thì nhắc lại. Lâu lâu bảo nó tóm tắt những gì đã chốt. Rồi chép bản tóm tắt sang trang mới, làm tiếp.
+@ screen : bot 13 happy point ; ask "Tóm tắt những gì mình đã chốt thành 10 dòng, để tôi dán sang trang mới." ; reply "Đã chốt: 1. Viết ngắn, giọng thân mật. 2. Dành cho khách quen..."
+Câu này Miu dùng suốt. Nó giống như dọn bàn trước khi làm việc mới.
+@ yellow : bot 24 up happy ; "Bàn gọn, việc trôi" 62 y20 s0.9
+Bài sau: con robot này đã đi học ở đâu? Theo dõi Miu để nghe tiếp.

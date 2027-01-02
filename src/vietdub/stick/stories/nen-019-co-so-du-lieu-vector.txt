@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #19: Cơ sở dữ liệu vector: thư viện xếp theo ý
+about: Kho vector là thư viện xếp theo ý, và khi nào thì bạn thật sự cần nó.
+series: Khái niệm AI trong 3 phút | 19
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, vector database là gì, cơ sở dữ liệu vector
+short: 2-3 | Thư viện / không xếp theo ABC | Vector database là gì, và khi nào bạn cần?
+== Thủ thư lạ đời | happy
+@ room clear : woman 16 happy c=purple ; 📚 46 y54 s1.4 ; 📚 70 y54 s1.4 ; "Quyển nào buồn buồn, có biển?" 54 y12 s0.8
+Bạn vào thư viện, nói: cho tôi quyển nào buồn buồn, có biển. Thư viện thường sẽ bó tay. Ở đây, cô thủ thư đi thẳng tới một góc, rút ra ba quyển.
+== Kệ sách xếp theo ý | happy
+@ paper : bot 13 point ; table "Kho thường,Kho vector|Tìm đúng chữ,Tìm gần ý|Mã đơn = 1052,Câu nào giống câu này?|Có hoặc không có,Gần nhiều hay gần ít" 63
+Kho dữ liệu thường giỏi tìm đúng: mã đơn một không năm hai, có hay không. Kho vector thì giỏi tìm gần: câu nào giống ý câu này nhất.
+@ paper : bot 13 point ; steps "Nó làm gì?|Cắt tài liệu thành đoạn|Đổi mỗi đoạn ra vị trí|Cất vào kho|Khi hỏi: lấy 5 đoạn gần nhất" 63
+Cách làm là: cắt tài liệu thành từng đoạn, đổi mỗi đoạn thành một vị trí như bài trước, rồi cất vào kho. Khi có người hỏi, nó lấy ra năm đoạn đứng gần nhất.
+== Nhanh mà không cần xem hết | mystery
+@ city : bot 16 think ; "Tìm quán gần nhất: đâu cần đi cả thành phố" 54 y12 s0.65
+Có cả triệu đoạn thì sao? Nó không đo từng đoạn. Giống như tìm quán phở gần nhà, bạn chỉ nhìn mấy con đường quanh đây, chứ đâu đi hết cả thành phố.
+Nhờ vậy mà nhanh. Đổi lại, lâu lâu nó sót một quán ngon ở hẻm bên cạnh.
+== Bạn có cần không? | calm
+@ paper : bot 13 think ; table "Bạn có,Nên dùng|Vài tệp / vài chục trang,Tải thẳng lên khung chat|Vài trăm tài liệu,NotebookLM / Projects|Hàng nghìn / hay đổi / nối web,Lúc này mới cần kho vector" 63
+Giờ tới câu quan trọng: bạn có cần không? Vài chục trang thì tải thẳng lên khung chat. Vài trăm tài liệu thì dùng công cụ có sẵn. Hàng nghìn tài liệu, hay thay đổi, phải nối vào trang web, lúc này mới cần.
+@ paper : bot 14 pointup ; card "Đừng mua vì nghe kêu|Hỏi: vấn đề của tôi là gì?|Thử cách nhỏ trước|Tài liệu lộn xộn thì kho nào cũng dở" 63 c=red
+Đừng dựng nó chỉ vì nghe kêu. Tài liệu mà lộn xộn, bản cũ bản mới lẫn lộn, thì kho xịn mấy cũng trả lời dở.
+@ yellow : bot 24 up happy ; "Dọn sách trước, xây kho sau" 62 y20 s0.72
+Dọn sách trước, xây kho sau.
+Bài sau: cho AI đi học thêm một khóa, có đáng tiền không? Theo dõi Miu nhé.

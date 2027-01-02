@@ -1,0 +1,156 @@
+{
+  "name": "Bài 17: Khách điền phiếu hai lần",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Đặt bánh ở Tiệm bánh Miu",
+        "formDescription": "Điền xong, tiệm sẽ gọi lại cho bạn.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn muốn đặt bánh gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Bánh kem"
+                  },
+                  {
+                    "option": "Bánh su"
+                  },
+                  {
+                    "option": "Bánh bông lan"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ngày lấy bánh",
+              "fieldType": "date"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi phiếu"
+        }
+      },
+      "id": "07e3221f-20d3-54a0-b4e4-7374287b16d5",
+      "name": "Phiếu đặt bánh",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-dat-banh"
+    },
+    {
+      "parameters": {
+        "operation": "upsert",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "khach_dat_banh"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ten": "={{ $json['Tên của bạn'] }}",
+            "dien_thoai": "={{ $json['Số điện thoại'] }}",
+            "mon": "={{ $json['Bạn muốn đặt bánh gì?'] }}",
+            "ngay_lay": "={{ $json['Ngày lấy bánh'] }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ten",
+              "displayName": "ten",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "dien_thoai",
+              "displayName": "dien_thoai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "mon",
+              "displayName": "mon",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "ngay_lay",
+              "displayName": "ngay_lay",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "dien_thoai",
+              "condition": "eq",
+              "keyValue": "={{ $json['Số điện thoại'] }}"
+            }
+          ]
+        }
+      },
+      "id": "bc4663de-6b47-5399-a068-a2443dc6e190",
+      "name": "Ghi mới hoặc cập nhật",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Phiếu đặt bánh": {
+      "main": [
+        [
+          {
+            "node": "Ghi mới hoặc cập nhật",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

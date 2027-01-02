@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #05: Ảo giác AI: vì sao nó bịa mà rất tự tin
+about: Ảo giác AI là gì, nó hay xảy ra ở đâu, và ba câu hỏi để bắt lỗi.
+series: Khái niệm AI trong 3 phút | 5
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, ảo giác AI, hallucination
+short: 3-5 | AI bịa chuyện / mà tỉnh bơ | 3 câu hỏi bắt lỗi khi AI bịa
+== Quyển sách không có thật | mystery
+@ room clear : student 18 think ; 📕 46 y54 s1.1 shake ; "Tìm hoài không thấy quyển này" 56 y14 s0.8
+Một bạn sinh viên xin AI năm quyển sách tham khảo. Nó đưa đủ năm, có tên tác giả, có năm xuất bản. Ra thư viện tìm: hai quyển không hề tồn tại.
+Câu chuyện này xảy ra hoài, với cả người giỏi. Người ta gọi đó là ảo giác.
+== Vì sao nó bịa? | happy
+@ paper : bot 13 think ; card "Giống đi thi trắc nghiệm|Bỏ trống: chắc chắn 0 điểm|Đoán bừa: may ra trúng|Nên nó quen đoán" 63 c=orange
+Nhớ không, việc của nó là đoán chữ nghe xuôi tai nhất. Khi không biết, chữ xuôi tai vẫn cứ tuôn ra.
+Nó lại giống học trò thi trắc nghiệm: bỏ trống thì mất điểm, đoán bừa may ra trúng. Nên nó quen đoán hơn là nói: tôi không biết.
+@ paper : bot 13 sad ; table "Hay bịa,Ít bịa hơn|Tên sách / đường dẫn,Sửa câu / tóm tắt|Con số / ngày tháng,Chuyện phổ biến|Lời trích của ai đó,Việc có tài liệu kèm theo" 63
+Hay bịa nhất là tên sách, đường dẫn, con số, và lời trích dẫn. Ít bịa hơn là khi bạn đưa sẵn tài liệu cho nó đọc.
+== Ba câu hỏi bắt lỗi | calm
+@ screen : bot 13 point ; ask "Chỗ nào bạn chắc, chỗ nào bạn đang đoán?" ; ask "Cho tôi đường dẫn để tự kiểm tra." +1 ; ask "Nếu không biết, cứ nói không biết." +2
+Câu thứ nhất: chỗ nào bạn chắc, chỗ nào bạn đang đoán?
+Câu thứ hai: cho tôi đường dẫn để tự kiểm tra. Rồi bấm vào thật, đừng chỉ nhìn.
+Câu thứ ba, dặn ngay từ đầu: nếu không biết, cứ nói không biết.
+@ paper : bot 14 pointup ; card "Nhưng nhớ|Nó tự chấm cũng có thể sai|Nguồn ngoài mới là trọng tài|Việc lớn: hỏi người có nghề" 63 c=red
+Nhưng nhớ: nó tự chấm bài của nó cũng có thể sai. Trọng tài phải là nguồn bên ngoài. Việc lớn thì hỏi người có nghề.
+@ yellow : bot 24 up happy ; "Nói hay chưa chắc nói đúng" 62 y20 s0.8
+Ảo giác bây giờ ít hơn trước, nhưng chưa hết. Người lái xe giỏi vẫn thắt dây an toàn mà.
+Bài sau: vì sao nó không biết chuyện hôm qua. Theo dõi Miu nhé.

@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #14: MCP là gì? Ổ cắm chung cho AI
+about: MCP là chuẩn ổ cắm chung giúp AI nối với phần mềm mà không phải làm dây riêng.
+series: Khái niệm AI trong 3 phút | 14
+source: Model Context Protocol | https://modelcontextprotocol.io/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, MCP là gì, Model Context Protocol
+short: 3-5 | MCP là gì? / Ổ cắm chung cho AI | MCP là gì? Hiểu bằng cái ổ cắm điện
+== Ngăn kéo đầy dây sạc | happy
+@ room : man 20 angry c=blue ; 🔌 42 y58 s0.9 x4 ; "Dây nào của máy nào đây?!" 58 y14 s0.85
+Nhà ai cũng từng có một ngăn kéo đầy dây sạc. Mỗi máy một đầu cắm. Mất một sợi là chịu chết.
+Thế giới AI cũng từng y như vậy.
+== Từ trăm sợi dây còn một ổ cắm | happy
+@ paper : bot 13 point ; table "Trước đây,Có ổ cắm chung|Mỗi AI nối mỗi phần mềm một kiểu,Cùng một kiểu cắm|5 AI x 10 phần mềm = 50 sợi dây,5 + 10 = 15 đầu cắm|Đổi AI là làm lại,Đổi AI vẫn cắm được" 62
+Trước đây, muốn AI đọc được lịch thì phải làm riêng một sợi dây. Muốn đọc kho hàng, làm sợi khác. Năm loại AI, mười phần mềm, là năm mươi sợi dây.
+Rồi năm hai nghìn không trăm hai mươi bốn, hãng Anthropic đưa ra một kiểu ổ cắm chung, cho mọi người cùng dùng. Tên nó là M C P. Sau đó nhiều hãng khác cũng dùng theo.
+Phần mềm chỉ cần làm một đầu cắm. AI nào hiểu ổ cắm đó thì cắm vào là chạy.
+== Trong đời thật nó trông ra sao? | calm
+@ paper : bot 13 point ; card "Bạn sẽ thấy nó ở|Mục Connectors, Kết nối|Nối lịch, thư, kho tệp|Bấm cho phép, đăng nhập, xong" 63 c=blue
+Bạn không cần viết gì cả. Trong ứng dụng AI, tìm mục tên là Connectors, hay Kết nối. Chọn lịch, chọn kho tệp, bấm cho phép. Phía sau tấm màn, thường chính là M C P.
+@ screen : bot 13 happy point ; ask "Tuần này tôi còn buổi chiều nào trống?" ; reply "Mình vừa xem lịch: chiều thứ Tư và thứ Sáu trống."
+Nối xong, bạn hỏi: tuần này chiều nào trống? Nó mở lịch thật ra xem, chứ không đoán.
+== Ổ cắm lạ | tense
+@ paper : bot 14 pointup ; card "Trước khi cắm|Ai làm ra cái này?|Nó được xem gì, sửa gì?|Hết dùng thì rút ra" 63 c=red
+Nhưng ổ cắm lạ thì đừng cắm bừa. Hỏi ba câu: ai làm ra nó, nó được xem và sửa những gì, và hết dùng thì nhớ rút ra.
+Vì cắm vào rồi, là thứ bên kia có thể đọc được dữ liệu bạn cho phép. Nên bắt đầu bằng quyền chỉ xem.
+@ yellow : bot 24 up happy ; "MCP = ổ cắm chung" 62 y20 s0.9
+Nhớ một câu: M C P là ổ cắm chung giữa AI và phần mềm.
+Bài sau: chuyện người bồi bàn, tên là A P I. Theo dõi Miu nhé.

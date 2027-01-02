@@ -1,0 +1,59 @@
+title: Khái niệm AI trong 3 phút #21: RAG, fine-tuning hay chỉ cần viết lời dặn?
+about: Đi qua năm tình huống của một tiệm bánh để chọn lời dặn, ví dụ mẫu, RAG hay fine-tuning.
+series: Khái niệm AI trong 3 phút | 21
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, RAG hay fine-tuning, chọn cách dùng AI
+short: 5-6 | 5 tình huống / chọn đúng 1 cách | Lời dặn, RAG hay fine-tuning? 3 câu hỏi là ra
+== Tiệm bánh muốn có AI | happy
+@ shop : woman 14 happy c=pink ; bot 42 happy ; 🎂 60 y58 s0.8 ; 🍞 74 y58 s0.8 ; "Giúp cô cái này với Miu ơi" 52 y12 s0.9
+Tiệm bánh của cô Hạnh muốn dùng AI. Có người khuyên viết lời dặn. Có người khuyên R A G. Có người khuyên huấn luyện riêng, ba chục triệu.
+Hôm nay mình đi qua năm việc thật của tiệm, và chọn cho từng việc. Xong bài, bạn tự chọn được cho mình.
+== Nhắc lại thật nhanh | calm
+@ paper : bot 13 point ; table "Cách,Giống như,Giỏi ở|Lời dặn,Dặn người mới,Việc rõ / làm ngay|Ví dụ mẫu,Đưa bài mẫu,Đúng giọng / đúng kiểu|RAG,Cho mở sổ,Kiến thức riêng|Fine-tuning,Cho đi học thêm,Tay nghề / số lượng lớn" 62
+Bốn cách. Lời dặn, như dặn người mới vào làm. Ví dụ mẫu, như đưa bài mẫu cho bắt chước. R A G, như cho mở sổ ra tra. Fine tuning, như cho đi học thêm một khóa.
+Đừng hỏi cách nào xịn nhất. Hãy hỏi: nó đang thiếu cái gì?
+== Ba câu hỏi để chọn | happy
+@ paper : bot 13 point ; steps "Nó sai vì thiếu gì?|Thiếu lời: dặn rõ hơn|Thiếu mẫu: đưa ví dụ|Thiếu kiến thức: cho mở sổ" 63
+Khi AI làm chưa đúng, hỏi: nó đang thiếu gì? Thiếu lời, tức là mình dặn chưa rõ, thì dặn lại. Thiếu mẫu, tức là sai giọng sai kiểu, thì đưa ví dụ. Thiếu kiến thức riêng của tiệm, thì cho nó mở sổ.
+Ba câu này trả lời được gần hết. Chỉ khi cả ba đều đủ, mà việc lặp lại cực nhiều, mới nghĩ tới chuyện đi học thêm.
+== Việc 1: viết bài đăng mỗi sáng | happy
+@ screen : bot 13 happy point ; ask "Viết bài đăng 60 chữ về mẻ bánh su sáng nay. Khách quen là mẹ bỉm. Giọng vui, không phóng đại." ; reply "Sáng nay bánh su ra lò hơi trễ, tại cô Hạnh mải ngắm mưa..." +1
+Việc một: viết bài đăng mỗi sáng. Kiến thức cần có chỉ vài dòng, cô Hạnh tự gõ vào được. Vậy chỉ cần lời dặn rõ.
+Chưa đúng giọng cô? Dán thêm ba bài cô từng viết. Vậy là lời dặn, cộng ví dụ mẫu. Tốn không đồng, xong trong mười phút.
+== Việc 2: trả lời khách hỏi giá | mystery
+@ shop : woman 60 happy c=red phone say="Bánh kem size 20 nhiêu em?" ; bot 20 think
+Việc hai: khách hỏi bánh kem cỡ hai mươi giá bao nhiêu. Lời dặn có giỏi mấy, nó cũng không biết giá của tiệm. Nó thiếu kiến thức.
+@ paper : bot 13 point ; card "Bảng giá 1 trang thì sao?|Dán thẳng vào lời dặn là đủ|Dài vài chục trang, hay đổi|Lúc đó mới cần RAG" 63 c=blue
+Nhưng khoan chạy đi dựng R A G. Bảng giá của tiệm chỉ có một trang. Dán thẳng vào nội quy là đủ rồi. Khi nào sổ dài vài chục trang, và hay thay đổi, mới cần tới kho tìm kiếm.
+Nhớ dặn thêm: không thấy trong bảng giá thì mời khách gọi cho tiệm, đừng tự đoán.
+== Việc 3: hỏi công thức và nội quy | calm
+@ kitchen : girl 16 think c=white ; 📒 44 y56 s1.0 ; 📒 56 y56 s1.0 ; 📒 68 y56 s1.0 ; "Bánh này nướng mấy độ cô ơi?" 56 y14 s0.8
+Việc ba: thợ mới hỏi bánh này nướng mấy độ, nghỉ phép báo trước mấy ngày. Tiệm có ba quyển sổ dày, mỗi tháng lại sửa. Đây rồi, đây mới là chỗ của R A G.
+Vì có số trang, thợ lật lại kiểm tra được. Nướng sai độ là hỏng cả mẻ, nên chỗ này phải có trích dẫn.
+== Việc 4: xếp loại góp ý của khách | happy
+@ screen : bot 13 happy point ; ask "Xếp góp ý vào 1 trong 4 nhóm: vị, giao hàng, thái độ, giá. Ví dụ: 'bánh hơi ngọt' là vị. 'Shipper tới trễ' là giao hàng." ; reply "'Hộp bị móp' -> giao hàng"
+Việc bốn: mỗi ngày hai chục góp ý, xếp vào bốn nhóm. Lời dặn cộng vài ví dụ là chạy ngon.
+@ paper : bot 13 think ; table "Mỗi ngày,Nên dùng|20 góp ý,Lời dặn và ví dụ|2.000 góp ý,Mô hình nhỏ cho rẻ|200.000 góp ý,Có thể nghĩ tới fine-tuning" 63
+Nếu là hai nghìn góp ý, chuyển sang mô hình nhỏ cho rẻ. Nếu là hai trăm nghìn, như một sàn bán hàng lớn, lúc đó dạy thêm cho một mô hình nhỏ mới đáng công.
+Tiệm cô Hạnh thì còn lâu. Mừng cho cô, đỡ được ba chục triệu.
+== Việc 5: đếm doanh thu | tense
+@ screen : bot 13 sad ; ask "Tháng này tiệm bán được bao nhiêu?" ; reply "Khoảng 85 triệu ạ!" ; "Ở đâu ra vậy?!" 15 y22 s0.62
+Việc năm: tháng này bán được bao nhiêu? Đây là cái bẫy. Cả bốn cách trên đều không hợp. Nó sẽ nói đại một con số.
+@ paper : bot 14 pointup ; card "Việc tính toán|Để bảng tính hoặc n8n cộng|AI chỉ viết lời nhận xét|Đúng thợ, đúng việc" 63 c=red
+Cộng tiền là việc của bảng tính, hoặc của quy trình n8n. Tính xong, đưa con số đó cho AI viết lời nhận xét. Không phải việc gì cũng cần AI, và biết điều đó là bạn đã giỏi hơn rất nhiều người.
+== Tính tiền một chút | calm
+@ paper : bot 13 point ; table "Cách,Bắt đầu trong,Khi thông tin đổi|Lời dặn,Vài phút,Sửa một dòng|RAG,Một buổi tới vài tuần,Thay tệp|Fine-tuning,Vài tuần trở lên,Học lại" 62
+Nhìn lại một lần nữa bằng thời gian. Lời dặn thì vài phút. R A G thì từ một buổi, tới vài tuần nếu dựng cho cả công ty. Fine tuning thì vài tuần trở lên.
+Và khi thông tin đổi: sửa một dòng, thay một tệp, hay học lại từ đầu. Với tiệm nhỏ, đổi nhanh quan trọng hơn là xịn.
+== Kết quả của cô Hạnh | happy
+@ shop : woman 14 happy up c=pink ; bot 40 happy up ; "Xong trong một buổi chiều!" 56 y14 s0.9
+Cô Hạnh chọn: lời dặn và ví dụ cho bài đăng, bảng giá dán vào nội quy, ba quyển sổ đưa lên NotebookLM cho thợ hỏi, và tiền thì để bảng tính cộng.
+Một buổi chiều, chưa tốn đồng nào. Tháng sau thấy thiếu chỗ nào, tính tiếp chỗ đó.
+@ paper : bot 13 point ; steps "Việc của bạn thì sao?|Viết ra 5 việc muốn nhờ AI|Mỗi việc: nó thiếu lời, mẫu, hay sổ?|Làm việc dễ nhất trước" 63
+Giờ tới bạn. Viết ra năm việc muốn nhờ AI. Mỗi việc tự hỏi: nó thiếu lời, thiếu mẫu, hay thiếu sổ? Rồi làm cái dễ nhất trước.
+@ yellow hearts : bot 24 up happy ; "Nó đang thiếu cái gì?" 62 y20 s0.9
+Ghi một việc của bạn ở phần bình luận, Miu gợi ý nên chọn cách nào.
+Bài sau: vì sao hỏi cùng một câu mà mỗi lần nó trả lời một khác. Theo dõi Miu nhé.
