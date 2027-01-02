@@ -1,0 +1,69 @@
+{
+  "name": "Bài 39a: Viết lời cảm ơn (quy trình con)",
+  "nodes": [
+    {
+      "parameters": {
+        "workflowInputs": {
+          "values": [
+            {
+              "name": "ten"
+            },
+            {
+              "name": "mon"
+            }
+          ]
+        }
+      },
+      "id": "f5820c7f-b4d7-50e3-8eb6-996642d8138c",
+      "name": "Khi được gọi",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_cam_on",
+              "value": "=Cảm ơn {{ $json.ten }} đã chọn {{ $json.mon }} của Tiệm bánh Miu!",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "d1489cd5-10ac-56fd-8537-8d8f38aa9728",
+      "name": "Viết lời cảm ơn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Khi được gọi": {
+      "main": [
+        [
+          {
+            "node": "Viết lời cảm ơn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

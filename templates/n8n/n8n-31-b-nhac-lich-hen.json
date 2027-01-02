@@ -1,0 +1,203 @@
+{
+  "name": "Bài 31: Nhắc lịch hẹn",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      },
+      "id": "d84a356b-cbec-55b2-8a9a-73ca4f141d18",
+      "name": "8 giờ mỗi sáng",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "lich_hen"
+        },
+        "returnAll": true
+      },
+      "id": "8f9d4b4f-4b44-5542-b221-51de3099b313",
+      "name": "Mở sổ lịch hẹn",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        230,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "a",
+              "leftValue": "={{ $json.ngay_hen }}",
+              "rightValue": "={{ $today.plus({ days: 1 }).toFormat('yyyy-MM-dd') }}",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            },
+            {
+              "id": "b",
+              "leftValue": "={{ $json.da_nhac }}",
+              "rightValue": "rồi",
+              "operator": {
+                "type": "string",
+                "operation": "notEquals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "a5a9a8e1-4594-53cb-9117-56bcedf87574",
+      "name": "Hẹn ngày mai, chưa nhắc",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        460,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "={{ $json.email }}",
+        "subject": "=Nhắc hẹn: {{ $json.gio }} ngày mai",
+        "emailFormat": "text",
+        "text": "=Chào {{ $json.ten }},\n\nMình có hẹn lúc {{ $json.gio }} ngày mai ở Tiệm bánh Miu. Bận thì trả lời thư này để đổi giờ nhé.",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "8f4313fc-60b5-5b32-9328-2edae29782db",
+      "name": "Gửi lời nhắc",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        690,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "lich_hen"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "da_nhac": "rồi"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "da_nhac",
+              "displayName": "da_nhac",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "id",
+              "condition": "eq",
+              "keyValue": "={{ $('Hẹn ngày mai, chưa nhắc').item.json.id }}"
+            }
+          ]
+        }
+      },
+      "id": "48493f67-af1d-5482-b418-06f1ffd6f2b7",
+      "name": "Ghi lại: đã nhắc",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        920,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "8 giờ mỗi sáng": {
+      "main": [
+        [
+          {
+            "node": "Mở sổ lịch hẹn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mở sổ lịch hẹn": {
+      "main": [
+        [
+          {
+            "node": "Hẹn ngày mai, chưa nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Hẹn ngày mai, chưa nhắc": {
+      "main": [
+        [
+          {
+            "node": "Gửi lời nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Gửi lời nhắc": {
+      "main": [
+        [
+          {
+            "node": "Ghi lại: đã nhắc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

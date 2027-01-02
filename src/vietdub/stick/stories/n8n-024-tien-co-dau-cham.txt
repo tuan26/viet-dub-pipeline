@@ -1,0 +1,30 @@
+title: n8n từ số 0 #24: Số tiền có dấu chấm: vì sao máy cộng sai
+about: Dấu chấm trong số tiền làm máy cộng sai một nghìn lần, và một dòng sửa dứt điểm.
+series: n8n từ số 0 | 24
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, số tiền n8n, đổi chữ thành số
+short: 2-4 | Bán 1 triệu 590 / máy báo 1.590 đồng | Lỗi cộng tiền ai cũng gặp trong n8n
+== Doanh thu một nghìn rưỡi | tense
+@ shop : woman 18 shock c=pink phone ; "Cả ngày bán được 1.590 đồng?!" 58 y14 s0.8
+Cả ngày bán hơn một triệu rưỡi. Báo cáo gửi về: một nghìn năm trăm chín mươi đồng. Bà chủ suýt xỉu.
+== Thủ phạm là dấu chấm | mystery
+@ paper : bot 13 point ; table "Khách gõ,Người Việt hiểu,Máy hiểu|350.000,350 nghìn,350|300.000đ,300 nghìn,300|240 000,240 nghìn,240" 63
+Với người Việt, dấu chấm để ngăn hàng nghìn. Với máy, dấu chấm là dấu thập phân. Ba trăm năm mươi chấm không không không, máy đọc thành đúng ba trăm năm mươi.
+@ paper : bot 9 sad point s0.85 ; view "n24b" ring="68.8,20,28.9,26" zoom="48,6,52,52"
+Nhìn cột cuối kìa. Khách gõ bốn kiểu khác nhau, kiểu nào máy cũng hiểu sai một nghìn lần.
+@ paper : bot 9 shock s0.85 ; view "n24c" ring="68.8,20,28.9,13" zoom="48,6,52,52"
+Và khi cộng lại, không có dòng chữ đỏ nào hết. Máy vui vẻ báo: một nghìn năm trăm chín mươi.
+== Một dòng sửa dứt điểm | happy
+@ paper : bot 9 point happy s0.85 ; view "n24d" ring="34,46,34,9" zoom="27,24,48,48"
+Cách sửa: bỏ hết mọi thứ không phải chữ số, rồi mới đổi sang số. Dấu chấm, khoảng trắng, chữ đồng, bỏ hết.
+@ paper : bot 9 up happy s0.85 ; view "n24e" ring="68.8,20,28.9,13" zoom="48,6,52,52"
+Giờ cộng lại: một triệu năm trăm chín mươi nghìn. Đúng rồi.
+@ paper : bot 14 pointup ; card "Cách này chỉ hợp với tiền Việt|Tiền đô có số lẻ: 12.50|Bỏ dấu chấm thành 1250|Khi đó phải làm cách khác" 63 c=orange
+Cẩn thận: cách này chỉ hợp với tiền Việt, vì mình không có số lẻ. Mười hai đô rưỡi mà bỏ dấu chấm thì thành một nghìn hai trăm năm mươi đô.
+== Tốt nhất là chặn từ đầu | calm
+@ paper : bot 13 happy ; steps "Để khỏi sửa hoài|Trong phiếu: chọn kiểu Number|Trong sổ: cột tiền là number|Chỉ thêm dấu chấm khi gửi khách" 63
+Khỏe nhất là chặn từ đầu. Trong phiếu, ô tiền chọn kiểu Number. Trong sổ, cột tiền cũng là number. Dấu chấm chỉ thêm vào lúc gửi cho khách.
+@ yellow : bot 24 up happy ; "Bài tập: cộng tay 3 đơn" 62 y20 s0.8
+Bài tập: lấy ba đơn thật, cộng bằng máy tính bỏ túi, rồi so với n8n. Lệch là có dấu chấm đang trốn ở đâu đó.
+Bài sau: một trăm khách, gửi một lượt hay gửi từng nhóm? Theo dõi n8n từ số không nhé.

@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #45: Nhãn và dấu chìm trong nội dung AI
+about: Nhãn, lý lịch tệp và dấu chìm giúp nhận ra nội dung AI, và vì sao chúng chưa đủ.
+series: Khái niệm AI trong 3 phút | 45
+source: C2PA: Content Credentials | https://c2pa.org/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, nhận biết ảnh AI, watermark AI
+short: 2-3 | Hình này / người chụp hay AI làm? | Nhãn và dấu chìm trong nội dung AI
+== Hình con mèo cứu em bé | mystery
+@ room : granny 18 cry phone ; woman 76 think c=pink ; "Con mèo cứu em bé nè con!" 46 y12 s0.8
+Bà rưng rưng đưa xem hình con mèo cứu em bé trong đám cháy. Cả nghìn người chia sẻ. Hình có thật không? Hồi trước nhìn ngón tay là biết, giờ thì không.
+== Ba cách đánh dấu | happy
+@ paper : bot 13 point ; table "Cách,Giống như|Nhãn: làm bằng AI,Dán tem ngoài hộp|Lý lịch của tệp,Giấy khai sinh kèm theo|Dấu chìm,Hình chìm trong tờ tiền" 63
+Có ba cách. Nhãn là con tem dán ngoài hộp. Lý lịch là tờ giấy khai sinh đi kèm tệp: chụp bằng máy nào, sửa bằng gì. Còn dấu chìm giống hình chìm trong tờ tiền, mắt không thấy mà máy soi ra.
+@ paper : bot 14 pointup ; table "Chuyện gì xảy ra,Tem,Khai sinh,Dấu chìm|Chụp lại màn hình,Mất,Mất,Có khi còn|Cắt / nén / gửi qua chat,Mất,Hay mất,Có khi còn" 62 c=orange
+Nhưng chụp lại màn hình là tem rơi, giấy khai sinh cũng rơi. Dấu chìm thì bền hơn, mà mỗi hãng một kiểu, phải có đúng máy mới soi được.
+== Không có dấu thì sao? | tense
+@ paper : bot 13 think ; table "Thấy gì,Chưa chắc là|Không có dấu AI,Hình thật|Có dấu AI,Lừa đảo" 63 c=red
+Đây là chỗ dễ nhầm nhất. Không thấy dấu không có nghĩa là thật. Và có dấu cũng không có nghĩa là lừa, có khi người ta chỉ chỉnh cho sáng.
+Còn mấy trang đoán xem chữ này có phải AI viết không thì hay sai. Đừng dựa vào đó mà trách oan học trò.
+== Vậy kiểm bằng gì? | happy
+@ paper : bot 13 happy ; steps "Kiểm bằng nguồn, không bằng mắt|Ai đăng đầu tiên?|Báo lớn có đưa không?|Tìm hình ngược: có từ bao giờ?|Người ta muốn mình làm gì?" 63 c=green
+Kiểm bằng nguồn, không kiểm bằng mắt. Ai đăng đầu tiên? Có báo nào đưa không? Tìm ngược tấm hình xem có từ bao giờ. Và hỏi: người ta đang muốn mình làm gì, chuyển tiền hả?
+== Nếu bạn là người đăng | calm
+@ paper : bot 13 point ; card "Dùng AI thì nói ra|Nhiều nền tảng có ô khai báo|Cảnh trông như thật: nên khai|Miu là hoạt hình, và có dùng AI" 63 c=blue
+Nếu bạn đăng bài có AI, hãy nói ra, nhất là cảnh trông như thật. Nhiều nền tảng có sẵn ô để khai. Nói trước thì người xem tin bạn lâu hơn.
+@ yellow : bot 24 up happy ; "Xem nguồn, đừng chỉ nhìn hình" 62 y20 s0.7
+Nhớ một câu: xem nguồn, đừng chỉ nhìn hình.
+Bài sau: vì sao chuẩn bị tài liệu quan trọng hơn trau chuốt câu lệnh. Theo dõi Miu nhé.

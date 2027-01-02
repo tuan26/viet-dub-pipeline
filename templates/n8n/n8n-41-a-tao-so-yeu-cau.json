@@ -1,0 +1,76 @@
+{
+  "name": "Bài 41a: Tạo sổ yêu cầu",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "so_yeu_cau",
+        "columns": {
+          "column": [
+            {
+              "name": "ten",
+              "type": "string"
+            },
+            {
+              "name": "lien_he",
+              "type": "string"
+            },
+            {
+              "name": "loai",
+              "type": "string"
+            },
+            {
+              "name": "noi_dung",
+              "type": "string"
+            },
+            {
+              "name": "trang_thai",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "cf36251a-6325-535b-8a93-ca7944cd0b04",
+      "name": "Tạo sổ nếu chưa có",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Tạo sổ nếu chưa có",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

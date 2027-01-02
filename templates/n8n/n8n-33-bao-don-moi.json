@@ -1,0 +1,96 @@
+{
+  "name": "Bài 33: Có đơn mới, điện thoại kêu",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Đặt bánh ở Tiệm bánh Miu",
+        "formDescription": "Điền xong, tiệm sẽ gọi lại cho bạn.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn muốn đặt bánh gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Bánh kem"
+                  },
+                  {
+                    "option": "Bánh su"
+                  },
+                  {
+                    "option": "Bánh bông lan"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ngày lấy bánh",
+              "fieldType": "date"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi phiếu"
+        }
+      },
+      "id": "07e3221f-20d3-54a0-b4e4-7374287b16d5",
+      "name": "Phiếu đặt bánh",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-dat-banh"
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "=ĐƠN MỚI: {{ $json['Tên của bạn'] }}, {{ $json['Bạn muốn đặt bánh gì?'] }}",
+        "emailFormat": "text",
+        "text": "=Khách: {{ $json['Tên của bạn'] }}\nGọi lại số: {{ $json['Số điện thoại'] }}\nĐặt: {{ $json['Bạn muốn đặt bánh gì?'] }}\nNgày lấy: {{ $json['Ngày lấy bánh'] }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "3ca24902-b1ac-5868-91c9-40fdc9d9e892",
+      "name": "Báo cho chủ tiệm",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Phiếu đặt bánh": {
+      "main": [
+        [
+          {
+            "node": "Báo cho chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

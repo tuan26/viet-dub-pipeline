@@ -1,0 +1,191 @@
+{
+  "name": "Bài 31a: Tạo sổ lịch hẹn mẫu",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "table",
+        "operation": "create",
+        "tableName": "lich_hen",
+        "columns": {
+          "column": [
+            {
+              "name": "ten",
+              "type": "string"
+            },
+            {
+              "name": "email",
+              "type": "string"
+            },
+            {
+              "name": "ngay_hen",
+              "type": "string"
+            },
+            {
+              "name": "gio",
+              "type": "string"
+            },
+            {
+              "name": "da_nhac",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {
+          "createIfNotExists": true
+        }
+      },
+      "id": "cf36251a-6325-535b-8a93-ca7944cd0b04",
+      "name": "Tạo sổ nếu chưa có",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Ba lịch hẹn mẫu: hai người ngày mai, một người tuần sau\nconst ngay = (n) => DateTime.now().plus({ days: n }).toFormat('yyyy-MM-dd');\nreturn [\n  { json: { ten: 'Lan', email: 'lan@example.com', ngay_hen: ngay(1), gio: '9 giờ', da_nhac: 'chưa' } },\n  { json: { ten: 'Minh', email: 'minh@example.com', ngay_hen: ngay(7), gio: '15 giờ', da_nhac: 'chưa' } },\n  { json: { ten: 'Hạnh', email: 'hanh@example.com', ngay_hen: ngay(1), gio: '10 giờ', da_nhac: 'chưa' } }\n];"
+      },
+      "id": "e026af02-3512-54d8-8523-034774c11015",
+      "name": "Ba lịch hẹn mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "lich_hen"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ten": "={{ $json.ten }}",
+            "email": "={{ $json.email }}",
+            "ngay_hen": "={{ $json.ngay_hen }}",
+            "gio": "={{ $json.gio }}",
+            "da_nhac": "={{ $json.da_nhac }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ten",
+              "displayName": "ten",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "ngay_hen",
+              "displayName": "ngay_hen",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "gio",
+              "displayName": "gio",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "da_nhac",
+              "displayName": "da_nhac",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "3db13d5f-e8d5-583a-b481-5a34e55e9928",
+      "name": "Ghi vào sổ lịch hẹn",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        660,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Tạo sổ nếu chưa có",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tạo sổ nếu chưa có": {
+      "main": [
+        [
+          {
+            "node": "Ba lịch hẹn mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ba lịch hẹn mẫu": {
+      "main": [
+        [
+          {
+            "node": "Ghi vào sổ lịch hẹn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

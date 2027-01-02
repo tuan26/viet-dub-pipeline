@@ -1,0 +1,113 @@
+{
+  "name": "Bài 38: Ghim phiếu mẫu",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Đặt bánh ở Tiệm bánh Miu",
+        "formDescription": "Điền xong, tiệm sẽ gọi lại cho bạn.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn muốn đặt bánh gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Bánh kem"
+                  },
+                  {
+                    "option": "Bánh su"
+                  },
+                  {
+                    "option": "Bánh bông lan"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Ngày lấy bánh",
+              "fieldType": "date"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi phiếu"
+        }
+      },
+      "id": "07e3221f-20d3-54a0-b4e4-7374287b16d5",
+      "name": "Phiếu đặt bánh",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-dat-banh"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_nhan",
+              "value": "=Chào {{ $json['Tên của bạn'] }}, tiệm đã nhận {{ $json['Bạn muốn đặt bánh gì?'] }} nhé!",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "86cc117e-c882-5b4e-b0c5-459685cd456c",
+      "name": "Viết lời nhắn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Phiếu đặt bánh": {
+      "main": [
+        [
+          {
+            "node": "Viết lời nhắn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {
+    "Phiếu đặt bánh": [
+      {
+        "json": {
+          "Tên của bạn": "Lan",
+          "Số điện thoại": "0900 000 001",
+          "Bạn muốn đặt bánh gì?": "Bánh kem",
+          "Ngày lấy bánh": "2027-01-10",
+          "submittedAt": "2027-01-02T10:00:00.000+07:00",
+          "formMode": "test"
+        }
+      }
+    ]
+  }
+}

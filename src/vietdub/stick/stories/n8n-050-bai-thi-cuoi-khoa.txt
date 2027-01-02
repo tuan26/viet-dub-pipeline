@@ -1,0 +1,46 @@
+title: n8n từ số 0 #50: Bài thi cuối khóa: tự dựng quy trình cho việc của bạn
+about: Bài thi cuối khóa: chọn một việc thật, vẽ, dựng, thử và giao cho máy trong 7 ngày.
+series: n8n từ số 0 | 50
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, học n8n từ đầu, bài tập n8n
+short: 3-4 | 50 bài xong / giờ tới việc của bạn | Bài thi cuối khóa n8n: 7 ngày, 1 quy trình
+== Năm mươi bài trước | happy
+@ city : bot 20 up happy ; 🎓 46 y46 s1.1 ; 🎉 66 y40 s1.0 ; "Mình đã đi tới đây!" 56 y12 s1.0
+Năm mươi bài trước, bạn còn chưa biết cái nút là gì. Giờ bạn đã dựng được máy nhắc hẹn, sổ bán hàng, trung tâm nhận yêu cầu.
+Bài thi cuối khóa không có điểm, không có giám khảo. Chỉ có một câu: bạn có một quy trình chạy thật cho việc thật của mình chưa?
+== Ngày một: chọn việc | calm
+@ paper : bot 13 point ; table "Chọn việc như vầy,Đừng chọn|Làm mỗi ngày hoặc mỗi tuần,Một năm một lần|Nói được bằng 5 câu,Phải suy nghĩ từng lần|Sai thì sửa được,Sai là mất tiền" 63
+Ngày một, chọn việc. Việc bạn làm đều, nói được bằng năm câu, và lỡ sai thì sửa được. Đừng tham, chọn đúng một việc nhỏ.
+@ paper : bot 13 happy ; card "Chưa biết chọn gì?|Nhắc học sinh nộp bài|Báo tiền điện, tiền nhà mỗi tháng|Gom đơn trong ngày thành 1 thư|Nhắc sinh nhật khách quen" 63 c=blue
+Chưa biết chọn gì thì lấy một trong bốn việc này. Nhắc học sinh nộp bài. Báo tiền điện. Gom đơn trong ngày. Hay nhắc sinh nhật khách quen.
+== Ngày hai: vẽ ra giấy | happy
+@ paper : bot 13 point ; steps "Điền vào chỗ trống|Khi nào thì bắt đầu?|Lấy thông tin ở đâu?|Bỏ ai, giữ ai?|Làm gì với họ?|Báo cho ai?" 63
+Ngày hai, chưa mở máy vội. Lấy giấy, trả lời năm câu. Khi nào bắt đầu? Lấy thông tin ở đâu? Giữ ai, bỏ ai? Làm gì với họ? Và báo cho ai?
+@ paper : bot 13 think ; table "Câu trả lời,Nút cần dùng|Mỗi sáng / khách gửi phiếu,Schedule / Form|Trong sổ,Data Table|Chỉ người chưa trả lời,Filter / If|Gửi thư,Send Email|Ghi lại đã làm,Data Table" 63
+Mỗi câu trả lời là một nút bạn đã học. Mỗi sáng là nút Schedule. Trong sổ là Data Table. Chỉ người chưa trả lời là Filter. Ghép lại, bạn có quy trình.
+== Ngày ba, ngày bốn: dựng | happy
+@ paper : bot 9 point happy s0.85 ; view "n31c" zoom="14,8,86,86"
+Ngày ba và bốn, dựng từng nút. Nối một nút, bấm chạy, nhìn kết quả, rồi mới nối nút sau. Nhiều quy trình tốt chỉ có năm nút, như cái máy nhắc hẹn này.
+@ paper : bot 13 happy ; steps "Mỗi khi kẹt|Xem bảng 10 lỗi ở bài 49|Lấy mẫu gần giống về sửa|Hỏi AI, kèm lời nhắn lỗi" 63
+Kẹt thì mở bảng mười lỗi. Hoặc lấy một mẫu gần giống về sửa. Không ai bắt bạn dựng từ số không.
+== Ngày năm: cố ý làm hỏng | mystery
+@ paper : bot 14 pointup ; steps "Năm phép thử|Để trống một ô|Gửi hai lần|Tên thật dài, có dấu|Ngày không có ai cả|Người nhận là chính mình" 63 c=red
+Ngày năm vui nhất: cố ý làm hỏng. Để trống một ô. Gửi hai lần. Tên thật dài. Hôm không có ai thì sao? Và mọi lá thư thử đều gửi cho chính bạn.
+== Ngày sáu: mời người khác thử | happy
+@ room : woman 18 happy c=pink phone ; granny 76 happy ; "Má bấm thử giùm con" 46 y12 s0.9
+Ngày sáu, đưa cho một người không biết gì về n8n. Ngồi nhìn, đừng chỉ. Họ khựng lại chỗ nào thì sửa chỗ đó.
+== Ngày bảy: giao cho máy | happy
+@ paper : bot 13 point ; steps "Trước khi bấm Publish|Đã đặt tên nút, dán ghi chú|Đã gắn người gác lỗi|Đã xuất một bản sao|Đã có cách tắt nhanh" 63
+Ngày bảy, kiểm bốn điều. Nút có tên rõ ràng. Có người gác lỗi. Có một bản sao. Và bạn biết cách tắt nhanh khi có chuyện. Rồi bấm Publish.
+@ paper : bot 13 happy ; table "Tuần đầu,Làm gì|Mỗi tối,Mở Executions / tìm dòng đỏ|Cuối tuần,Đếm số giờ đỡ được|Sau 1 tháng,Giữ / sửa / hoặc bỏ" 63
+Tuần đầu, mỗi tối liếc lịch sử một lần. Cuối tuần, đếm xem đỡ được mấy giờ. Sau một tháng, nếu nó không giúp gì thì bỏ. Bỏ cũng là một quyết định giỏi.
+== Học xong rồi đi đâu? | calm
+@ paper : bot 13 think ; card "Chặng tiếp theo|Gắn AI vào quy trình|Cho máy đọc và phân loại thư|Cho máy soạn nháp, người duyệt" 63 c=blue
+Tới giờ, máy của bạn mới chỉ làm theo luật. Chặng sau, mình sẽ gắn AI vào: cho nó đọc thư, phân loại, soạn nháp. Nhưng người vẫn là người bấm gửi.
+@ shop : woman 16 happy c=pink ; man 78 happy c=blue ; 🍞 46 y56 s1.0 ; "Giờ rảnh để nói chuyện với khách" 48 y12 s0.8
+Nhớ lại tiệm bánh ở bài một: người nhào bột, người nướng, người đóng hộp. Giờ tiệm có thêm mấy người thợ không biết mệt, lo hết việc lặp lại.
+Còn bạn có thời giờ làm việc mà máy không làm được: hỏi khách quen hôm nay có khỏe không.
+@ yellow : bot 24 up happy ; "Gửi Miu xem bài thi nhé!" 62 y20 s0.85
+Dựng xong, viết ở phần bình luận: quy trình của bạn làm việc gì, và đỡ được mấy giờ. Miu đọc hết.
+Hết khóa n8n từ số không. Cảm ơn bạn đã đi cùng, và hẹn gặp ở chặng sau.

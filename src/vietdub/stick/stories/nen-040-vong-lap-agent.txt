@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #40: Vòng lặp của agent: nghĩ, làm, nhìn lại
+about: Agent làm việc theo vòng: nghĩ, làm, nhìn lại, cho tới khi xong hoặc bị dừng.
+series: Khái niệm AI trong 3 phút | 40
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, AI agent hoạt động, vòng lặp agent
+short: 2-3 | Agent tự làm việc / bằng 3 bước lặp lại | Bên trong AI agent: nghĩ, làm, nhìn lại
+== Tìm chìa khóa | happy
+@ room : man 18 think c=blue ; 🛋️ 46 y58 s1.2 ; 🔑 74 y62 s0.7 ; "Trong túi? Không... Dưới ghế?" 56 y12 s0.8
+Bạn tìm chìa khóa thế nào? Nghĩ: chắc trong túi áo. Lục thử. Không có. Nghĩ lại: dưới ghế. Cúi xuống nhìn. Đây rồi. Bạn vừa chạy vòng lặp của một agent đó.
+== Ba bước | happy
+@ paper : bot 13 point ; steps "Một vòng của agent|Nghĩ: bước tiếp theo là gì?|Làm: dùng một công cụ|Nhìn: kết quả ra sao?|Chưa xong thì quay lại" 63
+Agent làm đúng ba bước. Nghĩ: bước tiếp theo là gì? Làm: dùng một công cụ. Nhìn: kết quả ra sao? Chưa xong thì quay lại từ đầu.
+@ paper : bot 13 happy ; table "Vòng,Nghĩ,Làm,Nhìn|1,Cần lịch họp,Mở lịch,Thứ Ba trống|2,Cần phòng,Xem phòng,Phòng 2 trống|3,Đủ rồi,Soạn thư mời,Chờ bạn duyệt" 62
+Ví dụ bạn dặn: đặt giùm cuộc họp tuần sau. Vòng một, nó mở lịch, thấy thứ Ba trống. Vòng hai, xem phòng. Vòng ba, soạn thư mời rồi chờ bạn duyệt.
+== Khác gì quy trình cố định? | calm
+@ paper : bot 13 think ; table "Quy trình n8n,Agent|Đường ray vẽ sẵn,Tự tìm đường|Lần nào cũng giống,Mỗi lần một khác|Rẻ / dễ đoán,Linh hoạt / khó đoán hơn" 63
+Quy trình như n8n là tàu chạy trên đường ray vẽ sẵn. Agent là người lái xe, tự tìm đường. Tắc đường thì nó rẽ. Nhưng cũng có khi nó rẽ vào ngõ cụt.
+== Khi nó chạy vòng vòng | tense
+@ street : bot 20 sad spin ; "Thử lại... thử lại... thử lại..." 56 y14 s0.85
+Lỗi đặc trưng của agent là chạy vòng vòng: thử một cách hỏng, rồi thử lại y cách đó, mãi không thôi. Mỗi vòng là mỗi lần tốn tiền.
+@ paper : bot 14 pointup ; card "Ba cái phanh|Tối đa bao nhiêu vòng|Tối đa bao nhiêu tiền|Việc không lùi được: phải hỏi người" 63 c=red
+Nên luôn gắn ba cái phanh. Tối đa mấy vòng. Tối đa bao nhiêu tiền. Và việc nào làm rồi không lùi được, như gửi, xóa, trả tiền, thì phải dừng lại hỏi người.
+@ paper : bot 13 happy ; steps "Giao việc cho agent|Nói rõ xong là thế nào|Cho đúng công cụ cần dùng|Bảo nó kể lại từng bước" 63 c=green
+Giao việc thì nói rõ: thế nào là xong. Cho đúng công cụ nó cần, đừng đưa cả chùm chìa khóa. Và bảo nó kể lại đã làm gì.
+@ yellow : bot 24 up happy ; "Nghĩ, làm, nhìn lại" 62 y20 s1.0
+Nhớ ba chữ: nghĩ, làm, nhìn lại.
+Bài sau: kể lại lịch sử AI bằng mười câu chuyện nhỏ. Theo dõi Miu nhé.

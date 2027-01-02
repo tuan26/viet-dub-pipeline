@@ -1,0 +1,89 @@
+{
+  "name": "Bài 35a: Khi có lỗi thì báo",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "169dfc18-3755-50c3-bf12-a2936a73862c",
+      "name": "Khi có quy trình hỏng",
+      "type": "n8n-nodes-base.errorTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "tin",
+              "value": "=Quy trình '{{ $json.workflow.name }}' hỏng ở nút '{{ $json.execution.lastNodeExecuted }}'. Lý do: {{ $json.execution.error.message }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "686e4372-c04b-5aa3-942c-47214d695b80",
+      "name": "Soạn tin báo lỗi",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "chutiem@example.com",
+        "subject": "=MÁY HỎNG: {{ $('Khi có quy trình hỏng').item.json.workflow.name }}",
+        "emailFormat": "text",
+        "text": "={{ $json.tin }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "ae91cf41-795d-5c48-b642-bcc7315bdd16",
+      "name": "Báo cho chủ tiệm",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        480,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Khi có quy trình hỏng": {
+      "main": [
+        [
+          {
+            "node": "Soạn tin báo lỗi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Soạn tin báo lỗi": {
+      "main": [
+        [
+          {
+            "node": "Báo cho chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

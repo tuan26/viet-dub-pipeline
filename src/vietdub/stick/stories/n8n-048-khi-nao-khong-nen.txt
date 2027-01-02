@@ -1,0 +1,26 @@
+title: n8n từ số 0 #48: Khi nào KHÔNG nên tự động hóa?
+about: Năm loại việc nên để người làm, và cách tính xem có đáng tự động hóa không.
+series: n8n từ số 0 | 48
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, có nên tự động hóa, tự động hóa công việc
+short: 2-3 | Đừng tự động hóa / 5 việc này | 5 việc KHÔNG nên giao cho máy
+== Thư chia buồn tự động | tense
+@ office : woman 18 sad sit c=red phone ; "Chào {ten}, chúng tôi rất tiếc..." 58 y14 s0.8
+Một khách có chuyện buồn, và nhận được lá thư: chào, tên khách, chúng tôi rất tiếc. Máy quên điền tên. Có những lá thư không nên để máy viết.
+== Năm việc để người làm | calm
+@ paper : bot 13 point ; table "Việc,Vì sao|Xin lỗi / chia buồn,Cần người thật|Chuyển tiền / ký tên,Sai là mất|Xóa dữ liệu,Không lấy lại được|Chấm người / đuổi người,Không được đoán|Việc mỗi năm 1 lần,Tốn công hơn làm tay" 63
+Năm loại. Xin lỗi và chia buồn: cần người thật. Chuyển tiền, ký tên: sai là mất. Xóa dữ liệu: không lấy lại được. Chấm điểm con người: không được đoán. Và việc một năm làm một lần.
+== Tính thử xem có đáng | happy
+@ paper : bot 13 think ; table "Việc,Mỗi tháng,Dựng,Đáng?|Nhắc hẹn,10 giờ,4 giờ,Có|In thiệp,10 phút,4 giờ,Không" 62
+Cách tính rất đơn giản: mỗi tháng việc đó tốn mấy giờ, dựng máy mất mấy giờ. Nhắc hẹn mỗi ngày thì đáng. In thiệp cuối năm thì làm tay cho rồi.
+Mà nhớ tính cả giờ chăm sóc. Quy trình nào cũng có ngày hỏng, cũng có ngày phải sửa.
+== Làm tay trước đã | happy
+@ office : woman 16 happy sit c=green ; 📋 44 y56 s1.0 ; ✍️ 58 y56 s0.9 ; "Làm tay 10 lần đã" 58 y12 s1.0
+Chưa làm tay quen thì đừng giao cho máy. Làm tay mười lần, bạn mới biết khách hay hỏi gì, chỗ nào hay sai. Tự động hóa một việc đang lộn xộn thì chỉ lộn xộn nhanh hơn.
+== Nửa máy nửa người | calm
+@ paper : bot 13 happy ; steps "Cách hay nhất thường là|Máy gom thông tin|Máy soạn nháp|Người đọc và bấm gửi" 63 c=green
+Và không phải chỉ có hai đường. Cách hay nhất thường là một nửa: máy gom thông tin, máy soạn nháp, còn người đọc rồi mới bấm gửi.
+@ yellow : bot 24 up happy ; "Bài tập: 3 việc giữ lại" 62 y20 s0.8
+Bài tập: viết ra ba việc bạn sẽ luôn tự làm, dù máy có giỏi tới đâu.
+Bài sau: mười lỗi người mới nào cũng gặp. Theo dõi n8n từ số không nhé.

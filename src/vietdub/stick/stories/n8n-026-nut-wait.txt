@@ -1,0 +1,31 @@
+title: n8n từ số 0 #26: Nút Wait: nghỉ một chút rồi làm tiếp
+about: Nút Wait cho quy trình nghỉ vài giây hay vài ngày rồi làm tiếp đúng chỗ đang dở.
+series: n8n từ số 0 | 26
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Wait n8n, hẹn giờ nhắc khách
+short: 2-5 | Dặn máy: / 2 ngày nữa nhắc khách | Nút Wait n8n: nghỉ rồi làm tiếp
+== Để mai nhắc, rồi quên luôn | calm
+@ shop : woman 18 think c=pink ; 📝 44 y56 s0.9 ; "Hai ngày nữa nhắc chị Lan" 58 y14 s0.85
+Chị Lan hỏi giá bánh rồi im. Bạn tự dặn: hai ngày nữa nhắc lại. Hai ngày sau, bạn quên. Chị Lan mua chỗ khác.
+== Một nút biết chờ | happy
+@ paper : bot 9 point happy s0.85 ; view "n26a" ring="57.6,44.7,8.6,15" zoom="36.9,27.2,50,50"
+Nút Wait làm đúng một việc: đứng lại. Nút đầu gửi lời chào. Nút Wait đứng đợi. Hết giờ, nút cuối mới gửi lời nhắc.
+@ paper : bot 9 point happy s0.85 ; view "n26d" ring="32,28,36,21" zoom="27,14,48,48"
+Lúc tập, mình đặt hai mươi giây cho nhanh. Bấm chạy, nhìn nút Wait sáng lên, và đợi.
+@ paper : bot 9 up happy s0.85 ; view "n26c" ring="68.8,20,28.9,13" zoom="48,6,52,52"
+Lời chào đi lúc mười bốn giờ ba mươi bốn phút năm mươi bốn giây. Lời nhắc đi sau đó đúng hai mươi giây.
+@ paper : bot 9 point happy s0.85 ; view "n26e" ring="32,28,36,21" zoom="27,14,48,48"
+Chạy đúng rồi thì đổi giây thành ngày: số hai, và chữ Days.
+== Chờ hai ngày thì có phải bật máy không? | mystery
+@ room night : bot 20 sleepy ; 💻 46 y56 s1.0 ; ⏰ 66 y54 s1.0 ; "Tắt máy thì sao?" 56 y14 s0.9
+Chờ lâu thì n8n cất việc dở dang vào sổ, chứ không đứng ôm khư khư. Nhưng tới giờ nhắc mà n8n đang tắt thì không ai nhắc cả.
+Nên lúc đến hẹn, máy chạy n8n phải đang bật. Mình sẽ nói về máy chủ ở bài bốn mươi bốn.
+== Nhưng chị Lan đã mua rồi thì sao? | tense
+@ paper : bot 14 pointup ; steps "Trước khi nhắc|Chờ 2 ngày|Mở sổ xem: khách đã mua chưa?|Chưa mua thì mới nhắc" 63 c=red
+Nguy hiểm nhất là nhắc người đã mua. Nên sau khi chờ, hãy mở sổ xem lại, dùng nút If: chưa mua thì mới nhắc.
+@ paper : bot 13 think ; table "Cách,Hợp khi|Nút Wait,Chờ ngắn / ít khách|Chuông mỗi sáng + sổ,Chờ nhiều ngày / nhiều khách" 63
+Còn nếu có nhiều khách, chờ nhiều ngày, thì nên làm kiểu khác: mỗi sáng mở sổ, xem hôm nay tới lượt ai. Mình sẽ dựng nó ở bài ba mươi mốt.
+@ yellow : bot 24 up happy ; "Bài tập: pha trà 3 phút" 62 y20 s0.8
+Bài tập: làm một quy trình nhắc bạn vớt trà sau ba phút. Nhỏ thôi, nhưng bạn sẽ dùng thật.
+Bài sau: cho n8n đi hỏi một trang khác. Theo dõi n8n từ số không nhé.

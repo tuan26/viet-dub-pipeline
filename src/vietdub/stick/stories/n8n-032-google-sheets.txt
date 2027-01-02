@@ -1,0 +1,34 @@
+title: n8n từ số 0 #32: Nối Google Sheets với n8n
+about: Nối n8n với Google Sheets trên máy nhà: vì sao hơi lâu, làm theo thứ tự nào.
+series: n8n từ số 0 | 32
+source: n8n Docs | https://docs.n8n.io/
+source: Google: Manage App Audience | https://support.google.com/cloud/answer/15549945
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n Google Sheets, kết nối Google
+short: 4-6 | Nối Google Sheets / khó một lần, xài cả năm | Nối n8n với Google Sheets, không lạc đường
+== Cả nhà cùng xem một cuốn sổ | happy
+@ shop : woman 16 happy c=pink phone ; man 76 happy c=blue phone ; 📊 46 y50 s1.3 ; "Ai cũng thấy đơn mới" 48 y12 s0.9
+Cuốn sổ trong n8n chỉ mình bạn xem. Google Sheets thì cả nhà cùng mở, ở đâu cũng xem được. Bài này hơi dài dòng lúc nối, nhưng nối một lần là xài mãi.
+== Vì sao phải làm nhiều bước? | calm
+@ paper : bot 13 point ; card "Google cần biết ba điều|Ứng dụng nào xin vào?|Xin vào đâu: bảng tính?|Ai cho phép: chính bạn" 63 c=blue
+Google không cho máy lạ tự vào nhà bạn. Nên mình phải khai: tôi có một ứng dụng nhỏ, nó xin đụng vào bảng tính, và chính tôi cho phép.
+Nếu dùng n8n Cloud thì họ khai sẵn rồi, chỉ việc bấm đăng nhập. Máy nhà thì tự khai.
+== Bốn chặng | happy
+@ paper : bot 13 point ; steps "Trên Google Cloud|Tạo một dự án|Bật Google Sheets API và Drive API|Khai tên, thêm email mình làm người thử|Tạo chìa OAuth kiểu Web" 63
+Vào trang Google Cloud. Một: tạo dự án. Hai: bật hai thứ là Google Sheets và Google Drive. Ba: khai tên ứng dụng, thêm email của chính bạn vào danh sách người thử. Bốn: tạo chìa khóa kiểu Web.
+@ paper : bot 9 point happy s0.85 ; view "n32c" ring="32,40,51,15" zoom="30,20,56,56"
+Lúc tạo chìa, Google hỏi địa chỉ quay về. Chép y nguyên dòng OAuth Redirect URL trong n8n, không thừa không thiếu một chữ.
+@ paper : bot 9 point happy s0.85 ; view "n32c" ring="32,59,51,26" zoom="28,38,60,60"
+Rồi đem hai mã Google đưa cho, dán vào Client ID và Client Secret, và bấm đăng nhập.
+== Ghi dòng đầu tiên | happy
+@ paper : bot 9 point happy s0.85 ; view "n32a" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
+Sau đó thì nhẹ nhàng. Kéo nút Google Sheets vào cuối dây chuyền.
+@ paper : bot 9 point happy s0.85 ; view "n32b" ring="32.8,42,34.6,30" zoom="27,30,50,50"
+Việc cần làm chọn Append Row, nghĩa là thêm dòng. Rồi chọn tệp, chọn trang. Tên cột trong bảng phải trùng với tên ô dữ liệu.
+== Chỗ hay kẹt | tense
+@ paper : bot 13 point ; table "Thấy gì,Sửa sao|redirect_uri_mismatch,Chép lại địa chỉ quay về|access_denied,Thêm email vào người thử|7 ngày lại bị hỏi,Bấm Publish app rồi đăng nhập lại" 63 c=red
+Ba chỗ hay kẹt. Báo sai địa chỉ quay về: chép lại cho đúng. Báo từ chối: bạn quên thêm email của mình vào người thử. Cứ bảy ngày lại đòi đăng nhập: ứng dụng còn ở chế độ thử, hãy bấm Publish app.
+@ paper : bot 14 pointup ; card "Nói thật với bạn|Phần bên Google: Miu theo tài liệu|Nút có thể nằm chỗ khác|Chưa cần thì dùng sổ của n8n|Đừng cho ai xem Client Secret" 63 c=orange
+Nói thật: phần bên Google, Miu đi theo tài liệu, chưa nối tài khoản thật để quay. Màn hình của họ cũng hay đổi, nên nút có thể nằm chỗ khác. Nếu chưa cần nhiều người xem, cứ dùng cuốn sổ trong n8n như bài mười sáu.
+@ yellow : bot 24 up happy ; "Bài tập: thêm 1 dòng" 62 y20 s0.8
+Bài tập: nối xong, chỉ cần ghi được đúng một dòng vào bảng tính. Một dòng thôi là đã thắng.
+Bài sau: có đơn mới là điện thoại kêu. Theo dõi n8n từ số không nhé.

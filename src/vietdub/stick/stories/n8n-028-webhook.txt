@@ -1,0 +1,31 @@
+title: n8n từ số 0 #28: Webhook là gì? Cái chuông cửa của quy trình
+about: Webhook là cái chuông cửa: dịch vụ khác bấm vào là quy trình của bạn chạy.
+series: n8n từ số 0 | 28
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, webhook là gì, webhook n8n
+short: 3-5 | Webhook là gì? / Là cái chuông cửa | Webhook dễ hiểu: cái chuông cửa của n8n
+== Đừng chạy ra cửa mỗi phút | happy
+@ room : man 18 sad c=blue walk ; 🚪 62 y54 s1.3 ; "Có ai chưa? Có ai chưa?" 46 y12 s0.9
+Bạn đợi người giao hàng. Cách một: mỗi phút chạy ra cửa nhìn một lần. Cách hai: gắn cái chuông, rồi ngồi uống trà. Webhook là cái chuông đó.
+== Hai bài, hai chiều | calm
+@ paper : bot 13 point ; table "HTTP Request,Webhook|Mình đi hỏi,Người ta tới gọi|Mỗi 8 giờ sáng,Có việc là chạy liền|Bài trước,Bài này" 63
+Bài trước, mình đi hỏi người ta. Bài này ngược lại: có chuyện thì người ta tới gọi mình.
+== Gắn chuông | happy
+@ paper : bot 9 point happy s0.85 ; view "n28b" ring="32.5,28,35.5,8" zoom="27,12,48,48"
+Thêm nút Webhook, nó cho bạn một địa chỉ. Ai mở địa chỉ này là chuông kêu.
+@ paper : bot 9 point happy s0.85 ; view "n28c" ring="36.9,44.7,8.6,15" zoom="16.2,27.2,50,50"
+Bấm Execute, máy đứng đợi: đang chờ bạn bấm chuông đây.
+@ paper : bot 9 up happy s0.85 ; view "n28d" ring="0,3,35,6" zoom="0,0,50,50"
+Mở địa chỉ đó, kèm tên và món. Máy đáp liền: chào Lan, tiệm đã nhận bánh su. Vậy là một trang khác vừa gọi được quy trình của bạn.
+== Hai địa chỉ, đừng nhầm | tense
+@ paper : bot 14 pointup ; table "Test URL,Production URL|Để thử,Để dùng thật|Chỉ kêu sau khi bấm Execute,Kêu suốt khi đã Publish|Có chữ webhook-test,Chỉ có chữ webhook" 63
+Lỗi số một: đưa nhầm địa chỉ thử cho người ta. Địa chỉ thử chỉ kêu đúng lúc bạn đang bấm thử. Muốn dùng thật thì bấm Publish, và lấy địa chỉ Production.
+@ paper : bot 13 think ; card "Còn chữ localhost thì sao?|Chỉ máy bạn bấm được|Người ngoài không thấy chuông|Muốn vậy: cần máy chủ, bài 45" 63 c=orange
+Và nếu địa chỉ có chữ localhost thì chỉ máy của bạn bấm được. Muốn người ngoài bấm, cần đưa n8n lên máy chủ.
+== Chuông cũng cần khóa | tense
+@ paper : bot 14 pointup sad ; steps "Trước khi treo chuông ra đường|Bật Authentication|Kiểm tra dữ liệu gửi vào|Không đưa địa chỉ lên mạng" 63 c=red
+Chuông treo ngoài đường thì ai cũng bấm được, kể cả người phá. Nên bật mục Authentication, và luôn kiểm tra dữ liệu người ta gửi vào.
+@ yellow : bot 24 up happy ; "Bài tập: tự bấm chuông" 62 y20 s0.8
+Bài tập: tải mẫu về, bấm Execute, rồi mở địa chỉ thử với tên của bạn.
+Bài sau: chìa khóa các dịch vụ thì cất ở đâu. Theo dõi n8n từ số không nhé.

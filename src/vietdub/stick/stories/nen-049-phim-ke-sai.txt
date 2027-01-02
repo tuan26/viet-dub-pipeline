@@ -1,0 +1,31 @@
+title: Khái niệm AI trong 3 phút #49: 5 điều phim ảnh kể sai về AI
+about: Năm điều phim ảnh kể sai về AI, và chuyện thật đáng để ý hơn.
+series: Khái niệm AI trong 3 phút | 49
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, AI trong phim, hiểu lầm về AI
+short: 2-3 | Phim kể AI nổi loạn / chuyện thật thì khác | 5 điều phim ảnh kể sai về AI
+== Tắt phim rồi vẫn sợ | happy
+@ room night : student 18 scared sit ; 📺 50 y52 s1.5 ; 🍿 72 y60 s0.8 ; "Cái loa nhà mình có nghe không?" 56 y10 s0.75
+Xem xong phim robot nổi loạn, bạn nhìn cái loa trên kệ mà rợn người. Bình tĩnh. Phim cần gay cấn, nên hay kể sai năm điều này.
+== Một. Nó có mắt đỏ và có hình người | happy
+@ paper : bot 13 point ; table "Trong phim,Ngoài đời|Robot mắt đỏ,Dòng chữ trong khung chat|Một con biết hết,Nhiều cái / mỗi cái một việc" 63
+Một: trong phim, AI là con robot mắt đỏ. Ngoài đời, nó là cái khung chat, là bộ lọc thư rác, là bản đồ chỉ đường. Chẳng có mắt nào hết.
+== Hai. Nó tự nhiên tỉnh dậy | mystery
+@ lab night : bot 20 shock ; 💡 46 y38 s1.2 ; "Ta... đã thức tỉnh!" 60 y12 s1.0
+Hai: một đêm mưa, nó tỉnh dậy và có ước mơ. Ngoài đời, nó nói tôi buồn, vì nó đã đọc rất nhiều người viết tôi buồn. Chưa có bằng chứng rằng nó cảm thấy gì, dù vẫn có người nghiên cứu nghiêm túc chuyện này.
+== Ba. Nó ghét con người | tense
+@ paper : bot 13 think ; table "Phim sợ,Nên để ý|Nó ghét mình,Mình dặn sai mà nó làm y vậy|Nó muốn chiếm thế giới,Người xấu dùng nó để lừa|Nó nói dối có ý đồ,Nó nói sai mà rất tự tin" 63
+Ba: nó ghét con người. Chuyện đáng lo thật thì kém kịch tính hơn: mình dặn không rõ mà nó làm đúng y như vậy. Người xấu dùng nó để lừa. Hay nó nói sai mà giọng rất tự tin.
+== Bốn. Nó không bao giờ sai | happy
+@ office : bot 20 happy ; 📊 48 y54 s1.1 ; "Chính xác 99,97%!" 62 y14 s1.0
+Bốn: trong phim nó tính không sai một li. Ngoài đời, nó từng đếm sai chữ r trong chữ dâu tây.
+== Năm. Một mình nó làm tất cả | calm
+@ paper : bot 13 happy ; card "Đằng sau một câu trả lời|Hàng nghìn kỹ sư|Người gán nhãn, người chấm bài|Hàng triệu người đã viết ra chữ" 63 c=blue
+Năm: một thiên tài làm ra nó trong căn hầm. Ngoài đời là hàng nghìn kỹ sư, những người ngồi chấm bài ngày này qua ngày khác, và hàng triệu người đã viết ra chữ cho nó học.
+== Phim đúng chỗ nào? | mystery
+@ paper : bot 14 pointup ; card "Phim hỏi đúng câu|Ai cầm công tắc?|Ai chịu trách nhiệm?|Việc gì không nên giao cho máy?" 63 c=orange
+Nhưng phim hỏi đúng mấy câu. Ai cầm công tắc? Sai thì ai chịu? Việc gì không nên giao cho máy? Mấy câu đó thì không cần robot mắt đỏ cũng phải trả lời.
+@ yellow : bot 24 up happy ; "Bớt sợ, bớt mơ, hỏi cho đúng" 62 y20 s0.75
+Nhớ một câu: bớt sợ, bớt mơ, và hỏi cho đúng.
+Bài sau là bài cuối: hai mươi câu hỏi nhanh. Theo dõi Miu nhé.

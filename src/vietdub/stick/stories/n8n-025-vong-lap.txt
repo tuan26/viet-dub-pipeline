@@ -1,0 +1,31 @@
+title: n8n từ số 0 #25: Xử lý lần lượt từng nhóm: nút Loop
+about: Nút Loop chia danh sách dài thành từng nhóm nhỏ, có nghỉ giữa các lượt.
+series: n8n từ số 0 | 25
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Loop n8n, Split in Batches
+short: 4-6 | Gửi 100 người một lúc / là bị khóa? | Nút Loop trong n8n: làm từng nhóm nhỏ
+== Một trăm lá thư trong một giây | tense
+@ office : man 18 shock sit c=blue ; 📨 42 y40 s0.8 drop ; 📨 54 y44 s0.8 drop ; 📨 66 y40 s0.8 drop ; "Gửi quá nhanh, tạm khóa!" 58 y12 s0.85
+Bạn có một trăm khách cần báo. Máy gửi một trăm lá thư trong một giây. Dịch vụ thư nghĩ bạn là kẻ rải thư rác, và khóa lại.
+== Khoan, có khi bạn không cần nút này | calm
+@ paper : bot 13 point ; card "n8n tự làm cho từng dòng|6 đơn vào|Nút sau chạy đủ 6 lần|Không cần vòng lặp" 63 c=blue
+Trước hết, tin vui: n8n vốn tự làm cho từng dòng. Sáu đơn vào thì nút sau viết đủ sáu lời nhắn. Không cần lặp gì cả.
+@ paper : bot 9 think s0.85 ; view "n25b" ring="32.8,20,34.6,7.5" zoom="27,8,48,48"
+Chính nút Loop cũng nhắc bạn ở dòng chữ vàng: có thể bạn không cần tôi đâu. Hiếm có món đồ nào thật thà vậy.
+== Khi nào thì cần? | happy
+@ paper : bot 13 point ; steps "Cần Loop khi|Phải nghỉ giữa các lượt|Mỗi lần chỉ được gửi vài dòng|Danh sách dài, sợ nghẽn" 63
+Bạn cần nó khi phải nghỉ giữa các lượt, khi nơi nhận chỉ cho gửi vài dòng mỗi lần, hoặc khi danh sách quá dài.
+@ paper : bot 9 point happy s0.85 ; view "n25a" ring="48,49.9,7.8,13.6" zoom="35,25,62,62"
+Nút này có hai cửa ra. Cửa loop là còn việc, đi làm tiếp. Cửa done là hết việc, đi ra ngoài.
+@ paper : bot 9 point happy s0.85 ; view "n25a" ring="64,56,31,24" zoom="35,25,62,62"
+Ở nhánh loop: viết lời nhắn cho hai khách, nghỉ một giây, rồi kéo dây vòng trở lại đầu. Nó lấy hai khách tiếp theo.
+@ paper : bot 9 up happy s0.85 ; view "n25c" ring="68.8,33,28.9,14" zoom="48,10,52,52"
+Sáu khách, mỗi lượt hai người, ba lượt là xong. Rồi cửa done mở, và máy báo: đã nhắn sáu khách.
+== Lỗi hay gặp | tense
+@ paper : bot 14 pointup sad ; card "Ba lỗi quen mặt|Quên kéo dây vòng về|Nối báo cáo vào cửa loop|Không đặt thời gian nghỉ" 63 c=red
+Ba lỗi quen mặt. Quên kéo dây vòng về, nên chỉ làm được một lượt. Nối báo cáo nhầm vào cửa loop, nên nhận ba báo cáo. Và quên đặt thời gian nghỉ.
+Với lại, chỉ gửi cho người đã đồng ý nhận tin. Chia nhóm nhỏ không làm thư rác thành thư tử tế đâu.
+@ yellow : bot 24 up happy ; "Bài tập: đổi 2 thành 3" 62 y20 s0.8
+Bài tập: đổi mỗi lượt từ hai thành ba khách. Đoán trước xem chạy mấy lượt, rồi bấm thử.
+Bài sau: dặn máy nghỉ hai ngày rồi mới nhắc khách. Theo dõi n8n từ số không nhé.

@@ -39,7 +39,7 @@ Giờ thử trọn một vòng. Gửi một phiếu mới. Mở sổ xem có th�
 @ paper : bot 13 sad ; card "Miu nói thật|Nó đếm cả sổ, chưa lọc riêng hôm nay|Báo cáo còn nằm trong n8n|Tắt máy là nghỉ" 63 c=orange
 Miu nói thật ba chỗ còn dở. Nó đang đếm cả cuốn sổ, chưa lọc riêng phiếu của hôm nay. Báo cáo viết xong vẫn nằm trong n8n, chưa gửi đi đâu. Và máy tính tắt là nó nghỉ.
 Không sao. Một thứ nhỏ mà chạy được, tốt hơn một thứ hoàn hảo nằm trong đầu.
-@ paper : bot 13 happy ; table "Chỗ dở,Sẽ học ở|Lọc theo ngày,Bài 23|Gửi email / Telegram,Bài 30 / 33|Chạy khi tắt máy,Bài 45" 63
+@ paper : bot 13 happy ; table "Chỗ dở,Sẽ học ở|Lọc theo ngày,Bài 23|Gửi email / báo đơn mới,Bài 30 / 33|Chạy khi tắt máy,Bài 45" 63
 Ba chỗ dở đó, ba bài sau sẽ chữa. Bài hai mươi ba học về ngày tháng. Bài ba mươi và ba mươi ba gửi báo cáo ra ngoài. Bài bốn mươi lăm đưa lên máy chủ.
 @ room clear : woman 16 happy c=pink ; granny 34 happy ; man 52 happy c=blue ; bot 72 up happy ; "Mình tự dựng đó!" 50 y12 s1.0
 Hai mươi mốt bài trước, bạn còn sợ cái màn hình đen. Giờ bạn có một hệ thống nhỏ của riêng mình.

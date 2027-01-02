@@ -1,0 +1,63 @@
+{
+  "name": "Bài 28: Cái chuông cửa",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "chuong-cua",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "743bcaaa-1a0f-549f-aedc-8868b294d5ac",
+      "name": "Chuông cửa",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "chuong-cua"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_dap",
+              "value": "=Chào {{ $json.query.ten }}, tiệm đã nhận: {{ $json.query.mon }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "f3e55f30-2bf3-54a1-95f6-a0ac5ae1e70d",
+      "name": "Trả lời khách",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Chuông cửa": {
+      "main": [
+        [
+          {
+            "node": "Trả lời khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

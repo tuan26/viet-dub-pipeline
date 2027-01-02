@@ -1,0 +1,28 @@
+title: n8n từ số 0 #40: Ghi chú trong quy trình: để 3 tháng sau còn hiểu
+about: Đặt tên nút và dán giấy ghi chú để ba tháng sau vẫn hiểu quy trình.
+series: n8n từ số 0 | 40
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, sticky note n8n, ghi chú quy trình
+short: 2-3 | 3 tháng sau / chính bạn không hiểu | Dán giấy ghi chú vào n8n: 2 phút, đỡ 2 giờ
+== Ai làm cái này vậy? | mystery
+@ office : man 18 think sit c=blue ; 💻 46 y56 s1.1 ; "Ai làm cái này... à, mình" 58 y14 s0.9
+Mở lại quy trình cũ, thấy tám nút tên là Code một, Code hai, Edit Fields ba. Ai làm mà kỳ vậy? À, chính mình, ba tháng trước.
+== Việc một: đặt tên nút | happy
+@ paper : bot 13 point ; table "Tên có sẵn,Tên tử tế|Code1,Đổi tiền thành số|If2,Khách đã trả lời chưa?|Edit Fields3,Viết lời nhắn" 63
+Trước hết, đặt tên nút bằng tiếng Việt. Bấm vào nút, nhấn phím F2, gõ tên. Nút hỏi thì đặt tên bằng câu hỏi. Đọc từ trái qua phải phải thành một câu chuyện.
+@ paper : bot 9 point happy s0.85 ; view "n40a" zoom="8,19,76,76"
+Rồi dán giấy ghi chú. Đây là cùng một quy trình, chia ba khúc, ba màu. Nhìn phát hiểu liền.
+== Việc hai: dán giấy | happy
+@ paper : bot 9 point happy s0.85 ; view "n40c" ring="11.5,30,38,43" zoom="5,12,70,70"
+Bấm chuột phải lên nền, chọn Add sticky note. Bấm đúp vào tờ giấy để viết. Dấu thăng ở đầu dòng làm chữ to lên.
+@ paper : bot 9 up happy s0.85 ; view "n40b" zoom="8,19,76,76"
+Kéo góc tờ giấy cho nó ôm trọn khúc đó. Giấy chỉ để đọc, không ảnh hưởng gì tới việc chạy.
+== Viết gì lên đó? | calm
+@ paper : bot 13 think ; card "Viết điều nhìn không thấy|Vì sao làm vậy|Đổi gì thì phải đổi kèm|Ai lo, hỏi ai|Ngày sửa gần nhất" 63 c=blue
+Đừng viết: nút này gửi email. Nhìn là biết rồi. Hãy viết điều nhìn không thấy: vì sao chờ hai ngày, đổi tên cột thì hỏng chỗ nào, ai là người lo.
+@ paper : bot 14 pointup ; card "Đừng viết lên giấy|Mật khẩu, khóa API|Số điện thoại khách|Chia sẻ tệp là giấy đi theo" 63 c=red
+Và đừng bao giờ ghi mật khẩu lên giấy. Bạn chia sẻ quy trình thì tờ giấy đi theo luôn.
+@ yellow : bot 24 up happy ; "Bài tập: 3 tờ giấy" 62 y20 s0.9
+Bài tập: mở quy trình lâu nhất của bạn, đặt lại tên mọi nút, dán ba tờ giấy.
+Bài sau là một bài lớn: trung tâm nhận yêu cầu cho lớp học, tiệm, quán. Theo dõi n8n từ số không nhé.

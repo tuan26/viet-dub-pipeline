@@ -1,0 +1,78 @@
+{
+  "name": "Bài 30: Gửi email có tên khách",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"email\": \"lan@example.com\", \"mon\": \"Bánh kem\", \"ngay\": \"10/01\"} },\n  { json: {\"ten\": \"Hạnh\", \"email\": \"hanh@example.com\", \"mon\": \"Bánh su\", \"ngay\": \"08/01\"} }\n];"
+      },
+      "id": "19e9c2ab-16d6-5001-9c32-4d7a7836d342",
+      "name": "Danh sách khách",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "={{ $json.email }}",
+        "subject": "=Tiệm bánh Miu: bánh của {{ $json.ten }} sẵn sàng ngày {{ $json.ngay }}",
+        "emailFormat": "text",
+        "text": "=Chào {{ $json.ten }},\n\n{{ $json.mon }} của mình sẽ xong ngày {{ $json.ngay }}. Cần đổi giờ thì trả lời thư này nhé.\n\nTiệm bánh Miu",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "606729ef-8575-57f9-b13e-46091fb4d261",
+      "name": "Gửi email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        440,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Danh sách khách",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Danh sách khách": {
+      "main": [
+        [
+          {
+            "node": "Gửi email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

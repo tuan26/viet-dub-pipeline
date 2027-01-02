@@ -1,0 +1,28 @@
+title: n8n từ số 0 #36: Thử lại khi lỗi: đừng vội bỏ cuộc
+about: Bật Retry On Fail để quy trình tự thử lại khi nơi khác đang bận.
+series: n8n từ số 0 | 36
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, retry n8n, thử lại khi lỗi
+short: 2-4 | Hỏng 2 lần / lần 3 được | Một nút gạt giúp n8n bớt hỏng vặt
+== Gọi máy bận thì gọi lại | calm
+@ room : granny 18 think phone ; "Máy bận... để lát gọi lại" 58 y14 s0.9
+Bà gọi cho cháu, máy bận. Bà có ngồi khóc không? Không, lát bà gọi lại. Vậy mà máy của mình, hỏi một lần không được là bỏ cuộc.
+== Một nút gạt | happy
+@ paper : bot 9 point happy s0.85 ; view "n36a" ring="32.5,50,35.5,30" zoom="27,40,52,52"
+Mở nút hay hỏng, sang thẻ Settings, gạt Retry On Fail. Thử tối đa ba lần, mỗi lần cách nhau hai nghìn mili giây, tức là hai giây.
+@ paper : bot 13 point ; table "Lần,Nơi kia trả lời|1,503: đang quá tải|2,503: đang quá tải|3,200: bột mì 18.000" 63
+Miu thử thật với một trang cố ý bận hai lần. Lần một, bận. Lần hai, bận. Lần ba, nó trả lời.
+@ paper : bot 9 up happy s0.85 ; view "n36b" ring="57.6,44.7,8.6,15" zoom="36.9,27.2,50,50"
+Nhìn trong n8n, chỉ thấy một dấu xanh. Bạn không hề biết nó đã phải hỏi tới ba lần.
+== Lỗi nào đáng thử lại? | calm
+@ paper : bot 13 think ; table "Thử lại có ích,Thử lại vô ích|Nơi kia đang bận,Sai mật khẩu|Mạng chập chờn,Sai địa chỉ|Hỏi nhanh quá,Thiếu ô dữ liệu" 63
+Bận, mạng chập chờn, hỏi nhanh quá: thử lại là được. Còn sai mật khẩu thì thử một trăm lần vẫn sai, có khi còn bị khóa tài khoản.
+== Chỗ nguy hiểm | tense
+@ shop : man 18 shock c=blue hold=📦 ; 📦 46 y64 s0.9 ; 📦 58 y64 s0.9 ; "Sao giao tới 3 cái?" 56 y12 s0.95
+Coi chừng những nút tạo đơn, chuyển tiền, gửi thư. Có khi lần một đã thành công rồi, chỉ là nó trả lời chậm. Thử lại là thành ba đơn.
+@ paper : bot 14 pointup ; card "Bật ở đâu?|Nút đi hỏi, đi lấy: bật|Nút gửi, tạo, trả tiền: cẩn thận|Hỏng hẳn thì báo bạn, bài 35" 63 c=red
+Nút đi hỏi, đi lấy thông tin thì bật thoải mái. Nút gửi đi hay tạo mới thì nghĩ kỹ. Và ba lần vẫn hỏng thì để người gác ở bài trước báo bạn.
+@ yellow : bot 24 up happy ; "Bài tập: bật 1 nút" 62 y20 s0.9
+Bài tập: tìm nút HTTP Request trong quy trình của bạn, bật Retry On Fail cho nó.
+Bài sau: hôm qua máy làm gì, xem ở đâu? Theo dõi n8n từ số không nhé.

@@ -1,0 +1,88 @@
+{
+  "name": "Bài 23: Ngày tháng",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "hom_nay",
+              "value": "={{ $today.toFormat('dd/MM/yyyy') }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "thu",
+              "value": "={{ $today.setLocale('vi').toFormat('cccc') }}",
+              "type": "string"
+            },
+            {
+              "id": "a2",
+              "name": "hom_qua",
+              "value": "={{ $today.minus({ days: 1 }).toFormat('dd/MM/yyyy') }}",
+              "type": "string"
+            },
+            {
+              "id": "a3",
+              "name": "bay_ngay_truoc",
+              "value": "={{ $today.minus({ days: 7 }).toFormat('dd/MM/yyyy') }}",
+              "type": "string"
+            },
+            {
+              "id": "a4",
+              "name": "cuoi_thang",
+              "value": "={{ $today.endOf('month').toFormat('dd/MM/yyyy') }}",
+              "type": "string"
+            },
+            {
+              "id": "a5",
+              "name": "con_may_ngay_toi_tet",
+              "value": "={{ DateTime.fromISO('2027-02-06').diff($today, 'days').days }}",
+              "type": "number"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "8f9f88d6-6a12-5794-8fcd-bc40a40fd773",
+      "name": "Lịch của tiệm",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        220,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Lịch của tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

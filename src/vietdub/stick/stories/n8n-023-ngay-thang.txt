@@ -1,0 +1,29 @@
+title: n8n từ số 0 #23: Ngày tháng trong n8n: hôm nay, hôm qua, 7 ngày trước
+about: Lấy ngày hôm nay, cộng trừ ngày và đổi cách viết ngày kiểu Việt Nam trong n8n.
+series: n8n từ số 0 | 23
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, ngày tháng n8n, toFormat
+short: 2-4 | 1/2 là ngày mấy? / Máy hiểu khác bạn | Ngày tháng trong n8n: 4 mẫu chép là chạy
+== Mùng một tháng hai hay mùng hai tháng một? | mystery
+@ office : man 18 think sit c=blue ; 📅 46 y54 s1.2 ; "01/02... ngày nào?" 60 y14 s0.9
+Trên giấy ghi: không một, không hai. Người Việt đọc là mùng một tháng hai. Người Mỹ đọc là mùng hai tháng một. Máy thì tùy nơi, và nó không hỏi lại bạn.
+== Một chữ là ra hôm nay | happy
+@ paper : bot 9 point happy s0.85 ; view "n23a" ring="32.5,36,35.5,19" zoom="27,22,48,48"
+Trong n8n, chữ today là hôm nay. Muốn viết kiểu Việt Nam thì thêm: ngày trước, tháng sau, năm cuối.
+@ paper : bot 13 point ; table "Muốn có,Gõ vào ô|Hôm nay,$today|Hôm qua,$today.minus({ days: 1 })|7 ngày trước,$today.minus({ days: 7 })|Ngày mai,$today.plus({ days: 1 })" 63
+Muốn hôm qua thì trừ một ngày, chữ minus. Muốn ngày mai thì cộng một ngày, chữ plus. Bảy ngày trước thì trừ bảy. Chỉ vậy thôi.
+@ paper : bot 9 up happy s0.85 ; view "n23a" ring="68.8,20,28.9,15" zoom="48,6,52,52"
+Bấm chạy, máy trả ra hôm nay, thứ mấy, hôm qua, bảy ngày trước. Cuối tháng có ba mươi hay ba mươi mốt ngày, nó tự biết.
+== Cất một kiểu, cho người xem một kiểu | calm
+@ paper : bot 13 point ; table "Dùng để,Viết kiểu|Cất vào sổ / so sánh,2027-01-10|Gửi cho khách đọc,10/01/2027" 63
+Mẹo để không bao giờ lẫn: trong sổ thì cất kiểu năm trước, tháng giữa, ngày cuối. Kiểu này ai đọc cũng hiểu như nhau, và xếp thứ tự cũng đúng.
+Chỉ khi gửi cho khách mới đổi sang kiểu ngày trước, tháng sau.
+== Đem ra dùng | happy
+@ shop : woman 16 happy c=pink ; 📅 44 y56 s1.0 ; "Ai lấy bánh ngày mai?" 60 y14 s0.9
+Có bốn mẫu này, bạn hỏi được: ai lấy bánh ngày mai, khách nào bảy ngày rồi chưa trả lời, tuần này bán được bao nhiêu.
+@ paper : bot 14 pointup sad ; card "Vẫn lệch một ngày?|Xem lại múi giờ ở bài 13|Mở Settings của quy trình|Chọn Asia/Ho Chi Minh" 63 c=red
+Nếu kết quả lệch một ngày, gần như chắc chắn là múi giờ. Mở lại bài mười ba, sửa một lần là xong.
+@ yellow : bot 24 up happy ; "Bài tập: còn mấy ngày tới Tết?" 62 y20 s0.73
+Bài tập: nhờ AI viết một dòng đếm xem còn mấy ngày nữa tới Tết, rồi lấy lịch giấy ra đếm lại.
+Bài sau: ba trăm năm mươi nghìn mà máy tưởng là ba trăm năm mươi đồng. Theo dõi n8n từ số không nhé.

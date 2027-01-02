@@ -1,0 +1,175 @@
+{
+  "name": "Bài 24: Số tiền có dấu chấm",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"tong\": \"350.000\"} },\n  { json: {\"ten\": \"Hùng\", \"tong\": \"300.000đ\"} },\n  { json: {\"ten\": \"Cô Tư\", \"tong\": \"240 000\"} },\n  { json: {\"ten\": \"Minh\", \"tong\": \"700.000 VND\"} }\n];"
+      },
+      "id": "edd42527-a1b2-526c-8252-f1abf0031eac",
+      "name": "Đơn khách gõ tay",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "so_tien",
+              "value": "={{ parseFloat($json.tong) }}",
+              "type": "number"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "d0234127-d4b3-58a9-b0ef-de3c0d691b28",
+      "name": "Đổi vội",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        460,
+        -110
+      ]
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "aggregation": "sum",
+              "field": "so_tien"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "ac2a73b8-86aa-56cf-b175-2fc34da368ac",
+      "name": "Tổng sai",
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1,
+      "position": [
+        680,
+        -110
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "so_tien",
+              "value": "={{ Number($json.tong.replace(/\\D/g, '')) }}",
+              "type": "number"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "e7695c8b-65bc-5c5a-b2f8-0ee52b6ee496",
+      "name": "Bỏ hết dấu rồi mới đổi",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        460,
+        110
+      ]
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "aggregation": "sum",
+              "field": "so_tien"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "16ad5f69-5fbe-5c2a-bbfe-2cb244e1e868",
+      "name": "Tổng đúng",
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1,
+      "position": [
+        680,
+        110
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn khách gõ tay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn khách gõ tay": {
+      "main": [
+        [
+          {
+            "node": "Đổi vội",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Bỏ hết dấu rồi mới đổi",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đổi vội": {
+      "main": [
+        [
+          {
+            "node": "Tổng sai",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Bỏ hết dấu rồi mới đổi": {
+      "main": [
+        [
+          {
+            "node": "Tổng đúng",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,28 @@
+title: n8n từ số 0 #46: Khóa cửa n8n: 5 việc bảo mật phải làm
+about: Năm việc bảo mật phải làm khi n8n ra ngoài internet.
+series: n8n từ số 0 | 46
+source: n8n Docs | https://docs.n8n.io/
+source: NVD: CVE-2026-21858 (n8n) | https://nvd.nist.gov/vuln/detail/CVE-2026-21858
+tags: n8n, tự động hóa, n8n tiếng Việt, bảo mật n8n, xác thực 2 lớp
+short: 2-3 | Kẻ trộm vào được n8n / là vào được mọi thứ | Khóa cửa n8n: 5 việc phải làm
+== Căn nhà có mọi chìa khóa | tense
+@ village night : man 18 think c=black hat=beanie ; 🚪 48 y52 s1.5 ; 🔑 66 y44 s1.0 ; "Cửa không khóa à?" 56 y12 s1.0
+n8n giữ chìa khóa hộp thư, bảng tính, danh sách khách. Ai vào được n8n là vào được tất cả. Nên cửa này phải khóa kỹ hơn mọi cửa khác.
+== Chuyện có thật | tense
+@ paper : bot 14 pointup sad ; card "Đầu năm 2026|Một lỗ hổng n8n bị chấm 10 trên 10|Kẻ lạ không cần mật khẩu|Ai đã cập nhật thì không sao" 63 c=red
+Đầu năm hai nghìn không trăm hai mươi sáu, người ta công bố một lỗ hổng của n8n, mức nguy hiểm mười trên mười. Kẻ lạ không cần mật khẩu. Nhưng ai đã cập nhật bản mới thì không sao.
+== Năm việc | happy
+@ paper : bot 13 point ; steps "Khóa cửa n8n|Cập nhật đều|Mật khẩu dài, bật 2 lớp|Chỉ mở qua HTTPS|Khóa từng cái chuông|Sao lưu, rồi thử mở" 63
+Năm việc. Cập nhật đều. Mật khẩu dài và bật hai lớp. Chỉ vào qua địa chỉ có ổ khóa. Khóa từng cái chuông webhook. Và sao lưu.
+@ paper : bot 9 point happy s0.85 ; view "n46b" ring="27,62,64,9" zoom="22,28,70,70"
+Hai lớp thì bật ở đây: Settings, mục Personal, dòng Two-factor authentication, bấm Enable. Lúc đăng nhập, nó hỏi thêm sáu con số trên điện thoại.
+@ paper : bot 13 point ; table "Chuông nào,Khóa thế nào|Webhook,Bật Authentication|Phiếu cho khách,Để mở / kiểm tra dữ liệu|Trang n8n của bạn,Không đưa cho ai" 63
+Webhook thì bật Authentication. Phiếu cho khách thì phải để mở, nên hãy coi mọi thứ khách gõ vào là chưa đáng tin.
+== Chỉ chạy ở máy nhà thì sao? | calm
+@ paper : bot 13 happy ; card "n8n ở máy nhà|Người ngoài không vào được|Vẫn cập nhật mỗi tháng|Đừng mở cổng ra ngoài bừa" 63 c=blue
+Nếu n8n chỉ nằm ở máy nhà thì nhẹ hơn nhiều, vì người ngoài không vào được. Vẫn nên cập nhật mỗi tháng, và đừng nghe ai chỉ mở cổng ra mạng cho tiện.
+@ paper : bot 14 pointup ; steps "Trước khi cập nhật|Chép thư mục .n8n|Cập nhật|Chạy thử quy trình quan trọng" 63 c=orange
+Trước khi cập nhật, sao lưu như bài bốn mươi ba. Xong rồi chạy thử những quy trình quan trọng.
+@ yellow : bot 24 up happy ; "Bài tập: bật 2 lớp" 62 y20 s0.9
+Bài tập: bật xác thực hai lớp ngay hôm nay, và ghi lại mã dự phòng vào giấy.
+Bài sau: n8n ăn bao nhiêu bộ nhớ của máy bạn? Theo dõi n8n từ số không nhé.

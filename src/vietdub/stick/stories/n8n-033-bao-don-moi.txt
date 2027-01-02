@@ -1,0 +1,30 @@
+title: n8n từ số 0 #33: Có đơn mới là điện thoại kêu
+about: Khách gửi phiếu là điện thoại chủ tiệm kêu, làm bằng email cho chắc ở Việt Nam.
+series: n8n từ số 0 | 33
+source: n8n Docs | https://docs.n8n.io/
+source: VietnamPlus: Telegram to be blocked in Vietnam | https://en.vietnamplus.vn/telegram-to-be-blocked-in-vietnam-post319740.vnp
+tags: n8n, tự động hóa, n8n tiếng Việt, báo đơn mới tự động, thông báo điện thoại
+short: 4-6 | Đơn vừa tới / điện thoại kêu liền | Có đơn mới là điện thoại kêu: 2 nút n8n
+== Đơn nằm đó từ trưa | tense
+@ shop night : woman 18 shock c=red phone ; 📋 46 y56 s1.0 ; "Đơn này gửi từ 11 giờ trưa!" 58 y12 s0.85
+Khách điền phiếu lúc mười một giờ trưa. Tới tối bà chủ mở sổ mới thấy. Khách đã mua chỗ khác rồi.
+== Báo qua đường nào? | calm
+@ paper : bot 13 point ; table "Cách,Được gì,Vướng gì|Email,Ai cũng có / miễn phí,Phải bật thông báo|Zalo,Quen thuộc,Cần Official Account|Telegram,Dễ nối,Bị chặn ở Việt Nam từ 2025" 63
+Trên mạng, mười video thì hết chín chỉ bạn dùng Telegram. Nhưng ở Việt Nam, nhà mạng đã được yêu cầu chặn nó từ năm hai nghìn không trăm hai mươi lăm. Dựng xong mà không nhận được tin thì uổng công.
+Nên mình chọn cách chắc nhất: email. Điện thoại nào cũng có, và cũng biết kêu.
+== Hai nút thôi | happy
+@ paper : bot 9 point happy s0.85 ; view "n33a" ring="58.3,44.7,8.6,15" zoom="37.6,27.2,50,50"
+Nút đầu là phiếu đặt bánh của bài mười bốn. Nút sau là gửi email. Khách bấm gửi, bà chủ nhận thư liền.
+@ paper : bot 9 point happy s0.85 ; view "n33b" ring="32.8,64.7,34.6,7.9" zoom="27,38,48,48"
+Bí quyết nằm ở tiêu đề. Viết hoa hai chữ đơn mới, rồi tới tên khách và món. Nhìn màn hình khóa là hiểu, khỏi mở thư.
+@ paper : bot 13 happy ; steps "Cho điện thoại kêu riêng|Trong Gmail, tạo nhãn: Đơn mới|Lọc tiêu đề có chữ ĐƠN MỚI|Bật thông báo cho nhãn đó" 63
+Trong Gmail, tạo một nhãn tên Đơn mới, lọc những thư có tiêu đề này vào, rồi bật tiếng kêu riêng cho nhãn đó.
+Thư khác vẫn im lặng. Chỉ đơn mới mới kêu.
+== Kêu ít thôi mới có tác dụng | mystery
+@ room night : man 20 sleepy c=blue ; 🔔 46 y40 s0.9 shake ; 🔔 58 y46 s0.9 shake ; 🔔 70 y40 s0.9 shake ; "Tắt hết cho ngủ!" 56 y12 s1.0
+Cái gì cũng kêu thì bạn sẽ tắt hết. Chỉ cho kêu những thứ phải làm trong một giờ. Còn lại gom thành một thư buổi tối.
+@ paper : bot 14 pointup ; card "Nhớ cho thông tin khách|Tiêu đề hiện ở màn hình khóa|Đừng để số điện thoại ở đó|Chi tiết để trong thư" 63 c=red
+Và tiêu đề hiện ngay trên màn hình khóa, ai cầm máy cũng đọc được. Nên số điện thoại của khách thì để bên trong thư.
+@ yellow : bot 24 up happy ; "Bài tập: cho máy kêu 1 lần" 62 y20 s0.8
+Bài tập: nối phiếu của bạn với email, nhờ người nhà điền thử, và đếm xem bao nhiêu giây thì điện thoại kêu.
+Bài sau: hóa đơn trong email tự bay vào thư mục. Theo dõi n8n từ số không nhé.

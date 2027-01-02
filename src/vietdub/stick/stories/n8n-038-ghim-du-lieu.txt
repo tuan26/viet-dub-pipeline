@@ -1,0 +1,28 @@
+title: n8n từ số 0 #38: Ghim dữ liệu thử: khỏi chờ khách thật
+about: Ghim một phiếu mẫu để thử đi thử lại mà không phải điền phiếu mỗi lần.
+series: n8n từ số 0 | 38
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, pin data n8n, chạy thử n8n
+short: 2-4 | Điền phiếu 20 lần / để thử 1 chữ? | Ghim dữ liệu n8n: thử bao nhiêu lần cũng được
+== Lần thứ hai mươi | calm
+@ office : student 18 sleepy sit ; 📋 44 y56 s1.0 ; "Tên: Lan... lần thứ 20" 58 y14 s0.9
+Sửa một chữ trong lời nhắn, rồi phải mở phiếu, điền tên, điền số, bấm gửi, để xem thử. Sửa thêm chữ nữa, điền lại. Tới lần thứ hai mươi thì nản.
+== Cái đinh ghim | happy
+@ paper : bot 9 point happy s0.85 ; view "n38b" ring="68.8,10.3,29.5,7.5" zoom="48,2,52,52"
+Điền một lần thôi. Mở nút phiếu ra, bấm hình cái đinh ghim ở góc phải. Hiện dải màu tím: dữ liệu này đã được ghim để chạy thử.
+@ paper : bot 9 up happy s0.85 ; view "n38a" ring="36.9,44.7,8.6,15" zoom="16.2,27.2,50,50"
+Từ giờ bấm Execute là chạy liền, không mở phiếu, không chờ ai. Cái đinh nhỏ ở góc nút nhắc bạn là nó đang dùng dữ liệu ghim.
+@ paper : bot 9 happy s0.85 ; view "n38c" ring="68.8,20,28.9,15" zoom="48,6,52,52"
+Sửa lời nhắn, bấm, xem. Sửa nữa, bấm, xem. Mỗi lần một giây.
+== Ghim cả trường hợp xấu | mystery
+@ paper : bot 13 point ; table "Ghim thử,Xem máy làm gì|Tên có dấu / rất dài,Thư có vỡ không|Ô bị bỏ trống,Có hỏng không|Số tiền gõ 350.000,Có cộng sai không" 63
+Đừng chỉ ghim khách ngoan. Bấm hình cây bút, sửa dữ liệu thành tên thật dài, bỏ trống một ô, hay gõ tiền có dấu chấm. Để máy hỏng trước mặt bạn, còn hơn hỏng trước mặt khách.
+== Ghim có gây hại không? | calm
+@ paper : bot 13 happy ; card "Yên tâm|Ghim chỉ dùng lúc bấm thử|Chạy thật thì n8n bỏ qua ghim" 63 c=blue
+Yên tâm, ghim chỉ có tác dụng khi bạn bấm thử. Lúc chạy thật, n8n bỏ qua nó.
+@ paper : bot 14 pointup ; card "Nhưng nút gửi thì vẫn gửi|Bấm thử là thư đi thật|Đổi người nhận thành bạn|Ghim người mẫu, đừng ghim khách" 63 c=red
+Nhưng các nút phía sau vẫn làm thật. Nút gửi thư là gửi thật đó. Nên lúc thử, để người nhận là chính bạn. Và ghim người mẫu thôi, vì dữ liệu ghim đi theo tệp khi bạn chia sẻ.
+@ yellow : bot 24 up happy ; "Bài tập: ghim 1 khách khó" 62 y20 s0.8
+Bài tập: ghim một phiếu có ô bị bỏ trống, rồi xem quy trình của bạn có chịu nổi không.
+Bài sau: quy trình dài quá thì chia làm hai. Theo dõi n8n từ số không nhé.

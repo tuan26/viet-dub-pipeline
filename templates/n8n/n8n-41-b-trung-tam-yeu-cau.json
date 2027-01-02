@@ -1,0 +1,456 @@
+{
+  "name": "Bài 41: Trung tâm nhận yêu cầu",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Tiệm bánh Miu nghe đây",
+        "formDescription": "Bạn cần gì? Tiệm trả lời trong ngày.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "Tên của bạn",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Số điện thoại hoặc email",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Bạn cần gì?",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Đặt hàng"
+                  },
+                  {
+                    "option": "Hỏi thông tin"
+                  },
+                  {
+                    "option": "Góp ý"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Nội dung",
+              "fieldType": "textarea",
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Gửi yêu cầu",
+          "respondWithOptions": {
+            "values": {
+              "formSubmittedText": "Tiệm đã nhận. Cảm ơn bạn!"
+            }
+          }
+        }
+      },
+      "id": "ebcfb8b2-3a8a-5162-8b7f-8791744f5915",
+      "name": "Phiếu yêu cầu",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.2,
+      "position": [
+        0,
+        0
+      ],
+      "webhookId": "miu-nghe-day"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "mode": "name",
+          "value": "so_yeu_cau"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "ten": "={{ $json['Tên của bạn'] }}",
+            "lien_he": "={{ $json['Số điện thoại hoặc email'] }}",
+            "loai": "={{ $json['Bạn cần gì?'] }}",
+            "noi_dung": "={{ $json['Nội dung'] }}",
+            "trang_thai": "mới"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "ten",
+              "displayName": "ten",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "lien_he",
+              "displayName": "lien_he",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "loai",
+              "displayName": "loai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "noi_dung",
+              "displayName": "noi_dung",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "trang_thai",
+              "displayName": "trang_thai",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ]
+        }
+      },
+      "id": "998509f7-f48a-5938-b8c6-b2b9e0fd701b",
+      "name": "Ghi vào sổ yêu cầu",
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1,
+      "position": [
+        230,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.loai }}",
+                    "rightValue": "Đặt hàng",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Đặt hàng"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.loai }}",
+                    "rightValue": "Hỏi thông tin",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Hỏi thông tin"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "c1",
+                    "leftValue": "={{ $json.loai }}",
+                    "rightValue": "Góp ý",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Góp ý"
+            }
+          ]
+        },
+        "options": {
+          "fallbackOutput": "extra"
+        }
+      },
+      "id": "6692d908-6494-5523-a2b0-55526241e2fc",
+      "name": "Loại yêu cầu nào?",
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.2,
+      "position": [
+        480,
+        -16
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_cho",
+              "value": "Bếp, làm trong 1 giờ",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "03601294-1d4e-56aa-a522-49f6f8f09599",
+      "name": "Giao bếp",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        -210
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_cho",
+              "value": "Quầy, trả lời trong ngày",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "fa17bd0c-839d-574f-9091-ff43f8af791c",
+      "name": "Giao quầy",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        -70
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_cho",
+              "value": "Chủ tiệm, đọc mỗi tối",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "8675bd50-5fd4-5644-8453-bcc311b2e4a7",
+      "name": "Giao chủ tiệm",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        70
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "giao_cho",
+              "value": "Chủ tiệm, xem lại",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "id": "7c6bf28c-7833-5f30-9012-f2ec2842c57e",
+      "name": "Chưa rõ, người xem",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        760,
+        210
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tiembanhmiu@example.com",
+        "toEmail": "viec@example.com",
+        "subject": "=[YC-{{ $json.id }}] {{ $json.loai }}: {{ $json.ten }}",
+        "emailFormat": "text",
+        "text": "=Giao cho: {{ $json.giao_cho }}\nKhách: {{ $json.ten }} ({{ $json.lien_he }})\nNội dung: {{ $json.noi_dung }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "53f5efcd-6499-5dff-9b3b-e426e75ce531",
+      "name": "Báo cho người lo việc",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        1010,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Phiếu yêu cầu": {
+      "main": [
+        [
+          {
+            "node": "Ghi vào sổ yêu cầu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ghi vào sổ yêu cầu": {
+      "main": [
+        [
+          {
+            "node": "Loại yêu cầu nào?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loại yêu cầu nào?": {
+      "main": [
+        [
+          {
+            "node": "Giao bếp",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Giao quầy",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Giao chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Chưa rõ, người xem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Giao bếp": {
+      "main": [
+        [
+          {
+            "node": "Báo cho người lo việc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Giao quầy": {
+      "main": [
+        [
+          {
+            "node": "Báo cho người lo việc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Giao chủ tiệm": {
+      "main": [
+        [
+          {
+            "node": "Báo cho người lo việc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chưa rõ, người xem": {
+      "main": [
+        [
+          {
+            "node": "Báo cho người lo việc",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

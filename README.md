@@ -183,8 +183,8 @@ Trang **Chủ đề**: nhập chủ đề, hoặc để AI gợi ý theo lĩnh v
 
 Trang **Chủ đề** có danh sách kịch bản viết sẵn, chia thành các loạt bài đánh số (mỗi tập có 1 Short, robot Miu dẫn chuyện) và phim kể chuyện (khoảng 15 phút, 3 Short):
 
-- **n8n từ số 0** (21 tập): dựng quy trình tự động, hình là màn hình n8n thật. Tệp mẫu cho người xem ở `templates/n8n/`.
-- **Khái niệm AI trong 3 phút** (29 tập) và **AI cho mọi người** (100 tập).
+- **n8n từ số 0** (50 tập): dựng quy trình tự động, hình là màn hình n8n thật. Tệp mẫu cho người xem ở `templates/n8n/`.
+- **Khái niệm AI trong 3 phút** (50 tập) và **AI cho mọi người** (100 tập).
 
 Danh sách 1000 tập của 20 loạt bài, để viết tiếp dần, ở `docs/ai-1000-tap/`.
 

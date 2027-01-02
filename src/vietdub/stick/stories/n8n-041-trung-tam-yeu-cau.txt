@@ -1,0 +1,51 @@
+title: n8n từ số 0 #41: Dựng trung tâm nhận yêu cầu cho lớp học, tiệm, quán
+about: Một phiếu duy nhất nhận mọi yêu cầu, tự ghi sổ, tự chia việc và báo đúng người.
+series: n8n từ số 0 | 41
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, quản lý yêu cầu khách hàng, n8n cho tiệm nhỏ
+short: 4-5 | Một cửa nhận / mọi yêu cầu của khách | Một phiếu, tự ghi sổ, tự chia việc bằng n8n
+== Khách nhắn ở năm nơi | tense
+@ shop : woman 18 scared c=pink phone ; 💬 42 y40 s0.8 shake ; 📞 54 y46 s0.8 shake ; 📧 66 y40 s0.8 shake ; 📝 78 y46 s0.8 shake ; "Ai hỏi gì vậy trời?" 58 y12 s0.95
+Khách nhắn tin, gọi điện, gửi thư, viết giấy dán trên quầy. Cuối ngày, không ai nhớ ai hỏi gì, ai đã trả lời.
+Hôm nay mình gom hết về một cửa. Lớp học, tiệm, quán ăn, tổ dân phố đều dùng được, chỉ cần đổi vài chữ.
+== Vẽ ra giấy | calm
+@ paper : bot 13 point ; steps "Khách điền 1 phiếu|Ghi vào sổ, có mã số|Xem là loại việc gì|Giao đúng người|Báo cho người đó" 63
+Nói bằng lời trước. Khách điền một phiếu. Máy ghi vào sổ, có mã số. Xem đây là loại việc gì. Giao đúng người. Rồi báo cho người đó.
+== Cánh cửa duy nhất | happy
+@ paper : bot 9 point happy s0.85 ; view "n41a" ring="29,11,42,80" zoom="15,0,85,90"
+Phiếu chỉ có bốn ô. Tên, cách liên lạc, bạn cần gì, và nội dung. Ô bạn cần gì là danh sách chọn, để máy chia việc mà không phải đoán.
+@ paper : bot 9 up happy s0.85 ; view "n41b" ring="29,11,42,20" zoom="20,0,60,60"
+Gửi xong, khách thấy liền một câu: tiệm đã nhận, cảm ơn bạn. Người ta sợ nhất là gửi mà không biết có ai nhận không.
+== Ghi sổ trước, làm gì thì làm | calm
+@ paper : bot 9 point happy s0.85 ; view "n41c" ring="25,44,13,20" zoom="5,20,62,62"
+Việc đầu tiên sau khi nhận là ghi sổ. Ghi trước, rồi mới chia việc. Lỡ đoạn sau có hỏng, yêu cầu của khách vẫn còn nguyên.
+@ paper : bot 9 point happy s0.85 ; view "n41f" ring="3.7,12,96,21" zoom="3,3,90,90"
+Mỗi dòng trong sổ có một số thứ tự, cột đầu tiên. Mình dùng luôn số đó làm mã yêu cầu.
+@ paper : bot 14 pointup ; card "Miu đã làm sai chỗ này|Lúc đầu lấy giờ phút làm mã|3 khách gửi cùng một phút|3 người trùng một mã" 63 c=red
+Kể thật: lúc đầu Miu lấy ngày giờ làm mã số. Ba khách gửi trong cùng một phút, thế là ba người trùng một mã. May mà thử trước. Số thứ tự của sổ thì không bao giờ trùng.
+== Chia việc | happy
+@ paper : bot 9 point happy s0.85 ; view "n41c" ring="46.6,44,7,20.4" zoom="35,12,65,65"
+Tới nút Switch, như cái ngã tư ở bài chín. Đặt hàng đi về bếp. Hỏi thông tin đi về quầy. Góp ý đi về chủ tiệm.
+Và luôn có cửa thứ tư, tên là Fallback, cho những thứ không thuộc loại nào. Thiếu cửa này là yêu cầu lạ rơi mất, không ai hay.
+@ paper : bot 13 happy ; table "Loại,Giao cho,Trả lời trong|Đặt hàng,Bếp,1 giờ|Hỏi thông tin,Quầy,Trong ngày|Góp ý,Chủ tiệm,Mỗi tối|Chưa rõ,Chủ tiệm,Xem lại" 63
+Mỗi loại có một người lo và một thời hạn. Việc không có tên người thì sẽ không ai làm.
+== Báo cho người lo việc | happy
+@ paper : bot 9 point happy s0.85 ; view "n41e" ring="32.8,64.7,34.6,7.9" zoom="27,30,48,48"
+Cuối cùng là lá thư. Tiêu đề có mã số, loại việc, tên khách. Nhìn qua là biết ưu tiên cái nào.
+@ paper : bot 9 up happy s0.85 ; view "n41c" zoom="8,8,90,90"
+Thử với góp ý của cô Tư: bánh hơi ngọt với người lớn tuổi. Dây xanh chạy đúng vào nhánh chủ tiệm.
+== Xong rồi thì sao? | calm
+@ paper : bot 9 point happy s0.85 ; view "n41g" ring="48.5,10,22,22" zoom="25,2,65,65"
+Trong sổ còn một cột tên là trạng thái, lúc đầu ghi chữ mới. Làm xong thì người lo việc mở sổ, sửa thành xong.
+@ paper : bot 13 think ; steps "Mỗi tối 5 phút|Lọc dòng còn chữ: mới|Quá hạn chưa?|Nhắc người lo việc" 63
+Mỗi tối, chủ tiệm lọc những dòng còn chữ mới. Dòng nào quá hạn thì hỏi. Bạn có thể tự dựng thêm một quy trình nhắc việc này, toàn đồ đã học.
+== Đổi sang nghề của bạn | happy
+@ paper : bot 13 happy ; table "Nơi,Ba loại yêu cầu|Lớp học,Xin nghỉ / Hỏi bài / Học phí|Quán ăn,Đặt bàn / Đặt món / Phàn nàn|Tổ dân phố,Điện nước / Vệ sinh / Ý kiến|Văn phòng,Hư máy / Mua đồ / Xin phép" 63
+Lớp học thì đổi thành xin nghỉ, hỏi bài, học phí. Quán ăn: đặt bàn, đặt món, phàn nàn. Tổ dân phố: điện nước, vệ sinh, ý kiến. Khung vẫn y nguyên.
+@ paper : bot 14 pointup ; card "Trước khi đưa cho khách|Chỉ hỏi điều cần để trả lời|Nói rõ: ai đọc, giữ bao lâu|Việc khẩn: ghi số điện thoại" 63 c=red
+Trước khi đưa cho khách: chỉ hỏi điều thật sự cần, nói rõ ai đọc. Và ghi một số điện thoại cho việc khẩn, vì phiếu không thay được người.
+Muốn khách ở ngoài mở được phiếu, n8n phải nằm trên máy chủ. Trên máy nhà thì chỉ người cùng máy mở được. Ba bài nữa mình sẽ nói.
+@ yellow : bot 24 up happy ; "Bài tập: 3 loại của bạn" 62 y20 s0.8
+Bài tập: viết ra ba loại yêu cầu hay gặp nhất ở chỗ bạn, ai lo, trả lời trong bao lâu. Viết xong là đã xong một nửa.
+Bài sau: lấy mẫu người ta làm sẵn về, hiểu rồi mới sửa. Theo dõi n8n từ số không nhé.
