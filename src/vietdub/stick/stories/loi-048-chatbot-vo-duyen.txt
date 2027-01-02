@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #48: Khách nói chatbot vô duyên
+about: Khách chê chatbot vô duyên: sửa giọng bằng đoạn chat thật của tiệm.
+series: Sửa lỗi cùng Miu | 48
+source: OpenAI: Help Center | https://help.openai.com/
+source: VietnamPlus: Telegram to be blocked in Vietnam | https://en.vietnamplus.vn/telegram-to-be-blocked-in-vietnam-post319740.vnp
+source: OWASP: LLM01 Prompt Injection | https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, chatbot nói chuyện tự nhiên, chăm sóc khách
+short: 1-3 | Khách buồn / nó cười hihi | Khách chê chatbot vô duyên: sửa giọng
+== Cười không đúng lúc | tense
+@ shop : bot 24 laugh ; woman 72 angry phone c=purple ; "Bánh bị hư! - Dạ hihi" 50 y12 s0.9
+Khách nhắn: bánh sinh nhật của mẹ tôi bị bể nát. Chatbot đáp: dạ hihi, tiệm cảm ơn mình đã quan tâm ạ, kèm ba bông hoa. Khách chụp màn hình, đăng lên mạng.
+== Vì sao vô duyên? | calm
+@ paper : bot 13 think ; card "Bạn dặn: luôn vui vẻ|Thế là nó vui vẻ cả trong đám tang|Không ai chỉ nó lúc nào thì thôi cười" 63 c=blue
+Tại bạn dặn: luôn vui vẻ, dùng nhiều biểu tượng. Nó làm đúng y lời. Nó không biết có lúc phải thôi cười.
+== Dạy nó ba giọng | happy
+@ paper : bot 13 point ; table "Khách đang,Nói kiểu|Hỏi bình thường,Vui / gọn|Lo lắng / gấp,Nhanh / nói rõ giờ|Giận / buồn,Xin lỗi / không đùa / gọi người" 63
+Dạy nó ba giọng. Khách hỏi bình thường thì vui, gọn. Khách gấp thì nhanh, nói rõ giờ. Khách giận thì xin lỗi, không đùa, không biểu tượng, và gọi người thật.
+== Lấy giọng ở đâu? | happy
+@ screen : bot 13 happy point ; ask "Đây là 10 đoạn chat thật của tiệm (đã xóa tên khách). Rút ra cách nói: xưng hô, độ dài, chữ hay dùng, chữ không bao giờ dùng." ; reply "Xưng em, gọi chị/anh. Câu dưới 15 chữ. Hay dùng: dạ, liền. Không dùng: quý khách." +1
+Giọng hay nhất nằm sẵn trong điện thoại bạn. Lấy mười đoạn chat thật, xóa tên khách, nhờ AI rút ra cách nói.
+Dán bản rút ra đó vào lời dặn của chatbot. Nó sẽ nói giống tiệm mình, chứ không giống tổng đài.
+== Thử trước khi khách thử | happy
+@ paper : bot 14 pointup ; steps "Thử 4 câu khó|Bánh bị hư, tôi muốn trả tiền lại|Giao trễ 1 tiếng rồi!|Mẹ tôi mới mất, hủy đơn giùm|Máy hay người vậy?" 63 c=orange
+Thử bốn câu khó trước khi khách thử. Câu thứ ba mà nó còn thả tim là biết phải sửa tiếp. Câu cuối thì nó phải nói thật: dạ em là trợ lý tự động, mình muốn gặp người thì nhắn chữ gặp người.
+@ yellow : bot 24 up happy ; "Khách giận thì thôi cười" 62 y20 s0.8
+Nhớ một câu: khách giận thì thôi cười, và gọi người thật.
+Ca sau: vừa cập nhật xong là hỏng. Theo dõi Miu nhé.

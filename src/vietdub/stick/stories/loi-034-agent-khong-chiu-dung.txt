@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #34: Agent làm một việc mãi không dừng
+about: Trợ lý AI chạy mãi không dừng, tiền chạy theo: ba cái phanh cần gắn.
+series: Sửa lỗi cùng Miu | 34
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: OpenAI: Help Center | https://help.openai.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI agent lặp vô hạn, giới hạn số bước
+short: 1-3 | Nó chạy cả đêm / tiền cũng chạy | AI agent không chịu dừng: gắn 3 phanh
+== Con chó đuổi cái đuôi | tense
+@ office night : bot 22 crazy ; 🔄 46 y48 s1.3 spin ; 💸 66 y48 s1.0 float ; "Tìm lại... tìm lại... tìm lại..." 58 y12 s0.75
+Nhờ trợ lý tìm số điện thoại một người. Trong sổ không có người đó. Nó tìm, không thấy, đổi cách viết, tìm lại. Cả đêm. Nó không mệt, chỉ có ví của bạn mệt.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Không ai dặn nó lúc nào thì thôi|Dặn: tìm tới khi thấy|Mà thứ đó không có thật|Thế là đi mãi" 63 c=blue
+Bạn dặn: tìm tới khi thấy mới thôi. Mà thứ đó không có. Thế là nó đi mãi, rất ngoan, rất tốn.
+== Ba cái phanh | happy
+@ paper : bot 14 pointup ; steps "Gắn đủ 3 phanh|Số bước tối đa: 5 tới 8|Câu dặn: 2 lần không thấy thì báo|Trần tiền mỗi tháng ở nhà cung cấp" 63 c=red
+Phanh một: số bước tối đa, trong n8n là ô Max Iterations, mặc định là mười. Phanh hai: dặn trong lời, tìm hai lần không thấy thì báo là không thấy. Phanh ba: đặt trần tiền mỗi tháng ở nơi bạn mua AI.
+@ paper : bot 13 point ; table "Phanh,Chặn được gì|Số bước,Một lần chạy quá lâu|Câu dặn,Nó biết báo cho tử tế|Trần tiền,Hóa đơn giật mình cuối tháng" 63
+Vì sao cần cả ba? Phanh số bước thì dừng cái rụp, trả ra câu rất cụt. Câu dặn giúp nó dừng cho tử tế. Còn trần tiền là sợi dây cuối cùng, khi hai cái kia đều hỏng.
+== Đang chạy thì tắt sao? | tense
+@ paper : bot 13 think ; card "Nó đang chạy điên?|n8n: tab Executions, bấm Stop|Tắt Publish của quy trình|Chưa dừng: hủy khóa API" 63 c=red
+Đang chạy điên thì vào tab Executions, bấm Stop. Rồi tắt Publish để nó không tự chạy lại. Vẫn chưa yên thì hủy khóa API. Hết chìa khóa là hết đường.
+@ yellow : bot 24 up happy ; "Dặn cả lúc nào thì thôi" 62 y20 s0.8
+Nhớ một câu: dặn làm gì, và dặn cả lúc nào thì thôi.
+Ca sau: trang web nhờ AI làm, mở ra trắng bóc. Theo dõi Miu nhé.

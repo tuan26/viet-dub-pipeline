@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #29: Quy trình tự động không chạy lúc sáng
+about: Quy trình hẹn 7 giờ mà không chạy: dò bốn thủ phạm theo thứ tự.
+series: Sửa lỗi cùng Miu | 29
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+source: n8n Docs: Install with npm | https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm
+source: OpenAI: Help Center | https://help.openai.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, n8n không chạy, lịch tự động
+short: 1-2 | Hẹn 7 giờ sáng / mà nó ngủ quên | Quy trình tự động không chạy lúc sáng?
+== Bảy giờ, không có gì | tense
+@ shop : man 18 sad phone c=green ; ⏰ 48 y48 s1.2 ; "Báo cáo đâu?" 54 y12 s1.1
+Tối qua bấm thử thì chạy ngon lành. Hẹn bảy giờ sáng. Sáng ra chờ hoài không thấy gì. Thủ phạm thường là một trong bốn thứ sau đây.
+== Bốn thủ phạm | happy
+@ paper : bot 13 point ; table "Dò,Thủ phạm|1. Máy có đang mở không?,Tối tắt máy rồi|2. Đã bấm Publish chưa?,Mới bấm thử thôi|3. Mấy giờ của nước nào?,7 giờ bên Mỹ|4. Có chạy mà lỗi không?,Mật khẩu hết hạn" 63
+Một: máy có đang mở không? Nó nằm trong máy bạn, bạn tắt máy thì nó cũng ngủ. Hai: đã bấm Publish chưa? Bấm thử không phải là hẹn giờ. Ba: bảy giờ của nước nào? Bốn: nó có chạy, nhưng gãy giữa chừng.
+== Cái bẫy múi giờ | mystery
+@ paper : bot 13 think ; card "7 giờ của ai?|n8n mặc định giờ New York|Đổi trong Settings của quy trình|Timezone: Asia/Ho Chi Minh" 63 c=orange
+Cái thứ ba hay làm người ta điên đầu. n8n tự cài thì mặc định theo giờ New York. Bảy giờ bên đó là tối bên mình. Vào phần Settings của quy trình, đổi múi giờ sang Hồ Chí Minh.
+== Xem nhật ký | happy
+@ paper : bot 9 point happy s0.85 ; view "n37b" ring="5.5,34,24,10" zoom="2,14,55,55"
+Muốn biết chắc thì mở tab Executions, tức là sổ ghi các lần chạy.
+Không có dòng nào lúc bảy giờ nghĩa là nó không hề thức dậy: dò một, hai, ba. Có dòng màu đỏ thì nó dậy rồi mà vấp: bấm vào xem nút nào đỏ.
+== Để sáng mai khỏi chờ | happy
+@ paper : bot 14 pointup ; steps "Chống ngủ quên|Hẹn thử sau 2 phút, ngồi xem|Gắn quy trình báo lỗi|Máy hay tắt? Hẹn giờ máy đang mở" 63
+Trước khi tin nó, hẹn thử sau hai phút nữa rồi ngồi xem. Gắn thêm quy trình báo lỗi để nó gãy thì có thư. Còn máy nhà hay tắt thì hẹn lúc chín giờ, khi bạn đã mở máy.
+@ yellow : bot 24 up happy ; "Máy mở? Publish? Múi giờ?" 62 y20 s0.75
+Nhớ ba chữ: máy mở, Publish, múi giờ.
+Ca sau: ngược lại, nó chạy tới hai lần. Theo dõi Miu nhé.

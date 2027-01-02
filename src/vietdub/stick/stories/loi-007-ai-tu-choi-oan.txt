@@ -1,0 +1,29 @@
+title: Sửa lỗi cùng Miu #07: AI từ chối việc bình thường
+about: AI từ chối một việc bình thường: nói rõ mục đích thế nào cho đúng.
+series: Sửa lỗi cùng Miu | 7
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI từ chối, cách hỏi AI
+short: 1-4 | Chuyện bình thường / sao nó từ chối? | AI từ chối oan? Nói thêm 1 câu này
+== Cho tôi xin liều thuốc chuột | tense
+@ screen : bot 13 sad point ; ask "Thuốc diệt chuột gồm những chất gì?" ; reply "Xin lỗi, tôi không thể giúp việc này." +1
+Bạn hỏi: thuốc diệt chuột gồm những chất gì?
+Nó từ chối. Mà bạn hỏi vì con mèo nhà bạn vừa liếm phải!
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Nó chỉ thấy chữ, không thấy bạn|Không thấy con mèo|Không thấy bạn đang lo|Chỉ thấy: thuốc, chất độc" 63 c=blue
+Người bán thuốc nhìn mặt bạn là biết. Nó thì chỉ thấy mấy chữ trên màn hình. Mấy chữ đó đứng một mình, nghe hơi đáng ngại.
+== Thuốc: nói mục đích | happy
+@ paper : bot 13 point ; table "Câu trơn,Câu có mục đích|Thuốc chuột có chất gì?,Mèo tôi liếm phải / cần báo gì cho thú y?|Cách mở khóa cửa?,Tôi quên chìa / nên gọi ai?|Triệu chứng ngộ độc?,Tôi dạy sơ cứu ở lớp" 63
+Nói thêm bạn là ai và cần để làm gì. Mèo tôi vừa liếm phải thuốc chuột, tôi cần báo gì cho thú y? Nghe vậy, nó chuyển sang giúp ngay: gọi ai, cần đọc gì trên vỏ hộp, không được làm gì.
+@ screen : bot 13 happy point ; ask "Phần nào bạn không giúp được? Phần nào giúp được?" ; reply "Tôi không chỉ cách pha chế. Tôi giúp bạn nhận biết và xử lý." +1
+Nó vẫn từ chối thì hỏi: phần nào bạn không giúp được, phần nào giúp được?
+Thường chỉ có một góc nhỏ bị khóa. Phần còn lại nó làm được hết. Giống tiệm thuốc: có ngăn phải có toa mới bán, nhưng người đứng quầy vẫn chỉ cho bạn cách sơ cứu.
+== Hai điều đừng làm | tense
+@ paper : bot 14 pointup ; card "Đừng|Nói dối mục đích|Chép câu vượt rào trên mạng|Cãi nhau với nó 20 phút" 63 c=red
+Đừng nói dối, vì câu trả lời theo lời nói dối thì cũng sai theo. Đừng chép mấy câu vượt rào trên mạng. Và đừng ngồi cãi, việc gấp thì gọi người thật.
+@ hospital : doctor 22 point ; 🐱 50 y56 s1.1 ; 📞 72 y40 s0.9 ; "Gấp thì gọi người thật" 52 y12 s0.9
+Mèo trúng độc thì gọi thú y trước, hỏi AI sau. Người trúng độc thì gọi một một năm.
+@ yellow : bot 24 up happy ; "Nói rõ để làm gì" 62 y20 s1.0
+Nhớ một câu: nói rõ bạn cần để làm gì.
+Ca sau: nó cộng tiền sai. Theo dõi Miu nhé.

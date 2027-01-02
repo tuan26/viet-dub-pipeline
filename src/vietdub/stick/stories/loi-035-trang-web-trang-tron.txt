@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #35: Ứng dụng tự làm hiện trang trắng
+about: Trang web AI làm mở ra trắng tinh: tìm dòng chữ đỏ rồi nhờ AI sửa.
+series: Sửa lỗi cùng Miu | 35
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, trang trắng, lỗi web AI làm
+short: 1-3 | Mở trang web / trắng như tờ giấy | Web AI làm bị trắng trang: sửa 3 bước
+== Trắng tinh | tense
+@ screen : bot 11 sad ; "..." 58 y50 s1.6
+Nhờ AI làm trang web cho tiệm. Hôm qua còn đẹp. Hôm nay xin nó thêm cái bản đồ, mở ra trắng tinh như tờ giấy.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Một chỗ gãy, cả trang tắt|Giống cầu dao điện|Trang vẫn còn đó|Có dòng chữ đỏ đang chờ bạn đọc" 63 c=blue
+Giống cái cầu dao: một ổ điện chập thì cả nhà tối om. Nhà vẫn còn nguyên. Và có một dòng chữ đỏ ghi rõ chập ở đâu, chỉ là nó nằm khuất.
+== Ba bước | happy
+@ paper : bot 14 pointup ; steps "Tìm dòng chữ đỏ|Mở trang, bấm phím F12|Chọn thẻ Console|Chép dòng đỏ trên cùng|Dán cho AI" 63
+Trên máy tính, mở trang đó, bấm phím F mười hai, chọn thẻ Console. Có dòng chữ đỏ. Chép dòng trên cùng, không cần hiểu, dán cho AI.
+@ screen : bot 13 happy point ; ask "Sau khi thêm bản đồ, trang trắng tinh. Console báo: Uncaught ReferenceError: map is not defined. Sửa giùm, chỉ đụng phần bản đồ." ; reply "Bản đồ được gọi trước khi tải xong. Tôi sửa thứ tự..." +1
+Nói ba điều: vừa làm gì, thấy gì, chữ đỏ ghi gì. Và dặn chỉ đụng phần bản đồ.
+Câu cuối quan trọng. Không khoanh vùng thì nó sửa luôn phần đang chạy tốt.
+== Chưa được thì lùi | happy
+@ paper : bot 13 point ; table "Thử,Vì sao|Mở cửa sổ ẩn danh,Máy còn nhớ bản cũ|Quay lại bản hôm qua,Hôm qua còn chạy|Thêm lại từng món,Biết món nào gây chuyện" 63
+Sửa hai lần chưa được thì lùi về bản hôm qua, rồi thêm lại từng món một. Trong các chỗ làm web bằng AI thường có nút khôi phục bản cũ.
+@ paper : bot 13 happy ; card "Từ nay|Chạy tốt là lưu một bản|Mỗi lần chỉ xin thêm một thứ|Xem trên điện thoại nữa" 63 c=green
+Từ nay, chạy tốt là lưu một bản. Mỗi lần chỉ xin thêm một thứ. Gãy là biết ngay tại ai.
+@ yellow : bot 24 up happy ; "F12, Console, chữ đỏ" 62 y20 s0.9
+Nhớ ba chữ: F mười hai, Console, chữ đỏ.
+Ca sau: bấm nút mà không có gì xảy ra. Theo dõi Miu nhé.

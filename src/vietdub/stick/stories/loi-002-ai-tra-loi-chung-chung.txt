@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #02: AI trả lời chung chung
+about: Vì sao AI nói như không nói, và bốn điều cần kể để nó nói trúng việc của mình.
+series: Sửa lỗi cùng Miu | 2
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI chung chung, cách hỏi AI
+short: 1-3 | Nó khuyên y như / tờ lịch treo tường | AI trả lời chung chung: kể thêm 4 điều
+== Lời khuyên như tờ lịch | calm
+@ shop : woman 18 sad c=pink phone ; 🗓️ 50 y50 s1.2 ; "Hãy cố gắng, hãy sáng tạo..." 52 y12 s0.8
+Chị bán bánh hỏi: làm sao bán được nhiều hơn? AI đáp: hãy nâng cao chất lượng, chăm sóc khách hàng, và không ngừng sáng tạo. Đúng hết. Mà không dùng được chữ nào.
+== Khám bệnh | mystery
+@ paper : bot 13 think ; card "Nó chưa biết gì về bạn|Bán gì, ở đâu?|Khách là ai?|Đã thử gì rồi?|Có bao nhiêu tiền, bao nhiêu giờ?" 63 c=blue
+Thử gọi điện cho bác sĩ rồi nói: tôi mệt. Bác sĩ cũng chỉ biết khuyên ngủ sớm thôi. Hỏi chung thì được trả lời chung.
+== Thuốc: kể bốn điều | happy
+@ paper : bot 13 point ; table "Kể gì,Ví dụ|Tôi là ai,Bán bánh mì trước cổng trường|Đang kẹt gì,Sau 8 giờ sáng là ế|Đã thử gì,Giảm giá rồi / không ăn thua|Giới hạn,Một mình / 200 nghìn" 63
+Kể bốn điều. Tôi là ai: bán bánh mì trước cổng trường. Kẹt ở đâu: sau tám giờ sáng là ế. Đã thử gì: giảm giá rồi, không ăn thua. Và giới hạn: làm một mình, chỉ có hai trăm nghìn.
+@ screen : bot 13 happy point ; ask "(4 điều trên). Cho 3 cách làm được ngay tuần này." ; reply "1. Nhận đặt trước qua tin nhắn cho 3 văn phòng gần đó, giao lúc 9 giờ..." +1
+Rồi mới hỏi: cho tôi ba cách làm được ngay tuần này.
+Câu trả lời lập tức có tên việc, có giờ, có chỗ. Vì bây giờ nó biết đang nói chuyện với ai.
+== Lười kể thì sao? | happy
+@ screen : bot 13 happy point ; ask "Tôi muốn bán được nhiều bánh hơn. Hỏi tôi 5 câu trước khi khuyên." ; reply "1. Bạn bán ở đâu, mấy giờ? 2. Khách quen là ai? ..." +1
+Không biết kể gì thì nhờ nó hỏi ngược: hỏi tôi năm câu trước khi khuyên.
+Bạn chỉ việc trả lời. Cách này dễ nhất cho người ngại gõ.
+@ paper : bot 13 think ; card "Kể thì kể, nhưng|Đừng gửi số căn cước, số thẻ|Đừng gửi tên đầy đủ của khách|Nói: một khách nữ, 60 tuổi" 63 c=red
+Kể hoàn cảnh chứ đừng kể lý lịch. Số căn cước, số thẻ, tên đầy đủ của người khác thì để ở nhà.
+@ yellow : bot 24 up happy ; "Hỏi chung thì được khuyên chung" 62 y20 s0.65
+Bài tập: lấy câu hỏi gần nhất làm bạn thất vọng, thêm bốn điều này rồi hỏi lại. So hai câu trả lời xem.
+Ca sau: dặn rồi mà nó cứ quên. Theo dõi Miu nhé.

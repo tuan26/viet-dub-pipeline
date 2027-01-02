@@ -1,0 +1,23 @@
+title: Sửa lỗi cùng Miu #23: Excel mở CSV bị lỗi chữ
+about: Excel mở CSV bị lỗi chữ, mất số 0 đầu: nhập đúng cách trong năm bước.
+series: Sửa lỗi cùng Miu | 23
+source: Microsoft Q&A: Open a CSV file with Unicode characters | https://learn.microsoft.com/en-us/answers/questions/5136644/how-do-you-open-import-a-csv-file-with-unicode-cha
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, mở CSV Excel tiếng Việt, mất số 0
+short: 1-3 | Mất số 0 / ở đầu số điện thoại | Mở CSV bằng Excel: đừng bấm đúp
+== Cả danh sách mất số 0 | tense
+@ shop : woman 18 shock c=pink ; 📞 46 y50 s1.0 ; "0900 thành 900" 54 y12 s1.0
+Tải danh sách khách về, bấm đúp mở bằng Excel. Tên khách thành chữ lạ. Số điện thoại mất số không ở đầu. Hai bệnh một lúc, mà thủ phạm là một: cú bấm đúp.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Bấm đúp là để Excel tự đoán|Đoán bảng mã: trật|Đoán 0900 là con số: bỏ số 0|Đoán 3-4 là ngày 3 tháng 4" 63 c=blue
+Bấm đúp nghĩa là: Excel ơi, em tự đoán đi. Nó đoán sai bảng mã, rồi thấy số điện thoại thì tưởng là con số, bỏ mất số không. Thấy ba gạch bốn thì đổi luôn thành ngày tháng.
+== Mời vào bằng cửa chính | happy
+@ paper : bot 14 pointup ; steps "Trong Excel mới|Mở Excel trống|Thẻ Data, chọn From Text/CSV|File Origin: 65001 UTF-8|Chọn Không tự đoán kiểu dữ liệu|Bấm Load" 63
+Mở một Excel trống. Vào thẻ Data, chọn From Text CSV, rồi chọn tệp. Ở ô File Origin chọn số sáu mươi lăm nghìn lẻ một, UTF tám. Ở ô dò kiểu dữ liệu, chọn không dò. Rồi bấm Load. Chữ đúng, số không còn nguyên.
+== Nếu bạn là người gửi | happy
+@ paper : bot 13 point ; table "Lưu kiểu này,Người nhận thấy|CSV thường,Dễ lỗi chữ|CSV UTF-8,Bấm đúp cũng đúng chữ|Excel xlsx,Chắc ăn nhất" 63
+Còn nếu bạn là người gửi, thì lúc lưu hãy chọn CSV UTF tám. Hoặc gửi thẳng tệp Excel cho lành, khỏi bắt người ta chữa bệnh.
+@ paper : bot 13 think ; card "Lỡ lưu đè rồi?|Số 0 đã mất thật|Đừng sửa tay từng dòng|Tải lại tệp gốc, mở đúng cách" 63 c=red
+Lỡ mở sai rồi bấm lưu thì số không mất thật. Đừng ngồi sửa tay. Tải lại tệp gốc rồi mở đúng cách. Cho nên tải về xong, cứ chép thêm một bản để dành.
+@ yellow : bot 24 up happy ; "Đừng bấm đúp, hãy nhập" 62 y20 s0.8
+Nhớ một câu: đừng bấm đúp, hãy nhập bằng thẻ Data.
+Ca sau: công thức chép về báo lỗi, chỉ vì một dấu phẩy. Theo dõi Miu nhé.

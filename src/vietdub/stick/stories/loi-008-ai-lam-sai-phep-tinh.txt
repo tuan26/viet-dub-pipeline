@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #08: AI làm sai phép tính
+about: AI cộng sai tiền: ba cách bắt nó tính cho đúng và cách tự dò.
+series: Sửa lỗi cùng Miu | 8
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI tính sai, tính tiền bằng AI
+short: 1-5 | Nó cộng sai / 1 triệu đồng | AI tính sai tiền? Bắt nó làm 3 việc
+== Hóa đơn thiếu một triệu | tense
+@ shop : woman 18 shock c=pink ; 🧾 48 y50 s1.3 ; "Ủa, sao thiếu?" 54 y12 s1.1
+Cuối ngày, chị bán bánh đưa danh sách đơn cho AI cộng giùm. Nó cộng nhanh như gió, nói chắc như đinh. Và lệch một triệu.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Nó không bấm máy tính|Nó đoán con số giống đáp án|Số nhỏ thì hay đúng|Số dài, nhiều dòng thì lệch" 63 c=blue
+Nó là máy đoán chữ. Bảy nhân tám thì nó thuộc. Cộng ba mươi dòng tiền thì nó đoán, mà đoán thì có lúc trật.
+== Thuốc: ba cách | happy
+@ paper : bot 14 pointup ; steps "Từ dễ tới chắc|Viết từng dòng ra|Dùng mã để tính|Đưa vào Excel" 63
+Cách một: bắt nó viết từng dòng, cộng tới đâu ghi tới đó. Sai chỗ nào là thấy liền.
+@ screen : bot 13 happy point ; ask "Dùng mã để tính tổng. Cho biết có bao nhiêu dòng." ; reply "Đã chạy mã: 32 dòng, tổng 6.286.750 đồng." +1
+Cách hai, hay nhất: dặn nó dùng mã để tính, và cho biết có bao nhiêu dòng.
+Lúc đó nó không đoán nữa. Nó viết một đoạn mã nhỏ rồi cho máy chạy, như người ta rút máy tính ra bấm. Và con số dòng giúp bạn biết nó có bỏ sót đơn nào không.
+@ paper : bot 13 happy ; card "Cách ba: để Excel lo|Nhờ AI viết công thức|Bạn dán vào ô|Đổi số là tự cộng lại" 63 c=green
+Cách ba: đừng nhờ nó tính, nhờ nó viết công thức. Dán vào Excel, lần sau đổi số là tự cộng lại.
+== Dò nhanh không cần giỏi toán | happy
+@ paper : bot 13 point ; table "Dò gì,Làm sao|Đủ dòng chưa?,Đếm số dòng|Cỡ có đúng không?,Làm tròn rồi cộng nhẩm|Chữ số cuối,Cộng riêng hàng cuối" 63
+Dò ba thứ. Đủ dòng chưa. Cỡ tiền có hợp lý không: làm tròn rồi nhẩm, ra khoảng sáu triệu mà nó nói mười sáu triệu là có chuyện. Và cộng thử riêng chữ số cuối.
+@ yellow : bot 24 up happy ; "Đừng cho nó tính nhẩm" 62 y20 s0.9
+Nhớ một câu: đừng cho nó tính nhẩm.
+Ca sau: nhờ sửa một chỗ, nó sửa luôn cả nhà. Theo dõi Miu nhé.

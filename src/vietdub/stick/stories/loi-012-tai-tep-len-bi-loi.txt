@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #12: Tải tệp lên bị báo lỗi
+about: Năm lý do AI không nhận tệp của bạn, dò lần lượt trong một phút.
+series: Sửa lỗi cùng Miu | 12
+source: OpenAI: File Uploads FAQ | https://help.openai.com/en/articles/8555545-file-uploads-faq
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, tải tệp lên ChatGPT, lỗi tải tệp
+short: 1-2 | Tải tệp lên / cứ báo lỗi đỏ | Tải tệp lên bị lỗi? 5 thủ phạm
+== Xoay hoài không xong | tense
+@ office : man 18 sad sit c=blue ; 📁 46 y52 s1.1 ; ⏳ 62 y48 s1.0 spin ; "Không tải được" 58 y12 s1.0
+Bạn kéo tệp vào khung chat. Vòng tròn xoay, xoay nữa, rồi chữ đỏ hiện ra. Thử lại ba lần vẫn vậy. Đừng thử lần thứ tư.
+== Năm thủ phạm | calm
+@ paper : bot 13 point ; table "Thủ phạm,Dấu hiệu|Tệp nặng quá,Video / PDF quét hàng trăm trang|Tệp có mật khẩu,Mở ra phải gõ mã|Kiểu tệp lạ,Không phải Word / Excel / PDF / ảnh|Hết lượt hôm nay,Nó báo đợi vài giờ|Mạng yếu,Trang khác cũng chậm" 62 c=red
+Có năm thủ phạm hay gặp. Tệp nặng quá. Tệp có mật khẩu. Kiểu tệp lạ. Hết lượt tải trong ngày. Và mạng yếu. Dò từ trên xuống, thường tới dòng thứ hai là ra.
+== Tệp nặng, tệp khóa | happy
+@ paper : bot 14 pointup ; steps "Làm nhẹ tệp|Chỉ tách vài trang cần hỏi|PDF: in ra PDF mới, chọn trang|Hình: chụp lại màn hình chỗ cần" 63
+Tệp nặng thì đừng gửi cả cuốn. Mở PDF, bấm in, chọn in ra PDF, và chỉ chọn mấy trang cần hỏi. Nhẹ hơn, mà nó đọc cũng kỹ hơn.
+Tệp có mật khẩu thì mở ra, lưu một bản không khóa. Nhưng khoan: người ta khóa là có lý do. Hỏi lại xem mình có được phép đưa lên không đã.
+== Kiểu tệp lạ | happy
+@ paper : bot 13 happy ; table "Tệp của bạn,Đổi thành|Tệp .pages trên máy Mac,Word hoặc PDF|Ảnh .heic từ iPhone,JPG|Tệp kế toán riêng,Excel hoặc CSV" 63
+Kiểu lạ thì đổi sang kiểu quen. Mở bằng chính phần mềm của nó, chọn lưu thành, rồi chọn Word, PDF, Excel hay JPG.
+== Đường vòng | happy
+@ screen : bot 13 happy point ; ask "(dán 2 đoạn chữ cần hỏi). Tóm tắt phần này thành 5 ý." ; reply "1. Hợp đồng kéo dài 12 tháng..." +1
+Gấp quá thì đi đường vòng: mở tệp, chép đúng hai đoạn cần hỏi, dán thẳng vào khung chat.
+Dán chữ thì không cần tải gì hết. Phần lớn việc hằng ngày, như vậy là đủ.
+@ yellow : bot 24 up happy ; "Gửi vài trang, đừng gửi cả cuốn" 62 y20 s0.6
+Nhớ một câu: gửi vài trang cần hỏi, đừng gửi cả cuốn.
+Ca sau: chụp hình hóa đơn mà nó đọc trật. Theo dõi Miu nhé.

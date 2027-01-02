@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #14: Hết lượt miễn phí giữa chừng
+about: Hết lượt miễn phí giữa chừng: làm gì ngay, và sắp việc thế nào cho lần sau.
+series: Sửa lỗi cùng Miu | 14
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI miễn phí, hết lượt ChatGPT
+short: 1-2 | Đang làm dở / thì hết lượt | Hết lượt AI miễn phí giữa chừng: làm gì?
+== Đúng lúc gay cấn | tense
+@ room clear : girl 18 sad sit c=pink ; 💻 46 y54 s1.1 ; "Bạn đã hết lượt. Quay lại lúc 23 giờ" 58 y14 s0.7
+Mai nộp bài. Đang làm tới trang cuối thì nó báo: bạn đã hết lượt, quay lại lúc hai mươi ba giờ. Khoan móc ví ra đã.
+== Làm ngay ba việc | happy
+@ paper : bot 14 pointup ; steps "Ngay lúc này|Chép hết những gì đã có ra tệp|Chép luôn lời dặn của bạn|Mang sang một AI khác" 63
+Một: chép hết những gì đã có ra một tệp. Hai: chép luôn lời dặn. Ba: mang hai thứ đó sang một AI khác. ChatGPT, Gemini, Claude, Copilot đều có phần miễn phí, hết bên này thì sang bên kia.
+@ screen : bot 13 happy point ; ask "Đây là bài đang làm dở và lời dặn. Viết tiếp phần kết, cùng giọng." ; reply "Phần kết: ..." +1
+Mở đầu bên kia bằng câu: đây là bài đang làm dở và lời dặn, viết tiếp giùm, giữ cùng giọng.
+Nó không biết chuyện bên này, nên phải mang theo đủ giấy tờ.
+== Vì sao mau hết? | calm
+@ paper : bot 13 point ; table "Tốn lượt,Đỡ tốn|Hỏi nhỏ giọt 10 câu,Gom thành 1 câu có 10 ý|Tải đi tải lại một tệp,Ở yên trong một cuộc|Nhờ làm hình / video,Viết chữ trước / hình sau cùng|Hỏi chuyện mình biết rồi,Tự làm cho nhanh" 63
+Lượt thường mất vì hỏi nhỏ giọt. Mười câu ngắn là mười lượt, gom thành một câu có mười ý thì chỉ một. Làm hình và đọc tệp cũng tốn hơn viết chữ.
+== Sắp lại thứ tự | happy
+@ paper : bot 13 happy ; steps "Việc quan trọng trước|Việc khó, dài: làm đầu tiên|Sửa vặt: tự tay làm|Chuyện vui: để cuối" 63
+Giống đi chợ với năm mươi nghìn. Mua gạo trước, mua kẹo sau. Việc khó làm đầu tiên, sửa vặt thì tự tay, chuyện vui để cuối.
+@ paper : bot 13 think ; card "Có nên trả tiền không?|Tháng này hết lượt mấy lần?|1, 2 lần: chưa cần|Gần như ngày nào cũng hết: hãy tính" 63 c=orange
+Có nên trả tiền? Đếm xem tháng này hết lượt mấy lần. Một, hai lần thì chưa cần. Ngày nào cũng hết, mà bạn làm ra tiền từ nó, thì hãy tính.
+Đừng mua tài khoản dùng chung giá rẻ trên mạng. Người bán đọc được chuyện của bạn, và mất lúc nào không hay.
+@ yellow : bot 24 up happy ; "Gom 10 câu thành 1" 62 y20 s0.9
+Nhớ một câu: gom mười câu nhỏ thành một câu lớn.
+Ca sau: cuộc trò chuyện hôm qua biến mất. Theo dõi Miu nhé.

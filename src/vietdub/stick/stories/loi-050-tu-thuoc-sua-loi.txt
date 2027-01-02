@@ -1,0 +1,41 @@
+title: Sửa lỗi cùng Miu #50: Tủ thuốc sửa lỗi: bảng tra cho cả loạt bài
+about: Tủ thuốc sửa lỗi AI: năm ngăn, hai mươi bệnh hay gặp, tra trong một phút.
+series: Sửa lỗi cùng Miu | 50
+source: OpenAI: Help Center | https://help.openai.com/
+source: Microsoft: Detect formula errors in Excel | https://support.microsoft.com/en-us/excel/detect-formula-errors-in-excel
+source: MDN: HTTP response status codes | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, sửa lỗi AI, bảng tra lỗi, mẹo AI
+short: 1-2 | Gặp lỗi AI? / mở tủ thuốc ra | Tủ thuốc sửa lỗi AI: tra 20 bệnh trong 1 phút
+== Mở tủ thuốc | happy
+@ hospital : bot 20 up happy ; 💊 44 y50 s1.0 ; 🩹 58 y50 s1.0 ; 🩺 72 y50 s1.0 ; "Tủ thuốc của Miu" 54 y12 s1.1
+Bốn mươi chín ca, hôm nay Miu dọn hết vào một cái tủ. Năm ngăn. Lần sau gặp lỗi, mở tập này ra, tìm đúng ngăn, lấy đúng thuốc.
+== Ba câu hỏi trước khi uống thuốc | calm
+@ paper : bot 14 pointup ; steps "Hỏi trước 3 câu|Lần cuối còn chạy tốt là lúc nào?|Từ đó tới nay có gì đổi?|Chữ báo lỗi ghi gì?" 63
+Trước khi mở tủ, hỏi ba câu. Lần cuối còn chạy tốt là lúc nào? Từ đó tới nay có gì đổi? Và chữ báo lỗi ghi gì? Nhiều bệnh chỉ cần ba câu này là tự khỏi.
+== Ngăn một: nó nói dở | happy
+@ paper : bot 13 point ; table "Bệnh,Thuốc|Dài quá,Dặn con số: 1 câu / 5 dòng|Chung chung,Kể 4 điều về mình|Quên lời dặn,Nhắc lại / mở cuộc mới|Nịnh quá,Hỏi: hỏng ở đâu trước?" 63 c=blue
+Ngăn một: nó nói dở. Dài quá thì dặn con số. Chung chung thì kể bốn điều về mình. Quên lời dặn thì nhắc lại, hoặc mở cuộc mới. Nịnh quá thì hỏi: ý này hỏng ở đâu trước?
+== Ngăn hai: nó nói sai | tense
+@ paper : bot 13 think ; table "Bệnh,Thuốc|Bịa nguồn,Mở ra / tìm đúng câu đó|Cộng sai,Bắt dùng mã / hoặc Excel|Đọc ảnh trật,Chụp thẳng / không chắc ghi [?]|Nhớ sai về mình,Mở Bộ nhớ / xóa dòng sai" 63 c=red
+Ngăn hai: nó nói sai. Nguồn thì mở ra, tìm đúng câu. Phép tính thì bắt dùng mã. Ảnh thì chụp thẳng, chỗ nào không chắc bắt ghi dấu hỏi. Nhớ sai thì mở bộ nhớ ra xóa.
+== Ngăn ba: tệp với bảng | calm
+@ paper : bot 13 point ; table "Bệnh,Thuốc|Word loạn chữ,Dán: Keep Text Only|Bảng dồn một cột,Text to Columns|Mất số 0 / lỗi chữ,Nhập bằng thẻ Data / UTF-8|Công thức lỗi,Xem dấu phẩy hay chấm phẩy" 63 c=green
+Ngăn ba: tệp với bảng. Word loạn thì dán chỉ giữ chữ. Dồn một cột thì Text to Columns. Mất số không thì nhập bằng thẻ Data. Công thức lỗi thì dò dấu phẩy, dấu chấm phẩy.
+== Ngăn bốn: máy móc | calm
+@ paper : bot 13 think ; table "Bệnh,Thuốc|Không chạy lúc sáng,Máy mở? Publish? Múi giờ?|Chạy hai lần,Hỏi sổ trước khi làm|Agent không dừng,Số bước / câu dặn / trần tiền|Trang trắng,F12 / Console / chữ đỏ" 63 c=orange
+Ngăn bốn: máy móc tự chạy. Không chạy thì dò máy mở, Publish, múi giờ. Chạy hai lần thì hỏi sổ trước khi làm. Không dừng thì gắn ba cái phanh. Trang trắng thì bấm F mười hai.
+== Ngăn năm: cấp cứu | tense
+@ paper : bot 14 pointup ; table "Chuyện gấp,Việc đầu tiên|Lộ khóa API,Hủy khóa cũ|Cài ứng dụng giả,Hủy gói / gọi ngân hàng|Xóa nhầm tệp,Bỏ tay ra / xem thùng rác|Cập nhật hỏng,Lùi về bản cũ" 63 c=red
+Ngăn năm màu đỏ: cấp cứu. Ở đây chỉ cần nhớ việc đầu tiên. Lộ khóa thì hủy khóa. Ứng dụng giả thì hủy gói, gọi ngân hàng. Xóa nhầm thì bỏ tay ra, xem thùng rác. Cập nhật hỏng thì lùi.
+== Ba câu dặn đi theo cả đời | happy
+@ paper : bot 13 happy ; card "Ba câu dặn vạn năng|Không chắc thì nói không chắc|Chỉ sửa đúng chỗ tôi nhờ|Hỏi tôi nếu còn thiếu" 63 c=green
+Nếu chỉ mang theo ba câu, hãy mang ba câu này. Không chắc thì nói không chắc. Chỉ sửa đúng chỗ tôi nhờ. Và hỏi tôi nếu còn thiếu. Ghi luôn vào phần hướng dẫn riêng, khỏi dặn hoài.
+== Khi nào thì thôi, đừng hỏi AI? | tense
+@ hospital : doctor 22 point ; granny 50 think sit ; 📞 76 y40 s0.9 ; "Gặp người thật" 46 y12 s1.1
+Có những bệnh tủ này không chữa. Sức khỏe, pháp luật, mất tiền, có người bị hại. Gặp người thật, gọi cơ quan thật.
+== Luật ba lần | happy
+@ paper : bot 14 pointup ; steps "Luật của phòng khám Miu|Sửa 2 lần chưa xong: lùi lại|Sửa 3 lần chưa xong: mở cuộc mới|Quá 30 phút: hỏi người" 63
+Và luật của phòng khám. Sửa hai lần chưa xong thì lùi lại. Ba lần chưa xong thì mở cuộc mới. Quá ba mươi phút thì đi hỏi người. Bỏ cuộc đúng lúc cũng là giỏi.
+@ yellow : bot 24 up happy ; "Lỗi là lời nhắn, không phải lời la" 62 y20 s0.6
+Qua năm mươi ca, Miu chỉ mong bạn nhớ một điều: lỗi là một lời nhắn, không phải một lời la.
+Lưu tập này lại. Bạn còn bệnh nào chưa có trong tủ? Viết ở dưới, Miu mở thêm ngăn mới. Hẹn gặp ở loạt tiếp theo nhé.

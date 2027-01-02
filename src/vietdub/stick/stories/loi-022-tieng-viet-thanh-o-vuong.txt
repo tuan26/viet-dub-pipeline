@@ -1,0 +1,25 @@
+title: Sửa lỗi cùng Miu #22: Tiếng Việt thành ô vuông, dấu hỏi
+about: Tiếng Việt thành ô vuông hay dấu hỏi: đổi bảng mã, khỏi gõ lại.
+series: Sửa lỗi cùng Miu | 22
+source: Microsoft Q&A: Open a CSV file with Unicode characters | https://learn.microsoft.com/en-us/answers/questions/5136644/how-do-you-open-import-a-csv-file-with-unicode-cha
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, lỗi phông chữ tiếng Việt, bảng mã UTF-8
+short: 1-2 | Chữ Việt thành / Tiá»‡m bÃ¡nh | Tiếng Việt bị lỗi chữ: sửa không cần gõ lại
+== Tiệm bánh biến hình | calm
+@ office : man 18 shock sit c=brown ; 👾 46 y50 s1.0 ; "Tiá»‡m bÃ¡nh" 58 y14 s1.0
+Mở tệp cũ ra, tên tiệm bánh biến thành một mớ ký hiệu như chữ người ngoài hành tinh. Nhiều người ngồi gõ lại từ đầu. Khoan! Chữ của bạn vẫn còn nguyên trong đó.
+== Khám bệnh | mystery
+@ paper : bot 13 think ; table "Máy ghi,Bảng này đọc,Bảng kia đọc|225 / 187 / 135,ệ,á»‡" 63
+Máy tính không lưu chữ, nó lưu số. Có một cuốn bảng nói số nào là chữ nào. Ghi bằng cuốn này mà đọc bằng cuốn kia thì ra chữ lạ. Chữ không hỏng, chỉ là đọc nhầm sách.
+== Ba kiểu bệnh | happy
+@ paper : bot 13 point ; table "Thấy gì,Bệnh gì,Thuốc|á»‡ Ã,Đọc nhầm bảng mã,Mở lại bằng UTF-8|Ô vuông,Phông thiếu chữ,Đổi sang Arial|Dấu hỏi ???,Chữ đã mất thật,Tìm bản gốc" 63
+Nhìn hình đoán bệnh. Thấy chữ a có mũ, có ngã lộn xộn là đọc nhầm bảng mã, mở lại bằng UTF tám. Thấy ô vuông là phông chữ thiếu, đổi sang Arial hay Times New Roman. Còn thấy toàn dấu hỏi thì buồn đó: chữ đã mất thật, phải tìm bản gốc.
+== Chữ kiểu cũ | calm
+@ paper : bot 13 think ; card "Văn bản cơ quan đời cũ|TiÖm b¸nh: bảng mã TCVN3|Phông .VnTime, .VnArial|Đổi bằng phần mềm gõ, mục Chuyển mã" 63 c=blue
+Văn bản của cơ quan hồi trước hay dùng phông chấm Vn Time. Mở trên máy mới là ra chữ lạ. Phần mềm gõ tiếng Việt như UniKey có mục chuyển mã: chọn từ TCVN ba sang Unicode, là về lại chữ thường.
+== Nhờ AI thì sao? | happy
+@ screen : bot 13 happy point ; ask "Đoạn này bị lỗi bảng mã, đoán lại chữ gốc: Tiá»‡m bÃ¡nh" ; reply "Tiệm bánh" +1
+Đoạn ngắn thì dán cho AI, nhờ đoán lại chữ gốc.
+Nó đoán giỏi lắm. Nhưng nhớ là đoán. Tên người, số nhà thì phải dò lại. Văn bản dài thì chuyển mã cho chắc, không sai chữ nào.
+@ yellow : bot 24 up happy ; "Chữ chưa mất, chỉ đọc nhầm sách" 62 y20 s0.6
+Nhớ một câu: chữ chưa mất, chỉ là đọc nhầm sách.
+Ca sau: Excel mở tệp CSV là lỗi chữ. Theo dõi Miu nhé.

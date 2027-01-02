@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #24: Dấu phẩy và chấm phẩy trong công thức
+about: Công thức AI đưa báo lỗi vì dấu phẩy và chấm phẩy: theo đúng máy của bạn.
+series: Sửa lỗi cùng Miu | 24
+source: Microsoft: How to avoid broken formulas in Excel | https://support.microsoft.com/en-us/excel/how-to-avoid-broken-formulas-in-excel
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, dấu chấm phẩy Excel, công thức báo lỗi
+short: 1-2 | Công thức đúng / máy mình vẫn lỗi | Excel báo lỗi chỉ vì một dấu phẩy
+== Chép y nguyên mà vẫn sai | tense
+@ office : woman 18 angry sit c=green ; 💻 46 y54 s1.1 ; "Máy nó được, máy mình không!" 58 y14 s0.75
+AI đưa công thức. Chép y nguyên. Excel la lên: công thức có vấn đề. Gửi cho bạn, máy bạn chạy ngon lành. Ủa?
+== Khám bệnh | calm
+@ paper : bot 13 point ; table "Máy cài kiểu,Viết công thức|Mỹ,=MAX(A1‚B1‚C1)|Việt Nam / châu Âu,=MAX(A1;B1;C1)" 63
+Ở nhiều máy cài kiểu Việt Nam, dấu phẩy đã dùng để viết số lẻ: ba phẩy năm. Nên trong công thức, Excel bắt dùng dấu chấm phẩy để ngăn các phần. AI thì học từ tài liệu Mỹ, cứ đưa dấu phẩy.
+== Xem máy mình kiểu nào | happy
+@ paper : bot 14 pointup ; steps "Thử 5 giây|Chọn một ô trống|Gõ =SUM(|Nhìn dòng gợi ý hiện ra|number1 rồi tới dấu gì?" 63
+Thử trong năm giây. Chọn một ô trống, gõ bằng, SUM, mở ngoặc. Excel hiện một dòng gợi ý nhỏ. Nhìn giữa number một và number hai là dấu gì. Máy bạn dùng đúng dấu đó.
+@ screen : bot 13 happy point ; ask "Excel của tôi ngăn bằng dấu chấm phẩy. Viết lại công thức." ; reply "=MAX(A1;B1;C1)" +1
+Rồi nói với AI một câu: Excel của tôi ngăn bằng dấu chấm phẩy.
+Từ đó công thức nào nó đưa cũng dán được ngay. Ghi luôn câu này vào hướng dẫn riêng cho khỏi nhắc.
+== Hai cái bẫy cùng họ | tense
+@ paper : bot 13 think ; table "Bẫy,Sửa|Ngoặc kép cong “ ”,Gõ lại thành ngoặc thẳng|3.5 hay 3‚5,Theo máy của bạn|Dấu cách đầu dòng,Xóa / bắt đầu bằng dấu =" 63 c=red
+Hai cái bẫy cùng họ. Dấu ngoặc kép cong, do dán qua Word hay Zalo, phải gõ lại thành ngoặc thẳng. Và dấu cách nằm trước dấu bằng, khiến Excel tưởng đó là chữ.
+@ paper : bot 13 happy ; card "Có nên đổi cài đặt cả máy?|Đổi được, trong Region của Windows|Nhưng mọi tệp cũ đổi theo|Chưa chắc thì đừng" 63 c=orange
+Có người chỉ đổi cài đặt của cả máy. Được, nhưng số tiền trong mọi tệp cũ cũng đổi cách viết. Chưa chắc thì đừng, sửa công thức nhẹ nhàng hơn.
+@ yellow : bot 24 up happy ; "Gõ =SUM( rồi nhìn" 62 y20 s0.9
+Nhớ một câu: gõ bằng SUM mở ngoặc, rồi nhìn.
+Ca sau: trang trình chiếu AI làm bị tràn chữ. Theo dõi Miu nhé.

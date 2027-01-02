@@ -1,0 +1,25 @@
+title: Sửa lỗi cùng Miu #36: Nút bấm không có gì xảy ra
+about: Nút trên trang AI làm bấm không ăn: phân biệt nút giả, nút chưa nối, nút bị che.
+series: Sửa lỗi cùng Miu | 36
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, nút bấm không hoạt động, web AI
+short: 1-2 | Bấm muốn gãy tay / nó không chạy | Bấm nút không có gì xảy ra? 3 lý do
+== Bấm, bấm, bấm | calm
+@ room clear : man 18 angry sit phone ; 👆 46 y50 s1.1 shake ; "ĐẶT HÀNG. ĐẶT HÀNG. ĐẶT HÀNG!" 58 y14 s0.7
+Cái nút Đặt hàng đẹp lộng lẫy, bo góc, đổ bóng. Bấm mười lần không thấy gì. Đáng sợ nhất: khách bấm, tưởng đặt rồi, ngồi nhà chờ bánh.
+== Ba loại nút hỏng | calm
+@ paper : bot 13 point ; table "Loại,Giống như|Nút vẽ cho đẹp,Công tắc dán trên tường|Nút chưa nối,Công tắc chưa kéo dây|Nút chạy mà im,Đèn sáng ở phòng khác" 63
+Có ba loại. Nút vẽ cho đẹp, như công tắc dán lên tường. Nút chưa nối, có công tắc mà chưa kéo dây. Và nút chạy thật, nhưng đèn sáng ở phòng khác: đơn đã gửi mà không ai báo cho khách biết.
+== Hỏi đúng câu | happy
+@ screen : bot 13 happy point ; ask "Nút Đặt hàng: bấm vào thì chuyện gì xảy ra, dữ liệu đi tới đâu? Nói thật nếu đang là nút giả." ; reply "Hiện nút này chưa gửi đi đâu. Nó chỉ hiện trên màn hình." +1
+Hỏi AI đúng câu này: bấm vào thì dữ liệu đi tới đâu, nói thật nếu đang là nút giả.
+Rất nhiều trang AI làm lần đầu là nút giả. Nó tưởng bạn chỉ muốn xem cho đẹp.
+== Nối cho thật | happy
+@ paper : bot 14 pointup ; steps "Dễ nhất cho tiệm nhỏ|Nút mở Zalo của tiệm|Hoặc nút mở biểu mẫu|Bấm xong hiện: Tiệm đã nhận đơn|Chỗ nhận đơn: bạn phải thấy được" 63
+Tiệm nhỏ thì đừng làm phức tạp. Cho nút mở thẳng Zalo của tiệm, hoặc mở một biểu mẫu. Bấm xong phải hiện chữ: tiệm đã nhận đơn. Và bạn phải nhìn thấy đơn đó nằm ở đâu.
+@ paper : bot 13 think ; card "Thử như khách|Lấy điện thoại của người khác|Đặt một đơn thật|Đơn tới tay mình chưa?" 63 c=red
+Trước khi khoe trang, mượn điện thoại người khác, đặt một đơn thật. Đơn chưa tới tay mình thì cái nút đó vẫn là đồ dán tường.
+@ yellow : bot 24 up happy ; "Bấm rồi dữ liệu đi đâu?" 62 y20 s0.8
+Nhớ một câu: bấm rồi thì dữ liệu đi đâu?
+Ca sau: chạy trên máy mình thì được, lên mạng thì không. Theo dõi Miu nhé.

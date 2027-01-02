@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #44: AI nhớ sai về mình
+about: AI nhớ sai về mình: mở bộ nhớ ra xem, xóa dòng sai, quyết định cho nhớ gì.
+series: Sửa lỗi cùng Miu | 44
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, bộ nhớ ChatGPT, xóa trí nhớ AI
+short: 1-2 | Nó tưởng mình / nuôi 3 con cá sấu | AI nhớ sai về bạn? Mở ra xóa liền
+== Ai nói tôi nuôi cá sấu? | calm
+@ room clear : man 18 shock phone c=green ; 🐊 48 y56 s1.3 ; "Tôi đâu có nuôi cá sấu!" 56 y12 s0.85
+Hỏi AI gợi ý chỗ đi chơi cuối tuần. Nó đáp: vì anh nuôi cá sấu nên đừng đi xa. À, tháng trước có giúp con làm bài văn về người nuôi cá sấu. Nó tưởng thật, và nhớ luôn.
+== Mở cái sổ ra | happy
+@ paper : bot 14 pointup ; steps "Xem nó nhớ gì|Mở Cài đặt|Tìm chữ Bộ nhớ, hoặc Cá nhân hóa|Đọc từng dòng|Xóa dòng sai" 63
+Nhiều AI bây giờ có một cuốn sổ nhớ về bạn. Vào Cài đặt, tìm chữ Bộ nhớ, hoặc Cá nhân hóa. Đọc từng dòng, dòng nào sai thì xóa. Đọc xong nhiều người giật mình lắm.
+@ screen : bot 13 happy point ; ask "Bạn đang nhớ những gì về tôi? Liệt kê hết." ; reply "Anh là giáo viên. Anh thích câu trả lời ngắn. Anh nuôi cá sấu..." +1
+Không tìm ra nút thì hỏi thẳng: bạn đang nhớ những gì về tôi?
+Rồi nói: quên chuyện cá sấu đi, đó là bài văn. Xong nhớ vào Cài đặt xem nó đã xóa thật chưa.
+== Cho nhớ gì, đừng cho nhớ gì? | calm
+@ paper : bot 13 point ; table "Nên cho nhớ,Đừng cho nhớ|Nghề của mình,Bệnh của mình / của nhà mình|Thích ngắn / thích bảng,Chuyện tiền / chuyện nợ|Xưng hô thế nào,Mật khẩu / số giấy tờ" 63
+Cho nó nhớ cách mình thích được trả lời. Đừng cho nhớ bệnh tật, chuyện tiền, mật khẩu. Bộ nhớ là tờ giấy dán ngoài tủ lạnh, không phải quyển nhật ký.
+@ paper : bot 13 happy ; card "Làm việc giùm người khác?|Mở trò chuyện tạm|Nó không nhớ, không lưu lại lâu|Xong là thôi" 63 c=green
+Khi làm bài giùm con, viết thư giùm bạn, hãy mở trò chuyện tạm. Nói xong là thôi, khỏi lẫn vào chuyện của mình.
+@ yellow : bot 24 up happy ; "Mỗi tháng đọc lại một lần" 62 y20 s0.75
+Nhớ một câu: mỗi tháng mở sổ nhớ ra đọc một lần.
+Ca sau: bài viết bị chê nghe như AI. Theo dõi Miu nhé.

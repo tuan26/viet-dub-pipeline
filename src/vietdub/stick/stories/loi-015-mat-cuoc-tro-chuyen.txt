@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #15: Mất cuộc trò chuyện hôm qua
+about: Cuộc trò chuyện hôm qua biến mất: bốn chỗ để tìm và cách không bị mất nữa.
+series: Sửa lỗi cùng Miu | 15
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, tìm lại cuộc trò chuyện, lịch sử ChatGPT
+short: 1-2 | Hôm qua còn đây / nay mất sạch | Mất cuộc trò chuyện với AI? Tìm 4 chỗ
+== Ai lấy mất của tôi? | tense
+@ room clear : woman 18 shock phone c=purple ; 👻 48 y50 s1.0 float ; "Hôm qua còn đây mà!" 58 y14 s0.95
+Cả buổi tối hôm qua ngồi lập kế hoạch đám giỗ với AI. Sáng nay mở ra, trống trơn. Khoan hoảng, nhiều khi nó vẫn còn ở đâu đó.
+== Tìm bốn chỗ | happy
+@ paper : bot 13 point ; table "Tìm ở đâu,Vì sao|Tài khoản khác,Hôm qua vào bằng Gmail khác|Thiết bị khác,Hôm qua dùng máy tính|Mục Lưu trữ,Bấm nhầm nút cất đi|Ô tìm kiếm,Nó tự đặt tên khác" 63
+Hay gặp nhất: hôm qua vào bằng một tài khoản khác. Nhìn góc màn hình xem tên và email có đúng không. Rồi thử máy khác, xem mục Lưu trữ, và gõ một chữ hiếm vào ô tìm kiếm, như chữ đám giỗ.
+== Khi nào thì mất thật? | calm
+@ paper : bot 13 think ; card "Mất thật khi|Dùng mà chưa đăng nhập|Dùng chế độ trò chuyện tạm|Đã bấm xóa" 63 c=red
+Có ba trường hợp mất thật. Bạn dùng mà chưa đăng nhập. Bạn bật chế độ trò chuyện tạm. Hoặc đã bấm xóa.
+Mất thật thì thôi, kể lại từ đầu. Lần hai kể thường gọn hơn lần một, thật đó.
+== Để không mất nữa | happy
+@ paper : bot 14 pointup ; steps "Ba thói quen|Luôn nhìn tên tài khoản trước|Đặt tên liền: Đám giỗ nội, tháng 2|Xong việc thì chép kết quả ra tệp" 63
+Ba thói quen. Nhìn tên tài khoản trước khi gõ. Đặt tên cuộc trò chuyện ngay khi nó bắt đầu có ích. Và xong việc thì chép kết quả ra Word, ra sổ tay.
+@ screen : bot 13 happy point ; ask "Gom kết quả cuối cùng của cuộc này thành 1 trang, để tôi lưu lại." ; reply "KẾ HOẠCH ĐÁM GIỖ: Số khách 30. Món: ..." +1
+Trước khi tắt máy, gõ: gom kết quả cuối cùng thành một trang để tôi lưu lại.
+Chép trang đó cất đi. Khung chat là chỗ nói chuyện, không phải cái tủ sắt.
+@ yellow : bot 24 up happy ; "Khung chat không phải tủ sắt" 62 y20 s0.7
+Nhớ một câu: khung chat không phải cái tủ sắt.
+Ca sau: đăng nhập không được. Theo dõi Miu nhé.

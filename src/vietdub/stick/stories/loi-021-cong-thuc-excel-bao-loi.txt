@@ -1,0 +1,44 @@
+title: Sửa lỗi cùng Miu #21: Công thức Excel báo lỗi: đọc từng chữ
+about: Bảy mã lỗi Excel kể bằng chuyện đời thường, kèm cách gỡ từng mã.
+series: Sửa lỗi cùng Miu | 21
+source: Microsoft: Detect formula errors in Excel | https://support.microsoft.com/en-us/excel/detect-formula-errors-in-excel
+source: Microsoft: How to avoid broken formulas in Excel | https://support.microsoft.com/en-us/excel/how-to-avoid-broken-formulas-in-excel
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, lỗi Excel, NAME VALUE REF, công thức Excel
+short: 1-5 | #REF! #NAME? / Excel đang nói gì? | 7 mã lỗi Excel: đọc là hiểu, gỡ được liền
+== Excel không la bạn đâu | tense
+@ office : woman 18 scared sit c=pink ; ⚠️ 46 y48 s1.2 ; "#REF! #NAME? #N/A" 58 y14 s1.0
+Mở bảng lương ra, thấy một hàng dấu thăng với chữ tiếng Anh in hoa. Ai cũng tưởng mình làm hỏng. Thật ra Excel đang cố nói cho bạn biết nó kẹt ở đâu. Chỉ là nó nói tiếng của nó.
+Hôm nay mình dịch bảy câu hay gặp nhất.
+== Một: dãy dấu thăng | happy
+@ paper : bot 13 point ; card "#####|Nghĩa là: cột hẹp quá|Gỡ: kéo rộng cột ra" 63 c=blue
+Dễ nhất: nguyên một hàng dấu thăng. Nghĩa là số dài quá, cột hẹp quá, không đủ chỗ đứng. Kéo cột rộng ra là hết. Không có gì hỏng cả.
+== Hai: NAME | calm
+@ paper : bot 13 think ; card "#NAME?|Nghĩa là: gõ sai tên hàm|Gỡ: sửa SUN thành SUM" 63 c=blue
+Chữ NAME có dấu hỏi: tên gì lạ vậy? Bạn gõ sai tên hàm, như SUM mà gõ thành SUN. Hoặc bạn quên bỏ chữ vào trong dấu ngoặc kép.
+== Ba: VALUE | calm
+@ paper : bot 13 point ; card "#VALUE!|Nghĩa là: lấy chữ đi cộng với số|Gỡ: tìm ô có chữ" 63 c=blue
+Chữ VALUE: bạn đang bảo nó lấy chữ cộng với số. Ba trăm nghìn cộng với chữ chưa trả, bằng mấy? Nó chịu. Tìm trong vùng đó xem ô nào lẫn chữ, hoặc có dấu cách thừa.
+== Bốn: DIV/0 | calm
+@ paper : bot 13 think ; card "#DIV/0!|Nghĩa là: chia cho số 0|Gỡ: xem ô dưới có trống không" 63 c=blue
+DIV gạch số không: chia cho không. Mười cái bánh chia cho không người thì mỗi người mấy cái? Thường là ô số lượng còn trống. Điền vào là hết.
+== Năm: N/A | mystery
+@ paper : bot 13 point ; card "#N/A|Nghĩa là: tìm không thấy|Gỡ: tên hai bên viết khác nhau" 63 c=blue
+N gạch A: tìm không thấy. Hay gặp khi bạn dò tên trong bảng khác bằng VLOOKUP hay XLOOKUP. Bên này ghi Lan, bên kia ghi Lan có một dấu cách đằng sau. Mắt mình thấy y hệt, máy thì thấy hai người khác nhau.
+== Sáu: REF | tense
+@ paper : bot 13 think ; card "#REF!|Nghĩa là: ô nó trỏ tới đã bị xóa|Gỡ: bấm Ctrl Z ngay" 63 c=red
+REF là đau nhất. Công thức trỏ tới một ô, mà ô đó bạn vừa xóa mất rồi. Giống gửi thư tới căn nhà đã đập. Thấy REF hiện ra ngay sau khi xóa cột thì bấm Ctrl Z liền, đừng lưu.
+== Bảy: SPILL | calm
+@ paper : bot 13 point ; card "#SPILL!|Nghĩa là: kết quả cần nhiều ô mà có ô chắn đường|Gỡ: dọn ô chắn đi" 63 c=blue
+SPILL, trong Excel bản mới: kết quả cần tràn ra nhiều ô, mà có một ô đang chắn đường. Xóa chữ trong ô chắn là nó tràn ra được.
+== Nhờ AI gỡ giùm | happy
+@ screen : bot 13 happy point ; ask "Ô C5 báo #N/A. Công thức: =VLOOKUP(A5,Gia!A:B,2,0). A5 là chữ Bánh su. Vì sao? Chỉ cách thử." ; reply "Có thể tên bên bảng Gia có dấu cách thừa. Thử =TRIM(A5)..." +1
+Kẹt thì hỏi AI, nhưng phải đưa đủ ba thứ: mã lỗi, nguyên công thức, và ô đó đang chứa gì.
+Nó đoán đúng bệnh ngay: có dấu cách thừa. Hàm TRIM cắt dấu cách đi, là khớp.
+@ paper : bot 14 pointup ; card "Đừng che lỗi vội|IFERROR giấu lỗi đi|Bảng trông đẹp, mà số sai|Hiểu lỗi rồi hãy che" 63 c=orange
+Coi chừng một lời khuyên hay gặp: bọc IFERROR vào cho hết báo lỗi. Nó giống dán băng dính lên đèn báo xăng. Đèn hết sáng, xăng vẫn hết. Hiểu lỗi rồi hãy che.
+== Bảng bỏ túi | happy
+@ paper : bot 13 happy ; table "Mã,Nhớ bằng|#####,Cột hẹp|#NAME?,Gõ sai tên|#VALUE!,Chữ cộng số|#DIV/0!,Chia cho 0|#N/A,Tìm không thấy|#REF!,Nhà đã đập|#SPILL!,Có ô chắn" 63 c=green
+Bảy mã, bảy câu. Cột hẹp. Gõ sai tên. Chữ cộng số. Chia cho không. Tìm không thấy. Nhà đã đập. Có ô chắn. Chụp màn hình lại, dán cạnh bàn làm việc.
+@ yellow : bot 24 up happy ; "Excel đang chỉ chỗ kẹt" 62 y20 s0.8
+Nhớ một câu: Excel không la bạn, nó đang chỉ chỗ kẹt.
+Bạn hay gặp mã nào nhất? Viết ở dưới nhé. Ca sau: tiếng Việt biến thành ô vuông. Theo dõi Miu nhé.

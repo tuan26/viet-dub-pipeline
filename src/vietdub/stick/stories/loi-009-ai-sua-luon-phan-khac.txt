@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #09: AI sửa luôn phần mình không nhờ
+about: Khoanh vùng để AI chỉ sửa đúng chỗ mình nhờ.
+series: Sửa lỗi cùng Miu | 9
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI sửa bài, khoanh vùng
+short: 1-4 | Nhờ sửa 1 câu / nó sửa cả bài | AI sửa quá tay? Khoanh vùng cho nó
+== Nhờ thay bóng đèn, nó xây lại nhà | calm
+@ room clear : man 18 shock c=blue ; 🔨 48 y50 s1.0 ; 🧱 62 y56 s0.9 ; "Tôi chỉ nhờ thay bóng đèn!" 54 y12 s0.85
+Bạn nhờ: sửa giùm câu thứ hai cho nhẹ nhàng hơn. Nó trả lại cả lá thư mới toanh. Câu hai đẹp hơn thật. Nhưng ngày hẹn ở câu bốn đã biến mất.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Nó không sửa, nó viết lại|Đọc cả bài|Viết ra một bài mới từ đầu|Chỗ nào cũng có thể khác đi" 63 c=blue
+Bạn nghĩ nó cầm bút xóa. Thật ra nó viết lại từ đầu, cố cho giống bài cũ. Nên chữ nào cũng có thể lệch đi một chút.
+== Thuốc: khoanh vùng | happy
+@ screen : bot 13 happy point ; ask "Chỉ sửa câu 2. Các câu khác giữ nguyên từng chữ. Chỉ đưa lại câu 2." ; reply "Câu 2: Nếu tiện, anh ghé tiệm trước 5 giờ giúp em nhé." +1
+Ba vế. Chỉ sửa câu hai. Các câu khác giữ nguyên từng chữ. Và chỉ đưa lại câu hai.
+Vế cuối là hay nhất. Nó chỉ đưa một câu thì không còn chỗ nào để sửa lén. Bạn tự dán vào.
+@ paper : bot 13 point ; table "Việc,Dặn|Bài văn,Chỉ đưa lại đoạn đã sửa|Bảng tính,Chỉ đưa công thức ô C5|Hình,Chỉ đổi màu áo / giữ hết còn lại" 63
+Bài văn, bảng tính hay hình ảnh đều dặn như vậy. Riêng hình thì nó vẫn hay lệch, nên nhớ giữ bản gốc.
+== Nó sửa hết rồi thì sao? | tense
+@ screen : bot 13 think point ; ask "Lập bảng: câu cũ, câu mới, vì sao đổi." ; reply "Câu 4: bỏ ngày hẹn 15/1, để gọn hơn." +1
+Bảo nó lập bảng: câu cũ, câu mới, vì sao đổi.
+Nhìn bảng là lòi ra ngay: à, ngày hẹn bị bỏ cho gọn. Gọn kiểu đó thì chết. Từ nay, bài nào quan trọng, bạn cứ giữ bản gốc ở một tệp riêng, đừng chép đè lên.
+@ paper : bot 14 pointup ; card "Trước khi gửi đi, dò 4 thứ|Tên người|Ngày giờ|Số tiền|Số điện thoại" 63 c=red
+Dò lại bốn thứ hay bị đổi nhất: tên người, ngày giờ, số tiền, số điện thoại.
+@ yellow : bot 24 up happy ; "Chỉ đưa lại chỗ đã sửa" 62 y20 s0.85
+Nhớ một câu: chỉ đưa lại chỗ đã sửa.
+Ca sau: nó lẫn khách này với khách kia. Theo dõi Miu nhé.

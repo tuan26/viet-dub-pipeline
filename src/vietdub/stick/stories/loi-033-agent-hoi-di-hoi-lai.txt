@@ -1,0 +1,25 @@
+title: Sửa lỗi cùng Miu #33: Agent cứ hỏi đi hỏi lại
+about: Trợ lý AI hỏi hoài một câu khách đã trả lời: dò sổ nhớ và lời dặn.
+series: Sửa lỗi cùng Miu | 33
+source: n8n Docs: AI Agent node | https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/
+source: VietnamPlus: Telegram to be blocked in Vietnam | https://en.vietnamplus.vn/telegram-to-be-blocked-in-vietnam-post319740.vnp
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI agent lặp lại, trí nhớ agent
+short: 1-2 | Hỏi tên 3 lần / khách bỏ đi | Trợ lý AI hỏi đi hỏi lại: sửa chỗ nào?
+== Chị tên gì ạ? | calm
+@ shop : bot 22 happy ; woman 70 angry c=purple phone ; "Chị tên Lan! Nói 3 lần rồi!" 50 y12 s0.8
+Trợ lý hỏi: mình tên gì ạ? Khách nói Lan. Hai câu sau: dạ mình tên gì ạ? Khách gõ hoa nguyên câu: LAN! Rồi khách đi luôn.
+== Khám bệnh | calm
+@ paper : bot 13 point ; table "Vì sao,Dấu hiệu|Không có sổ nhớ,Quên ngay câu trước|Sổ mỏng quá,Quên sau vài câu|Lời dặn bắt hỏi đủ,Có rồi vẫn hỏi|Khách viết khó hiểu,Hỏi đúng chỗ đó hoài" 63
+Bốn lý do. Không có sổ nhớ thì quên ngay. Sổ mỏng, chỉ giữ vài câu cuối, thì nói lâu là quên. Lời dặn viết cứng: phải hỏi tên, hỏi số. Hoặc khách viết kiểu nó không hiểu mà nó không chịu nói.
+== Thuốc | happy
+@ paper : bot 14 pointup ; steps "Chữa theo thứ tự|Gắn sổ nhớ|Cho sổ dày hơn: 15 tới 20 câu|Dặn: có rồi thì đừng hỏi lại|Hỏi 2 lần chưa xong: gọi người" 63
+Gắn sổ nhớ cho nó. Cho sổ dày hơn, mười lăm tới hai mươi câu. Dặn: điều gì khách đã nói thì không hỏi lại. Và quan trọng nhất: hỏi hai lần chưa xong thì chuyển cho người thật.
+@ screen : bot 13 happy point ; ask "Trước mỗi câu hỏi, xem lại khách đã nói gì. Chỉ hỏi điều còn thiếu. Mỗi lần một câu." ; reply "Dạ em có tên chị Lan, 4 người. Mình tới lúc mấy giờ ạ?" +1
+Thêm câu này vào bản mô tả công việc: xem lại khách đã nói gì, chỉ hỏi điều còn thiếu, mỗi lần một câu.
+Nghe khác liền. Dạ em có tên chị Lan, bốn người, mình tới lúc mấy giờ ạ? Khách biết là nó có nghe mình.
+== Tự thử trước khách | happy
+@ paper : bot 13 think ; card "Thử kiểu khách thật|Nói tên ngay câu đầu|Trả lời hai điều một lúc|Đổi ý giữa chừng" 63 c=orange
+Trước khi cho khách dùng, thử ba kiểu: nói tên ngay câu đầu, trả lời hai điều một lúc, và đổi ý giữa chừng. Ba kiểu này lộ bệnh nhanh nhất.
+@ yellow : bot 24 up happy ; "Chỉ hỏi điều còn thiếu" 62 y20 s0.85
+Nhớ một câu: chỉ hỏi điều còn thiếu.
+Ca sau: trợ lý chạy hoài không dừng. Theo dõi Miu nhé.

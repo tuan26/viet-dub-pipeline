@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #49: Cập nhật xong thì hỏng
+about: Cập nhật xong thì hỏng: quay về bản cũ an toàn, và cách cập nhật không đau tim.
+series: Sửa lỗi cùng Miu | 49
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+source: n8n Docs: Install with npm | https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, cập nhật bị lỗi, quay về bản cũ
+short: 1-2 | Hôm qua ngon / cập nhật là hỏng | Cập nhật xong thì hỏng: quay lại thế nào?
+== Nút cập nhật lúc 11 giờ đêm | tense
+@ room night : man 18 scared sit c=blue ; 💻 46 y54 s1.1 ; ⬆️ 64 y42 s0.9 ; "Bấm Cập nhật. Rồi thôi." 58 y14 s0.85
+Mười một giờ đêm, thấy chữ Cập nhật, tiện tay bấm. Sáng ra, n8n không mở được, phần mềm bán hàng báo lỗi, khách đứng chờ. Bình tĩnh. Cập nhật là bước đi tới, thì cũng có bước lùi.
+== Lùi lại | happy
+@ paper : bot 14 pointup ; steps "Đừng sửa mò|Tắt hẳn, mở lại một lần|Ghi số bản mới và chữ báo lỗi|Tìm: tên phần mềm + số bản + lỗi|Cài lại đúng số bản cũ" 63
+Tắt hẳn, mở lại một lần. Ghi lại số bản mới và dòng báo lỗi. Tìm trên mạng đúng ba thứ: tên, số bản, dòng lỗi. Nếu cả làng cùng bị thì đợi bản vá. Gấp thì cài lại đúng số bản cũ.
+== Với n8n cài trên máy | happy
+@ paper : bot 13 point ; table "Việc,Gõ|Xem đang bản mấy,npx n8n --version|Chạy đúng một bản,npx n8n@2.50.24|Cất trước khi đổi,Chép cả thư mục .n8n" 63
+Với n8n cài trên máy, gõ như dòng đầu để biết đang dùng bản nào. Chạy một bản cụ thể thì thêm chữ a còng và số bản phía sau. Nhưng coi chừng: bản mới có thể đã sửa cái kho dữ liệu, lùi lại thì bản cũ không đọc được. Vì vậy phải chép thư mục chấm n8n ra trước.
+== Cập nhật không đau tim | happy
+@ paper : bot 13 happy ; steps "Lần sau|Chép một bản để dành|Đợi bản mới ra được 1 tuần|Bấm vào sáng thứ Ba, không phải đêm|Thử 3 việc hay dùng nhất" 63 c=green
+Lần sau: chép một bản để dành trước. Đợi bản mới ra chừng một tuần cho người khác dẫm gai giùm. Bấm vào sáng thứ Ba, lúc còn thời gian để sửa. Rồi thử ba việc hay dùng nhất.
+@ paper : bot 13 think ; card "Trừ một trường hợp|Bản vá bảo mật: cập nhật sớm|Điện thoại, trình duyệt, ngân hàng|Mấy cái này đừng đợi" 63 c=red
+Trừ bản vá bảo mật. Điện thoại, trình duyệt, ứng dụng ngân hàng thì cập nhật sớm, đừng đợi. Cửa nhà hở thì vá ngay.
+@ yellow : bot 24 up happy ; "Chép để dành rồi hãy bấm" 62 y20 s0.75
+Nhớ một câu: chép để dành rồi hãy bấm.
+Ca cuối cùng: tủ thuốc, gom hết bốn mươi chín ca. Theo dõi Miu nhé.

@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #20: Bảng dán vào Excel dồn một cột
+about: Bảng AI làm dán vào Excel bị dồn một cột: tách ra trong ba mươi giây.
+series: Sửa lỗi cùng Miu | 20
+source: Microsoft: Control the formatting when you paste text | https://support.microsoft.com/en-us/word/control-the-formatting-when-you-paste-text
+source: Microsoft Q&A: Open a CSV file with Unicode characters | https://learn.microsoft.com/en-us/answers/questions/5136644/how-do-you-open-import-a-csv-file-with-unicode-cha
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, tách cột Excel, Text to Columns
+short: 1-3 | Cả bảng / dồn vào một cột | Dán bảng vào Excel bị dồn một cột?
+== Ba cột chui vào một ô | calm
+@ office : man 18 shock sit c=green ; 🗜️ 46 y52 s1.1 ; "Lan, Bánh kem, 350000" 58 y14 s0.85
+AI làm cho cái bảng đẹp lắm, ba cột rõ ràng. Dán vào Excel, cả ba cột chui vào một ô, đứng cách nhau dấu phẩy, chật như xe buýt giờ tan tầm.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Excel không biết vách ngăn ở đâu|AI ngăn bằng dấu phẩy|Hoặc bằng dấu gạch đứng|Excel chờ dấu Tab" 63 c=blue
+Mỗi bên ngăn cột bằng một thứ khác nhau. AI dùng dấu phẩy, Excel lại chờ dấu Tab. Không thấy vách ngăn thì nó nhét chung một phòng.
+== Tách ra | happy
+@ paper : bot 14 pointup ; steps "Text to Columns|Chọn cả cột bị dồn|Thẻ Data, bấm Text to Columns|Chọn Delimited, bấm Next|Đánh dấu Comma, bấm Finish" 63
+Chọn cả cột bị dồn. Vào thẻ Data, bấm Text to Columns. Chọn Delimited. Đánh dấu vào Comma, tức là dấu phẩy. Bấm Finish, và mỗi thứ về đúng phòng.
+== Cái bẫy: dấu phẩy trong số tiền | tense
+@ paper : bot 13 point ; table "Trong ô,Tách ra thành|Lan / Bánh kem / 350.000,3 cột: đúng|Lan / 12 Lê Lợi / Quận 1 / 350.000,4 cột: lệch" 63 c=red
+Coi chừng cái bẫy: trong địa chỉ cũng có dấu phẩy. Mười hai Lê Lợi, phẩy, Quận Một, thế là thành hai cột, cả hàng bị xô lệch.
+@ screen : bot 13 happy point ; ask "Đưa bảng này, ngăn cột bằng dấu chấm phẩy. Số tiền viết liền, không dấu chấm." ; reply "ten;mon;dia_chi;tien" +1
+Nên dặn trước: ngăn cột bằng dấu chấm phẩy, số tiền viết liền, không dấu chấm.
+Lúc tách thì đánh dấu Semicolon thay vì Comma. Chấm phẩy hầu như không ai dùng trong tên hay địa chỉ.
+== Cách khỏi phải tách | happy
+@ paper : bot 13 happy ; card "Ngắn nhất|Nút chép ở góc bảng|Hoặc: làm thành tệp Excel|Rồi tải về, mở ra" 63 c=green
+Ngắn nhất là dùng nút chép ở góc bảng nếu có, hoặc nhờ nó làm thẳng thành tệp Excel để tải về.
+@ yellow : bot 24 up happy ; "Ngăn bằng dấu chấm phẩy" 62 y20 s0.75
+Nhớ một câu: ngăn cột bằng dấu chấm phẩy.
+Ca sau là ca dài: bảy mã lỗi của Excel, đọc từng chữ. Theo dõi Miu nhé.

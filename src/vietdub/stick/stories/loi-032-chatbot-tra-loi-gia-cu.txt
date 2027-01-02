@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #32: Chatbot trả lời giá cũ
+about: Chatbot cứ báo giá tháng trước: tìm chỗ nó đang đọc và sửa một nơi.
+series: Sửa lỗi cùng Miu | 32
+source: OpenAI: Help Center | https://help.openai.com/
+source: VietnamPlus: Telegram to be blocked in Vietnam | https://en.vietnamplus.vn/telegram-to-be-blocked-in-vietnam-post319740.vnp
+source: OWASP: LLM01 Prompt Injection | https://genai.owasp.org/llmrisk/llm01-prompt-injection/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, chatbot trả lời sai, cập nhật dữ liệu
+short: 1-2 | Giá đổi rồi / nó báo giá cũ | Chatbot báo giá cũ cho khách: sửa 1 chỗ
+== Sao web em nói 300? | tense
+@ shop : granny 70 angry phone ; woman 24 shock c=pink ; "Máy nói 300 mà!" 50 y12 s1.0
+Bánh kem lên ba trăm năm mươi nghìn từ đầu tháng. Chatbot vẫn nói ba trăm. Khách giơ điện thoại ra, có chữ hẳn hoi. Chị chủ đành bán lỗ cho giữ tiếng.
+== Nó đọc ở đâu? | mystery
+@ paper : bot 13 point ; table "Giá cũ nằm ở,Cách tìm|Tệp bảng giá cũ chưa xóa,Mở phần kiến thức / xem ngày|Trong lời dặn,Tìm số 300 trong bản mô tả|Trang web cũ,Nó đọc web mình|Cuộc trò chuyện cũ,Mở cuộc mới hỏi lại" 63
+Nó không tự nhớ bậy. Giá cũ đang nằm đâu đó. Hay gặp nhất là bạn thêm bảng giá mới mà quên bỏ bảng cũ. Hai tờ giấy nói hai kiểu, nó bốc đại một tờ.
+== Hỏi cho nó khai | happy
+@ screen : bot 13 happy point ; ask "Bánh kem bao nhiêu? Bạn lấy giá này ở tệp nào, dòng nào?" ; reply "300.000 đồng, theo tệp bang-gia-2025.pdf" +1
+Hỏi thẳng: bạn lấy giá này ở tệp nào?
+Thấy chưa, nó đang đọc bảng giá năm cũ. Xóa tệp đó là xong. Nhưng nhớ là có lúc nó khai trật, nên vẫn mở ra xem tận mắt.
+== Giá chỉ ở một chỗ | happy
+@ paper : bot 14 pointup ; steps "Một chỗ duy nhất|Một bảng giá, có ghi ngày|Bản mô tả không ghi con số nào|Đổi giá: thay tệp, xóa tệp cũ|Hỏi thử 3 câu" 63
+Chữa tận gốc: giá chỉ nằm ở đúng một chỗ. Trong lời dặn đừng ghi con số nào, chỉ ghi: xem bảng giá. Đổi giá thì thay tệp, xóa tệp cũ, rồi hỏi thử ba câu.
+@ paper : bot 13 think ; card "Câu dặn phòng thân|Giá có thể thay đổi|Tiệm xác nhận lại khi chốt đơn|Ngày cập nhật: 02/01" 63 c=green
+Và dặn nó luôn nói thêm một câu: tiệm sẽ xác nhận lại giá khi chốt đơn. Lỡ có sai thì mình còn đường nói chuyện.
+@ yellow : bot 24 up happy ; "Giá chỉ ở một chỗ" 62 y20 s0.95
+Nhớ một câu: giá chỉ nằm ở một chỗ.
+Ca sau: trợ lý hỏi đi hỏi lại một câu. Theo dõi Miu nhé.

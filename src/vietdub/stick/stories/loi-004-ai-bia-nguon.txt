@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #04: AI bịa nguồn, link không mở được
+about: Cách dò một nguồn hay đường dẫn AI đưa là thật hay bịa, trong hai phút.
+series: Sửa lỗi cùng Miu | 4
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI bịa nguồn, kiểm tra thông tin AI
+short: 1-3 | Đường dẫn này / không hề tồn tại | AI đưa nguồn bịa? Dò trong 2 phút
+== Cuốn sách không ai tìm thấy | mystery
+@ office : woman 18 think sit c=purple ; 📚 48 y52 s1.3 ; "Thư viện nói: không có cuốn này" 56 y14 s0.75
+Cô giáo nhờ AI tìm sách về dạy trẻ tập đọc. Nó đưa tên sách, tên tác giả, năm in đầy đủ. Cô đi ba thư viện. Không ai biết cuốn đó. Vì nó không có thật.
+== Khám bệnh | calm
+@ paper : bot 13 point ; card "Nó viết cho giống thật|Tên tác giả nghe hợp lý|Năm in nghe hợp lý|Đường dẫn trông như thật" 63 c=blue
+Nó là máy đoán chữ. Hỏi nguồn thì nó viết ra thứ trông giống một cái nguồn. Giống tới mức có cả năm in lẫn số trang.
+== Dò trong hai phút | happy
+@ paper : bot 14 pointup ; steps "Bốn bước|Bấm thử đường dẫn|Chép tên bài, tìm trên mạng|Mở ra, tìm đúng câu đó|Xem ai đăng, ngày nào" 63
+Một: bấm thử đường dẫn. Hai: chép tên bài, tìm trên mạng xem có thật không. Ba: mở ra, tìm đúng câu mà AI nói. Bốn: xem ai đăng, đăng ngày nào.
+@ paper : bot 13 think ; table "Gặp gì,Nghĩa là|Bấm không ra trang,Có thể bịa / có thể đã gỡ|Có trang / không có câu đó,Nó hiểu sai|Có trang / có câu đó,Dùng được" 63
+Hay bị lọt nhất là dòng giữa: trang có thật, mà trong đó không hề nói điều AI kể. Nên mở ra chưa đủ, phải tìm thấy đúng câu đó.
+== Hỏi cách nào đỡ bịa? | happy
+@ screen : bot 13 happy point ; ask "Tìm trên mạng. Chỉ đưa nguồn bạn đã mở. Không thấy thì nói không thấy." ; reply "Tôi tìm được 2 bài. Ý thứ ba không thấy nguồn nào." +1
+Bật tìm kiếm trên mạng, rồi dặn: chỉ đưa nguồn bạn đã mở, không thấy thì nói không thấy.
+Cho nó đường lui thì nó đỡ phải bịa. Đỡ thôi nhé, vẫn phải bấm vào xem.
+@ hospital : doctor 20 point ; granny 52 think sit ; "Việc này hỏi bác sĩ" 46 y12 s0.9
+Chuyện thuốc men, luật, tiền bạc thì đi thẳng tới trang của cơ quan, của bệnh viện. Đừng dừng ở câu trả lời của máy.
+@ yellow : bot 24 up happy ; "Mở ra, tìm đúng câu đó" 62 y20 s0.85
+Nhớ một câu: mở ra, và tìm đúng câu đó.
+Ca sau: nó khen mình hoài, khen cả chỗ sai. Theo dõi Miu nhé.

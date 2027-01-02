@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #39: AI sửa lỗi này sinh lỗi kia
+about: AI sửa lỗi này sinh lỗi kia: lùi về bản chạy được, sửa từng món.
+series: Sửa lỗi cùng Miu | 39
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI sửa lỗi, lùi bản cũ
+short: 1-3 | Sửa 1 lỗi / lòi ra 3 lỗi | AI sửa lỗi này sinh lỗi kia: thoát vòng
+== Vá áo bằng cách cắt quần | calm
+@ room clear : granny 20 angry ; 🧵 42 y54 s1.0 ; 👖 58 y54 s1.1 ; "Ai lấy vải quần vá áo?" 54 y12 s0.85
+Áo rách một lỗ. Nó cắt cái quần để vá áo. Quần rách, nó cắt cái màn để vá quần. Tới tối thì áo lành, mà cả nhà không còn màn ngủ.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Vòng luẩn quẩn|Nó chỉ nhìn chỗ bạn chỉ|Không nhớ vì sao ngày trước làm vậy|Mỗi lần vá lại thêm một lớp" 63 c=blue
+Nó chỉ nhìn đúng chỗ bạn chỉ. Nó không biết món đó đang được ba chỗ khác dùng. Vá năm lần thì không ai gỡ nổi nữa.
+== Luật hai lần | happy
+@ paper : bot 14 pointup ; steps "Sửa 2 lần chưa xong|Dừng, đừng vá lần 3|Lùi về bản chạy được gần nhất|Kể lại lỗi trong cuộc mới|Bắt nó đoán nguyên nhân trước" 63 c=red
+Luật hai lần: sửa hai lần chưa xong thì dừng. Lùi về bản chạy được gần nhất. Mở cuộc trò chuyện mới, kể lại lỗi cho gọn. Và bắt nó đoán nguyên nhân trước khi đụng tay vào.
+@ screen : bot 13 happy point ; ask "Chưa sửa vội. Nêu 3 nguyên nhân có thể, cái nào khả năng cao nhất, cách thử từng cái." ; reply "1. Ngày lưu kiểu chữ, không phải kiểu ngày (cao nhất). Thử: xem ô C2..." +1
+Câu thần chú: chưa sửa vội, nêu ba nguyên nhân, cách thử từng cái.
+Thử mất một phút. Vá mò mất cả buổi chiều.
+== Muốn lùi thì phải có chỗ để lùi | happy
+@ paper : bot 13 happy ; card "Chạy tốt là lưu|web-02-01-chay-tot.zip|Ghi 1 dòng: vừa thêm gì|Hoặc dùng nút lịch sử bản cũ" 63 c=green
+Muốn lùi thì phải có chỗ để lùi. Cứ chạy tốt là lưu một bản, đặt tên có ngày, ghi một dòng vừa thêm gì.
+@ paper : bot 13 think ; card "Sửa xong, thử lại 3 thứ cũ|Ba việc hay dùng nhất|Bấm lại từ đầu tới cuối|Rồi mới gọi là xong" 63 c=orange
+Sửa xong đừng chỉ nhìn chỗ vừa sửa. Bấm lại ba việc hay dùng nhất, từ đầu tới cuối. Chỗ hư mới luôn nằm ở nơi bạn không nhìn.
+@ yellow : bot 24 up happy ; "2 lần chưa xong thì lùi" 62 y20 s0.85
+Nhớ một câu: hai lần chưa xong thì lùi.
+Ca sau: lỡ tay xóa nhầm tệp. Theo dõi Miu nhé.

@@ -1,0 +1,30 @@
+title: Sửa lỗi cùng Miu #01: AI trả lời quá dài
+about: Ba dòng dặn để AI trả lời ngắn, đúng chỗ mình cần.
+series: Sửa lỗi cùng Miu | 1
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI trả lời dài, câu lệnh AI
+short: 1-4 | Hỏi một câu / nó đáp cả bài văn | AI trả lời dài quá? Dặn 3 dòng này
+== Hỏi giờ, được tặng bài văn | tense
+@ room clear : granny 18 shock phone ; 📜 48 y50 s1.6 ; 📜 66 y54 s1.6 ; "Hỏi có một câu thôi mà!" 58 y12 s0.9
+Bà hỏi: luộc trứng lòng đào mấy phút? AI trả lời hai trang, có cả lịch sử quả trứng. Chào mừng tới phòng khám lỗi của Miu. Ca đầu tiên: bệnh nói dài.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Vì sao nó dài?|Nó không biết bạn cần ngắn|Nó sợ trả lời thiếu|Câu hỏi của bạn quá rộng" 63 c=blue
+Nó không lắm lời đâu. Nó không biết bạn đang đứng cạnh nồi nước sôi. Nên cái gì có thể cần, nó đưa ra hết.
+== Thuốc: ba dòng | happy
+@ screen : bot 13 happy point ; ask "Luộc trứng lòng đào mấy phút? Trả lời 1 câu. Không giải thích. Cần thêm tôi sẽ hỏi." ; reply "Nước sôi, thả trứng 6 phút rưỡi, rồi ngâm nước lạnh." +1
+Thêm ba dòng nhỏ vào cuối câu hỏi. Một: trả lời một câu. Hai: không giải thích. Ba: cần thêm tôi sẽ hỏi.
+Và nó trả lời đúng một câu.
+@ paper : bot 13 point ; table "Bạn muốn,Dặn thế này|Thật ngắn,Trả lời 1 câu|Vừa đủ,Tối đa 5 dòng|Để đọc cho nhà nghe,Dưới 100 chữ|Để so sánh,Bảng 3 cột / không viết thêm" 63
+Nói con số thì nó hiểu, nói ngắn gọn giùm thì nó đoán. Ngắn của bạn là một câu, ngắn của nó là nửa trang.
+== Lỡ dài rồi thì sao? | calm
+@ screen : bot 13 happy point ; ask "Rút còn 3 gạch đầu dòng, giữ lại con số." ; reply "1. Nước sôi mới thả. 2. Canh 6 phút rưỡi. 3. Ngâm nước lạnh ngay." +1
+Khỏi hỏi lại từ đầu. Bảo nó: rút còn ba gạch đầu dòng, giữ lại con số.
+Ba chữ giữ con số quan trọng lắm. Rút gọn mà mất con số thì coi như chưa trả lời.
+== Khỏi dặn hoài | happy
+@ paper : bot 14 pointup ; steps "Dặn một lần|Mở Cài đặt|Tìm phần hướng dẫn riêng|Ghi: trả lời ngắn, tối đa 5 dòng|Lưu lại" 63
+Nếu lúc nào bạn cũng thích ngắn, vào Cài đặt, tìm phần hướng dẫn riêng, ghi: trả lời ngắn, tối đa năm dòng. Từ đó khỏi dặn.
+Nhưng nhớ: việc khó như hợp đồng, thuốc men thì đừng bắt nó nói ngắn quá. Ngắn quá là nó bỏ mất chỗ cần lưu ý.
+@ yellow : bot 24 up happy ; "Dặn con số, đừng dặn ngắn gọn" 62 y20 s0.65
+Nhớ một câu: dặn bằng con số, đừng dặn bằng chữ ngắn gọn.
+Ca sau: AI trả lời chung chung, nói như không nói. Theo dõi Miu nhé.

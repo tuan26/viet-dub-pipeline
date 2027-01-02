@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #42: Máy chậm khi mở AI
+about: Máy chậm khi mở AI: tìm thủ phạm trong một phút rồi dọn.
+series: Sửa lỗi cùng Miu | 42
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, máy tính chậm, trình duyệt tốn RAM
+short: 1-2 | Mở AI lên / máy rùa bò | Máy chậm khi mở AI? Dọn 4 chỗ này
+== Con rùa có dây cắm | calm
+@ office : man 18 sleepy sit c=blue ; 🐢 46 y56 s1.1 ; 💻 64 y54 s1.1 ; "Đang mở... đang mở..." 58 y14 s0.9
+Mở ChatGPT lên, quạt máy kêu như máy bay, gõ một chữ đợi ba giây. Nhiều người tính mua máy mới. Khoan, AI đó chạy trên máy của người ta, đâu có chạy trên máy bạn.
+== Vậy ai ăn hết máy? | calm
+@ paper : bot 13 point ; table "Thủ phạm,Dấu hiệu|40 thẻ trình duyệt,Thẻ nhỏ xíu không đọc được tên|Tiện ích gắn thêm,Chậm ở mọi trang|Cuộc trò chuyện dài cả tháng,Chỉ chậm ở cuộc đó|AI cài trong máy,Quạt kêu khi nó trả lời" 63
+Thủ phạm hay gặp: bốn mươi cái thẻ trình duyệt đang mở, mấy cái tiện ích gắn thêm, và một cuộc trò chuyện dài cả tháng, trang phải vẽ lại hàng nghìn dòng. Riêng AI cài trong máy thì đúng là nó ăn máy bạn thật.
+== Xem tận mắt | happy
+@ paper : bot 14 pointup ; steps "Windows|Bấm Ctrl, Shift, Esc|Bấm cột Memory|Ai đứng đầu là thủ phạm" 63
+Trên Windows, bấm Ctrl, Shift, Esc. Bấm vào cột Memory để xếp từ lớn tới nhỏ. Ai đứng đầu, người đó là thủ phạm. Chrome cũng có sổ riêng, trong phần công cụ khác, tên là trình quản lý tác vụ.
+== Dọn | happy
+@ paper : bot 13 happy ; steps "Dọn bốn chỗ|Đóng thẻ, cái cần thì lưu dấu trang|Gỡ tiện ích không nhớ cài lúc nào|Mở cuộc trò chuyện mới|Khởi động lại máy" 63
+Đóng bớt thẻ, cái nào cần thì lưu dấu trang. Gỡ tiện ích mà bạn không nhớ cài lúc nào, đó cũng là chuyện an toàn. Mở cuộc trò chuyện mới. Và khởi động lại máy, nghe cũ mà vẫn hay.
+@ paper : bot 13 think ; card "Đừng|Tải phần mềm tăng tốc máy|Tải phần mềm dọn rác lạ|Nhiều cái chính là rác" 63 c=red
+Đừng tải phần mềm tăng tốc máy từ quảng cáo. Nhiều cái trong đó chính là rác.
+@ yellow : bot 24 up happy ; "Đóng bớt thẻ trước đã" 62 y20 s0.85
+Nhớ một câu: đóng bớt thẻ trước, mua máy mới sau.
+Ca sau: vợ chồng dùng chung một tài khoản, lộ quà sinh nhật. Theo dõi Miu nhé.

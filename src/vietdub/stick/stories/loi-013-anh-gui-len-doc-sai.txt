@@ -1,0 +1,29 @@
+title: Sửa lỗi cùng Miu #13: Ảnh gửi lên nó đọc sai
+about: Chụp lại thế nào để AI đọc đúng chữ và số trong ảnh.
+series: Sửa lỗi cùng Miu | 13
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI đọc ảnh, chụp hóa đơn
+short: 1-3 | 150.000 thành 750.000 / tại tấm hình | AI đọc ảnh sai? Chụp lại kiểu này
+== Số 1 thành số 7 | tense
+@ shop : man 18 shock c=green ; 🧾 46 y52 s1.2 r12 ; 📷 64 y48 s0.9 ; "150.000 mà ghi 750.000" 54 y12 s0.9
+Anh chụp cái hóa đơn, nhờ AI chép vào bảng. Một trăm năm mươi nghìn thành bảy trăm năm mươi nghìn. Hóa đơn thì nhàu, hình thì nghiêng, bóng cái tay đổ ngang.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Nó đoán cái nó không thấy|Chữ mờ: nó đoán|Số bị bóng che: nó đoán|Và nó không nói là đang đoán" 63 c=blue
+Chỗ nào không rõ thì nó đoán, và nó không nói cho bạn biết là nó đoán. Đó mới là chỗ nguy hiểm.
+== Chụp lại | happy
+@ paper : bot 14 pointup ; steps "Chụp 5 điểm|Vuốt phẳng tờ giấy|Để gần cửa sổ, tắt đèn flash|Chụp thẳng từ trên xuống|Chữ đầy khung hình|Dài thì chụp làm hai" 63
+Vuốt phẳng tờ giấy. Để gần cửa sổ, tắt đèn flash. Chụp thẳng từ trên xuống. Cho chữ đầy khung hình. Tờ dài thì chụp làm hai tấm.
+Điện thoại nào cũng có chỗ quét giấy tờ, trong phần ghi chú hoặc máy ảnh. Dùng cái đó thì càng nét.
+== Hỏi cho nó khai thật | happy
+@ screen : bot 13 happy point ; ask "Chép lại từng dòng. Chỗ nào không chắc thì ghi [?], đừng đoán." ; reply "Bột mì: 150.000. Đường: [?]0.000. Trứng: 90.000." +1
+Dặn thêm: chỗ nào không chắc thì ghi dấu hỏi, đừng đoán.
+Giờ nó khai ra: dòng đường không đọc được số đầu. Bạn chỉ cần nhìn lại đúng một chỗ.
+@ screen : bot 13 happy point ; ask "Cộng các dòng lại. Có khớp dòng TỔNG trên hóa đơn không?" ; reply "Cộng được 310.000, hóa đơn ghi 320.000. Lệch 10.000." +1
+Hóa đơn nào cũng có dòng tổng. Nhờ nó cộng lại rồi so.
+Lệch là có dòng đọc sai. Cái tổng chính là người gác cổng miễn phí của bạn.
+@ paper : bot 13 think ; card "Trước khi bấm gửi|Che số căn cước, số thẻ|Che mã QR chuyển tiền|Che tên khách nếu không cần" 63 c=red
+Và che lại những thứ không cần: số căn cước, số thẻ, mã QR, tên khách.
+@ yellow : bot 24 up happy ; "Không chắc thì ghi dấu hỏi" 62 y20 s0.7
+Nhớ một câu: không chắc thì ghi dấu hỏi.
+Ca sau: đang làm dở thì hết lượt miễn phí. Theo dõi Miu nhé.

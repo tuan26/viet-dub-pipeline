@@ -1,0 +1,25 @@
+title: Sửa lỗi cùng Miu #37: Chạy được trên máy mình, không chạy trên mạng
+about: Trang chạy trên máy mình mà lên mạng thì hỏng: bốn chỗ khác nhau cần dò.
+series: Sửa lỗi cùng Miu | 37
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, đưa web lên mạng bị lỗi, localhost
+short: 1-2 | Máy mình chạy / lên mạng là hỏng | Chạy trên máy mình, lên mạng thì hỏng?
+== Ở nhà thì hay lắm | calm
+@ stage : man 20 scared s0.85 c=blue ; 🎤 40 y50 s0.8 ; "Ở nhà con hát được mà!" 54 y12 s0.9
+Ở nhà hát hay như ca sĩ, lên sân khấu thì tắt tiếng. Trang web cũng vậy. Trên máy mình chạy mượt, đưa lên mạng thì mất hình, mất nút, mất luôn cả chữ.
+== Khám bệnh | calm
+@ paper : bot 13 point ; table "Trên máy mình có,Trên mạng thì|Hình ở C:/Anh,Không ai thấy ổ C của bạn|Địa chỉ localhost,Là máy của người xem|Khóa API cất riêng,Chưa nhập ở chỗ mới|Hinh.JPG và hinh.jpg,Là hai tệp khác nhau" 63
+Máy mình có nhiều thứ mà trên mạng không có. Hình nằm ở ổ C thì không ai ngoài bạn thấy. Chữ localhost nghĩa là máy này, ai mở thì là máy người đó. Và trên mạng, chữ hoa chữ thường khác nhau là hai tệp khác nhau.
+== Dò | happy
+@ paper : bot 14 pointup ; steps "Dò theo thứ tự|Mở trang trên mạng, bấm F12|Console: có chữ localhost? ổ C?|Network: dòng nào đỏ, 404?|Dán cả hai cho AI" 63
+Mở trang trên mạng, bấm F mười hai. Trong Console, tìm chữ localhost hay ổ C. Trong thẻ Network, dòng nào đỏ là thứ không tìm thấy. Chép cả hai dán cho AI.
+@ screen : bot 13 happy point ; ask "Trang chạy trên máy, lên mạng mất hình. Tìm mọi chỗ dùng localhost hoặc đường dẫn trên máy tôi, liệt kê trước, chưa sửa." ; reply "Có 3 chỗ: dòng 12 (localhost), dòng 40, 41 (C:/Anh)." +1
+Dặn: liệt kê trước, chưa sửa.
+Bạn nhìn thấy đủ ba chỗ rồi hãy cho nó sửa. Khỏi cảnh sửa một chỗ, sót hai chỗ.
+== Cho lần sau | happy
+@ paper : bot 13 happy ; card "Đưa lên mạng từ sớm|Ngày đầu đưa lên một trang trống|Thêm gì, đưa lên liền|Nhờ người khác mở giùm" 63 c=green
+Đừng đợi làm xong mới đưa lên. Ngày đầu tiên, đưa lên một trang trống. Thêm món nào đưa lên món đó. Hỏng là biết liền, và chỉ có một món để nghi ngờ.
+@ yellow : bot 24 up happy ; "Đưa lên mạng từ ngày đầu" 62 y20 s0.75
+Nhớ một câu: đưa lên mạng từ ngày đầu.
+Ca sau rất gấp: lỡ làm lộ khóa API. Theo dõi Miu nhé.

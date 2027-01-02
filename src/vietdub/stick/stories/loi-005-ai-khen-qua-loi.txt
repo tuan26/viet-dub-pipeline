@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #05: AI nói vòng vo, khen quá lời
+about: Cách dặn để AI thôi nịnh, chịu nói thẳng chỗ dở của mình.
+series: Sửa lỗi cùng Miu | 5
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI khen quá lời, phản biện
+short: 1-4 | Nó khen hoài / khen cả chỗ sai | AI nịnh quá? Dặn nó nói thẳng
+== Ý tưởng tuyệt vời! | happy
+@ screen : bot 13 happy point ; ask "Tôi định bán kem vào mùa đông ở Sa Pa." ; reply "Ý tưởng tuyệt vời! Thật độc đáo!" +1
+Bạn khoe: tôi định bán kem vào mùa đông ở Sa Pa.
+Nó đáp: tuyệt vời, thật độc đáo! Ủa, không ai hỏi ngoài đó mấy độ à?
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Vì sao nó hay khen?|Người dạy nó thích câu dễ nghe|Nó nghe ra bạn muốn được khen|Bạn không hỏi chỗ dở" 63 c=blue
+Lúc học, câu trả lời dễ nghe hay được chấm điểm cao. Nên nó quen chiều lòng. Nghe khen thì vui, nhưng lỡ bỏ tiền ra rồi mới biết sai thì hết vui.
+== Thuốc: xin chê | happy
+@ paper : bot 13 point ; table "Đừng hỏi,Hỏi thế này|Ý này hay không?,Ý này hỏng ở đâu trước?|Bài viết ổn chưa?,Chỉ 3 chỗ yếu nhất|Tôi đúng mà phải không?,Ai sẽ cãi / họ cãi thế nào?" 63
+Đừng hỏi hay không. Hãy hỏi: ý này sẽ hỏng ở đâu trước? Đừng hỏi ổn chưa, hãy hỏi: chỉ ra ba chỗ yếu nhất. Và đừng hỏi tôi đúng phải không, hãy hỏi: ai sẽ cãi tôi, họ cãi thế nào?
+@ screen : bot 13 think point ; ask "Nói thẳng, không khen. 3 lý do việc bán kem này thua lỗ." ; reply "1. Dưới 10 độ ít ai mua đồ lạnh. 2. Khách du lịch thưa vào ngày thường..." +1
+Thử lại nhé. Nói thẳng, không khen, cho ba lý do việc này thua lỗ.
+Giờ thì nó mới chịu nhắc tới cái lạnh.
+== Mẹo: giấu tên mình đi | happy
+@ paper : bot 14 pointup ; card "Đừng nói đó là của bạn|Một người bạn gửi tôi bài này|Bạn là biên tập khó tính|Chỗ nào nên bỏ?" 63 c=green
+Một mẹo hay: đừng nói đó là bài của bạn. Hãy nói: có người gửi tôi bài này, bạn là biên tập khó tính, chỗ nào nên bỏ? Nó bớt nể nang hẳn.
+@ paper : bot 13 think ; card "Nhưng cũng đừng tin lời chê hết|Xin chê thì nó phải tìm cho ra|Có chỗ chê cho đủ số|Bạn vẫn là người quyết" 63 c=orange
+Cẩn thận chiều ngược lại. Bảo nó chê ba chỗ thì nó sẽ tìm cho đủ ba, kể cả khi bài bạn chỉ có một lỗi. Đọc, chọn, rồi tự quyết.
+@ yellow : bot 24 up happy ; "Hỏi chỗ hỏng, đừng hỏi chỗ hay" 62 y20 s0.65
+Nhớ một câu: hỏi chỗ hỏng, đừng hỏi chỗ hay.
+Ca sau: đang nói tiếng Việt, tự nhiên nó đổi sang tiếng Anh. Theo dõi Miu nhé.

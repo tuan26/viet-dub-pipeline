@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #46: Người khác không mở được tệp mình gửi
+about: Gửi tệp mà người nhận không mở được: kiểu tệp, quyền xem, đường dẫn.
+series: Sửa lỗi cùng Miu | 46
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, không mở được tệp, chia sẻ tệp
+short: 1-2 | Gửi rồi mà / họ không mở được | Người ta không mở được tệp mình gửi?
+== Anh gửi lại giùm em | calm
+@ office : man 18 think sit phone c=brown ; 📎 46 y50 s1.1 ; "Em không mở được anh ơi" 58 y14 s0.85
+Gửi báo cáo lúc năm giờ chiều. Năm phút sau: em không mở được. Gửi lại. Vẫn không mở được. Lần thứ ba thì bạn bắt đầu nghi ngờ tình bạn.
+== Ba chỗ nghẽn | happy
+@ paper : bot 13 point ; table "Họ thấy gì,Gỡ|Bạn cần quyền truy cập,Mở quyền xem|Không biết mở bằng gì,Gửi lại bằng PDF|Trang trắng / không thấy,Tải lên mạng rồi gửi" 63
+Hỏi họ thấy gì trên màn hình, là biết nghẽn ở đâu. Bạn cần quyền truy cập: bạn chưa mở quyền xem. Không biết mở bằng gì: kiểu tệp lạ, gửi lại bằng PDF. Trang trắng: bạn gửi đường dẫn nằm trong máy bạn.
+== Mở quyền cho đúng | calm
+@ paper : bot 14 pointup ; steps "Trên Google Drive|Bấm Chia sẻ|Gửi cho ai thì ghi đúng email người đó|Hoặc: bất kỳ ai có đường dẫn, Người xem|Đừng để nhầm thành Người chỉnh sửa" 62
+Trên Google Drive, bấm Chia sẻ. Giấy tờ riêng thì ghi đúng email người nhận. Thứ ai xem cũng được thì chọn bất kỳ ai có đường dẫn. Nhìn kỹ bên cạnh: Người xem, đừng nhầm thành Người chỉnh sửa.
+== Thử như người lạ | happy
+@ paper : bot 13 happy ; card "Mẹo 10 giây|Chép đường dẫn|Mở cửa sổ ẩn danh|Dán vào|Bạn thấy gì, họ thấy đó" 63 c=green
+Mẹo mười giây trước khi gửi: chép đường dẫn, mở cửa sổ ẩn danh, dán vào. Cửa sổ đó không biết bạn là ai. Bạn thấy gì thì người nhận thấy y vậy.
+@ paper : bot 13 point ; table "Người nhận cần,Gửi|Chỉ đọc / in,PDF|Sửa tiếp,Word / Excel|Xem trên điện thoại,PDF hoặc ảnh" 63
+Chỉ để đọc thì gửi PDF, mở đâu cũng giống nhau. Cần sửa tiếp mới gửi Word, Excel. Gửi cho người lớn tuổi xem trên điện thoại thì gửi luôn tấm ảnh.
+@ yellow : bot 24 up happy ; "Mở thử bằng cửa sổ ẩn danh" 62 y20 s0.7
+Nhớ một câu: mở thử bằng cửa sổ ẩn danh.
+Ca sau: hỏi y chang mà mỗi lần ra một kiểu. Theo dõi Miu nhé.

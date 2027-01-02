@@ -1,0 +1,47 @@
+title: Sửa lỗi cùng Miu #31: Lỗi 401, 403, 404, 429, 500: kể bằng chuyện đi ăn quán
+about: Năm mã lỗi hay gặp nhất, kể bằng chuyện đi ăn quán, biết lỗi của ai để sửa.
+series: Sửa lỗi cùng Miu | 31
+source: MDN: HTTP response status codes | https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status
+source: OpenAI: Help Center | https://help.openai.com/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, lỗi 401 403 404 429 500, mã lỗi web
+short: 1-3 | 404, 429, 500 / là gì vậy? | Lỗi 401, 403, 404, 429, 500: kể như đi ăn quán
+== Những con số khó chịu | tense
+@ room clear : man 18 angry sit phone ; 🚫 48 y48 s1.1 ; "Error 429. Error 500. Là sao?" 58 y14 s0.75
+Nối AI với phần mềm nào đó, hay chỉ mở một trang web, bạn sẽ gặp mấy con số này. Chúng không phải mã bí mật. Chúng là câu trả lời của người phục vụ.
+Hôm nay, mình đi ăn quán.
+== Luật chung: số đầu | calm
+@ paper : bot 13 point ; table "Số đầu,Nghĩa là|2,Xong / có món rồi|4,Lỗi phía mình / người gọi món|5,Lỗi phía quán" 63
+Chỉ cần nhìn số đầu tiên. Bắt đầu bằng hai: xong, có món rồi. Bắt đầu bằng bốn: lỗi ở phía mình, người gọi món. Bắt đầu bằng năm: lỗi ở phía quán, trong bếp. Biết lỗi của ai là biết ai phải sửa.
+== 401: anh là ai? | calm
+@ kitchen : woman 30 angry c=white hat=beret ; man 66 shock c=blue ; "401: Anh là ai?" 50 y12 s1.0
+Bốn không một. Bạn bước vào quán dành cho thành viên mà chưa đưa thẻ. Người ta hỏi: anh là ai?
+Gỡ: đăng nhập lại. Nếu đang nối bằng khóa API thì khóa sai, khóa hết hạn, hay chép thiếu một chữ.
+== 403: biết anh, nhưng không được vào | tense
+@ kitchen : woman 30 point c=white hat=beret ; man 66 sad c=blue ; ⛔ 48 y56 s0.8 ; "403: Bếp cấm khách vào" 50 y12 s0.9
+Bốn không ba. Thẻ đúng, người ta biết bạn là ai. Nhưng bạn đòi vô bếp. Khách thì không được vô bếp.
+Gỡ: xin chủ tệp, chủ tài khoản cấp quyền. Đăng nhập lại mười lần cũng không ăn thua.
+== 404: không có món đó | calm
+@ kitchen : woman 30 shrug c=white hat=beret ; man 66 think c=blue ; "404: Quán không có món này" 50 y12 s0.85
+Bốn không bốn. Bạn gọi bún cá, quán này không bán bún cá. Trang đã xóa, đã đổi chỗ, hoặc bạn gõ sai địa chỉ.
+Gỡ: dò lại địa chỉ từng chữ. AI đưa đường dẫn mà ra bốn không bốn thì có khi đường dẫn đó là bịa.
+== 429: từ từ đã! | tense
+@ kitchen : woman 30 shock c=white hat=beret ; man 60 angry c=blue ; man 74 angry c=blue ; man 88 angry c=blue ; "429: Từ từ, từng món thôi!" 46 y12 s0.8
+Bốn hai chín. Bạn gọi hai mươi món trong một phút. Người phục vụ giơ tay: từ từ đã!
+Gỡ: đợi một chút rồi làm lại, và chậm lại. Trong quy trình tự động thì cho nghỉ vài giây giữa hai lần. Có khi nó cũng có nghĩa là hết lượt dùng của gói.
+== 500: bếp cháy | tense
+@ kitchen : woman 40 scared c=white hat=beret ; 🔥 62 y54 s1.3 ; "500: Bếp có chuyện rồi!" 50 y12 s0.9
+Năm trăm. Bạn gọi đúng, trả tiền đủ. Mà trong bếp cháy chảo.
+Gỡ: không phải lỗi của bạn. Đợi năm, mười phút rồi thử lại. Lâu quá thì báo cho người ta biết.
+@ paper : bot 13 think ; table "Anh em của 500,Nghĩa là|502,Người chạy bàn không liên lạc được bếp|503,Quán quá đông / đang sửa|504,Bếp làm lâu quá / hết kiên nhẫn" 63
+Nhà năm trăm còn mấy anh em. Năm không hai, người chạy bàn gọi vô bếp không ai trả lời. Năm không ba, quán quá đông hoặc đang sửa. Năm không bốn, bếp làm lâu quá. Cả ba đều là: đợi rồi thử lại.
+== Nhờ AI đọc lỗi giùm | happy
+@ screen : bot 13 happy point ; ask "Nút HTTP trong n8n báo 401. Tôi vừa đổi mật khẩu hôm qua. Dòng chữ lỗi: invalid api key. Dò gì trước?" ; reply "Khóa cũ đã bị hủy. Tạo khóa mới, dán lại vào phần kết nối." +1
+Hỏi AI thì đưa đủ ba thứ: con số, dòng chữ đi kèm, và việc bạn vừa đổi gần đây.
+Chính cái vừa đổi hôm qua mới là manh mối. Nhưng đừng dán khóa API vào khung chat nhé, chỉ dán dòng chữ báo lỗi.
+== Bảng bỏ túi | happy
+@ paper : bot 13 happy ; table "Mã,Quán nói,Mình làm|401,Anh là ai?,Đăng nhập / thay khóa|403,Cấm vô bếp,Xin quyền|404,Không có món,Dò địa chỉ|429,Từ từ!,Đợi / chậm lại|500,Cháy bếp,Đợi / thử lại" 63 c=green
+Chụp màn hình bảng này lại. Anh là ai. Cấm vô bếp. Không có món. Từ từ. Cháy bếp. Năm câu, hết sợ.
+@ yellow : bot 24 up happy ; "Số 4: tại mình. Số 5: tại quán" 62 y20 s0.65
+Nhớ một câu: số bốn là tại mình, số năm là tại quán.
+Bạn từng gặp số nào lạ hơn? Viết xuống dưới, Miu dịch cho. Ca sau: chatbot báo giá cũ cho khách. Theo dõi Miu nhé.

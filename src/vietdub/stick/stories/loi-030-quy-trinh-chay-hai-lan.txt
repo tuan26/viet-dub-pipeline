@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #30: Quy trình chạy hai lần
+about: Một đơn ghi hai dòng, một khách nhận hai thư: tìm vì sao và chặn lại.
+series: Sửa lỗi cùng Miu | 30
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+source: n8n Docs: Install with npm | https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm
+source: OpenAI: Help Center | https://help.openai.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, n8n chạy hai lần, trùng đơn
+short: 1-2 | Một khách đặt / nhận 2 thư | Quy trình tự động chạy 2 lần: chặn sao?
+== Hai cái thư giống hệt | tense
+@ shop : woman 18 shock phone c=pink ; ✉️ 46 y48 s0.9 ; ✉️ 60 y48 s0.9 ; "Chị nhận 2 thư?" 54 y12 s1.0
+Khách nhắn: em ơi sao chị nhận hai thư giống hệt nhau? Mở sổ ra, đơn của chị nằm hai dòng. Gửi dư một lá thư thì cười. Giao dư một cái bánh kem thì khóc.
+== Vì sao chạy hai lần? | calm
+@ paper : bot 13 point ; table "Vì sao,Dấu hiệu|Khách bấm Gửi hai lần,Cách nhau vài giây|Có 2 bản quy trình cùng bật,Lần nào cũng đôi|Lỗi rồi tự làm lại,Lần đầu màu đỏ|Một món ra hai dòng,Nút sau chạy 2 lượt" 63
+Bốn lý do. Khách sốt ruột bấm gửi hai lần. Bạn chép quy trình ra làm hai rồi quên tắt bản cũ. Nó lỗi, tự làm lại, mà lần đầu thật ra đã gửi được thư rồi. Hoặc một nút đưa ra hai dòng, nút sau cứ thế làm hai lượt.
+== Chặn bằng một câu hỏi | happy
+@ paper : bot 14 pointup ; steps "Hỏi sổ trước khi làm|Mỗi đơn có một mã riêng|Tìm mã đó trong sổ|Có rồi: dừng. Chưa: làm và ghi" 63
+Cách chặn gọn nhất: trước khi làm, hỏi sổ một câu. Mã đơn này có chưa? Có rồi thì dừng. Chưa thì làm, rồi ghi vào.
+Giống người gác cổng đám cưới gạch tên khách. Ai tới lần hai là biết ngay.
+@ paper : bot 13 think ; card "Mã riêng lấy ở đâu?|Mã đơn có sẵn|Hoặc ghép: số điện thoại + ngày + món|Đừng dùng tên: có 3 chị Lan" 63 c=blue
+Không có mã thì ghép: số điện thoại, ngày lấy, món. Đừng dùng tên khách, vì cả phường có ba chị Lan.
+== Thứ tự cũng quan trọng | happy
+@ paper : bot 13 point ; table "Thứ tự,Nếu gãy giữa chừng|Gửi thư rồi mới ghi sổ,Chạy lại là gửi 2 thư|Ghi sổ rồi mới gửi thư,Thiếu thư / thấy ngay trong sổ" 63
+Ghi sổ trước, gửi thư sau. Nếu gãy giữa chừng thì sổ có tên mà chưa có thư, bạn nhìn là thấy. Còn gửi trước, ghi sau, chạy lại là khách nhận thêm một lá.
+@ yellow : bot 24 up happy ; "Hỏi sổ trước khi làm" 62 y20 s0.9
+Nhớ một câu: hỏi sổ trước khi làm.
+Ca sau là ca dài: năm mã lỗi trên mạng, kể bằng chuyện đi ăn quán. Theo dõi Miu nhé.

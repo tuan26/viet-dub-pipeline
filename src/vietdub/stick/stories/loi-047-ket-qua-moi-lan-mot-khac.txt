@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #47: Kết quả mỗi lần một khác
+about: Hỏi y như nhau mà AI trả lời mỗi lần một khác: chốt khuôn mẫu.
+series: Sửa lỗi cùng Miu | 47
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI không nhất quán, khuôn mẫu câu lệnh
+short: 1-3 | Hỏi y chang / mỗi lần 1 kiểu | AI mỗi lần một khác? Chốt cái khuôn
+== Ba lần, ba cái bánh | calm
+@ kitchen : woman 18 think c=pink ; 🎂 42 y56 s0.9 ; 🥞 58 y56 s0.9 ; 🍩 74 y56 s0.9 ; "Cùng một công thức mà?" 52 y12 s0.9
+Thứ Hai nhờ viết báo cáo, nó kẻ bảng đẹp. Thứ Ba hỏi y chang, nó viết văn xuôi. Thứ Tư nó thêm cả lời chúc. Sếp hỏi: báo cáo này mấy người viết vậy?
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Nó không có bản lưu|Mỗi lần là nghĩ lại từ đầu|Có chút ngẫu nhiên bên trong|Chỗ nào không dặn, chỗ đó đổi" 63 c=blue
+Mỗi lần trả lời là nó chọn chữ lại từ đầu, và có một chút ngẫu nhiên ở trong. Chỗ nào bạn không dặn thì chỗ đó đổi.
+== Thuốc: đưa cái khuôn | happy
+@ paper : bot 13 point ; steps "Khuôn báo cáo ngày|NGÀY: (ngày/tháng)|ĐƠN: (số) đơn, (số) tiền|HẾT HÀNG: (món) hoặc: không|VIỆC MAI: tối đa 3 dòng" 63
+Muốn bánh giống nhau thì phải có cái khuôn. Viết sẵn từng dòng, chừa chỗ trống cho nó điền. Ngày. Đơn. Hết hàng. Việc ngày mai.
+@ screen : bot 13 happy point ; ask "Điền vào khuôn này. Giữ đúng thứ tự, đúng chữ in hoa. Không thêm dòng nào. Đây là một bản mẫu đã điền: ..." ; reply "NGÀY: 02/01. ĐƠN: 32 đơn, 6.286.750. HẾT HÀNG: bánh su. VIỆC MAI: ..." +1
+Dặn: điền vào khuôn, giữ đúng thứ tự, không thêm dòng nào. Và kèm một bản mẫu đã điền.
+Một bản mẫu bằng mười lời giải thích. Nó bắt chước giỏi hơn là nghe lời.
+== Còn việc cần khác nhau? | happy
+@ paper : bot 13 point ; table "Việc,Cần|Báo cáo / hóa đơn / bảng,Giống nhau: dùng khuôn|Ý tưởng / tên tiệm / thơ,Khác nhau: thả ra" 63
+Đừng đổ khuôn cho mọi thứ. Báo cáo, bảng biểu thì cần giống nhau. Còn nghĩ tên tiệm, viết lời chúc thì cứ để nó bay nhảy.
+@ paper : bot 13 think ; card "Giống khuôn chưa chắc đúng số|Khuôn giữ hình dáng|Con số vẫn phải dò lại" 63 c=red
+Và nhớ: khuôn giữ được hình dáng, không giữ được sự thật. Con số bên trong vẫn phải dò.
+@ yellow : bot 24 up happy ; "Một bản mẫu bằng 10 lời" 62 y20 s0.8
+Nhớ một câu: một bản mẫu bằng mười lời dặn.
+Ca sau: khách chê chatbot vô duyên. Theo dõi Miu nhé.

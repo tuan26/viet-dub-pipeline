@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #06: AI tự nhiên trả lời tiếng Anh
+about: Ba lý do AI tự nhiên trả lời tiếng Anh và cách dặn để nó ở lại với tiếng Việt.
+series: Sửa lỗi cùng Miu | 6
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI trả lời tiếng Anh, tiếng Việt
+short: 1-2 | Đang nói tiếng Việt / nó đổi tiếng Anh | AI tự đổi sang tiếng Anh: sửa 1 câu
+== Sure! Here is... | calm
+@ room clear : oldman 18 shock phone ; 💬 48 y48 s1.2 ; "Ơ, nó nói tiếng gì đây?" 58 y14 s0.9
+Ông đang hỏi cách trồng rau, tiếng Việt đàng hoàng. Tự nhiên nó đáp một tràng tiếng Anh. Ông tưởng bấm nhầm máy của cháu.
+== Khám bệnh: ba thủ phạm | mystery
+@ paper : bot 13 point ; table "Thủ phạm,Ví dụ|Dán chữ tiếng Anh vào,Chép một đoạn báo nước ngoài|Câu hỏi quá ngắn,OK / next / PDF|Ứng dụng cài tiếng Anh,Menu toàn tiếng Anh" 63
+Có ba thủ phạm. Một: bạn dán vào một đoạn tiếng Anh, nó tưởng bạn thích tiếng Anh. Hai: câu hỏi ngắn quá, toàn chữ như OK, next. Ba: ứng dụng đang cài tiếng Anh.
+== Thuốc | happy
+@ screen : bot 13 happy point ; ask "Từ giờ luôn trả lời bằng tiếng Việt, kể cả khi tôi dán chữ tiếng Anh." ; reply "Vâng, từ giờ tôi sẽ trả lời bằng tiếng Việt." +1
+Thuốc nhẹ là một câu: từ giờ luôn trả lời bằng tiếng Việt, kể cả khi tôi dán chữ tiếng Anh.
+Vế sau mới là vế quan trọng. Thiếu nó thì lát nữa bệnh tái phát.
+@ paper : bot 14 pointup ; steps "Chữa dứt điểm|Mở Cài đặt|Đổi ngôn ngữ sang Tiếng Việt|Ghi vào hướng dẫn riêng: luôn dùng tiếng Việt" 63
+Chữa dứt điểm thì vào Cài đặt, đổi ngôn ngữ của ứng dụng sang tiếng Việt, và ghi thêm một dòng vào phần hướng dẫn riêng.
+== Còn lẫn vài chữ thì sao? | happy
+@ screen : bot 13 happy point ; ask "Thay mọi chữ tiếng Anh bằng chữ người lớn tuổi hiểu. Không thay được thì giải thích trong ngoặc." ; reply "Dùng mẫu có sẵn (họ gọi là template)..." +1
+Nhiều khi nó nói tiếng Việt mà chen chữ Anh như hạt tiêu. Bảo nó thay bằng chữ người lớn tuổi hiểu, chữ nào không thay được thì giải thích trong ngoặc.
+Câu này hợp khi bạn viết cho ba mẹ, cho khách quen ở chợ.
+@ paper : bot 13 think ; card "Có lúc nên giữ tiếng Anh|Tên nút bấm trên màn hình|Tên thuốc, tên bệnh|Mã lỗi, địa chỉ web" 63 c=orange
+Nhưng có chữ thì đừng dịch. Tên nút bấm, tên thuốc, mã lỗi mà dịch ra thì chịu, không dò được nữa.
+@ yellow : bot 24 up happy ; "Luôn tiếng Việt, kể cả khi..." 62 y20 s0.7
+Nhớ một câu: luôn tiếng Việt, kể cả khi tôi dán chữ tiếng Anh.
+Ca sau: hỏi chuyện bình thường mà nó từ chối. Theo dõi Miu nhé.

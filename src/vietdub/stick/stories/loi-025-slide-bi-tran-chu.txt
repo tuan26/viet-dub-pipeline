@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #25: Slide AI làm bị tràn chữ
+about: Trang trình chiếu AI làm bị tràn chữ: bớt chữ trước, chỉnh sau.
+series: Sửa lỗi cùng Miu | 25
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI làm slide, tràn chữ
+short: 1-4 | Chữ tràn / ra khỏi trang chiếu | Slide AI tràn chữ? Bớt chữ trước đã
+== Chữ rơi khỏi trang | calm
+@ stage : man 20 scared c=blue ; 📉 48 y48 s1.2 ; 💤 74 y54 s1.0 ; 💤 84 y58 s0.8 ; "Trang 1 trên 20" 54 y12 s0.9
+AI làm giùm bộ trình chiếu hai mươi trang trong một phút. Mở ra thì chữ tràn khỏi khung, đè lên hình, hàng ghế cuối chắc phải dùng ống nhòm. Phản xạ đầu tiên là thu nhỏ chữ. Đừng!
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Trang chiếu không phải tờ giấy|Người ta nghe bạn, không đọc|AI viết như viết báo cáo|Càng nhiều chữ càng buồn ngủ" 63 c=blue
+Bệnh không nằm ở cỡ chữ, mà ở số chữ. AI viết trang chiếu như viết báo cáo. Trong khi người ngồi dưới tới để nghe bạn nói, không phải để đọc.
+== Bớt chữ trước | happy
+@ screen : bot 13 happy point ; ask "Mỗi trang: 1 tiêu đề dưới 8 chữ, tối đa 3 ý, mỗi ý dưới 7 chữ. Phần còn lại chuyển xuống ghi chú người nói." ; reply "Trang 3: Khách đợi quá lâu. 1. Trung bình 12 phút. 2. Trưa là nặng nhất..." +1
+Dặn lại bằng con số: một tiêu đề dưới tám chữ, tối đa ba ý, mỗi ý dưới bảy chữ. Phần còn lại chuyển xuống ghi chú cho người nói.
+Chữ không mất đi đâu cả. Nó chuyển từ màn hình vào miệng bạn.
+@ paper : bot 13 point ; table "Trước,Sau|Thời gian chờ đợi khá dài,Khách đợi 12 phút|Cần có giải pháp cải thiện,Thêm 1 người buổi trưa" 63
+So thử nhé. Chúng tôi nhận thấy thời gian chờ đợi của khách hàng khá dài, thành: khách đợi mười hai phút. Ngắn hơn, mà mạnh hơn.
+== Rồi mới chỉnh | happy
+@ paper : bot 14 pointup ; steps "Chỉnh theo thứ tự|Trang nào 2 chuyện: tách làm 2|Chữ nhỏ nhất: cỡ 24|Lùi 3 bước, đọc được không?" 63
+Trang nào chứa hai chuyện thì tách làm hai. Chữ nhỏ nhất là cỡ hai mươi bốn. Rồi đứng lùi ba bước khỏi máy tính. Đọc được thì hàng ghế cuối cũng đọc được.
+@ paper : bot 13 think ; card "Dò trước giờ nói|Con số có thật không?|Hình có đúng nơi mình không?|Tên người, chức danh" 63 c=red
+Và dò lại con số. AI hay tự thêm số liệu cho trang chiếu trông đẹp. Đứng trên kia mà bị hỏi số này ở đâu ra thì không ai cứu được mình.
+@ yellow : bot 24 up happy ; "Bớt chữ, đừng bớt cỡ chữ" 62 y20 s0.75
+Nhớ một câu: bớt chữ, đừng bớt cỡ chữ.
+Ca sau: hình AI làm bị cắt mất cái đầu. Theo dõi Miu nhé.

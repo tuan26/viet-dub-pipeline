@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #19: Chép sang Word bị rối định dạng
+about: Chép từ AI sang Word bị dấu sao, nền xám, chữ to nhỏ: dán lại cho sạch.
+series: Sửa lỗi cùng Miu | 19
+source: Microsoft: Control the formatting when you paste text | https://support.microsoft.com/en-us/word/control-the-formatting-when-you-paste-text
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, chép sang Word, dán không định dạng
+short: 1-3 | Dán vào Word / loạn hết chữ | Chép AI sang Word bị rối? Dán kiểu này
+== Dấu sao đầy trời | calm
+@ office : woman 18 shock sit c=purple ; 📄 46 y52 s1.3 ; "**Kính gửi** ## Mục 1" 58 y14 s0.9
+Chép câu trả lời của AI sang Word. Chữ thì to chữ thì nhỏ, nền thì xám, đầy dấu sao với dấu thăng. Sếp nhìn là biết liền.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Bạn chép cả bộ quần áo|Chữ|Kiểu chữ, màu nền, khung|Dấu sao, dấu thăng để in đậm" 63 c=blue
+Lúc chép, bạn không chỉ chép chữ. Bạn chép luôn bộ quần áo của nó: kiểu chữ, màu nền, khung viền. Qua nhà mới thì lệch tông.
+== Dán mỗi chữ thôi | happy
+@ paper : bot 14 pointup ; steps "Trong Word|Bấm chuột phải|Nhìn hàng Paste Options|Chọn hình chữ A: Keep Text Only" 63
+Trong Word, bấm chuột phải, nhìn hàng nút dán, chọn hình có chữ A, tên là Keep Text Only, nghĩa là chỉ giữ chữ. Xong, sạch trơn.
+@ paper : bot 13 happy ; card "Mẹo cho mọi nơi|Dán vào Notepad trước|Chép lại từ Notepad|Rồi mới dán đi chỗ khác" 63 c=green
+Ở chỗ khác không có nút đó, như trang web, phần mềm của cơ quan, thì dán vào Notepad trước rồi chép lại. Notepad không biết mặc quần áo, nên qua nó là sạch.
+== Chữa từ gốc | happy
+@ screen : bot 13 happy point ; ask "Viết lại bằng chữ thường. Không dùng dấu sao, dấu thăng, không in đậm." ; reply "Kính gửi anh chị, tổ văn phòng xin thông báo..." +1
+Còn dấu sao, dấu thăng thì chữa từ gốc: viết lại bằng chữ thường, không dùng dấu sao, dấu thăng.
+Nó viết ra chữ trơn, dán đâu cũng được.
+@ screen : bot 13 happy point ; ask "Làm thành tệp Word cho tôi tải về, chữ Times New Roman cỡ 13." ; reply "Đây là tệp Word của bạn." +1
+Văn bản dài thì nhờ nó làm thẳng ra tệp Word. Nhiều AI giờ làm được, nhưng không phải bản nào cũng có.
+Mở tệp ra vẫn phải nhìn lại một lượt nhé: lề, số trang, tên người ký.
+@ yellow : bot 24 up happy ; "Dán chữ, đừng dán quần áo" 62 y20 s0.7
+Nhớ một câu: dán chữ thôi, đừng dán quần áo.
+Ca sau: dán bảng vào Excel thì dồn hết một cột. Theo dõi Miu nhé.

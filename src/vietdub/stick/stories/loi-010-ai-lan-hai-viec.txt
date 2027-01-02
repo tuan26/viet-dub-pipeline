@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #10: AI lẫn hai người, hai việc
+about: AI lẫn hai người, hai việc: tách cuộc trò chuyện cho sạch.
+series: Sửa lỗi cùng Miu | 10
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI nhầm lẫn, quản lý cuộc trò chuyện
+short: 1-3 | Nó gọi khách này / bằng tên khách kia | AI lẫn hai khách? Tách ra làm hai
+== Chúc mừng đám cưới... bà ngoại? | calm
+@ village clear : granny 20 shock ; 💐 48 y54 s1.0 ; 🎂 64 y54 s1.0 ; "Cưới ai? Bà 80 tuổi rồi!" 50 y12 s0.9
+Bạn vừa viết thiệp cưới, xong nhờ viết tiếp lời chúc thọ bà ngoại. Nó viết: chúc bà trăm năm hạnh phúc, sớm có tin vui. Cả nhà cười rần.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Một cái bàn, hai xấp giấy|Chuyện đám cưới còn nằm đó|Chuyện bà ngoại đặt lên trên|Nó đọc cả hai" 63 c=blue
+Trong một cuộc trò chuyện, nó đọc lại hết mọi thứ đã nói. Chuyện cũ không tự biến đi. Nên nó trộn.
+== Thuốc: mỗi việc một cuộc | happy
+@ paper : bot 13 point ; table "Khi nào,Nên làm|Việc mới / không liên quan,Mở cuộc mới|Cùng việc / bản khác,Ở lại|Khách khác,Mở cuộc mới" 63
+Quy tắc dễ nhớ: việc mới thì mở cuộc trò chuyện mới. Khách khác cũng mở cuộc mới. Chỉ ở lại khi vẫn là một việc, chỉ sửa thêm bản khác.
+@ paper : bot 14 pointup ; steps "Giữ cho gọn|Đặt tên: Thư chị Lan, tháng 1|Xong việc thì cất đi|Việc dài thì gom vào Dự án" 63
+Mở xong thì đặt tên liền: thư chị Lan tháng một. Tháng sau tìm lại khỏi đỏ mắt.
+== Phải làm hai người cùng lúc? | happy
+@ screen : bot 13 happy point ; ask "KHÁCH A: chị Lan, bánh kem. KHÁCH B: anh Hùng, bánh mì. Viết riêng hai tin, ghi rõ A, B." ; reply "A: Chào chị Lan, bánh kem... B: Chào anh Hùng, bánh mì..." +1
+Có lúc cần cả hai cùng lúc thì dán nhãn thật rõ: khách A, khách B.
+Như dán tên lên hai hộp cơm vậy. Không dán là thế nào cũng có người ăn nhầm. Đọc lại thì đọc từng người một: tên này, món này, giá này, rồi mới sang người kia.
+@ paper : bot 13 think ; card "Lẫn thông tin khách là chuyện lớn|Gửi nhầm giá, nhầm địa chỉ|Kể chuyện người này cho người kia nghe" 63 c=red
+Với thiệp mừng thì vui. Với khách hàng thì không. Gửi chuyện của người này cho người kia là mất khách, có khi mất cả hai.
+@ yellow : bot 24 up happy ; "Việc mới, cuộc mới" 62 y20 s1.0
+Nhớ một câu: việc mới, cuộc mới.
+Ca sau là một ca nặng: cả cuộc trò chuyện hỏng, gỡ từng nút. Theo dõi Miu nhé.

@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #43: Hai người dùng chung tài khoản, lẫn lịch sử
+about: Hai người dùng chung tài khoản AI, lẫn lịch sử, lộ chuyện riêng: tách ra.
+series: Sửa lỗi cùng Miu | 43
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, dùng chung tài khoản AI, riêng tư
+short: 1-2 | Dùng chung tài khoản / lộ cả quà | Hai người chung 1 tài khoản AI: rắc rối!
+== Hết bất ngờ | happy
+@ room clear : woman 20 smug c=pink ; man 76 shock c=blue ; 🎁 48 y54 s1.2 ; "Anh tính mua nhẫn hả?" 50 y12 s0.9
+Chồng hỏi AI: mua nhẫn gì tặng vợ. Vợ mở cùng tài khoản đó ra hỏi công thức nấu lẩu. Lịch sử hiện ngay bên trái. Thế là hết bất ngờ.
+== Không chỉ là quà | calm
+@ paper : bot 13 point ; table "Lẫn gì,Thành ra|Lịch sử,Ai cũng đọc được của nhau|Trí nhớ,Nó tưởng anh bị dị ứng tôm|Lượt dùng,Người này xài hết của người kia|Mật khẩu,Đi qua Zalo / ai cũng có" 63
+Quà thì vui thôi. Nhưng lịch sử là nơi người ta hỏi chuyện sức khỏe, chuyện tiền bạc. Rồi AI nhớ lộn: vợ dị ứng tôm, nó cứ cấm chồng ăn tôm. Ở cơ quan thì còn gay hơn, vì có chuyện của khách.
+== Tách ra | happy
+@ paper : bot 14 pointup ; steps "Dễ nhất|Mỗi người một tài khoản miễn phí|Máy chung: mỗi người một hồ sơ Chrome|Cơ quan: gói cho nhóm|Đổi mật khẩu đã gửi lung tung" 63
+Dễ nhất là mỗi người một tài khoản miễn phí. Máy dùng chung thì mỗi người một hồ sơ trong Chrome, mở lên là đúng của mình. Cơ quan cần trả tiền thì xem gói cho nhóm, vì gói cá nhân thường không cho dùng chung.
+== Lỡ phải dùng chung | happy
+@ paper : bot 13 happy ; card "Chưa tách được thì|Bật trò chuyện tạm cho chuyện riêng|Tắt phần ghi nhớ|Đặt tên: [Mẹ], [Con]" 63 c=orange
+Chưa tách được thì bật chế độ trò chuyện tạm cho chuyện riêng, tắt phần ghi nhớ, và đặt tên cuộc trò chuyện có chữ Mẹ, chữ Con ở đầu.
+@ room clear : girl 24 happy c=orange phone ; granny 72 happy ; "Con xài ké được không ngoại?" 50 y12 s0.8
+Với trẻ con thì để ý thêm: các hãng đều có quy định tuổi. Dùng chung máy với người lớn thì người lớn ngồi cạnh.
+@ yellow : bot 24 up happy ; "Mỗi người một tài khoản" 62 y20 s0.8
+Nhớ một câu: bàn chải đánh răng, và tài khoản AI, mỗi người một cái.
+Ca sau: AI nhớ sai về mình. Theo dõi Miu nhé.

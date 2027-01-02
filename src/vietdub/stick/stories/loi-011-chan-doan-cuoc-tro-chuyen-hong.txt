@@ -1,0 +1,48 @@
+title: Sửa lỗi cùng Miu #11: Chẩn đoán một cuộc trò chuyện hỏng
+about: Một cuộc trò chuyện hỏng từ đầu tới cuối, Miu gỡ từng nút một.
+series: Sửa lỗi cùng Miu | 11
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, cuộc trò chuyện với AI, sửa lỗi AI
+short: 9-12 | Càng sửa càng sai / gỡ thế nào? | Cuộc trò chuyện hỏng: gỡ từng nút
+== Ca cấp cứu | tense
+@ hospital : bot 20 happy ; 🩺 42 y46 s0.9 ; woman 72 sad c=red phone ; "Hai tiếng rồi chưa xong!" 54 y12 s0.9
+Chị Hoa nhờ AI viết một lá thư xin dời lịch họp phụ huynh. Hai tiếng, ba mươi tin nhắn, càng sửa càng tệ. Chị đưa Miu xem. Mình cùng mổ ca này nhé.
+== Xem lại hồ sơ | mystery
+@ screen : bot 13 think point ; ask "Viết thư cho phụ huynh" ; reply "Kính gửi Quý phụ huynh, trong bối cảnh giáo dục hiện đại..." +1
+Tin đầu tiên: viết thư cho phụ huynh. Chấm hết.
+Không nói thư về chuyện gì. Nên nó viết về giáo dục hiện đại.
+@ screen : bot 13 think point ; ask "Không phải vậy. Viết lại đi" ; reply "Kính gửi Quý phụ huynh, với tinh thần đồng hành..." +1
+Tin thứ hai: không phải vậy, viết lại đi.
+Không phải vậy là không phải cái gì? Nó đoán mò, và lại viết một bài khác, cũng trật.
+@ screen : bot 13 think point ; ask "Ngắn thôi!!! Dời họp mà" ; reply "Kính gửi phụ huynh, buổi họp sẽ được dời. Trân trọng." +1
+Tin thứ năm, chị bực rồi: ngắn thôi, dời họp mà.
+Giờ nó ngắn thật. Nhưng dời từ ngày nào sang ngày nào? Không có.
+== Bốn cái nút | calm
+@ paper : bot 13 point ; table "Nút,Dấu hiệu|Thiếu hoàn cảnh,Câu đầu dưới 10 chữ|Chê mà không chỉ,Không phải vậy / dở quá|Nhỏ giọt thông tin,Mỗi tin thêm một chút|Giấy chồng lên giấy,Quá 20 tin / nó lẫn lộn" 63 c=red
+Hầu như ca nào cũng là bốn cái nút này. Câu đầu thiếu hoàn cảnh. Chê mà không chỉ chỗ nào. Thông tin nhỏ giọt, mỗi tin một chút. Và cuối cùng là giấy chồng lên giấy, hai mươi mấy tin thì nó lẫn lộn hết.
+== Gỡ nút một: dừng lại | happy
+@ paper : bot 14 pointup ; card "Quá 3 lần sửa chưa xong?|Dừng tay|Đừng cố sửa bản hỏng|Uống miếng nước" 63 c=orange
+Gỡ cách nào? Việc đầu tiên là dừng. Sửa ba lần chưa xong thì lần thứ tư cũng vậy thôi. Cuộc trò chuyện này đã đầy những bản sai, và nó đang học theo những bản sai đó.
+== Gỡ nút hai: vớt cái hay | happy
+@ screen : bot 13 happy point ; ask "Liệt kê những điều tôi đã nói về lá thư này." ; reply "Dời họp. Ngắn. Không khách sáo. Ngày mới: chưa thấy nói." +1
+Trước khi bỏ đi, vớt lại cái dùng được: liệt kê những điều tôi đã nói về lá thư này.
+Nhìn vào là chị Hoa vỗ trán: trời, tôi chưa hề nói ngày mới!
+== Gỡ nút ba: mở cuộc mới, kể một lần cho đủ | happy
+@ paper : bot 13 point ; steps "Câu đầu có 5 phần|Tôi là ai, viết cho ai|Chuyện gì, ngày giờ nào|Giọng thế nào|Dài bao nhiêu|Điều cấm" 63
+Mở cuộc mới. Lần này kể một lần cho đủ. Tôi là ai, viết cho ai. Chuyện gì, ngày giờ nào. Giọng ra sao. Dài bao nhiêu. Và điều gì không được viết.
+@ screen : bot 13 happy point ; ask "Tôi chủ nhiệm lớp 3A. Báo phụ huynh: họp dời từ 8 giờ thứ Bảy 9/1 sang 8 giờ Chủ nhật 10/1, phòng cũ. Giọng thân mật. 4 câu." ; reply "Chào các anh chị, buổi họp lớp 3A xin dời sang 8 giờ Chủ nhật 10/1..." +1
+Chị gõ: tôi chủ nhiệm lớp ba A. Họp dời từ tám giờ thứ Bảy sang tám giờ Chủ nhật, phòng cũ. Giọng thân mật, bốn câu.
+Một lần là xong. Hai tiếng kia gói lại trong bốn mươi giây.
+== Gỡ nút bốn: chê cho đúng | happy
+@ paper : bot 13 point ; table "Chê kiểu này,Nên chê kiểu này|Dở quá,Câu 2 cứng / đổi sang giọng nói chuyện|Không phải vậy,Tôi cần báo / không cần xin lỗi|Dài!,Còn 4 câu / bỏ đoạn đầu" 63
+Lần sau cần chê thì chê cho nó làm được. Chỉ đúng câu nào, và nói muốn nó thành ra sao. Dở quá là một tiếng thở dài, không phải một lời dặn.
+== Dò trước khi gửi | calm
+@ paper : bot 14 pointup ; card "Dò 3 thứ rồi mới gửi|Ngày và thứ có khớp không?|Giờ, phòng có đúng không?|Đọc to một lần" 63 c=green
+Rồi dò lại. Mùng mười tháng một có đúng là Chủ nhật không? Mở lịch ra xem, đừng hỏi nó. Đọc to lên một lần, chỗ nào vấp là chỗ đó cần sửa.
+== Ra viện | happy
+@ hospital : bot 20 up happy ; woman 70 happy c=red ; "Ra viện!" 46 y12 s1.2
+Chị Hoa ra viện. Bệnh không nằm ở AI, cũng không nằm ở chị. Nó nằm ở câu đầu tiên.
+@ yellow : bot 24 up happy ; "Sửa 3 lần chưa xong: mở cuộc mới" 62 y20 s0.6
+Nhớ một câu: sửa ba lần chưa xong thì mở cuộc mới, kể một lần cho đủ.
+Bạn có cuộc trò chuyện nào đang kẹt không? Kể ở dưới, nhớ che tên và số điện thoại. Ca sau: tải tệp lên bị báo lỗi. Theo dõi Miu nhé.

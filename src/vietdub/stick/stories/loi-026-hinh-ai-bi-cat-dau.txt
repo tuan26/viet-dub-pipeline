@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #26: Hình AI bị cắt đầu
+about: Hình AI làm bị cắt mất đầu: chọn khung trước, dặn chừa chỗ, mở rộng hình.
+series: Sửa lỗi cùng Miu | 26
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI tạo hình, hình bị cắt
+short: 1-5 | Hình đẹp / mà mất cái đầu | Hình AI bị cắt đầu: dặn 1 câu là hết
+== Cô dâu không đầu | calm
+@ room clear : woman 18 shock c=pink ; 🖼️ 48 y50 s1.4 ; "Ủa, cái nón đâu rồi?" 56 y12 s0.9
+Nhờ AI vẽ bà cụ đội nón lá cười thật tươi. Nụ cười thì có, nón lá thì bị cắt ngang. Đem in lên bìa thì coi như bỏ.
+== Khám bệnh | calm
+@ paper : bot 13 point ; card "Khung hình chật quá|Mặc định hay là hình vuông|Người đứng thì cao|Nó chọn giữ mặt, bỏ nón" 63 c=blue
+Nó vẽ người đứng trong một cái khung vuông. Giống chụp hình cả nhà mà đứng sát quá, thế nào cũng có người mất đầu.
+== Thuốc | happy
+@ paper : bot 13 point ; table "Để làm gì,Khung|Bìa video,Ngang 16:9|Truyện / short,Dọc 9:16|Bài đăng,Vuông 1:1|Tờ rơi,Dọc 3:4" 63
+Chọn khung trước khi vẽ. Bìa video là khung ngang. Short là khung dọc. Bài đăng là khung vuông.
+@ screen : bot 13 happy point ; ask "Khung ngang 16:9. Thấy trọn người từ nón tới chân. Chừa trống phía trên đầu và bên phải để đặt chữ." ; reply "(hình mới, đủ nón, trống bên phải)" +1
+Rồi dặn đủ: thấy trọn người từ nón tới chân, chừa trống phía trên đầu và bên phải để đặt chữ.
+Câu chừa trống để đặt chữ cứu bạn hai lần: không bị cắt, mà còn có chỗ viết tên tiệm.
+== Lỡ thích tấm bị cắt rồi | happy
+@ screen : bot 13 happy point ; ask "Mở rộng tấm này lên phía trên, vẽ tiếp cái nón. Giữ nguyên khuôn mặt." ; reply "(hình cao hơn, có nón)" +1
+Thích khuôn mặt trong tấm cũ thì nhờ nó mở rộng hình lên phía trên, vẽ tiếp cái nón.
+Không phải AI nào cũng làm được, và khuôn mặt có thể lệch đi một chút. Nhớ giữ tấm gốc.
+@ paper : bot 13 think ; card "Hình có chữ thì dò kỹ|AI hay viết sai dấu tiếng Việt|Chắc ăn: để trống rồi tự gõ chữ" 63 c=orange
+Còn chữ thì đừng nhờ nó vẽ. Để trống rồi tự gõ vào bằng ứng dụng khác, khỏi sợ sai dấu.
+@ yellow : bot 24 up happy ; "Chọn khung trước khi vẽ" 62 y20 s0.8
+Nhớ một câu: chọn khung trước khi vẽ.
+Ca sau: nhân vật mỗi hình một khuôn mặt. Theo dõi Miu nhé.

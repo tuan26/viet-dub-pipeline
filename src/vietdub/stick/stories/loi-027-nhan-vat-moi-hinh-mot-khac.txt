@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #27: Nhân vật mỗi hình một khác
+about: Giữ một nhân vật giống nhau qua nhiều hình AI.
+series: Sửa lỗi cùng Miu | 27
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, nhân vật nhất quán, AI tạo hình
+short: 1-3 | Cùng một bạn / 5 tấm 5 mặt | Nhân vật AI mỗi hình một khác: giữ sao?
+== Năm anh em sinh năm | calm
+@ room clear : girl 16 think c=pink ; girl 34 happy c=green ; girl 52 laugh c=purple ; girl 70 sad c=orange ; "Cả 4 đều là bé Na?" 50 y12 s0.9
+Bạn làm truyện cho con về bé Na. Trang một bé Na tóc ngắn. Trang hai tóc dài. Trang ba tự nhiên đeo kính. Con hỏi: ủa, bạn mới hả mẹ?
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Mỗi lần vẽ là một lần tưởng tượng|Nó không nhớ bé Na là ai|Bé gái dễ thương: có cả triệu bé" 63 c=blue
+Mỗi lần vẽ là nó tưởng tượng lại từ đầu. Bé gái dễ thương thì hợp với cả triệu bé gái.
+== Thuốc: thẻ nhân vật | happy
+@ paper : bot 13 point ; table "Thẻ nhân vật,Bé Na|Tóc,Đen / ngắn ngang tai / kẹp đỏ|Mặt,Tròn / má có nốt ruồi trái|Áo,Vàng / túi hình con ếch|Nét vẽ,Màu nước / viền mỏng" 63
+Viết một tấm thẻ cho nhân vật. Tóc gì, mặt gì, áo gì, nét vẽ nào. Càng có chi tiết lạ càng dễ giữ: kẹp đỏ, túi áo hình con ếch. Lần nào vẽ cũng dán nguyên tấm thẻ vào.
+@ screen : bot 13 happy point ; ask "(gửi kèm hình bé Na số 1). Giữ nguyên bạn này. Cảnh mới: đang thả diều." ; reply "(bé Na thả diều, vẫn kẹp đỏ, áo ếch)" +1
+Mạnh hơn nữa: gửi kèm tấm hình ưng nhất, dặn giữ nguyên bạn này, chỉ đổi cảnh.
+Luôn gửi lại tấm số một, đừng gửi tấm vừa vẽ. Chép của bản chép thì mỗi lần lệch một chút, tới trang mười là thành người khác.
+== Vẫn lệch thì sao? | happy
+@ paper : bot 14 pointup ; steps "Mẹo của người làm truyện|Cho nhân vật mặc hoài một áo|Vẽ nhỏ, vẽ từ phía sau|Thay người bằng con vật|Vẽ dư 3 tấm, chọn 1" 63
+Người làm truyện có mẹo: mặc hoài một bộ áo, vẽ nhỏ lại, vẽ từ sau lưng. Con vật cũng dễ giữ hơn người, vì ít ai để ý mặt hai con gấu khác nhau.
+@ paper : bot 13 think ; card "Đừng|Lấy mặt người thật khi chưa xin phép|Nhất là mặt trẻ em|Chép nhân vật có chủ" 63 c=red
+Đừng lấy mặt người thật khi chưa xin phép, nhất là mặt trẻ em. Và đừng chép nhân vật của người ta rồi đổi tên.
+@ yellow : bot 24 up happy ; "Luôn gửi lại tấm số 1" 62 y20 s0.85
+Nhớ một câu: luôn gửi lại tấm số một.
+Ca sau: giọng đọc AI đọc sai tên. Theo dõi Miu nhé.

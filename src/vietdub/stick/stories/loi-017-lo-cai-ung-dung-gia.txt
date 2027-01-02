@@ -1,0 +1,25 @@
+title: Sửa lỗi cùng Miu #17: Ứng dụng giả: lỡ cài rồi thì sao?
+about: Lỡ cài ứng dụng AI giả: làm gì trong mười phút đầu.
+series: Sửa lỗi cùng Miu | 17
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, ứng dụng AI giả, lừa đảo
+short: 1-2 | Lỡ cài app giả? / 10 phút vàng | Lỡ cài ứng dụng AI giả: làm gì ngay?
+== Cái logo trông y như thật | tense
+@ room night : woman 18 scared phone c=pink ; 🎭 48 y50 s1.2 ; "Dùng thử 3 ngày... 1 triệu 9" 58 y14 s0.8
+Chị tìm chữ ChatGPT, bấm vào cái đầu tiên, cài luôn. Ba ngày sau tài khoản bị trừ một triệu chín. Ứng dụng đó không phải của hãng. Chuyện này nhiều người bị lắm, đừng trách mình.
+== Mười phút đầu | tense
+@ paper : bot 14 pointup ; steps "Làm theo thứ tự|Hủy gói trong kho ứng dụng|Gỡ ứng dụng|Đổi mật khẩu đã gõ vào đó|Lỡ nhập thẻ: gọi ngân hàng" 63 c=red
+Làm đúng thứ tự. Trước hết vào kho ứng dụng, mục Gói đăng ký, bấm hủy. Rồi mới gỡ ứng dụng, vì gỡ không thôi thì tiền vẫn bị trừ. Đổi mật khẩu nào đã gõ vào đó. Lỡ nhập thẻ thì gọi ngân hàng ngay.
+== Cài từ đường dẫn lạ thì nặng hơn | tense
+@ paper : bot 13 think ; card "Cài từ tệp lạ, không qua kho?|Tắt mạng ngay|Không mở ứng dụng ngân hàng|Dùng máy khác đổi mật khẩu|Đem máy tới chỗ tin cậy" 63 c=red
+Nếu bạn cài từ một đường dẫn người ta gửi, không qua kho ứng dụng, thì nặng hơn. Tắt mạng. Đừng mở ứng dụng ngân hàng trên máy đó. Lấy máy khác đổi mật khẩu, và gọi ngân hàng khóa tạm.
+== Xin lại tiền | happy
+@ paper : bot 13 happy ; card "Có khi xin lại được|Mở lịch sử mua hàng của kho|Chọn Yêu cầu hoàn tiền|Ghi: ứng dụng giả mạo" 63 c=green
+Mua qua kho ứng dụng thì có chỗ yêu cầu hoàn tiền. Ghi ngắn: ứng dụng giả mạo. Không chắc được, nhưng làm sớm thì dễ hơn.
+== Lần sau nhìn gì? | happy
+@ paper : bot 13 point ; table "Nhìn,Thật thì|Tên người làm,Đúng tên hãng / OpenAI / Google / Anthropic|Đường vào,Từ trang chủ của hãng bấm qua|Giá,Có bản miễn phí dùng mãi|Lời hứa,Không hứa kiếm tiền" 62
+Cách chắc nhất: vào trang chủ của hãng, bấm nút tải từ đó. Và nhìn tên người làm ứng dụng, chứ đừng nhìn logo. Logo thì ai cũng chép được.
+@ yellow : bot 24 up happy ; "Hủy gói trước, gỡ sau" 62 y20 s0.85
+Nhớ một câu: hủy gói trước, gỡ ứng dụng sau.
+Ca sau: nói mà nó không nghe. Theo dõi Miu nhé.

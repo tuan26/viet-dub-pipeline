@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #16: Đăng nhập không được
+about: Không đăng nhập được: dò lần lượt từ dễ tới khó, không mất tài khoản.
+series: Sửa lỗi cùng Miu | 16
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, không đăng nhập được, lỗi đăng nhập
+short: 1-2 | Đúng mật khẩu / mà không vào được | Đăng nhập không được? Dò 5 bước này
+== Rõ ràng là đúng mật khẩu! | tense
+@ room clear : oldman 18 angry sit phone ; 🔐 50 y50 s1.3 ; "Gõ đúng mà!" 56 y14 s1.1
+Ông gõ mật khẩu ba lần, chắc chắn đúng, vẫn báo sai. Gõ thêm vài lần nữa là nó khóa luôn. Nên dừng tay, mình dò lần lượt.
+== Năm bước | happy
+@ paper : bot 14 pointup ; steps "Từ dễ tới khó|Đúng trang chưa? Nhìn địa chỉ|Hồi đó vào bằng nút nào?|Bộ gõ tiếng Việt đang bật?|Thử cửa sổ ẩn danh|Bấm Quên mật khẩu" 63
+Một: nhìn địa chỉ trang, coi chừng trang giả. Hai: nhớ xem hồi đó đăng ký bằng nút nào. Ba: tắt bộ gõ tiếng Việt. Bốn: thử cửa sổ ẩn danh. Năm: bấm quên mật khẩu.
+== Hai lỗi người Việt hay dính | calm
+@ paper : bot 13 point ; table "Bạn gõ,Máy nhận được|nhaaba,nhâba|muoiww,muoiư|benxe,benxe: không sao" 63
+Bộ gõ tiếng Việt hay phá mật khẩu nhất. Bạn gõ hai chữ a, nó thành chữ â. Mật khẩu hiện chấm tròn nên bạn không thấy. Bấm hình con mắt để xem mình đang gõ gì.
+@ paper : bot 13 think ; card "Hồi đó bấm nút nào?|Đăng nhập bằng Google|Đăng nhập bằng Apple|Hay tự đặt mật khẩu?|Bấm sai nút là thành người lạ" 63 c=orange
+Lỗi thứ hai: hồi đó bạn bấm đăng nhập bằng Google, nay lại ngồi gõ mật khẩu. Tài khoản đó làm gì có mật khẩu! Hoặc bạn vào được, mà thấy trống trơn, vì đó là một tài khoản mới.
+== Mã không về? | calm
+@ paper : bot 13 happy ; steps "Chờ mã gửi về|Xem mục Thư rác|Chờ 1 phút, đừng bấm liên tục|Chỉ mã mới nhất là dùng được" 63
+Chờ mã mà không thấy thì xem mục Thư rác. Đừng bấm gửi lại liên tục, vì mỗi lần bấm là mã cũ hết dùng được.
+@ street night : man 30 smug hat=cap phone ; 📱 56 y48 s1.0 ; "Đọc giùm anh cái mã" 58 y12 s0.9
+Và ai gọi tới xin đọc mã đó thì cúp máy, dù họ nói là nhân viên. Không có nhân viên thật nào hỏi mã của bạn.
+@ yellow : bot 24 up happy ; "Tắt bộ gõ rồi hãy gõ" 62 y20 s0.85
+Nhớ một câu: tắt bộ gõ tiếng Việt rồi hãy gõ mật khẩu.
+Ca sau: lỡ cài ứng dụng AI giả rồi thì sao? Theo dõi Miu nhé.

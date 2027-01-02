@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #03: AI quên điều đã dặn
+about: Vì sao nói chuyện lâu thì AI quên lời dặn, và ba cách nhắc đúng chỗ.
+series: Sửa lỗi cùng Miu | 3
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, AI hay quên, trí nhớ AI
+short: 1-2 | Dặn rồi / mà nó quên! | AI quên lời dặn? Nhắc đúng chỗ này
+== Đã bảo đừng dùng từ đó! | tense
+@ office : man 18 angry sit c=blue ; 💬 46 y48 s1.1 ; "Nói lần thứ tư rồi!" 58 y14 s0.95
+Bạn dặn: đừng dùng chữ quý khách. Nó dạ. Viết thêm vài bài, chữ quý khách quay lại, tươi cười như chưa có gì xảy ra.
+== Khám bệnh: cái bàn nhỏ | calm
+@ paper : bot 13 point ; card "Nó làm việc trên một cái bàn|Bàn chỉ chứa được một mớ giấy|Giấy mới chồng lên giấy cũ|Lời dặn nằm dưới đáy" 63 c=blue
+Cứ hình dung nó ngồi ở một cái bàn. Mỗi câu hai bên nói là một tờ giấy đặt lên bàn. Nói càng lâu, lời dặn lúc đầu càng bị chôn xuống dưới. Nó không cãi bạn đâu. Nó chỉ không nhìn thấy nữa.
+== Ba liều thuốc | happy
+@ paper : bot 14 pointup ; steps "Từ nhẹ tới nặng|Nhắc lại ngay trong câu nhờ|Tóm tắt rồi mở cuộc mới|Cất lời dặn vào Cài đặt" 63
+Thuốc nhẹ: nhắc lại ngay trong câu nhờ. Viết bài thứ năm, nhớ không dùng chữ quý khách. Mất năm giây, mà chắc ăn.
+@ screen : bot 13 happy point ; ask "Tóm tắt những điều tôi đã dặn thành một danh sách." ; reply "1. Không dùng chữ quý khách. 2. Dưới 80 chữ. 3. Xưng tiệm." +1
+Thuốc vừa: cuộc trò chuyện dài quá rồi thì nhờ nó tóm tắt những điều bạn đã dặn.
+Chép danh sách đó, mở cuộc trò chuyện mới, dán vào đầu. Cái bàn lại sạch trơn.
+@ paper : bot 13 happy ; card "Thuốc lâu dài|Dặn hoài một điều?|Ghi vào hướng dẫn riêng|Hoặc vào một Dự án" 63 c=green
+Thuốc nặng: điều nào tuần nào cũng dặn thì ghi vào phần hướng dẫn riêng trong Cài đặt, hoặc vào một Dự án, nếu ứng dụng của bạn có.
+== Mẹo nhỏ | happy
+@ screen : bot 13 happy point ; ask "Trước khi viết, nhắc lại 3 điều tôi cấm." ; reply "Không quý khách, không quá 80 chữ, không dấu chấm than." +1
+Việc quan trọng thì bắt nó nhắc lại trước khi làm: nhắc lại ba điều tôi cấm.
+Nó vừa nhắc xong thì lời dặn nằm ngay trên cùng xấp giấy.
+@ yellow : bot 24 up happy ; "Lời dặn phải nằm trên cùng" 62 y20 s0.75
+Nhớ một câu: lời dặn phải nằm trên cùng xấp giấy.
+Ca sau: nó đưa đường dẫn, bấm vào thì không có gì. Theo dõi Miu nhé.

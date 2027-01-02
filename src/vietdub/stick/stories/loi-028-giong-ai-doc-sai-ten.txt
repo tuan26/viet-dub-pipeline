@@ -1,0 +1,28 @@
+title: Sửa lỗi cùng Miu #28: Giọng AI đọc sai tên
+about: Giọng đọc AI đọc sai tên, số, chữ viết tắt: viết lại cho tai nghe.
+series: Sửa lỗi cùng Miu | 28
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: Google Cloud: Measuring the environmental impact of AI inference | https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, giọng đọc AI, đọc sai tên
+short: 1-3 | 1.500.000 mà đọc / một phẩy năm | Giọng AI đọc sai tên, sai số: sửa thế này
+== Một chấm năm trăm chấm không | calm
+@ stage : bot 20 happy ; 📢 40 y44 s1.0 ; oldman 72 think ; "TP.HCM... tê pê chấm hát xê em?" 54 y12 s0.75
+Giọng đọc AI nghe ngọt như rót mật. Cho tới khi nó gặp chữ tê pê chấm hát xê em, và số tiền một chấm năm trăm chấm không không không.
+== Khám bệnh | calm
+@ paper : bot 13 think ; card "Mắt đọc khác, tai nghe khác|Viết tắt là để cho mắt|Giọng đọc chỉ biết đọc đúng cái nó thấy" 63 c=blue
+Chữ viết tắt sinh ra cho mắt nhìn. Giọng đọc thì thấy gì đọc nấy. Muốn nghe hay, phải viết lại cho cái tai.
+== Viết cho tai | happy
+@ paper : bot 13 point ; table "Viết cho mắt,Viết cho tai|1.500.000đ,một triệu rưỡi|8h30,tám giờ rưỡi|15/1,mười lăm tháng một|TP.HCM,thành phố Hồ Chí Minh|ChatGPT,chát gi pi ti" 63
+Một triệu rưỡi. Tám giờ rưỡi. Mười lăm tháng một. Viết hết ra chữ, đúng như bạn sẽ nói ngoài đời. Tên nước ngoài thì viết theo cách đọc.
+@ screen : bot 13 happy point ; ask "Viết lại bài này để đọc thành tiếng: số, ngày, chữ tắt viết ra chữ. Câu dài tách làm hai. Không đổi ý." ; reply "Thứ Bảy, mười sáu tháng một, tám giờ rưỡi sáng..." +1
+Khỏi sửa tay. Nhờ AI chữ sửa giùm: viết lại để đọc thành tiếng, số và chữ tắt viết ra chữ, câu dài tách làm hai.
+Câu dài là giọng đọc hụt hơi, nghe liền tù tì. Cắt ra là nó biết nghỉ.
+== Còn một chữ cứng đầu | happy
+@ paper : bot 14 pointup ; steps "Khi nó vẫn sai một chữ|Thêm dấu phẩy để nó nghỉ|Đổi sang chữ cùng nghĩa|Chỉ làm lại đúng câu đó" 63
+Còn sai một chữ thì thêm dấu phẩy trước nó, hoặc đổi chữ khác cùng nghĩa. Và chỉ làm lại đúng câu đó, đừng làm lại cả bài.
+@ paper : bot 13 happy ; card "Nghe lại bằng tai|Bật loa, nhắm mắt|Nghe hết một lần|Chú ý tên người và số tiền" 63 c=green
+Cuối cùng, bật loa, nhắm mắt, nghe hết một lần. Mắt hay tha thứ, tai thì không. Chính mấy tập phim này Miu cũng dò bằng cách đó.
+@ yellow : bot 24 up happy ; "Viết cho tai, đừng viết cho mắt" 62 y20 s0.65
+Nhớ một câu: viết cho tai, đừng viết cho mắt.
+Ca sau: quy trình tự động không chạy lúc sáng. Theo dõi Miu nhé.

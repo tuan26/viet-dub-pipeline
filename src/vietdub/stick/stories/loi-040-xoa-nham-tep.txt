@@ -1,0 +1,26 @@
+title: Sửa lỗi cùng Miu #40: Xóa nhầm tệp
+about: Xóa nhầm tệp: bình tĩnh năm bước, tìm lại ở bốn nơi.
+series: Sửa lỗi cùng Miu | 40
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, khôi phục tệp đã xóa, xóa nhầm
+short: 1-2 | Lỡ xóa cả / 3 năm hình con | Xóa nhầm tệp? Bình tĩnh, làm 5 bước
+== Cái lạnh sống lưng | tense
+@ room night : woman 18 shock sit c=purple ; 🗑️ 48 y54 s1.2 ; "Hình con... 3 năm..." 56 y14 s0.9
+Bấm xóa cho gọn máy. Hai giây sau mới nhớ trong đó có ba năm hình con. Đứng hình. Việc đầu tiên: bỏ tay ra khỏi máy. Đừng cài gì, đừng chép gì thêm vào.
+== Tìm bốn nơi | happy
+@ paper : bot 13 point ; table "Tìm ở,Giữ được khoảng|Thùng rác trên máy,Tới khi bạn dọn|Đã xóa gần đây (điện thoại),Khoảng 30 ngày|Thùng rác Google Drive / Google Ảnh,30 tới 60 ngày|Người từng nhận tệp đó,Mãi mãi nếu họ chưa xóa" 62
+Thùng rác trên máy. Mục đã xóa gần đây trong điện thoại. Thùng rác của Google Drive, Google Ảnh, thường giữ từ ba mươi tới sáu mươi ngày. Và chỗ ít ai nhớ: mình đã từng gửi cho ai? Mở Zalo, mở email đã gửi.
+== Lỡ lưu đè thì sao? | calm
+@ paper : bot 14 pointup ; steps "Tệp còn mà ruột mất|Word, Excel: File, Info, xem bản cũ|Google Docs: Tệp, Nhật ký phiên bản|OneDrive: chuột phải, Version history" 63
+Còn tệp mà ruột đã bị đè? Tìm chữ nhật ký phiên bản. Google Docs giữ rất kỹ, lùi lại được từng giờ. Word, Excel cũng có, nếu tệp nằm trên OneDrive.
+== Mất thật | tense
+@ paper : bot 13 think ; card "Không thấy ở đâu cả|Ngưng dùng máy|Đem tới chỗ khôi phục dữ liệu|Hỏi giá trước, không hứa chắc được" 63 c=red
+Không thấy ở đâu, mà thứ đó quý thật, thì ngưng dùng máy, đem tới chỗ khôi phục dữ liệu. Hỏi giá trước. Không ai dám hứa chắc đâu, ai hứa chắc thì coi chừng.
+== Nếu AI xóa | tense
+@ screen : bot 13 happy point ; ask "Chỉ liệt kê tệp nên dọn và lý do. Không xóa. Tôi tự xóa." ; reply "12 tệp trùng nhau, 3 tệp tạm. Chưa xóa gì." +1
+Nhờ AI dọn máy thì dặn trước: chỉ liệt kê, không xóa.
+Lệnh xóa qua AI có khi đi thẳng, không ghé thùng rác. Cho nên quyền xóa, cứ giữ lại trong tay mình.
+@ yellow : bot 24 up happy ; "Hình quý: cất ở 2 nơi" 62 y20 s0.85
+Nhớ một câu: thứ quý thì cất ở hai nơi.
+Ca sau là ca dài: hỏi sao cho người ta muốn giúp mình. Theo dõi Miu nhé.

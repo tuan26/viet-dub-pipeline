@@ -1,0 +1,43 @@
+title: Sửa lỗi cùng Miu #41: Cách hỏi xin giúp để ai cũng muốn giúp
+about: Cách viết một lời nhờ sửa lỗi để người thật hay AI đều giúp được ngay.
+series: Sửa lỗi cùng Miu | 41
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, báo lỗi, xin giúp đỡ, mẫu báo lỗi
+short: 1-6 | Nó hư rồi, giúp với! / và không ai trả lời | Cách hỏi xin giúp để ai cũng muốn giúp
+== Alo, nó hư rồi | calm
+@ room clear : granny 20 angry phone ; 💻 46 y54 s1.1 ; man 80 think c=blue phone ; "Máy nó hư rồi con ơi!" 50 y12 s0.9
+Mẹ gọi: máy hư rồi con ơi. Hư sao mẹ? Thì hư chứ sao. Nó hiện cái gì? Nó hiện cái chữ. Chữ gì? Mẹ tắt rồi.
+Nghe quen không? Mình cười mẹ, chứ lúc nhờ AI, nhờ đồng nghiệp, mình cũng hỏi y như vậy.
+== Người giúp cần gì? | calm
+@ paper : bot 13 point ; table "Người giúp nghĩ,Bạn cho biết|Đang làm việc gì?,Tôi đang in bảng lương|Đã bấm gì?,Bấm Print|Tưởng ra sao?,Ra 2 trang|Thật ra thế nào?,Ra 40 trang trắng|Máy gì?,Windows 11 / Excel 2021" 63
+Người giúp, hay AI, chỉ cần năm điều. Bạn đang làm việc gì. Bạn vừa bấm gì. Bạn tưởng nó sẽ ra sao. Thật ra nó ra sao. Và máy gì, phần mềm gì. Năm dòng thôi, mà người ta trả lời được ngay, không phải hỏi lại.
+== So thử | happy
+@ screen : bot 13 think point ; ask "Excel in bị lỗi, giúp với" ; reply "Bạn thử khởi động lại máy in nhé."
+Hỏi cụt: Excel in bị lỗi, giúp với. Nó đáp: bạn khởi động lại máy in nhé. Không sai, mà không giúp được gì.
+@ screen : bot 13 happy point ; ask "Excel 2021, Windows 11. Bấm Print bảng lương 2 trang, ra 40 trang trắng. Hôm qua in tốt. Vừa thêm cột ghi chú ở cột Z." ; reply "Vùng in đang kéo tới cột Z. Vào Page Layout, Print Area, đặt lại A1:H40." +1
+Hỏi đủ: hôm qua in tốt, hôm nay thêm một cột ở tận cột Z, in ra bốn mươi trang trắng.
+Nó chỉ đúng chỗ ngay: vùng in bị kéo tới cột Z. Đặt lại vùng in là xong.
+== Câu đáng giá nhất | mystery
+@ paper : bot 14 pointup ; card "Lần cuối còn chạy tốt là lúc nào?|Từ lúc đó tới giờ có gì đổi?|Cập nhật? Đổi mật khẩu?|Thêm cột? Thay máy?" 63 c=orange
+Trong năm điều đó, có một câu đáng giá nhất: lần cuối còn chạy tốt là lúc nào, từ đó tới giờ có gì đổi? Thủ phạm rất hay là cái vừa đổi.
+== Chụp hình cho đúng | happy
+@ paper : bot 13 point ; table "Chụp thế này,Đừng thế này|Cả màn hình / rõ chữ,Cắt còn mỗi chữ Error|Chép chữ báo lỗi ra,Chụp bằng điện thoại / nghiêng|Khoanh đỏ chỗ cần xem,Gửi 15 tấm không lời" 62
+Gửi hình thì chụp cả màn hình, rõ chữ, khoanh đỏ chỗ cần xem. Chữ báo lỗi chép được thì chép ra, để người ta còn tìm.
+== Che trước khi gửi | tense
+@ paper : bot 13 think ; card "Che đi|Mật khẩu, khóa API|Số thẻ, số căn cước|Tên và số điện thoại khách|Thông báo riêng ở góc màn hình" 63 c=red
+Khoan gửi. Che mật khẩu, khóa API, số thẻ, tên khách. Và nhìn góc màn hình: có khi tin nhắn riêng đang hiện lên đó.
+== Kể luôn điều đã thử | happy
+@ paper : bot 13 happy ; card "Đã thử gì rồi?|Tắt mở lại: vẫn vậy|Thử máy khác: in được|Vậy là lỗi ở máy mình" 63 c=green
+Kể luôn mấy điều đã thử. Nó vừa giúp người ta khỏi chỉ lại, vừa cho thấy bạn đã có cố gắng. Ai cũng thích giúp người như vậy.
+== Mẫu chép sẵn | happy
+@ paper : bot 13 point ; steps "Mẫu xin giúp|Tôi đang làm: ...|Tôi bấm: ...|Tôi tưởng sẽ: ... Nhưng nó: ...|Hôm qua: ... Hôm nay mới đổi: ...|Máy, phần mềm: ...|Đã thử: ..." 63
+Chép mẫu này, cất vào ghi chú. Sáu dòng, điền chỗ ba chấm. Dùng được cho AI, cho đồng nghiệp, cho tổng đài, và cho cả thằng cháu giỏi máy tính.
+== Chuyện lạ | happy
+@ room clear : granny 24 happy phone ; 💡 48 y36 s1.1 ; "Ủa, mẹ biết rồi, khỏi cần!" 56 y12 s0.8
+Chuyện lạ là: nhiều khi viết tới dòng thứ tư thì bạn tự tìm ra. Vì lúc ngồi kể lại cho đàng hoàng, cái đầu mình mới chịu nhìn kỹ.
+@ paper : bot 14 pointup ; card "Xong việc, làm 2 điều|Nhắn lại: đã xong, nhờ cách số 2|Cảm ơn|Lần sau người ta sẽ giúp nữa" 63 c=green
+Sửa xong thì nhắn lại một câu: đã xong, nhờ cách số hai, cảm ơn. Người đến sau gặp lỗi đó cũng được nhờ.
+@ yellow : bot 24 up happy ; "Từ hôm qua tới nay, đổi gì?" 62 y20 s0.75
+Nhớ một câu: từ hôm qua tới nay, có gì đổi?
+Chép mẫu sáu dòng xuống phần bình luận, điền lỗi bạn đang kẹt, mọi người cùng gỡ. Ca sau: mở AI lên là máy rùa bò. Theo dõi Miu nhé.

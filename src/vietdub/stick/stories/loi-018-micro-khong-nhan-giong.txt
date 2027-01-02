@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #18: Micro không nhận giọng
+about: Nói mà AI không nghe: dò micro trong một phút, trên điện thoại và máy tính.
+series: Sửa lỗi cùng Miu | 18
+source: Microsoft: Fix microphone problems | https://support.microsoft.com/windows/hardware/drivers/fix-microphone-problems
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, micro không hoạt động, nói chuyện với AI
+short: 1-2 | Nói khan cổ / nó không nghe | Micro không nhận giọng? Dò 4 chỗ
+== Alo? Alo? | calm
+@ room clear : granny 18 think phone ; 🎤 48 y50 s1.1 shake ; "Alo? Con nghe má không?" 58 y14 s0.9
+Bà bấm nút micro, nói một hơi. Màn hình trống trơn. Bà nói to hơn. Hàng xóm nghe hết, chỉ có cái máy là không.
+== Dò bốn chỗ | happy
+@ paper : bot 14 pointup ; steps "Từ dễ tới khó|Đang cắm tai nghe không?|Cho phép dùng micro chưa?|Thử ghi âm bằng ứng dụng khác|Đóng ứng dụng, mở lại" 63
+Một: tai nghe không dây còn nối không, có khi nó đang nghe bằng cái tai nghe trong phòng ngủ. Hai: bạn đã cho phép dùng micro chưa. Ba: thử ghi âm bằng ứng dụng khác. Bốn: đóng hẳn ứng dụng rồi mở lại.
+== Cho phép ở đâu? | calm
+@ paper : bot 13 point ; table "Máy,Đường đi|Điện thoại,Cài đặt / Ứng dụng / Quyền / Micro|Windows 11,Settings / Privacy and security / Microphone|Trình duyệt,Hình ổ khóa cạnh địa chỉ trang" 62
+Lần đầu nó hỏi cho dùng micro không, nhiều người bấm không cho. Từ đó nó im luôn. Trên điện thoại thì vào Cài đặt, phần Quyền của ứng dụng đó. Windows mười một thì vào Settings, Privacy and security, Microphone. Trên trình duyệt thì bấm hình ổ khóa cạnh địa chỉ trang.
+== Nghe được mà sai chữ | happy
+@ paper : bot 13 happy ; card "Nói cho máy dễ nghe|Cách miệng một gang tay|Tắt tivi, quạt mạnh|Nói câu ngắn, nghỉ một nhịp|Tên riêng thì gõ tay" 63 c=green
+Nó nghe được mà viết sai thì để máy cách miệng một gang tay, tắt tivi, nói từng câu ngắn. Giọng vùng nào cũng được, chỉ cần đừng nói vội. Tên riêng, số tiền thì gõ tay cho chắc.
+@ screen : bot 13 happy point ; ask "Tôi vừa nói bằng giọng nên có thể sai chữ. Nhắc lại ý tôi trước khi làm." ; reply "Bạn muốn đặt 20 ổ bánh mì cho thứ Bảy, đúng không?" +1
+Dặn thêm: tôi nói bằng giọng nên có thể sai chữ, nhắc lại ý tôi trước khi làm.
+Nghe đúng thì bạn gật, nghe sai thì sửa. Giống nói chuyện qua điện thoại thôi.
+@ yellow : bot 24 up happy ; "Nhắc lại ý tôi trước khi làm" 62 y20 s0.7
+Nhớ một câu: nhắc lại ý tôi trước khi làm.
+Ca sau: chép sang Word thì loạn hết chữ. Theo dõi Miu nhé.

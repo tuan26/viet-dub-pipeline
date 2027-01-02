@@ -1,0 +1,27 @@
+title: Sửa lỗi cùng Miu #45: Bài viết bị chê "nghe như AI"
+about: Tám dấu hiệu bài viết "nghe như AI" và cách sửa thành giọng của mình.
+series: Sửa lỗi cùng Miu | 45
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, bài viết giống AI, viết tự nhiên
+short: 1-3 | Đọc 1 câu / biết ngay AI viết | Bài viết nghe như AI: 8 dấu hiệu, cách sửa
+== Trong thế giới hiện đại ngày nay | calm
+@ paper : bot 13 happy ; "Trong thế giới hiện đại ngày nay," 62 y30 s0.75 ; "bánh mì không chỉ là món ăn..." 62 y44 s0.75 ; 😴 62 y62 s1.0
+Trong thế giới hiện đại ngày nay, bánh mì không chỉ là món ăn, mà còn là một hành trình. Bạn buồn ngủ chưa? Khách của bạn cũng vậy.
+== Tám dấu hiệu | happy
+@ paper : bot 13 point ; table "Dấu hiệu,Ví dụ|Mở bài rộng quá,Trong thời đại 4.0|Không chỉ... mà còn,Câu nào cũng có|Chữ kêu,Hành trình / nâng tầm / đột phá|Luôn luôn ba ý,Nhanh / gọn / đẹp" 63 c=red
+Bốn dấu hiệu đầu. Mở bài rộng như trời. Không chỉ, mà còn. Chữ kêu như hành trình, nâng tầm, đột phá. Và ý nào cũng xếp đúng ba món.
+@ paper : bot 13 point ; table "Dấu hiệu,Ví dụ|Khen đều đều,Tuyệt vời / hoàn hảo|Không có tên / con số,Nhiều khách hàng hài lòng|Câu dài bằng nhau,Đọc như ru ngủ|Kết bài tóm tắt lại,Tóm lại / có thể thấy" 63 c=red
+Bốn dấu hiệu sau. Khen đều đều. Không có tên ai, không có con số nào. Câu nào cũng dài bằng nhau. Và kết bài thì nói lại một lần nữa.
+== Thuốc: thêm thứ chỉ mình có | happy
+@ paper : bot 13 point ; table "Trước,Sau|Nhiều khách yêu thích,Cô Bảy ngày nào cũng mua 2 ổ|Nguyên liệu tươi ngon,Rau mua ở chợ lúc 4 giờ sáng|Trải nghiệm tuyệt vời,Ăn liền còn bỏng miệng" 63
+Thuốc không phải là đổi chữ. Thuốc là thêm thứ chỉ mình mới có. Cô Bảy ngày nào cũng mua hai ổ. Rau mua ở chợ lúc bốn giờ sáng. AI không biết cô Bảy, chỉ bạn biết.
+@ screen : bot 13 happy point ; ask "Viết lại theo giọng 3 bài cũ này của tôi. Cấm: không chỉ mà còn, hành trình, nâng tầm. Câu dài ngắn xen nhau. Thiếu chi tiết thật thì hỏi tôi." ; reply "Cho tôi hỏi: khách quen của tiệm là ai, hay mua gì?" +1
+Rồi dán ba bài cũ của mình cho nó bắt chước, đưa danh sách chữ cấm, và dặn: thiếu chi tiết thật thì hỏi tôi.
+Nó hỏi lại là dấu hiệu tốt. Nó đang chịu nghe chuyện của bạn.
+== Bước cuối | happy
+@ room clear : woman 24 happy c=pink ; 📄 50 y50 s1.0 ; "Đọc to lên một lần" 56 y14 s1.0
+Cuối cùng, đọc to lên. Chỗ nào bạn không bao giờ nói ngoài đời thì gạch đi. Gạch xong, bài đó là của bạn.
+@ yellow : bot 24 up happy ; "Thêm điều chỉ mình biết" 62 y20 s0.8
+Nhớ một câu: thêm vào một điều chỉ mình biết.
+Ca sau: gửi tệp mà người ta không mở được. Theo dõi Miu nhé.

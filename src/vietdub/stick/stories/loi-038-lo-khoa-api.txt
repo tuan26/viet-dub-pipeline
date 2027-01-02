@@ -1,0 +1,24 @@
+title: Sửa lỗi cùng Miu #38: Lỡ để lộ khóa API
+about: Lỡ làm lộ khóa API: hủy khóa trước, dọn sau.
+series: Sửa lỗi cùng Miu | 38
+source: OWASP: Secrets Management Cheat Sheet | https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: sửa lỗi AI, mẹo dùng AI, AI cho người mới, lộ khóa API, bảo mật API key
+short: 1-2 | Lộ khóa API? / Hủy trước, dọn sau | Lỡ lộ khóa API: làm gì trong 5 phút?
+== Chìa khóa nhà dán ngoài ngõ | tense
+@ street night : man 20 scared c=blue ; 🔑 46 y48 s1.0 ; 💸 64 y44 s1.0 float ; "Ai dùng của tôi vậy?" 54 y12 s0.9
+Bạn khoe trang web mới, quên rằng khóa API nằm ngay trong đó. Có những con bot suốt ngày chỉ đi lượm khóa rơi. Sáng ra, hóa đơn mấy triệu.
+== Năm phút đầu | tense
+@ paper : bot 14 pointup ; steps "Đúng thứ tự này|Hủy khóa cũ (Revoke, Delete)|Tạo khóa mới|Dán vào chỗ đang dùng|Xem bảng chi tiêu|Rồi mới dọn chỗ lộ" 63 c=red
+Hủy khóa cũ trước. Tạo khóa mới. Dán vào chỗ đang dùng. Xem bảng chi tiêu có gì lạ không. Cuối cùng mới đi dọn chỗ bị lộ.
+== Vì sao không xóa bài là xong? | calm
+@ paper : bot 13 think ; card "Xóa bài không đủ|Bot đã chép trong vài phút|Kho mã nguồn giữ cả bản cũ|Ảnh chụp đã có người lưu" 63 c=blue
+Nhiều người xóa bài rồi thở phào. Chưa đâu. Có người chép rồi, kho mã nguồn cũng giữ cả bản cũ. Giống mất chìa khóa nhà: nhặt lại được vẫn phải thay ổ.
+== Cất ở đâu? | happy
+@ paper : bot 13 point ; table "Đừng để ở,Hãy để ở|Trong trang web,Phần kết nối / biến môi trường|Trong khung chat AI,Chỗ nhập khóa của phần mềm|Ảnh chụp màn hình,Che lại trước khi gửi|Sổ chung cả nhóm,Trình quản lý mật khẩu" 62
+Khóa không bao giờ nằm trong trang web, vì ai cũng bấm xem được. Cũng đừng dán vào khung chat. Để ở phần kết nối của phần mềm, hoặc trong trình quản lý mật khẩu.
+@ paper : bot 13 happy ; card "Bớt đau khi lỡ lộ|Mỗi việc một khóa riêng|Đặt trần tiền mỗi tháng|Khóa không dùng thì hủy" 63 c=green
+Để lỡ lộ cũng bớt đau: mỗi việc một khóa riêng, đặt trần tiền mỗi tháng, khóa nào không dùng thì hủy. Lộ một cái, chỉ thay một ổ, mấy cửa khác vẫn yên. Và nếu lỡ bị trừ tiền oan, viết thư cho nhà cung cấp ngay trong ngày, kể đúng giờ bạn đã hủy khóa.
+@ yellow : bot 24 up happy ; "Hủy trước, dọn sau" 62 y20 s0.95
+Nhớ một câu: hủy trước, dọn sau.
+Ca sau: sửa lỗi này, lòi ra lỗi kia. Theo dõi Miu nhé.
