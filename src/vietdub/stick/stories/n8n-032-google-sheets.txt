@@ -27,8 +27,8 @@ Việc cần làm chọn Append Row, nghĩa là thêm dòng. Rồi chọn tệp,
 == Chỗ hay kẹt | tense
 @ paper : bot 13 point ; table "Thấy gì,Sửa sao|redirect_uri_mismatch,Chép lại địa chỉ quay về|access_denied,Thêm email vào người thử|7 ngày lại bị hỏi,Bấm Publish app rồi đăng nhập lại" 63 c=red
 Ba chỗ hay kẹt. Báo sai địa chỉ quay về: chép lại cho đúng. Báo từ chối: bạn quên thêm email của mình vào người thử. Cứ bảy ngày lại đòi đăng nhập: ứng dụng còn ở chế độ thử, hãy bấm Publish app.
-@ paper : bot 14 pointup ; card "Nói thật với bạn|Google hay đổi chỗ các nút|Chưa cần thì dùng sổ của n8n|Đừng cho ai xem Client Secret" 63 c=orange
-Nói thật: màn hình của Google hay đổi, nút có thể nằm chỗ khác với hình bạn thấy. Nếu chưa cần nhiều người xem, cứ dùng cuốn sổ trong n8n như bài mười sáu.
+@ paper : bot 14 pointup ; card "Nói thật với bạn|Phần bên Google: Miu theo tài liệu|Nút có thể nằm chỗ khác|Chưa cần thì dùng sổ của n8n|Đừng cho ai xem Client Secret" 63 c=orange
+Nói thật: phần bên Google, Miu đi theo tài liệu, chưa nối tài khoản thật để quay. Màn hình của họ cũng hay đổi, nên nút có thể nằm chỗ khác. Nếu chưa cần nhiều người xem, cứ dùng cuốn sổ trong n8n như bài mười sáu.
 @ yellow : bot 24 up happy ; "Bài tập: thêm 1 dòng" 62 y20 s0.8
 Bài tập: nối xong, chỉ cần ghi được đúng một dòng vào bảng tính. Một dòng thôi là đã thắng.
 Bài sau: có đơn mới là điện thoại kêu. Theo dõi n8n từ số không nhé.
