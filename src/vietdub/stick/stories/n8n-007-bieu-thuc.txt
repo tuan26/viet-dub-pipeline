@@ -1,0 +1,31 @@
+title: n8n từ số 0 #07: Biểu thức trong n8n: kéo thả thay vì viết mã
+about: Kéo thả tên khách vào câu chào, mỗi người nhận một câu riêng.
+series: n8n từ số 0 | 7
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, biểu thức n8n, expression n8n
+short: 3-5 | 1 câu mẫu / ra 6 lời nhắn riêng | Gửi lời nhắn có tên từng khách bằng n8n
+== Sáu khách, sáu lời nhắn | happy
+@ paper : bot 9 happy s0.85 ; view "n07a" ring="68.8,17,29,75" zoom="62,8,38,92"
+Chào Lan, tiệm đã nhận một bánh kem. Chào Cô Tư, tiệm đã nhận bốn bánh bông lan. Sáu khách, sáu lời nhắn khác nhau.
+Mà Miu chỉ viết có đúng một câu.
+== Chừa chỗ trống trong câu | happy
+@ paper : bot 13 point ; card "Giống thiệp mời|Chào ........, tiệm đã nhận ......|In một mẫu|Điền tên từng người" 63
+Giống như thiệp mời in sẵn, có chừa chỗ trống để điền tên. Trong n8n, chỗ trống đó gọi là biểu thức.
+@ paper : bot 9 point happy s0.85 ; view "n07a" ring="2.2,15,29,40" zoom="0,8,40,55"
+Bên trái là những thứ đang có trên khay: tên, món, số lượng. Bấm giữ chữ tên, kéo nó thả vào giữa câu.
+@ paper : bot 9 point happy s0.85 ; view "n07a" ring="34.9,46.7,32.1,7.9" zoom="30,30,40,40"
+n8n tự viết thành hai dấu ngoặc nhọn màu xanh. Bạn không phải gõ. Ngay bên dưới, nó cho xem trước câu thật của khách đầu tiên.
+== Đọc hiểu trong 10 giây | calm
+@ paper : bot 13 think ; table "Viết trong n8n,Nghĩa là|$json,Cái khay đang cầm trên tay|$json.ten,Ô 'ten' trên khay đó|$now,Bây giờ là mấy giờ" 63
+Đô la json nghĩa là cái khay đang cầm trên tay. Chấm tên là ô tên trên khay đó. Vậy thôi, không có phép thuật nào cả.
+== Hai lỗi hay gặp | tense
+@ paper : bot 14 pointup sad ; card "Nếu hiện chữ undefined|Sai tên ô: Ten khác ten|Nút trước chưa chạy nên chưa có gì|Ô đang ở chế độ Fixed" 63 c=red
+Nếu hiện chữ undefined, nghĩa là máy tìm không thấy ô đó. Thường là do gõ sai tên, hoặc nút phía trước chưa chạy lần nào nên khay còn trống.
+Còn nếu câu hiện nguyên hai dấu ngoặc nhọn, thì ô đó đang ở chế độ Fixed. Chuyển sang Expression là xong.
+@ screen : bot 13 happy ; ask "Viết biểu thức n8n: nếu so_luong lớn hơn 10 thì thêm câu 'Tiệm tặng kèm hộp đẹp'. Giải thích từng phần." ; reply "{{ $json.so_luong > 10 ? 'Tiệm tặng kèm hộp đẹp' : ' ' }}|Dấu hỏi nghĩa là: nếu đúng thì... còn không thì..." +1
+Muốn làm khó hơn, đừng học thuộc. Nhờ AI viết biểu thức, và bảo nó giải thích từng phần.
+Chạy thử với đơn hai mươi ổ và đơn một ổ, xem có đúng không rồi hãy tin.
+@ yellow : bot 24 up happy ; "Bài tập: thêm số tiền vào câu" 62 y20 s0.76
+Bài tập: kéo thêm ô tổng tiền vào câu chào, và đọc thử xem câu có còn tự nhiên không.
+Bài sau: dạy máy chọn đường. Theo dõi n8n từ số không nhé.

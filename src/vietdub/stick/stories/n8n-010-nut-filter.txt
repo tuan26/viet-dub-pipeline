@@ -1,0 +1,28 @@
+title: n8n từ số 0 #10: Nút Filter: bỏ những dòng không cần
+about: Giữ lại đơn chưa giao, bỏ qua đơn đã xong, và cách không lọc nhầm.
+series: n8n từ số 0 | 10
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Filter n8n, lọc dữ liệu
+short: 2-4 | Lọc nhầm 1 chữ / mất luôn khách | Cái rây trong n8n: giữ đúng đơn cần làm
+== Nhắn nhầm người | calm
+@ street : man 20 angry c=green phone ; "Bánh tôi nhận rồi mà?!" 60 y14 s0.9
+Bạn nhắn cho cả sáu khách: bánh của anh chị sắp giao rồi nhé. Hai người đã nhận bánh từ hôm qua. Họ bối rối, rồi họ khó chịu.
+== Cái rây bột | happy
+@ paper : bot 9 point happy s0.85 ; view "n10a" ring="67.6,44.7,8.6,15" zoom="46.9,27.2,50,50"
+Nút Filter là cái rây. Hạt nào đúng điều kiện thì lọt qua, hạt nào không thì nằm lại. Sáu đơn đi vào, bốn đơn đi ra.
+@ paper : bot 9 point happy s0.85 ; view "n10b" ring="22.9,18,54.2,13" zoom="20,8,58,58"
+Điều kiện ở đây: đã giao, là false, nghĩa là chưa giao. Nhìn cái biểu tượng nhỏ ở giữa, hình ô tích. Nó cho biết đây là loại có hoặc không, chứ không phải chữ.
+@ paper : bot 9 happy s0.85 ; view "n10b" ring="78.7,15,19,55" zoom="66,8,34,60"
+Mở kết quả ra, có hai thẻ: Kept là được giữ, Discarded là bị bỏ. Luôn bấm xem cả hai.
+== Vì sao phải xem thẻ bị bỏ? | mystery
+@ paper : bot 13 think ; table "Ai đó gõ tay,Máy hiểu|false,Chưa giao|'false' (chữ),Không phải có hay không|để trống,Không biết" 63
+Vì con người hay gõ lung tung. Chưa giao, chữ false, hay bỏ trống, với mình là một ý. Với máy thì là ba thứ khác nhau.
+Đơn bị bỏ trống sẽ nằm im trong thẻ Discarded. Khách đó chờ mãi không ai gọi.
+@ paper : bot 13 point ; steps "Lọc cho an toàn|Xem thẻ Discarded trước|Đếm: giữ + bỏ = tổng|Mơ hồ thì để người quyết" 63
+Ba bước lọc an toàn. Xem thẻ bị bỏ trước. Đếm lại: bốn giữ, hai bỏ, cộng thành sáu, là đủ. Và cái nào mơ hồ thì để người quyết.
+@ paper : bot 13 happy ; card "Filter hay If?|Filter: bỏ rồi thôi|If: bỏ bên này, làm việc khác bên kia" 63 c=blue
+Nhiều bạn hỏi: If cũng lọc được mà? Đúng. Nhưng nếu phần còn lại không cần làm gì, thì dùng Filter cho gọn.
+@ yellow : bot 24 up happy ; "Bài tập: lọc đơn của miền Nam" 62 y20 s0.76
+Bài tập: thêm một điều kiện thứ hai, chỉ giữ đơn chưa giao và ở miền Nam. Còn mấy đơn?
+Bài sau là bài dài: gom cả mười bài, dựng trọn một cỗ máy. Theo dõi n8n từ số không nhé.

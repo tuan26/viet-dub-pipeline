@@ -1,0 +1,31 @@
+title: n8n từ số 0 #01: n8n là gì? Hiểu bằng chuyện dây chuyền làm bánh mì
+about: Xem trước thứ bạn sẽ tự dựng được, và hiểu nút, dây, quy trình bằng chuyện làm bánh.
+series: n8n từ số 0 | 1
+source: n8n Docs | https://docs.n8n.io/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n là gì, tự động hóa là gì
+short: 3-5 | n8n là gì? / Dây chuyền làm bánh | n8n là gì? Giải thích bằng tiệm bánh
+== Xem kết quả trước | happy
+@ paper : bot 9 point happy s0.85 ; view "n21b" ring="84.7,60.7,7.3,12.8" zoom="50,42.1,50,50"
+Đây là một cỗ máy nhỏ. Mỗi tối tám giờ, nó tự mở sổ đặt bánh, đếm từng món, rồi viết sẵn một câu báo cáo.
+Không ai bấm gì cả. Và sau hai mươi mốt bài, bạn sẽ tự tay dựng được nó.
+== Dây chuyền làm bánh | happy
+@ kitchen : woman 14 happy c=pink ; 🍞 38 y56 s0.9 ; 🎂 60 y56 s1.0 ; 📦 82 y56 s0.9 ; "Nhào bột... nướng... đóng hộp" 52 y14 s0.85
+Trong tiệm bánh, người này nhào bột, người kia nướng, người nọ đóng hộp. Cái bánh đi từ tay này sang tay khác.
+n8n cũng vậy. Mỗi người thợ là một cái nút. Cái khay chuyền bánh là sợi dây. Còn cả dây chuyền gọi là một quy trình.
+@ paper : bot 9 happy s0.85 ; view "n11a" ring="85.9,46.7,6.3,11" zoom="50,27.2,50,50"
+Nhìn vào đây: mỗi ô vuông là một nút, làm đúng một việc. Thông tin chạy từ trái sang phải. Bạn không viết phần mềm, bạn đi xếp thợ vào dây chuyền.
+== Khác gì với hỏi AI? | calm
+@ paper : bot 13 think ; table "Hỏi AI trong khung chat,Dựng quy trình|Bạn hỏi thì nó mới làm,Tới giờ là tự chạy|Mỗi lần trả lời một khác,Mỗi lần làm giống nhau|Hợp việc cần suy nghĩ,Hợp việc lặp đi lặp lại" 63
+Vậy khác gì với hỏi AI? Khung chat thì bạn hỏi nó mới làm. Quy trình thì tới giờ là tự chạy, và lần nào cũng làm y như nhau.
+Hai thứ này không đánh nhau. Về sau mình sẽ đặt AI vào làm một người thợ trong dây chuyền.
+== Có tốn tiền không? | calm
+@ paper : bot 13 happy ; card "n8n bản tự cài|Dùng cho mình, cho tiệm của mình: miễn phí|Cài trên máy tính của bạn|Bản trên mạng thì có thu phí" 63
+Bản tự cài trên máy mình thì dùng miễn phí cho việc riêng, và cho công việc nội bộ của tiệm mình. Còn bản chạy sẵn trên mạng thì có thu phí.
+Muốn đem bán lại chính phần mềm n8n thì không được. Giấy phép của họ ghi rõ điều đó.
+@ paper : bot 14 pointup ; card "Loạt bài này hứa|Mỗi bài dựng xong 1 thứ chạy được|Hình chụp từ màn hình thật|Không cần biết lập trình" 63
+Trong loạt bài này, mỗi bài dựng xong một thứ chạy được, và màn hình bạn thấy là màn hình thật. Chữ trong n8n là tiếng Anh, Miu sẽ chỉ từng nút.
+@ yellow : bot 24 up happy ; "Bài tập: 1 việc ngày nào cũng làm" 62 y20 s0.67
+Bài tập: viết ra một việc mà ngày nào bạn cũng làm y như nhau. Giữ tờ giấy đó, bài cuối mình sẽ dựng nó.
+Bài sau: cài n8n lên máy Windows. Theo dõi loạt bài n8n từ số không nhé.

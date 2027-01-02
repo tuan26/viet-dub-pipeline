@@ -1,0 +1,32 @@
+title: n8n từ số 0 #17: Chống trùng: một khách điền phiếu hai lần
+about: Khách gửi lại phiếu thì sửa dòng cũ, không thêm dòng mới, bằng Upsert.
+series: n8n từ số 0 | 17
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, upsert n8n, chống trùng dữ liệu
+short: 2-4 | 1 khách gửi 2 lần / giao 2 cái bánh? | Chống trùng đơn hàng trong n8n
+== Hai cái bánh cho một người | tense
+@ street : man 20 shock c=blue hold=📦 ; 📦 42 y66 s1.0 ; "Ủa, tôi đặt có một cái thôi!" 60 y14 s0.8
+Khách bấm gửi, mạng chậm, không thấy gì, bấm lại lần nữa. Hoặc gửi xong đổi ý, điền phiếu mới. Tiệm giao hai cái bánh.
+== Nhìn thấy lỗi trước đã | calm
+@ paper : bot 9 point sad s0.85 ; view "n17a" ring="36,15.6,20,21" zoom="3.5,3,75,75"
+Mở sổ ra: Lan ở dòng một, rồi Lan lại ở dòng bốn. Cùng một số điện thoại, hai món khác nhau. Cái nào mới đúng?
+@ paper : bot 13 think ; card "Cần một dấu vân tay|Tên: trùng nhiều lắm|Số điện thoại: gần như riêng|Mã đơn: chắc nhất" 63
+Muốn biết khách cũ hay mới, cần một dấu vân tay. Tên thì cả xóm có ba cô Lan. Số điện thoại thì gần như của riêng mỗi người.
+@ paper : bot 9 point happy s0.85 ; view "n17c" ring="32,29.8,36,9.5" zoom="27,16,46,46"
+Rồi đổi một chữ thôi: từ Insert thành Upsert. Nghĩa là: thấy rồi thì sửa dòng cũ, chưa thấy thì thêm dòng mới.
+@ paper : bot 9 point happy s0.85 ; view "n17c" ring="33,66,35,30" zoom="27,50,48,48"
+Bên dưới, chỉ cho nó cách nhận ra người quen: cột điện thoại, bằng số điện thoại trong phiếu.
+== Thử với Hạnh | happy
+@ paper : bot 13 happy ; table "Hạnh,Món,Ngày lấy|Lần 1,Bánh su,08/01|Gửi lại,Bánh bông lan,09/01" 63
+Hạnh lúc đầu đặt bánh su, giờ đổi ý, gửi phiếu mới: bánh bông lan, lấy ngày chín.
+@ paper : bot 9 up happy s0.85 ; view "n17d" ring="4.5,21,76,5.2" zoom="3.5,3,77,77"
+Sổ vẫn bốn dòng. Dòng của Hạnh đã đổi thành bánh bông lan. Không có Hạnh thứ hai.
+Còn hai dòng của Lan vẫn nằm đó. Upsert chỉ chặn từ giờ trở đi, chứ không dọn giùm chuyện cũ. Dòng cũ thì mình phải tự xem và xóa.
+== Nhưng khoan | mystery
+@ paper : bot 14 pointup sad ; card "Cẩn thận chỗ này|Một người đặt 2 bánh thật thì sao?|Gõ số có khoảng trắng, số không|Cả nhà dùng chung một số" 63 c=orange
+Nhưng nếu Hạnh thật sự muốn đặt hai cái cho hai ngày thì sao? Sửa dòng cũ là mất đơn đầu. Tiệm của bạn phải tự quyết: mỗi số một đơn, hay mỗi số mỗi ngày một đơn.
+Máy làm đúng luật. Còn đặt luật nào, là việc của chủ tiệm.
+@ yellow : bot 24 up happy ; "Bài tập: chọn dấu vân tay" 62 y20 s0.8
+Bài tập: với danh sách của bạn, cột nào là dấu vân tay? Nếu không có, hãy thêm một cột mã số.
+Bài sau: ghép hai danh sách làm một. Theo dõi n8n từ số không nhé.

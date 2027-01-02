@@ -181,8 +181,14 @@ Trang **Chủ đề**: nhập chủ đề, hoặc để AI gợi ý theo lĩnh v
 
 ## Phim người que từ kịch bản có sẵn
 
-Trang **Chủ đề** có danh sách kịch bản viết sẵn, chia hai nhóm: loạt bài "AI cho mọi người" (100 tập đánh số, mỗi tập khoảng 1–3 phút,
-nhân vật dẫn chuyện là robot Miu, mỗi tập có 1 Short) và phim kể chuyện (khoảng 15 phút, 3 Short). Bấm **Chỉ làm video**: máy đọc lời, vẽ phim người que, thêm nhạc nền
+Trang **Chủ đề** có danh sách kịch bản viết sẵn, chia thành các loạt bài đánh số (mỗi tập có 1 Short, robot Miu dẫn chuyện) và phim kể chuyện (khoảng 15 phút, 3 Short):
+
+- **n8n từ số 0** (21 tập): dựng quy trình tự động, hình là màn hình n8n thật. Tệp mẫu cho người xem ở `templates/n8n/`.
+- **Khái niệm AI trong 3 phút** (29 tập) và **AI cho mọi người** (100 tập).
+
+Danh sách 1000 tập của 20 loạt bài, để viết tiếp dần, ở `docs/ai-1000-tap/`.
+
+Bấm **Chỉ làm video**: máy đọc lời, vẽ phim người que, thêm nhạc nền
 tự tạo, rồi đi tiếp chuỗi như mọi video khác. Bước tạo phim không gọi AI nên không tốn tiền; dịch sang ngôn ngữ khác và viết tiêu đề thì có.
 Cần `pip install -e '.[stick]'` (đã nằm trong `all`).
 

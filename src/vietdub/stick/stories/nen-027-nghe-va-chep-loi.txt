@@ -1,0 +1,26 @@
+title: Khái niệm AI trong 3 phút #27: AI nghe và chép lời như thế nào?
+about: Máy chép lời thế nào và năm mẹo ghi âm để ít sai nhất.
+series: Khái niệm AI trong 3 phút | 27
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, chuyển giọng nói thành văn bản, AI chép lời
+short: 2-3 | Họp 1 tiếng / 2 phút có biên bản | 4 mẹo ghi âm để AI chép không sai
+== Họp xong không ai nhớ gì | happy
+@ office : woman 14 sleepy sit c=red ; man 34 sleepy sit c=blue ; man 54 sleepy sit c=green ; "Ủa nãy chốt gì vậy?" 56 y12 s0.9
+Họp một tiếng. Xong, ba người nhớ ba kiểu. Nếu có ai đó ngồi chép từng lời thì hay biết mấy. Người đó giờ nằm sẵn trong điện thoại của bạn.
+== Máy nghe bằng mắt | mystery
+@ paper : bot 13 point ; steps "Tiếng thành chữ|Cắt tiếng thành lát mỏng|Vẽ mỗi lát thành hình|Nhìn hình, đoán chữ|Dùng cả câu để sửa lại" 63
+Lạ chưa, máy nghe bằng mắt. Nó cắt tiếng nói thành từng lát mỏng, vẽ mỗi lát thành một hình, rồi nhìn hình mà đoán chữ.
+@ paper : bot 13 think ; table "Nghe thấy,Nhờ cả câu mà biết|'năm' trong 'năm con gà',Số 5|'năm' trong 'năm nay',Năm tháng|'dàn' hay 'giàn',Nhìn chữ xung quanh" 63
+Nhiều tiếng nghe y hệt nhau, nó phải nhìn cả câu để chọn. Vì vậy nói trọn câu thì nó chép đúng hơn là nói cụt từng chữ.
+== Ghi âm sao cho máy nghe rõ | calm
+@ paper : bot 13 point ; steps "4 mẹo ghi âm|Đặt máy gần người nói|Tắt quạt, tắt nhạc|Từng người nói một|Đọc tên riêng thật rõ lúc đầu" 63
+Bốn mẹo. Đặt máy gần người nói. Tắt quạt. Từng người nói một. Và đầu buổi, đọc rõ tên từng người, tên sản phẩm.
+@ screen : bot 13 happy point ; ask "Đây là bản chép lời. Tên đúng là: Hạnh, Quý, bánh su kem. Hãy sửa lỗi nghe nhầm, rồi viết: đã chốt gì, ai làm, hạn nào. Chỗ nghe không rõ ghi (?)." ; reply "Đã chốt: 1. Quý đặt hộp mới trước thứ Sáu. 2. ... (?)"
+Chép xong chưa phải là xong. Đưa bản chép cho AI, kèm danh sách tên đúng, nhờ nó sửa, rồi rút ra ba thứ: chốt gì, ai làm, hạn nào. Chỗ nào nghe không rõ thì bắt nó đánh dấu.
+== Hai điều phải giữ | tense
+@ paper : bot 14 pointup ; card "Trước khi bấm ghi âm|Xin phép mọi người|Số tiền, ngày tháng: nghe lại|Chuyện mật: chọn công cụ chạy trên máy" 63 c=red
+Trước khi bấm nút, xin phép mọi người trong phòng. Chép xong, chỗ nào có số tiền và ngày tháng thì nghe lại đúng đoạn đó. Còn chuyện mật, hãy chọn công cụ chạy ngay trên máy mình.
+@ yellow : bot 24 up happy ; "Ghi gần, nói rõ, dò số" 62 y20 s0.9
+Nhớ sáu chữ: ghi gần, nói rõ, dò số.
+Bài sau: mở hay không mở, mã nguồn và mô hình. Theo dõi Miu nhé.

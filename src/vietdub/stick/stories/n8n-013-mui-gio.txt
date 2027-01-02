@@ -1,0 +1,33 @@
+title: n8n từ số 0 #13: Múi giờ sai: hẹn 7 giờ sáng, máy chạy lúc 7 giờ tối
+about: Kiểm tra máy đang sống ở múi giờ nào và chỉnh về giờ Việt Nam.
+series: n8n từ số 0 | 13
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, múi giờ n8n, timezone n8n
+short: 3-7 | Hẹn 7 giờ sáng / chạy lúc 7 giờ tối! | n8n chạy lệch 12 tiếng? Sửa trong 1 phút
+== Chúc buổi sáng lúc bảy giờ tối | happy
+@ street night : woman 20 shock c=red phone ; "Chào buổi sáng!... Ủa?" 58 y14 s0.9
+Khách nhận được tin: chúc anh chị buổi sáng tốt lành. Lúc bảy giờ tối.
+Máy không sai. Nó đang sống ở New York, mà không ai nói cho nó biết là mình ở Việt Nam.
+== Hỏi máy: mấy giờ rồi? | happy
+@ paper : bot 9 point happy s0.85 ; view "n13a" ring="68.8,16,29,19" zoom="64,8,36,36"
+Miu dựng một quy trình tí hon, chỉ để hỏi: bây giờ là mấy giờ? Nó trả lời: mười giờ hai mươi tối, ngày một, múi giờ New York.
+Trong khi ở Việt Nam đang là mười giờ hai mươi sáng, ngày hai. Lệch đúng mười hai tiếng.
+@ paper : bot 9 point happy s0.85 ; view "n13b" ring="33.7,59.4,14.4,3" zoom="28,12,46,56"
+Sửa thế này. Bấm ba chấm cạnh tên quy trình, chọn Settings.
+@ paper : bot 9 point happy s0.85 ; view "n13c" ring="45,36.3,35.3,6.6" zoom="17,20,66,46"
+Tìm dòng Timezone. Thấy chữ New York không? Bấm vào, gõ Ho Chi, rồi chọn Asia, Ho Chi Minh.
+@ paper : bot 9 happy s0.85 ; view "n13e" ring="19.7,80.5,5.7,5.6" zoom="14,48,50,50"
+Bấm Save. Nhớ bấm Save, rất nhiều người đóng cửa sổ mà quên.
+== Chạy lại cho chắc | happy
+@ paper : bot 9 up happy s0.85 ; view "n13f" ring="68.8,16,29,19" zoom="64,8,36,36"
+Chạy lại: mười giờ hai mươi mốt sáng, Asia Ho Chi Minh. Khớp với đồng hồ trên tường.
+== Cái bẫy bên trong cái bẫy | mystery
+@ paper : bot 9 think s0.85 ; view "n13a" ring="34.3,50.5,16,5.5" zoom="30,26,42,42"
+Có một điều lạ. Lúc máy còn sống ở New York, dòng xem trước ngay dưới ô lại hiện đúng giờ Việt Nam. Vì dòng đó lấy giờ của trình duyệt trên máy bạn.
+Nên đừng nhìn dòng xem trước mà yên tâm. Phải nhìn kết quả chạy thật, ở khung bên phải.
+@ paper : bot 13 point ; card "Kiểm tra múi giờ khi|Mới cài n8n|Nhập quy trình của người khác|Chuyển sang máy chủ mới" 63 c=blue
+Kiểm tra lại múi giờ mỗi khi mới cài, khi nhập quy trình của người khác, và khi chuyển sang máy khác.
+@ yellow : bot 24 up happy ; "Bài tập: hỏi máy mấy giờ" 62 y20 s0.8
+Bài tập: dựng quy trình hỏi giờ này, chỉ hai nút thôi, và để dành. Sau này nghi ngờ thì lôi ra hỏi.
+Bài sau: tự làm một cái phiếu đặt hàng. Theo dõi n8n từ số không nhé.

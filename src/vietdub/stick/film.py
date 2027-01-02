@@ -18,7 +18,9 @@ words one of bob spin shake float rise drop grow beat.
 
 For lessons: on ``@ screen``, ask "…" and reply "…" are messages to and from an AI, typed out one
 below the other. card "Heading|line|line", steps (the same, numbered) and table "A,B|1,2" stand anywhere;
-their lines come one by one. ``series: Name | 12`` in the head puts the lesson's number on the picture."""
+their lines come one by one. ``series: Name | 12`` in the head puts the lesson's number on the picture.
+view "name" is a real screenshot, shots/name.webp; zoom="x,y,w,h" (percent of it) moves closer after a moment
+and ring="x,y,w,h" circles the button being talked about."""
 from __future__ import annotations
 
 import json
@@ -38,10 +40,11 @@ from ..models import Segment, VietdubError
 
 FPS = 24
 STORIES = Path(__file__).parent / "stories"
+SHOTS = Path(__file__).parent / "shots"
 MOODS = "calm happy sad tense epic mystery".split()
 MOVES = "bob spin shake float rise drop grow beat still".split()
 MODES = "day clear dawn dusk night storm red grey black hot".split()
-PANELS = "ask reply card steps table".split()
+PANELS = "ask reply card steps table view".split()
 _TOKEN = re.compile(r'(?:\w+=)?"[^"]*"|\S+')
 
 
@@ -103,6 +106,12 @@ def _item(text: str, where: str) -> dict:
             d["text"] = t.strip('"').replace("''", '"')  # two apostrophes stand for a quotation mark
         elif m := re.fullmatch(r"(\w+)=(.*)", t):
             k, v = m[1], m[2].strip('"')
+            if d["type"] == "view" and k in ("zoom", "ring"):
+                box = [float(x) for x in v.split(",")] if re.fullmatch(r"\d+(\.\d+)?(,\d+(\.\d+)?){3}", v) else []
+                if not box or box[2] <= 0 or box[3] <= 0 or box[0] + box[2] > 100.5 or box[1] + box[3] > 100.5:
+                    raise VietdubError(f"{where}: {k} phải là 4 số phần trăm “x,y,rộng,cao” nằm trong ảnh.")
+                d[k] = box
+                continue
             known = {"c": figure.COLORS, "hat": figure.HATS, "hold": None, "say": None}
             if k not in known or known[k] is not None and v not in known[k] or k == "hold" and figure.sprite(v) is None:
                 raise VietdubError(f"{where}: không hiểu “{t}”.")
@@ -125,6 +134,8 @@ def _item(text: str, where: str) -> dict:
             raise VietdubError(f"{where}: không hiểu “{t}”.")
     if d.get("nums"):
         d["x"] = d["nums"][0]
+    if d["type"] == "view" and (not re.fullmatch(r"[\w-]+", d["text"]) or not (SHOTS / f"{d['text']}.webp").is_file()):
+        raise VietdubError(f"{where}: chưa có ảnh màn hình “{d['text']}”.")
     return d
 
 
@@ -246,7 +257,7 @@ class Scene:
         self.back, self.ground = scenes.paint(shot["place"], shot["mode"], number % 7 + 1)
         self.dark = shot["mode"] in ("night", "black") or shot["place"] in ("dark", "twilight", "deep", "abyss", "seabed", "space", "earth", "cave")
         self.length = max(0.1, shot["frames"] / FPS)
-        self.camera = shot["camera"] or ("still" if shot["place"] == "screen" else "") or ("in", "left", "out", "right")[number % 4]
+        self.camera = shot["camera"] or ("still" if shot["place"] == "screen" or any(i["type"] == "view" for i in shot["items"]) else "") or ("in", "left", "out", "right")[number % 4]
         self.items = [dict(i) for i in shot["items"]]
         free = [i for i in self.items if i["type"] in ("person", "emoji") and "x" not in i]
         for i, x in zip(free, _spread(len(free))):
@@ -373,14 +384,14 @@ class Scene:
         head, *rows = i["text"].split("|")
         s = i.get("s", 1.2)
         longest = max([self.fig.words(head, 64, "white", "").shape[1] + 70] + [self.fig.words(r, 56, "ink", "").shape[1] + 150 for r in rows])
-        s = min(s, 1300 / longest)
+        s = min(s, 1270 / longest)
         px, line = int(56 * s), 86 * s
         ims = [self.fig.words(r, px, "ink", "") for r in rows]
         title = self.fig.words(head, int(64 * s), "white", "")
         wide = max([title.shape[1] + 70 * s] + [m.shape[1] + 150 * s for m in ims])
         high = 112 * s + len(rows) * line + 24 * s
         x = i["x"] * 19.2 if i.get("nums") else 1180
-        x, y = max(wide / 2 + 50, min(1830 - wide / 2, x)), i.get("y", 46) * 10.8
+        x, y = max(wide / 2 + 50, min(1785 - wide / 2, x)), i.get("y", 46) * 10.8
         q, top = min(1, size), y - high / 2
         pen.shape(self._box(x, y, wide / 2 * q, high / 2 * q, 34), "white", "ink", 8)
         if size < 0.95:
@@ -415,7 +426,7 @@ class Scene:
         wides = [max(r[c].shape[1] for r in ims if c < len(r)) + 56 * s for c in range(cols)]
         wide, high = sum(wides), line * len(rows)
         x = i["x"] * 19.2 if i.get("nums") else 1180
-        left, top = max(50, min(1830 - wide, x - wide / 2)), i.get("y", 46) * 10.8 - high / 2
+        left, top = max(50, min(1785 - wide, x - wide / 2)), i.get("y", 46) * 10.8 - high / 2
         for j, r in enumerate(ims):
             if t - i["at"] < j * 0.18:
                 break
@@ -424,6 +435,45 @@ class Scene:
                 pen.shape([(at, top + j * line), (at + wides[c], top + j * line), (at + wides[c], top + (j + 1) * line), (at, top + (j + 1) * line)], i.get("c", "green") if j == 0 else "white", "ink", 5)
                 pen.paste(im, at + wides[c] / 2, top + (j + 0.5) * line, im.shape[0])
                 at += wides[c]
+
+    def _view(self, pen, i, t, size, n):
+        """A screenshot in a frame: first all of it, then closer to ``zoom``, then a ring around ``ring``."""
+        import cv2
+        import numpy as np
+
+        if "image" not in i:
+            i["image"] = cv2.imread(str(SHOTS / f"{i['text']}.webp"), cv2.IMREAD_COLOR)
+        im = i["image"]
+        h, w = im.shape[:2]
+        wide = 1500 * i.get("s", 1.0)
+        high = wide * h / w
+        x, y = (i["x"] * 19.2 if i.get("nums") else 1135), i.get("y", 47) * 10.8
+        box, k = (0.0, 0.0, float(w), float(h)), 0.0
+        if "zoom" in i:
+            a = min(1.0, max(0.0, (t - i["at"] - 0.9) / 0.8))
+            k = a * a * (3 - 2 * a)
+            zx, zy, zw, zh = (v * m / 100 for v, m in zip(i["zoom"], (w, h, w, h)))
+            zw = max(zw, zh * w / h, w * 0.28)
+            zh = zw * h / w
+            zx = min(max(0, zx + i["zoom"][2] * w / 200 - zw / 2), w - zw)
+            zy = min(max(0, zy + i["zoom"][3] * h / 200 - zh / 2), h - zh)
+            box = tuple(p + (q - p) * k for p, q in zip(box, (zx, zy, zw, zh)))
+        across, down = int(wide * max(0.05, min(1, size))), int(high * max(0.05, min(1, size)))
+        f = across / box[2]
+        part = cv2.warpAffine(im, np.array([[f, 0, -box[0] * f], [0, f, -box[1] * f]]), (across, down), flags=cv2.INTER_AREA if f < 0.8 else cv2.INTER_CUBIC)
+        pen.shape(self._box(x, y, across / 2 + 12, down / 2 + 12, 20), "white", "ink", 7)
+        pen.paste(cv2.cvtColor(part, cv2.COLOR_BGR2BGRA), x, y, down)
+        late = t - i["at"] - (1.8 if "zoom" in i else 0.9)
+        if "ring" in i and late > 0:
+            rx, ry, rw, rh = (v * m / 100 for v, m in zip(i["ring"], (w, h, w, h)))
+            grow = 1 + 0.5 * max(0.0, 1 - late / 0.3)
+            cx, cy = x - across / 2 + (rx + rw / 2 - box[0]) * f, y - down / 2 + (ry + rh / 2 - box[1]) * f
+            edges = [max(x - across / 2 + 6, cx - (rw * f / 2 + 10) * grow), max(y - down / 2 + 6, cy - (rh * f / 2 + 10) * grow),
+                     min(x + across / 2 - 6, cx + (rw * f / 2 + 10) * grow), min(y + down / 2 - 6, cy + (rh * f / 2 + 10) * grow)]
+            pts = self._box((edges[0] + edges[2]) / 2, (edges[1] + edges[3]) / 2, max(8, (edges[2] - edges[0]) / 2), max(8, (edges[3] - edges[1]) / 2), 18)
+            at = np.array([pen.at(*q) for q in pts], np.int32)
+            for color, thick in (((255, 255, 255), 15), ((60, 50, 235), 8)):
+                cv2.polylines(pen.f, [at], True, color, thick, cv2.LINE_AA)
 
     def _where(self, i, t):
         x = i["x"]

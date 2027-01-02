@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #13: Công cụ của AI: cho nó đôi tay
+about: AI không tự gửi thư được; nó viết một tờ phiếu yêu cầu và phần mềm làm giùm.
+series: Khái niệm AI trong 3 phút | 13
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, tool calling, function calling là gì
+short: 2-4 | AI mọc ra đôi tay / bằng cách nào? | Vì sao AI gửi được email, tra được lịch?
+== Bộ não trong hũ | mystery
+@ lab : bot 16 happy ; 🧠 52 y48 s1.4 float ; "Giỏi... mà không có tay" 58 y14 s0.9
+Nhớ bài một không? Bộ não này chỉ biết viết chữ. Vậy mà giờ nó gửi được email, xem được lịch, đặt được phòng họp. Tay ở đâu ra?
+== Tờ phiếu yêu cầu | happy
+@ paper : bot 13 point ; card "Phiếu yêu cầu|Việc: xem thời tiết|Ở đâu: Đà Nẵng|Ngày: mai" 63 c=blue
+Bí mật là thế này. Người ta đưa cho nó một danh sách: đây là những việc có người làm giùm. Xem thời tiết, mở lịch, gửi thư.
+Khi cần, nó không tự làm, nó viết một tờ phiếu: nhờ xem thời tiết, Đà Nẵng, ngày mai.
+@ office : bot 16 happy hold=📄 to40 ; man 66 happy c=green sit ; "Phần mềm làm giùm, rồi trả kết quả" 52 y14 s0.75
+Phần mềm bên ngoài cầm tờ phiếu, đi làm thật, rồi đưa kết quả về. Nó đọc kết quả, và viết câu trả lời cho bạn. Nó ra phiếu, người khác ra tay.
+== Vì sao nên biết? | calm
+@ paper : bot 13 think ; table "Không có công cụ,Có công cụ|Đoán thời tiết,Tra thời tiết thật|Nhẩm phép tính,Bấm máy tính|Nói cách gửi thư,Gửi thư thật" 63
+Biết chuyện này để hiểu vì sao cùng một câu hỏi, lúc nó trả lời đúng, lúc nó đoán mò. Có công cụ thì nó đi tra. Không có thì nó đành đoán.
+@ screen : bot 13 happy point ; ask "Hãy dùng công cụ tính toán, đừng nhẩm: 17% của 4.385.000" ; reply "Mình dùng máy tính: 745.450"
+Nên khi cần chính xác, cứ nói thẳng: dùng công cụ tính toán, đừng nhẩm.
+== Đôi tay thì cũng làm vỡ đồ được | tense
+@ kitchen : bot 20 shock ; 🏺 56 y60 s1.0 shake ; "Ối!" 60 y16 s1.3
+Có tay thì làm được việc, mà cũng làm vỡ đồ được. Bộ não nói sai thì bạn đọc lại. Đôi tay xóa nhầm thì mất thật.
+@ paper : bot 14 pointup ; card "Cho tay, nhưng cho vừa|Chỉ xem: cứ cho|Sửa, gửi: hỏi trước|Xóa, trả tiền: người tự làm" 63 c=red
+Nên cho quyền vừa đủ. Việc chỉ xem thì cứ cho. Việc sửa và gửi thì bắt nó hỏi trước. Việc xóa và trả tiền thì mình tự làm.
+@ yellow : bot 24 up happy ; "Não ra phiếu, phần mềm ra tay" 62 y20 s0.72
+Nhớ một câu: bộ não ra phiếu, phần mềm ra tay.
+Bài sau: làm sao để một bộ não cắm được vào hàng trăm phần mềm. Theo dõi Miu nhé.

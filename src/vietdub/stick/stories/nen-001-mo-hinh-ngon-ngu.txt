@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #01: Mô hình ngôn ngữ là gì? Trò đoán chữ tiếp theo
+about: Vì sao AI viết được cả bài văn chỉ bằng việc đoán chữ tiếp theo.
+series: Khái niệm AI trong 3 phút | 1
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, mô hình ngôn ngữ là gì, LLM là gì
+short: 3-5 | AI chỉ làm 1 việc: / đoán chữ tiếp theo | AI viết văn bằng cách... đoán chữ?
+== Chơi đoán chữ | happy
+@ room clear : granny 16 happy say="Gần mực thì..." ; kid 44 happy up say="Đen!" +1 ; 📖 72 y58 s0.9
+Bà nói: gần mực thì...
+Bạn đoán ngay được chữ tiếp theo, đúng không? Bạn vừa làm đúng cái việc mà AI làm cả ngày.
+== Đoán, rồi lại đoán | happy
+@ paper : bot 13 point ; table "Trời hôm nay...,Khả năng|đẹp,Cao|mưa,Cao|nóng,Vừa|bánh mì,Gần như không" 63
+Mô hình ngôn ngữ là một cỗ máy đã đọc rất, rất nhiều chữ. Cho nó một câu dở dang, nó chấm điểm xem chữ nào dễ đi tiếp nhất.
+@ screen : bot 13 happy point ; ask "Viết lời chúc sinh nhật mẹ" ; reply "Chúc mẹ luôn khỏe mạnh, vui vẻ, và..." +1
+Nó chọn một chữ, viết vào. Rồi nhìn lại cả câu, chọn chữ nữa. Cứ thế, từng chút một, tới khi thành cả bài.
+Cho nên bạn thấy chữ hiện ra từ từ. Không phải nó làm màu đâu, nó đang viết thật.
+== Vậy nó có hiểu không? | mystery
+@ paper : bot 13 think ; card "Muốn đoán giỏi phải biết nhiều|Biết ngữ pháp|Biết chuyện đời|Biết cả cách lập luận" 63 c=blue
+Nghe thì đơn giản, nhưng thử nghĩ: muốn đoán đúng chữ cuối của một truyện trinh thám, bạn phải biết ai là hung thủ. Đoán giỏi đòi hỏi biết rất nhiều.
+Còn nó có thật sự hiểu như người không, thì các nhà khoa học vẫn đang cãi nhau. Miu không dám nói chắc.
+== Biết để làm gì? | calm
+@ paper : bot 14 pointup ; card "Nhớ 2 điều|Câu nghe xuôi chưa chắc là đúng|Cho đề bài rõ, nó đoán trúng ý hơn" 63 c=red
+Biết chuyện này có lợi gì? Một: nó chọn câu nghe xuôi, mà câu xuôi chưa chắc là câu đúng. Nên việc quan trọng phải dò lại.
+Hai: bạn nói càng rõ, nó đoán càng trúng ý bạn. Câu hỏi cụt thì câu trả lời cũng chung chung.
+@ yellow : bot 24 up happy ; "Thử: viết nửa câu, để AI viết tiếp" 62 y20 s0.62
+Tối nay thử gõ nửa câu rồi để AI viết tiếp. Đoán trước xem nó viết gì nhé.
+Bài sau: vì sao AI không đếm chữ giống mình. Theo dõi Miu để nghe tiếp.

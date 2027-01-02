@@ -1,0 +1,82 @@
+{
+  "name": "Bài 7: Lời nhắn có tên khách",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"mon\": \"Bánh kem\", \"so_luong\": 1, \"tong\": 350000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hùng\", \"mon\": \"Bánh mì\", \"so_luong\": 20, \"tong\": 300000, \"khu_vuc\": \"Bắc\", \"da_giao\": true} },\n  { json: {\"ten\": \"Cô Tư\", \"mon\": \"Bánh bông lan\", \"so_luong\": 4, \"tong\": 240000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Minh\", \"mon\": \"Bánh kem\", \"so_luong\": 2, \"tong\": 700000, \"khu_vuc\": \"Trung\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hạnh\", \"mon\": \"Bánh su\", \"so_luong\": 30, \"tong\": 240000, \"khu_vuc\": \"Bắc\", \"da_giao\": false} },\n  { json: {\"ten\": \"Chú Ba\", \"mon\": \"Bánh mì\", \"so_luong\": 5, \"tong\": 75000, \"khu_vuc\": \"Nam\", \"da_giao\": true} }\n];"
+      },
+      "id": "5db1f221-7326-5752-bd20-d4f29d52e967",
+      "name": "Đơn hàng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "loi_nhan",
+              "value": "=Chào {{ $json.ten }}, tiệm đã nhận {{ $json.so_luong }} {{ $json.mon }} của mình rồi nhé!",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "f8839578-75f9-5679-be16-7431c8a3192c",
+      "name": "Viết lời nhắn",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        440,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn hàng mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn hàng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Viết lời nhắn",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

@@ -1,0 +1,29 @@
+title: n8n từ số 0 #15: Nhận phiếu xong thì làm gì? Nối Form với bảng dữ liệu
+about: Mỗi phiếu khách gửi tự thành một dòng trong sổ.
+series: n8n từ số 0 | 15
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, n8n Data Table, lưu dữ liệu form
+short: 2-4 | Khách bấm gửi / sổ tự ghi | Khách điền phiếu, sổ tự ghi: dựng bằng 2 nút
+== Cuốn sổ tự viết | happy
+@ paper : bot 9 up happy s0.85 ; view "n15c" ring="4.5,16,76,15.6" zoom="3.5,3,77,77"
+Ba khách gửi phiếu, sổ tự có ba dòng. Lan, Hạnh, Minh, đủ số điện thoại, đủ ngày lấy. Không ai chép tay một chữ nào.
+== Hai nút thôi | happy
+@ paper : bot 9 point happy s0.85 ; view "n15a" ring="58.3,44.7,8.6,15" zoom="37.6,27.2,50,50"
+Quy trình chỉ có hai nút. Nút trước là cái phiếu bài hôm qua. Nút sau là cuốn sổ, tên là Data table, có sẵn trong n8n.
+@ paper : bot 9 point happy s0.85 ; view "n15b" ring="32,20,36,30" zoom="28,10,46,46"
+Mở nút sổ ra. Việc cần làm: Insert, nghĩa là thêm dòng mới. Tên sổ: khách đặt bánh.
+@ paper : bot 9 point happy s0.85 ; view "n15b" ring="34,66,34,30" zoom="28,50,48,48"
+Rồi chỉ cho nó ô nào vào cột nào. Câu hỏi: tên của bạn, thì vào cột tên. Số điện thoại thì vào cột điện thoại. Cứ kéo từ bên trái thả qua.
+== Vì sao tên cột phải gọn? | calm
+@ paper : bot 13 think ; table "Câu hỏi cho khách,Tên cột trong sổ|Tên của bạn,ten|Số điện thoại,dien_thoai|Bạn muốn đặt bánh gì?,mon" 63
+Sao không để tên cột y như câu hỏi cho tiện? Vì câu hỏi viết cho khách đọc, mai mốt bạn sẽ muốn sửa cho dễ thương hơn. Còn tên cột mà đổi, là mọi thứ phía sau đứt hết.
+Tách hai thứ ra, sửa câu hỏi thoải mái mà sổ vẫn chạy.
+== Lỗi hay gặp | tense
+@ paper : bot 14 pointup sad ; card "Dòng trống trong sổ?|Đổi câu hỏi mà quên nối lại|Sổ chưa có cột đó|Gửi phiếu trước khi bấm Execute" 63 c=red
+Nếu sổ hiện dòng trống, thường là vì bạn đổi câu hỏi trong phiếu mà quên nối lại. Nếu báo không tìm thấy cột, thì vào sổ thêm cột đó.
+@ room clear : woman 20 happy c=pink ; granny 40 happy phone ; "Bà điền thử giùm con!" 58 y14 s0.9
+Cách thử hay nhất: đưa điện thoại hay máy tính cho một người chưa biết gì, và im lặng nhìn. Chỗ nào họ dừng lại là chỗ cần sửa.
+@ yellow : bot 24 up happy ; "Bài tập: gửi 3 phiếu" 62 y20 s0.8
+Bài tập: nối phiếu của bạn với một cuốn sổ, và gửi ba phiếu thử.
+Bài sau: tạo sổ, thêm cột, và mở sổ ra đọc. Theo dõi n8n từ số không nhé.

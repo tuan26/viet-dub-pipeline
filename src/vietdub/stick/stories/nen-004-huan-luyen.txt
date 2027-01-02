@@ -1,0 +1,29 @@
+title: Khái niệm AI trong 3 phút #04: AI được huấn luyện như thế nào?
+about: Ba chặng học của AI: đọc thật nhiều, học trả lời, được người chấm điểm.
+series: Khái niệm AI trong 3 phút | 4
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+source: OpenAI: Help Center | https://help.openai.com/
+tags: khái niệm AI, học AI, AI là gì, huấn luyện AI, AI học như thế nào
+short: 2-5 | AI đi học ở đâu? / 3 chặng | AI đi học như thế nào trước khi trả lời bạn
+== Một học trò kỳ lạ | happy
+@ room clear : kid 16 shock ; 📚 46 y54 s1.5 ; 📚 68 y54 s1.5 ; "Đọc hết chỗ này?!" 54 y12 s0.95
+Có một học trò đọc nhiều hơn mọi con người cộng lại, mà chưa từng được nếm một miếng phở. Hôm nay xem nó đi học thế nào.
+== Chặng 1: đọc | happy
+@ paper : bot 13 point ; card "Chặng 1: đọc thật nhiều|Che một chữ, bắt đoán|Sai thì chỉnh một chút|Lặp lại hàng tỉ lần" 63
+Chặng đầu: cho đọc sách, báo, trang mạng. Cứ che chữ tiếp theo đi, bắt đoán. Đoán sai thì vặn lại một chút ở bên trong.
+Lặp lại hàng tỉ lần. Xong chặng này nó biết viết, nhưng chưa biết cư xử. Hỏi một câu, có khi nó viết tiếp thành mười câu hỏi khác.
+@ paper : bot 13 point ; card "Chặng 2: học trả lời|Người viết câu hỏi mẫu|Người viết câu trả lời mẫu|Nó bắt chước cách đó" 63 c=blue
+Chặng hai: người ta viết sẵn nhiều câu hỏi kèm câu trả lời tử tế, cho nó học theo.
+@ paper : bot 13 happy ; card "Chặng 3: chấm điểm|Hai câu trả lời, câu nào tốt hơn?|Câu tốt được thưởng|Câu hại, câu bịa bị trừ" 63 c=orange
+Chặng ba: nó viết ra nhiều câu, người ta chấm câu nào hữu ích hơn, an toàn hơn. Dần dần nó biết lịch sự, biết từ chối.
+== Nó cất kiến thức ở đâu? | mystery
+@ paper : bot 13 think ; table "Nhiều người nghĩ,Thật ra|Nó lưu cả thư viện,Nó chỉ giữ các con số|Nó tra lại khi trả lời,Nó đoán từ cái đã học|Nó học liền khi bạn nói,Thường là không" 63
+Bên trong không có thư viện nào cả. Chỉ có hàng tỉ con số đã được vặn qua vặn lại. Giống như bạn đi xe đạp, chân tự nhớ, chứ không lật sách ra xem.
+Vì vậy nó nhớ rất rõ chuyện ai cũng nói, và nhớ lơ mơ chuyện ít người viết, ví dụ món ăn của một làng nhỏ.
+== Biết để dùng cho đúng | calm
+@ paper : bot 14 pointup ; card "Rút ra được gì?|Chuyện phổ biến: khá tin được|Chuyện địa phương: phải dò|Sách báo lệch thì nó cũng lệch" 63 c=red
+Chuyện phổ biến thì khá tin được. Chuyện địa phương, chuyện hẹp, phải dò lại. Và nếu sách báo có định kiến, nó cũng học luôn định kiến đó.
+@ yellow : bot 24 up happy ; "Hỏi nó về quê bạn" 62 y20 s0.9
+Thử hỏi nó về chính ngôi làng hay con phố của bạn. Bạn sẽ thấy ngay chỗ nó biết và chỗ nó đoán mò.
+Bài sau: vì sao nó bịa mà mặt tỉnh bơ. Theo dõi Miu nhé.

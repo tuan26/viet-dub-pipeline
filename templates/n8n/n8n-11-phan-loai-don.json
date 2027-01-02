@@ -1,0 +1,247 @@
+{
+  "name": "Bài 11: Máy phân loại đơn hàng",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "40742d6b-4dc5-5dfe-b380-e6d43e078e17",
+      "name": "Bấm để chạy",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Dữ liệu mẫu: sau này thay bằng bảng thật của bạn\nreturn [\n  { json: {\"ten\": \"Lan\", \"mon\": \"Bánh kem\", \"so_luong\": 1, \"tong\": 350000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hùng\", \"mon\": \"Bánh mì\", \"so_luong\": 20, \"tong\": 300000, \"khu_vuc\": \"Bắc\", \"da_giao\": true} },\n  { json: {\"ten\": \"Cô Tư\", \"mon\": \"Bánh bông lan\", \"so_luong\": 4, \"tong\": 240000, \"khu_vuc\": \"Nam\", \"da_giao\": false} },\n  { json: {\"ten\": \"Minh\", \"mon\": \"Bánh kem\", \"so_luong\": 2, \"tong\": 700000, \"khu_vuc\": \"Trung\", \"da_giao\": false} },\n  { json: {\"ten\": \"Hạnh\", \"mon\": \"Bánh su\", \"so_luong\": 30, \"tong\": 240000, \"khu_vuc\": \"Bắc\", \"da_giao\": false} },\n  { json: {\"ten\": \"Chú Ba\", \"mon\": \"Bánh mì\", \"so_luong\": 5, \"tong\": 75000, \"khu_vuc\": \"Nam\", \"da_giao\": true} }\n];"
+      },
+      "id": "5db1f221-7326-5752-bd20-d4f29d52e967",
+      "name": "Đơn hàng mẫu",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        220,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.da_giao }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "false",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "0fcabccd-8aad-5405-9a24-2c13680a4c60",
+      "name": "Chỉ giữ đơn chưa giao",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2.2,
+      "position": [
+        440,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "c1",
+              "leftValue": "={{ $json.tong }}",
+              "rightValue": 300000,
+              "operator": {
+                "type": "number",
+                "operation": "gte"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "id": "bdac87e4-320f-5f9e-af98-d84b470f4670",
+      "name": "Đơn từ 300 nghìn?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        660,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=Gọi {{ $json.ten }} xác nhận {{ $json.mon }}, {{ $json.tong }} đồng",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "ai_lam",
+              "value": "Chủ tiệm",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "a42d66a6-d060-510d-b5ed-168e17a3e785",
+      "name": "Việc cho chủ tiệm",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        900,
+        -110
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a0",
+              "name": "viec",
+              "value": "=Gói {{ $json.so_luong }} {{ $json.mon }} cho {{ $json.ten }}",
+              "type": "string"
+            },
+            {
+              "id": "a1",
+              "name": "ai_lam",
+              "value": "Nhân viên",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": false,
+        "options": {}
+      },
+      "id": "ebcfaf35-a54a-5ac8-acee-f94d1e21066d",
+      "name": "Việc cho nhân viên",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        900,
+        110
+      ]
+    },
+    {
+      "parameters": {},
+      "id": "7a9861a7-6bcd-5d67-989b-9fe0977cb543",
+      "name": "Danh sách việc hôm nay",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        1140,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Bấm để chạy": {
+      "main": [
+        [
+          {
+            "node": "Đơn hàng mẫu",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn hàng mẫu": {
+      "main": [
+        [
+          {
+            "node": "Chỉ giữ đơn chưa giao",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Chỉ giữ đơn chưa giao": {
+      "main": [
+        [
+          {
+            "node": "Đơn từ 300 nghìn?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Đơn từ 300 nghìn?": {
+      "main": [
+        [
+          {
+            "node": "Việc cho chủ tiệm",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Việc cho nhân viên",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Việc cho chủ tiệm": {
+      "main": [
+        [
+          {
+            "node": "Danh sách việc hôm nay",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Việc cho nhân viên": {
+      "main": [
+        [
+          {
+            "node": "Danh sách việc hôm nay",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "timezone": "Asia/Ho_Chi_Minh"
+  },
+  "pinData": {}
+}

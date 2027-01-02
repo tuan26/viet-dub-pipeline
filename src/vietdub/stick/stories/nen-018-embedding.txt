@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #18: Embedding: xếp sách theo nghĩa
+about: Embedding đổi câu chữ thành tọa độ, nhờ vậy máy tìm theo ý chứ không theo mặt chữ.
+series: Khái niệm AI trong 3 phút | 18
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, embedding là gì, tìm kiếm ngữ nghĩa
+short: 2-4 | Gõ sai chữ / máy vẫn hiểu ý | Embedding là gì? Xếp đồ trong bếp là hiểu
+== Tìm chữ xe máy, ra chữ Honda | mystery
+@ screen : bot 13 think ; ask "xe máy bị chết máy giữa đường" ; reply "Bài tìm được: Cách xử lý khi Honda không đề được"
+Bạn gõ: xe máy bị chết máy. Máy đưa ra bài: cách xử lý khi Honda không đề được. Hai câu gần như không có chữ nào giống nhau. Sao nó biết là cùng một chuyện?
+== Xếp đồ trong bếp | happy
+@ kitchen : woman 12 happy c=pink ; 🧂 32 y56 s0.7 ; 🌶️ 40 y56 s0.7 ; 🍚 58 y56 s0.7 ; 🍞 66 y56 s0.7 ; 🧽 88 y56 s0.7 ; "Cái gì giống nhau thì để gần nhau" 54 y12 s0.75
+Trong bếp, bạn để muối gần ớt, gạo gần bánh mì, miếng rửa chén thì tận góc kia. Không ai xếp theo vần a, b, c. Mình xếp theo ý nghĩa.
+@ paper : bot 13 point ; table "Câu,Vị trí trên bản đồ|xe máy chết máy,(8 / 2)|Honda không đề được,(8 / 3)|cách nấu phở,(1 / 9)" 63
+Embedding làm đúng việc đó. Nó đổi mỗi câu thành một vị trí trên bản đồ. Câu nào gần nghĩa thì nằm gần nhau. Ở đây Miu vẽ hai con số cho dễ hiểu, chứ thật ra mỗi câu có hàng trăm, hàng nghìn con số.
+Muốn tìm, máy chỉ cần xem: câu hỏi của bạn đứng ở đâu, và ai đứng gần đó nhất.
+== Dùng vào việc gì? | calm
+@ paper : bot 13 happy ; card "Đang chạy quanh bạn|Gợi ý phim, nhạc giống gu|Tìm ảnh bằng chữ: con mèo|Gom những góp ý giống nhau|Tìm trang cho RAG" 63 c=blue
+Nó chạy quanh bạn mỗi ngày. Gợi ý bài nhạc giống gu. Gõ chữ con mèo ra đúng hình con mèo trong điện thoại. Gom những góp ý giống nhau của khách.
+Và nó chính là người đi lật sách cho R A G trong bài trước.
+== Gần nghĩa chưa chắc đúng | mystery
+@ paper : bot 14 pointup ; table "Hai câu này,Rất gần nhau|Tôi thích món này,Tôi không thích món này|Hợp đồng năm 2024,Hợp đồng năm 2025" 63
+Nhưng gần không có nghĩa là đúng. Tôi thích món này, và tôi không thích món này, nằm sát nhau trên bản đồ, vì cùng nói một chuyện.
+Mã số, ngày tháng, tên riêng, nó cũng hay lẫn. Nên hệ thống tốt thường dùng cả hai cách: tìm theo ý và tìm đúng từng chữ.
+@ yellow : bot 24 up happy ; "Giống ý thì đứng gần" 62 y20 s0.9
+Nhớ một câu: giống ý thì đứng gần.
+Bài sau: cái kho chứa hàng triệu vị trí như vậy. Theo dõi Miu nhé.

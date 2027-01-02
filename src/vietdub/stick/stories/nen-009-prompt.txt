@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #09: Prompt là gì? Lời dặn cho người giúp việc mới
+about: Prompt là lời dặn: bốn thứ cần có để không phải sửa đi sửa lại.
+series: Khái niệm AI trong 3 phút | 9
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, prompt là gì, cách viết prompt
+short: 3-5 | AI trả lời chung chung? / Thiếu 4 thứ này | Prompt là gì? Dặn AI như dặn người mới
+== Nấu cho cô món gì đi | happy
+@ kitchen : woman 14 happy c=pink say="Nấu gì đó ngon ngon nhé!" ; girl 44 shock ; 🍲 74 y56 s0.9
+Bạn có một người giúp việc mới, rất giỏi, nhưng ngày đầu tới nhà. Bạn dặn: nấu gì đó ngon ngon nhé. Rồi bạn ngạc nhiên vì món đó cay quá.
+Lỗi không phải ở người ta. Lời dặn thiếu.
+== Bốn thứ trong một lời dặn | happy
+@ paper : bot 13 point ; card "Lời dặn có 4 phần|Việc gì?|Cho ai, trong hoàn cảnh nào?|Ra sao: dài ngắn, giọng nào?|Tránh điều gì?" 63
+Prompt chỉ là một chữ tiếng Anh, nghĩa là lời dặn. Lời dặn tốt có bốn phần: làm việc gì, cho ai, muốn nó ra sao, và tránh điều gì.
+@ screen : bot 13 sad ; ask "Viết bài giới thiệu quán" ; reply "Chào mừng quý khách đến với quán của chúng tôi, nơi hội tụ tinh hoa ẩm thực..."
+Dặn cụt ngủn: viết bài giới thiệu quán. Nó cho bạn một bài mà quán nào dán vào cũng được.
+@ screen : bot 13 happy up ; ask "Viết 80 chữ giới thiệu quán bún riêu của mẹ tôi ở hẻm nhỏ, khách quen là công nhân. Giọng mộc mạc. Đừng dùng chữ: tinh hoa, đẳng cấp." ; reply "Năm giờ sáng, nồi riêu của mẹ đã sôi..."
+Dặn đủ bốn phần: tám mươi chữ, quán bún riêu của mẹ, khách là công nhân, giọng mộc mạc, đừng dùng chữ tinh hoa. Khác liền.
+== Mẹo mạnh nhất: cho xem mẫu | calm
+@ paper : bot 13 think ; card "Một ví dụ bằng mười lời tả|Đây là bài tôi từng viết: ...|Viết bài mới theo đúng giọng này" 63 c=blue
+Mạnh hơn mọi công thức là cho nó xem mẫu. Dán một bài bạn từng viết và ưng ý, rồi bảo: viết theo giọng này.
+@ paper : bot 14 pointup ; card "Khỏi cần thần chú|Không cần 'bạn là chuyên gia số 1'|Không cần dọa, không cần hứa thưởng|Cần rõ, cần đủ" 63 c=red
+Còn mấy câu thần chú dài cả trang bán trên mạng? Phần lớn không cần. Nói rõ như nói với một người mới vào làm là đủ.
+Viết xong, tự hỏi: đưa tờ giấy này cho một người lạ, họ làm được không? Được thì AI cũng làm được.
+@ yellow : bot 24 up happy ; "Việc - Cho ai - Ra sao - Tránh gì" 62 y20 s0.65
+Nhớ bốn chữ: việc, cho ai, ra sao, tránh gì.
+Bài sau: lời dặn bí mật nằm trước cả lời dặn của bạn. Theo dõi Miu nhé.

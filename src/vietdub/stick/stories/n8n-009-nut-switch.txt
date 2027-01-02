@@ -1,0 +1,29 @@
+title: n8n từ số 0 #09: Nút Switch: khi có nhiều hơn hai ngả
+about: Chia đơn về ba kho theo khu vực bằng một nút Switch, không xếp chồng nhiều nút If.
+series: n8n từ số 0 | 9
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Switch n8n, chia đơn theo khu vực
+short: 3-5 | 3 miền, 3 kho / chỉ 1 nút | Chia đơn theo khu vực: If hay Switch?
+== Xếp chồng mười cái ngã ba | calm
+@ paper : bot 13 think ; card "Nếu chỉ biết nút If|Có phải miền Bắc không?|Không. Vậy miền Trung không?|Không. Vậy miền Nam không?|Rối như mì gói!" 63 c=orange
+Khách ở ba miền, tiệm có ba kho. Nếu chỉ biết nút If, bạn phải hỏi: có phải miền Bắc không? Không à, vậy miền Trung? Cứ thế xếp chồng lên nhau.
+Ba miền thì còn được. Mười quận thì rối như mì gói.
+== Bùng binh | happy
+@ paper : bot 9 point happy s0.85 ; view "n09a" ring="55.4,42.2,8.6,20" zoom="42,14,56,72"
+Nút Switch giống như cái bùng binh. Hỏi một lần, rồi mỗi người rẽ một ngả.
+@ paper : bot 9 point happy s0.85 ; view "n09b" ring="33,31,40,30" zoom="28,14,52,58"
+Mỗi ngả là một luật. Luật thứ nhất: khu vực bằng chữ Bắc. Bật công tắc Rename Output, đặt tên ngả là Miền Bắc, nhìn vào là hiểu ngay.
+@ paper : bot 9 happy s0.85 ; view "n09a" ring="63,22,34,62" zoom="50,10,50,80"
+Chạy thử. Miền Bắc hai đơn, miền Trung một, miền Nam ba. Cộng lại đủ sáu, không mất đơn nào.
+== Đơn rơi vào hư không | tense
+@ room night : woman 20 scared c=red phone ; "Sao đơn của tôi chưa ai giao?" 60 y14 s0.8
+Giờ có một khách ghi khu vực là: Tây Nguyên. Không ngả nào khớp. Đơn đó đi đâu?
+Nó biến mất, trong im lặng. Không báo lỗi. Đây là kiểu lỗi đáng sợ nhất.
+@ paper : bot 14 point ; steps "Luôn có ngả cuối cùng|Mở Options của nút Switch|Chọn Fallback Output|Nối vào: việc cần người xem" 63
+Nên luôn mở phần tùy chọn, bật ngả dự phòng, tên là Fallback Output. Cái gì không khớp thì rơi vào đó, và có người xem lại.
+@ paper : bot 13 happy ; table "Khi nào dùng,Nút|Câu hỏi có hoặc không,If|Ba ngả trở lên,Switch|Bỏ luôn cái không cần,Filter" 63
+Ghi nhớ nhanh: câu hỏi có hay không thì dùng If. Ba ngả trở lên thì dùng Switch. Còn muốn bỏ hẳn thứ không cần, thì bài sau mình dùng Filter.
+@ yellow : bot 24 up happy ; "Bài tập: thêm 1 khách lạ" 62 y20 s0.8
+Bài tập: thêm một đơn có khu vực thật lạ vào dữ liệu mẫu, chạy thử, rồi tự cứu đơn đó bằng ngả dự phòng.
+Bài sau: cái rây lọc đơn hàng. Theo dõi n8n từ số không nhé.

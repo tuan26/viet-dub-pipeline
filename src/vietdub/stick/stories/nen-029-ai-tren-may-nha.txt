@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #29: AI chạy trên máy nhà: có thật là riêng tư?
+about: Chạy AI trên máy mình: cái gì thật sự riêng tư, máy cần gì, được mất ra sao.
+series: Khái niệm AI trong 3 phút | 29
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: IBM: What is AI? | https://www.ibm.com/think/topics/artificial-intelligence
+tags: khái niệm AI, học AI, AI là gì, AI chạy trên máy, AI offline
+short: 2-3 | AI không cần mạng / chạy ở nhà | AI chạy trên máy nhà: được gì, mất gì?
+== Rút dây mạng ra | mystery
+@ room : man 18 smug c=blue ; 💻 46 y56 s1.2 ; 🔌 66 y62 s0.9 ; "Rút mạng rồi... nó vẫn trả lời!" 56 y12 s0.75
+Rút dây mạng ra. Máy bay, trong rừng, hay hôm nào đứt cáp. Hỏi, nó vẫn trả lời. Vì bộ não nằm ngay trong máy bạn.
+== Nấu ở nhà hay gọi quán | happy
+@ paper : bot 13 point ; table "Nấu ở nhà,Gọi quán|AI nằm trong máy bạn,AI ở trung tâm của hãng|Câu hỏi không ra khỏi nhà,Câu hỏi đi qua mạng|Không tốn tiền mỗi câu,Trả tháng hoặc theo lượng|Món vừa vừa,Món ngon hơn" 62
+Chạy AI ở nhà giống như tự nấu cơm. Chuyện trong nhà không ai biết, không tốn tiền từng món. Nhưng bếp nhà thì sao bằng bếp nhà hàng: thường trả lời kém hơn và chậm hơn các bản lớn trên mạng.
+@ paper : bot 13 think ; table "Máy của bạn,Chạy được|8 GB bộ nhớ,Bản rất nhỏ|16 GB,Bản nhỏ / dùng tạm ổn|Có card đồ họa mạnh,Bản vừa" 63
+Máy tám ghi ga chỉ chạy được bản rất nhỏ. Mười sáu ghi ga thì tạm ổn cho tóm tắt, sửa câu. Có card đồ họa mạnh thì chạy được bản khá hơn.
+== Có thật là riêng tư? | mystery
+@ paper : bot 14 pointup ; card "Riêng tư, nếu|Phần mềm tải từ trang chính chủ|Tắt mục gửi dữ liệu sử dụng|Không bật nút tìm trên mạng|Máy có mật khẩu, không dính virus" 63 c=red
+Câu hỏi không ra khỏi máy, đúng. Nhưng riêng tư thật hay không còn tùy: phần mềm có đàng hoàng không, có lén gửi dữ liệu không, và máy bạn có mật khẩu không.
+Cách thử đơn giản: rút mạng ra rồi hỏi. Vẫn chạy thì đúng là nó đang làm việc trong máy.
+== Ai nên thử? | calm
+@ paper : bot 13 happy ; table "Nên thử,Chưa cần|Giữ giấy tờ mật của khách,Hỏi chuyện thường ngày|Xử lý hàng nghìn tệp,Cần câu trả lời giỏi nhất|Nơi mạng yếu,Máy đã cũ" 63
+Ai nên thử? Người giữ giấy tờ mật của khách. Người phải xử lý hàng nghìn tệp. Người ở nơi mạng yếu. Còn chỉ hỏi chuyện thường ngày thì dùng bản trên mạng cho khỏe.
+@ paper : bot 13 point ; steps "Muốn thử cuối tuần này|Tải Ollama hoặc LM Studio|Chọn một bản nhỏ|Thử tóm tắt 1 tệp không mật" 63
+Muốn thử, tìm hai cái tên: Ollama, hoặc LM Studio. Chọn một bản nhỏ, cho tóm tắt một tệp không quan trọng. So với bản trên mạng, rồi tự quyết.
+@ yellow : bot 24 up happy ; "Kín hơn, nhưng yếu hơn" 62 y20 s0.85
+Nhớ một câu: ở nhà thì kín hơn, nhưng yếu hơn.
+Bài sau: còn nếu không ở nhà bạn, thì AI sống ở đâu? Theo dõi Miu nhé.

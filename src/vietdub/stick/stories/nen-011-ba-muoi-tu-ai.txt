@@ -1,0 +1,53 @@
+title: Khái niệm AI trong 3 phút #11: Toàn bộ từ AI hay gặp, giải thích cho người bình thường
+about: Bảng tra 30 từ về AI, mỗi từ một câu, chia thành sáu nhóm.
+series: Khái niệm AI trong 3 phút | 11
+source: OpenAI: Help Center | https://help.openai.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+source: Model Context Protocol | https://modelcontextprotocol.io/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, từ điển AI, thuật ngữ AI
+short: 3-4 | 30 từ về AI / mỗi từ 1 câu | 5 từ về AI phải biết trước tiên
+== Nghe mà như nghe tiếng sao Hỏa | happy
+@ room clear : granny 16 shock ; student 46 happy say="Con fine-tune LLM qua API bà ơi!" ; 👽 76 y54 s0.8
+Cháu về khoe với bà: con fine tune L L M qua A P I. Bà gật đầu, và nghĩ cháu mình bị bệnh.
+Hôm nay, ba mươi từ về AI, mỗi từ một câu. Nghe xong, bà cũng nói chuyện được với cháu. Cứ lưu lại để tra dần.
+== Nhóm 1: cái máy | happy
+@ paper : bot 13 point ; table "Từ,Nghĩa là|AI,Máy làm việc cần suy nghĩ|Mô hình,Bộ não đã học xong|LLM,Bộ não chuyên về chữ|Tham số,Con số bên trong bộ não|Huấn luyện,Lúc cho nó đi học" 63
+AI là máy làm được những việc trước giờ cần người suy nghĩ. Mô hình là bộ não đã học xong. L L M là bộ não chuyên về chữ.
+Tham số là hàng tỉ con số bên trong bộ não đó. Còn huấn luyện là lúc cho nó đi học, vặn từng con số cho đúng.
+== Nhóm 2: lúc nói chuyện | happy
+@ paper : bot 13 point ; table "Từ,Nghĩa là|Prompt,Lời dặn của bạn|System prompt,Nội quy đặt sẵn|Token,Mẩu chữ nó đọc|Ngữ cảnh,Mọi thứ đang trên bàn|Ảo giác,Bịa mà tưởng thật" 63
+Prompt là lời dặn. System prompt là nội quy đặt sẵn. Token là mẩu chữ. Ngữ cảnh là mọi thứ đang nằm trên bàn của nó.
+Ảo giác là khi nó bịa mà tưởng thật. Năm từ này bạn gặp mỗi ngày.
+== Nhóm 3: cách nó làm việc | calm
+@ paper : bot 13 think ; table "Từ,Nghĩa là|Suy luận,Nháp trước khi trả lời|Nhiệt độ,Mức bay bổng|Đa phương thức,Biết nhìn / nghe / nói|Ngày chốt,Ngày nó ngừng đọc|Tìm kiếm web,Mở mạng ra tra" 63
+Suy luận là nháp trước khi trả lời. Nhiệt độ là mức bay bổng, thấp thì nghiêm túc, cao thì sáng tạo. Đa phương thức là ngoài chữ, nó còn nhìn, nghe, nói được.
+Ngày chốt là ngày nó ngừng đọc sách. Chuyện sau ngày đó, phải cho nó tìm kiếm.
+@ room : man 20 happy c=blue ; 💡 52 y44 s1.1 float ; "Nghỉ một chút, được nửa đường rồi" 58 y14 s0.75
+Được nửa đường rồi. Hít một hơi. Từ đây là những từ hay gặp trong tin công nghệ.
+== Nhóm 4: nối với thế giới | happy
+@ paper : bot 13 point ; table "Từ,Nghĩa là|API,Người bồi bàn giữa 2 phần mềm|Khóa API,Chìa khóa / không cho ai xem|Công cụ,Đôi tay của AI|MCP,Ổ cắm chung để nối AI|Webhook,Tiếng chuông báo có việc" 63
+A P I là người bồi bàn, chạy qua chạy lại giữa hai phần mềm. Khóa A P I là chìa khóa, không cho ai xem. Công cụ là đôi tay, để AI làm được chứ không chỉ nói.
+M C P là một kiểu ổ cắm chung, để nối AI với nhiều phần mềm. Webhook là tiếng chuông: có việc mới thì nó reo.
+== Nhóm 5: cho nó học chuyện riêng | calm
+@ paper : bot 13 think ; table "Từ,Nghĩa là|RAG,Cho mở sách khi đi thi|Embedding,Đổi ý nghĩa thành con số|Kho vector,Thư viện xếp theo ý|Fine-tuning,Cho đi học thêm một khóa|Bộ nhớ,Sổ tay ghi về bạn" 63
+R A G là cho nó mở sách khi đi thi, nghĩa là tra tài liệu của bạn rồi mới trả lời. Embedding là đổi ý nghĩa thành con số. Kho vector là thư viện xếp theo ý, chứ không theo vần.
+Fine tuning là cho nó đi học thêm một khóa. Bộ nhớ là cuốn sổ tay nó ghi về bạn. Cuốn sổ này bạn xem được, và xóa được.
+== Nhóm 6: làm thay bạn | happy
+@ paper : bot 13 point ; table "Từ,Nghĩa là|Chatbot,Chỉ nói chuyện|Agent,Tự làm nhiều bước|Quy trình,Dây chuyền định sẵn|Vibe coding,Nói bằng lời / máy viết mã|Mô hình mở,Tải về máy mình chạy được" 63
+Chatbot thì nói chuyện. Agent thì tự làm nhiều bước để xong một việc. Quy trình là dây chuyền định sẵn từng bước.
+Vibe coding là bạn nói bằng lời, máy viết phần mềm. Mô hình mở là loại tải về, chạy trên máy của mình được.
+== Kiểm tra bà một chút | happy
+@ room clear : granny 16 smug say="Con cho nó mở sách đi thi hả?" ; student 48 shock up ; "RAG!" 76 y30 s1.3 +1
+Giờ cháu lại khoe: con đang làm R A G cho công ty. Bà cười: à, con cho nó mở sách khi đi thi chứ gì.
+Cháu há hốc miệng.
+== Học sao cho khỏi quên | calm
+@ paper : bot 13 point ; steps "Đừng học thuộc|Gặp từ lạ: hỏi AI|Xin một ví dụ trong nhà bếp|Nói lại cho một người khác nghe" 63
+Đừng học thuộc ba mươi từ này. Khi gặp từ lạ, cứ hỏi AI, và xin một ví dụ trong nhà bếp. Rồi kể lại cho một người khác nghe. Kể được là bạn hiểu rồi.
+@ screen : bot 13 happy point ; ask "Giải thích từ 'inference' cho người bán bún, dùng ví dụ trong quán, không quá 3 câu." ; reply "Học nấu là huấn luyện. Còn mỗi lần khách gọi, bạn nấu một tô, đó là inference."
+Ví dụ câu này. Nó trả lời: học nấu là huấn luyện. Còn mỗi lần khách gọi, bạn nấu một tô, đó là inference. Tặng bạn từ thứ ba mươi mốt.
+@ paper : bot 14 pointup ; card "Coi chừng chữ kêu|Từ nghe càng ngầu càng phải hỏi|Nghĩa là nó làm gì cho tôi?|Không giải thích được: khoan mua" 63 c=red
+Cuối cùng, một lời dặn. Khi có người bán cho bạn thứ gì với một rổ từ nghe rất kêu, hãy hỏi: nghĩa là nó làm gì cho tôi? Họ không giải thích được thì khoan mua.
+@ yellow hearts : bot 24 up happy ; "Lưu lại để tra nhé" 62 y20 s0.9
+Từ nào bạn từng nghe mà chưa hiểu? Ghi ở phần bình luận, Miu sẽ giải thích trong bài tới.
+Bài sau: chatbot, trợ lý, agent khác nhau chỗ nào. Theo dõi Miu nhé.

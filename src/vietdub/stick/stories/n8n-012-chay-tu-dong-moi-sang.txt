@@ -1,0 +1,31 @@
+title: n8n từ số 0 #12: Nút Schedule: cho máy tự chạy lúc 7 giờ sáng
+about: Thay cái chuông bằng đồng hồ, và nhớ bấm Publish.
+series: n8n từ số 0 | 12
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, Schedule Trigger n8n, hẹn giờ n8n
+short: 4-6 | Hẹn 7 giờ sáng / mà máy không chạy? | Quên 1 nút này là n8n không tự chạy
+== Sáng mai, không có gì xảy ra | calm
+@ bedroom dawn : man 24 sad sit c=blue ; ⏰ 46 y54 s1.1 ; "7 giờ rồi... sao im re?" 60 y14 s0.9
+Bạn hẹn máy chạy lúc bảy giờ sáng. Sáng dậy, mở ra xem: trống trơn. Máy đâu có hỏng. Bạn chỉ quên bấm một nút.
+== Thay chuông bằng đồng hồ | happy
+@ paper : bot 9 point happy s0.85 ; view "n12a" ring="27.6,44.7,8.6,15" zoom="6.9,27.2,50,50"
+Tới giờ, quy trình của mình đều bắt đầu bằng cái chuông bấm tay. Hôm nay gỡ chuông ra, gắn đồng hồ vào. Nút này tên là Schedule Trigger.
+@ paper : bot 9 point happy s0.85 ; view "n12b" ring="6.5,63.5,37.1,4.7" zoom="2,28,50,50"
+Mở nó ra. Chọn theo ngày, cứ một ngày một lần. Giờ chạy: bảy giờ sáng. Phút: số không. Xong.
+== Cái nút hay quên | tense
+@ paper : bot 9 pointup s0.85 ; view "n12b" ring="2.5,18,42,12" zoom="0,8,48,48"
+Đọc dòng chữ nền vàng này. Nó nói: quy trình chỉ chạy theo giờ, sau khi bạn bấm Publish. Hầu hết người mới bỏ qua dòng này.
+@ paper : bot 9 point happy s0.85 ; view "n12a" ring="88.8,2.5,6.4,5" zoom="50,0,50,50"
+Nên về lại màn hình chính, bấm Publish ở góc trên bên phải.
+@ paper : bot 9 point happy s0.85 ; view "n12c" ring="63.6,71.3,6.4,5" zoom="34,15,38,62"
+Nó hỏi tên phiên bản. Gõ gì cũng được, ví dụ: bản chạy đầu tiên. Rồi bấm Publish lần nữa. Từ giờ nó mới chính thức đi làm.
+== Sửa xong phải Publish lại | tense
+@ paper : bot 14 pointup sad ; card "Nhớ kỹ|Sửa xong mà chưa Publish: máy vẫn chạy bản cũ|Máy tính tắt: 7 giờ không ai chạy|Muốn chạy luôn: để máy chủ lo" 63 c=red
+Hai điều nữa. Sửa quy trình xong mà không bấm Publish lại, thì sáng mai nó vẫn chạy bản cũ. Và nếu bảy giờ sáng máy tính đang tắt, thì không có ai chạy cả.
+Muốn nó chạy cả khi bạn ngủ, phải đặt n8n ở một cái máy luôn mở. Chuyện đó mình nói ở bài bốn mươi lăm.
+@ paper : bot 13 think ; table "Khi thử,Khi chạy thật|Bấm Execute,Bấm Publish|Chạy liền,Đợi tới giờ|Xem ngay trên màn hình,Xem trong Executions" 63
+Lúc đang thử thì không cần đợi tới sáng mai. Cứ bấm Execute, nó chạy liền một lần cho bạn xem.
+@ yellow : bot 24 up happy ; "Bài tập: hẹn 5 phút nữa" 62 y20 s0.8
+Bài tập: hẹn giờ chạy là năm phút nữa, bấm Publish, rồi ngồi đợi xem trong mục Executions. Cảm giác đó vui lắm.
+Bài sau: vì sao có người hẹn bảy giờ mà máy lại chạy lúc bảy giờ tối. Theo dõi n8n từ số không nhé.

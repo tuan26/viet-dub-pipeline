@@ -1,0 +1,26 @@
+title: Khái niệm AI trong 3 phút #08: Mô hình lớn và mô hình nhỏ khác gì nhau?
+about: Chọn mô hình như chọn xe: việc nhẹ dùng xe máy, việc nặng mới gọi xe tải.
+series: Khái niệm AI trong 3 phút | 8
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, chọn mô hình AI, mô hình lớn và nhỏ
+short: 2-3 | Cứ bản mạnh nhất / là tốt nhất? | Chọn mô hình AI như chọn xe
+== Gọi xe tải đi mua rau | happy
+@ street : woman 16 happy c=pink ; 🚚 48 y62 s1.8 ; 🥬 76 y64 s0.7 ; "Mua bó rau thôi mà..." 56 y12 s0.9
+Đi chợ mua bó rau, không ai gọi xe tải. Vậy mà dùng AI thì nhiều người cứ chọn bản to nhất cho mọi việc.
+== Ba cỡ xe | happy
+@ paper : bot 13 point ; table "Cỡ,Giống như,Hợp với|Nhỏ,Xe máy,Dịch / phân loại / sửa câu|Vừa,Ô tô,Viết bài / tóm tắt / hỏi đáp|Lớn,Xe tải,Việc khó / nhiều bước" 63
+Hãng nào cũng có vài cỡ. Bản nhỏ như xe máy: nhanh, rẻ, luồn lách giỏi. Bản vừa như ô tô, làm được hầu hết việc trong ngày. Bản lớn như xe tải: khỏe, chậm, đắt.
+Chữ lớn ở đây nói về số con số bên trong nó, thứ được vặn lúc đi học. Nhiều hơn thì thường hiểu sâu hơn, nhưng cũng nặng hơn.
+@ paper : bot 13 think ; card "Tên gọi hay gặp|mini, flash, haiku, lite: bản nhẹ|pro, opus, ultra: bản nặng|Tên đổi hoài, đừng học thuộc" 63 c=blue
+Nhìn tên cũng đoán được. Mini, flash, haiku, lite thường là bản nhẹ. Pro, opus, ultra thường là bản nặng. Tên thì đổi hoài, đừng học thuộc làm gì.
+== Chọn thế nào cho khéo? | calm
+@ paper : bot 13 point ; steps "Chọn từ dưới lên|Thử bản nhẹ trước|Chưa đạt thì lên một cỡ|Đạt rồi thì dừng ở đó" 63
+Cách chọn của Miu: đi từ dưới lên. Thử bản nhẹ trước. Chưa đạt thì lên một cỡ. Đạt rồi thì dừng. Đừng trả tiền xe tải cho bó rau.
+@ office : woman 18 happy c=red sit ; 📧 44 y56 s0.9 x3 ; "1000 lá thư mỗi ngày" 58 y14 s0.9
+Chuyện này càng quan trọng khi máy tự chạy. Phân loại một nghìn lá thư mỗi ngày, bản nhỏ làm tốt mà rẻ hơn bản lớn rất nhiều lần.
+@ paper : bot 14 pointup ; card "Điểm cao trên bảng xếp hạng|Chưa chắc hợp việc của bạn|Hãy thử bằng 5 việc thật của mình" 63 c=red
+Còn bảng xếp hạng thì sao? Xem cho biết thôi. Lấy năm việc thật của bạn, cho hai bản cùng làm, rồi tự chấm. Đó mới là bảng xếp hạng đúng nhất.
+@ yellow : bot 24 up happy ; "Đúng xe, đúng việc" 62 y20 s0.9
+Bài sau: lời dặn cho người giúp việc mới. Theo dõi Miu nhé.

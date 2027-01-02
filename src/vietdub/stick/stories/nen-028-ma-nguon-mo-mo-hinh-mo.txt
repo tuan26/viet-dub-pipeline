@@ -1,0 +1,27 @@
+title: Khái niệm AI trong 3 phút #28: Mã nguồn mở và mô hình mở: khác nhau chỗ nào?
+about: Phân biệt công thức mở và chiếc bánh cho không, và ba dòng cần đọc trong giấy phép.
+series: Khái niệm AI trong 3 phút | 28
+source: n8n Docs | https://docs.n8n.io/
+source: n8n: Sustainable Use License | https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+tags: khái niệm AI, học AI, AI là gì, mã nguồn mở, open weights là gì
+short: 2-3 | Miễn phí / chưa chắc là mở | Mã nguồn mở hay mô hình mở? Xem chiếc bánh
+== Cho bánh hay cho công thức? | happy
+@ shop : woman 16 happy c=pink hold=🎂 ; man 60 happy c=blue ; "Cho bánh... hay cho công thức?" 52 y12 s0.8
+Tiệm A cho bạn một cái bánh miễn phí. Tiệm B cho bạn cả công thức. Hai chuyện khác nhau xa lắm. Trong thế giới phần mềm, người ta hay gọi chung là mở, nên dễ nhầm.
+== Ba mức mở | happy
+@ paper : bot 13 point ; table "Mức,Bạn được gì|Mã nguồn mở,Công thức / được sửa / được bán|Mã xem được,Xem công thức / có điều kiện|Mô hình mở,Cái bánh làm sẵn / tự hâm ở nhà" 63
+Mã nguồn mở: được xem công thức, được sửa, được đem bán. Mã xem được: cho xem, cho dùng, nhưng có điều kiện. Ví dụ n8n: dùng cho việc của mình thì được, đem bán lại chính nó thì không.
+Còn mô hình mở: bạn được tải bộ não đã học xong về máy. Nhưng người ta thường không cho biết nó đã đọc những sách nào. Tức là có bánh, mà không có đủ công thức.
+== Mở thì được gì? | calm
+@ paper : bot 13 happy ; card "Cái lợi của mở|Chạy trên máy mình|Hãng đóng cửa, bạn vẫn còn|Người giỏi soi giùm lỗi" 63 c=blue
+Có nó trong tay, bạn chạy trên máy mình, hãng có đóng cửa thì bạn vẫn còn. Và nhiều người giỏi cùng nhìn vào, lỗi dễ lộ ra hơn.
+@ paper : bot 13 think ; card "Cái giá của mở|Tự cài, tự cập nhật|Hỏng thì tự tìm cách|Miễn phí nhưng tốn công" 63 c=orange
+Đổi lại, bạn tự cài, tự cập nhật, hỏng thì tự tìm cách. Miễn phí tiền, nhưng tốn công.
+== Ba dòng phải đọc trong giấy phép | mystery
+@ paper : bot 14 pointup ; steps "Mở tệp LICENSE ra|Có được dùng để kinh doanh?|Có được sửa và đưa cho người khác?|Có phải ghi tên tác giả?" 63 c=red
+Trước khi dùng cho tiệm, mở tệp tên là LICENSE, tìm ba câu. Có được dùng để kinh doanh không? Có được sửa rồi đưa cho người khác không? Có phải ghi tên tác giả không?
+@ screen : bot 13 happy point ; ask "Đọc giấy phép này giúp tôi. Tôi định dùng trong tiệm, không bán lại. Trích đúng câu liên quan." ; reply "Câu liên quan: '...' Nghĩa là: được dùng cho công việc nội bộ."
+Khó đọc quá thì nhờ AI, nhưng bắt nó trích đúng câu gốc. Việc lớn thì hỏi người rành luật.
+@ yellow : bot 24 up happy ; "Miễn phí khác với mở" 62 y20 s0.9
+Nhớ một câu: miễn phí chưa chắc là mở, mở chưa chắc là muốn làm gì thì làm.
+Bài sau: chạy AI ngay trên máy nhà, có riêng tư thật không. Theo dõi Miu nhé.

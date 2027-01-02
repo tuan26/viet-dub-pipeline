@@ -1,0 +1,30 @@
+title: n8n từ số 0 #18: Nút Merge: ghép hai danh sách làm một
+about: Ghép đơn hàng với danh bạ theo tên khách, và cách biết ai bị rớt lại.
+series: n8n từ số 0 | 18
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút Merge n8n, ghép hai bảng
+short: 2-4 | Ghép 2 danh sách / khỏi dò bằng mắt | Ghép hai bảng trong n8n thay cho VLOOKUP
+== Dò tên bằng ngón tay | calm
+@ office : woman 20 sleepy sit c=red ; 📋 42 y56 s1.0 ; 📒 58 y56 s1.0 ; "Lan... Lan... Lan đâu?" 50 y14 s0.9
+Tờ bên trái có đơn hàng mà không có số điện thoại. Tờ bên phải có số điện thoại. Bạn đặt ngón tay lên từng tên, dò qua, chép lại. Sáu khách thì được. Sáu trăm khách thì sao?
+== Hai dây chuyền nhập một | happy
+@ paper : bot 9 point happy s0.85 ; view "n18a" ring="69.7,44.7,8.6,15" zoom="38,18,60,70"
+Từ một cái chuông, kéo ra hai sợi dây. Một sợi đi lấy đơn hàng, một sợi đi lấy danh bạ. Cả hai cùng đổ về nút Merge.
+@ paper : bot 9 point happy s0.85 ; view "n18b" ring="32,19.3,36,9.5" zoom="27,8,46,46"
+Chế độ chọn Combine, nghĩa là ghép ngang, chứ không phải nối đuôi như bài mười một.
+@ paper : bot 9 point happy s0.85 ; view "n18b" ring="32,50.6,36,9.6" zoom="28,30,46,46"
+Rồi cho biết ghép theo cái gì. Ở đây là ô tên. Lan gặp Lan, Hùng gặp Hùng, thì dính vào nhau.
+@ paper : bot 13 happy ; table "Đơn,Danh bạ,Sau khi ghép|Lan - Bánh kem,Lan - 0900 000 001,Đủ cả hai|Hùng - Bánh mì,Hùng - 0900 000 002,Đủ cả hai" 62
+Sáu đơn, sáu số điện thoại, ra sáu dòng đầy đủ. Ai quen Excel sẽ nhận ra: đây chính là VLOOKUP.
+== Ai bị rớt lại? | tense
+@ paper : bot 14 pointup sad ; card "Không dính vào nhau vì|Lan và Lan có dấu cách ở cuối|Cô Tư và Co Tu|Khách mới chưa có trong danh bạ" 63 c=red
+Nguy hiểm là người không ghép được thì biến mất. Chế độ mặc định tên là Keep Matches, chỉ giữ cặp nào khớp. Cô Tư viết không dấu một lần là rớt khỏi danh sách.
+@ paper : bot 9 think s0.85 ; view "n18b" ring="32,64.6,36,9.6" zoom="28,42,46,46"
+Nên ở ô Output Type, nếu bạn cần giữ hết đơn, dù có số hay không, hãy đổi sang kiểu giữ toàn bộ bên thứ nhất, tên là Enrich Input một.
+Khi đó đơn nào thiếu số, bạn nhìn thấy liền, và đi hỏi.
+@ paper : bot 13 point ; card "Ghép theo số thì chắc hơn tên|Mã khách|Số điện thoại|Tên: chỉ khi không còn cách nào" 63 c=blue
+Và nếu có quyền chọn, hãy ghép theo mã khách hay số điện thoại. Tên người là thứ hay trùng và hay viết sai nhất.
+@ yellow : bot 24 up happy ; "Bài tập: cố ý viết sai 1 tên" 62 y20 s0.79
+Bài tập: cố ý viết sai một tên trong danh bạ, chạy lại, đếm xem còn mấy dòng.
+Bài sau: ba đơn lớn nhất hôm nay là của ai? Theo dõi n8n từ số không nhé.

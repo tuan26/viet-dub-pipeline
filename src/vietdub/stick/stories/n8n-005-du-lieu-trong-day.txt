@@ -1,0 +1,32 @@
+title: n8n từ số 0 #05: Dữ liệu chạy trong dây như thế nào?
+about: Hiểu item là gì và đọc kết quả của một nút ở dạng bảng.
+series: n8n từ số 0 | 5
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, item trong n8n, dữ liệu n8n
+short: 3-5 | Trong dây có gì? / Mỗi khay 1 đơn | Hiểu dữ liệu n8n bằng khay bánh
+== 1 item, rồi thành 6 items | mystery
+@ paper : bot 9 think s0.85 ; view "n05a" ring="68,49,5,6" zoom="45,35,35,35"
+Nhìn hai con số trên dây: bên này một, qua nút giữa thì thành sáu. Ở đâu ra năm cái nữa?
+Hiểu được hai con số này là bạn hiểu được một nửa n8n.
+== Mỗi khay một đơn | happy
+@ shop : bot 14 happy ; 🎂 34 y58 s0.8 ; 🍞 50 y58 s0.8 ; 🥐 66 y58 s0.8 ; "Mỗi khay: 1 đơn hàng" 52 y14 s0.9
+Hãy tưởng tượng mỗi item là một cái khay. Trên khay có một đơn hàng: tên khách, món gì, bao nhiêu tiền.
+Sáu đơn thì sáu cái khay, nối đuôi nhau chạy trong dây. Nút nào nhận được sáu khay, nó sẽ làm việc sáu lần. Bạn không cần dặn.
+@ paper : bot 9 point happy s0.85 ; view "n05b" ring="78.7,17,19,60" zoom="70,8,30,60"
+Bấm đúp vào nút để xem bên trong. Bên phải là bảng: mỗi dòng một khay, mỗi cột một thông tin.
+== Đọc dạng bảng, hay dạng chữ? | calm
+@ paper : bot 9 think s0.85 ; view "n05c" ring="78.7,10.3,19,50" zoom="70,8,30,60"
+Nếu bấm chữ JSON, bạn sẽ thấy cùng dữ liệu đó, viết kiểu khác, có ngoặc nhọn. Đây là cách máy nói chuyện với nhau.
+Nhìn kỹ thì cũng dễ: bên trái hai chấm là tên cột, bên phải là nội dung. Không thích thì bấm về Table, không sao cả.
+@ paper : bot 13 point ; table "Bảng Excel,Trong n8n|Một dòng,Một item|Tên cột,Tên trường|Cả bảng,Danh sách item" 63
+Nếu bạn quen Excel: một dòng là một item, tên cột là tên trường. Chỉ đổi cách gọi thôi.
+== Dữ liệu mẫu ở đâu ra? | calm
+@ paper : bot 9 happy s0.85 ; view "n05b" ring="36,42,38,46" zoom="23.95,33.95,62.1,62.1"
+Cái nút này tên là Code, trong đó Miu viết sẵn sáu đơn hàng giả để tập. Bạn không cần hiểu đoạn chữ này.
+Muốn có dữ liệu của mình, cứ nhờ AI: viết giúp tôi đoạn mã cho nút Code của n8n, trả về năm khách hàng mẫu. Rồi chép vào.
+@ paper : bot 14 pointup sad ; card "Khi tập, đừng dùng khách thật|Tên giả, số điện thoại giả|Chạy đúng rồi mới nối dữ liệu thật" 63 c=red
+Lúc tập thì dùng tên giả, số điện thoại giả. Chạy đúng rồi mới nối với dữ liệu thật.
+@ yellow : bot 24 up happy ; "Bài tập: đổi 6 đơn thành 3" 62 y20 s0.8
+Bài tập: xóa bớt ba dòng trong nút Code, bấm chạy lại, xem con số trên dây có thành ba không.
+Bài sau: thêm thông tin cho từng khay. Theo dõi n8n từ số không nhé.

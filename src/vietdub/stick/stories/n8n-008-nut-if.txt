@@ -1,0 +1,29 @@
+title: n8n từ số 0 #08: Nút IF: dạy máy chọn đường
+about: Đơn lớn thì gọi điện, đơn nhỏ thì nhắn tin: nút If chọn đường giùm bạn.
+series: n8n từ số 0 | 8
+source: n8n Docs | https://docs.n8n.io/
+source: Kênh tham khảo cách dạy: Nate Herk | https://www.youtube.com/@nateherk
+tags: n8n, tự động hóa, n8n tiếng Việt, nút If n8n, điều kiện n8n
+short: 3-5 | Đơn lớn, đơn nhỏ / máy tự chia | Dạy máy tự chia đơn hàng bằng 1 nút
+== Gọi ai trước? | calm
+@ shop : woman 16 think c=pink phone ; "Đơn nào phải gọi xác nhận?" 56 y14 s0.9 ; 📋 46 y58 s1.1
+Một cái bánh kem đặt nhầm là mất mấy trăm nghìn. Nên đơn lớn, tiệm phải gọi lại. Đơn nhỏ thì nhắn một tin là đủ.
+Mỗi sáng, có người phải ngồi dò từng đơn. Giờ mình giao việc dò cho máy.
+== Ngã ba đường | happy
+@ paper : bot 9 point happy s0.85 ; view "n08a" ring="56.9,44.7,8.6,15" zoom="36.2,27.2,50,50"
+Nút If là một cái ngã ba, có người đứng gác. Mỗi khay đi tới, người gác hỏi đúng một câu.
+@ paper : bot 9 point happy s0.85 ; view "n08b" ring="22.9,18,54.2,16" zoom="20,8,58,58"
+Câu hỏi của tiệm là: tổng tiền có từ ba trăm nghìn trở lên không? Ô bên trái, kéo thả chữ tổng vào. Ở giữa chọn phép so sánh. Dưới gõ ba trăm nghìn, không có dấu chấm.
+@ paper : bot 9 happy s0.85 ; view "n08a" ring="64,40,34,50" zoom="52,22,48,62"
+Đúng thì đi đường trên, tên là true. Sai thì đi đường dưới, tên là false. Sáu đơn đi vào, ba đơn lên trên, ba đơn xuống dưới.
+== Kiểm lại bằng mắt | calm
+@ paper : bot 9 think s0.85 ; view "n08b" ring="78.7,15,19,80" zoom="68,8,32,70"
+Đừng tin vội. Mở nút If ra, xem nhánh true có những ai. Lan ba trăm năm mươi, Hùng đúng ba trăm, Minh bảy trăm.
+Để ý Hùng: đúng ba trăm nghìn tròn. Nếu chọn phép lớn hơn, thay vì lớn hơn hoặc bằng, Hùng sẽ rơi xuống dưới. Lỗi kiểu này rất khó thấy.
+@ paper : bot 14 pointup sad ; card "Ba cái bẫy của nút If|Số mà máy tưởng là chữ|Có dấu chấm: 300.000|Quên trường hợp đúng bằng" 63 c=red
+Ba cái bẫy. Một, con số mà máy tưởng là chữ. Hai, gõ dấu chấm vào số tiền. Ba, quên mất trường hợp vừa đúng bằng.
+@ paper : bot 13 happy ; table "Thử với,Phải đi đường|299999,false|300000,true|300001,true" 63
+Cách thử của người làm lâu năm: lấy ba con số ngay sát ranh giới. Ba con này đúng, thì mọi con khác đều đúng.
+@ yellow : bot 24 up happy ; "Bài tập: đổi mốc thành 500000" 62 y20 s0.76
+Bài tập: đổi mốc thành năm trăm nghìn. Đoán trước mấy đơn lên trên, rồi mới bấm chạy.
+Bài sau: khi ngã ba không đủ, mình cần ngã tư, ngã năm. Theo dõi n8n từ số không nhé.

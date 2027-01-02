@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #23: Bộ nhớ của AI: nó nhớ bạn bằng cách nào?
+about: AI nhớ bạn bằng một cuốn sổ tay, và bạn có quyền đọc, sửa, xóa.
+series: Khái niệm AI trong 3 phút | 23
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, bộ nhớ AI, AI memory
+short: 3-5 | AI nhớ gì về bạn? / Mở ra xem | Cách xem và xóa điều AI nhớ về bạn
+== Sao nó biết tôi có con nhỏ? | mystery
+@ bedroom night : woman 24 shock sit c=pink phone ; "Sao nó biết mình có con nhỏ?!" 56 y14 s0.8
+Bạn hỏi món ăn tối, nó đáp: món này không cay, hợp với bé ba tuổi nhà chị. Bạn giật mình. Mình có nói hôm nay đâu?
+Bạn nói từ tháng trước rồi. Và nó có một cuốn sổ tay.
+== Cuốn sổ tay | happy
+@ paper : bot 13 point ; card "Sổ tay về chị Hoa|Có con 3 tuổi|Thích câu trả lời ngắn|Đang học làm bánh" 63 c=blue
+Bộ não của nó không đổi khi nói chuyện với bạn. Cái thay đổi là một cuốn sổ tay nằm bên ngoài. Nó ghi vài dòng về bạn: có con ba tuổi, thích ngắn gọn, đang học làm bánh.
+Mỗi lần mở trang chat mới, cuốn sổ được đặt lên bàn trước. Nên bạn thấy như nó nhớ mình.
+@ paper : bot 13 think ; table "Cái bàn: ngữ cảnh,Cuốn sổ: bộ nhớ|Trong một trang chat,Qua nhiều trang chat|Giữ gần như nguyên văn,Chỉ vài dòng tóm tắt|Đóng trang là hết,Còn tới khi bạn xóa" 63
+Khác với cái bàn ở bài ba. Cái bàn giữ nguyên văn, nhưng đóng trang là hết. Cuốn sổ chỉ có vài dòng, mà còn mãi tới khi bạn xóa.
+== Bạn có quyền mở sổ | calm
+@ paper : bot 13 point ; steps "Làm ngay tối nay|Vào Cài đặt, tìm Memory|Đọc từng dòng|Xóa dòng sai, dòng riêng tư" 63
+Cuốn sổ này là của bạn. Vào phần cài đặt, tìm chữ Memory, hay Bộ nhớ. Đọc từng dòng. Dòng nào sai, dòng nào quá riêng tư, xóa đi.
+@ screen : bot 13 happy point ; ask "Bạn đang nhớ những gì về tôi? Liệt kê hết." ; reply "Mình đang nhớ: 1. Bạn có con nhỏ. 2. ..."
+Bạn cũng có thể hỏi thẳng: bạn đang nhớ gì về tôi? Rồi nói: quên điều số hai đi. Xong nhớ vào phần cài đặt xem lại, cho chắc là nó đã xóa.
+== Khi nào không muốn nó nhớ? | tense
+@ paper : bot 14 pointup ; card "Dùng trang chat tạm khi|Hỏi giùm chuyện người khác|Chuyện riêng, chuyện nhạy cảm|Dùng chung máy với cả nhà" 63 c=red
+Khi hỏi giùm chuyện người khác, hay chuyện riêng, hãy mở trang chat tạm thời, hay ẩn danh. Nó sẽ không ghi vào sổ. Hỏi hộ bạn một chuyện buồn, mà tháng sau nó tưởng là chuyện của bạn, thì kỳ lắm.
+@ yellow : bot 24 up happy ; "Mỗi tháng mở sổ một lần" 62 y20 s0.8
+Hẹn với Miu: mỗi tháng mở cuốn sổ ra đọc một lần.
+Bài sau: AI nhìn hình, nghe tiếng bằng cách nào. Theo dõi Miu nhé.

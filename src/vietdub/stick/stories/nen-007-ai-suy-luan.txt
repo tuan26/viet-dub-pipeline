@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #07: AI suy luận là gì? Khi nó nháp trước khi trả lời
+about: Chế độ suy nghĩ là gì, khi nào nên bật và khi nào chỉ tốn thời gian.
+series: Khái niệm AI trong 3 phút | 7
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+source: Google: Machine Learning Glossary | https://developers.google.com/machine-learning/glossary
+tags: khái niệm AI, học AI, AI là gì, AI suy luận, chế độ suy nghĩ AI
+short: 3-5 | AI suy nghĩ lâu / có giỏi hơn? | Khi nào nên bật chế độ suy nghĩ của AI
+== Mười bảy nhân hai mươi bốn | happy
+@ paper : kid 14 think ; "17 x 24 = ?" 60 y26 s1.5 ; 📝 60 y60 s1.0 +1
+Mười bảy nhân hai mươi bốn bằng mấy? Nói liền đi!
+Khó, đúng không? Nhưng cho bạn tờ giấy nháp, thì ai cũng làm được. AI cũng y như vậy.
+== Tờ giấy nháp của AI | happy
+@ paper : bot 13 point ; table "Trả lời liền,Suy nghĩ trước|Nói ngay câu đầu tiên,Nháp ra từng bước|Nhanh,Chậm hơn / tốn hơn|Hợp việc nhẹ,Hợp việc nhiều bước" 63
+Bình thường AI viết chữ nào là chốt chữ đó, như người nói liền miệng. Ở chế độ suy nghĩ, nó được nháp trước: thử một hướng, thấy sai, quay lại, thử hướng khác.
+Xong mới viết câu trả lời cho bạn. Vì vậy có lúc nó ngồi im cả phút.
+@ paper : bot 13 happy ; table "Việc,Nên bật?|Viết lời chúc / dịch câu,Không cần|Xếp lịch cho 8 người,Nên|So sánh 3 hợp đồng thuê nhà,Nên|Tìm lỗi trong bảng tính,Nên" 63
+Lời chúc, dịch một câu, thì không cần. Xếp lịch cho tám người, so ba bản hợp đồng, tìm lỗi trong bảng tính, thì nên bật.
+== Nháp dài chưa chắc đúng | mystery
+@ paper : bot 14 pointup ; card "Đừng hiểu lầm|Nghĩ lâu vẫn có thể sai|Thiếu dữ kiện thì nghĩ mấy cũng đoán|Phần nháp cho xem thường chỉ là tóm tắt" 63 c=red
+Nhưng nghĩ lâu không có nghĩa là đúng. Nếu bạn đưa thiếu dữ kiện, nó nghĩ cả tiếng cũng chỉ là đoán có nháp.
+Phần suy nghĩ bạn xem được cũng thường chỉ là bản tóm tắt, đừng coi đó là bằng chứng.
+@ screen : bot 13 happy point ; ask "Trước khi trả lời, hãy liệt kê dữ kiện còn thiếu và hỏi tôi." ; reply "Mình cần biết thêm: 1. Ai nghỉ thứ Bảy? 2. Mỗi ca mấy người?"
+Mẹo hay nhất khi làm việc khó: bảo nó hỏi lại mình những gì còn thiếu, trước khi nghĩ.
+@ room : woman 18 happy c=pink sit ; 📋 46 y56 s1.0 ; "Đề rõ thì nháp mới trúng" 56 y14 s0.85
+Đề bài rõ cộng với giấy nháp, đó là lúc nó giỏi nhất. Con người mình cũng vậy thôi.
+@ yellow : bot 24 up happy ; "Việc khó mới cần nháp" 62 y20 s0.9
+Bài sau: mô hình lớn, mô hình nhỏ, chọn cái nào. Theo dõi Miu nhé.

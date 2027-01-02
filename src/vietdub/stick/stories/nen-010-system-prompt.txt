@@ -1,0 +1,28 @@
+title: Khái niệm AI trong 3 phút #10: System prompt: bảng nội quy dán ở cửa
+about: Bảng nội quy khiến cùng một AI mà mỗi nơi một tính, và cách tự đặt cho mình.
+series: Khái niệm AI trong 3 phút | 10
+source: OpenAI: Help Center | https://help.openai.com/
+source: Anthropic: Claude Docs | https://docs.claude.com/
+tags: khái niệm AI, học AI, AI là gì, system prompt là gì, hướng dẫn tùy chỉnh
+short: 3-5 | Cùng 1 AI / mà 2 tính khác nhau? | System prompt: bảng nội quy của AI
+== Hai cửa hàng, một con robot | mystery
+@ shop : bot 20 happy say="Dạ em chào chị ạ!" ; bot 66 smug say="Cần gì?" +1
+Cùng một con robot. Ở cửa hàng này, nó dạ thưa ngọt xớt.
+Qua cửa hàng kia, nó nói cộc lốc đúng hai chữ. Vì sao?
+== Tờ nội quy dán ở cửa | happy
+@ paper : bot 13 point ; card "Nội quy quầy tư vấn|Xưng em, gọi anh chị|Chỉ nói về bánh của tiệm|Không biết thì mời gọi chủ tiệm|Không hứa giảm giá" 63
+Vì trước khi nó đứng quầy, chủ tiệm đã đưa một tờ nội quy. Xưng hô ra sao, nói chuyện gì, điều gì cấm nói. Tờ đó tên là system prompt.
+Khách không thấy tờ giấy này, nhưng nó đọc tờ giấy trước, rồi mới nghe khách nói.
+@ paper : bot 13 think ; table "Lời dặn thường,Tờ nội quy|Nói trong lúc trò chuyện,Đặt sẵn từ đầu|Cho một việc,Cho mọi câu trả lời|Người dùng viết,Người làm ra trợ lý viết" 63
+Lời dặn thường là cho một việc. Nội quy là cho mọi câu trả lời. Nên cùng một mô hình mà mỗi ứng dụng một tính.
+== Bạn cũng có tờ nội quy riêng | happy
+@ screen : bot 13 happy point ; ask "Luôn trả lời bằng tiếng Việt, ngắn. Tôi bán bánh ở chợ, không rành kỹ thuật. Cái gì không chắc thì nói không chắc." ; reply "Đã hiểu. Từ giờ mình sẽ trả lời như vậy."
+Trong phần cài đặt của ChatGPT, Claude hay Gemini đều có chỗ để bạn ghi vài dòng như thế. Ghi một lần, trang chat nào cũng áp dụng.
+@ paper : bot 13 point ; steps "Viết nội quy 3 dòng|Tôi là ai, làm gì|Trả lời kiểu nào|Điều gì phải báo trước" 63
+Chỉ cần ba dòng: tôi là ai, trả lời kiểu nào, và điều gì phải báo cho tôi. Dài quá thì nó cũng như nhân viên mới, nhớ trước quên sau.
+== Nội quy có phải cái khóa? | tense
+@ paper : bot 14 pointup ; card "Đừng giấu bí mật trong đó|Người khéo hỏi có thể moi ra|Không để mật khẩu, giá vốn|Nội quy là lời dặn, không phải ổ khóa" 63 c=red
+Cẩn thận: nội quy không phải ổ khóa. Người khéo hỏi có thể moi ra được. Đừng bao giờ để mật khẩu hay giá vốn trong đó.
+@ yellow : bot 24 up happy ; "Bài tập: viết 3 dòng nội quy" 62 y20 s0.79
+Bài tập: viết ba dòng nội quy cho AI của bạn, ngay hôm nay.
+Bài sau là bài dài: ba mươi từ về AI, nói cho bà ngoại cũng hiểu. Theo dõi Miu nhé.
